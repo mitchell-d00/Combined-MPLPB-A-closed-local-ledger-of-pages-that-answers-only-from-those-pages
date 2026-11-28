@@ -1,12 +1,12 @@
 {
   "schema": "chronos-index-v1",
   "inputs": {
-    "docs/gremlin/map.json": "4d494d85dbd5c9244b9c3b48e3ac12ee779a3eced4c2186a9023393458fc2f5b",
+    "docs/gremlin/map.json": "789c7b647af106ad5f630ae47af9356b78ab57ed2c69e7972e6851f78bdb2389",
     "docs/gremlin/registry.json": "e3680d97c3264f22ff554db18e2b0ed91ebba9269667dd362a41acba7d76542b",
     "docs/results.json": "9e52101201f9df14581f4e0012a0c558645f5e9addc607778d6bdfbeaf23ea7d",
     "docs/OPEN_WORK.md": "0ccc882f7a3a218e194ff5a3e1730410ea09b73061c3877e6018597caeefaabe",
     "docs/TEST_INDEX.md": "14004a26f118aa365cfccfa3e7ea66c676b28e3a9b6e2d013af73659c0ca6181",
-    "docs/chronos/catalog.json": "6482a22a1e09afa9dac2550263af092a2a7a810288bfe83a1d2fbae5234e3ccb"
+    "docs/chronos/catalog.json": "34085b13f8baab2548f1bf31bde89f2334b5bfd6b27fee4f80ebcc34dd56c208"
   },
   "events": [
     {
@@ -42,6 +42,33 @@
       "event_kind": "source_examination",
       "subjects": [
         "reference-data",
+        "reader"
+      ]
+    },
+    {
+      "id": "FRUS01-LITERAL-CANDIDATE",
+      "revision_id": "a2bed83d1b84040b766206fcddab0b45de62ba92",
+      "timeline": "project",
+      "event_kind": "comparison",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
+      "id": "FRUS01-LITERAL-FIRST-FRESH",
+      "revision_id": "e1e24b903bbdd9b3b8a3651a981d375a03cd5afc",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
+      "id": "FRUS01-LITERAL-FREEZE",
+      "revision_id": "49e10684878582e0e6d3e42bf68e205d7544e373",
+      "timeline": "project",
+      "event_kind": "freeze",
+      "subjects": [
         "reader"
       ]
     },
@@ -147,9 +174,9 @@
     }
   ],
   "coverage": {
-    "project": 13,
+    "project": 16,
     "source": 2
   },
   "unresolved": [],
-  "snapshot": "14eb336a10c73d2e8e166979519367d2771766a19f393734b26378d7d1a48518"
+  "snapshot": "fcc72ef77a5de8e562c3746d4e7cf495001f01d076f5354a08c05136cefb17ed"
 }

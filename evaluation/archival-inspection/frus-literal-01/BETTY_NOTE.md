@@ -31,3 +31,7 @@ The last verified stage is candidate development and preservation. Next, archive
 ## First fresh retained
 
 The pinned offline candidate matched 6/6 first fresh. Two exact eligible completions and four stage-correct withholds. Candidate `a2bed83d1b84040b766206fcddab0b45de62ba92`. Native archive SHA-256 `4ae95f96520af444352f7ba7f659c52d40d4e85fad163e2faf680b50e844b9d3`. The closure and release gates are in [RESULTS.md](RESULTS.md). From the checkout, run the existing preflight and `(cd evaluation/archival-inspection/frus-literal-01 && sha256sum -c EVIDENCE-SHA256SUMS)`. Verify the exact head of #140 before merge and continue with Pages and the actual published wheel.
+
+## Release validation checkpoint
+
+First results are pinned at `e1e24b903`. Chronos links the freeze, candidate and first-fresh checkpoints. The tested reader remains byte-identical to `a2bed83d1`. Resume by running the public preflight, checksum inventory, Gremlin, Chronos, and HANDOFF checks from a clean checkout. Then check the exact PR head and compare the live Pages and native distribution against the qualifying build. No held evaluator material is needed.
