@@ -72,3 +72,7 @@ python evaluation/god-cryptid-closure/reader_score.py <retry-output>/results.jso
 The schema retry completed all 12 reader executions. Egyptian combinations scored four expected withholds and four misses. Only the opposite-polarity case reached named report proof. The first Wampus matrix matched the wrong-entity control. Its direct question returned a claim-free compound conflict with two records, and the adjunct forms stopped at interpretation. These first results do not isolate the adjunct effect.
 
 The distinct Wampus X packet keeps the questions and exact fields while placing both supported fields in one record on the direct and adjunct arms. The third arm omits the location. The packet, its expectations and the unchanged reader and scorer are pinned in WAMPUS-FREEZE.sha256 before execution. The next reader_matrix.py command substitutes wampus-inputs.json and a new output directory; the scoring command substitutes wampus-expectations.json.
+
+## Closure checkpoint
+
+The single-source Wampus draw isolated a gap at interpretation. The direct arm returned two exact field claims. The adjunct complete and checked-partial targets both missed. The [closure register](RESULTS.md) links all first results, losses, blockers and next tests. The F05 private key matched its original seal. Durable off-workspace private recovery remains unverified pending an approved destination. Verify the final remote bytes and exact-head gates before merging evidence. The runtime stayed unchanged.

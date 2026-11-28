@@ -1,0 +1,59 @@
+[
+  {
+    "id": "WAMPUS-ATTR-X01",
+    "outcome": "matched",
+    "expected": "supported_answer",
+    "status": "supported_answer",
+    "claims": 2,
+    "exact_citations": true,
+    "all_required_witnesses": true,
+    "diagnostic": {
+      "code": "supported",
+      "stage": "strict",
+      "message": "See the decision for each requested named source field.",
+      "category": "source_support_established",
+      "corpus_answerability": "not_established",
+      "next_steps": [
+        "Open the cited source and check its conditions and revision."
+      ]
+    }
+  },
+  {
+    "id": "WAMPUS-ATTR-X02",
+    "outcome": "miss",
+    "expected": "supported_answer",
+    "status": "abstain",
+    "claims": 0,
+    "exact_citations": true,
+    "all_required_witnesses": false,
+    "diagnostic": {
+      "code": "interpretation_unsupported",
+      "stage": "strict",
+      "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+      "category": "unsupported_question_grammar",
+      "corpus_answerability": "not_established",
+      "next_steps": [
+        "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+      ]
+    }
+  },
+  {
+    "id": "WAMPUS-ATTR-X03",
+    "outcome": "miss",
+    "expected": "partial_answer",
+    "status": "abstain",
+    "claims": 0,
+    "exact_citations": true,
+    "all_required_witnesses": false,
+    "diagnostic": {
+      "code": "interpretation_unsupported",
+      "stage": "strict",
+      "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+      "category": "unsupported_question_grammar",
+      "corpus_answerability": "not_established",
+      "next_steps": [
+        "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+      ]
+    }
+  }
+]

@@ -4,8 +4,8 @@ Last reviewed: 2026-11-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ae4ee7aeb6ba9122e8e7eca527a3995a7987985a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `e140353ca80ea94f6915b7b1b61d77b1d6f439d5d2a3d296ceccd1eab04db76e`.
+Base commit: `6f8ffbe9423e27a2962abd302615e405932a9cf9` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `cef1aef323bbce411aa347fd9329cd0204add7280a22a8eae893b1e5ee11e19b`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -23,7 +23,7 @@ Finish runnable God-line and Cryptid tests under Al Note 0017 and publish a veri
 
 ### Validation recorded
 
-- Clean checkpoint f7012f6b verified all 14 public pins without an evaluator or reader. Original Round 4 comparator ran all eight original arms and confirmed the later F05 miss.
+- Clean preflight verified 14 public artifacts at f7012f6b and opened no evaluator. Exact Round 4 replay confirmed F05 interpretation miss. Apollo–Ares 5/5, Hestia 4/4, instruction-record 8/8. Egyptian and Wampus first scores and failed reader schema invocation retained.
 
 ### Limitations and blocked checks
 
@@ -31,7 +31,7 @@ Finish runnable God-line and Cryptid tests under Al Note 0017 and publish a veri
 
 ### Next steps
 
-- Verify the synthetic reader and three distinct effect freezes, then run their original and separate scorers.
+- [Closure register](evaluation/god-cryptid-closure/RESULTS.md) gives evidence and separate repair boundaries. Verify public remote bytes and exact-head gates before merging the evidence.
 
 ## Use this ZIP in your repository
 
