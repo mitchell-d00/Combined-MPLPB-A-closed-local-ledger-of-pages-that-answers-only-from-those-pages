@@ -1,0 +1,19 @@
+# Betty Note · FRUS literal-location repair
+
+Last reviewed: 2026-11-28.
+
+Acknowledged [Al Note 0018](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/d2d61f4a7e829615432810f362326635ffee00e1/handoff/al-notes/0018-frus-literal-location-repair.md). Verified main `381b72245a298eaaad8d62824faa8b3a29092edf`, the live #139 HTML and all 100 deployed native modules. [PR #138](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/138) retains the separate supplied-evidence diagnosis.
+
+## Frozen acceptance
+
+[Freeze and custody pins](FREEZE.json) cover the original 77, two additional relationship withdrawal controls, ten synthetic development arms and six held arms. Expected original citation coordinates come from the hash-matched consumed #138 scorer input. Use the existing internal profile and original budgets. The out-of-rank duplicate contrast uses one retrieval slot to make the unranked owner explicit.
+
+Preserve successful unit proposals. A fallback may propose a full exact phrase with source word boundaries inside one already-ranked eligible canonical span. Preserve the source identity, ranking, grammar, caps and native verification. The source revision and both endpoints must remain intact. No fragment joining is allowed.
+
+Require exact 15/15 recovery in normal Strict Ask and equality in the seven frozen fields on all 62 other original cases, including all 27 prior location answers, 25 original withholds and both relationship gains. Require both relationship withdrawal refusals. There shall be no unsupported completion or execution failure on any qualifying arm. Require all synthetic controls at their pinned boundary and a separately pinned first fresh run.
+
+Fresh inputs, case keys and reconstructible parameters stay outside Git and the appropriate worker views. One operator prepared and scores these synthetic cases. No independent historical accuracy, outside scoring, human assessment or native OOCC is inferred. Wampus generic adjunct and Bunyip F05 named attribution are queued separately. Production dispatch remains inactive.
+
+## Resume
+
+From this branch run `python evaluation/archival-inspection/frus-literal-01/preflight.py` to verify public hashes and released-base ancestry without invoking a reader or opening private material. Recover the original corpus from the exact source pin and compare it to the freeze. Use the intact native packages from that revision with the runner and original-operator.json. Score using the authorized local evaluator copy, then repeat the identical packet on the candidate. Pin the candidate archive before the offline worker receives the held operator packet. Update this checkpoint with pinned evidence after every gate.

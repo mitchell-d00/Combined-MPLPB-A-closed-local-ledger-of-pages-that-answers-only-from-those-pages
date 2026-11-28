@@ -4,8 +4,8 @@ Last reviewed: 2026-11-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c744e4c9ab6fd00bd5dc3f08e38084e3bece57e6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `5e7885a958844b04487a40b862ccd9e05c2aef08d8072cc2f32966bea1809e2a`.
+Base commit: `381b72245a298eaaad8d62824faa8b3a29092edf` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `fe56e888d4d2c03a68c88e3356f9ced2f29815a37c9e1653db5293a619b3a7aa`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,23 +15,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Finish runnable God-line and Cryptid tests under Al Note 0017 and publish a verified checkpoint before the first run.
+Freeze and verify FRUS literal-location proposal repair under Al Note 0018. Preserve ranking, budgets, proof and original grades.
 
 ### Implemented scope
 
-- [Current Betty Note](evaluation/god-cryptid-closure/BETTY_NOTE.md) pins the continuation and reconciliation for both lines.
+- [Current Betty Note](evaluation/archival-inspection/frus-literal-01/BETTY_NOTE.md) for the separate FRUS reader sprint.
 
 ### Validation recorded
 
-- Clean preflight verified 14 public artifacts at f7012f6b and opened no evaluator. Exact Round 4 replay confirmed F05 interpretation miss. Apollo–Ares 5/5, Hestia 4/4, instruction-record 8/8. Egyptian and Wampus first scores and failed reader schema invocation retained.
+- Live HTML and all 100 native modules matched verified main 381b7224. Original and synthetic operands, scorer and held hashes are frozen before runtime edits.
 
 ### Limitations and blocked checks
 
-- Private evaluator custody is separate. Production dispatch stays inactive.
+- Fresh and keys are private. Wampus generic adjunct is the next separate Cryptid repair. Preserve F05 named attribution and independent NOT_RUN labels.
 
 ### Next steps
 
-- [Closure register](evaluation/god-cryptid-closure/RESULTS.md) gives evidence and separate repair boundaries. Verify public remote bytes and exact-head gates before merging the evidence.
+- Run python evaluation/archival-inspection/frus-literal-01/preflight.py from clean checkout and replay unchanged baseline before implementing the narrow fallback.
 
 ## Use this ZIP in your repository
 
