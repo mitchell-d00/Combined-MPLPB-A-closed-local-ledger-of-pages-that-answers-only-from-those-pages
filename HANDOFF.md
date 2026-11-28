@@ -4,8 +4,8 @@ Last reviewed: 2026-11-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `cb8ba66f816f99dc9018c1dc6e321387a030b8a7` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `dd67dc70429a4a7730a56f6865eb2e8bbddcbb73f8e9aa21e728407487f18834`.
+Base commit: `f7012f6b47a37c694cdc3bc082f270a8bbdd3e01` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `68310287663464343b261174372d42ef4e3e852b84166050345e35a26e1d8522`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -23,7 +23,7 @@ Finish runnable God-line and Cryptid tests under Al Note 0017 and publish a veri
 
 ### Validation recorded
 
-- Main cb8ba66f and Al Note 0017 cfecf893 verified. No experiment or effect has run.
+- Clean checkpoint f7012f6b verified all 14 public pins without an evaluator or reader. Original Round 4 comparator ran all eight original arms and confirmed the later F05 miss.
 
 ### Limitations and blocked checks
 
@@ -31,7 +31,7 @@ Finish runnable God-line and Cryptid tests under Al Note 0017 and publish a veri
 
 ### Next steps
 
-- Run the public preflight from a clean checkout and confirm remote bytes before Bunyip F05.
+- Verify the synthetic reader and three distinct effect freezes, then run their original and separate scorers.
 
 ## Use this ZIP in your repository
 

@@ -23,3 +23,34 @@ python evaluation/god-cryptid-closure/preflight.py
 | Original Bunyip 17, 100 and 128 memberships | 17 incomplete, 100 NOT_RUN, 128 exposed memberships lack original keys | Only verified original materials and authorized custody reopen these records. |
 
 Private evaluator readback is pending. No approved off-workspace destination has been identified. The held originals and production dispatch retain their recorded states.
+
+## F05 replay freeze
+
+Verified clean checkpoint f7012f6b and 14 public pins. Original eight-case registry and original coordinate scorer are unchanged. Replay the complete frozen registry to execute F05 once with its original comparator and controls. Runtime scoped archive SHA-256 `bcab9986b1e11d4a09823c50f9b14607a62b216d3169c1ddd108afc60c85d9f8`. The original evaluator seal matched the authorized local file. Private off-workspace recovery is unverified.
+
+From the checkout, execute `python -m tools.cryptid_trial_v5 --registry evaluation/cryptid/bunyip/round4/fresh/registry.json --implementation <pinned-extracted-runtime> --source-commit cb8ba66f816f99dc9018c1dc6e321387a030b8a7 --output <new-directory>` in the existing offline worker setup. Then invoke the original score_v2.py with the approved private key.
+
+## First Bunyip outcome and reader matrix freeze
+
+The first original-comparator replay on released main completed all eight arms. F05 remains a miss at interpretation with both witnesses discovered. Two checked completions, four correct withholds and one checked conflict preserved. See the [score](evidence/bunyip-first-score.json) and [raw worker outputs](evidence/bunyip-first.tgz).
+
+Next run the authored [synthetic operator matrix](reader-inputs.json) with the same isolated runtime and separately grade its [expectations](reader-expectations.json). These are open combination and transfer diagnostics with same-operator preparation. Thoth's consumed period-ending Wampus results stand. The Wampus additions check a generic source adjunct on the compound obligation, the matched direct form, and missing-field and wrong-entity controls.
+
+```
+PYTHONPATH=. python evaluation/god-cryptid-closure/reader_matrix.py evaluation/god-cryptid-closure/reader-inputs.json <pinned-extracted-runtime> <new-output>
+```
+
+## Disposable lab freezes
+
+Apollo–Ares freezes the third synchronized authority read as the decision point. The active, wrong-signature, wrong-binding, pre-check and post-check cases use the same verified native report and the actual receipt checker. A second process performs the explicit revocation barrier. The post-check case expects an already admitted write and records actual ordering.
+
+Hestia's separate freeze covers healthy storage, an unavailable path, a damaged consumed marker and an already-observed Git effect with a malformed receipt. The latter must remain pending. There is no automatic recovery or inferred completion.
+
+The instruction-record freeze uses the existing #132 development positive, rereads its native proof and projects the exact canonical assertion. Its separate cases exercise signing and binding, pre/post final-read revocation, competing Git write, restart, and post-effect interruption. Every attempt, independently observed ref and durable reservation is recorded separately.
+
+From the checkout, obtain the B-Tests gate pinned by the existing controller guide. For each of apollo-ares, hestia and instruction-record, verify the corresponding hash file, run the exact public operator packet and score separately.
+
+```
+node evaluation/god-cryptid-closure/effect_lab.mjs <family-inputs.json> <pinned-gate.mjs> <new-output>
+python evaluation/god-cryptid-closure/effect_score.py <new-output>/first.json <family-expectations.json> <new-score.json>
+```
