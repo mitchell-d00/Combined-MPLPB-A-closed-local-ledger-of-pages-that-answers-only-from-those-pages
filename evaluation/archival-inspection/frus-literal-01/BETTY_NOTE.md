@@ -27,3 +27,7 @@ Released main reproduced 0/15. The candidate recovered 15/15 through normal Stri
 The first focused invocation lacked a sparse-checkout fixture. Its output is retained. Restoring exact committed fixture bytes produced 126 passing focused tests. The [evidence checksum inventory](EVIDENCE-SHA256SUMS) identifies both original runs, both development runs, all scores and setup receipts.
 
 The last verified stage is candidate development and preservation. Next, archive the pinned candidate, publicly record its digest, run the same development packet in the offline worker as preflight, then execute first fresh with separately held operator inputs. Do not open evaluator material inside the worker.
+
+## First fresh retained
+
+The pinned offline candidate matched 6/6 first fresh. Two exact eligible completions and four stage-correct withholds. Candidate `a2bed83d1b84040b766206fcddab0b45de62ba92`. Native archive SHA-256 `4ae95f96520af444352f7ba7f659c52d40d4e85fad163e2faf680b50e844b9d3`. The closure and release gates are in [RESULTS.md](RESULTS.md). From the checkout, run the existing preflight and `(cd evaluation/archival-inspection/frus-literal-01 && sha256sum -c EVIDENCE-SHA256SUMS)`. Verify the exact head of #140 before merge and continue with Pages and the actual published wheel.

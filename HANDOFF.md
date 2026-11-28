@@ -4,8 +4,8 @@ Last reviewed: 2026-11-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `49e10684878582e0e6d3e42bf68e205d7544e373` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `8f60fcf9f077351e874d67afeb6ec2970cf5fca4e460c6192280951786854391`.
+Base commit: `a2bed83d1b84040b766206fcddab0b45de62ba92` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `c34129680bde461cd39146fb597a0a24d488f2cdb669e5ccdd901cc3ff94a7b7`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -25,6 +25,7 @@ Freeze and verify FRUS literal-location proposal repair under Al Note 0018. Pres
 
 - Live HTML and all 100 native modules matched verified main 381b7224. Original and synthetic operands, scorer and held hashes are frozen before runtime edits.
 - Frozen checkpoint and clean preflight verified. Consumed development recovered 15/15, 62/62 original contracts preserved, 2/2 withdrawal controls held, 10/10 development controls, and 126 focused tests passed. Initial sparse-fixture failure retained.
+- Candidate a2bed83d archive isolated preflight 10/10 and first fresh 6/6. Keys and held text stayed outside public Git and the worker evaluator view. Local custody hash verified.
 
 ### Limitations and blocked checks
 
@@ -32,7 +33,7 @@ Freeze and verify FRUS literal-location proposal repair under Al Note 0018. Pres
 
 ### Next steps
 
-- Push and archive the pinned candidate before the isolated first fresh run. Record all first results and verify remote exact-head gates and release.
+- Verify the exact PR #140 head and public checkpoint before qualifying merge. Verify Pages and replay the published wheel. Wampus remains queued separately.
 
 ## Use this ZIP in your repository
 
