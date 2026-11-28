@@ -55,6 +55,46 @@
       "commit": "6942df4670196405797114cbe25317577c3118e1",
       "path": "evaluation/archival-inspection/frus-correspondence-01/sources/d159.xml",
       "sha256": "cf449143f435b0252565b05d112e15ad7027b5fff0891408579173e07c1d5a62"
+    },
+    "god-cryptid-0017-continuation": {
+      "commit": "a804acbd1d8de5fed6b30675c8851c3c1376010f",
+      "path": "evaluation/god-cryptid-closure/clean-preflight.json",
+      "sha256": "c2d97e6d04eec3cdfc16f05c82d7fdb331ec0b2bb6bafda6a7452c5c43e2ac34"
+    },
+    "god-cryptid-0017-f05-replay": {
+      "commit": "a804acbd1d8de5fed6b30675c8851c3c1376010f",
+      "path": "evaluation/god-cryptid-closure/evidence/bunyip-first-score.json",
+      "sha256": "fc1d6cffdccccecac4fe901b048b693f12c8cfb9e377a3cef6c513650083a237"
+    },
+    "god-cryptid-0017-lab-freeze": {
+      "commit": "0c688d9e36f70a82489f7d60fe367deac4171775",
+      "path": "evaluation/god-cryptid-closure/apollo-ares.freeze.sha256",
+      "sha256": "a54ffe13599c95ad6fcab3400258e5eebbe35ac8066abd52c7991f5807e1cfba"
+    },
+    "god-cryptid-0017-effects-first": {
+      "commit": "ae4ee7aeb6ba9122e8e7eca527a3995a7987985a",
+      "path": "evaluation/god-cryptid-closure/evidence/instruction-record-first-score.json",
+      "sha256": "a50db473d41e16f00f36d57edd3d18cb5a6482c11282e1c4ae49c176b8be287c"
+    },
+    "god-cryptid-0017-reader-setup": {
+      "commit": "ae4ee7aeb6ba9122e8e7eca527a3995a7987985a",
+      "path": "evaluation/god-cryptid-closure/evidence/reader-first-execution.json",
+      "sha256": "67bd4be894f38b3c88c2d5e76497e4c7fbd04609e854af0d128ff33e9781f905"
+    },
+    "god-cryptid-0017-reader-retry": {
+      "commit": "6f8ffbe9423e27a2962abd302615e405932a9cf9",
+      "path": "evaluation/god-cryptid-closure/evidence/readers-retry-score.json",
+      "sha256": "82e5c9bf5717ea418994c713df3af7da7d216a93190a1675ada74984caf19efa"
+    },
+    "god-cryptid-0017-wampus-freeze": {
+      "commit": "6f8ffbe9423e27a2962abd302615e405932a9cf9",
+      "path": "evaluation/god-cryptid-closure/WAMPUS-FREEZE.sha256",
+      "sha256": "4d3df64e6517b2ed49f74e2ad317c94bab743e15b9707bbf34e188f7ab6558dc"
+    },
+    "god-cryptid-0017-disposition": {
+      "commit": "1c129eec0c0ab27beb702de923576237a7b4f442",
+      "path": "evaluation/god-cryptid-closure/RESULTS.md",
+      "sha256": "b8090ada2371003324201b2b804552c3c866092e68b337ad9f0546b9b266135f"
     }
   },
   "events": [
@@ -286,6 +326,237 @@
         "coordinate_system": "body-text-no-headings-v1",
         "original_pin": "d159"
       }
+    },
+    {
+      "id": "GOD-CRYPTID-0017-CONTINUATION",
+      "revision_id": "a804acbd1d8de5fed6b30675c8851c3c1376010f",
+      "timeline": "project",
+      "event_kind": "continuation",
+      "subjects": [
+        "testing-evaluation"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T20:54:11Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "god-cryptid-0017-continuation",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "god-cryptid-0017-continuation"
+      ],
+      "assessment": {
+        "public_pins": 14,
+        "reader_executions": 0,
+        "evaluator_opened": false
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/139"
+    },
+    {
+      "id": "GOD-CRYPTID-0017-F05-REPLAY",
+      "revision_id": "a804acbd1d8de5fed6b30675c8851c3c1376010f",
+      "timeline": "project",
+      "event_kind": "test_result",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T20:54:11Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "god-cryptid-0017-f05-replay",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "god-cryptid-0017-f05-replay"
+      ],
+      "assessment": {
+        "status": "miss_at_interpretation",
+        "executed": 8,
+        "historical_grades_preserved": true
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/139"
+    },
+    {
+      "id": "GOD-CRYPTID-0017-LAB-FREEZE",
+      "revision_id": "0c688d9e36f70a82489f7d60fe367deac4171775",
+      "timeline": "project",
+      "event_kind": "freeze",
+      "subjects": [
+        "workflow-controller"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T20:55:10Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "god-cryptid-0017-lab-freeze",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "god-cryptid-0017-lab-freeze"
+      ],
+      "assessment": {
+        "matrices": [
+          "apollo-ares",
+          "hestia",
+          "instruction-record"
+        ],
+        "scope": "disposable_only"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/139"
+    },
+    {
+      "id": "GOD-CRYPTID-0017-EFFECTS-FIRST",
+      "revision_id": "ae4ee7aeb6ba9122e8e7eca527a3995a7987985a",
+      "timeline": "project",
+      "event_kind": "test_result",
+      "subjects": [
+        "workflow-controller"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T20:57:45Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "god-cryptid-0017-effects-first",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "god-cryptid-0017-effects-first"
+      ],
+      "assessment": {
+        "apollo_ares": "5/5",
+        "hestia": "4/4",
+        "instruction_record": "8/8",
+        "production_dispatch": "inactive"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/139"
+    },
+    {
+      "id": "GOD-CRYPTID-0017-READER-SETUP",
+      "revision_id": "ae4ee7aeb6ba9122e8e7eca527a3995a7987985a",
+      "timeline": "project",
+      "event_kind": "execution_failure",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T20:57:45Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "god-cryptid-0017-reader-setup",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "god-cryptid-0017-reader-setup"
+      ],
+      "assessment": {
+        "attempts": 12,
+        "reader_executions": 0,
+        "reason": "operator_budget_missing"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/139"
+    },
+    {
+      "id": "GOD-CRYPTID-0017-READER-RETRY",
+      "revision_id": "6f8ffbe9423e27a2962abd302615e405932a9cf9",
+      "timeline": "project",
+      "event_kind": "test_result",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T20:59:29Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "god-cryptid-0017-reader-retry",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "god-cryptid-0017-reader-retry"
+      ],
+      "assessment": {
+        "executed": 12,
+        "source_claims": 0,
+        "scope": "authored_development"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/139"
+    },
+    {
+      "id": "GOD-CRYPTID-0017-WAMPUS-FREEZE",
+      "revision_id": "6f8ffbe9423e27a2962abd302615e405932a9cf9",
+      "timeline": "project",
+      "event_kind": "freeze",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T20:59:29Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "god-cryptid-0017-wampus-freeze",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "god-cryptid-0017-wampus-freeze"
+      ],
+      "assessment": {
+        "reason": "single_source_matched_control"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/139"
+    },
+    {
+      "id": "GOD-CRYPTID-0017-DISPOSITION",
+      "revision_id": "1c129eec0c0ab27beb702de923576237a7b4f442",
+      "timeline": "project",
+      "event_kind": "disposition",
+      "subjects": [
+        "reader",
+        "workflow-controller"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T21:01:40Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "god-cryptid-0017-disposition",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "god-cryptid-0017-disposition"
+      ],
+      "assessment": {
+        "open_reader_gaps": [
+          "named_attribution",
+          "writer_polarity_or_condition",
+          "source_adjunct"
+        ],
+        "private_recovery": "unverified",
+        "reader_runtime_changed": false
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/139"
     }
   ],
   "links": [
@@ -342,6 +613,50 @@
       "evidence_refs": [
         "frus",
         "map"
+      ]
+    },
+    {
+      "from": "GOD-CRYPTID-0017-CONTINUATION",
+      "to": "GOD-CRYPTID-0017-F05-REPLAY",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "god-cryptid-0017-continuation",
+        "god-cryptid-0017-f05-replay"
+      ]
+    },
+    {
+      "from": "GOD-CRYPTID-0017-LAB-FREEZE",
+      "to": "GOD-CRYPTID-0017-EFFECTS-FIRST",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "god-cryptid-0017-lab-freeze",
+        "god-cryptid-0017-effects-first"
+      ]
+    },
+    {
+      "from": "GOD-CRYPTID-0017-READER-SETUP",
+      "to": "GOD-CRYPTID-0017-READER-RETRY",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "god-cryptid-0017-reader-setup",
+        "god-cryptid-0017-reader-retry"
+      ]
+    },
+    {
+      "from": "GOD-CRYPTID-0017-WAMPUS-FREEZE",
+      "to": "GOD-CRYPTID-0017-DISPOSITION",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "god-cryptid-0017-wampus-freeze",
+        "god-cryptid-0017-disposition"
       ]
     }
   ]

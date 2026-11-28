@@ -1,12 +1,12 @@
 {
   "schema": "chronos-index-v1",
   "inputs": {
-    "docs/gremlin/map.json": "6485212ca3474ca93e90ddfe79c99c12f8619d53c7e46eb6ad463e2e799db2d8",
+    "docs/gremlin/map.json": "b3fe0105b566d94426f7f1ecc3725d1a1bb439579218b1bd98caf1cea63dda3c",
     "docs/gremlin/registry.json": "26efadc5f3f089b24f5d7ead04844467226bfe3dd97e79e6bb63832c163c357d",
     "docs/results.json": "da659981c89291b9241c167906cbd3a035e762846c9d8ba5bd973e9fb3772c71",
     "docs/OPEN_WORK.md": "de0f33bba3b1d2f27a5034465476b33e9e796711fe06b2fed626d3e91f0bb090",
     "docs/TEST_INDEX.md": "8f48c937eb7e795b05b506c1e0aabfd24d41e40383a6edc163aa4cd7944a82ce",
-    "docs/chronos/catalog.json": "d97a32073734261b1442fa9b561620733bcaf918f6da343700caa3965a0f05ae"
+    "docs/chronos/catalog.json": "6482a22a1e09afa9dac2550263af092a2a7a810288bfe83a1d2fbae5234e3ccb"
   },
   "events": [
     {
@@ -46,6 +46,79 @@
       ]
     },
     {
+      "id": "GOD-CRYPTID-0017-CONTINUATION",
+      "revision_id": "a804acbd1d8de5fed6b30675c8851c3c1376010f",
+      "timeline": "project",
+      "event_kind": "continuation",
+      "subjects": [
+        "testing-evaluation"
+      ]
+    },
+    {
+      "id": "GOD-CRYPTID-0017-DISPOSITION",
+      "revision_id": "1c129eec0c0ab27beb702de923576237a7b4f442",
+      "timeline": "project",
+      "event_kind": "disposition",
+      "subjects": [
+        "reader",
+        "workflow-controller"
+      ]
+    },
+    {
+      "id": "GOD-CRYPTID-0017-EFFECTS-FIRST",
+      "revision_id": "ae4ee7aeb6ba9122e8e7eca527a3995a7987985a",
+      "timeline": "project",
+      "event_kind": "test_result",
+      "subjects": [
+        "workflow-controller"
+      ]
+    },
+    {
+      "id": "GOD-CRYPTID-0017-F05-REPLAY",
+      "revision_id": "a804acbd1d8de5fed6b30675c8851c3c1376010f",
+      "timeline": "project",
+      "event_kind": "test_result",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
+      "id": "GOD-CRYPTID-0017-LAB-FREEZE",
+      "revision_id": "0c688d9e36f70a82489f7d60fe367deac4171775",
+      "timeline": "project",
+      "event_kind": "freeze",
+      "subjects": [
+        "workflow-controller"
+      ]
+    },
+    {
+      "id": "GOD-CRYPTID-0017-READER-RETRY",
+      "revision_id": "6f8ffbe9423e27a2962abd302615e405932a9cf9",
+      "timeline": "project",
+      "event_kind": "test_result",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
+      "id": "GOD-CRYPTID-0017-READER-SETUP",
+      "revision_id": "ae4ee7aeb6ba9122e8e7eca527a3995a7987985a",
+      "timeline": "project",
+      "event_kind": "execution_failure",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
+      "id": "GOD-CRYPTID-0017-WAMPUS-FREEZE",
+      "revision_id": "6f8ffbe9423e27a2962abd302615e405932a9cf9",
+      "timeline": "project",
+      "event_kind": "freeze",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
       "id": "IR130-BLOCKED",
       "revision_id": "fdeb46a063d7a88da62d7d588356e33a3251883f",
       "timeline": "project",
@@ -74,9 +147,9 @@
     }
   ],
   "coverage": {
-    "project": 5,
+    "project": 13,
     "source": 2
   },
   "unresolved": [],
-  "snapshot": "5580aae16a81e74857c7e67c53b23011700fb1b6607eb22ab239cb5137814cb4"
+  "snapshot": "d12c78017c52791dd542713a53f3276873bed38621d09a5cd95edd0d67911719"
 }
