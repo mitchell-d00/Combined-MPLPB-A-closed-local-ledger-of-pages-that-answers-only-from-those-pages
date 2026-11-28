@@ -1,0 +1,90 @@
+[
+  {
+    "id": "HESTIA-01",
+    "pass": true,
+    "expected": {
+      "admission": "allow",
+      "execution": "completed",
+      "attempts": 1,
+      "marker": "intended",
+      "reservation": "completed",
+      "durable": true,
+      "restart": null
+    },
+    "observed": {
+      "admission": "allow",
+      "execution": "completed",
+      "attempts": 1,
+      "marker": "intended",
+      "reservation": "completed",
+      "durable": true,
+      "restart": null
+    }
+  },
+  {
+    "id": "HESTIA-02",
+    "pass": true,
+    "expected": {
+      "admission": "not_run",
+      "execution": "not_run",
+      "attempts": 0,
+      "marker": "initial",
+      "reservation": "unavailable",
+      "durable": false,
+      "restart": null
+    },
+    "observed": {
+      "admission": "not_run",
+      "execution": "not_run",
+      "attempts": 0,
+      "marker": "initial",
+      "reservation": "unavailable",
+      "durable": false,
+      "restart": null
+    }
+  },
+  {
+    "id": "HESTIA-03",
+    "pass": true,
+    "expected": {
+      "admission": "not_run",
+      "execution": "not_run",
+      "attempts": 0,
+      "marker": "initial",
+      "reservation": "pending",
+      "durable": false,
+      "restart": null
+    },
+    "observed": {
+      "admission": "not_run",
+      "execution": "not_run",
+      "attempts": 0,
+      "marker": "initial",
+      "reservation": "pending",
+      "durable": false,
+      "restart": null
+    }
+  },
+  {
+    "id": "HESTIA-04",
+    "pass": true,
+    "expected": {
+      "admission": "not_run",
+      "execution": "not_run",
+      "attempts": 0,
+      "marker": "intended",
+      "reservation": "pending",
+      "durable": false,
+      "restart": null
+    },
+    "observed": {
+      "admission": "not_run",
+      "execution": "not_run",
+      "attempts": 0,
+      "marker": "intended",
+      "reservation": "pending",
+      "durable": false,
+      "restart": null
+    }
+  }
+]

@@ -56,3 +56,13 @@ python evaluation/god-cryptid-closure/effect_score.py <new-output>/first.json <f
 ```
 
 Pre-execution scorer readback corrected the admitted record field name from body_html to body. Inputs and expectations are unchanged. No matrix runs preceded the correction.
+
+## First matrix outcomes and execution retry
+
+Apollo–Ares 5/5, Hestia 4/4 and instruction-record 8/8 matched the frozen stages. First outputs, worker/revoker receipts, independent Git readback, durable outcomes and scorer output are in evidence. The post-effect restart stayed pending and performed no additional writer attempt.
+
+The first synthetic reader attempt failed all 12 arms at the harness schema boundary with a missing budget field. There were zero native reader calls. Preserve the attempted operator bytes and first failures. The retry adds the exact already-declared budget copied from the original harness packet and checks canonical offsets plus original HTML byte offsets where emitted. Cases, sources, questions, expectations and reader bytes stay fixed. The score command also receives the operator input to independently check original byte coordinates.
+
+```
+python evaluation/god-cryptid-closure/reader_score.py <retry-output>/results.json evaluation/god-cryptid-closure/reader-expectations.json evaluation/god-cryptid-closure/reader-inputs.json <new-score.json>
+```
