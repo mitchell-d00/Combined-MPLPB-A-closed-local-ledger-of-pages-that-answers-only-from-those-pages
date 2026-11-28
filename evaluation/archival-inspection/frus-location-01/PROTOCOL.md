@@ -1,0 +1,9 @@
+# FRUS location and header diagnostic freeze
+
+Last reviewed: 2026-11-28.
+
+Read-only next Ariadne trace after Al note 0016 at `da23c94af348dd1ea207640fad7bca134b3e3883`. Use the live-verified PR #136 native wheel and unchanged original profile and display/scan budgets. The source is the exact seven-document official edition projection from `6942df4670196405797114cbe25317577c3118e1`. Keep the prior 77 grades pinned. The frozen packet comprises all 15 original location misses, five matched exact-location positives and three existing false-premise cases, and five preservation arms for the two completed relationships, their withdrawal contrasts and the absent-target guard.
+
+Verify the original private location evaluator seal before deriving the consumed coordinates. The frozen scorer compares original witnesses with actual stages, using exact canonical source coordinates. Keep that key outside the normal runner. The observed pass-through instrumentation records planner recognition, projected source, passage index coverage, ranker, expanded units, proposal admission, independent native certificate and final citations. It does not replace reader decisions. Record execution errors separately. Report overlapping stage failures and the earliest failure in the declared order.
+
+Only after retaining the normal run, supply the exposed coordinates to the existing literal verifier under the original question, current eligibility and budgets. A certificate says the requested literal text has one eligible source. It does not promote a source author, event claim, or a new normal answer. A variant that repairs a missing native unit remains a proposal unless a separate prospectively frozen repair qualifies. Keep the original held packet sealed. Ranking, proof, UI, independent assessment and production dispatch are unchanged.
