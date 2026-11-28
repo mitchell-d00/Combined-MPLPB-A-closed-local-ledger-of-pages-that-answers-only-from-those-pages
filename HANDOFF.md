@@ -4,8 +4,8 @@ Last reviewed: 2026-11-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c118bc7c3e9aa7abb9521b7a60aeff9784902943` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `4d47576733df0c1e4c80a193f326972a050e7fe164ace56eb9d3f505e29abe40`.
+Base commit: `2c44aa61b6a897a1c294f382e1d1e1289aabc076` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `a995303ac7ac9813613c962498540e25db7f94a9117426950b72c5d305488faa`.
 
 ## Betty report for Al
 
@@ -13,24 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Betty, start ARIADNE-01 — FRUS subject-line identification. Acknowledge Al note 0014 at dcdcfd93fc4a3017f44b0d976ae7de2aad9f6986. Recheck main against verified #135 at 241bee0f2301e69331db862f3cfd1ab49e59924a. Use a separate reader PR or reconcile an existing sprint branch. You can begin the baseline readback and packet freeze while Al publishes note 0015. Acknowledge its exact commit when supplied. Use DIRECT-02 as consumed evidence. Under the original question and profile, verify the complete subject reference against exactly one eligible original memorandum, binding named writer, date, addressee, and topic to exact witnesses. Leave submission, receipt, agreement, and execution unresolved. Keep ranking unchanged. Freeze the baseline, grammar, source pins, independently worded development and separate held fresh cases, citation spans, scorer, budgets, and expected stopping stages before edits.
+On a separate branch, freeze and trace the 15 original FRUS location and header misses alongside matched successful and false-premise controls. For each miss, record where it first stops: question recognition, extraction or indexing, retrieval within budget, native proof, or citation and output. Compare normal runs with a separate supplied-evidence diagnostic where useful. Preserve both Ariadne relationship gains and their withdrawal controls. Keep ranking and reader rules unchanged, leave held fresh sealed, and stop with one justified repair proposal or a precise blocker.
 
 ### Implemented scope
 
-- ARIADNE-01 native document identification. The reference and unique eligible original must agree on full writer, explicit date, President addressee and exact topic. Rankers, other FRUS paths and controller code are unchanged. Applied Al notes 0014 dcdcfd93 and 0015 265f1f7e.
+- Note 0016 at da23c94a. Separate evidence branch from released PR #136 and Chronos lab. No reader or ranking edits.
 
 ### Validation recorded
 
-- Baseline all 21 stopped at interpretation. Initial candidate passed original 21 arms and falsely completed supplemental X02, retained with source and raw outcome. Following-prose boundary correction passed 21/21 original and 3/3 supplemental, with zero unsupported completions and zero reader execution failures. 12/12 #135 packet and 154 focused checks passed. 77-case comparison changed DIRECT-02 only. Held fresh is sealed and NOT_RUN at this checkpoint.
-- Pinned candidate c118bc7c archive SHA-256 9d64d53fcf3bba1ae74b1c6255181bc28681c0acb83e32aa28738522c464ac2f. The archive repeat and first fresh ran in the offline study sandbox with no evaluator filesystem mounted. Fresh 6/6 (one exact supported answer, five required withholds), zero unsupported completions and zero reader failures.
+- 28 normal executions and 23 supplied verifier executions. All 15 misses reached the literal proposer within budget but spanned two statement units. All 15 supplied witnesses certified independently of normal scores. Five known exact citations, three false-premise controls and five relationship protections passed. Zero execution failures or unsupported completions.
 
 ### Limitations and blocked checks
 
-- Exact identified document only. Submission, receipt, agreement and execution remain unresolved. Fresh authorship and scoring are same-operator. Public evidence and local private custody are measured separately. Independent historical and human assessments remain NOT_RUN.
+- Consumed same-operator diagnostic. Original 77 grades and sealed fresh remain unchanged. Independent review, onboarding and native OOCC remain NOT_RUN.
 
 ### Next steps
 
-- PR #136: verify every permitted changed path by remote readback and wait for exact-head acceptance. Merge only a qualifying tree and verify Pages and the deployed native ZIP and wheel. Stop this capability round after verification.
+- Stop at the documented proposal. Revisit only on authorization and a separate prospective freeze. The normal 15 misses still stand. Production dispatch remains inactive.
 
 ## Use this ZIP in your repository
 
