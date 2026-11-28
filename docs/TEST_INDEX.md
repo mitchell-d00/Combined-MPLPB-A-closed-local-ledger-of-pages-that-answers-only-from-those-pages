@@ -28,6 +28,8 @@ response repair and stage-specific withdrawals. The original diagnostic and
 
 
 
+[FRUS location and header diagnosis](../evaluation/archival-inspection/frus-location-01/RESULTS.md) traces the 15 original misses and the separately supplied native proofs. Reader and ranking remain unchanged.
+
 [Product, project and evidence boundaries](RESPONSIBILITY_BOUNDARIES.md) describe which distributions carry runtime, tools and retained records.
 
 ## Bunyip Round 4 attribution interpretation and proof
