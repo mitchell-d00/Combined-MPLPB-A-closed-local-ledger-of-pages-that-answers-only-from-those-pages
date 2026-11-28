@@ -95,6 +95,21 @@
       "commit": "1c129eec0c0ab27beb702de923576237a7b4f442",
       "path": "evaluation/god-cryptid-closure/RESULTS.md",
       "sha256": "b8090ada2371003324201b2b804552c3c866092e68b337ad9f0546b9b266135f"
+    },
+    "frus01-literal-freeze": {
+      "commit": "49e10684878582e0e6d3e42bf68e205d7544e373",
+      "path": "evaluation/archival-inspection/frus-literal-01/FREEZE.json",
+      "sha256": "51faa1ec56bd116bed92e6a57c3533e812584ebdbbccb2185b65347ad7d577be"
+    },
+    "frus01-literal-candidate": {
+      "commit": "a2bed83d1b84040b766206fcddab0b45de62ba92",
+      "path": "evaluation/archival-inspection/frus-literal-01/evidence/candidate-original-first-score.json",
+      "sha256": "8a29f4653c14e7d857ed7230f25243376fe2858a517b1dbb83053720db91f78a"
+    },
+    "frus01-literal-first-fresh": {
+      "commit": "e1e24b903bbdd9b3b8a3651a981d375a03cd5afc",
+      "path": "evaluation/archival-inspection/frus-literal-01/evidence/fresh-first-score.json",
+      "sha256": "446ad01c2d6ab7c304138de281406d35ecfe7b04f8cec993802f4e0a0ae4ee89"
     }
   },
   "events": [
@@ -557,6 +572,90 @@
         "reader_runtime_changed": false
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/139"
+    },
+    {
+      "id": "FRUS01-LITERAL-FREEZE",
+      "revision_id": "49e10684878582e0e6d3e42bf68e205d7544e373",
+      "timeline": "project",
+      "event_kind": "freeze",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T21:46:12Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "frus01-literal-freeze",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "frus01-literal-freeze"
+      ],
+      "assessment": {
+        "original_cases": 77,
+        "held_cases": 6
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/140"
+    },
+    {
+      "id": "FRUS01-LITERAL-CANDIDATE",
+      "revision_id": "a2bed83d1b84040b766206fcddab0b45de62ba92",
+      "timeline": "project",
+      "event_kind": "comparison",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T21:49:20Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "frus01-literal-candidate",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "frus01-literal-candidate"
+      ],
+      "assessment": {
+        "exact_recoveries": 15,
+        "other_original_contracts_preserved": 62,
+        "unsupported_completions": 0
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/140"
+    },
+    {
+      "id": "FRUS01-LITERAL-FIRST-FRESH",
+      "revision_id": "e1e24b903bbdd9b3b8a3651a981d375a03cd5afc",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T21:51:37Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "frus01-literal-first-fresh",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "frus01-literal-first-fresh"
+      ],
+      "assessment": {
+        "passed": 6,
+        "supported_completions": 2,
+        "stage_correct_withholds": 4,
+        "independent": false
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/140"
     }
   ],
   "links": [
@@ -657,6 +756,28 @@
       "evidence_refs": [
         "god-cryptid-0017-wampus-freeze",
         "god-cryptid-0017-disposition"
+      ]
+    },
+    {
+      "from": "FRUS01-LITERAL-FREEZE",
+      "to": "FRUS01-LITERAL-CANDIDATE",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "frus01-literal-freeze",
+        "frus01-literal-candidate"
+      ]
+    },
+    {
+      "from": "FRUS01-LITERAL-CANDIDATE",
+      "to": "FRUS01-LITERAL-FIRST-FRESH",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "frus01-literal-candidate",
+        "frus01-literal-first-fresh"
       ]
     }
   ]

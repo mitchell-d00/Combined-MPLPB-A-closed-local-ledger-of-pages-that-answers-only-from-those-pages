@@ -1,7 +1,13 @@
 """Regression checks for the J/Opass proof-to-display boundary."""
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 
-from test_tools.j_opass import evaluate, json_layout, present
+from mplpb_answers.pipeline import answer_query
+from mplpb_answers.presentation import judge, observe
+from mplpb_combined.ledger import write
+from test_tools.four_score_twenty import PROFILE, quote_probe
+from test_tools.j_opass import evaluate, json_layout, present, split_quote_failures
 
 
 class JOpassTests(unittest.TestCase):
@@ -14,8 +20,42 @@ class JOpassTests(unittest.TestCase):
 
     def test_rule_gap_and_passage_gap_have_distinct_warnings(self):
         self.assertEqual(self.warnings('P05-1'), {'proof_rule_missing'})
-        self.assertEqual(self.warnings('P06-2'), {'proof_rule_missing', 'search_span_missed', 'quote_unit_boundary'})
-        self.assertEqual(self.rows['P06-2']['observer']['discovery']['found_with_wider_search'], 4)
+        row = self.rows['P06-2']
+        observation = row['observer']
+        self.assertEqual(observation['strict_kind'], 'abstain')
+        self.assertEqual(observation['stopped_at'], 'interpretation')
+        self.assertFalse(observation['answer_supported'])
+        self.assertEqual(observation['strict_claims'], [])
+        self.assertEqual(row['judge']['claims'], [])
+        self.assertEqual(self.warnings('P06-2'), {'proof_rule_missing', 'search_span_missed'})
+        discovery = observation['discovery']
+        self.assertEqual(discovery['reference_spans'], 4)
+        self.assertEqual(discovery['found_under_budget'], 0)
+        self.assertEqual(discovery['found_with_wider_search'], 4)
+        self.assertEqual(discovery['split_quote_failures'], 0)
+
+    def test_quote_unit_warning_when_parts_cite_but_whole_span_does_not(self):
+        first = 'The courier reached the station.'
+        second = 'The morning train had departed.'
+        question = f'Which source contains the exact words “{first} {second}”?'
+        with TemporaryDirectory() as folder:
+            ledger = Path(folder)
+            write(ledger, doc_id='R-A', title='Railway log', scope='railway records',
+                  body_html=f'<p>{first}</p><p>{second}</p>', when='2026-11-24T00:00Z')
+            whole = answer_query(ledger, question, PROFILE).contract
+            parts = [quote_probe(ledger, 'R-A', phrase) for phrase in (first, second)]
+
+        self.assertFalse(whole['answer_supported'])
+        self.assertEqual(whole['claims'], [])
+        self.assertTrue(all(part['answer']['supported'] for part in parts))
+        self.assertEqual([part['expected_span_cited'] for part in parts], [True, True])
+        probe = {'expected_span_cited': bool(whole['claims']), 'split_unit_controls': parts}
+        observation = observe(whole, None, {
+            'reference_spans': 0,
+            'found_under_budget': 0,
+            'split_quote_failures': split_quote_failures([probe]),
+        })
+        self.assertIn('quote_unit_boundary', {warning['code'] for warning in judge(observation)['warnings']})
 
     def test_checked_relation_keeps_native_claim_and_source_scope(self):
         row = self.rows['checked_relation']

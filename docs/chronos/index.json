@@ -1,12 +1,12 @@
 {
   "schema": "chronos-index-v1",
   "inputs": {
-    "docs/gremlin/map.json": "f021b7cfa11c42560a8504e1b074c8291f24c3e5e4fa8e3dd99ad246835d6f42",
-    "docs/gremlin/registry.json": "26efadc5f3f089b24f5d7ead04844467226bfe3dd97e79e6bb63832c163c357d",
-    "docs/results.json": "da659981c89291b9241c167906cbd3a035e762846c9d8ba5bd973e9fb3772c71",
-    "docs/OPEN_WORK.md": "de0f33bba3b1d2f27a5034465476b33e9e796711fe06b2fed626d3e91f0bb090",
-    "docs/TEST_INDEX.md": "8f48c937eb7e795b05b506c1e0aabfd24d41e40383a6edc163aa4cd7944a82ce",
-    "docs/chronos/catalog.json": "6482a22a1e09afa9dac2550263af092a2a7a810288bfe83a1d2fbae5234e3ccb"
+    "docs/gremlin/map.json": "78c6e14068877d9efb859edf2f1a7ec0bdd6e26eb6c329a7ee2d7dd0b49f7bea",
+    "docs/gremlin/registry.json": "e3680d97c3264f22ff554db18e2b0ed91ebba9269667dd362a41acba7d76542b",
+    "docs/results.json": "9e52101201f9df14581f4e0012a0c558645f5e9addc607778d6bdfbeaf23ea7d",
+    "docs/OPEN_WORK.md": "0ccc882f7a3a218e194ff5a3e1730410ea09b73061c3877e6018597caeefaabe",
+    "docs/TEST_INDEX.md": "14004a26f118aa365cfccfa3e7ea66c676b28e3a9b6e2d013af73659c0ca6181",
+    "docs/chronos/catalog.json": "34085b13f8baab2548f1bf31bde89f2334b5bfd6b27fee4f80ebcc34dd56c208"
   },
   "events": [
     {
@@ -42,6 +42,33 @@
       "event_kind": "source_examination",
       "subjects": [
         "reference-data",
+        "reader"
+      ]
+    },
+    {
+      "id": "FRUS01-LITERAL-CANDIDATE",
+      "revision_id": "a2bed83d1b84040b766206fcddab0b45de62ba92",
+      "timeline": "project",
+      "event_kind": "comparison",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
+      "id": "FRUS01-LITERAL-FIRST-FRESH",
+      "revision_id": "e1e24b903bbdd9b3b8a3651a981d375a03cd5afc",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
+      "id": "FRUS01-LITERAL-FREEZE",
+      "revision_id": "49e10684878582e0e6d3e42bf68e205d7544e373",
+      "timeline": "project",
+      "event_kind": "freeze",
+      "subjects": [
         "reader"
       ]
     },
@@ -147,9 +174,9 @@
     }
   ],
   "coverage": {
-    "project": 13,
+    "project": 16,
     "source": 2
   },
   "unresolved": [],
-  "snapshot": "1fa67b21206533147584b49e359706417ed0d1b7019765a4af4b75797a613bca"
+  "snapshot": "5004975ef6aeb4bf77d2032bd55ebd82aa6c691065698b361501f56edb27ee68"
 }

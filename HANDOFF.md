@@ -4,8 +4,8 @@ Last reviewed: 2026-11-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c744e4c9ab6fd00bd5dc3f08e38084e3bece57e6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `5e7885a958844b04487a40b862ccd9e05c2aef08d8072cc2f32966bea1809e2a`.
+Base commit: `f59973e510f1de15fd5f908acbd2691fdc54c53a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `c25b064088fb22707d6a05a46c6060dc497b2f5d9e908d8bed46ee285c53200f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,23 +15,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Finish runnable God-line and Cryptid tests under Al Note 0017 and publish a verified checkpoint before the first run.
+I Mitchell approve
 
 ### Implemented scope
 
-- [Current Betty Note](evaluation/god-cryptid-closure/BETTY_NOTE.md) pins the continuation and reconciliation for both lines.
+- [Current Betty Note](evaluation/archival-inspection/frus-literal-01/BETTY_NOTE.md) for the separate FRUS reader sprint.
+- Apply the approved prospective J/Opass expectation for P06-2 and add a separate whole-quote boundary control. Keep the [original release failures](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/140) at f59973e5.
 
 ### Validation recorded
 
-- Clean preflight verified 14 public artifacts at f7012f6b and opened no evaluator. Exact Round 4 replay confirmed F05 interpretation miss. Apollo–Ares 5/5, Hestia 4/4, instruction-record 8/8. Egyptian and Wampus first scores and failed reader schema invocation retained.
+- Live HTML and all 100 native modules matched verified main 381b7224. Original and synthetic operands, scorer and held hashes are frozen before runtime edits.
+- Frozen checkpoint and clean preflight verified. Consumed development recovered 15/15, 62/62 original contracts preserved, 2/2 withdrawal controls held, 10/10 development controls, and 126 focused tests passed. Initial sparse-fixture failure retained.
+- Candidate a2bed83d archive isolated preflight 10/10 and first fresh 6/6. Keys and held text stayed outside public Git and the worker evaluator view. Local custody hash verified.
+- Seven J/Opass tests passed after restoring the pinned sparse-checkout fixture. P06-2 abstains with both applicable warnings. In the new control both clauses cite, the whole quote has zero claims, and quote_unit_boundary applies.
 
 ### Limitations and blocked checks
 
-- Private evaluator custody is separate. Production dispatch stays inactive.
+- Fresh and keys are private. Wampus generic adjunct is the next separate Cryptid repair. Preserve F05 named attribution and independent NOT_RUN labels.
+- This test-only approval leaves runtime, workflows, historical scores and the first-fresh artifacts unchanged.
 
 ### Next steps
 
-- [Closure register](evaluation/god-cryptid-closure/RESULTS.md) gives evidence and separate repair boundaries. Verify public remote bytes and exact-head gates before merging the evidence.
+- Require all twelve checks on the exact PR #140 head before merge. Verify Pages bytes and replay the published native distribution. Wampus remains queued separately.
 
 ## Use this ZIP in your repository
 
