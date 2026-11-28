@@ -4,8 +4,8 @@ Last reviewed: 2026-11-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `da23c94af348dd1ea207640fad7bca134b3e3883` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `7ddd14f357dea4a21989b5c2d9591250a8eb36d09acec5ca1aca3fa908844fac`.
+Base commit: `cfecf89392f8b99a897a02e4802b4ab8d151c3dd` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `69e9dbffb885fba12dfba22e4b3c1185f72924cb1d8b8ed400be3853d7b1dbe7`.
 
 ## Betty report for Al
 
@@ -13,24 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Finish the runnable God and Bunyip tests and keep Betty Notes current so the work can resume after interruption.
+Run one narrow FRUS literal-location repair first and keep Wampus Cat and named F05 attribution separate.
 
 ### Implemented scope
 
-- Coordinates test reconciliation, exact Bunyip F05 replay, God-line composition and recovery, and verifiable Betty checkpoints through Al Note 0017.
+- Coordinates one proposal-only native reader change under Al Note 0018.
 
 ### Validation recorded
 
-- Verified current main, completed #136 Pages, merged Chronos #137, draft FRUS diagnosis #138 and public test inventories.
+- Reviewed main, PR #138's paired trace, verified #139 closure, and the maintained literal proposal and verifier paths.
 
 ### Limitations and blocked checks
 
-- Testing and private recovery are assigned to Betty. The original missing Bunyip material and the publication incident retain their own statuses.
+- The repair, test outcomes and deployment verification are assigned to Betty. The 15 original normal misses and original grades retain their evidence.
 
 ### Next steps
 
-- Betty acknowledges note 0017 and pushes a remotely verified continuation checkpoint before the first new run.
-- Run approved reproducible tests and finish each remaining item with a pinned outcome or an explicit prerequisite.
+- Betty acknowledges note 0018, opens a separate reader PR and freezes development, controls, preservation and separate held fresh before any edit.
 
 ## Use this ZIP in your repository
 

@@ -118,3 +118,7 @@ queues the next FRUS location/header diagnostic.
 [Note 0017](0017-finish-open-god-and-bunyip-tests.md) records Mitchell's
 direction to finish the runnable God and Bunyip tests and keep verified
 continuation checkpoints.
+
+[Note 0018](0018-frus-literal-location-repair.md) scopes the FRUS
+literal-location proposal repair and records the separate Wampus Cat and
+F05 dispositions.
