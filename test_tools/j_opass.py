@@ -51,6 +51,14 @@ def json_layout(raw):
     return match[1] if match else None
 
 
+def split_quote_failures(quote_probes):
+    """Count failed whole-span probes whose component probes all cite."""
+    return sum(not probe['expected_span_cited'] and
+               bool(probe.get('split_unit_controls')) and all(
+                   part['expected_span_cited'] for part in probe['split_unit_controls'])
+               for probe in quote_probes)
+
+
 def evaluate(config=None):
     history = trace(PILOT, CASES)
     questions = {q['id']: q for q in load(PILOT / 'inputs/questions.json')}
@@ -81,10 +89,7 @@ def evaluate(config=None):
                         for anchor, narrow, wide in zip(item['find']['anchors'], item['find']['first_3'],
                                                        item['find']['first_12'], strict=True)
                     ],
-                    'split_quote_failures': sum(not q['expected_span_cited'] and
-                        bool(q.get('split_unit_controls')) and all(
-                            p['expected_span_cited'] for p in q['split_unit_controls'])
-                        for q in item['check']['exact_quote_controls']),
+                    'split_quote_failures': split_quote_failures(item['check']['exact_quote_controls']),
                 }
             native = answer_query(ledger, question, PROFILE)
             observation = observe(native.contract, plan(question), coverage)

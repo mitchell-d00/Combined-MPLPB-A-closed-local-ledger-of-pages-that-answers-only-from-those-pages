@@ -4,8 +4,8 @@ Last reviewed: 2026-11-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e1e24b903bbdd9b3b8a3651a981d375a03cd5afc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `ff2980b01fa5ec7c5025100206e7633e45b88e2a531cfa50331ca8fde0eb020e`.
+Base commit: `f59973e510f1de15fd5f908acbd2691fdc54c53a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `c25b064088fb22707d6a05a46c6060dc497b2f5d9e908d8bed46ee285c53200f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,25 +15,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Freeze and verify FRUS literal-location proposal repair under Al Note 0018. Preserve ranking, budgets, proof and original grades.
+I Mitchell approve
 
 ### Implemented scope
 
 - [Current Betty Note](evaluation/archival-inspection/frus-literal-01/BETTY_NOTE.md) for the separate FRUS reader sprint.
+- Apply the approved prospective J/Opass expectation for P06-2 and add a separate whole-quote boundary control. Keep the [original release failures](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/140) at f59973e5.
 
 ### Validation recorded
 
 - Live HTML and all 100 native modules matched verified main 381b7224. Original and synthetic operands, scorer and held hashes are frozen before runtime edits.
 - Frozen checkpoint and clean preflight verified. Consumed development recovered 15/15, 62/62 original contracts preserved, 2/2 withdrawal controls held, 10/10 development controls, and 126 focused tests passed. Initial sparse-fixture failure retained.
 - Candidate a2bed83d archive isolated preflight 10/10 and first fresh 6/6. Keys and held text stayed outside public Git and the worker evaluator view. Local custody hash verified.
+- Seven J/Opass tests passed after restoring the pinned sparse-checkout fixture. P06-2 abstains with both applicable warnings. In the new control both clauses cite, the whole quote has zero claims, and quote_unit_boundary applies.
 
 ### Limitations and blocked checks
 
 - Fresh and keys are private. Wampus generic adjunct is the next separate Cryptid repair. Preserve F05 named attribution and independent NOT_RUN labels.
+- This test-only approval leaves runtime, workflows, historical scores and the first-fresh artifacts unchanged.
 
 ### Next steps
 
-- Verify the exact PR #140 head and public checkpoint before qualifying merge. Verify Pages and replay the published wheel. Wampus remains queued separately.
+- Require all twelve checks on the exact PR #140 head before merge. Verify Pages bytes and replay the published native distribution. Wampus remains queued separately.
 
 ## Use this ZIP in your repository
 

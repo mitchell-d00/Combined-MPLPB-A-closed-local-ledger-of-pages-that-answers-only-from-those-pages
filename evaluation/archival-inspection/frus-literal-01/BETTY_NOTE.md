@@ -35,3 +35,14 @@ The pinned offline candidate matched 6/6 first fresh. Two exact eligible complet
 ## Release validation checkpoint
 
 First results are pinned at `e1e24b903`. Chronos links the freeze, candidate and first-fresh checkpoints. The tested reader remains byte-identical to `a2bed83d1`. Resume by running the public preflight, checksum inventory, Gremlin, Chronos, and HANDOFF checks from a clean checkout. Then check the exact PR head and compare the live Pages and native distribution against the qualifying build. No held evaluator material is needed.
+
+## Approved J/Opass release expectation
+
+Mitchell approved the prospective change on 2026-11-28: “I Mitchell approve”.
+The original assertion remains pinned at `f59973e5`. Its [regression failure](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/46193931426/job/141130746632)
+and [archive-first failure](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/46193931417/job/141130746789)
+remain the recorded release decision for that head. The PR also retains baseline and candidate comparison receipts.
+
+P06-2 must still abstain at interpretation with zero claims, keep both applicable warnings, and reproduce standard and wider discovery at 0/4 and 4/4. Its intact literal span no longer triggers `quote_unit_boundary`. A separate two-paragraph ledger tests that the warning remains when both component quotes receive citations but the whole quote receives none. This approval affects only the J/Opass release expectation and its control. The runtime, release workflow, FRUS candidate scores and sealed evidence are byte-identical to the held revision.
+
+Seven focused tests passed after restoring the pinned J/Opass fixture to the sparse checkout. Resume with `python -m unittest tests.test_j_opass -v` and the public study preflight. Merge only once all twelve exact-head checks pass. Verify the released Pages HTML and native package against that head.
