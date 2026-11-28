@@ -1,0 +1,16 @@
+.........................................E
+======================================================================
+ERROR: test_event_candidates (unittest.loader._FailedTest.test_event_candidates)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_event_candidates
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'tests.test_event_candidates'
+
+
+----------------------------------------------------------------------
+Ran 42 tests in 8.081s
+
+FAILED (errors=1)

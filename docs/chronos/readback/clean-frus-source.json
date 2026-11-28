@@ -1,0 +1,237 @@
+{
+  "schema": "chronos-read-v1",
+  "snapshot": "5125002bc9bb34caa03bfca99454c4503e1f6e8630f48c618802650c8c34ed3f",
+  "gremlin_sha256": "0c87a2680a7a503d4308f1a6259bcf84ccb62a8bb6d2f98c6371c1757bb48729",
+  "coverage": {
+    "project": 5,
+    "source": 2
+  },
+  "limits": {
+    "max_page": 64,
+    "depth": 1,
+    "limit": 12
+  },
+  "freshness": "current",
+  "unresolved": [],
+  "events": [
+    {
+      "id": "FRUS-D157-WRITTEN",
+      "timeline": "source",
+      "event_kind": "printed_dateline",
+      "subjects": [
+        "reference-data"
+      ],
+      "source_state": "verified_printed_witness",
+      "times": [
+        {
+          "literal": "June 2, 1971",
+          "role": "document_dateline",
+          "precision": "day",
+          "timezone": null,
+          "basis_ref": "d157",
+          "status": "declared"
+        }
+      ],
+      "assessment": {
+        "status": "declared_printed_dateline",
+        "truth_verified": false
+      },
+      "evidence": {
+        "d157": {
+          "commit": "6942df4670196405797114cbe25317577c3118e1",
+          "path": "evaluation/archival-inspection/frus-correspondence-01/sources/d157.xml",
+          "sha256": "a13954e9ebcb725b6247f0b7fff0a9d597914934955d23bd0b3bf23cbc2c05f5"
+        },
+        "map": {
+          "commit": "6942df4670196405797114cbe25317577c3118e1",
+          "path": "evaluation/archival-inspection/frus-correspondence-01/source-map.json",
+          "sha256": "7d1a3413daf6ddc7193aad96e75dcef371158435a8a94be994ff2d589a15831d"
+        },
+        "corpus": {
+          "commit": "6942df4670196405797114cbe25317577c3118e1",
+          "path": "evaluation/archival-inspection/frus-correspondence-01/corpus.json",
+          "sha256": "d49ab3103d7dccda2264c5b21070be1641dc05c28178911f913c94290f922ad5"
+        },
+        "questions": {
+          "commit": "6942df4670196405797114cbe25317577c3118e1",
+          "path": "evaluation/archival-inspection/frus-correspondence-01/packets/location/runtime-questions.json",
+          "sha256": "ac20014fd145f010c370c9ec2e0b7ccd39fcf6ca57d936aa2a8a4b7d92ca816e"
+        }
+      },
+      "witness": {
+        "status": "verified_printed_witness",
+        "coordinates": {
+          "id": "d157",
+          "path": "d157.html",
+          "hash": "sha256:b4ba1bf4b8d0c554c4c1f0c31bd27e30e885d10867885925f9cd1edb31085fe3",
+          "start": 448,
+          "end": 472,
+          "quote_sha256": "78cdc5fcb93f87cd5e4166b34285b72e101a21cc75bf34eed260b8234b2a8403",
+          "question_id": "FRUS01-LOC-09",
+          "profile": "internal",
+          "coordinate_system": "body-text-no-headings-v1",
+          "original_pin": "d157"
+        },
+        "quote": "Washington, June 2, 1971",
+        "printed_pages": [
+          438,
+          439
+        ]
+      }
+    },
+    {
+      "id": "FRUS01-BASELINE",
+      "revision_id": "6942df4670196405797114cbe25317577c3118e1",
+      "timeline": "project",
+      "event_kind": "source_examination",
+      "subjects": [
+        "reference-data",
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28",
+          "role": "study_report",
+          "precision": "day",
+          "timezone": null,
+          "basis_ref": "frus",
+          "status": "declared"
+        }
+      ],
+      "assessment": {
+        "status": "same_operator_baseline",
+        "cases": 77,
+        "independent_review": "NOT_RUN"
+      },
+      "evidence": {
+        "frus": {
+          "commit": "6942df4670196405797114cbe25317577c3118e1",
+          "path": "evaluation/archival-inspection/frus-correspondence-01/RESULTS.md",
+          "sha256": "1ca7705c7fe31aa2aa010c8d0227c37497d37a342191c32e77b71d1629f439a6"
+        },
+        "map": {
+          "commit": "6942df4670196405797114cbe25317577c3118e1",
+          "path": "evaluation/archival-inspection/frus-correspondence-01/source-map.json",
+          "sha256": "7d1a3413daf6ddc7193aad96e75dcef371158435a8a94be994ff2d589a15831d"
+        },
+        "tests": {
+          "commit": "647b96fdbf6a0b0780403c8d909ca1d66ce189f3",
+          "path": "docs/TEST_INDEX.md",
+          "sha256": "d6499d32948da67dc2178604fc1cdb5c7b0b1b98fe97b406ee55b0b8b12b0bb0"
+        },
+        "results": {
+          "commit": "647b96fdbf6a0b0780403c8d909ca1d66ce189f3",
+          "path": "docs/results.json",
+          "sha256": "2f2e46c1550a5ac9d23caca1cda8b8aefa0536ca731b4babc37d5be84deb5b23"
+        }
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/133"
+    },
+    {
+      "id": "FRUS-D159-SUBJECT",
+      "timeline": "source",
+      "event_kind": "printed_subject_appearance",
+      "subjects": [
+        "reference-data"
+      ],
+      "source_state": "verified_printed_witness",
+      "times": [
+        {
+          "literal": null,
+          "role": "underlying_event",
+          "precision": "unknown",
+          "timezone": null,
+          "basis_ref": "d159",
+          "status": "unknown"
+        }
+      ],
+      "assessment": {
+        "status": "candidate_reference",
+        "truth_verified": false
+      },
+      "evidence": {
+        "d159": {
+          "commit": "6942df4670196405797114cbe25317577c3118e1",
+          "path": "evaluation/archival-inspection/frus-correspondence-01/sources/d159.xml",
+          "sha256": "cf449143f435b0252565b05d112e15ad7027b5fff0891408579173e07c1d5a62"
+        },
+        "map": {
+          "commit": "6942df4670196405797114cbe25317577c3118e1",
+          "path": "evaluation/archival-inspection/frus-correspondence-01/source-map.json",
+          "sha256": "7d1a3413daf6ddc7193aad96e75dcef371158435a8a94be994ff2d589a15831d"
+        },
+        "corpus": {
+          "commit": "6942df4670196405797114cbe25317577c3118e1",
+          "path": "evaluation/archival-inspection/frus-correspondence-01/corpus.json",
+          "sha256": "d49ab3103d7dccda2264c5b21070be1641dc05c28178911f913c94290f922ad5"
+        },
+        "questions": {
+          "commit": "6942df4670196405797114cbe25317577c3118e1",
+          "path": "evaluation/archival-inspection/frus-correspondence-01/packets/location/runtime-questions.json",
+          "sha256": "ac20014fd145f010c370c9ec2e0b7ccd39fcf6ca57d936aa2a8a4b7d92ca816e"
+        }
+      },
+      "witness": {
+        "status": "verified_printed_witness",
+        "coordinates": {
+          "id": "d159",
+          "path": "d159.html",
+          "hash": "sha256:e23952b33c15d9db270d0b6e6c6612463a1d85fc8d2b157e68f6e5cde998fbaa",
+          "start": 340,
+          "end": 390,
+          "quote_sha256": "5f1cc70ddc4f59e354e3cf02c2a75c11ca7b230f41406b263b5231f4ae98557a",
+          "question_id": "FRUS01-LOC-22",
+          "profile": "internal",
+          "coordinate_system": "body-text-no-headings-v1",
+          "original_pin": "d159"
+        },
+        "quote": "International Monetary Reform Memorandum submitted",
+        "printed_pages": [
+          442,
+          443
+        ]
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "FRUS-D157-WRITTEN",
+      "to": "FRUS01-BASELINE",
+      "kind": "examined_in",
+      "basis": "public_study",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "frus",
+        "map"
+      ]
+    },
+    {
+      "from": "FRUS-D159-SUBJECT",
+      "to": "FRUS01-DIAG",
+      "kind": "examined_in",
+      "basis": "public_study",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "frus",
+        "map"
+      ]
+    },
+    {
+      "from": "FRUS-D159-SUBJECT",
+      "to": "FRUS-D157-WRITTEN",
+      "kind": "possible_reference",
+      "basis": "diagnostic_snapshot",
+      "evidence_status": "candidate",
+      "evidence_refs": [
+        "frus",
+        "map"
+      ]
+    }
+  ],
+  "peer": null,
+  "revisited": false,
+  "truncated": false,
+  "next_cursor": null,
+  "expansion_steps": 3,
+  "status": "ok"
+}

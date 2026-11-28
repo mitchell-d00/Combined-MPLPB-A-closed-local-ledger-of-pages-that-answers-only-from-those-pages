@@ -4,8 +4,8 @@ Last reviewed: 2026-11-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `3dd7fa57e422c905285f5aad821c7d6d900596ca` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c87dbc337cd133492f08dcc4ff647898a2c5fba1250d9f1be773f3f447e25210`.
+Base commit: `f7dad372bc8e1c9a11a65130e8e90b3f6690e8b5` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `c426bb34c52010c391125c6b6589977fa9a7a188fc57335c5ea08aeb74b9c9cb`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -24,6 +24,7 @@ Betty, bring up Chronos and make it discoverable alongside Gremlin. Acknowledge 
 ### Validation recorded
 
 - Verified PR #136 merge and Pages. All 100 published native modules matched, and 21/21 consumed arms replayed from the wheel. Chronos freeze 3dd7fa57e. First and bounded Chronos acceptance runs both 12/12.
+- Clean checkout f7dad372 verified both documented routes, current Gremlin, Chronos and handoff snapshots, documentation audit, 12/12 acceptance and 49 focused preservation tests. First bad test module invocation retained.
 
 ### Limitations and blocked checks
 
@@ -31,7 +32,7 @@ Betty, bring up Chronos and make it discoverable alongside Gremlin. Acknowledge 
 
 ### Next steps
 
-- Verify the two Track work and evidence routes in a clean Git checkout. Push and independently read back the lab evidence, wait for exact-head checks, and merge only a qualifying lab PR. Freeze and trace the 15 location misses separately.
+- PR #137: verify remote checkpoint and all exact-head checks, then merge qualifying lab-only work. FRUS diagnostic remains separate, pinned to verified #136, and must stop at a repair proposal.
 
 ## Use this ZIP in your repository
 

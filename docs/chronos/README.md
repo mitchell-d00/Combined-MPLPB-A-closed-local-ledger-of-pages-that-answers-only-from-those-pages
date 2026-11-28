@@ -38,3 +38,9 @@ The [Ariadne deployment](https://github.com/mitchell-d00/Combined-MPLPB-A-closed
 was verified separately. The exact notes guiding this lab are
 [0013](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/08e2d72d53c73d3dfde94f07424f718dd9d35d2b/handoff/al-notes/0013-chronos-timeline-companion.md)
 and [0016](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/da23c94af348dd1ea207640fad7bca134b3e3883).
+
+## Clean checkout receipt
+
+The clean checkout of `f7dad372bc8e1c9a11a65130e8e90b3f6690e8b5` followed both walkthroughs from README and HANDOFF, including reciprocal reader and FRUS commands. [Evidence checksums](readback/SHA256SUMS) link the full local outputs. Gremlin, handoff, documentation and 49 focused preservation tests passed. The first preservation command referenced a nonexistent test module; its setup error is retained beside the corrected receipt. The clean acceptance run passed all twelve controls again.
+
+The second checked snapshot changes when indexed file membership changes. The [committed index](index.json) records its own current snapshot. Exact-head publication checks are tracked on [PR #137](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/137).
