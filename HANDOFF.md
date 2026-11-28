@@ -4,8 +4,8 @@ Last reviewed: 2026-11-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `265f1f7e4b0c31592018084d6250bb6a9084f851` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `943162a61ccdf59ff74d600f5c52f4a72c068a0b9a45f0fc2a43884baba5eae8`.
+Base commit: `da23c94af348dd1ea207640fad7bca134b3e3883` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `7ddd14f357dea4a21989b5c2d9591250a8eb36d09acec5ca1aca3fa908844fac`.
 
 ## Betty report for Al
 
@@ -13,25 +13,24 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Give Betty her next tests, bring up Chronos, and make Chronos and Gremlin discoverable.
+Finish the runnable God and Bunyip tests and keep Betty Notes current so the work can resume after interruption.
 
 ### Implemented scope
 
-- Coordinates the Chronos lab checkpoint and a later FRUS location/header diagnostic through Al Note 0016.
+- Coordinates test reconciliation, exact Bunyip F05 replay, God-line composition and recovery, and verifiable Betty checkpoints through Al Note 0017.
 
 ### Validation recorded
 
-- Verified main, PR #136 exact-head checks and merge-tree equality, public results, note 0013, active drafts and Pages status.
+- Verified current main, completed #136 Pages, merged Chronos #137, draft FRUS diagnosis #138 and public test inventories.
 
 ### Limitations and blocked checks
 
-- Chronos implementation, navigation checks and reader diagnostics are assigned to Betty. Pages was in progress at this readback.
+- Testing and private recovery are assigned to Betty. The original missing Bunyip material and the publication incident retain their own statuses.
 
 ### Next steps
 
-- Betty acknowledges notes 0013 and 0016 and implements the read-only Chronos checkpoint with a shared Gremlin navigation entry.
-- Use the existing Gremlin guide at docs/gremlin/README.md and the Chronos design at handoff/al-notes/0013-chronos-timeline-companion.md.
-- After the recoverable Chronos checkpoint, trace the 15 original FRUS location/header misses in a separate diagnostic branch.
+- Betty acknowledges note 0017 and pushes a remotely verified continuation checkpoint before the first new run.
+- Run approved reproducible tests and finish each remaining item with a pinned outcome or an explicit prerequisite.
 
 ## Use this ZIP in your repository
 

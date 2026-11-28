@@ -114,3 +114,7 @@ to ARIADNE-01, the bounded FRUS subject-line identification sprint.
 [Note 0016](0016-chronos-gremlin-discovery-and-frus-triage.md) starts the
 Chronos lab work, gives Gremlin and Chronos a shared navigation entry, and
 queues the next FRUS location/header diagnostic.
+
+[Note 0017](0017-finish-open-god-and-bunyip-tests.md) records Mitchell's
+direction to finish the runnable God and Bunyip tests and keep verified
+continuation checkpoints.
