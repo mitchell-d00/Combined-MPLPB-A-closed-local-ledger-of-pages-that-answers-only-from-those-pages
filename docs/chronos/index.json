@@ -1,0 +1,82 @@
+{
+  "schema": "chronos-index-v1",
+  "inputs": {
+    "docs/gremlin/map.json": "3cc7f55b53e0964454275ededcb4dc3eaad22dd0ed0a4bc94cadc90e6062c853",
+    "docs/gremlin/registry.json": "becf61407f00236463a4460fc254b53fc4d09fd912cc6c2e61f331c26505ec21",
+    "docs/results.json": "9878b4673e5d66a7d5390c8559d97d1fa3a3341c23887c1192c263baf4e04588",
+    "docs/OPEN_WORK.md": "00183961035ea612e069b7025faca701eb3e3fc1019826fc2bf2e12ecc1ed89d",
+    "docs/TEST_INDEX.md": "ad3188322a9490e2aaebc7beedc4bbe2d9f164a095b815c321d77c40fe1ac62b",
+    "docs/chronos/catalog.json": "d97a32073734261b1442fa9b561620733bcaf918f6da343700caa3965a0f05ae"
+  },
+  "events": [
+    {
+      "id": "FRUS-D157-WRITTEN",
+      "timeline": "source",
+      "event_kind": "printed_dateline",
+      "subjects": [
+        "reference-data"
+      ]
+    },
+    {
+      "id": "FRUS-D159-SUBJECT",
+      "timeline": "source",
+      "event_kind": "printed_subject_appearance",
+      "subjects": [
+        "reference-data"
+      ]
+    },
+    {
+      "id": "FRUS01-BASELINE",
+      "revision_id": "6942df4670196405797114cbe25317577c3118e1",
+      "timeline": "project",
+      "event_kind": "source_examination",
+      "subjects": [
+        "reference-data",
+        "reader"
+      ]
+    },
+    {
+      "id": "FRUS01-DIAG",
+      "revision_id": "aee8312b97cab51d6e81ca1d20fa42696c57fbd3",
+      "timeline": "project",
+      "event_kind": "source_examination",
+      "subjects": [
+        "reference-data",
+        "reader"
+      ]
+    },
+    {
+      "id": "IR130-BLOCKED",
+      "revision_id": "fdeb46a063d7a88da62d7d588356e33a3251883f",
+      "timeline": "project",
+      "event_kind": "reader_blocker",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
+      "id": "IR131-REPAIR",
+      "revision_id": "cabcd140ee438b0a63784faa2c0fc4b2a8c54e66",
+      "timeline": "project",
+      "event_kind": "merge",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
+      "id": "IR132-INTEGRATION",
+      "revision_id": "cb7ed70a57d3fab38c458f278a42ffd040108d98",
+      "timeline": "project",
+      "event_kind": "merge",
+      "subjects": [
+        "reader"
+      ]
+    }
+  ],
+  "coverage": {
+    "project": 5,
+    "source": 2
+  },
+  "unresolved": [],
+  "snapshot": "d3e9e5ec059b2f366071d8ed940e14792438f041f44088cf8dfdef13c0663058"
+}

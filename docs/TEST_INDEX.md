@@ -4,6 +4,8 @@ Last reviewed: 2026-11-28.
 
 ## Gremlin system map and Al-note relay
 
+[Track work and evidence](TRACK_WORK_AND_EVIDENCE.md) starts both tools. [Chronos](chronos/README.md) indexes five project events and two source appearances with read-time eligibility. Its twelve first-slice acceptance controls passed.
+
 [Gremlin](gremlin/README.md) maps tracked ownership, explicit component links,
 indexed experiments and revisit conditions. [Boundary tests](../tests/test_gremlin.py)
 and [reproduction commands](gremlin/README.md) check drift and reference safety;

@@ -1,0 +1,278 @@
+{
+  "schema": "chronos-read-v1",
+  "snapshot": "5125002bc9bb34caa03bfca99454c4503e1f6e8630f48c618802650c8c34ed3f",
+  "gremlin_sha256": "0c87a2680a7a503d4308f1a6259bcf84ccb62a8bb6d2f98c6371c1757bb48729",
+  "coverage": {
+    "project": 5,
+    "source": 2
+  },
+  "limits": {
+    "max_page": 64,
+    "depth": 0,
+    "limit": 12
+  },
+  "freshness": "current",
+  "unresolved": [],
+  "events": [
+    {
+      "id": "IR132-INTEGRATION",
+      "revision_id": "cb7ed70a57d3fab38c458f278a42ffd040108d98",
+      "timeline": "project",
+      "event_kind": "merge",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T16:42:17Z",
+          "role": "merge",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "integration",
+          "status": "declared"
+        }
+      ],
+      "assessment": {
+        "status": "released_lab_integration",
+        "production_dispatch": "inactive"
+      },
+      "evidence": {
+        "integration": {
+          "commit": "cb7ed70a57d3fab38c458f278a42ffd040108d98",
+          "path": "evaluation/egyptian-gods/instruction-record-01/README.md",
+          "sha256": "d7373956a4e7528e2982b3d7a255dda9eeb428955d43925b89222b5e37aea30d"
+        },
+        "tests": {
+          "commit": "647b96fdbf6a0b0780403c8d909ca1d66ce189f3",
+          "path": "docs/TEST_INDEX.md",
+          "sha256": "d6499d32948da67dc2178604fc1cdb5c7b0b1b98fe97b406ee55b0b8b12b0bb0"
+        }
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/132"
+    }
+  ],
+  "links": [
+    {
+      "from": "IR131-REPAIR",
+      "to": "IR132-INTEGRATION",
+      "kind": "prerequisite",
+      "basis": "project_record",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "repair",
+        "integration"
+      ]
+    }
+  ],
+  "peer": {
+    "components": [
+      {
+        "id": "reader",
+        "label": "Deterministic reader"
+      }
+    ],
+    "relationships": [
+      {
+        "from": "browser-runtime",
+        "to": "reader",
+        "kind": "depends_on",
+        "basis": "documentation",
+        "evidence": [
+          {
+            "path": "docs/RESPONSIBILITY_BOUNDARIES.md",
+            "sha256": "b7c793e2f246a408ddf8a8346013156767522da7a22c8b65ed373f1fcae1d087"
+          }
+        ],
+        "note": "Browser embeds the deterministic runtime; changes require distribution and browser review."
+      },
+      {
+        "from": "heka-01",
+        "to": "reader",
+        "kind": "depends_on",
+        "basis": "source",
+        "evidence": [
+          {
+            "path": "evaluation/egyptian-gods/heka-01/bridge.mjs",
+            "sha256": "71711af1615a43f12f984331478e62f5eaf181eb68e21e2a310b4c91d5bd453a"
+          },
+          {
+            "path": "evaluation/egyptian-gods/heka-01/reader.py",
+            "sha256": "c0efe1d952a9ae5bc4d15bfb767f6b0b64de3d9c71e08b68da60c8b60c1deea4"
+          }
+        ],
+        "note": "Lab-only composition using the unchanged pinned interface."
+      },
+      {
+        "from": "native-distribution",
+        "to": "reader",
+        "kind": "depends_on",
+        "basis": "documentation",
+        "evidence": [
+          {
+            "path": "docs/PRODUCT_DISTRIBUTION.json",
+            "sha256": "a2a7bf3f9f754de0d86ba86322ce3a80191a98c66e283a375331ca30b674d64a"
+          }
+        ],
+        "note": "The native wheel includes this runtime package responsibility."
+      },
+      {
+        "from": "reader",
+        "to": "ledger",
+        "kind": "depends_on",
+        "basis": "source",
+        "evidence": [
+          {
+            "path": "mplpb_answers/pipeline.py",
+            "sha256": "24c70ea79cf9466d15435959aa2daf34ce2127ccdd496292b487661f66c6e4be"
+          }
+        ],
+        "note": "Reader obtains ledger state and provenance gates through existing imports."
+      },
+      {
+        "from": "reader",
+        "to": "cryptid-programme",
+        "kind": "tested_by",
+        "basis": "documentation",
+        "evidence": [
+          {
+            "path": "docs/results.json",
+            "sha256": "2f2e46c1550a5ac9d23caca1cda8b8aefa0536ca731b4babc37d5be84deb5b23"
+          }
+        ],
+        "note": "Reader preservation and wording studies; retain original runtime pins and failures."
+      },
+      {
+        "from": "reader",
+        "to": "egyptian-programme",
+        "kind": "tested_by",
+        "basis": "documentation",
+        "evidence": [
+          {
+            "path": "docs/results.json",
+            "sha256": "2f2e46c1550a5ac9d23caca1cda8b8aefa0536ca731b4babc37d5be84deb5b23"
+          }
+        ],
+        "note": "Attribution/scope studies and end-to-end answer contracts; fresh and consumed remain separate."
+      },
+      {
+        "from": "reader",
+        "to": "study:archival-inspection",
+        "kind": "tested_by",
+        "basis": "documentation",
+        "note": "Indexed coverage link, not a passed check.",
+        "evidence": [
+          {
+            "path": "docs/results.json",
+            "sha256": "2f2e46c1550a5ac9d23caca1cda8b8aefa0536ca731b4babc37d5be84deb5b23"
+          }
+        ]
+      },
+      {
+        "from": "reader",
+        "to": "study:attribution",
+        "kind": "tested_by",
+        "basis": "documentation",
+        "note": "Indexed coverage link, not a passed check.",
+        "evidence": [
+          {
+            "path": "docs/results.json",
+            "sha256": "2f2e46c1550a5ac9d23caca1cda8b8aefa0536ca731b4babc37d5be84deb5b23"
+          }
+        ]
+      },
+      {
+        "from": "reader",
+        "to": "study:audit-2026-10-21",
+        "kind": "tested_by",
+        "basis": "documentation",
+        "note": "Indexed coverage link, not a passed check.",
+        "evidence": [
+          {
+            "path": "docs/results.json",
+            "sha256": "2f2e46c1550a5ac9d23caca1cda8b8aefa0536ca731b4babc37d5be84deb5b23"
+          }
+        ]
+      },
+      {
+        "from": "reader",
+        "to": "study:bubble-wrap",
+        "kind": "tested_by",
+        "basis": "documentation",
+        "note": "Indexed coverage link, not a passed check.",
+        "evidence": [
+          {
+            "path": "docs/results.json",
+            "sha256": "2f2e46c1550a5ac9d23caca1cda8b8aefa0536ca731b4babc37d5be84deb5b23"
+          }
+        ]
+      },
+      {
+        "from": "reader",
+        "to": "study:bunyip-bb",
+        "kind": "tested_by",
+        "basis": "documentation",
+        "note": "Indexed coverage link, not a passed check.",
+        "evidence": [
+          {
+            "path": "docs/results.json",
+            "sha256": "2f2e46c1550a5ac9d23caca1cda8b8aefa0536ca731b4babc37d5be84deb5b23"
+          }
+        ]
+      },
+      {
+        "from": "reader",
+        "to": "study:bunyip-round2",
+        "kind": "tested_by",
+        "basis": "documentation",
+        "note": "Indexed coverage link, not a passed check.",
+        "evidence": [
+          {
+            "path": "docs/results.json",
+            "sha256": "2f2e46c1550a5ac9d23caca1cda8b8aefa0536ca731b4babc37d5be84deb5b23"
+          }
+        ]
+      }
+    ],
+    "open_work": [
+      {
+        "id": "ARIADNE-01",
+        "component": "reader",
+        "question": "Separate proof of a literal subject reference to one currently eligible original memorandum.",
+        "revisit_when": "A separate scope is authorized for DIRECT-03, two-link composition or another subject layout, with new frozen proof controls.",
+        "evidence": [
+          {
+            "path": "docs/OPEN_WORK.md",
+            "sha256": "00183961035ea612e069b7025faca701eb3e3fc1019826fc2bf2e12ecc1ed89d"
+          },
+          {
+            "path": "docs/TEST_INDEX.md",
+            "sha256": "ad3188322a9490e2aaebc7beedc4bbe2d9f164a095b815c321d77c40fe1ac62b"
+          },
+          {
+            "path": "evaluation/archival-inspection/ariadne-01/RESULTS.md",
+            "sha256": "217a893243dc5bc18a7f8b07b4401d818355b2099b6cf3bf84df4e1a1a3f5440"
+          },
+          {
+            "path": "evaluation/archival-inspection/ariadne-01/PROTOCOL.md",
+            "sha256": "7354fdea278df102dccaa99955cf9b6de6b148c683777c47c564e0d40fd1891b"
+          },
+          {
+            "path": "evaluation/archival-inspection/ariadne-01/candidate-77-score.json",
+            "sha256": "e2680b9772e9af4eca84d7e2afa42778266c22641b6b83dc951cece41b9b0a70"
+          }
+        ]
+      }
+    ],
+    "authorities": [
+      "docs/TEST_INDEX.md",
+      "docs/results.json",
+      "docs/OPEN_WORK.md"
+    ],
+    "truncated": true
+  },
+  "revisited": false,
+  "truncated": false,
+  "next_cursor": null,
+  "expansion_steps": 1,
+  "status": "ok"
+}

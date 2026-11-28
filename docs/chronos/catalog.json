@@ -1,0 +1,348 @@
+{
+  "schema": "chronos-catalog-v1",
+  "pins": {
+    "state": {
+      "commit": "647b96fdbf6a0b0780403c8d909ca1d66ce189f3",
+      "path": "docs/OPEN_WORK.md",
+      "sha256": "00183961035ea612e069b7025faca701eb3e3fc1019826fc2bf2e12ecc1ed89d"
+    },
+    "tests": {
+      "commit": "647b96fdbf6a0b0780403c8d909ca1d66ce189f3",
+      "path": "docs/TEST_INDEX.md",
+      "sha256": "d6499d32948da67dc2178604fc1cdb5c7b0b1b98fe97b406ee55b0b8b12b0bb0"
+    },
+    "results": {
+      "commit": "647b96fdbf6a0b0780403c8d909ca1d66ce189f3",
+      "path": "docs/results.json",
+      "sha256": "2f2e46c1550a5ac9d23caca1cda8b8aefa0536ca731b4babc37d5be84deb5b23"
+    },
+    "repair": {
+      "commit": "cabcd140ee438b0a63784faa2c0fc4b2a8c54e66",
+      "path": "evaluation/egyptian-gods/instruction-date-01/README.md",
+      "sha256": "e37b75057a297f865f878a3465f282308c6d544e465c85578cc28d91ae847420"
+    },
+    "integration": {
+      "commit": "cb7ed70a57d3fab38c458f278a42ffd040108d98",
+      "path": "evaluation/egyptian-gods/instruction-record-01/README.md",
+      "sha256": "d7373956a4e7528e2982b3d7a255dda9eeb428955d43925b89222b5e37aea30d"
+    },
+    "frus": {
+      "commit": "6942df4670196405797114cbe25317577c3118e1",
+      "path": "evaluation/archival-inspection/frus-correspondence-01/RESULTS.md",
+      "sha256": "1ca7705c7fe31aa2aa010c8d0227c37497d37a342191c32e77b71d1629f439a6"
+    },
+    "map": {
+      "commit": "6942df4670196405797114cbe25317577c3118e1",
+      "path": "evaluation/archival-inspection/frus-correspondence-01/source-map.json",
+      "sha256": "7d1a3413daf6ddc7193aad96e75dcef371158435a8a94be994ff2d589a15831d"
+    },
+    "corpus": {
+      "commit": "6942df4670196405797114cbe25317577c3118e1",
+      "path": "evaluation/archival-inspection/frus-correspondence-01/corpus.json",
+      "sha256": "d49ab3103d7dccda2264c5b21070be1641dc05c28178911f913c94290f922ad5"
+    },
+    "questions": {
+      "commit": "6942df4670196405797114cbe25317577c3118e1",
+      "path": "evaluation/archival-inspection/frus-correspondence-01/packets/location/runtime-questions.json",
+      "sha256": "ac20014fd145f010c370c9ec2e0b7ccd39fcf6ca57d936aa2a8a4b7d92ca816e"
+    },
+    "d157": {
+      "commit": "6942df4670196405797114cbe25317577c3118e1",
+      "path": "evaluation/archival-inspection/frus-correspondence-01/sources/d157.xml",
+      "sha256": "a13954e9ebcb725b6247f0b7fff0a9d597914934955d23bd0b3bf23cbc2c05f5"
+    },
+    "d159": {
+      "commit": "6942df4670196405797114cbe25317577c3118e1",
+      "path": "evaluation/archival-inspection/frus-correspondence-01/sources/d159.xml",
+      "sha256": "cf449143f435b0252565b05d112e15ad7027b5fff0891408579173e07c1d5a62"
+    }
+  },
+  "events": [
+    {
+      "id": "IR130-BLOCKED",
+      "revision_id": "fdeb46a063d7a88da62d7d588356e33a3251883f",
+      "timeline": "project",
+      "event_kind": "reader_blocker",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T13:10:04Z",
+          "role": "pr_opened",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "state",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "state",
+        "tests"
+      ],
+      "assessment": {
+        "status": "held",
+        "fresh": "NOT_RUN",
+        "git_effects": "NOT_RUN",
+        "native_compound_proof": 0
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/130"
+    },
+    {
+      "id": "IR131-REPAIR",
+      "revision_id": "cabcd140ee438b0a63784faa2c0fc4b2a8c54e66",
+      "timeline": "project",
+      "event_kind": "merge",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T15:44:54Z",
+          "role": "merge",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "repair",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "repair",
+        "tests"
+      ],
+      "assessment": {
+        "status": "released_scoped_native_repair"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/131"
+    },
+    {
+      "id": "IR132-INTEGRATION",
+      "revision_id": "cb7ed70a57d3fab38c458f278a42ffd040108d98",
+      "timeline": "project",
+      "event_kind": "merge",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T16:42:17Z",
+          "role": "merge",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "integration",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "integration",
+        "tests"
+      ],
+      "assessment": {
+        "status": "released_lab_integration",
+        "production_dispatch": "inactive"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/132"
+    },
+    {
+      "id": "FRUS01-BASELINE",
+      "revision_id": "6942df4670196405797114cbe25317577c3118e1",
+      "timeline": "project",
+      "event_kind": "source_examination",
+      "subjects": [
+        "reference-data",
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28",
+          "role": "study_report",
+          "precision": "day",
+          "timezone": null,
+          "basis_ref": "frus",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "frus",
+        "map",
+        "tests",
+        "results"
+      ],
+      "assessment": {
+        "status": "same_operator_baseline",
+        "cases": 77,
+        "independent_review": "NOT_RUN"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/133"
+    },
+    {
+      "id": "FRUS01-DIAG",
+      "revision_id": "aee8312b97cab51d6e81ca1d20fa42696c57fbd3",
+      "timeline": "project",
+      "event_kind": "source_examination",
+      "subjects": [
+        "reference-data",
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T17:43:25Z",
+          "role": "pr_opened",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "frus",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "frus",
+        "map",
+        "tests"
+      ],
+      "assessment": {
+        "status": "supplied_evidence_diagnosis",
+        "native_link_certificates": 0
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/134"
+    },
+    {
+      "id": "FRUS-D157-WRITTEN",
+      "revision_id": "sha256:b4ba1bf4b8d0c554c4c1f0c31bd27e30e885d10867885925f9cd1edb31085fe3",
+      "timeline": "source",
+      "event_kind": "printed_dateline",
+      "subjects": [
+        "reference-data"
+      ],
+      "times": [
+        {
+          "literal": "June 2, 1971",
+          "role": "document_dateline",
+          "precision": "day",
+          "timezone": null,
+          "basis_ref": "d157",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "d157",
+        "map",
+        "corpus",
+        "questions"
+      ],
+      "assessment": {
+        "status": "declared_printed_dateline",
+        "truth_verified": false
+      },
+      "source": {
+        "id": "d157",
+        "path": "d157.html",
+        "hash": "sha256:b4ba1bf4b8d0c554c4c1f0c31bd27e30e885d10867885925f9cd1edb31085fe3",
+        "start": 448,
+        "end": 472,
+        "quote_sha256": "78cdc5fcb93f87cd5e4166b34285b72e101a21cc75bf34eed260b8234b2a8403",
+        "question_id": "FRUS01-LOC-09",
+        "profile": "internal",
+        "coordinate_system": "body-text-no-headings-v1",
+        "original_pin": "d157"
+      }
+    },
+    {
+      "id": "FRUS-D159-SUBJECT",
+      "revision_id": "sha256:e23952b33c15d9db270d0b6e6c6612463a1d85fc8d2b157e68f6e5cde998fbaa",
+      "timeline": "source",
+      "event_kind": "printed_subject_appearance",
+      "subjects": [
+        "reference-data"
+      ],
+      "times": [
+        {
+          "literal": null,
+          "role": "underlying_event",
+          "precision": "unknown",
+          "timezone": null,
+          "basis_ref": "d159",
+          "status": "unknown"
+        }
+      ],
+      "evidence_refs": [
+        "d159",
+        "map",
+        "corpus",
+        "questions"
+      ],
+      "assessment": {
+        "status": "candidate_reference",
+        "truth_verified": false
+      },
+      "source": {
+        "id": "d159",
+        "path": "d159.html",
+        "hash": "sha256:e23952b33c15d9db270d0b6e6c6612463a1d85fc8d2b157e68f6e5cde998fbaa",
+        "start": 340,
+        "end": 390,
+        "quote_sha256": "5f1cc70ddc4f59e354e3cf02c2a75c11ca7b230f41406b263b5231f4ae98557a",
+        "question_id": "FRUS01-LOC-22",
+        "profile": "internal",
+        "coordinate_system": "body-text-no-headings-v1",
+        "original_pin": "d159"
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "IR130-BLOCKED",
+      "to": "IR131-REPAIR",
+      "kind": "scoped_repair",
+      "basis": "project_record",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "state",
+        "repair"
+      ]
+    },
+    {
+      "from": "IR131-REPAIR",
+      "to": "IR132-INTEGRATION",
+      "kind": "prerequisite",
+      "basis": "project_record",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "repair",
+        "integration"
+      ]
+    },
+    {
+      "from": "FRUS-D157-WRITTEN",
+      "to": "FRUS01-BASELINE",
+      "kind": "examined_in",
+      "basis": "public_study",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "frus",
+        "map"
+      ]
+    },
+    {
+      "from": "FRUS-D159-SUBJECT",
+      "to": "FRUS01-DIAG",
+      "kind": "examined_in",
+      "basis": "public_study",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "frus",
+        "map"
+      ]
+    },
+    {
+      "from": "FRUS-D159-SUBJECT",
+      "to": "FRUS-D157-WRITTEN",
+      "kind": "possible_reference",
+      "basis": "diagnostic_snapshot",
+      "evidence_status": "candidate",
+      "evidence_refs": [
+        "frus",
+        "map"
+      ]
+    }
+  ]
+}

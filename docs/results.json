@@ -351,13 +351,15 @@
           "family": "cryptid-gremlin-map",
           "artifacts": "docs/gremlin",
           "tests": [
-            "tests/test_gremlin.py"
+            "tests/test_gremlin.py",
+            "docs/chronos/check_experiment.py"
           ],
           "runners": [
-            "test_tools/gremlin.py"
+            "test_tools/gremlin.py",
+            "test_tools/chronos.py"
           ],
           "scope": "Project-maintenance map for components, typed links, data, experiments and revisit conditions; no reader or effect-support claim.",
-          "measurement_status": "Nine local maintenance boundary tests passed after correcting a fixture-only missing department entry. Repository-scale and extracted-candidate checks recorded in the Gremlin PR report. Independent assessment and relay benefit NOT_RUN.",
+          "measurement_status": "Nine local maintenance boundary tests passed after correcting a fixture-only missing department entry. Repository-scale and extracted-candidate checks recorded in the Gremlin PR report. Independent assessment and relay benefit NOT_RUN. Chronos first slice passed 12/12 frozen software controls and both clean-checkout bidirectional routes, with 49 focused preservation tests. Independent and human assessments remain NOT_RUN.",
           "responsible_department": "delivery-operations",
           "implementation_departments": [
             "delivery-operations",

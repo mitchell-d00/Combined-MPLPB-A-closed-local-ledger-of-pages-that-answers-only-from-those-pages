@@ -1,0 +1,157 @@
+{
+  "schema": "chronos-read-v1",
+  "snapshot": "5125002bc9bb34caa03bfca99454c4503e1f6e8630f48c618802650c8c34ed3f",
+  "gremlin_sha256": "0c87a2680a7a503d4308f1a6259bcf84ccb62a8bb6d2f98c6371c1757bb48729",
+  "coverage": {
+    "project": 5,
+    "source": 2
+  },
+  "limits": {
+    "max_page": 64,
+    "depth": 2,
+    "limit": 12
+  },
+  "freshness": "current",
+  "unresolved": [],
+  "events": [
+    {
+      "id": "IR130-BLOCKED",
+      "revision_id": "fdeb46a063d7a88da62d7d588356e33a3251883f",
+      "timeline": "project",
+      "event_kind": "reader_blocker",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T13:10:04Z",
+          "role": "pr_opened",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "state",
+          "status": "declared"
+        }
+      ],
+      "assessment": {
+        "status": "held",
+        "fresh": "NOT_RUN",
+        "git_effects": "NOT_RUN",
+        "native_compound_proof": 0
+      },
+      "evidence": {
+        "state": {
+          "commit": "647b96fdbf6a0b0780403c8d909ca1d66ce189f3",
+          "path": "docs/OPEN_WORK.md",
+          "sha256": "00183961035ea612e069b7025faca701eb3e3fc1019826fc2bf2e12ecc1ed89d"
+        },
+        "tests": {
+          "commit": "647b96fdbf6a0b0780403c8d909ca1d66ce189f3",
+          "path": "docs/TEST_INDEX.md",
+          "sha256": "d6499d32948da67dc2178604fc1cdb5c7b0b1b98fe97b406ee55b0b8b12b0bb0"
+        }
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/130"
+    },
+    {
+      "id": "IR131-REPAIR",
+      "revision_id": "cabcd140ee438b0a63784faa2c0fc4b2a8c54e66",
+      "timeline": "project",
+      "event_kind": "merge",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T15:44:54Z",
+          "role": "merge",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "repair",
+          "status": "declared"
+        }
+      ],
+      "assessment": {
+        "status": "released_scoped_native_repair"
+      },
+      "evidence": {
+        "repair": {
+          "commit": "cabcd140ee438b0a63784faa2c0fc4b2a8c54e66",
+          "path": "evaluation/egyptian-gods/instruction-date-01/README.md",
+          "sha256": "e37b75057a297f865f878a3465f282308c6d544e465c85578cc28d91ae847420"
+        },
+        "tests": {
+          "commit": "647b96fdbf6a0b0780403c8d909ca1d66ce189f3",
+          "path": "docs/TEST_INDEX.md",
+          "sha256": "d6499d32948da67dc2178604fc1cdb5c7b0b1b98fe97b406ee55b0b8b12b0bb0"
+        }
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/131"
+    },
+    {
+      "id": "IR132-INTEGRATION",
+      "revision_id": "cb7ed70a57d3fab38c458f278a42ffd040108d98",
+      "timeline": "project",
+      "event_kind": "merge",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-28T16:42:17Z",
+          "role": "merge",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "integration",
+          "status": "declared"
+        }
+      ],
+      "assessment": {
+        "status": "released_lab_integration",
+        "production_dispatch": "inactive"
+      },
+      "evidence": {
+        "integration": {
+          "commit": "cb7ed70a57d3fab38c458f278a42ffd040108d98",
+          "path": "evaluation/egyptian-gods/instruction-record-01/README.md",
+          "sha256": "d7373956a4e7528e2982b3d7a255dda9eeb428955d43925b89222b5e37aea30d"
+        },
+        "tests": {
+          "commit": "647b96fdbf6a0b0780403c8d909ca1d66ce189f3",
+          "path": "docs/TEST_INDEX.md",
+          "sha256": "d6499d32948da67dc2178604fc1cdb5c7b0b1b98fe97b406ee55b0b8b12b0bb0"
+        }
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/132"
+    }
+  ],
+  "links": [
+    {
+      "from": "IR130-BLOCKED",
+      "to": "IR131-REPAIR",
+      "kind": "scoped_repair",
+      "basis": "project_record",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "state",
+        "repair"
+      ]
+    },
+    {
+      "from": "IR131-REPAIR",
+      "to": "IR132-INTEGRATION",
+      "kind": "prerequisite",
+      "basis": "project_record",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "repair",
+        "integration"
+      ]
+    }
+  ],
+  "peer": null,
+  "revisited": true,
+  "truncated": false,
+  "next_cursor": null,
+  "expansion_steps": 4,
+  "status": "ok"
+}
