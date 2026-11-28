@@ -20,7 +20,7 @@ for row in read(results):
         record=records[c['source_id']]
         witness=c['original_witness']
         import hashlib
-        html=record['body_html'].encode()
+        html=record['body'].encode()
         return (record['path']==c['path'] and record['hash']==c['hash']
                 and hashlib.sha256(html).hexdigest()==witness['body_html_sha256']
                 and html[witness['start_byte']:witness['end_byte']]==c['quote'].encode())

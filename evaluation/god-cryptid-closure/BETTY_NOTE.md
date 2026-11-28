@@ -54,3 +54,5 @@ From the checkout, obtain the B-Tests gate pinned by the existing controller gui
 node evaluation/god-cryptid-closure/effect_lab.mjs <family-inputs.json> <pinned-gate.mjs> <new-output>
 python evaluation/god-cryptid-closure/effect_score.py <new-output>/first.json <family-expectations.json> <new-score.json>
 ```
+
+Pre-execution scorer readback corrected the admitted record field name from body_html to body. Inputs and expectations are unchanged. No matrix runs preceded the correction.
