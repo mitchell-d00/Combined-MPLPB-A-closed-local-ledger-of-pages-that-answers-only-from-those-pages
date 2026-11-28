@@ -91,7 +91,7 @@ def plan(question):
     return goals if any(g['kind'] not in {'unresolved','letter_context'} for g in goals) else None
 
 
-def propose(index,passages):
+def propose(index,passages,*,ranked_literal_passages=()):
     """Opaque exact-source proposals only; no authoritative actor/event fields."""
     records={r.path:r for r in index.records}
     bodies={r.path:body_text(r.body_html) for r in index.records};result=[];seen=set()
@@ -122,6 +122,27 @@ def propose(index,passages):
             for lo,hi,text in kernel.units(body):
                 if lo<p['body_start']+len(p['text']) and hi>p['body_start'] and hi-lo<=2200 and pattern.search(text):
                     add(p,lo,hi,'literal_location')
+        if result:
+            return result
+        # Read a continuous span within one ranked passage. The original
+        # neighboring characters prevent a clipped word from becoming a hit.
+        # One witness is enough for the verifier to check all eligible owners.
+        for passage in ranked_literal_passages:
+            record = records.get(passage['path'])
+            if (record is None or record.id != passage['source_id']
+                    or record.hash_actual != passage['hash']):
+                continue
+            body = bodies[record.path]
+            start = passage['body_start']
+            end = start + len(passage['text'])
+            if start < 0 or end > len(body) or body[start:end] != passage['text']:
+                continue
+            window_start = max(0, start - 1)
+            for match in pattern.finditer(body[window_start:end + 1]):
+                lo, hi = window_start + match.start(), window_start + match.end()
+                if start <= lo < hi <= end and hi - lo <= 2200:
+                    add(passage,lo,hi,'literal_location')
+                    return result
         return result
     for p in passages:
         body=bodies[p['path']];a=p['body_start'];b=a+len(p['text'])
@@ -292,7 +313,7 @@ def compose(index,max_passages,max_chars):
         # semicolon-separated originals that are longer than a sentence.
         passages=ordinary
     if not passages:passages=_contexts(index,ordinary,max_chars,max_passages)
-    proposals=propose(index,passages)
+    proposals=propose(index,passages,ranked_literal_passages=pack['passages'])
     proposals=admit_proposals(index,proposals,goals,_relevant,admission,planned['proposal'] if planned else None)
     checked=kernel.check(index,proposals)
     if checked['status']=='source_changed':return {'kind':'abstain','code':'source_changed'}

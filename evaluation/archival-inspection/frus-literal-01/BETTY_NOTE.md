@@ -17,3 +17,13 @@ Fresh inputs, case keys and reconstructible parameters stay outside Git and the 
 ## Resume
 
 From this branch run `python evaluation/archival-inspection/frus-literal-01/preflight.py` to verify public hashes and released-base ancestry without invoking a reader or opening private material. Recover the original corpus from the exact source pin and compare it to the freeze. Use the intact native packages from that revision with the runner and original-operator.json. Score using the authorized local evaluator copy, then repeat the identical packet on the candidate. Pin the candidate archive before the offline worker receives the held operator packet. Update this checkpoint with pinned evidence after every gate.
+
+## Consumed replay and candidate checkpoint
+
+Freeze `49e10684878582e0e6d3e42bf68e205d7544e373` is recoverable. GitHub readback matched all 16 changed paths. The clean replay preflight checked public artifact hashes without opening an evaluator. Draft [PR #140](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/140) is separate from the original diagnosis.
+
+Released main reproduced 0/15. The candidate recovered 15/15 through normal Strict Ask with exact frozen source, span and wording. All 62 protected original contracts matched, including the 27 supported locations and 25 withholds. Both relationship gains and both withdrawn-target controls held. The original 77 moved from 29/52 to 44/52 positive completions. Ten synthetic development arms met their exact requirements, including a duplicate outside the one-slot ranked view, real withdrawal before verification and visibly exhausted source-unit scan. Zero unsupported completions or reader execution failures occurred.
+
+The first focused invocation lacked a sparse-checkout fixture. Its output is retained. Restoring exact committed fixture bytes produced 126 passing focused tests. The [evidence checksum inventory](EVIDENCE-SHA256SUMS) identifies both original runs, both development runs, all scores and setup receipts.
+
+The last verified stage is candidate development and preservation. Next, archive the pinned candidate, publicly record its digest, run the same development packet in the offline worker as preflight, then execute first fresh with separately held operator inputs. Do not open evaluator material inside the worker.

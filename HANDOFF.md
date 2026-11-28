@@ -4,8 +4,8 @@ Last reviewed: 2026-11-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `381b72245a298eaaad8d62824faa8b3a29092edf` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `fe56e888d4d2c03a68c88e3356f9ced2f29815a37c9e1653db5293a619b3a7aa`.
+Base commit: `49e10684878582e0e6d3e42bf68e205d7544e373` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `8f60fcf9f077351e874d67afeb6ec2970cf5fca4e460c6192280951786854391`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -24,6 +24,7 @@ Freeze and verify FRUS literal-location proposal repair under Al Note 0018. Pres
 ### Validation recorded
 
 - Live HTML and all 100 native modules matched verified main 381b7224. Original and synthetic operands, scorer and held hashes are frozen before runtime edits.
+- Frozen checkpoint and clean preflight verified. Consumed development recovered 15/15, 62/62 original contracts preserved, 2/2 withdrawal controls held, 10/10 development controls, and 126 focused tests passed. Initial sparse-fixture failure retained.
 
 ### Limitations and blocked checks
 
@@ -31,7 +32,7 @@ Freeze and verify FRUS literal-location proposal repair under Al Note 0018. Pres
 
 ### Next steps
 
-- Run python evaluation/archival-inspection/frus-literal-01/preflight.py from clean checkout and replay unchanged baseline before implementing the narrow fallback.
+- Push and archive the pinned candidate before the isolated first fresh run. Record all first results and verify remote exact-head gates and release.
 
 ## Use this ZIP in your repository
 

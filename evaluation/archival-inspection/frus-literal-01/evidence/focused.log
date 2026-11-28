@@ -1,0 +1,28 @@
+======================================================================
+ERROR: test_unchanged_declaration_question_gets_checked_local_comparison (tests.test_reconstruction_engine.ReconstructionEngineTests.test_unchanged_declaration_question_gets_checked_local_comparison)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/mplpb-product-boundaries/tests/test_reconstruction_engine.py", line 169, in test_unchanged_declaration_question_gets_checked_local_comparison
+    root=self.root/'originals';receipt=import_corpus(corpus,root)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/mplpb-product-boundaries/tools/unprepared_sources.py", line 94, in import_corpus
+    directory=Path(directory);manifest=verify(directory);output=Path(output);output.mkdir(exist_ok=False,parents=True)
+                                       ^^^^^^^^^^^^^^^^^
+  File "/workspace/mplpb-product-boundaries/tools/unprepared_sources.py", line 41, in verify
+    directory=Path(directory);manifest=load(directory/'corpus-manifest.json')
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/mplpb-product-boundaries/tools/unprepared_sources.py", line 26, in load
+    return json.loads(Path(path).read_text(),object_pairs_hook=pairs,
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/mplpb-product-boundaries/evaluation/unprepared-originals/2026-11-16/corpus-manifest.json'
+
+----------------------------------------------------------------------
+Ran 121 tests in 1.664s
+
+FAILED (errors=1)
