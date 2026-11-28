@@ -4,8 +4,8 @@ Last reviewed: 2026-11-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `0c688d9e36f70a82489f7d60fe367deac4171775` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `f947ec0e97d74ca65a223530031ba69f362360c8f274cf8984e56d44f3efb70a`.
+Base commit: `ae4ee7aeb6ba9122e8e7eca527a3995a7987985a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `e140353ca80ea94f6915b7b1b61d77b1d6f439d5d2a3d296ceccd1eab04db76e`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 

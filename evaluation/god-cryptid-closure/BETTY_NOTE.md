@@ -66,3 +66,9 @@ The first synthetic reader attempt failed all 12 arms at the harness schema boun
 ```
 python evaluation/god-cryptid-closure/reader_score.py <retry-output>/results.json evaluation/god-cryptid-closure/reader-expectations.json evaluation/god-cryptid-closure/reader-inputs.json <new-score.json>
 ```
+
+## Reader retry outcome and matched Wampus follow-up freeze
+
+The schema retry completed all 12 reader executions. Egyptian combinations scored four expected withholds and four misses. Only the opposite-polarity case reached named report proof. The first Wampus matrix matched the wrong-entity control. Its direct question returned a claim-free compound conflict with two records, and the adjunct forms stopped at interpretation. These first results do not isolate the adjunct effect.
+
+The distinct Wampus X packet keeps the questions and exact fields while placing both supported fields in one record on the direct and adjunct arms. The third arm omits the location. The packet, its expectations and the unchanged reader and scorer are pinned in WAMPUS-FREEZE.sha256 before execution. The next reader_matrix.py command substitutes wampus-inputs.json and a new output directory; the scoring command substitutes wampus-expectations.json.
