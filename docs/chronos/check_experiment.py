@@ -149,8 +149,14 @@ class FrozenChronos(unittest.TestCase):
         self.chronos.example_ledger(self.ledger)
         link = next(link for link in self.source(depth=1)['links'] if link['kind']=='possible_reference')
         self.assertEqual(link['evidence_status'],'candidate')
+        def promote_candidate(catalog):
+            edge = next(link for link in catalog['links']
+                        if link['from']=='FRUS-D159-SUBJECT' and link['to']==OBS
+                        and link['kind']=='possible_reference')
+            edge.update(evidence_status='documented')
+
         with self.assertRaises(ValueError):
-            self.amend(lambda cat:cat['links'][-1].update(evidence_status='documented'))
+            self.amend(promote_candidate)
 
     def test_C10_current_withdrawal_and_restriction(self):
         self.chronos.example_ledger(self.ledger)

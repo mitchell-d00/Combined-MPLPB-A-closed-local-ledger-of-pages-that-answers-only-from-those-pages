@@ -78,3 +78,5 @@ The distinct Wampus X packet keeps the questions and exact fields while placing 
 The single-source Wampus draw isolated a gap at interpretation. The direct arm returned two exact field claims. The adjunct complete and checked-partial targets both missed. The [closure register](RESULTS.md) links all first results, losses, blockers and next tests. The F05 private key matched its original seal. Durable off-workspace private recovery remains unverified pending an approved destination. Verify the final remote bytes and exact-head gates before merging evidence. The runtime stayed unchanged.
 
 The Chronos project entries for GOD-CRYPTID-0017 retain the verified continuation, freezes, first results, schema failure and disposition as linked evidence checkpoints.
+
+The first full clean verification at c744e4c9 had one Chronos test failure. C09 tried to promote the catalog's last row after adding project edges. The corrected test identifies the same FRUS candidate by typed endpoints and kind and still requires the original rejection. The uncorrected reproduction and corrected test output are retained. Chronos behavior and all reader and effect grades remain unchanged.
