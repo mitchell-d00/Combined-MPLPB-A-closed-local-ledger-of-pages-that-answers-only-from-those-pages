@@ -110,3 +110,7 @@ assessment follow-ups and retained Chronos scope.
 
 [Note 0015](0015-ariadnes-thread.md) defines Ariadne's Thread and applies it
 to ARIADNE-01, the bounded FRUS subject-line identification sprint.
+
+[Note 0016](0016-chronos-gremlin-discovery-and-frus-triage.md) starts the
+Chronos lab work, gives Gremlin and Chronos a shared navigation entry, and
+queues the next FRUS location/header diagnostic.

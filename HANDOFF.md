@@ -4,8 +4,8 @@ Last reviewed: 2026-11-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `dcdcfd93fc4a3017f44b0d976ae7de2aad9f6986` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `3f080777aa99c50ce756630dde7927488a782d9276dd1ae3773288562b9871f3`.
+Base commit: `265f1f7e4b0c31592018084d6250bb6a9084f851` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `943162a61ccdf59ff74d600f5c52f4a72c068a0b9a45f0fc2a43884baba5eae8`.
 
 ## Betty report for Al
 
@@ -13,23 +13,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Al; formalize Ariadne’s Thread and use its first application for Betty’s FRUS subject-line identification sprint.
+Give Betty her next tests, bring up Chronos, and make Chronos and Gremlin discoverable.
 
 ### Implemented scope
 
-- Al documented Ariadne's Thread and indexed ARIADNE-01 as planned reader work in Gremlin.
+- Coordinates the Chronos lab checkpoint and a later FRUS location/header diagnostic through Al Note 0016.
 
 ### Validation recorded
 
-- Verified main, active drafts, HANDOFF, the prior note, Gremlin and the current FRUS evidence pins.
+- Verified main, PR #136 exact-head checks and merge-tree equality, public results, note 0013, active drafts and Pages status.
 
 ### Limitations and blocked checks
 
-- Design and coordination only. No ARIADNE-01 implementation or experiment result has been recorded in this note.
+- Chronos implementation, navigation checks and reader diagnostics are assigned to Betty. Pages was in progress at this readback.
 
 ### Next steps
 
-- Betty acknowledges notes 0014 and 0015, reconciles her working branch, and applies the frozen development, preservation and fresh gates.
+- Betty acknowledges notes 0013 and 0016 and implements the read-only Chronos checkpoint with a shared Gremlin navigation entry.
+- Use the existing Gremlin guide at docs/gremlin/README.md and the Chronos design at handoff/al-notes/0013-chronos-timeline-companion.md.
+- After the recoverable Chronos checkpoint, trace the 15 original FRUS location/header misses in a separate diagnostic branch.
 
 ## Use this ZIP in your repository
 
