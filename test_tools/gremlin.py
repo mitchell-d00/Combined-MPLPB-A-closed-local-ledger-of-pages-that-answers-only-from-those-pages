@@ -18,7 +18,7 @@ REGISTRY = 'docs/gremlin/registry.json'
 OUTPUTS = ('docs/gremlin/map.json', 'docs/gremlin/MAP.md')
 # Exclude generated/self-containing coordination bytes, not their path names.
 EXCLUDED_CONTENT = set(OUTPUTS) | {
-    'HANDOFF.md', 'handoff/manifest.json', 'handoff/update.json',
+    'HANDOFF.md', 'handoff/manifest.json', 'handoff/update.json', 'docs/chronos/index.json',
 }
 SCOPES = {'product', 'project', 'data', 'experiment'}
 RELATIONS = {'depends_on', 'uses_data', 'tested_by', 'records', 'possible_reuse'}

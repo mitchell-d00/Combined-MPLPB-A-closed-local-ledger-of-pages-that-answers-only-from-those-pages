@@ -1,0 +1,40 @@
+# Chronos timeline lab
+
+Last reviewed: 2026-11-28.
+
+Start with [Track work and evidence](../TRACK_WORK_AND_EVIDENCE.md).
+The first slice covers five project events and two public FRUS source
+appearances. The project and source timelines have separate date roles.
+A present-day review date does not change the printed source date. Git
+ancestry reads use revision edges, while reported merge, author or committer
+dates retain their own basis.
+
+The [catalog](catalog.json) records pinned evidence and typed links.
+The generated [metadata index](index.json) gives coverage, freshness inputs
+and IDs. `component`, `event`, and `context` accept `--cursor`, `--limit`
+and `--depth`, with at most 64 queued event inspections, depth two and one
+shallow Gremlin context. Missing or stale inputs return explicit states.
+`refresh` writes only the metadata index. Gremlin excludes its generated
+bytes from content hashes. Run the handoff builder last.
+
+An event can point to a documented project examination or an unresolved
+source candidate. A printed witness is checked through the native reader
+under the recorded scope, exact coordinates and currently eligible source
+revision. Both direct and nested reads recheck the ledger before returning
+details. The browsable index carries metadata without source quotes. Read-only
+Chronos does not run components or dispatch production work. Independent
+historical accuracy, semantic review, native OOCC and human onboarding
+remain NOT_RUN.
+
+The [freeze](ACCEPTANCE.json) and [first acceptance transcript](first-test.log)
+retain the original grid. Run it from the repository root with
+`python -m docs.chronos.check_experiment -v`. The tests create temporary
+ledgers or repositories for state changes, parent-clock reversals and
+contrasts. Use the program with complete Git history for the pinned study;
+a source archive without its commits cannot resolve all pinned evidence.
+
+The baseline is main `647b96fdbf6a0b0780403c8d909ca1d66ce189f3`.
+The [Ariadne deployment](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/46183008303)
+was verified separately. The exact notes guiding this lab are
+[0013](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/08e2d72d53c73d3dfde94f07424f718dd9d35d2b/handoff/al-notes/0013-chronos-timeline-companion.md)
+and [0016](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/da23c94af348dd1ea207640fad7bca134b3e3883).

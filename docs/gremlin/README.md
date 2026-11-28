@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-11-28.
 
+[Track work and evidence](../TRACK_WORK_AND_EVIDENCE.md) links Gremlin dependencies to the Chronos timeline queries.
+
 Gremlin is a project-maintenance map for **product, project, data and experiments**.
 It joins the existing department ownership and result/test indexes with explicit
 component links, reuse candidates, and revisit conditions. It helps Betty find

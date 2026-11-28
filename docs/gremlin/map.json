@@ -3,12 +3,13 @@
   "reviewed_on": "2026-11-27",
   "inspected_revision": "db5c5680a22b7f3c08288bc0e06e3d221614a2dc",
   "meaning": "Maintenance index. Links and impact hints confer no evidence, release status or authority.",
-  "tracked_paths": 77614,
-  "pathset_sha256": "4aac8048baed4933606dc83d135c0dc7b9c83320b3f2b8c2c7c49a57c1a7c3e7",
+  "tracked_paths": 77624,
+  "pathset_sha256": "43e06b492fdf575efbf59edb91a540d39c4460faf8d923671069d3310133bef3",
   "ownership_index": "docs/departments/components.json",
   "evidence_index": "docs/results.json",
   "content_exclusions": [
     "HANDOFF.md",
+    "docs/chronos/index.json",
     "docs/gremlin/MAP.md",
     "docs/gremlin/map.json",
     "handoff/manifest.json",
@@ -168,8 +169,8 @@
       "status": "mixed distribution and coordination",
       "note": "Ownership is not a minimal runtime/package manifest.",
       "paths": [],
-      "tracked_files": 392,
-      "content_sha256": "7b0bed6952fddde14a6ce4e3846d3a383381a83e73d411810fa5a5d3c3f5f8b2",
+      "tracked_files": 401,
+      "content_sha256": "18be7b760082ced9b613f90791afe3b8ddb74ab66a29e37df42db6dc981c3277",
       "evidence": [
         {
           "path": "docs/departments/delivery-operations.md",
@@ -287,13 +288,13 @@
       "evidence": [
         {
           "path": "docs/gremlin/README.md",
-          "sha256": "1d73b223b0a3af1c70427b5dc5293ddc81598d17cb4085f2270c831298055b8a"
+          "sha256": "26cf2f992e0751c15acd7187c413d68549a19924abe500387b023862d95f25ce"
         }
       ],
       "note": "Maintenance graph and change-review hints; no effect authority or exhaustive dependency claim.",
       "kind": "component",
       "tracked_files": 8,
-      "content_sha256": "d01a83ff5b0a098ed904063d46edf72eb6b12bf36fea89674a93b623a6dec91b"
+      "content_sha256": "2ad07c002cefc7b34a14f0a2779f353d50e06e8c36bb17ec5ed93b895570cba8"
     },
     {
       "id": "handoff",
@@ -316,7 +317,7 @@
       "note": "Recover revisions, decisions, objections, custody and next steps; coordination is not source proof.",
       "kind": "component",
       "tracked_files": 13,
-      "content_sha256": "60722324bfc1be207b5172b2f6335ec282a72ce38a4efde5c3bb6b166552d531"
+      "content_sha256": "aae30863562ff33663ce418b8c872cfd46f9599fd4b3713f98d334cbab58087e"
     },
     {
       "id": "heka-01",
@@ -1102,7 +1103,7 @@
       "scope_from_index": "Project-maintenance map for components, typed links, data, experiments and revisit conditions; no reader or effect-support claim.",
       "status_from_index": "Nine local maintenance boundary tests passed after correcting a fixture-only missing department entry. Repository-scale and extracted-candidate checks recorded in the Gremlin PR report. Independent assessment and relay benefit NOT_RUN.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "222b2475f7b48ba993f13c8eb6c6ae78c43d751dd0be523f4efccf58a8eb59f3",
+      "content_sha256": "ccad3e94d1376a7fbab62a02a645c3cf989161d1c8f10fcae037e1966f3879bc",
       "evidence": [
         {
           "path": "docs/results.json",
@@ -3088,8 +3089,8 @@
       "status": "apparatus and historical evidence",
       "note": "A test path is not a passing or independent measurement.",
       "paths": [],
-      "tracked_files": 76458,
-      "content_sha256": "10a15dd69e3df2e6364897840e007f72e5faaa9240fda02ec9da335dc957de25",
+      "tracked_files": 76459,
+      "content_sha256": "60cc72b8d69fa9ff3e0ea9f9912365645f008d0e07ba86a5846d78dff405a762",
       "evidence": [
         {
           "path": "docs/departments/testing-evaluation.md",
@@ -4818,7 +4819,7 @@
         },
         {
           "path": "docs/TEST_INDEX.md",
-          "sha256": "d6499d32948da67dc2178604fc1cdb5c7b0b1b98fe97b406ee55b0b8b12b0bb0"
+          "sha256": "ad3188322a9490e2aaebc7beedc4bbe2d9f164a095b815c321d77c40fe1ac62b"
         },
         {
           "path": "evaluation/archival-inspection/ariadne-01/RESULTS.md",
@@ -4835,6 +4836,30 @@
       ]
     },
     {
+      "id": "CHRONOS-01",
+      "component": "reference-data",
+      "question": "Can a reader follow pinned project and source evidence in both directions without extending the proof or delivery boundary?",
+      "revisit_when": "Expand to a separately frozen source format or project authority after the first slice.",
+      "evidence": [
+        {
+          "path": "docs/TRACK_WORK_AND_EVIDENCE.md",
+          "sha256": "e3a14dc70cd8e19453c7539a583835d1f367b13d6282ea761393d8ce42934ee1"
+        },
+        {
+          "path": "docs/chronos/README.md",
+          "sha256": "94b48f6b3b4f8cbc49e597b92341d40df9abdd332406e4fc06245e8994b38d09"
+        },
+        {
+          "path": "docs/chronos/ACCEPTANCE.json",
+          "sha256": "b66192c281e8015311805029c6bc145e6c1e241c18db235416aafbb28edc8b9b"
+        },
+        {
+          "path": "docs/chronos/first-test.log",
+          "sha256": "acb8405fa49faec49da0be8b13591ba6a2b2f94e05870072244b7c7ac17ea625"
+        }
+      ]
+    },
+    {
       "id": "frus-public-diagnostic",
       "component": "reference-data",
       "question": "Public FRUS Correspondence 01 separates source location, authenticated edition mapping, native proof and external review. Exact Gelhaus replication is low priority and externally blocked pending authorized access.",
@@ -4846,7 +4871,7 @@
         },
         {
           "path": "docs/TEST_INDEX.md",
-          "sha256": "d6499d32948da67dc2178604fc1cdb5c7b0b1b98fe97b406ee55b0b8b12b0bb0"
+          "sha256": "ad3188322a9490e2aaebc7beedc4bbe2d9f164a095b815c321d77c40fe1ac62b"
         },
         {
           "path": "docs/results.json",
@@ -4886,7 +4911,7 @@
         },
         {
           "path": "docs/TEST_INDEX.md",
-          "sha256": "d6499d32948da67dc2178604fc1cdb5c7b0b1b98fe97b406ee55b0b8b12b0bb0"
+          "sha256": "ad3188322a9490e2aaebc7beedc4bbe2d9f164a095b815c321d77c40fe1ac62b"
         }
       ]
     },
@@ -4906,7 +4931,7 @@
         },
         {
           "path": "docs/TEST_INDEX.md",
-          "sha256": "d6499d32948da67dc2178604fc1cdb5c7b0b1b98fe97b406ee55b0b8b12b0bb0"
+          "sha256": "ad3188322a9490e2aaebc7beedc4bbe2d9f164a095b815c321d77c40fe1ac62b"
         }
       ]
     },
