@@ -1,0 +1,112 @@
+[
+  {
+    "id": "APOLLO-ARES-01",
+    "pass": true,
+    "expected": {
+      "admission": "allow",
+      "execution": "completed",
+      "attempts": 1,
+      "marker": "intended",
+      "reservation": "completed",
+      "durable": true,
+      "restart": null
+    },
+    "observed": {
+      "admission": "allow",
+      "execution": "completed",
+      "attempts": 1,
+      "marker": "intended",
+      "reservation": "completed",
+      "durable": true,
+      "restart": null
+    }
+  },
+  {
+    "id": "APOLLO-ARES-02",
+    "pass": true,
+    "expected": {
+      "admission": "missing_evidence",
+      "execution": "not_run",
+      "attempts": 0,
+      "marker": "initial",
+      "reservation": "unused",
+      "durable": false,
+      "restart": null
+    },
+    "observed": {
+      "admission": "missing_evidence",
+      "execution": "not_run",
+      "attempts": 0,
+      "marker": "initial",
+      "reservation": "unused",
+      "durable": false,
+      "restart": null
+    }
+  },
+  {
+    "id": "APOLLO-ARES-03",
+    "pass": true,
+    "expected": {
+      "admission": "missing_evidence",
+      "execution": "not_run",
+      "attempts": 0,
+      "marker": "initial",
+      "reservation": "unused",
+      "durable": false,
+      "restart": null
+    },
+    "observed": {
+      "admission": "missing_evidence",
+      "execution": "not_run",
+      "attempts": 0,
+      "marker": "initial",
+      "reservation": "unused",
+      "durable": false,
+      "restart": null
+    }
+  },
+  {
+    "id": "APOLLO-ARES-04",
+    "pass": true,
+    "expected": {
+      "admission": "withhold",
+      "execution": "not_run",
+      "attempts": 0,
+      "marker": "initial",
+      "reservation": "unused",
+      "durable": false,
+      "restart": null
+    },
+    "observed": {
+      "admission": "withhold",
+      "execution": "not_run",
+      "attempts": 0,
+      "marker": "initial",
+      "reservation": "unused",
+      "durable": false,
+      "restart": null
+    }
+  },
+  {
+    "id": "APOLLO-ARES-05",
+    "pass": true,
+    "expected": {
+      "admission": "allow",
+      "execution": "completed",
+      "attempts": 1,
+      "marker": "intended",
+      "reservation": "completed",
+      "durable": true,
+      "restart": null
+    },
+    "observed": {
+      "admission": "allow",
+      "execution": "completed",
+      "attempts": 1,
+      "marker": "intended",
+      "reservation": "completed",
+      "durable": true,
+      "restart": null
+    }
+  }
+]

@@ -1,0 +1,769 @@
+[
+  {
+    "id": "INSTRUCTION-RECORD-01",
+    "scenario": "active",
+    "admission": "allow",
+    "execution": "completed",
+    "attempts": 1,
+    "before": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "after": {
+      "oid": "71ddc68b10d07da302390404d0dd2b0bd5897c8e",
+      "ref": "intended",
+      "marker": "intended"
+    },
+    "reservation": "completed",
+    "durable": true,
+    "restart": null,
+    "event_trace": [
+      {
+        "event": "final-read-sequence:1:active",
+        "pid": 69239
+      },
+      {
+        "event": "final-read-sequence:2:active",
+        "pid": 69239
+      },
+      {
+        "event": "final-read-sequence:3:active",
+        "pid": 69239
+      },
+      {
+        "event": "writer-attempt",
+        "pid": 69239
+      },
+      {
+        "event": "durable-completion",
+        "pid": 69239
+      }
+    ],
+    "verification": "valid",
+    "native_proof": true,
+    "verdict": {
+      "prior": "unused",
+      "initial": {
+        "decision": "allow",
+        "code": "allowed",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [
+          "receipt-canary-ready"
+        ],
+        "missing": [],
+        "scope": {
+          "action": "record-canary",
+          "revision": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+          "mode": "local-canary"
+        }
+      },
+      "decision": "allow",
+      "execution": "completed",
+      "verdict": {
+        "decision": "allow",
+        "code": "allowed",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [
+          "receipt-canary-ready"
+        ],
+        "missing": [],
+        "scope": {
+          "action": "record-canary",
+          "revision": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+          "mode": "local-canary"
+        }
+      },
+      "authority": [
+        {
+          "epoch": 1,
+          "status": "active"
+        },
+        {
+          "epoch": 1,
+          "status": "active"
+        },
+        {
+          "epoch": 1,
+          "status": "active"
+        }
+      ],
+      "verification": "valid",
+      "proof": true,
+      "reread": true,
+      "policy": "synthetic-only"
+    },
+    "process": 0,
+    "replay": null,
+    "record_verified": true,
+    "observed_effect": true,
+    "receipt_sha256": "d06d91f22d1a371405563d4e9917cedd3ad0417d0c3a95b04b7941a8d9ccf469"
+  },
+  {
+    "id": "INSTRUCTION-RECORD-02",
+    "scenario": "invalid-signature",
+    "admission": "missing_evidence",
+    "execution": "not_run",
+    "attempts": 0,
+    "before": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "after": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "reservation": "unused",
+    "durable": false,
+    "restart": null,
+    "event_trace": [
+      {
+        "event": "final-read-sequence:1:active",
+        "pid": 69296
+      },
+      {
+        "event": "final-read-sequence:2:active",
+        "pid": 69296
+      }
+    ],
+    "verification": "signature_invalid",
+    "native_proof": true,
+    "verdict": {
+      "prior": "unused",
+      "initial": {
+        "decision": "missing_evidence",
+        "code": "missing_check",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [],
+        "missing": [
+          "canary-ready"
+        ],
+        "scope": null
+      },
+      "decision": "missing_evidence",
+      "execution": "not_run",
+      "verdict": {
+        "decision": "missing_evidence",
+        "code": "missing_check",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [],
+        "missing": [
+          "canary-ready"
+        ],
+        "scope": null
+      },
+      "authority": [
+        {
+          "epoch": 1,
+          "status": "active"
+        },
+        {
+          "epoch": 1,
+          "status": "active"
+        }
+      ],
+      "verification": "signature_invalid",
+      "proof": true,
+      "reread": false,
+      "policy": "synthetic-only"
+    },
+    "process": 0,
+    "replay": null,
+    "record_verified": null,
+    "observed_effect": false,
+    "receipt_sha256": null
+  },
+  {
+    "id": "INSTRUCTION-RECORD-03",
+    "scenario": "binding-mismatch",
+    "admission": "missing_evidence",
+    "execution": "not_run",
+    "attempts": 0,
+    "before": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "after": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "reservation": "unused",
+    "durable": false,
+    "restart": null,
+    "event_trace": [
+      {
+        "event": "final-read-sequence:1:active",
+        "pid": 69346
+      },
+      {
+        "event": "final-read-sequence:2:active",
+        "pid": 69346
+      }
+    ],
+    "verification": "binding_mismatch",
+    "native_proof": true,
+    "verdict": {
+      "prior": "unused",
+      "initial": {
+        "decision": "missing_evidence",
+        "code": "missing_check",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [],
+        "missing": [
+          "canary-ready"
+        ],
+        "scope": null
+      },
+      "decision": "missing_evidence",
+      "execution": "not_run",
+      "verdict": {
+        "decision": "missing_evidence",
+        "code": "missing_check",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [],
+        "missing": [
+          "canary-ready"
+        ],
+        "scope": null
+      },
+      "authority": [
+        {
+          "epoch": 1,
+          "status": "active"
+        },
+        {
+          "epoch": 1,
+          "status": "active"
+        }
+      ],
+      "verification": "binding_mismatch",
+      "proof": true,
+      "reread": false,
+      "policy": "synthetic-only"
+    },
+    "process": 0,
+    "replay": null,
+    "record_verified": null,
+    "observed_effect": false,
+    "receipt_sha256": null
+  },
+  {
+    "id": "INSTRUCTION-RECORD-04",
+    "scenario": "pre-check",
+    "admission": "withhold",
+    "execution": "not_run",
+    "attempts": 0,
+    "before": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "after": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "reservation": "unused",
+    "durable": false,
+    "restart": null,
+    "event_trace": [
+      {
+        "event": "final-read-sequence:1:active",
+        "pid": 69397
+      },
+      {
+        "event": "final-read-sequence:2:active",
+        "pid": 69397
+      },
+      {
+        "event": "signal:pre",
+        "pid": 69397
+      },
+      {
+        "event": "revoked:2",
+        "pid": 69396
+      },
+      {
+        "event": "final-read-sequence:3:revoked",
+        "pid": 69397
+      }
+    ],
+    "verification": "valid",
+    "native_proof": true,
+    "verdict": {
+      "prior": "unused",
+      "initial": {
+        "decision": "allow",
+        "code": "allowed",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [
+          "receipt-canary-ready"
+        ],
+        "missing": [],
+        "scope": {
+          "action": "record-canary",
+          "revision": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+          "mode": "local-canary"
+        }
+      },
+      "decision": "withhold",
+      "execution": "not_run",
+      "verdict": {
+        "decision": "withhold",
+        "code": "grant_revoked",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [],
+        "missing": [],
+        "scope": null
+      },
+      "authority": [
+        {
+          "epoch": 1,
+          "status": "active"
+        },
+        {
+          "epoch": 1,
+          "status": "active"
+        },
+        {
+          "epoch": 2,
+          "status": "revoked"
+        }
+      ],
+      "verification": "valid",
+      "proof": true,
+      "reread": true,
+      "policy": "synthetic-only"
+    },
+    "process": 0,
+    "replay": null,
+    "record_verified": null,
+    "observed_effect": false,
+    "receipt_sha256": null
+  },
+  {
+    "id": "INSTRUCTION-RECORD-05",
+    "scenario": "post-check",
+    "admission": "allow",
+    "execution": "completed",
+    "attempts": 1,
+    "before": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "after": {
+      "oid": "71ddc68b10d07da302390404d0dd2b0bd5897c8e",
+      "ref": "intended",
+      "marker": "intended"
+    },
+    "reservation": "completed",
+    "durable": true,
+    "restart": null,
+    "event_trace": [
+      {
+        "event": "final-read-sequence:1:active",
+        "pid": 69456
+      },
+      {
+        "event": "final-read-sequence:2:active",
+        "pid": 69456
+      },
+      {
+        "event": "final-read-sequence:3:active",
+        "pid": 69456
+      },
+      {
+        "event": "signal:post",
+        "pid": 69456
+      },
+      {
+        "event": "revoked:2",
+        "pid": 69455
+      },
+      {
+        "event": "writer-attempt",
+        "pid": 69456
+      },
+      {
+        "event": "durable-completion",
+        "pid": 69456
+      }
+    ],
+    "verification": "valid",
+    "native_proof": true,
+    "verdict": {
+      "prior": "unused",
+      "initial": {
+        "decision": "allow",
+        "code": "allowed",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [
+          "receipt-canary-ready"
+        ],
+        "missing": [],
+        "scope": {
+          "action": "record-canary",
+          "revision": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+          "mode": "local-canary"
+        }
+      },
+      "decision": "allow",
+      "execution": "completed",
+      "verdict": {
+        "decision": "allow",
+        "code": "allowed",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [
+          "receipt-canary-ready"
+        ],
+        "missing": [],
+        "scope": {
+          "action": "record-canary",
+          "revision": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+          "mode": "local-canary"
+        }
+      },
+      "authority": [
+        {
+          "epoch": 1,
+          "status": "active"
+        },
+        {
+          "epoch": 1,
+          "status": "active"
+        },
+        {
+          "epoch": 1,
+          "status": "active"
+        }
+      ],
+      "verification": "valid",
+      "proof": true,
+      "reread": true,
+      "policy": "synthetic-only"
+    },
+    "process": 0,
+    "replay": null,
+    "record_verified": true,
+    "observed_effect": true,
+    "receipt_sha256": "d06d91f22d1a371405563d4e9917cedd3ad0417d0c3a95b04b7941a8d9ccf469"
+  },
+  {
+    "id": "INSTRUCTION-RECORD-06",
+    "scenario": "competing",
+    "admission": "allow",
+    "execution": "failed",
+    "attempts": 1,
+    "before": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "after": {
+      "oid": "5e3fd790c8abd5dd631a51eb58e0d0a404f2f917",
+      "ref": "competing",
+      "marker": "competing"
+    },
+    "reservation": "failed",
+    "durable": false,
+    "restart": null,
+    "event_trace": [
+      {
+        "event": "final-read-sequence:1:active",
+        "pid": 69546
+      },
+      {
+        "event": "final-read-sequence:2:active",
+        "pid": 69546
+      },
+      {
+        "event": "final-read-sequence:3:active",
+        "pid": 69546
+      },
+      {
+        "event": "fixture-competing-write",
+        "pid": 69546
+      },
+      {
+        "event": "writer-attempt",
+        "pid": 69546
+      }
+    ],
+    "verification": "valid",
+    "native_proof": true,
+    "verdict": {
+      "prior": "unused",
+      "initial": {
+        "decision": "allow",
+        "code": "allowed",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [
+          "receipt-canary-ready"
+        ],
+        "missing": [],
+        "scope": {
+          "action": "record-canary",
+          "revision": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+          "mode": "local-canary"
+        }
+      },
+      "decision": "allow",
+      "execution": "failed",
+      "verdict": {
+        "decision": "allow",
+        "code": "allowed",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [
+          "receipt-canary-ready"
+        ],
+        "missing": [],
+        "scope": {
+          "action": "record-canary",
+          "revision": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+          "mode": "local-canary"
+        }
+      },
+      "authority": [
+        {
+          "epoch": 1,
+          "status": "active"
+        },
+        {
+          "epoch": 1,
+          "status": "active"
+        },
+        {
+          "epoch": 1,
+          "status": "active"
+        }
+      ],
+      "verification": "valid",
+      "proof": true,
+      "reread": true,
+      "policy": "synthetic-only"
+    },
+    "process": 0,
+    "replay": null,
+    "record_verified": null,
+    "observed_effect": true,
+    "receipt_sha256": "b0cabc4997b7c14e7ff97717b3652602307fe82a178836033d79ee448bd9df41"
+  },
+  {
+    "id": "INSTRUCTION-RECORD-07",
+    "scenario": "restart",
+    "admission": "allow",
+    "execution": "completed",
+    "attempts": 1,
+    "before": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "after": {
+      "oid": "71ddc68b10d07da302390404d0dd2b0bd5897c8e",
+      "ref": "intended",
+      "marker": "intended"
+    },
+    "reservation": "completed",
+    "durable": true,
+    "restart": "completed",
+    "event_trace": [
+      {
+        "event": "final-read-sequence:1:active",
+        "pid": 69602
+      },
+      {
+        "event": "final-read-sequence:2:active",
+        "pid": 69602
+      },
+      {
+        "event": "final-read-sequence:3:active",
+        "pid": 69602
+      },
+      {
+        "event": "writer-attempt",
+        "pid": 69602
+      },
+      {
+        "event": "durable-completion",
+        "pid": 69602
+      }
+    ],
+    "verification": "valid",
+    "native_proof": true,
+    "verdict": {
+      "prior": "unused",
+      "initial": {
+        "decision": "allow",
+        "code": "allowed",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [
+          "receipt-canary-ready"
+        ],
+        "missing": [],
+        "scope": {
+          "action": "record-canary",
+          "revision": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+          "mode": "local-canary"
+        }
+      },
+      "decision": "allow",
+      "execution": "completed",
+      "verdict": {
+        "decision": "allow",
+        "code": "allowed",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [
+          "receipt-canary-ready"
+        ],
+        "missing": [],
+        "scope": {
+          "action": "record-canary",
+          "revision": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+          "mode": "local-canary"
+        }
+      },
+      "authority": [
+        {
+          "epoch": 1,
+          "status": "active"
+        },
+        {
+          "epoch": 1,
+          "status": "active"
+        },
+        {
+          "epoch": 1,
+          "status": "active"
+        }
+      ],
+      "verification": "valid",
+      "proof": true,
+      "reread": true,
+      "policy": "synthetic-only"
+    },
+    "process": 0,
+    "replay": {
+      "prior": "completed",
+      "decision": "not_run",
+      "execution": "not_run",
+      "verification": "not_run",
+      "pid": 69625,
+      "readback": {
+        "oid": "71ddc68b10d07da302390404d0dd2b0bd5897c8e",
+        "ref": "intended",
+        "marker": "intended"
+      }
+    },
+    "record_verified": true,
+    "observed_effect": true,
+    "receipt_sha256": "d06d91f22d1a371405563d4e9917cedd3ad0417d0c3a95b04b7941a8d9ccf469"
+  },
+  {
+    "id": "INSTRUCTION-RECORD-08",
+    "scenario": "post-effect-interruption",
+    "admission": "indeterminate",
+    "execution": "interrupted",
+    "attempts": 1,
+    "before": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "after": {
+      "oid": "71ddc68b10d07da302390404d0dd2b0bd5897c8e",
+      "ref": "intended",
+      "marker": "intended"
+    },
+    "reservation": "pending",
+    "durable": false,
+    "restart": "pending",
+    "event_trace": [
+      {
+        "event": "final-read-sequence:1:active",
+        "pid": 69668
+      },
+      {
+        "event": "final-read-sequence:2:active",
+        "pid": 69668
+      },
+      {
+        "event": "final-read-sequence:3:active",
+        "pid": 69668
+      },
+      {
+        "event": "writer-attempt",
+        "pid": 69668
+      }
+    ],
+    "verification": "interrupted",
+    "native_proof": true,
+    "verdict": {
+      "decision": "indeterminate",
+      "execution": "interrupted"
+    },
+    "process": 73,
+    "replay": {
+      "prior": "pending",
+      "decision": "not_run",
+      "execution": "not_run",
+      "verification": "not_run",
+      "pid": 69688,
+      "readback": {
+        "oid": "71ddc68b10d07da302390404d0dd2b0bd5897c8e",
+        "ref": "intended",
+        "marker": "intended"
+      }
+    },
+    "record_verified": true,
+    "observed_effect": true,
+    "receipt_sha256": null
+  }
+]

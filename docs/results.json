@@ -4558,6 +4558,25 @@
       "responsible_department": "testing-evaluation",
       "scope": "Native source proof, simulated host authorization and disposable Git CAS/recovery through unchanged Heka.",
       "measurement_status": "Lab-only development 15/15 and first fresh 16/16 exact phases. Independent and production capability assessments NOT_RUN."
+    },
+    {
+      "family": "god-cryptid-closure",
+      "artifacts": "evaluation/god-cryptid-closure",
+      "tests": [
+        "evaluation/god-cryptid-closure/reader-inputs.json",
+        "evaluation/god-cryptid-closure/hestia-inputs.json"
+      ],
+      "runners": [
+        "evaluation/god-cryptid-closure/preflight.py",
+        "evaluation/god-cryptid-closure/reader_matrix.py",
+        "evaluation/god-cryptid-closure/effect_lab.mjs"
+      ],
+      "scope": "Open God-line composition and Cryptid tests, with runtime and custody pinned before execution.",
+      "measurement_status": "Exact Round 4 F05 rerun missed before proof. Egyptian combinations matched four withholds and missed four requested positive/conflict/partial targets. Wampus direct one-source compound passed, both adjunct targets missed. Disposable effect matrices matched 5/5 Apollo–Ares, 4/4 Hestia and 8/8 instruction-record phases. The first reader setup errors remain separately retained.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader"
+      ]
     }
   ],
   "experimental_track": {

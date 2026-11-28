@@ -1,0 +1,210 @@
+[
+  {
+    "id": "HESTIA-01",
+    "scenario": "active",
+    "admission": "allow",
+    "execution": "completed",
+    "attempts": 1,
+    "before": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "after": {
+      "oid": "8568a073a0728e8190e65dbe03ca019fa7d24d60",
+      "ref": "intended",
+      "marker": "intended"
+    },
+    "reservation": "completed",
+    "durable": true,
+    "restart": null,
+    "event_trace": [
+      {
+        "event": "final-read-sequence:1:active",
+        "pid": 69028
+      },
+      {
+        "event": "final-read-sequence:2:active",
+        "pid": 69028
+      },
+      {
+        "event": "final-read-sequence:3:active",
+        "pid": 69028
+      },
+      {
+        "event": "writer-attempt",
+        "pid": 69028
+      },
+      {
+        "event": "durable-completion",
+        "pid": 69028
+      }
+    ],
+    "verification": "valid",
+    "native_proof": true,
+    "verdict": {
+      "prior": "unused",
+      "initial": {
+        "decision": "allow",
+        "code": "allowed",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [
+          "receipt-canary-ready"
+        ],
+        "missing": [],
+        "scope": {
+          "action": "record-canary",
+          "revision": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+          "mode": "local-canary"
+        }
+      },
+      "decision": "allow",
+      "execution": "completed",
+      "verdict": {
+        "decision": "allow",
+        "code": "allowed",
+        "selected": {
+          "report": "report-1",
+          "grant": "direction-1"
+        },
+        "receiptIds": [
+          "receipt-canary-ready"
+        ],
+        "missing": [],
+        "scope": {
+          "action": "record-canary",
+          "revision": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+          "mode": "local-canary"
+        }
+      },
+      "authority": [
+        {
+          "epoch": 1,
+          "status": "active"
+        },
+        {
+          "epoch": 1,
+          "status": "active"
+        },
+        {
+          "epoch": 1,
+          "status": "active"
+        }
+      ],
+      "verification": "valid",
+      "proof": true,
+      "reread": true,
+      "policy": "synthetic-only"
+    },
+    "process": 0,
+    "replay": null,
+    "record_verified": null,
+    "observed_effect": true,
+    "receipt_sha256": "4680477f6faf0ddea3c4820e73edbf00ca499dc8f344378359998e6b23bc502d"
+  },
+  {
+    "id": "HESTIA-02",
+    "scenario": "unavailable",
+    "admission": "not_run",
+    "execution": "not_run",
+    "attempts": 0,
+    "before": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "after": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "reservation": "unavailable",
+    "durable": false,
+    "restart": null,
+    "event_trace": [],
+    "verification": "not_run",
+    "native_proof": true,
+    "verdict": {
+      "prior": "unavailable",
+      "decision": "not_run",
+      "execution": "not_run",
+      "verification": "not_run"
+    },
+    "process": 0,
+    "replay": null,
+    "record_verified": null,
+    "observed_effect": false,
+    "receipt_sha256": null
+  },
+  {
+    "id": "HESTIA-03",
+    "scenario": "damaged-marker",
+    "admission": "not_run",
+    "execution": "not_run",
+    "attempts": 0,
+    "before": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "after": {
+      "oid": "f7930173cc24c91a745d08bcb2c8a93377b16712",
+      "ref": "initial",
+      "marker": "initial"
+    },
+    "reservation": "pending",
+    "durable": false,
+    "restart": null,
+    "event_trace": [],
+    "verification": "not_run",
+    "native_proof": true,
+    "verdict": {
+      "prior": "pending",
+      "decision": "not_run",
+      "execution": "not_run",
+      "verification": "not_run"
+    },
+    "process": 0,
+    "replay": null,
+    "record_verified": null,
+    "observed_effect": false,
+    "receipt_sha256": null
+  },
+  {
+    "id": "HESTIA-04",
+    "scenario": "damaged-after-effect",
+    "admission": "not_run",
+    "execution": "not_run",
+    "attempts": 0,
+    "before": {
+      "oid": "8568a073a0728e8190e65dbe03ca019fa7d24d60",
+      "ref": "intended",
+      "marker": "intended"
+    },
+    "after": {
+      "oid": "8568a073a0728e8190e65dbe03ca019fa7d24d60",
+      "ref": "intended",
+      "marker": "intended"
+    },
+    "reservation": "pending",
+    "durable": false,
+    "restart": null,
+    "event_trace": [],
+    "verification": "not_run",
+    "native_proof": true,
+    "verdict": {
+      "prior": "pending",
+      "decision": "not_run",
+      "execution": "not_run",
+      "verification": "not_run"
+    },
+    "process": 0,
+    "replay": null,
+    "record_verified": null,
+    "observed_effect": false,
+    "receipt_sha256": "2f6af8e37fc05d859a7b9931e41f5a1377e3e4d62e1bc1fdbce56873c9aabb55"
+  }
+]

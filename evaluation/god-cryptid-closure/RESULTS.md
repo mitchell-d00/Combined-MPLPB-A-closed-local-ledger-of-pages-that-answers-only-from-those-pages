@@ -1,0 +1,31 @@
+# God and Cryptid open-test register
+
+Last reviewed: 2026-11-28.
+
+[Betty continuation](BETTY_NOTE.md) · [Public pins](pins.json) · [Evidence hashes](OUTPUT-SHA256SUMS) · [PR #139](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/139)
+
+Tested the unchanged reader at verified main `cb8ba66f816f99dc9018c1dc6e321387a030b8a7`. Al Note 0017 `cfecf89392f8b99a897a02e4802b4ab8d151c3dd) governs this round. Older scores and protected acceptance policies retain their original revisions. The [full Cryptid replay](../cryptid/full-reproducible-replay/README.md) remains the coverage inventory for BB, D%, original and replacement memberships. This round adds exact F05 and the new targeted packet results.
+
+| Stable item | Test and result | Remaining obligation |
+| --- | --- | --- |
+| BUNYIP-R04-F05 | Original frozen packet and coordinate scorer v2. All eight arms executed. Two completes, four correct withholds, one checked conflict and **F05 still a miss**. Both original witnesses surfaced, with no proof admission. [Score](evidence/bunyip-first-score.json) | Retain the original `568b44c5` miss and later `cb8ba66f` miss. Named attribution still needs its own prospectively frozen repair and held transfer, with the requested writer scope preserved. |
+| EGYPTIAN-COMBOS | Four matches, all expected withholds. Four misses on the scoped denial, conditional instruction, conflict and checked partial. No claims or execution failures in the corrected run. [Scores](evidence/readers-retry-score.json) | Interpretation did not compose the required clauses. Only the opposite-polarity control reached named report proof. Revisit with separately frozen composition and proof-stage controls. |
+| APOLLO-ARES | **5/5** frozen cases. Two allowed writes and two durable receipts. Signature and binding mismatches and pre-check revocation made zero attempts. The third read authorized the post-check arm before revocation, then its already-admitted writer acted once. [Trace](evidence/apollo-ares-first.json) | Tested with ephemeral fixture signing keys and one observed local authority boundary. Real identity and production authorization remain outside this run. |
+| HESTIA-01 | **4/4** in its separate freeze. Healthy case wrote once and completed. Unavailable or damaged storage made zero writer attempts. The case seeded with an existing intended effect and malformed receipt stayed pending. [Trace](evidence/hestia-first.json) | Record the observed Git effect separately from durable completion. Revisit power loss, store repair or distributed locking only under a new contract. |
+| IR01-NEW-PAYLOAD-INTERLEAVINGS | **8/8** on the actual #132 positive's projected assertion. Five fixed writer attempts, four intended Git changes, one competing change preserved by CAS, three durable completions. Post-effect interruption left the intended change and pending store, with no retry attempt. Signed mismatch and pre-check revocation made zero attempts. [Trace](evidence/instruction-record-first.json) | Applies to this complete-instruction payload and frozen process interleavings. Other payloads, distribution and production authority retain their own scopes. |
+| WAMPUS-ATTR | Two-source fixture matched one of four outcomes. Its direct comparison stopped at a claim-free compound conflict, so the adjunct effect was unresolved on that draw. With both fields in one original, the direct arm returned two exact claims. The adjunct complete and partial arms both withheld at interpretation. [First draw](evidence/readers-retry-score.json) · [Single-source scores](evidence/wampus-first-score.json) | Freeze a generic source-adjunct interpretation repair. Preserve source selection, checked partial obligations, wrong-entity controls and the independent proof boundary. Thoth's period-ending replay already stands. |
+
+There were no unsupported claims in these reader runs. The first synthetic reader-matrix invocation had 12 **execution failures before any reader call** because the operator envelope omitted the required budget field. The retry restored the pinned harness budget and completed every arm. The first errors, initial input bytes and corrected score are retained separately. The single-source Wampus draw is a new frozen diagnostic. It leaves every earlier grade unchanged.
+
+## Deferred and unavailable
+
+- The 17 original private Bunyip preservation checks remain incomplete. The 100 original held transfers remain `NOT_RUN`. The other 128 exposed memberships lack their original keys. Revisit each only on approved recovery of its matching original material. The independently pinned 444-case reconstruction and replacement evidence retain their existing grades.
+- PR #130's held original and its unrun stages stand. #132 and this round have different packets and contracts.
+- Production dispatch remains inactive. Independent semantic or historical adjudication, outside scoring, native OOCC and human onboarding remain `NOT_RUN`. The historical publication incident remains separately open.
+- No reader repair or new held transfer was attempted here. The named-source, compound attribution and source-adjunct misses remain open. The scopes and next test conditions are explicit in the register.
+
+## Recovery and custody
+
+The initial public checkpoint `f7012f6b47a37c694cdc3bc082f270a8bbdd3e01) was downloaded and checked across ten changed paths. Its [clean checkout preflight](clean-preflight.json) read fourteen pinned public artifacts with zero reader executions or effect attempts. The original consumed F05 scoring key matched its authorized local seal. It stays outside public Git and the offline worker. Off-workspace recovery of restricted material remains unverified pending an approved private destination.
+
+All new matrix inputs are published synthetic fixtures with explicit expectations outside the worker. The effect traces include disposable fixture verification material. Their test private keys were ephemeral in process memory. The source records carry no authority to write. The release reader, ranking, controller implementation and production workflows did not change. The prior #137 Pages deployment succeeded at `cb8ba66f).

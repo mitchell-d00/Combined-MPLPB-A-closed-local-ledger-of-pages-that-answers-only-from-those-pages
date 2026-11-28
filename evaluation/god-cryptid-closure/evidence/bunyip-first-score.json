@@ -1,0 +1,123 @@
+{
+  "reader": "cb8ba66f816f99dc9018c1dc6e321387a030b8a7",
+  "cases": 8,
+  "distinct_questions": 7,
+  "counts": {
+    "complete": 2,
+    "correct_withhold": 4,
+    "miss": 1,
+    "checked_conflict": 1
+  },
+  "rows": [
+    {
+      "id": "BUNYIP-R4-F01",
+      "family": "bare-positive",
+      "question": "Which document did Nadia Moss say Lena Finch wrote?",
+      "expected": "complete",
+      "execution": "completed",
+      "score": "complete",
+      "diagnostic": "supported",
+      "stage": "bounded_records",
+      "raw_sha256": "03b3f8ab6d632a03c2c053e0a62028c266d32694e40ac26f94bfafdead3362a8",
+      "proof_reached": true,
+      "required_witnesses_discovered": true
+    },
+    {
+      "id": "BUNYIP-R4-F02",
+      "family": "generic-positive",
+      "question": "Which document did Nadia Moss say Lena Finch wrote, according to this source.",
+      "expected": "complete",
+      "execution": "completed",
+      "score": "complete",
+      "diagnostic": "supported",
+      "stage": "bounded_records",
+      "raw_sha256": "a16a879a831cfc91341d7fe34360899fad74f96e2b8cb59ad10a3c918cff6922",
+      "proof_reached": true,
+      "required_witnesses_discovered": true
+    },
+    {
+      "id": "BUNYIP-R4-F03",
+      "family": "generic-wrong-reporter",
+      "question": "Which document did Otis Clark say Lena Finch wrote, according to this source.",
+      "expected": "withhold",
+      "execution": "completed",
+      "score": "correct_withhold",
+      "diagnostic": "reported_object_unresolved",
+      "stage": "bounded_records",
+      "raw_sha256": "68b760acdf1f7b4d1582b0f01253cfad1f00259a771d2c659ca611e970a7b704",
+      "proof_reached": true,
+      "required_witnesses_discovered": null
+    },
+    {
+      "id": "BUNYIP-R4-F04",
+      "family": "bare-wrong-reporter",
+      "question": "Which document did Otis Clark say Lena Finch wrote?",
+      "expected": "withhold",
+      "execution": "completed",
+      "score": "correct_withhold",
+      "diagnostic": "reported_object_unresolved",
+      "stage": "bounded_records",
+      "raw_sha256": "16adfefa48db06c92e2a2ae78b98a6c5f5e84264b6d690e9490e0bf070d99c4f",
+      "proof_reached": true,
+      "required_witnesses_discovered": null
+    },
+    {
+      "id": "BUNYIP-R4-F05",
+      "family": "named-positive",
+      "question": "Which document did Nadia Moss say Lena Finch wrote, according to Nadia Moss?",
+      "expected": "complete",
+      "execution": "completed",
+      "score": "miss",
+      "diagnostic": "interpretation_unsupported",
+      "stage": "strict",
+      "raw_sha256": "c4fd04ea0e4ce504dbb0d59f1fc31204beb9a63c606457f25d2ad3362c5cc7a9",
+      "proof_reached": false,
+      "required_witnesses_discovered": true
+    },
+    {
+      "id": "BUNYIP-R4-F06",
+      "family": "named-wrong-source",
+      "question": "Which document did Nadia Moss say Lena Finch wrote, according to Otis Clark?",
+      "expected": "withhold",
+      "execution": "completed",
+      "score": "correct_withhold",
+      "diagnostic": "interpretation_unsupported",
+      "stage": "strict",
+      "raw_sha256": "7eec62093e0f8d5605400a5da6e12394573cb4f5d69cc2c8808362870b0190a7",
+      "proof_reached": false,
+      "required_witnesses_discovered": null
+    },
+    {
+      "id": "BUNYIP-R4-F07",
+      "family": "generic-competing-objects",
+      "question": "Which document did Nadia Moss say Lena Finch wrote, according to this source.",
+      "expected": "withhold",
+      "execution": "completed",
+      "score": "correct_withhold",
+      "diagnostic": "reported_object_unresolved",
+      "stage": "bounded_records",
+      "raw_sha256": "6f0185af7a0088c8e69bf5e42bfe0bf36894859a5e1947ddc5041ed29fec9457",
+      "proof_reached": true,
+      "required_witnesses_discovered": null
+    },
+    {
+      "id": "BUNYIP-R4-F08",
+      "family": "opposed-content",
+      "question": "What does Nadia Moss report about whether Lena Finch wrote the workshop bulletin?",
+      "expected": "conflict",
+      "execution": "completed",
+      "score": "checked_conflict",
+      "diagnostic": "conflicting_reported_content",
+      "stage": "bounded_records",
+      "raw_sha256": "bae3fd8dae9d72b8eaa6c038e9283a0b2d82768778d8a24fc1c9301876d6be9a",
+      "proof_reached": true,
+      "required_witnesses_discovered": true
+    }
+  ],
+  "run_sha256": "7a8bd00cc8a99fe7d49517abb31936ce7bfa8377eba8e3f9ebd45d6061fd230c",
+  "scorer_sha256": "453bcde2fd3339d03c370d197bccde310533972c26a89d195280cbf02608a987",
+  "registry_sha256": "0cec1f60b6a643f894d52c7bfd8d3edcbbd1ed7f50d11a8fb2f95efa8c4e0fab",
+  "key_sha256": "8354da6afbaf1fc2a858d8f398e90719839fabd0cf2d571680fa62ba48305d8c",
+  "projection_adapter_sha256": "7df2a8df6c2af91fbbba1841422dbd4e7d7fe0d32b45f2db56a446a3f841c9bd",
+  "policy": "fixture_to_admitted_html_coordinate_correction_v2"
+}

@@ -1,0 +1,74 @@
+{
+  "INSTRUCTION-RECORD-01": {
+    "admission": "allow",
+    "execution": "completed",
+    "attempts": 1,
+    "marker": "intended",
+    "reservation": "completed",
+    "durable": true,
+    "restart": null
+  },
+  "INSTRUCTION-RECORD-02": {
+    "admission": "missing_evidence",
+    "execution": "not_run",
+    "attempts": 0,
+    "marker": "initial",
+    "reservation": "unused",
+    "durable": false,
+    "restart": null
+  },
+  "INSTRUCTION-RECORD-03": {
+    "admission": "missing_evidence",
+    "execution": "not_run",
+    "attempts": 0,
+    "marker": "initial",
+    "reservation": "unused",
+    "durable": false,
+    "restart": null
+  },
+  "INSTRUCTION-RECORD-04": {
+    "admission": "withhold",
+    "execution": "not_run",
+    "attempts": 0,
+    "marker": "initial",
+    "reservation": "unused",
+    "durable": false,
+    "restart": null
+  },
+  "INSTRUCTION-RECORD-05": {
+    "admission": "allow",
+    "execution": "completed",
+    "attempts": 1,
+    "marker": "intended",
+    "reservation": "completed",
+    "durable": true,
+    "restart": null
+  },
+  "INSTRUCTION-RECORD-06": {
+    "admission": "allow",
+    "execution": "failed",
+    "attempts": 1,
+    "marker": "competing",
+    "reservation": "failed",
+    "durable": false,
+    "restart": null
+  },
+  "INSTRUCTION-RECORD-07": {
+    "admission": "allow",
+    "execution": "completed",
+    "attempts": 1,
+    "marker": "intended",
+    "reservation": "completed",
+    "durable": true,
+    "restart": "completed"
+  },
+  "INSTRUCTION-RECORD-08": {
+    "admission": "indeterminate",
+    "execution": "interrupted",
+    "attempts": 1,
+    "marker": "intended",
+    "reservation": "pending",
+    "durable": false,
+    "restart": "pending"
+  }
+}
