@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `895b2f4c0e71491b9ab64aa97527bdee019f56af` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `64830e5638f1a35abf3f786595003e37d42ed7005fcdfdb5d216ff0781383773`.
+Base commit: `812e4fc4ce9d99c5ff33891e665ccd263b650e34` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `8fcdad2c52c9a8dbe74b52a3da4dcde70bd6231c08cdd938f1147d20405c8e0d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -20,6 +20,7 @@ Freeze one matched comparison on a new authentic packet. Both paths start with t
 ### Implemented scope
 
 - [Search plus Concordance freeze](evaluation/archival-inspection/search-concordance-01/PROTOCOL.md).
+- [Routing candidate and replay commands](evaluation/archival-inspection/search-concordance-01/BETTY_NOTE.md).
 
 ### Validation recorded
 
@@ -31,7 +32,7 @@ Freeze one matched comparison on a new authentic packet. Both paths start with t
 
 ### Next steps
 
-- Implement the prospective routing rule, archive the committed candidate, execute once, score the returns, and repeat both duplicate controls.
+- Archive the pinned lab source, verify packet custody digests, execute one first matched comparison and the two supplemental #152 guards, then score independently.
 
 ## Use this ZIP in your repository
 
