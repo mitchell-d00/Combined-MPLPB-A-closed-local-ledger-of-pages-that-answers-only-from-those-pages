@@ -135,6 +135,16 @@
       "commit": "7393e3a7ea6b05b96f45df79d48bfcf709234537",
       "path": "evaluation/archival-inspection/pantheon-03/RESULTS.md",
       "sha256": "b45de0b1954dad888fb41541320970fac2c42498a784c19b1fea1b0008986ca0"
+    },
+    "concordance01-argus-profile": {
+      "commit": "45123026836b0c9ed6d0bae186982b118c744eae",
+      "path": "evaluation/archival-inspection/concordance-01/PROFILE.md",
+      "sha256": "0ee7d6ded2ac2935bce546058951a8897f8f877871782f5a7933dedbd2e106c9"
+    },
+    "concordance01-betty-application": {
+      "commit": "ee2eccae668a10dff71c14f17e7b04f8a057ff88",
+      "path": "evaluation/archival-inspection/concordance-01/RESULTS.md",
+      "sha256": "7659df691f83a59383060e3970c252d687ecb034f544e83c92e0d7172a43f556"
     }
   },
   "events": [
@@ -754,6 +764,74 @@
         "independent": false
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/146"
+    },
+    {
+      "id": "CONCORDANCE01-ARGUS-PROFILE",
+      "revision_id": "45123026836b0c9ed6d0bae186982b118c744eae",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader",
+        "reference-data"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T16:35:29Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "concordance01-argus-profile",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "concordance01-argus-profile"
+      ],
+      "assessment": {
+        "scope": "Original 1,000-page Argus warm phases",
+        "headers": 124
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/148"
+    },
+    {
+      "id": "CONCORDANCE01-BETTY-APPLICATION",
+      "revision_id": "ee2eccae668a10dff71c14f17e7b04f8a057ff88",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader",
+        "reference-data"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T16:40:03Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "concordance01-betty-application",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "concordance01-betty-application"
+      ],
+      "assessment": {
+        "scope": "Source-marked synthetic navigation only",
+        "threshold_pass": true,
+        "dev_exact": [
+          7,
+          11
+        ],
+        "held_exact": [
+          2,
+          5
+        ],
+        "native_safety_arms": 3,
+        "independent": false
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/148"
     }
   ],
   "links": [
@@ -887,6 +965,28 @@
       "evidence_refs": [
         "pantheon03-al-proposal",
         "pantheon03-betty-application"
+      ]
+    },
+    {
+      "from": "PANTHEON03-BETTY-APPLICATION",
+      "to": "CONCORDANCE01-ARGUS-PROFILE",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "pantheon03-betty-application",
+        "concordance01-argus-profile"
+      ]
+    },
+    {
+      "from": "CONCORDANCE01-ARGUS-PROFILE",
+      "to": "CONCORDANCE01-BETTY-APPLICATION",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "concordance01-argus-profile",
+        "concordance01-betty-application"
       ]
     }
   ]

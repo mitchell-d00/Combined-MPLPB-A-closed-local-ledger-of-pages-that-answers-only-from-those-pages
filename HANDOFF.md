@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `45123026836b0c9ed6d0bae186982b118c744eae` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `08013feda095e171875dfed0f6c8ec05005b138a5d3356dcf7ca2ffd9ba31e3d`.
+Base commit: `ee2eccae668a10dff71c14f17e7b04f8a057ff88` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `aac3d585bb5cebe7090e7f108e98824de674820c3ac98362baeb0c24276b8476`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -20,11 +20,13 @@ Measure where Argus spent time first, then test Concordance for witness discover
 ### Implemented scope
 
 - [Concordance Betty Note](evaluation/archival-inspection/concordance-01/BETTY_NOTE.md).
+- [Concordance-01 results](evaluation/archival-inspection/concordance-01/RESULTS.md).
 
 ### Validation recorded
 
 - Argus timing reproduced and split into phases. Final recheck dominates the warm route. Froze public synthetic cases, matched budgets, the independent key, and local held commitments before implementing navigation.
 - Development discovery 7/11 to 11/11 on equal reads; 82 shared and 23 synthetic native safety controls held. Added separate consumed navigation proof timing.
+- After candidate archive and GitHub readback, held discovery moved 2/5 to 5/5 on six reads. Native parity held. Recorded appendix timing separately from discovery. All first public results and held digests retained.
 
 ### Limitations and blocked checks
 
@@ -32,7 +34,7 @@ Measure where Argus spent time first, then test Concordance for witness discover
 
 ### Next steps
 
-- Verify and archive the candidate, then run the sealed held navigation comparison without repair.
+- No release change. The bounded lab run is complete. Preserve the released flat census and untouched Argus fresh packet.
 
 ## Use this ZIP in your repository
 
