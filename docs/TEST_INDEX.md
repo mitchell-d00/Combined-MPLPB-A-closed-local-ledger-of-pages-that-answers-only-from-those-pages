@@ -6,6 +6,8 @@ Last reviewed: 2026-11-29.
 
 [Pantheon-03](../evaluation/archival-inspection/pantheon-03/RESULTS.md) retained both exact memorandum links through 1,000 pages. The original 22 replay and the six-case held check have separate comparison records.
 
+[Native editorial pointers](../evaluation/archival-inspection/editorial-pointer-01/RESULTS.md) proved 3/3 scoped references with nine expected withholds and three unchanged earlier contracts. The result is a draft candidate.
+
 ## Gremlin system map and Al-note relay
 
 [FRUS literal-location repair](../evaluation/archival-inspection/frus-literal-01/RESULTS.md) recovered 15 original textual locations and preserved the other 62 original contracts. The prior supplied-evidence diagnostic is maintained separately.
