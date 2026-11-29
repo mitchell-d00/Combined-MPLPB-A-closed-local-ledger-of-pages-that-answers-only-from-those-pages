@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ce4dfac5d1d0a3757565d38a59660729e5daa70e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `19ecff75cc58f6bfcf24cb674a0c61c694a00de36c790121def34a28e0075533`.
+Base commit: `0345d182a21905439fe6e1f1114f0f3e601fc9fc` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `d0f0981e020cad081506e3ab2b1a49e37a9fd94e10555c2a88ec84b890cd28e3`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -25,6 +25,7 @@ Keep Sprint 4 separate from what Sprint 1 teaches you. Before opening the detail
 
 - Wampus #141 held and verified separately. Al Note 0020 and diagnostic pins recorded before running.
 - The source frame, fixed draw, four-family quotas and selection and replacement rules are privately sealed. No detailed #142 outputs have been opened.
+- Exact release replay: Scout 0/18 and 6/6 withholds; 22 originals 4 complete, 3 partials, 3 conflicts, 12 abstentions; eight FRUS misses confirmed. Original claim reviews retained separately.
 
 ### Limitations and blocked checks
 
@@ -33,7 +34,7 @@ Keep Sprint 4 separate from what Sprint 1 teaches you. Before opening the detail
 
 ### Next steps
 
-- Replay Scout and the 22 originals on fc3c6550, then review changed claims and the eight retained FRUS misses.
+- Freeze and test the single-document conversation-end fact, then the exact DIRECT-03 link. Keep targeted follow-up separate from broader transfer.
 
 ## Use this ZIP in your repository
 

@@ -12,3 +12,9 @@ Resume from a clean checkout of the released revision. Use `PYTHONPATH=. python 
 ## Transfer separation correction
 
 Mitchell froze the instruction to separate Sprint 4 from the diagnostic findings. The source frame, fixed ordered draw, family mix and selection and replacement rules are sealed before opening the detailed #142 results. See [transfer design commitment](TRANSFER-DESIGN.json). I had already read earlier released miss evidence. Any packet I author stays a targeted follow-up; broader transfer and independent review remain NOT_RUN. Construct the broad packet only through the frozen selection process with a result-blind custodian, or retain its pending status.
+
+## Released replay complete
+
+[Diagnosis](DIAGNOSIS.md) and [per-case stopping stages](evidence/stopping-stages.json) are pinned. Scout remains 0/18 complete with 6/6 correct withholds. The original 22 returned four complete answers, three partials, three conflicts and twelve abstentions. The #140 published replay confirms eight FRUS misses. The next bounded stage is a separate freeze of the recorded conversation-end proof on P04-1 and the DIRECT-03 exact comment-memorandum link. Keep each score and implementation separate.
+
+Resume from this branch with `(cd evaluation/archival-inspection/historical-reading-0020 && sha256sum -c EVIDENCE-SHA256SUMS)`. Commands above regenerate from the released engine. No broader held payload was opened.
