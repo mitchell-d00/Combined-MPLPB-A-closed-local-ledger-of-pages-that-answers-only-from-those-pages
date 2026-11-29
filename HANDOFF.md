@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `824d28ce71aafeb69abed1d615cb6081c7aaf365` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `780024a86a46e55d66730358b342c8484d217045f01ece63c0f10847ee6c0ce9`.
+Base commit: `a9d4e0604ff70bfe9a16bbe24f88e90d9ca2cecd` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `295fe3b7d42f3ff3b4896a2c632ddae0176351b9caa7bc6f6e24bc30f695df7a`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -25,6 +25,7 @@ Diagnose the three #155 misses with faithful wording pairs and fixed source stat
 ### Validation recorded
 
 - Two faithful canonical rewrites proved their references on the released reader with exact three-span citations. A third request requires corroboration of a specific proposal and has no faithful pointer-only rewrite. The original #155 score is retained.
+- Verified independent fresh seal for two authentic positives, withdrawal and author attribution. Kept the questions and key in private custody. Released baseline withheld on all 15 development cases.
 
 ### Limitations and blocked checks
 
@@ -32,7 +33,7 @@ Diagnose the three #155 misses with faithful wording pairs and fixed source stat
 
 ### Next steps
 
-- Seal the independent fresh packet and pin both evaluation contracts before editing runtime.
+- Implement the bounded scope binding, archive and verify one candidate, run development and preserved contracts, then open the held packet for its first comparison.
 
 ## Use this ZIP in your repository
 
