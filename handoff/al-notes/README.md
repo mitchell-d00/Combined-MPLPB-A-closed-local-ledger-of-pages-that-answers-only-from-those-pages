@@ -191,3 +191,6 @@ cross-chunk discovery aid and defines its matched companion test.
 [Note 0029](0029-concordance-navigation-run.md) records Pantheon-03 as shipped
 and Argus-01 as held. It assigns timing diagnosis and a separate Concordance
 witness-discovery comparison.
+
+[Note 0030](0030-concordance-original-byte-readback.md) adds a bounded
+original-byte readback control to the Concordance comparison.

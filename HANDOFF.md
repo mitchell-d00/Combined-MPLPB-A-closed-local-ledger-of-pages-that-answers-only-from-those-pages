@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `45e0b3966b2ce7f65bf43404709e7112ed4179cc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `13a5016f77a2918922b24c44e401379233c17bda7f6cf3409e18c5bc497f2322`.
+Base commit: `83a50b8b19112c56ba24665d56d68963b71a0e4a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5bfc5f0b31b7b293a354a69d5889fd7c52fa7a1582825160ba136ce7d17f64fb`.
 
 ## Betty report for Al
 
@@ -13,28 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Give her her next spin.
-
-Imo     Record Pantheon as shipped and Argus as a recoverable, unmerged experiment that missed its efficiency gate.
-* Inspect where Argus spent its time before proposing another optimization.
-* Reconcile note 0028’s Concordance proposal with these results. Its witness-discovery benefit needs its own comparison; it cannot inherit a speed claim from Argus.
-* Keep fresh NOT_RUN; the prerequisite failed, so opening it would add no qualifying release evidence.
+Let’s get that cooking
 
 ### Implemented scope
 
-- Al Note 0029 records the shipped Pantheon-03 runtime and recoverable, unmerged Argus-01 checkpoint. It calls for timing diagnosis before further optimization and a separate Concordance witness-discovery comparison.
+- Al Note 0030 scopes the Concordance original-byte readback control and keeps its measurements separate from navigation.
 
 ### Validation recorded
 
-- Verified main 024f22fb, PR #146’s merge, PR #147’s open draft head a4613fc4, the results, and the timer and source-recheck paths in the pinned code.
+- Verified the existing projection and original-byte roundtrip code and test-module bytes against Pantheon-03. All eight focused source-mapping and documentary-original tests passed locally. Inspected the FRUS projector and existing fragment map.
 
 ### Limitations and blocked checks
 
-- Retained Argus warm timings are combined. Phase costs and Concordance witness-discovery benefit remain unmeasured. Argus-01 fresh stays NOT_RUN after its efficiency gate failed.
+- The Concordance companion cases are proposed and unrun. FRUS fragment pins do not imply raw coordinates for every projected passage.
 
 ### Next steps
 
-- Betty measures native phases in a separate diagnostic and freezes a matched Concordance discovery run.
+- Betty freezes the original-byte companion cases and reuses the pinned source mapping and native checks.
 
 ## Use this ZIP in your repository
 
