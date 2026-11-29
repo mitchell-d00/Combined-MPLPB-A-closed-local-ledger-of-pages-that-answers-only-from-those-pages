@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a650e2ce29c7b54015316b3f540250600c7b894a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `7401d9706c064d63986a15aad0789fa0a9b426948ca9deb0eeb628919634f6d5`.
+Base commit: `ceb66d96e79f275efde7c1908cf3f3bb9b699a54` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `19763039efdbae5eb559fbbf7a4558b2b56dad392e37318f76ea2cb876b35b61`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -24,6 +24,7 @@ Run Pantheon-03. Keep both verified memorandum links working as the collection g
 ### Validation recorded
 
 - Pinned main, verified unchanged released reader source paths, froze corpus prefixes and boundary controls. Held packet hashed before implementation.
+- Baseline reproduced both direct links at 22 and reference scan withholding at 23. Candidate exact links 12/12 across six tiers, development 30/30, non-target preservation 150/150 and separate historical 22/22 plus seam rows 22/22.
 
 ### Limitations and blocked checks
 
@@ -31,7 +32,7 @@ Run Pantheon-03. Keep both verified memorandum links working as the collection g
 
 ### Next steps
 
-- Reproduce the released boundary and run the consumed historical baseline before implementing the shared candidate index.
+- Archive the pinned candidate, verify private held-packet hash, run first fresh and retain its neutral aggregate.
 
 ## Use this ZIP in your repository
 

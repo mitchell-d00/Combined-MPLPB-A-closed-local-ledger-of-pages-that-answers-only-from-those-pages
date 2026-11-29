@@ -22,3 +22,13 @@ PYTHONPATH="$wheel" python evaluation/archival-inspection/pantheon-03/replay.py 
 ```
 
 Create the empty input and scratch directories before running. Use the archived candidate package as `PYTHONPATH` and switch `--phase` to `candidate` with a separate output path for the paired run. Use `--fixture` with the frozen development file for controls. Do not open the held packet before the candidate is pinned and archived.
+
+## Candidate before fresh
+
+The released reader returned both exact links at 22 pages and claim-free `reference_scan_budget` at 23. The candidate retains the exact direct proofs at all six tiers through 1,000 pages. All 150 non-target comparisons at 22 and 23 matched. Both original withdrawn-target controls and all 30 development cases met their frozen requirements.
+
+Gremlin identified `PassageIndex`, native witness `Budget`, the two native verifiers, `tools.article_study` and `test_tools.historical_seams`. Their separate replay matched all 22 historical native contracts and all 22 seam rows. Exact canonical witness checks used the pinned Pantheon-01 scorer. The earlier graph and sorter candidate paths stay study references.
+
+The focused checks passed 21/21 after attaching two missing sparse-checkout inputs. The first historical seam setup needed the pinned graph catalogue. A redundant candidate seam retry stopped on the existing output path. The first complete native and seam outputs and all setup logs remain in the public run archive. No reader decision was replaced.
+
+The limited candidate archive must be pinned before first fresh. Independent historical and semantic review remain NOT_RUN. The run is limited to this shared route.
