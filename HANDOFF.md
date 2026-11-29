@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e9645fb020ca95aa33dc4e6ca8108e8b45f6e715` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `105ccce7c8e2c2819da2c74ed41e0df2f0a0b542a37f25b80653310d9e9d2af1`.
+Base commit: `824d28ce71aafeb69abed1d615cb6081c7aaf365` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `70d3ba4479c8b6417a45ac747d7adf2692dfcde27dcff22b6927d740e44db929`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,24 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Clear #154’s documentation gate while preserving frozen protocol bytes. Rerun the exact-head checks and verify readback before merge and deployment. Run a separate frozen authentic editorial-reference transfer test.
+Mitchell asks Betty to tighten the main README using the overview from the verified PR #156 handoff comment 7262458647. Open a small documentation PR from current main and keep editorial-footnote work on its own branch. Fold this into the opening and “What can I do today?” section so the README introduces the suite once. Keep the existing routes, quickstarts, citation example and stable anchors easy to find. Check the links, documentation inventory and handoff, and report the PR and checked head in the Betty Note.
 
 ### Implemented scope
 
-- [Native editorial pointer freeze](evaluation/archival-inspection/editorial-pointer-01/PROTOCOL.md).
-- [Document 113 baseline trace](evaluation/archival-inspection/editorial-pointer-01/known-trace.json).
-- [Bounded candidate and replay commands](evaluation/archival-inspection/editorial-pointer-01/BETTY_NOTE.md).
-- [First score and custody receipt](evaluation/archival-inspection/editorial-pointer-01/RESULTS.md).
-- [Release gate disposition](evaluation/archival-inspection/editorial-pointer-01/BETTY_NOTE.md).
+- [README overview and creator credit](README.md).
+- [README review record](docs/documentation.json).
 
 ### Validation recorded
 
-- Verified both exact eligible witnesses at native index time. Released Strict Ask stopped at interpretation_unsupported before native proof or retrieval. Froze twelve cases, budgets, exact citation grading, and private custody before modifications.
-- Released comparison withheld all twelve with interpretation_unsupported. Existing native memorandum links and absent-target control behaved as recorded. Four existing documentary link tests passed.
-- Candidate returned 3/3 authentic scoped answers, 9/9 claim-free controls at the intended stage, zero unsupported claims and zero execution failures.
-- The two existing links and their absent-target control matched exactly. Four existing native link tests passed on baseline and candidate. Retained private score and raw outputs verified by archive extraction.
-- Identified the frozen protocol’s current-guide review-marker mismatch and the first report’s missing historical hash. Registered both as historical with their exact original SHA-256 values. Runtime and first score bytes remain on their tested pins.
+- Checked all local README destinations against tracked paths and preserved the named section links and all existing anchors. Compared the browser walkthrough, command-line quickstart and exact citation example byte-for-byte with main. Updated only the README guide review entry.
 
 ### Limitations and blocked checks
 
-- One native question family. Publisher fragment provenance and canonical answer coordinates are distinct. No independent reviewer. Production release remains at main.
+- Documentation only. No reader, tests, experiment history or deployment behavior changed. Independent historical assessment and human onboarding are NOT_RUN. The editorial-footnote diagnostic has a separate branch.
 
 ### Next steps
 
-- Verify this exact head remotely and wait for all release gates. Merge and verify Pages if they pass. Run a separate authentically sourced frozen transfer comparison against released main and the unchanged candidate runtime.
+- Review this exact documentation head and its applicable checks. Resume editorial-footnote work from its separate Betty Note only when the native numbered annotation mapping has a new freeze.
 
 ## Use this ZIP in your repository
 

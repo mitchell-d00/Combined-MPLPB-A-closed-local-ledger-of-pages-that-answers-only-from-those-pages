@@ -1,11 +1,11 @@
 # MPLPB
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-29.
 
-MPLPB keeps a local collection of documents and answers supported questions from
-their text. Each supported claim points back to a source passage. It is useful
-for checking a small archive, keeping revisions, and seeing what your documents
-leave unresolved.
+Combined MPLPB is an offline-first research and archival software suite
+created by **Mitchell D. McPhetridge**. Use the browser app, command line,
+desktop entry points or agent interfaces to organize documents, track
+revisions and ask questions about a bounded local collection.
 
 [Open the browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/)
 · [Installation choices](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md)
@@ -21,20 +21,25 @@ leave unresolved.
 
 ## What can I do today?
 
-- **Ask about supplied documents.** Get cited answers for supported question forms.
-  Ordinary wording can still miss an answer that exists in the source.
-- **Keep documents and revisions.** Stored records support continuity; a later
-  session must retrieve them to use them.
-- **Inspect uncertainty.** See checked parts, competing evidence and unresolved
-  questions. A source statement is not an independently verified fact.
-- **Use local tools.** Choose the browser, Python command line or desktop
-  application. Optional model assistance has separate labels and requirements.
+- **Prepare and track sources.** The sorter extracts statements, dates,
+  identifiers and references with links back to their source passages.
+  Suggested connections are available for review. The ledger records
+  source identities, hashes, revisions, eligibility and supersession.
+- **Ask and check.** The deterministic reader checks eligible passages
+  and cites exact spans. It can return a supported answer, checked
+  partial, conflict or refusal. Missing or ambiguous evidence, budget
+  limits and unsupported wording can all cause a refusal. Historical
+  truth requires independent evidence.
+  [Capabilities and limits](docs/MPLPB.md#answers-and-their-limits)
+- **Track and inspect work.** Gremlin maps dependencies and evidence.
+  Chronos links project and source-event timelines. Versioned handoffs
+  let another session resume. Frozen tests, retained failures and
+  reproducible archives record measured limits.
+  [Test Index](docs/TEST_INDEX.md)
 
-The reader uses finite rules. Citation validation checks the quoted span
-against eligible source bytes at the cited revision. Native proof checks
-whether the passage supports the claim under the reader’s rules. Outside-world
-truth requires independent evidence.
-[Capabilities and limits](docs/MPLPB.md#answers-and-their-limits)
+Optional model assistance is labeled separately. Coordination tools
+record permissions and receipts. Git effect experiments use disposable
+labs. Production dispatch remains inactive.
 
 ## Try it in 30 seconds
 
@@ -109,8 +114,8 @@ mean missing evidence **or a reader limitation**; inspect the source when it mat
 
 Experimental results apply to their tested cases. Detailed measurements, version
 pins and remaining misses live in the [Test Index](docs/TEST_INDEX.md), the
-authoritative test inventory, and its linked reports. Human onboarding execution
-is still **NOT_RUN**. [Current technical status](docs/CURRENT_STATUS.md)
+authoritative test inventory, and its linked reports. Independent historical assessment and
+human onboarding remain **NOT_RUN**. [Current technical status](docs/CURRENT_STATUS.md)
 
 For integration and review: [MCP](docs/MCP_AGENT.md),
 [browser helper](docs/FREE_PUBLIC_HELPER.md), [reference corpus](reference_corpus/README.md),
