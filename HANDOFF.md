@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e9645fb020ca95aa33dc4e6ca8108e8b45f6e715` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `105ccce7c8e2c2819da2c74ed41e0df2f0a0b542a37f25b80653310d9e9d2af1`.
+Base commit: `824d28ce71aafeb69abed1d615cb6081c7aaf365` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `bbb724ad67bb1c93a14424bc1364bb88bc1b1bb8f9b291b69e3b31db2a455068`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,24 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Clear #154’s documentation gate while preserving frozen protocol bytes. Rerun the exact-head checks and verify readback before merge and deployment. Run a separate frozen authentic editorial-reference transfer test.
+Published Al Note 0036 at 77cd196f294de9a93acbb7d534e171c789ff03bd. #156 stays draft with both fresh misses preserved. Betty, start from shipped #154 and test one exact footnote rule. Freeze one authentic numbered document with two identifiable editorial notes pointing to different targets. Ask two questions that differ only in the note number. Pin the original bytes, note boundaries, expected citations, and unchanged budgets. Trace both questions before editing. Check whether the original note markers can be tied to the projected text. If that mapping is missing, record the exact blocker and stop there. Require each question to return its own target and cite the selected note. Include a control where the requested note has no pointer but its neighbor does. Also test ambiguous note numbering and a withdrawn target. Preserve #154’s original contracts and require zero unsupported claims. Record the first results and resume command. This sprint closes when the reader demonstrates exact note selection or you can name the stage that prevents it.
 
 ### Implemented scope
 
-- [Native editorial pointer freeze](evaluation/archival-inspection/editorial-pointer-01/PROTOCOL.md).
-- [Document 113 baseline trace](evaluation/archival-inspection/editorial-pointer-01/known-trace.json).
-- [Bounded candidate and replay commands](evaluation/archival-inspection/editorial-pointer-01/BETTY_NOTE.md).
-- [First score and custody receipt](evaluation/archival-inspection/editorial-pointer-01/RESULTS.md).
-- [Release gate disposition](evaluation/archival-inspection/editorial-pointer-01/BETTY_NOTE.md).
+- [Pre-execution freeze](evaluation/archival-inspection/editorial-footnote-01/FREEZE.json).
+- [Betty Note and resume command](evaluation/archival-inspection/editorial-footnote-01/BETTY_NOTE.md).
 
 ### Validation recorded
 
-- Verified both exact eligible witnesses at native index time. Released Strict Ask stopped at interpretation_unsupported before native proof or retrieval. Froze twelve cases, budgets, exact citation grading, and private custody before modifications.
-- Released comparison withheld all twelve with interpretation_unsupported. Existing native memorandum links and absent-target control behaved as recorded. Four existing documentary link tests passed.
-- Candidate returned 3/3 authentic scoped answers, 9/9 claim-free controls at the intended stage, zero unsupported claims and zero execution failures.
-- The two existing links and their absent-target control matched exactly. Four existing native link tests passed on baseline and candidate. Retained private score and raw outputs verified by archive extraction.
-- Identified the frozen protocol’s current-guide review-marker mismatch and the first report’s missing historical hash. Registered both as historical with their exact original SHA-256 values. Runtime and first score bytes remain on their tested pins.
+- Verified main at shipped #154 and #156 at its separate draft pin. Recovered three original publisher fragments and froze exact note and reference byte offsets before reader execution.
 
 ### Limitations and blocked checks
 
-- One native question family. Publisher fragment provenance and canonical answer coordinates are distinct. No independent reviewer. Production release remains at main.
+- Same-operator diagnostic. Strict Ask, candidate and fresh results are pending. Production dispatch stays inactive.
 
 ### Next steps
 
-- Verify this exact head remotely and wait for all release gates. Merge and verify Pages if they pass. Run a separate authentically sourced frozen transfer comparison against released main and the unchanged candidate runtime.
+- Run the two frozen questions on shipped #154 and score the native marker and citation evidence separately. Stop if native note mapping is missing.
 
 ## Use this ZIP in your repository
 
