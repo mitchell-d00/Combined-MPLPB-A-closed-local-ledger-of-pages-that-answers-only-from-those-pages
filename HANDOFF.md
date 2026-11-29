@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `024f22fb3a93c327628691ff82f956d0ee5eb029` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `e58386db17fcb41a429a35d910c0a19efdac4f620355b3d5b8c945bb1f71783c`.
+Base commit: `8c570059e50af341f5c1a69ef745090fed5c303c` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `ab2e82c91874b3dfd182f9a0c69554600feb6ed7235c7f845d33fbb04428d8ef`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -20,18 +20,22 @@ Run one authentic-source Concordance test, then merge the verified lab work. Fre
 ### Implemented scope
 
 - [concordance-authentic-01 freeze and Betty Note](evaluation/archival-inspection/concordance-authentic-01/BETTY_NOTE.md).
+- [First authentic score and separate safety replay](evaluation/archival-inspection/concordance-authentic-01/RESULTS.md).
 
 ### Validation recorded
 
 - Six chosen original publisher TEI records, detached exact-span expectations, comparators and discovery acceptance frozen before the first reader execution.
+- Verified six original fragments against the pinned volume; released ranking 6/6 exact witnesses and both chunk arms 3/6. Nine claim-free native withholds and no execution failures. The authentic discovery threshold was missed.
+- Separate synthetic replay passed both late-insertion guards, 23 fixture grades and 82 prior FRUS parity checks.
 
 ### Limitations and blocked checks
 
 - Same-operator development transfer with no independent review. Argus-01 held fresh sealed and NOT_RUN.
+- Authentic transfer remains open. Publisher TEI fragments match original byte ranges; exact passage-to-original transformation is outside this test.
 
 ### Next steps
 
-- Run the authentic and separate synthetic guard comparisons from the freeze; retain first results. Verify #149, then retarget and verify #150.
+- Recover the saved first score and raw output with the pinned Betty Note commands. Confirm sequential #149 and #150 disposition.
 
 ## Use this ZIP in your repository
 

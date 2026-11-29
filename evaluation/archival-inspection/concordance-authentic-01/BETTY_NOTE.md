@@ -56,3 +56,21 @@ PYTHONPATH=".:$v/concordance-01" python "$v/concordance-01/score.py" "$OUT/guard
 
 Export the pinned directories in FREEZE.json into a shared temporary
 dependency root using `git archive PIN PATH | tar -x -C "$DEPS"`.
+
+## Recorded disposition
+
+The freeze was pushed at `8c570059e50af341f5c1a69ef745090fed5c303c`
+before reader execution. The 13 printed pages represented by the six
+record fragments were recovered from the pinned full volume. Each retained
+fragment matched its original volume byte range and SHA-256.
+
+The [first result](RESULTS.md) left authentic transfer open. Released ranking
+found 6/6 exact witnesses. Each chunk arm found 3/6 and the appendix held
+zero hints. There were zero unsupported claims and zero execution failures
+in nine unchanged native calls. Both separate synthetic late-duplicate guards
+passed. See the retained [score and raw evidence checksums](EVIDENCE-SHA256SUMS).
+
+The next executable action is the detached score from the saved raw returns.
+Run `gzip -dc "$p/evidence/first-returns.json.gz" > "$OUT/auth-first.json"`
+followed by the frozen score command above. A future study of publisher-native
+reference routing needs a separate freeze.

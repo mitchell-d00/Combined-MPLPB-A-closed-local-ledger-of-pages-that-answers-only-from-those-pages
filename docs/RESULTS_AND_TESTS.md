@@ -4,6 +4,8 @@ Last reviewed: 2026-11-29.
 
 [Pantheon-03](../evaluation/archival-inspection/pantheon-03/RESULTS.md) retained both exact memorandum links through 1,000 pages. The original 22 replay and the six-case held check have separate comparison records.
 
+[Concordance authentic transfer](../evaluation/archival-inspection/concordance-authentic-01/RESULTS.md) found 6/6 exact projected witnesses with released ranking and 3/6 in either chunk arm. Authentic transfer remains open.
+
 ## Gremlin system map and Al-note relay
 
 [Gremlin](gremlin/README.md) maps tracked ownership, explicit component links,
