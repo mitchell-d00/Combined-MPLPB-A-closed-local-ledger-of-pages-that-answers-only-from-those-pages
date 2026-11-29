@@ -41,3 +41,22 @@ The transfer threshold missed. Both guards stopped before insertion.
 Next step is a retrospective byte audit of the same raw reports and
 recovery of the frozen synthetic mutation checks without another
 archival comparison or adaptation.
+
+## Supplemental scaffold freeze
+
+The first observations were published at
+`c535bda198bdf47fd281b90b85cf71eeed8b6aba`. The recognition scorer and
+first grades remain fixed. A detached byte audit checks all declared
+pointer returns against the same original XML. It does not retry the parser.
+
+An isolated pre-proof inspection reproduced the guard setup problem. An
+HTTP URL as the generated title made the unchanged verifier treat the
+whole authored record as qualified. The native document checks returned
+false even before the adapter. Relative synthetic publisher identities
+leave the authored document witnesses intact. Use relative identities
+`edition/d1` and `edition/d2` in the synthetic manifest and restore the
+prior guard navigation budget of 63,000 characters. Native proof budgets
+stay at 8,000 characters and 12 passages. The two pinned fictional
+questions, memo bodies, mutation point, and conditions stay fixed.
+The real discovery packet stays at 8,000. The adapter file is unchanged.
+Only the two synthetic controls will execute again.

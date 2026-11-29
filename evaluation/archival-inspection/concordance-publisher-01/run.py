@@ -179,7 +179,7 @@ def guards(args, prior, chunks, navigation, argus, tier_score):
             ledger = Path(scratch) / 'ledger'
             sources = deepcopy(test['sources'])
             for number, row in enumerate(sources, start=1):
-                row['original_path'] = f'https://example.invalid/fictional-publisher/d{number}'
+                row['original_path'] = f'edition/d{number}'
             records = prior.prepare(ledger, sources, [])
             adapter = synthetic_manifest(records, sources)
             case = dict(id=test['id'], question=test['question'], seed=sources[0]['id'])
@@ -243,7 +243,8 @@ def main():
     import score_tier as tier_score
 
     runner = {'recognition': recognition, 'discovery': discovery, 'guards': guards}[args.phase]
-    with patch.object(chunks, '_CHUNK_CHARACTERS', 4000), patch.object(navigation, '_MAX_READ', READ['max_chars']):
+    read_limit = navigation._MAX_READ if args.phase == 'guards' else READ['max_chars']
+    with patch.object(chunks, '_CHUNK_CHARACTERS', 4000), patch.object(navigation, '_MAX_READ', read_limit):
         result = runner(args, prior, chunks, navigation, argus, tier_score)
     with args.out.open('x') as stream:
         json.dump(result, stream, ensure_ascii=False, indent=2)

@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `37e51a3c1cde187d8d1ea4320a25b7e27966db0b` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `0c0f5a0685d4ffaff3cb48ffa60b2a4d3dad52808b28b1e6fb81a89fc229397e`.
+Base commit: `c535bda198bdf47fd281b90b85cf71eeed8b6aba` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `df245f89187bc742365499890ccb20890dd33b9fbe9e748491f0456e7f52be53`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -28,6 +28,7 @@ Test one publisher-reference adapter under Al Note 0032. Score printed pointer r
 - Pinned the consumed exact pointer and separate nine-record archival packet, detached score, fixed layout, budget and synthetic mutation expectations before implementation.
 - Recognition freeze rejected extra printed reference reports. The raw focal pointer resolved in the intact state and withheld in the four modified target states.
 - Discovery 10/10 released, 6/10 hints off, 8/10 hints on, zero claims and execution failures. Discovery gate missed. Both first synthetic guards stopped before insertion.
+- Diagnosed the failed synthetic precondition from generated URL headings and the oversized guard chunks under the archival cap. Prospective supplemental setup uses relative synthetic IDs and the original 63000-character navigation cap.
 
 ### Limitations and blocked checks
 
@@ -35,7 +36,7 @@ Test one publisher-reference adapter under Al Note 0032. Score printed pointer r
 
 ### Next steps
 
-- Audit the original pointer reports against publisher bytes. Diagnose and recover the separate synthetic guard with unchanged adapter and frozen native conditions. Preserve the authentic first scores.
+- Audit the stored pointer observations without rerunning recognition. Run only the two synthetic controls with the supplemental setup; preserve the authentic and original guard grades.
 
 ## Use this ZIP in your repository
 
