@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `efd45a8bf1a68bd9d8b6b256f4487fa6f3875046` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `f071dbcc9473c572011aa523e4bc101d970c58823179592744f16909001af9dd`.
+Base commit: `8b93228e8c7867eaf2d924f8186594f9f1733cdd` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `76b42a69a7ff42d409e2f28f555ea86bea94b901ad902f9c0bfb63b72ab0433d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -20,10 +20,14 @@ Run one separate frozen authentic editorial-reference transfer comparison after 
 ### Implemented scope
 
 - [Transfer protocol and sealed packet receipt](evaluation/archival-inspection/editorial-transfer-01/PROTOCOL.md).
+- [First authentic transfer results and public receipt](evaluation/archival-inspection/editorial-transfer-01/RESULTS.md).
 
 ### Validation recorded
 
 - Verified the reviewer’s sealed packet digest without reading its questions or key. The sealer worked independently of the known grammar and outcomes.
+- Verified all 12 exact-head #154 gates, merge tree and remote bytes. GitHub Pages deployed the exact merge. The downloaded wheel and browser reader match it; native positive and withdrawn smoke passed.
+- Single separate held comparison retained: 0/3 exact positives in either arm, both controls withheld, and downstream proof stages were unreached. Exact ranking and three existing memorandum contracts matched.
+- Replayed the detached first score exactly from both private custody archives.
 
 ### Limitations and blocked checks
 
@@ -31,7 +35,7 @@ Run one separate frozen authentic editorial-reference transfer comparison after 
 
 ### Next steps
 
-- Wait for #154 exact-head checks, merge and verify its live deployment. Run the pre-release and released runtimes once against the frozen packet, score and retain both first outputs.
+- Keep the #154 original result and the independent wording transfer on their separate evidence pins. Use the receipt and custody readback to recover the first score.
 
 ## Use this ZIP in your repository
 
