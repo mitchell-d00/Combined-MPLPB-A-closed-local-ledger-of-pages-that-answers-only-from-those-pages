@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `812e4fc4ce9d99c5ff33891e665ccd263b650e34` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `8fcdad2c52c9a8dbe74b52a3da4dcde70bd6231c08cdd938f1147d20405c8e0d`.
+Base commit: `af2193052e49dc7b2361bae9ab46f04245f25fe6` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `ed1e5db84a787e861d6eff7c9c7409c9baf3468c3ee023b367a5cb5bf63032df`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -21,10 +21,14 @@ Freeze one matched comparison on a new authentic packet. Both paths start with t
 
 - [Search plus Concordance freeze](evaluation/archival-inspection/search-concordance-01/PROTOCOL.md).
 - [Routing candidate and replay commands](evaluation/archival-inspection/search-concordance-01/BETTY_NOTE.md).
+- [First result, witness dispositions and custody receipts](evaluation/archival-inspection/search-concordance-01/RESULTS.md).
 
 ### Validation recorded
 
 - Verified the held packet archive and its detached key in workspace custody. Pinned the matched budget, one-hop rule, retention and gain threshold before implementation or retrieval.
+- Search 10/11 and combined 11/11. One added, ten retained, zero displaced; discovery gate missed. Native parity on all seven questions with zero unsupported claims and zero execution failures.
+- Both inherited synthetic late-duplicate controls passed after the same native target checks. Reproduced the unchanged #152 first scores from retained returns.
+- Verified the private first returns, grader and synthetic guard output by archive extraction and byte comparison.
 
 ### Limitations and blocked checks
 
@@ -32,7 +36,7 @@ Freeze one matched comparison on a new authentic packet. Both paths start with t
 
 ### Next steps
 
-- Archive the pinned lab source, verify packet custody digests, execute one first matched comparison and the two supplemental #152 guards, then score independently.
+- Use the detached score command to recover the original grades. Preserve the measured disposition and leave the adapter lab-only.
 
 ## Use this ZIP in your repository
 

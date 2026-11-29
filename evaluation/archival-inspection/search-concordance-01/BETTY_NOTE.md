@@ -30,3 +30,19 @@ python "$p/run.py" --packet "$PRIVATE/fresh" --deps "$d" --scratch "$SCRATCH" --
 python "$p/score.py" "$PRIVATE/grading/key.json" "$OUT/first.json" "$OUT/score.json"
 python "$d/concordance-publisher-01/run.py" guards --deps "$d" --scratch "$SCRATCH" --out "$OUT/guard.json"
 ```
+
+## Applied lab disposition
+
+The first run at `af2193052e49dc7b2361bae9ab46f04245f25fe6`
+added SC03-W2, preserved all ten search successes and displaced none.
+The formal discovery gate missed its required two gains across two
+questions. The native gate and both separate late-duplicate controls
+passed. [Results](RESULTS.md) and [receipt](evidence/receipt.json)
+include each witness disposition, work measurements and hashes.
+
+The first raw returns and the detached key were copied into workspace
+custody, extracted, and compared. Recover `frozen-packet.tar.gz` and
+`first-returns.tar.gz` from the Search plus Concordance custody directory.
+Open the result with the detached `score.py` command above to reproduce
+the first score without rerunning the archival comparison. The lab stops
+at this first result. The flat reader stays deployed.
