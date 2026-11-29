@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `d76a4b7e6ef28fe2f060e4231b01530246522c3d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `f3481a0a958f8229322c726cf1ca543ef7ab694ee09265568a61c598a07d09ca`.
+Base commit: `fd83d74d02673b8607c7ac0136cf3891477a5be0` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `01ec219ae0bb92728f2086304a591f33f000a65a79442bd3c8e5b057ac01834c`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Give Betty the next sprint after the Pantheon-01 scale results.
+Note the 44-answer Pantheon engineering target as Al in goals.
 
 ### Implemented scope
 
-- Coordinates Pantheon-02 in Al Note 0024.
+- Adds the open Pantheon proof-preservation goal to the Al Notes index.
 
 ### Validation recorded
 
-- Verified released main, the pinned Pantheon-01 results, the original runner limits and the native literal proof path.
+- Linked the pinned Pantheon-01 report and the Pantheon-02 diagnostic in Al Note 0024.
 
 ### Limitations and blocked checks
 
-- The intermediate proof thresholds are pending the new diagnostic. First results remain at their recorded scope.
+- The 1,000-page proof-preservation goal remains open. The 515-page external ranking result retains its own scope.
 
 ### Next steps
 
-- Betty freezes and runs a separate intermediate-prefix diagnostic on the same reader and corpus order.
+- Betty measures the first proof losses under the existing Pantheon-02 assignment.
 
 ## Use this ZIP in your repository
 

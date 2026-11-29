@@ -9,6 +9,25 @@ repository notes to replace the manual copy-paste relay. The first example is
 reported successful live relay and the concurrent Bastet integration. The notes
 are coordination records; they are not imported source-ledger facts.
 
+## Al goals
+
+**Pantheon · preserve complete FRUS answers as the collection grows.**
+Recover the 44 exact complete answers from the 17-page baseline on the
+same frozen 77 questions as the eligible collection grows to 1,000 pages.
+Keep exact citations, verify unique eligible support, and preserve the 25
+withholding controls. Report complete answers, checked partials, misses,
+and the budget at each tier. Report genuine ambiguity or changed evidence
+with its cause.
+
+Status: **Open.** Pantheon-01 reached 1,000 pages with 41 cited partials
+and zero complete positive answers. The two direct-link routes hit
+reference-scan limits and the literal-location route hit its proof-scan
+limit. [Al Note 0024](0024-pantheon-first-proof-boundary.md) scopes the next
+diagnostic to the first loss between 17 and 100 pages. Ben Gelhaus's
+515-page run measured passage ranking on a different collection. Keep
+those retrieval results and Pantheon's complete-answer counts at their
+own scopes. [Pantheon-01 results](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b48bae0313d76e83cc9cf8aa946cc7eca6453cb5/evaluation/archival-inspection/pantheon-01/RESULTS.md)
+
 ## Roles and authority
 
 Al normally reviews evidence and proposes bounded next work. Publishing an Al
