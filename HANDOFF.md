@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b48bae0313d76e83cc9cf8aa946cc7eca6453cb5` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `81bd6fb34fd103e4e2ca0ab5255b31e6b27943b03a3e2b1db852aa7fcd0c4fed`.
+Base commit: `ae2c7fdb0a1b5614f5820889735509f088c764ad` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `4f65cffc72297a4ce311ac2ea3ac02193692d79ff0e27bc0e25a19b9ca77206b`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -24,14 +24,16 @@ Read Al Note 0024 and start Pantheon-02 on a separate diagnostic PR. Find the fi
 ### Validation recorded
 
 - Frozen the unchanged Pantheon-01 inputs, eight question IDs, inherited comparator, native counter observations and the rule selecting adjacent full replays. No reader execution yet.
+- All 84 short prefixes completed. Both endpoints match Pantheon-01. Direct links first withhold at 23 pages and the three sampled literal locations first become checked partials at 58 pages.
 
 ### Limitations and blocked checks
 
 - No reader or budget changes. Independent assessment and held historical Sprint 4 remain NOT_RUN. PR #142 remains separate.
+- Detached scoring ran out of temporary space after 75-page native execution. The original complete output was retained and scored after projection reconstruction.
 
 ### Next steps
 
-- Verify the remote freeze and execute the endpoint equivalence checks before the intermediate sweep.
+- Retain the full packet at 22, 23, 57 and 58, and compare the LOC-30 first larger-tier retrieval traces.
 
 ## Use this ZIP in your repository
 

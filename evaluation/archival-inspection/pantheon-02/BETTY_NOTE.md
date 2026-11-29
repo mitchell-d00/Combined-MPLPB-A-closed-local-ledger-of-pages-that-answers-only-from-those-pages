@@ -23,3 +23,9 @@ PYTHONPATH="$wheel" python sweep.py full --out /tmp/pantheon-02-replay --scratch
 ```
 
 Independent historical and semantic review and held historical Sprint 4 stay `NOT_RUN`. PR #142 remains separate. Production dispatch stays inactive.
+
+## First sweep checkpoint
+
+All 84 eight-question prefixes completed and both original endpoints matched. The two direct links first withheld at 23 pages as the reference count rose from 844 to 1,075 lines. The three literal targets first became checked partials at 58 pages. The literal verifier reached 200,000 characters and observed 989 statement units.
+
+At 75 pages, the native returns were complete and the detached scoring stage ran out of temporary storage. The first raw result survived. Verified its eight stored answers and ledger footer, rebuilt the projection through the original assembler, and graded the saved output with the original scorer. The recovery then ran 76–99 through the frozen wrapper with intact endpoint returns. See the [recovery script](recover.py) and [first outputs, logs and boundary selection](EVIDENCE-SHA256SUMS).
