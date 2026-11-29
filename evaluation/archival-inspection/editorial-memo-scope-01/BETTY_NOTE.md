@@ -18,3 +18,24 @@ are pinned in [FREEZE.json](FREEZE.json). The separate reviewer used
 only public FRUS TEI and its canonical projection. The implementer
 has the fresh seal and counts. No fresh wording, witness span, or
 expected answer was opened at this checkpoint.
+
+## Candidate
+
+The combined freeze is `0dba81595882ccf02f102941304b3ff9e7df21ec`.
+The candidate binds author, recipient, printed date and literal subject
+from one complete outgoing editorial question. It verifies those fields
+on the eligible source before the existing pointer and target proof.
+No fresh question or key was opened while writing this candidate.
+
+From an extracted candidate, use [pinned Pantheon helpers](FREEZE.json)
+and the private development or fresh operator directory:
+
+```sh
+p=evaluation/archival-inspection/editorial-memo-scope-01
+d="$DEPS/evaluation/archival-inspection/pantheon-01"
+PYTHONPATH=. python "$p/run.py" --packet "$PACKET" --deps "$d" --scratch "$SCRATCH" --out "$OUT/candidate.json"
+python "$p/score.py" "$KEY" "$OUT/released.json" "$OUT/candidate.json" "$OUT/score.json"
+```
+
+Capture both first returns before opening the fresh key. Replay #154
+through its original runner and compare the saved answer contracts.

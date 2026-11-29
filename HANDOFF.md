@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a9d4e0604ff70bfe9a16bbe24f88e90d9ca2cecd` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `295fe3b7d42f3ff3b4896a2c632ddae0176351b9caa7bc6f6e24bc30f695df7a`.
+Base commit: `0dba81595882ccf02f102941304b3ff9e7df21ec` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `544e8fd652b536529132bdcf482a109346dcf95cb634ae811b3237f6268a87e7`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -21,11 +21,13 @@ Diagnose the three #155 misses with faithful wording pairs and fixed source stat
 
 - [Editorial wording protocol](evaluation/archival-inspection/editorial-memo-scope-01/PROTOCOL.md).
 - [Consumed diagnostic receipt](evaluation/archival-inspection/editorial-memo-scope-01/evidence/diagnostic-receipt.json).
+- [Candidate scope binding and resume commands](evaluation/archival-inspection/editorial-memo-scope-01/BETTY_NOTE.md).
 
 ### Validation recorded
 
 - Two faithful canonical rewrites proved their references on the released reader with exact three-span citations. A third request requires corroboration of a specific proposal and has no faithful pointer-only rewrite. The original #155 score is retained.
 - Verified independent fresh seal for two authentic positives, withdrawal and author attribution. Kept the questions and key in private custody. Released baseline withheld on all 15 development cases.
+- Implemented only the descriptive memorandum source binding. Existing verifier witnesses, ranking and budgets remain unchanged. Held questions and witness key were unopened at implementation.
 
 ### Limitations and blocked checks
 
@@ -33,7 +35,7 @@ Diagnose the three #155 misses with faithful wording pairs and fixed source stat
 
 ### Next steps
 
-- Implement the bounded scope binding, archive and verify one candidate, run development and preserved contracts, then open the held packet for its first comparison.
+- Archive and verify the exact candidate. Run the development and #154 preservation comparisons. Open the sealed fresh packet only after those stages pass and retain its first results.
 
 ## Use this ZIP in your repository
 

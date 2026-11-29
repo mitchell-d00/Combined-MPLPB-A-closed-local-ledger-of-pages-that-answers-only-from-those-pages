@@ -57,3 +57,40 @@ def request(question):
     if not m:m=re.fullmatch(r'What did (.+?) instruct (.+?) to do',q,re.I)
     if m:return result('instruction',actor=m[1],recipient=m[2],object=None)
     return None
+
+
+_EDITORIAL_DESTINATION = (
+    r'(?:which|what) (?:other )?(?:document|record) '
+    r'(?:do the (?:publication |FRUS )?editors '
+    r'(?:cite|cross-reference|point (?:readers |us )?to|refer (?:readers |us )?to|direct (?:readers|us) to)'
+    r'|does the editorial note cite)'
+)
+_MEMO_QUESTIONS = tuple(re.compile(pattern, re.I) for pattern in (
+    rf'(?:In|Within) (?P<scope>.{{1,520}}), {_EDITORIAL_DESTINATION}\??',
+    rf'{_EDITORIAL_DESTINATION} (?:in|from) (?P<scope>[^?]{{1,520}})\??',
+))
+_MEMO_AUTHOR = r'(?P<author>[^,?]{1,100}?)'
+_MEMO_RECIPIENT = r'(?P<recipient>[^,?]{1,120}?)'
+_MEMO_DAY = r'(?P<written>[A-Za-z]{3,9} [0-9]{1,2}(?:,? [0-9]{4})?)'
+_MEMO_SUBJECT = r'(?:about|on|concerning|regarding) (?P<subject>[^,?]{1,180})'
+_MEMO_SCOPES = tuple(re.compile(pattern, re.I) for pattern in (
+    rf'{_MEMO_AUTHOR}[’\']s {_MEMO_DAY} (?:memo|memorandum) to {_MEMO_RECIPIENT} {_MEMO_SUBJECT}',
+    rf'(?:the )?(?:memo|memorandum) from {_MEMO_AUTHOR} to {_MEMO_RECIPIENT} dated {_MEMO_DAY} {_MEMO_SUBJECT}',
+    rf'(?:the )?{_MEMO_DAY} (?:memo|memorandum) from {_MEMO_AUTHOR} to {_MEMO_RECIPIENT} {_MEMO_SUBJECT}',
+))
+
+
+def editorial_memo_scope(question):
+    """Bind a complete outgoing editorial request to printed memo fields."""
+    normalized = ' '.join(question.strip().split())
+    if len(normalized) > 600:
+        return None
+    for request in _MEMO_QUESTIONS:
+        match = request.fullmatch(normalized)
+        if match:
+            for form in _MEMO_SCOPES:
+                if scope := form.fullmatch(match['scope']):
+                    fields = scope.groupdict()
+                    if all(slot(value) for value in fields.values()):
+                        return fields
+    return None
