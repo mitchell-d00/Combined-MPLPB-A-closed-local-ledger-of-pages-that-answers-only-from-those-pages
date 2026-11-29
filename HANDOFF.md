@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c1a6d98e9838aaa68997ba99a778c0c1636f660f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `58db08c2f30f5b6a67bff02a92545bd9e6022a2e89d71df092cbfcf1beb98c09`.
+Base commit: `636e7443cdb240ca041de91a6db4d7a98172a7da` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `105f47733542bf197edffb2fa9d56a57c4dcc33d251e286b4ee9f354e99a8cdb`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Can we do that
+The next useful comparison is search alone versus search plus Concordance, under a shared total budget.
 
 ### Implemented scope
 
-- Al Note 0032 scopes separate recognition and witness-discovery measurements after the retained authentic-source miss.
+- Al Note 0033 proposes a bounded ordinary-search and publisher-reference comparison with one total budget.
 
 ### Validation recorded
 
-- Verified main 895b2f4c, both lab merge pins, #151 at a549a7c0, its audited first result and freeze, and the pinned publisher XML pointer from d113 to d114.
+- Verified main 895b2f4c, the #151 and #152 draft pins and results, and the earlier D12 matched-budget discovery comparison.
 
 ### Limitations and blocked checks
 
-- The new follow-up remains proposed. The consumed packet found zero hints and leaves authentic transfer open.
+- Combined search and Concordance remain proposed. Original recognition grades, authentic transfer results and the Argus-01 held packet retain their own pins.
 
 ### Next steps
 
-- Betty freezes one publisher-pointer recognition diagnostic and a separate held discovery comparison.
+- Betty freezes a single search-first routing policy and compares the two paths at matched budgets, preserving native checks.
 
 ## Use this ZIP in your repository
 

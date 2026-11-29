@@ -200,3 +200,6 @@ collection workflow and a bounded exact-witness resume experiment.
 
 [Note 0032](0032-concordance-publisher-reference-recognition.md) separates
 publisher-reference recognition from discovery on authentic sources.
+
+[Note 0033](0033-search-plus-concordance.md) proposes a common-budget
+comparison of released search with and without a Concordance follow-up.
