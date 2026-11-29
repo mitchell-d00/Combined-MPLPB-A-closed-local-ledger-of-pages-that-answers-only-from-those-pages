@@ -209,3 +209,6 @@ question and proof experiment for an explicit editorial reference.
 
 [Note 0035](0035-editorial-question-transfer-diagnosis.md) assigns a
 meaning-preserving wording diagnosis after the first editorial transfer miss.
+
+[Note 0036](0036-exact-editorial-footnote.md) records the #156 result and
+scopes a separate test for selecting one exact editorial footnote.

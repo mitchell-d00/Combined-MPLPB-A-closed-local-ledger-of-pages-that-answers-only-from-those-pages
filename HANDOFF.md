@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `6a4e11c33f6284d14534ac485a6f7e77294bc772` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `18afb45542cbf88c6e1466908a5fc7abc61cc929f6dd1c81cc5340d2c09d693b`.
+Base commit: `3c17fcb4a7141d7a340da8483eeacd93eceb5362` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `a829ab6b230f2d87abe63e64f376d8289690293db5198737ad34dbfce9e2b27b`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Give her next sprint I want to figure it out
+I’ll let her finish and we will start her cooking she just finished as I typed this
 
 ### Implemented scope
 
-- Al Note 0035 assigns a bounded diagnosis of unfamiliar editorial wording and a conditional one-rule reader sprint.
+- Al Note 0036 records the #156 development and fresh dispositions and sets a separate exact-footnote experiment.
 
 ### Validation recorded
 
-- Verified shipped main 824d28ce, Betty’s #155 report at 021f0d21, and the three shipped whole-question forms and existing proof checks.
+- Verified shipped main 824d28ce, Betty’s #156 report at 084a12d6, and the current FRUS projector, source units and editorial verifier.
 
 ### Limitations and blocked checks
 
-- The cause of each wording miss and the native proof result on a meaning-preserving alternate question are unmeasured. Keep the original transfer grade.
+- The selected-note experiment is proposed. #156 retains its first fresh recognition misses and stays draft.
 
 ### Next steps
 
-- Betty runs paired wording diagnostics in approved custody, freezes one general change if justified, and stops at any separate proof blocker.
+- Betty freezes one authentic two-note comparison and traces the projection, note selection and native proof before any bounded change.
 
 ## Use this ZIP in your repository
 
