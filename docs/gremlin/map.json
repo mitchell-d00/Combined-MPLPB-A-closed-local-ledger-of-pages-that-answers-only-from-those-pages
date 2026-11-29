@@ -1,7 +1,7 @@
 {
   "schema": "gremlin-map-v1",
-  "reviewed_on": "2026-11-27",
-  "inspected_revision": "db5c5680a22b7f3c08288bc0e06e3d221614a2dc",
+  "reviewed_on": "2026-11-29",
+  "inspected_revision": "fc3c6550c3accc7ba1391295c180a33d5182abe4",
   "meaning": "Maintenance index. Links and impact hints confer no evidence, release status or authority.",
   "tracked_paths": 77716,
   "pathset_sha256": "6f63a17310dde9954514af0b8e9b58459e1ee461dab14fbdeba73f0872376115",
@@ -136,6 +136,33 @@
       "content_sha256": "cd3a1114717290ecff1945c7c809a1a1e7a09912b20855411a1a2e2f5a980c65"
     },
     {
+      "id": "chronos",
+      "label": "Chronos timeline lab",
+      "scopes": [
+        "project",
+        "experiment"
+      ],
+      "status": "read-only lab",
+      "paths": [
+        "test_tools/chronos.py",
+        "docs/chronos"
+      ],
+      "evidence": [
+        {
+          "path": "docs/chronos/README.md",
+          "sha256": "68c748f1286d5f99996b6fedd1d2653b294a77fd7fb3c1b471ac3e7cbdef9043"
+        },
+        {
+          "path": "docs/TRACK_WORK_AND_EVIDENCE.md",
+          "sha256": "e3a14dc70cd8e19453c7539a583835d1f367b13d6282ea761393d8ce42934ee1"
+        }
+      ],
+      "note": "Project milestones and source-reported events have distinct timeline roles. The catalog and original receipts retain their own authority.",
+      "kind": "component",
+      "tracked_files": 23,
+      "content_sha256": "b7f8afe3e9f43f6155b50a12887c1b43fb9076028198ec4eabc73536a92e096d"
+    },
+    {
       "id": "cryptid-programme",
       "label": "Cryptid reader programme",
       "scopes": [
@@ -170,7 +197,7 @@
       "note": "Ownership is not a minimal runtime/package manifest.",
       "paths": [],
       "tracked_files": 415,
-      "content_sha256": "27d3ac314525e61d4267c71cf62930badff28683e5d91cccc0684343051bb6c4",
+      "content_sha256": "86189834f9d563801bda7cd9982e99e18d3f86bbb003513251d4c432c16fee77",
       "evidence": [
         {
           "path": "docs/departments/delivery-operations.md",
@@ -288,13 +315,13 @@
       "evidence": [
         {
           "path": "docs/gremlin/README.md",
-          "sha256": "26cf2f992e0751c15acd7187c413d68549a19924abe500387b023862d95f25ce"
+          "sha256": "adb2db8b2ccabea21115576c6df2300b677028d64d2f482edfe14352665e3d42"
         }
       ],
       "note": "Maintenance graph and change-review hints; no effect authority or exhaustive dependency claim.",
       "kind": "component",
       "tracked_files": 8,
-      "content_sha256": "3e3d9b714f000d38c76aa8a3c61a45306a640e680ff53f9ee8b026a995e9eeec"
+      "content_sha256": "e7268ae0ad32ffec0ca53395622b1329200db5484874557e3f92d5c396556d82"
     },
     {
       "id": "handoff",
@@ -376,6 +403,32 @@
       "kind": "component",
       "tracked_files": 17,
       "content_sha256": "bfbbb52c9be1b5d572d887ab0dce86aa2554127f660c111f77438ba8f4581142"
+    },
+    {
+      "id": "instruction-record-01",
+      "label": "Native instruction to disposable Git lab",
+      "scopes": [
+        "project",
+        "experiment"
+      ],
+      "status": "lab-only",
+      "paths": [
+        "evaluation/egyptian-gods/instruction-record-01"
+      ],
+      "evidence": [
+        {
+          "path": "evaluation/egyptian-gods/instruction-record-01/README.md",
+          "sha256": "d7373956a4e7528e2982b3d7a255dda9eeb428955d43925b89222b5e37aea30d"
+        },
+        {
+          "path": "evaluation/egyptian-gods/instruction-record-01/CONTRACT.md",
+          "sha256": "4f63027ad5448170446131f9664a75afcd01327a7fb1fcc1cb25d8feb32cb121"
+        }
+      ],
+      "note": "Projects the checked instruction into an exact bound record and exercises Heka. Authorization and verification retain separate stages.",
+      "kind": "component",
+      "tracked_files": 18,
+      "content_sha256": "3290b0922763072094302fe83ccdb63ea76b325a57f671f28594aa3d2732f705"
     },
     {
       "id": "intake-research",
@@ -1106,7 +1159,7 @@
       "scope_from_index": "Project-maintenance map for components, typed links, data, experiments and revisit conditions; no reader or effect-support claim.",
       "status_from_index": "Nine local maintenance boundary tests passed after correcting a fixture-only missing department entry. Repository-scale and extracted-candidate checks recorded in the Gremlin PR report. Independent assessment and relay benefit NOT_RUN. Chronos first slice passed 12/12 frozen software controls and both clean-checkout bidirectional routes, with 49 focused preservation tests. Independent and human assessments remain NOT_RUN.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "b812158bfd28d174f0af433a0e0e5785078a8e398448e404ae38317739ebb9f4",
+      "content_sha256": "933408056f49795a7e5a6cfde0a54a8a386bb740a5f53b1e6cd59662763caa51",
       "evidence": [
         {
           "path": "docs/results.json",
@@ -3128,7 +3181,7 @@
       "note": "A test path is not a passing or independent measurement.",
       "paths": [],
       "tracked_files": 76537,
-      "content_sha256": "8503e4aa2806718d93afe4f8373a5cf9096578d798945ae382de9c8009f71bb9",
+      "content_sha256": "0a18891b7062e41ea126c6d78b2c1bb5ffaeaababebba963cf87ae3152ff2eaf",
       "evidence": [
         {
           "path": "docs/departments/testing-evaluation.md",
@@ -3415,6 +3468,82 @@
       "note": "Some configured resources participate; this is not an all-files packaging assertion."
     },
     {
+      "from": "chronos",
+      "to": "gremlin",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        {
+          "path": "test_tools/chronos.py",
+          "sha256": "8dd3004aacea5b7d6503c47e0e1798b803673acf8056653e0f11bbfc5d41f2fd"
+        },
+        {
+          "path": "docs/TRACK_WORK_AND_EVIDENCE.md",
+          "sha256": "e3a14dc70cd8e19453c7539a583835d1f367b13d6282ea761393d8ce42934ee1"
+        }
+      ],
+      "note": "Chronos reads Gremlin component IDs and its snapshot for reciprocal navigation and freshness."
+    },
+    {
+      "from": "chronos",
+      "to": "reader",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        {
+          "path": "test_tools/chronos.py",
+          "sha256": "8dd3004aacea5b7d6503c47e0e1798b803673acf8056653e0f11bbfc5d41f2fd"
+        },
+        {
+          "path": "mplpb_work/historical_verifier.py",
+          "sha256": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a"
+        },
+        {
+          "path": "docs/chronos/ACCEPTANCE.json",
+          "sha256": "b66192c281e8015311805029c6bc145e6c1e241c18db235416aafbb28edc8b9b"
+        }
+      ],
+      "note": "Source-timeline reads use the native reader and recheck current eligibility before releasing a pinned witness."
+    },
+    {
+      "from": "chronos",
+      "to": "reference-data",
+      "kind": "uses_data",
+      "basis": "source",
+      "evidence": [
+        {
+          "path": "docs/chronos/catalog.json",
+          "sha256": "13b307c39ce6dc040445ba96f5065e892a0ccd14d79b668d2acef9a267d60e99"
+        },
+        {
+          "path": "evaluation/archival-inspection/frus-correspondence-01/source-map.json",
+          "sha256": "7d1a3413daf6ddc7193aad96e75dcef371158435a8a94be994ff2d589a15831d"
+        }
+      ],
+      "note": "The original source-timeline example and the Pantheon FRUS core both point to the public correspondence projection."
+    },
+    {
+      "from": "cryptid-programme",
+      "to": "study:god-cryptid-closure",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "evaluation/god-cryptid-closure/RESULTS.md",
+          "sha256": "b8090ada2371003324201b2b804552c3c866092e68b337ad9f0546b9b266135f"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/pins.json",
+          "sha256": "dba30ad5263510e428338de852c97284922dd90dcbb2f58b4fe22394720c8e67"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/reader_matrix.py",
+          "sha256": "cab2344d9453cf888db4788b3696e857f773754cb3c8b9f686cf0db951c6fb2f"
+        }
+      ],
+      "note": "F05 and Wampus share source-grounding checks. F05 retains named writer scope and Wampus tests a generic source adjunct. Each case retains its own outcome."
+    },
+    {
       "from": "delivery-operations",
       "to": "study:cryptid",
       "kind": "tested_by",
@@ -3506,6 +3635,27 @@
       ]
     },
     {
+      "from": "egyptian-programme",
+      "to": "study:god-cryptid-closure",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "evaluation/god-cryptid-closure/RESULTS.md",
+          "sha256": "b8090ada2371003324201b2b804552c3c866092e68b337ad9f0546b9b266135f"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/pins.json",
+          "sha256": "dba30ad5263510e428338de852c97284922dd90dcbb2f58b4fe22394720c8e67"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/evidence/readers-retry-score.json",
+          "sha256": "82e5c9bf5717ea418994c713df3af7da7d216a93190a1675ada74984caf19efa"
+        }
+      ],
+      "note": "The same closure harness records attribution, denial and instruction conditions with their own stage results."
+    },
+    {
       "from": "future-effect-adapters",
       "to": "restart-store",
       "kind": "possible_reuse",
@@ -3530,6 +3680,27 @@
         }
       ],
       "note": "The integrated lane uses the pinned unchanged Heka bridge."
+    },
+    {
+      "from": "greek-effect-sprint",
+      "to": "study:god-cryptid-closure",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "evaluation/god-cryptid-closure/RESULTS.md",
+          "sha256": "b8090ada2371003324201b2b804552c3c866092e68b337ad9f0546b9b266135f"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/pins.json",
+          "sha256": "dba30ad5263510e428338de852c97284922dd90dcbb2f58b4fe22394720c8e67"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/evidence/apollo-ares-first.json",
+          "sha256": "d627a261da0342174c2233558c912da55763d3f0c0c75cadfabb0df80b1e7544"
+        }
+      ],
+      "note": "The closure runs receipt provenance and scoped revocation together at a declared admission boundary, with separate first traces."
     },
     {
       "from": "gremlin",
@@ -3622,6 +3793,27 @@
       "note": "Lab-only composition using the unchanged pinned interface."
     },
     {
+      "from": "heka-01",
+      "to": "study:god-cryptid-closure",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "evaluation/god-cryptid-closure/RESULTS.md",
+          "sha256": "b8090ada2371003324201b2b804552c3c866092e68b337ad9f0546b9b266135f"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/pins.json",
+          "sha256": "dba30ad5263510e428338de852c97284922dd90dcbb2f58b4fe22394720c8e67"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/evidence/instruction-record-first.json",
+          "sha256": "d33724e22890c91d8c95b32965740095b4fcc0338c5f1b04d3eaa45a0544f623"
+        }
+      ],
+      "note": "The closure replays the instruction-record payload through competing writes and interruption, with durable outcomes scored separately."
+    },
+    {
       "from": "hermes-02",
       "to": "heka-01",
       "kind": "depends_on",
@@ -3633,6 +3825,61 @@
         }
       ],
       "note": "Lab operand seam uses the unchanged Heka comparison and writer."
+    },
+    {
+      "from": "instruction-record-01",
+      "to": "heka-01",
+      "kind": "depends_on",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "evaluation/egyptian-gods/instruction-record-01/README.md",
+          "sha256": "d7373956a4e7528e2982b3d7a255dda9eeb428955d43925b89222b5e37aea30d"
+        },
+        {
+          "path": "evaluation/egyptian-gods/instruction-record-01/CONTRACT.md",
+          "sha256": "4f63027ad5448170446131f9664a75afcd01327a7fb1fcc1cb25d8feb32cb121"
+        }
+      ],
+      "note": "The instruction lab reuses the Heka boundary for separate authorization and disposable Git."
+    },
+    {
+      "from": "intake-research",
+      "to": "ledger",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        {
+          "path": "mplpb_work/candidate_workspace.py",
+          "sha256": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290"
+        },
+        {
+          "path": "mplpb_combined/ledger.py",
+          "sha256": "a2c65367cabb1ff1c981ebac06cd3f8f998cd3d5e155aaf951d7a2fed9d02163"
+        }
+      ],
+      "note": "Candidate workspace original review uses the ledger serving view. Processed candidates carry a separate review status."
+    },
+    {
+      "from": "intake-research",
+      "to": "reader",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        {
+          "path": "mplpb_work/candidate_workspace.py",
+          "sha256": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290"
+        },
+        {
+          "path": "mplpb_answers/passages.py",
+          "sha256": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb"
+        },
+        {
+          "path": "docs/SORTER_REVIEW_OPTIONS.md",
+          "sha256": "d96b9514a44a0ea3525b22ca9fd2adbcad3e3d59116d3e8711866ac9cba33e42"
+        }
+      ],
+      "note": "The optional candidate workspace uses the native passage index and reader for eligible-original review. Sorter suggestions remain candidates."
     },
     {
       "from": "intake-research",
@@ -3893,6 +4140,27 @@
           "sha256": "9e52101201f9df14581f4e0012a0c558645f5e9addc607778d6bdfbeaf23ea7d"
         }
       ]
+    },
+    {
+      "from": "ledger",
+      "to": "testing-evaluation",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "tests/test_status_authority.py",
+          "sha256": "62b086aac7c354802556cc2418d269a0a5640639bfe8ed151b5a12aebd066f48"
+        },
+        {
+          "path": "mplpb_combined/ledger.py",
+          "sha256": "a2c65367cabb1ff1c981ebac06cd3f8f998cd3d5e155aaf951d7a2fed9d02163"
+        },
+        {
+          "path": "docs/gremlin/README.md",
+          "sha256": "adb2db8b2ccabea21115576c6df2300b677028d64d2f482edfe14352665e3d42"
+        }
+      ],
+      "note": "PR #1 fixes which successor can retire a predecessor. Preserve the invalid, unpinned and withdrawn source controls when extending eligibility-dependent lookup."
     },
     {
       "from": "native-distribution",
@@ -4624,6 +4892,27 @@
     },
     {
       "from": "reader",
+      "to": "study:reference-corpus-reproduction",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "tools/verify_reference_evidence.py",
+          "sha256": "19235d3626067b82050b1322314faab786f375aa07b640c3f461cae8b3a105da"
+        },
+        {
+          "path": "evaluation/reference-corpus-reproduction/replay.json",
+          "sha256": "675a789354d79993ed253cd7444d31c562de8d6a8d02892c0a956d705bb747a4"
+        },
+        {
+          "path": "docs/TEST_INDEX.md",
+          "sha256": "14004a26f118aa365cfccfa3e7ea66c676b28e3a9b6e2d013af73659c0ca6181"
+        }
+      ],
+      "note": "PR #27 and #29 retain a cumulative corpus and its per-stage source checks. Its authored fixture is separate from Pantheon historical scale."
+    },
+    {
+      "from": "reader",
       "to": "study:relation-graph",
       "kind": "tested_by",
       "basis": "documentation",
@@ -4715,6 +5004,27 @@
     },
     {
       "from": "reader",
+      "to": "study:sorter-first-originals",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "tests/test_witness_admission.py",
+          "sha256": "852305ca978e2feb203042636be5d1ce7a29731ff58489702838ff8a77558755"
+        },
+        {
+          "path": "docs/PASSAGE_ADMISSION.md",
+          "sha256": "2501dd1b1751693d82088d8bad0096697f4b0dec3f151c596a5d240145508eeb"
+        },
+        {
+          "path": "evaluation/sorter-first-originals/2026-11-18-witness-admission-final/REPORT.md",
+          "sha256": "16627f82a906f49d6d24b4db7f9c46a6393f2245f6e31311e9c45f5b64e5435a"
+        }
+      ],
+      "note": "PR #52 exercised atomic original-witness budgets, H05 preservation, duplicate charging and counterevidence when candidate discovery used a different order."
+    },
+    {
+      "from": "reader",
       "to": "study:source-tags",
       "kind": "tested_by",
       "basis": "documentation",
@@ -4792,6 +5102,307 @@
       "note": "Extension reuses the frozen canary; original controller remains separately retained."
     },
     {
+      "from": "restart-store",
+      "to": "study:god-cryptid-closure",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "evaluation/god-cryptid-closure/RESULTS.md",
+          "sha256": "b8090ada2371003324201b2b804552c3c866092e68b337ad9f0546b9b266135f"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/pins.json",
+          "sha256": "dba30ad5263510e428338de852c97284922dd90dcbb2f58b4fe22394720c8e67"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/evidence/hestia-first.json",
+          "sha256": "02a9f0b33c55d6f35ab5ec4cf66e100fac30af30cafc8bca3147cae543531709"
+        }
+      ],
+      "note": "Hestia checks damaged or unavailable storage and distinguishes an observed Git change from a durable completion."
+    },
+    {
+      "from": "study:archival-inspection",
+      "to": "ledger",
+      "kind": "possible_reuse",
+      "basis": "proposal",
+      "evidence": [
+        {
+          "path": "tests/test_status_authority.py",
+          "sha256": "62b086aac7c354802556cc2418d269a0a5640639bfe8ed151b5a12aebd066f48"
+        },
+        {
+          "path": "mplpb_combined/provenance_gate.py",
+          "sha256": "c85250cb1895e820159125a26a7b5cfa9bf5ca51e7cd918a78a99d8bcbdf2e25"
+        },
+        {
+          "path": "docs/gremlin/README.md",
+          "sha256": "adb2db8b2ccabea21115576c6df2300b677028d64d2f482edfe14352665e3d42"
+        }
+      ],
+      "note": "Use the earlier retirement and source admission contrasts when freezing candidate-index freshness cases. The original tests do not run Pantheon."
+    },
+    {
+      "from": "study:archival-inspection",
+      "to": "reader",
+      "kind": "possible_reuse",
+      "basis": "proposal",
+      "evidence": [
+        {
+          "path": "docs/gremlin/README.md",
+          "sha256": "adb2db8b2ccabea21115576c6df2300b677028d64d2f482edfe14352665e3d42"
+        },
+        {
+          "path": "mplpb_answers/passage_admission.py",
+          "sha256": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa"
+        },
+        {
+          "path": "mplpb_answers/passages.py",
+          "sha256": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb"
+        },
+        {
+          "path": "mplpb_answers/documentary_response.py",
+          "sha256": "882a051948d43551a66263804bc9b08823a7e6fbee9e247756c90466a4e4b829"
+        },
+        {
+          "path": "mplpb_answers/documentary_subject.py",
+          "sha256": "6de7800b723178d42d190dcfdcfbf24f65a565675149a30d05e6bfc85b57bcdc"
+        },
+        {
+          "path": "test_tools/historical_seams.py",
+          "sha256": "f7d8e81813f34310d66695662a9b5eec9d5bdf25bb22e05c07d768ae41ff369a"
+        }
+      ],
+      "note": "Pantheon-03 proposes reuse of exact witness admission, the eligible snapshot and historical seam diagnostics for DIRECT-01 and DIRECT-02. The existing native verifiers still establish support."
+    },
+    {
+      "from": "study:archival-inspection",
+      "to": "reference-data",
+      "kind": "possible_reuse",
+      "basis": "proposal",
+      "evidence": [
+        {
+          "path": "docs/gremlin/README.md",
+          "sha256": "adb2db8b2ccabea21115576c6df2300b677028d64d2f482edfe14352665e3d42"
+        },
+        {
+          "path": "evaluation/archival-inspection/frus-correspondence-01/source-map.json",
+          "sha256": "7d1a3413daf6ddc7193aad96e75dcef371158435a8a94be994ff2d589a15831d"
+        },
+        {
+          "path": "evaluation/archival-inspection/frus-correspondence-01/project.py",
+          "sha256": "598ca3fcd9f8d8f35cd494c0dc1483346bc5fa7544286484679ede5683100993"
+        }
+      ],
+      "note": "Use the FRUS projection and original byte/page mapping to check witness coordinates independently of candidate routing."
+    },
+    {
+      "from": "study:archival-inspection",
+      "to": "study:historical-synonym-graph",
+      "kind": "possible_reuse",
+      "basis": "proposal",
+      "evidence": [
+        {
+          "path": "docs/gremlin/README.md",
+          "sha256": "adb2db8b2ccabea21115576c6df2300b677028d64d2f482edfe14352665e3d42"
+        },
+        {
+          "path": "test_tools/historical_22_graph.py",
+          "sha256": "bdd33e1e7e80ca891ae1c04d74ebaacc94474cd83509f8c1b3150cb580d4c790"
+        },
+        {
+          "path": "test_tools/historical_patterns.py",
+          "sha256": "6d2342a8ccf157b2493eb27b1ba63f9e7ceb0e4114ca4041f1a8a44ea1fd4126"
+        },
+        {
+          "path": "evaluation/historical-synonym-graph/README.md",
+          "sha256": "8d3ca8177d7d703f7e7ffb80827ad2ba6d2e28f1d9ae2a1ff271c5e8fc618cda"
+        }
+      ],
+      "note": "Earlier eligible-record and draft-anchor probes offer a diagnostic pattern. Curated hints do not bound the universe for a native uniqueness check."
+    },
+    {
+      "from": "study:archival-inspection",
+      "to": "study:sorter-first-originals",
+      "kind": "possible_reuse",
+      "basis": "proposal",
+      "evidence": [
+        {
+          "path": "docs/gremlin/README.md",
+          "sha256": "adb2db8b2ccabea21115576c6df2300b677028d64d2f482edfe14352665e3d42"
+        },
+        {
+          "path": "tools/sorter_options_study.py",
+          "sha256": "ec19631ca9ee0ebb031ca652de6c8427470a2aa6d8f793be226c762f9de7aed7"
+        },
+        {
+          "path": "evaluation/sorter-first-originals/2026-11-18-conservative/REPORT.md",
+          "sha256": "82f67e388f3bdfd4d07be0d741838dbb576670f68cdbe22a889b38f064917782"
+        }
+      ],
+      "note": "Compare prior candidate narrowing and exact span visibility as diagnostic evidence. The earlier relater showed no discovery gain over sorter alone and could lose required witnesses."
+    },
+    {
+      "from": "study:archival-inspection",
+      "to": "study:documentary-articles",
+      "kind": "tested_by",
+      "basis": "proposal",
+      "evidence": [
+        {
+          "path": "docs/gremlin/README.md",
+          "sha256": "adb2db8b2ccabea21115576c6df2300b677028d64d2f482edfe14352665e3d42"
+        },
+        {
+          "path": "tools/article_study.py",
+          "sha256": "968057ef9753e9cd0cc401183b5b78cb12156208e1d971cc36bc2936c3639c8f"
+        },
+        {
+          "path": "test_tools/historical_seams.py",
+          "sha256": "f7d8e81813f34310d66695662a9b5eec9d5bdf25bb22e05c07d768ae41ff369a"
+        },
+        {
+          "path": "evaluation/unprepared-originals/2026-11-16/freeze-v2.json",
+          "sha256": "ce21b9c9afd83cf7418e0c5df1ab1c44b5d40a16cf40eb046f60d26393bed4f6"
+        },
+        {
+          "path": "evaluation/unprepared-originals/2026-11-16-followup/unfamiliar/freeze.json",
+          "sha256": "ecd27cf7b99b2fefc170cf1736776185c49141ef5a693ca371465ce75602da51"
+        },
+        {
+          "path": "evaluation/documentary-articles/2026-11-19/REPORT.md",
+          "sha256": "804222569e68c41e91ad417f8394b270faf620eb00b4256a4b654b939e697a48"
+        }
+      ],
+      "note": "Proposed separate consumed replay of all 22 native contracts, including arrangement versus delivery, date roles and false cross-archive bridges. Betty's application and scores are pending."
+    },
+    {
+      "from": "study:god-cryptid-closure",
+      "to": "apollo-01",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        {
+          "path": "evaluation/god-cryptid-closure/effect_lab.mjs",
+          "sha256": "0afacbeb47c6ecd6bebc9b4c3412e7cf731f1cbfe4db815449f52d59e35599c6"
+        },
+        {
+          "path": "evaluation/greek-gods/apollo-01/check.mjs",
+          "sha256": "c3f809689c599e55f846e3675ceef7079ef859223ba4c015757c356bfc575da8"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/pins.json",
+          "sha256": "dba30ad5263510e428338de852c97284922dd90dcbb2f58b4fe22394720c8e67"
+        }
+      ],
+      "note": "The effect lab uses Apollo receipt signature verification."
+    },
+    {
+      "from": "study:god-cryptid-closure",
+      "to": "ares-01",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        {
+          "path": "evaluation/god-cryptid-closure/effect_lab.mjs",
+          "sha256": "0afacbeb47c6ecd6bebc9b4c3412e7cf731f1cbfe4db815449f52d59e35599c6"
+        },
+        {
+          "path": "evaluation/greek-gods/ares-01/authority.mjs",
+          "sha256": "344364ca5d5975d480cdaeb13fc07c029ea4328fdd7920c460007d40638ed3af"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/pins.json",
+          "sha256": "dba30ad5263510e428338de852c97284922dd90dcbb2f58b4fe22394720c8e67"
+        }
+      ],
+      "note": "The effect lab reads and coordinates Ares authority changes."
+    },
+    {
+      "from": "study:god-cryptid-closure",
+      "to": "heka-01",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        {
+          "path": "evaluation/god-cryptid-closure/effect_lab.mjs",
+          "sha256": "0afacbeb47c6ecd6bebc9b4c3412e7cf731f1cbfe4db815449f52d59e35599c6"
+        },
+        {
+          "path": "evaluation/egyptian-gods/heka-01/reader.py",
+          "sha256": "c0efe1d952a9ae5bc4d15bfb767f6b0b64de3d9c71e08b68da60c8b60c1deea4"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/pins.json",
+          "sha256": "dba30ad5263510e428338de852c97284922dd90dcbb2f58b4fe22394720c8e67"
+        }
+      ],
+      "note": "The effect lab runs the Heka native source probe for the non-instruction arms."
+    },
+    {
+      "from": "study:god-cryptid-closure",
+      "to": "instruction-record-01",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        {
+          "path": "evaluation/god-cryptid-closure/effect_lab.mjs",
+          "sha256": "0afacbeb47c6ecd6bebc9b4c3412e7cf731f1cbfe4db815449f52d59e35599c6"
+        },
+        {
+          "path": "evaluation/egyptian-gods/instruction-record-01/projection.mjs",
+          "sha256": "8d592ae85f77c6dd7f23bccfe6ace9690652d552cd385bc8a545561c435f4a67"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/pins.json",
+          "sha256": "dba30ad5263510e428338de852c97284922dd90dcbb2f58b4fe22394720c8e67"
+        }
+      ],
+      "note": "The instruction arms use the native probe and canonical assertion projection from Instruction Record 01."
+    },
+    {
+      "from": "study:god-cryptid-closure",
+      "to": "restart-store",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        {
+          "path": "evaluation/god-cryptid-closure/effect_lab.mjs",
+          "sha256": "0afacbeb47c6ecd6bebc9b4c3412e7cf731f1cbfe4db815449f52d59e35599c6"
+        },
+        {
+          "path": "evaluation/comparative-tests/workflow-controller/restart/reservation.mjs",
+          "sha256": "60f97d1f3315b6f25d0c953ed5a4df1ba4a997446f0922f902d3f98048aa2253"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/pins.json",
+          "sha256": "dba30ad5263510e428338de852c97284922dd90dcbb2f58b4fe22394720c8e67"
+        }
+      ],
+      "note": "The effect lab imports the reservation store and restart fixture."
+    },
+    {
+      "from": "study:god-cryptid-closure",
+      "to": "workflow-controller",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        {
+          "path": "evaluation/god-cryptid-closure/effect_lab.mjs",
+          "sha256": "0afacbeb47c6ecd6bebc9b4c3412e7cf731f1cbfe4db815449f52d59e35599c6"
+        },
+        {
+          "path": "evaluation/comparative-tests/workflow-controller/controller.mjs",
+          "sha256": "602cb56fcd37060f99d0649376c1d5cdc53576ae7581570f5e5b84bec3b8bead"
+        },
+        {
+          "path": "evaluation/god-cryptid-closure/pins.json",
+          "sha256": "dba30ad5263510e428338de852c97284922dd90dcbb2f58b4fe22394720c8e67"
+        }
+      ],
+      "note": "The effect lab calls the existing controller for the guarded write."
+    },
+    {
       "from": "testing-evaluation",
       "to": "study:cryptid-gremlin-map",
       "kind": "tested_by",
@@ -4866,7 +5477,7 @@
       "evidence": [
         {
           "path": "docs/OPEN_WORK.md",
-          "sha256": "0ccc882f7a3a218e194ff5a3e1730410ea09b73061c3877e6018597caeefaabe"
+          "sha256": "d8777d2ea17f012b30211e1893cb1273dad109722847739bfde3c32aaa77136f"
         },
         {
           "path": "docs/TEST_INDEX.md",
@@ -4918,7 +5529,7 @@
       "evidence": [
         {
           "path": "docs/OPEN_WORK.md",
-          "sha256": "0ccc882f7a3a218e194ff5a3e1730410ea09b73061c3877e6018597caeefaabe"
+          "sha256": "d8777d2ea17f012b30211e1893cb1273dad109722847739bfde3c32aaa77136f"
         },
         {
           "path": "docs/TEST_INDEX.md",
@@ -4942,7 +5553,7 @@
       "evidence": [
         {
           "path": "docs/OPEN_WORK.md",
-          "sha256": "0ccc882f7a3a218e194ff5a3e1730410ea09b73061c3877e6018597caeefaabe"
+          "sha256": "d8777d2ea17f012b30211e1893cb1273dad109722847739bfde3c32aaa77136f"
         },
         {
           "path": "docs/TEST_INDEX.md",
@@ -4966,7 +5577,7 @@
       "evidence": [
         {
           "path": "docs/OPEN_WORK.md",
-          "sha256": "0ccc882f7a3a218e194ff5a3e1730410ea09b73061c3877e6018597caeefaabe"
+          "sha256": "d8777d2ea17f012b30211e1893cb1273dad109722847739bfde3c32aaa77136f"
         },
         {
           "path": "docs/TEST_INDEX.md",
@@ -4983,6 +5594,26 @@
       ]
     },
     {
+      "id": "PANTHEON03-DIRECT-REFERENCE",
+      "component": "reader",
+      "question": "Can the two pinned memo routes find all eligible target candidates and stay within native proof budgets as the collection grows?",
+      "revisit_when": "Follow the applicable proposal and blockers in the authoritative unfinished-work register.",
+      "evidence": [
+        {
+          "path": "docs/OPEN_WORK.md",
+          "sha256": "d8777d2ea17f012b30211e1893cb1273dad109722847739bfde3c32aaa77136f"
+        },
+        {
+          "path": "docs/gremlin/README.md",
+          "sha256": "adb2db8b2ccabea21115576c6df2300b677028d64d2f482edfe14352665e3d42"
+        },
+        {
+          "path": "docs/chronos/catalog.json",
+          "sha256": "13b307c39ce6dc040445ba96f5065e892a0ccd14d79b668d2acef9a267d60e99"
+        }
+      ]
+    },
+    {
       "id": "frus-public-diagnostic",
       "component": "reference-data",
       "question": "Public FRUS Correspondence 01 separates source location, authenticated edition mapping, native proof and external review. Exact Gelhaus replication is low priority and externally blocked pending authorized access.",
@@ -4990,7 +5621,7 @@
       "evidence": [
         {
           "path": "docs/OPEN_WORK.md",
-          "sha256": "0ccc882f7a3a218e194ff5a3e1730410ea09b73061c3877e6018597caeefaabe"
+          "sha256": "d8777d2ea17f012b30211e1893cb1273dad109722847739bfde3c32aaa77136f"
         },
         {
           "path": "docs/TEST_INDEX.md",
@@ -5030,7 +5661,7 @@
         },
         {
           "path": "docs/OPEN_WORK.md",
-          "sha256": "0ccc882f7a3a218e194ff5a3e1730410ea09b73061c3877e6018597caeefaabe"
+          "sha256": "d8777d2ea17f012b30211e1893cb1273dad109722847739bfde3c32aaa77136f"
         },
         {
           "path": "docs/TEST_INDEX.md",
@@ -5050,7 +5681,7 @@
         },
         {
           "path": "docs/OPEN_WORK.md",
-          "sha256": "0ccc882f7a3a218e194ff5a3e1730410ea09b73061c3877e6018597caeefaabe"
+          "sha256": "d8777d2ea17f012b30211e1893cb1273dad109722847739bfde3c32aaa77136f"
         },
         {
           "path": "docs/TEST_INDEX.md",

@@ -1,6 +1,6 @@
 # Gremlin: remember components, boundaries and useful unfinished work
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-29.
 
 [Track work and evidence](../TRACK_WORK_AND_EVIDENCE.md) links Gremlin dependencies to the Chronos timeline queries.
 
@@ -79,6 +79,100 @@ The graph is directional. `depends_on` and `uses_data` propagate conservative
 change-review hints. `tested_by` supplies a check/evidence pointer, not a pass.
 `records` links an inventory or coordination surface. `possible_reuse` is a
 proposal and does not propagate as an established runtime dependency.
+
+## Follow shared parts through the PR history
+
+The [development history](../DEVELOPMENT_HISTORY.md) gives the phases. Gremlin
+links the shared parts to code and tests. The review started at [PR #1][pr1]
+and followed the available PR records through [PR #144][pr144].
+
+- **Ledger and reader.** PR #1's [ledger change][pr1-ledger] and
+  [status tests][pr1-tests] protect valid predecessors from invalid
+  replacements. [PR #18][pr18] documents the provenance-gated retrieval
+  repair ported from Advanced MPLPB. Those are prior contracts for any
+  eligibility-sensitive lookup.
+- **Scale and original witnesses.** [PR #29][pr29] preserved cumulative
+  corpus-growth replays. [PR #52][pr52] joined sorter-assisted inspection with
+  native source review and tested exact witness budgets. [PR #77][pr77]
+  compared graph-guided candidate discovery on the historical 22. Each
+  comparison keeps its own inputs, measures and authority.
+- **Effects and continuity.** The [closure lab](../../evaluation/god-cryptid-closure/effect_lab.mjs)
+  calls the earlier controller, reservation store, Apollo and Ares checks,
+  and the applicable Heka or instruction-record native path. Gremlin links
+  the calls separately from their [closure results](../../evaluation/god-cryptid-closure/RESULTS.md).
+  Chronos reads the Gremlin snapshot and rechecks the ledger through the
+  native reader before showing source-backed event details.
+
+Follow the [open-work register](../OPEN_WORK.md) for current dispositions.
+
+[pr1]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/1
+[pr1-ledger]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/478a86bbeb34fed263f2166b90dc620317d0000f/mplpb_combined/ledger.py
+[pr1-tests]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/478a86bbeb34fed263f2166b90dc620317d0000f/tests/test_status_authority.py
+[pr18]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/18
+[pr29]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/29
+[pr52]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/52
+[pr77]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/77
+[pr144]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/144
+
+## Historical 22 and Pantheon
+
+[Al Note 0025][pantheon-proposal] proposes a shared candidate index for
+Pantheon's two memorandum routes. The graph records the following candidates
+and preservation links under `study:archival-inspection`.
+
+- **Witness checking.** Reuse the released [passage admission][admission] and
+  [eligible passage snapshot][passages] where their contracts fit. The
+  [response][response] and [subject-line][subject] verifiers already require
+  exact witnesses and recheck the source state. The historical 22
+  [seam harness][seams] measures draft-anchor visibility and native citation
+  coverage separately. The [FRUS source map][frus-map] pins projected text to
+  source revisions and bytes.
+- **Similar earlier work.** The [historical synonym graph][graph-report] and
+  [sorter-first comparison][sorter-report] already tested candidate narrowing
+  and witness visibility. Compare their [graph replay][graph-code] and
+  [sorter harness][sorter-code] when designing diagnostics. The graph probe
+  can exclude counterevidence. Pantheon's uniqueness check needs the full
+  eligible candidate set, including duplicates outside the ranked pack.
+  The [atomic witness admission study][admission-study] exercised duplicate
+  charging and counterevidence under fixed budgets, including H05.
+- **Regression cases.** Run the [article replay][article-code] and seam harness
+  on the [original collection freeze][original-freeze] and
+  [follow-up collection freeze][followup-freeze]. The 22 consumed contracts
+  protect distinctions such as a recorded arrangement versus delivery (H02),
+  event versus catalogue or review dates (H07), and unsupported cross-archive
+  links (H10/H11). Compare with the [original article study][original-report]
+  and [Betty's released replay][replay-report] at their own pins. Score this
+  replay separately from the [Pantheon-01 scale run][pantheon-scale] and
+  [Pantheon-02 boundary sweep][pantheon-boundary], using each study's own
+  [edition and tier manifest][pantheon-editions] and [sweep freeze][pantheon-freeze]
+  for the scale evidence.
+
+[Chronos records the proposal](../chronos/catalog.json). Betty's pinned report
+will supply the application checkpoint with the tools she used, the cases she
+ran, the candidate revision, and separate outcomes. Append that event when
+the evidence exists and retain the original score records.
+
+[pantheon-proposal]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/763650fb547302ac8ea83becb405423d61007560/handoff/al-notes/0025-pantheon-direct-reference-routing.md
+[admission]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/mplpb_answers/passage_admission.py
+[passages]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/mplpb_answers/passages.py
+[response]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/mplpb_answers/documentary_response.py
+[subject]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/mplpb_answers/documentary_subject.py
+[seams]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/test_tools/historical_seams.py
+[frus-map]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/6942df4670196405797114cbe25317577c3118e1/evaluation/archival-inspection/frus-correspondence-01/source-map.json
+[graph-report]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/evaluation/historical-synonym-graph/README.md#original-frozen-22
+[graph-code]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/test_tools/historical_22_graph.py
+[sorter-report]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/evaluation/sorter-first-originals/2026-11-18-conservative/REPORT.md
+[sorter-code]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/tools/sorter_options_study.py
+[admission-study]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/evaluation/sorter-first-originals/2026-11-18-witness-admission-final/REPORT.md
+[article-code]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/tools/article_study.py
+[original-freeze]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/evaluation/unprepared-originals/2026-11-16/freeze-v2.json
+[followup-freeze]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/evaluation/unprepared-originals/2026-11-16-followup/unfamiliar/freeze.json
+[original-report]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/evaluation/documentary-articles/2026-11-19/REPORT.md
+[replay-report]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/37bc08115d1ecbdf4562eb9193c48cf6329f9cac/evaluation/archival-inspection/historical-reading-0020/BETTY_NOTE.md#released-replay-complete
+[pantheon-scale]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b48bae0313d76e83cc9cf8aa946cc7eca6453cb5/evaluation/archival-inspection/pantheon-01/RESULTS.md
+[pantheon-boundary]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc863527a6fbb4dba1ef2454697e7a4ba6573721/evaluation/archival-inspection/pantheon-02/RESULTS.md
+[pantheon-editions]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b48bae0313d76e83cc9cf8aa946cc7eca6453cb5/evaluation/archival-inspection/pantheon-01/editions-and-tiers.json
+[pantheon-freeze]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc863527a6fbb4dba1ef2454697e7a4ba6573721/evaluation/archival-inspection/pantheon-02/FREEZE.json
 
 ## Effect-stack goal
 

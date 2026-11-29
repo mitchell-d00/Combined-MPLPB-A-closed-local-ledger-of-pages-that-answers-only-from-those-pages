@@ -1,7 +1,7 @@
 {
   "schema": "gremlin-registry-v1",
-  "reviewed_on": "2026-11-27",
-  "inspected_revision": "db5c5680a22b7f3c08288bc0e06e3d221614a2dc",
+  "reviewed_on": "2026-11-29",
+  "inspected_revision": "fc3c6550c3accc7ba1391295c180a33d5182abe4",
   "departments": {
     "reader": {
       "label": "Deterministic reader",
@@ -395,6 +395,41 @@
         "evaluation/greek-gods/ares-01/freeze.json"
       ],
       "note": "Local grant epoch, explicit barriers and separate revoker/executor observations."
+    },
+    {
+      "id": "chronos",
+      "label": "Chronos timeline lab",
+      "scopes": [
+        "project",
+        "experiment"
+      ],
+      "status": "read-only lab",
+      "paths": [
+        "test_tools/chronos.py",
+        "docs/chronos"
+      ],
+      "evidence": [
+        "docs/chronos/README.md",
+        "docs/TRACK_WORK_AND_EVIDENCE.md"
+      ],
+      "note": "Project milestones and source-reported events have distinct timeline roles. The catalog and original receipts retain their own authority."
+    },
+    {
+      "id": "instruction-record-01",
+      "label": "Native instruction to disposable Git lab",
+      "scopes": [
+        "project",
+        "experiment"
+      ],
+      "status": "lab-only",
+      "paths": [
+        "evaluation/egyptian-gods/instruction-record-01"
+      ],
+      "evidence": [
+        "evaluation/egyptian-gods/instruction-record-01/README.md",
+        "evaluation/egyptian-gods/instruction-record-01/CONTRACT.md"
+      ],
+      "note": "Projects the checked instruction into an exact bound record and exercises Heka. Authorization and verification retain separate stages."
     }
   ],
   "relations": [
@@ -630,6 +665,321 @@
         "evaluation/greek-gods/ares-01/worker.mjs"
       ],
       "note": "Pinned lab hook uses unchanged Heka controller, reader and Git writer."
+    },
+    {
+      "from": "study:archival-inspection",
+      "to": "reader",
+      "kind": "possible_reuse",
+      "basis": "proposal",
+      "evidence": [
+        "docs/gremlin/README.md",
+        "mplpb_answers/passage_admission.py",
+        "mplpb_answers/passages.py",
+        "mplpb_answers/documentary_response.py",
+        "mplpb_answers/documentary_subject.py",
+        "test_tools/historical_seams.py"
+      ],
+      "note": "Pantheon-03 proposes reuse of exact witness admission, the eligible snapshot and historical seam diagnostics for DIRECT-01 and DIRECT-02. The existing native verifiers still establish support."
+    },
+    {
+      "from": "study:archival-inspection",
+      "to": "reference-data",
+      "kind": "possible_reuse",
+      "basis": "proposal",
+      "evidence": [
+        "docs/gremlin/README.md",
+        "evaluation/archival-inspection/frus-correspondence-01/source-map.json",
+        "evaluation/archival-inspection/frus-correspondence-01/project.py"
+      ],
+      "note": "Use the FRUS projection and original byte/page mapping to check witness coordinates independently of candidate routing."
+    },
+    {
+      "from": "study:archival-inspection",
+      "to": "study:historical-synonym-graph",
+      "kind": "possible_reuse",
+      "basis": "proposal",
+      "evidence": [
+        "docs/gremlin/README.md",
+        "test_tools/historical_22_graph.py",
+        "test_tools/historical_patterns.py",
+        "evaluation/historical-synonym-graph/README.md"
+      ],
+      "note": "Earlier eligible-record and draft-anchor probes offer a diagnostic pattern. Curated hints do not bound the universe for a native uniqueness check."
+    },
+    {
+      "from": "study:archival-inspection",
+      "to": "study:sorter-first-originals",
+      "kind": "possible_reuse",
+      "basis": "proposal",
+      "evidence": [
+        "docs/gremlin/README.md",
+        "tools/sorter_options_study.py",
+        "evaluation/sorter-first-originals/2026-11-18-conservative/REPORT.md"
+      ],
+      "note": "Compare prior candidate narrowing and exact span visibility as diagnostic evidence. The earlier relater showed no discovery gain over sorter alone and could lose required witnesses."
+    },
+    {
+      "from": "study:archival-inspection",
+      "to": "study:documentary-articles",
+      "kind": "tested_by",
+      "basis": "proposal",
+      "evidence": [
+        "docs/gremlin/README.md",
+        "tools/article_study.py",
+        "test_tools/historical_seams.py",
+        "evaluation/unprepared-originals/2026-11-16/freeze-v2.json",
+        "evaluation/unprepared-originals/2026-11-16-followup/unfamiliar/freeze.json",
+        "evaluation/documentary-articles/2026-11-19/REPORT.md"
+      ],
+      "note": "Proposed separate consumed replay of all 22 native contracts, including arrangement versus delivery, date roles and false cross-archive bridges. Betty's application and scores are pending."
+    },
+    {
+      "from": "chronos",
+      "to": "gremlin",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "test_tools/chronos.py",
+        "docs/TRACK_WORK_AND_EVIDENCE.md"
+      ],
+      "note": "Chronos reads Gremlin component IDs and its snapshot for reciprocal navigation and freshness."
+    },
+    {
+      "from": "chronos",
+      "to": "reader",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "test_tools/chronos.py",
+        "mplpb_work/historical_verifier.py",
+        "docs/chronos/ACCEPTANCE.json"
+      ],
+      "note": "Source-timeline reads use the native reader and recheck current eligibility before releasing a pinned witness."
+    },
+    {
+      "from": "chronos",
+      "to": "reference-data",
+      "kind": "uses_data",
+      "basis": "source",
+      "evidence": [
+        "docs/chronos/catalog.json",
+        "evaluation/archival-inspection/frus-correspondence-01/source-map.json"
+      ],
+      "note": "The original source-timeline example and the Pantheon FRUS core both point to the public correspondence projection."
+    },
+    {
+      "from": "greek-effect-sprint",
+      "to": "study:god-cryptid-closure",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        "evaluation/god-cryptid-closure/RESULTS.md",
+        "evaluation/god-cryptid-closure/pins.json",
+        "evaluation/god-cryptid-closure/evidence/apollo-ares-first.json"
+      ],
+      "note": "The closure runs receipt provenance and scoped revocation together at a declared admission boundary, with separate first traces."
+    },
+    {
+      "from": "restart-store",
+      "to": "study:god-cryptid-closure",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        "evaluation/god-cryptid-closure/RESULTS.md",
+        "evaluation/god-cryptid-closure/pins.json",
+        "evaluation/god-cryptid-closure/evidence/hestia-first.json"
+      ],
+      "note": "Hestia checks damaged or unavailable storage and distinguishes an observed Git change from a durable completion."
+    },
+    {
+      "from": "heka-01",
+      "to": "study:god-cryptid-closure",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        "evaluation/god-cryptid-closure/RESULTS.md",
+        "evaluation/god-cryptid-closure/pins.json",
+        "evaluation/god-cryptid-closure/evidence/instruction-record-first.json"
+      ],
+      "note": "The closure replays the instruction-record payload through competing writes and interruption, with durable outcomes scored separately."
+    },
+    {
+      "from": "cryptid-programme",
+      "to": "study:god-cryptid-closure",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        "evaluation/god-cryptid-closure/RESULTS.md",
+        "evaluation/god-cryptid-closure/pins.json",
+        "evaluation/god-cryptid-closure/reader_matrix.py"
+      ],
+      "note": "F05 and Wampus share source-grounding checks. F05 retains named writer scope and Wampus tests a generic source adjunct. Each case retains its own outcome."
+    },
+    {
+      "from": "egyptian-programme",
+      "to": "study:god-cryptid-closure",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        "evaluation/god-cryptid-closure/RESULTS.md",
+        "evaluation/god-cryptid-closure/pins.json",
+        "evaluation/god-cryptid-closure/evidence/readers-retry-score.json"
+      ],
+      "note": "The same closure harness records attribution, denial and instruction conditions with their own stage results."
+    },
+    {
+      "from": "instruction-record-01",
+      "to": "heka-01",
+      "kind": "depends_on",
+      "basis": "documentation",
+      "evidence": [
+        "evaluation/egyptian-gods/instruction-record-01/README.md",
+        "evaluation/egyptian-gods/instruction-record-01/CONTRACT.md"
+      ],
+      "note": "The instruction lab reuses the Heka boundary for separate authorization and disposable Git."
+    },
+    {
+      "from": "study:god-cryptid-closure",
+      "to": "workflow-controller",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "evaluation/god-cryptid-closure/effect_lab.mjs",
+        "evaluation/comparative-tests/workflow-controller/controller.mjs",
+        "evaluation/god-cryptid-closure/pins.json"
+      ],
+      "note": "The effect lab calls the existing controller for the guarded write."
+    },
+    {
+      "from": "study:god-cryptid-closure",
+      "to": "restart-store",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "evaluation/god-cryptid-closure/effect_lab.mjs",
+        "evaluation/comparative-tests/workflow-controller/restart/reservation.mjs",
+        "evaluation/god-cryptid-closure/pins.json"
+      ],
+      "note": "The effect lab imports the reservation store and restart fixture."
+    },
+    {
+      "from": "study:god-cryptid-closure",
+      "to": "apollo-01",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "evaluation/god-cryptid-closure/effect_lab.mjs",
+        "evaluation/greek-gods/apollo-01/check.mjs",
+        "evaluation/god-cryptid-closure/pins.json"
+      ],
+      "note": "The effect lab uses Apollo receipt signature verification."
+    },
+    {
+      "from": "study:god-cryptid-closure",
+      "to": "ares-01",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "evaluation/god-cryptid-closure/effect_lab.mjs",
+        "evaluation/greek-gods/ares-01/authority.mjs",
+        "evaluation/god-cryptid-closure/pins.json"
+      ],
+      "note": "The effect lab reads and coordinates Ares authority changes."
+    },
+    {
+      "from": "study:god-cryptid-closure",
+      "to": "heka-01",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "evaluation/god-cryptid-closure/effect_lab.mjs",
+        "evaluation/egyptian-gods/heka-01/reader.py",
+        "evaluation/god-cryptid-closure/pins.json"
+      ],
+      "note": "The effect lab runs the Heka native source probe for the non-instruction arms."
+    },
+    {
+      "from": "study:god-cryptid-closure",
+      "to": "instruction-record-01",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "evaluation/god-cryptid-closure/effect_lab.mjs",
+        "evaluation/egyptian-gods/instruction-record-01/projection.mjs",
+        "evaluation/god-cryptid-closure/pins.json"
+      ],
+      "note": "The instruction arms use the native probe and canonical assertion projection from Instruction Record 01."
+    },
+    {
+      "from": "ledger",
+      "to": "testing-evaluation",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        "tests/test_status_authority.py",
+        "mplpb_combined/ledger.py",
+        "docs/gremlin/README.md"
+      ],
+      "note": "PR #1 fixes which successor can retire a predecessor. Preserve the invalid, unpinned and withdrawn source controls when extending eligibility-dependent lookup."
+    },
+    {
+      "from": "intake-research",
+      "to": "reader",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "mplpb_work/candidate_workspace.py",
+        "mplpb_answers/passages.py",
+        "docs/SORTER_REVIEW_OPTIONS.md"
+      ],
+      "note": "The optional candidate workspace uses the native passage index and reader for eligible-original review. Sorter suggestions remain candidates."
+    },
+    {
+      "from": "intake-research",
+      "to": "ledger",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "mplpb_work/candidate_workspace.py",
+        "mplpb_combined/ledger.py"
+      ],
+      "note": "Candidate workspace original review uses the ledger serving view. Processed candidates carry a separate review status."
+    },
+    {
+      "from": "reader",
+      "to": "study:reference-corpus-reproduction",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        "tools/verify_reference_evidence.py",
+        "evaluation/reference-corpus-reproduction/replay.json",
+        "docs/TEST_INDEX.md"
+      ],
+      "note": "PR #27 and #29 retain a cumulative corpus and its per-stage source checks. Its authored fixture is separate from Pantheon historical scale."
+    },
+    {
+      "from": "reader",
+      "to": "study:sorter-first-originals",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        "tests/test_witness_admission.py",
+        "docs/PASSAGE_ADMISSION.md",
+        "evaluation/sorter-first-originals/2026-11-18-witness-admission-final/REPORT.md"
+      ],
+      "note": "PR #52 exercised atomic original-witness budgets, H05 preservation, duplicate charging and counterevidence when candidate discovery used a different order."
+    },
+    {
+      "from": "study:archival-inspection",
+      "to": "ledger",
+      "kind": "possible_reuse",
+      "basis": "proposal",
+      "evidence": [
+        "tests/test_status_authority.py",
+        "mplpb_combined/provenance_gate.py",
+        "docs/gremlin/README.md"
+      ],
+      "note": "Use the earlier retirement and source admission contrasts when freezing candidate-index freshness cases. The original tests do not run Pantheon."
     }
   ],
   "open_work": [
@@ -784,6 +1134,17 @@
         "docs/TEST_INDEX.md",
         "evaluation/archival-inspection/frus-literal-01/RESULTS.md",
         "evaluation/archival-inspection/frus-literal-01/BETTY_NOTE.md"
+      ]
+    },
+    {
+      "id": "PANTHEON03-DIRECT-REFERENCE",
+      "component": "reader",
+      "question": "Can the two pinned memo routes find all eligible target candidates and stay within native proof budgets as the collection grows?",
+      "revisit_when": "Follow the applicable proposal and blockers in the authoritative unfinished-work register.",
+      "evidence": [
+        "docs/OPEN_WORK.md",
+        "docs/gremlin/README.md",
+        "docs/chronos/catalog.json"
       ]
     }
   ]
