@@ -9,3 +9,23 @@ witnesses. The separate released rank reached the pointer only.
 See the [trace](known-trace.json). The new [comparison](PROTOCOL.md)
 freezes twelve cases and an unchanged ranking and budget. Baseline and
 candidate testing remain pending on this checkpoint.
+
+## Candidate checkpoint
+
+The freeze is `c34bc956f7e27da54052e701eec2d24270ef44b1`. On
+the full released comparison, all twelve requests withheld with
+`interpretation_unsupported`. The two existing memo links and
+their absent-target control produced their expected dispositions.
+The four existing native link tests passed. The new candidate adds
+a bounded native route and leaves ranking and budgets unchanged.
+
+Use the frozen private archives and export Pantheon-01 from
+`b48bae0313d76e83cc9cf8aa946cc7eca6453cb5` preserving its path under
+`$DEPS`. From the extracted candidate and a new output directory:
+
+```sh
+p=evaluation/archival-inspection/editorial-pointer-01
+d="$DEPS/evaluation/archival-inspection/pantheon-01"
+PYTHONPATH=. python "$p/run.py" --packet "$PRIVATE/packets" --deps "$d" --scratch "$SCRATCH" --out "$OUT/candidate.json"
+python "$p/score.py" "$PRIVATE/grade/key.json" "$OUT/baseline.json" "$OUT/candidate.json" "$OUT/score.json"
+```

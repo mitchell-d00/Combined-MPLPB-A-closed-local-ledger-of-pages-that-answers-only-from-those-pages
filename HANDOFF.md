@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `895b2f4c0e71491b9ab64aa97527bdee019f56af` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `bd3bdb90fe439fb83e3e29fa8737a22ed343f3d7212986dbaa564f9ff2f57b2c`.
+Base commit: `c34bc956f7e27da54052e701eec2d24270ef44b1` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `a759a97b7735133e1864995db9ec208f9e6a13cfd023c7c16a4973a0ca367c37`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -21,10 +21,12 @@ Trace the native reading gap on Document 113 to Document 114. Freeze independent
 
 - [Native editorial pointer freeze](evaluation/archival-inspection/editorial-pointer-01/PROTOCOL.md).
 - [Document 113 baseline trace](evaluation/archival-inspection/editorial-pointer-01/known-trace.json).
+- [Bounded candidate and replay commands](evaluation/archival-inspection/editorial-pointer-01/BETTY_NOTE.md).
 
 ### Validation recorded
 
 - Verified both exact eligible witnesses at native index time. Released Strict Ask stopped at interpretation_unsupported before native proof or retrieval. Froze twelve cases, budgets, exact citation grading, and private custody before modifications.
+- Released comparison withheld all twelve with interpretation_unsupported. Existing native memorandum links and absent-target control behaved as recorded. Four existing documentary link tests passed.
 
 ### Limitations and blocked checks
 
@@ -32,7 +34,7 @@ Trace the native reading gap on Document 113 to Document 114. Freeze independent
 
 ### Next steps
 
-- Run the frozen released comparison, then implement and measure the narrowly scoped proof.
+- Archive the committed candidate and replay the same frozen private questions and source mutations once. Compare exact citations, withholding stages and the three preservation checks.
 
 ## Use this ZIP in your repository
 

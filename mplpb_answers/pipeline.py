@@ -577,6 +577,9 @@ def _answer_query(root, question, profile=None, *, mode, reader, min_confidence,
             if scoped is None:
                 from .documentary_subject import verify as verify_subject
                 scoped = verify_subject(index, max_passages, max_chars)
+            if scoped is None:
+                from .documentary_editorial_pointer import verify as verify_editorial_pointer
+                scoped = verify_editorial_pointer(index, max_passages, max_chars)
             if scoped is not None:
                 kind, code, evidence = scoped
                 if not index.unchanged():
