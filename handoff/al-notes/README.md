@@ -181,3 +181,6 @@ direct-reference index and preserves the historical 22 as a separate check.
 
 [Note 0026](0026-argus-chunk-headers.md) proposes testing chunk headers
 against the verified Pantheon-03 flat census.
+
+[Note 0027](0027-argus-new-chunk-membership.md) adds Mitchell's control for
+a new eligible duplicate chunk arriving after lookup.

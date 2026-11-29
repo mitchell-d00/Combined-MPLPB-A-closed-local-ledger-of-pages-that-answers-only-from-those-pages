@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `763650fb547302ac8ea83becb405423d61007560` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `0b303073a3f47a371aabdc5a4caa3a9762311370d5ae507756186b58b97c7b53`.
+Base commit: `492c0fe5352067a9a194b2027b7cd29b18bd6f35` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `abe2fe5f962ae64a041b3d5323195c69bc3f2fe27b2c4b8d86819b2d0c65bc87`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Write it up for Betty her next run
+I added After building the directory, insert a new eligible chunk containing a duplicate target before final verification. Require snapshot invalidation, revalidation, or a claim-free withhold. Testing an already-known stale chunk alone does not cover newly added membership.
 
 ### Implemented scope
 
-- Al Note 0026 proposes Argus-01, a chunk-header comparison with Pantheon-03’s flat memorandum census.
+- Al Note 0027 adds a prospective Argus-01 control for a newly eligible duplicate chunk after lookup.
 
 ### Validation recorded
 
-- Verified main a650e2ce, PR #146’s draft head ceb66d96, and its pinned freeze and Betty report.
+- Reviewed Al Note 0026 at 492c0fe5 and Pantheon-03’s draft evidence snapshot at de4698c1.
 
 ### Limitations and blocked checks
 
-- Argus remains proposed. The checked flat-census candidate is the prerequisite for the matched comparison.
+- The new-membership control remains proposed and unrun.
 
 ### Next steps
 
-- After #146 closes out, Betty freezes and compares the two routing paths with exact-witness and cross-chunk controls.
+- Betty records the declared insertion stage, changed membership pins and first disposition in the Argus freeze and results.
 
 ## Use this ZIP in your repository
 
