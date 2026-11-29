@@ -6,6 +6,8 @@ Last reviewed: 2026-11-29.
 
 [Pantheon-03](../evaluation/archival-inspection/pantheon-03/RESULTS.md) retained both exact memorandum links through 1,000 pages. The original 22 replay and the six-case held check have separate comparison records.
 
+[Search plus Concordance](../evaluation/archival-inspection/search-concordance-01/RESULTS.md) recovered one exact witness and preserved ten under a single budget. The frozen two-question discovery gate missed; both duplicate controls passed.
+
 ## Gremlin system map and Al-note relay
 
 [Gremlin](gremlin/README.md) maps tracked ownership, explicit component links,
