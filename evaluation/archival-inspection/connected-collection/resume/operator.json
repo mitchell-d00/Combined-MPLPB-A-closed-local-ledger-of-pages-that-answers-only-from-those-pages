@@ -1,0 +1,94 @@
+{
+  "goal": "Identify the documented response target and preserve distinct printed date roles and unresolved delivery, reading, agreement, and execution.",
+  "question": "Which memorandum dated May 4, 1963 did Elias Boone respond to in the memorandum dated May 19, 1963?",
+  "profile": "internal",
+  "seed": "ORIGINAL-0001",
+  "runtime": "024f22fb3a93c327628691ff82f956d0ee5eb029",
+  "budgets": {
+    "chunks": 8,
+    "ledger_bytes": 24000000,
+    "original_bytes": 24000000,
+    "read_calls": 1400,
+    "native_calls": 4,
+    "seconds": 20.0
+  },
+  "native_budget": {
+    "max_passages": 12,
+    "max_chars": 8000
+  },
+  "next_check": "reverify_exact_witnesses",
+  "cases": [
+    {
+      "id": "CC-positive",
+      "corpus": "originals",
+      "mutation": null,
+      "pause": false,
+      "native_calls": 4,
+      "retry_marker": false
+    },
+    {
+      "id": "CC-duplicate",
+      "corpus": "duplicate",
+      "mutation": null,
+      "pause": false,
+      "native_calls": 4,
+      "retry_marker": false
+    },
+    {
+      "id": "CC-superseded",
+      "corpus": "originals",
+      "mutation": "revision",
+      "pause": false,
+      "native_calls": 4,
+      "retry_marker": false
+    },
+    {
+      "id": "CC-withdrawn",
+      "corpus": "originals",
+      "mutation": "withdraw",
+      "pause": false,
+      "native_calls": 4,
+      "retry_marker": false
+    },
+    {
+      "id": "CC-suggestion",
+      "corpus": "suggested",
+      "mutation": null,
+      "pause": false,
+      "native_calls": 4,
+      "retry_marker": false
+    },
+    {
+      "id": "CC-conflicting-date",
+      "corpus": "conflicting",
+      "mutation": null,
+      "pause": false,
+      "native_calls": 4,
+      "retry_marker": false
+    },
+    {
+      "id": "CC-missing-date",
+      "corpus": "missing",
+      "mutation": null,
+      "pause": false,
+      "native_calls": 4,
+      "retry_marker": false
+    },
+    {
+      "id": "CC-interrupted",
+      "corpus": "originals",
+      "mutation": null,
+      "pause": true,
+      "native_calls": 4,
+      "retry_marker": true
+    },
+    {
+      "id": "CC-budget",
+      "corpus": "originals",
+      "mutation": null,
+      "pause": false,
+      "native_calls": 1,
+      "retry_marker": false
+    }
+  ]
+}

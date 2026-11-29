@@ -1,14 +1,58 @@
 {
   "schema": "chronos-index-v1",
   "inputs": {
-    "docs/gremlin/map.json": "51747bb59e23e845b93ca7302771e8dba798678cf072d820b9b8fddffdcd66e1",
-    "docs/gremlin/registry.json": "f398cdb4c6ba56e4961f7163bbcf5bc4919d1acd130624cfd032b9099f9f14e9",
-    "docs/results.json": "73cf4d1ed5328203b23fd6f2d51661a376afdfcb73ce67b8c31f94c164b4d046",
+    "docs/gremlin/map.json": "f9c79328c4aeda8ca2e4f71ffaf0eb455b731d5ea1734174ed61c79dde490d63",
+    "docs/gremlin/registry.json": "6cff6961e1359f5590075e7233d8a2b8e1c8a30b1a64ba65072afc7b89629633",
+    "docs/results.json": "7b0720c5c8cc393d675bad24ef7f3c329b5426b850a1cc4b37b3d468cf316c62",
     "docs/OPEN_WORK.md": "d0ed744b49a03c4af829678eb2218318ea5de6993fdf865646a94490c5a312fa",
-    "docs/TEST_INDEX.md": "d6101951aaa7b4d19fe5ac46904daf3aea6b3c76a1ae7be732c816119dd85a58",
-    "docs/chronos/catalog.json": "489d87f01c08fab33061531d73f0943816bc54b9a27e22bfdd0422fc08813215"
+    "docs/TEST_INDEX.md": "6ccc7890a28da51e0c0b7ffbb7dfeea4c81634e81d8d308ed63fd20fed08a04c",
+    "docs/chronos/catalog.json": "a4d56e121f858325c45e0cef4e49910a09dfe6320345cd64dbe0ec29180ab4be"
   },
   "events": [
+    {
+      "id": "CONCORDANCE-BYTE-READBACK",
+      "revision_id": "5970b75a39234fccdefbcb704fbfb3615c375306",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader",
+        "reference-data"
+      ]
+    },
+    {
+      "id": "CONNECTED-RESUME-APPLICATION",
+      "revision_id": "1282300ea5718311adc23d2363f45ab86aa2ea27",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader",
+        "reference-data"
+      ]
+    },
+    {
+      "id": "CONNECTED-RESUME-DEPENDENCY-REVALIDATION",
+      "revision_id": "7a3ffab59abda5cedb63893ea91c04585391a74c",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader",
+        "reference-data"
+      ]
+    },
+    {
+      "id": "CONNECTED-RESUME-FREEZE",
+      "revision_id": "4ea89ab49eab078372eb256b2f1b4af46ed3ce94",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader",
+        "reference-data"
+      ]
+    },
     {
       "id": "FRUS-D157-WRITTEN",
       "timeline": "source",
@@ -198,9 +242,9 @@
     }
   ],
   "coverage": {
-    "project": 18,
+    "project": 22,
     "source": 2
   },
   "unresolved": [],
-  "snapshot": "fa359e8f533c215f7ae828e9d8ac335cb3284a051425465cf4ac3bbd6b78409f"
+  "snapshot": "586f46bd5af326e5ca2c4614aaa105b8eb3abf885c4a3158fc5917d36756d6cd"
 }

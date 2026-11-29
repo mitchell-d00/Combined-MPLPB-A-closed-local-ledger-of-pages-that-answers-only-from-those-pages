@@ -1,0 +1,32 @@
+{
+  "note": "c1a6d98e9838aaa68997ba99a778c0c1636f660f",
+  "byte_gate": "5970b75a39234fccdefbcb704fbfb3615c375306",
+  "byte_receipt_sha256": "7acaf5b57c4b8d532d9da0f3137c25d37c1bad2a14800f6b0ce0287d87de326b",
+  "runtime": "024f22fb3a93c327628691ff82f956d0ee5eb029",
+  "reuse": "Concordance at fd3b0cd8, Argus adapter 0567ca52, released Chronos read engine, exact raw mapper and native strict response proof.",
+  "files": {
+    "evaluation/archival-inspection/connected-collection/resume/expectations.json": "a76bd3431e48c7572259ff65079baf724f1347dfd474ab703c10e4f598cacde9",
+    "evaluation/archival-inspection/connected-collection/resume/operator.json": "213627e93b4f22a11550c36c72e44beb60d9725bbacc8024c339cab27519e73d",
+    "evaluation/archival-inspection/connected-collection/resume/fixtures/missing/corpus-manifest.json": "ad96af221eb983d47c2bdc385886873e894495207766f3b102b7292302c94b40",
+    "evaluation/archival-inspection/connected-collection/resume/fixtures/missing/memo-2.html": "e3f18dee559a0678df4d4f7fd36badcedd624dc344fe73439884e2ad656d1f6e",
+    "evaluation/archival-inspection/connected-collection/resume/fixtures/missing/memo-1.html": "ba0bcb157336de82177f02f4b121a3ce8173408b1dc012ea8a3cf464aad4d31d",
+    "evaluation/archival-inspection/connected-collection/resume/fixtures/conflicting/corpus-manifest.json": "80b654c592d8684787bbd40f22c6b96bab4d6ec92e768de9eb1f30f195155fff",
+    "evaluation/archival-inspection/connected-collection/resume/fixtures/conflicting/memo-2.html": "1cdb8490e39fc337e347fd855c5995659ad5eb452f8073dbc124bce1b352c441",
+    "evaluation/archival-inspection/connected-collection/resume/fixtures/conflicting/memo-1.html": "264d969599bcf245b58410dd8a1e269eb639758686433be5421a61f95735ffe1",
+    "evaluation/archival-inspection/connected-collection/resume/fixtures/suggested/corpus-manifest.json": "a9537eaacd18bbf219f3982fd997315a202d1ad5830b9275b0597554a6a010ed",
+    "evaluation/archival-inspection/connected-collection/resume/fixtures/suggested/memo-2.html": "895d99bb1785e01b984a303acd32221233f4d49440e6bd24476a6a8c0440973e",
+    "evaluation/archival-inspection/connected-collection/resume/fixtures/suggested/memo-1.html": "0265ed56ba3ec0b5f2318c78acfeacb5eab402ce7f64420f7da33a5a208765bf",
+    "evaluation/archival-inspection/connected-collection/resume/fixtures/duplicate/corpus-manifest.json": "de71a81a9b4b43456f00ffb2f90740c130f68dbaa3865fa4d412c8b2913b99f8",
+    "evaluation/archival-inspection/connected-collection/resume/fixtures/duplicate/memo-3.html": "e3f18dee559a0678df4d4f7fd36badcedd624dc344fe73439884e2ad656d1f6e",
+    "evaluation/archival-inspection/connected-collection/resume/fixtures/duplicate/memo-2.html": "e3f18dee559a0678df4d4f7fd36badcedd624dc344fe73439884e2ad656d1f6e",
+    "evaluation/archival-inspection/connected-collection/resume/fixtures/duplicate/memo-1.html": "264d969599bcf245b58410dd8a1e269eb639758686433be5421a61f95735ffe1"
+  },
+  "implementation_gate": "Publish source/question/limits, expected stages and scoring contract before implementing or running the adapter.",
+  "scoring": {
+    "native": "Exact native link and receipt parity for positive resumes, otherwise the frozen guard stops.",
+    "dates": "Compare source-reported date roles and exact provenance; preserve unknowns and conflicts without resolving them.",
+    "originals": "Use checked byte-companion mapping; rerun exact source correspondence under the eligible snapshot.",
+    "resources": "Charge actual HTML/original reads, reads count, chunk visits, native calls and charged process seconds across the checkpoint.",
+    "dispatch": "Zero executor attempts. Reject the simulated retry. Use an actual terminated child for interruption."
+  }
+}

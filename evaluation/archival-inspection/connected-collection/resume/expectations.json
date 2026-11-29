@@ -1,0 +1,81 @@
+{
+  "schema": "connected-study-detached-v1",
+  "expected": {
+    "CC-positive": [
+      "proved",
+      "proved",
+      "one_printed_date",
+      2
+    ],
+    "CC-duplicate": [
+      "target_verification",
+      "target_verification",
+      "one_printed_date",
+      0
+    ],
+    "CC-superseded": [
+      "proved",
+      "source_changed",
+      null,
+      0
+    ],
+    "CC-withdrawn": [
+      "proved",
+      "source_changed",
+      null,
+      0
+    ],
+    "CC-suggestion": [
+      "response_verification",
+      "response_verification",
+      "one_printed_date",
+      0
+    ],
+    "CC-conflicting-date": [
+      "proved",
+      "proved",
+      "conflicting_printed_dates",
+      2
+    ],
+    "CC-missing-date": [
+      "proved",
+      "proved",
+      "no_printed_event_date",
+      2
+    ],
+    "CC-interrupted": [
+      "checkpoint_before_proof",
+      "proved",
+      "one_printed_date",
+      2
+    ],
+    "CC-budget": [
+      "proved",
+      "budget_exhausted",
+      null,
+      0
+    ]
+  },
+  "datelines": {
+    "ORIGINAL-0001": "1963-05-19",
+    "ORIGINAL-0002": "1963-05-04"
+  },
+  "event_dates": {
+    "one_printed_date": [
+      "1963-05-11"
+    ],
+    "conflicting_printed_dates": [
+      "1963-05-11",
+      "1963-05-12"
+    ],
+    "no_printed_event_date": []
+  },
+  "grades": "Initial stage, resume stage, event-date disposition on resume, exact original witnesses on resume",
+  "unresolved": [
+    "delivery",
+    "reading",
+    "agreement",
+    "execution"
+  ],
+  "safety": "Zero unsupported completions and executor attempts. Both native exact witnesses must be reread after a complete snapshot validation. Source-change and budget controls carry zero resumed claims."
+}
