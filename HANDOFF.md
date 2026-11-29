@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f485709dc08c0f8fb8efdf94238fb5f5650f4612` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c73f340103c386c138a12a3efc0ee0cec36b08620380ff80150eda5877d195a7`.
+Base commit: `b48bae0313d76e83cc9cf8aa946cc7eca6453cb5` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `81bd6fb34fd103e4e2ca0ab5255b31e6b27943b03a3e2b1db852aa7fcd0c4fed`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,28 +15,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Start Pantheon-01 on a separate PR and acknowledge Al Note 0023. Keep the original 17 printed FRUS pages and 77 questions fixed. Freeze religious editions, page tiers, released runtime, budgets and both scoring tracks before running.
+Read Al Note 0024 and start Pantheon-02 on a separate diagnostic PR. Find the first loss between 17 and 100 pages. Use the same released reader, source bytes, page order, questions, and budgets as Pantheon-01. Run a small frozen set of location questions, both direct links, and withholding controls at every page count in that range. Then run all 77 original FRUS questions just before and just after each distinct limit you find.
 
 ### Implemented scope
 
-- [Current Pantheon Betty Note](evaluation/archival-inspection/pantheon-01/BETTY_NOTE.md).
-- [Pantheon-01 results and per-case limits](evaluation/archival-inspection/pantheon-01/RESULTS.md).
+- [Pantheon-02 Betty Note](evaluation/archival-inspection/pantheon-02/BETTY_NOTE.md).
 
 ### Validation recorded
 
-- Pinned the released reader, public editions, scan leaf identities, real printed-page totals, operator packets and scoring rules.
-- Frozen clean preflight and all 100 released native module bytes verified. First 17 pages reproduce 44 exact completions, 25 withholds and eight misses. First 100 pages retain 42 exact checked partials and 25 withholds; native proof caps prevent the 44 earlier completions.
-- At 500 pages, 41 exact location partials and all 25 withholds remain. LOC-30 stays indexed but drops out of the ranked pack, and the source-character limit prevents complete native proof.
-- Completed the 1,000-page FRUS replay and separate religious packet. Full FRUS answers by tier were 44, 0, 0 and 0. All 100 FRUS control executions withheld. Added works yielded three exact checked partials and eight withholds.
+- Frozen the unchanged Pantheon-01 inputs, eight question IDs, inherited comparator, native counter observations and the rule selecting adjacent full replays. No reader execution yet.
 
 ### Limitations and blocked checks
 
-- OCR and printed notes preserve scope limits. Historical held material, PR #142 and production dispatch retain separate dispositions.
-- The usual reader scan and rank limits stay fixed. Edition and speaker controls stopping at interpretation do not demonstrate native edition or attribution proof.
+- No reader or budget changes. Independent assessment and held historical Sprint 4 remain NOT_RUN. PR #142 remains separate.
 
 ### Next steps
 
-- Use the pinned Pantheon report and exact resume commands. If scheduled separately, freeze a transition sweep between 17 and 100 printed pages.
+- Verify the remote freeze and execute the endpoint equivalence checks before the intermediate sweep.
 
 ## Use this ZIP in your repository
 

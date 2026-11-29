@@ -1,0 +1,25 @@
+# Betty Note · Pantheon-02
+
+Last reviewed: 2026-11-29.
+
+Acknowledged [Al Note 0024](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fd83d74d02673b8607c7ac0136cf3891477a5be0/handoff/al-notes/0024-pantheon-first-proof-boundary.md) at `fd83d74d02673b8607c7ac0136cf3891477a5be0`. Pantheon-02 is a separate draft stacked on [Pantheon-01](../pantheon-01/RESULTS.md) at `b48bae0313d76e83cc9cf8aa946cc7eca6453cb5`. This keeps the original published inputs and results available at their own pin. The released reader is unchanged at `fc3c6550c3accc7ba1391295c180a33d5182abe4`.
+
+## Prospective freeze
+
+The [freeze](FREEZE.json) selects five previously complete cases (three locations and both direct links) and three controls (missing text, false premise and missing target). Run the same eight questions at every ordered prefix from 17 through 100 pages. Compare both endpoint contracts and trace fields with the original first returns. A change in either scored outcome, returned answer kind or a fired native counter selects both adjacent tiers for a full 77-question run. Track later recovery if it occurs. The 500-page LOC-30 diagnosis uses the retained first trace and never mixes with the prefix scores.
+
+Observe the existing character and statement-unit counts returned by the literal verifier. For reference routes, independently count the canonical bodies on the index that the verifier actually receives. Check the census against the subject route's returned metadata and both reference routes' native stop decisions. Ranking coverage is a separate span-level observation. No reader or budget change is part of this sprint.
+
+## Resume commands
+
+From the study directory, run the commands below with Python 3.12 and a fresh writable scratch directory. Run `endpoints`, `short`, then `full` with the same output directory. The full stage uses the frozen transition rule and keeps the first complete output of each selected tier.
+
+```sh
+wheel="$(realpath ../pantheon-01/evidence/combined_mplpb-2.1.0rc1-py3-none-any.whl)"
+mkdir -p /tmp/pantheon-02-replay-scratch
+PYTHONPATH="$wheel" python sweep.py endpoints --out /tmp/pantheon-02-replay --scratch /tmp/pantheon-02-replay-scratch
+PYTHONPATH="$wheel" python sweep.py short --out /tmp/pantheon-02-replay --scratch /tmp/pantheon-02-replay-scratch
+PYTHONPATH="$wheel" python sweep.py full --out /tmp/pantheon-02-replay --scratch /tmp/pantheon-02-replay-scratch
+```
+
+Independent historical and semantic review and held historical Sprint 4 stay `NOT_RUN`. PR #142 remains separate. Production dispatch stays inactive.
