@@ -1,0 +1,64 @@
+{
+  "al_note": "492c0fe5352067a9a194b2027b7cd29b18bd6f35",
+  "baseline_main": "024f22fb3a93c327628691ff82f956d0ee5eb029",
+  "checked_head": "de4698c1de7f208ed6bbf9e9c4b303621bd37713",
+  "baseline_candidate": "4461544271a38bb3969adb2777b3499feb48f662",
+  "native_archive_sha256": "9f0bcfe3f1f4d614b70ded5dbe7401ccb7f18e0d50bb5fce78795b86256089cd",
+  "corpus_pin": "cc863527a6fbb4dba1ef2454697e7a4ba6573721",
+  "corpus_files": {
+    "FREEZE.json": "456c6d23ee8da0ce787f42c1e1ce4a59b6f86bf96273f83e88ba71ea88345f15",
+    "frus-core.json": "d49ab3103d7dccda2264c5b21070be1641dc05c28178911f913c94290f922ad5",
+    "frus-operator.json": "f9d547f5a43b585460b671ffab23ebb9977c5485d706acdb61e336a79fad178c",
+    "frus-expectations.json": "9481607d8f0ce71ad9ce9ad0faf8f57311d05aa62dcae4723af0426537f45fcb",
+    "religious-pages.json.gz": "ec5396367627e1dd1b9e5ce066f2fdd36c0883b823525606932b407de6df1355",
+    "frus-released-reference.json.gz": "cb634de094c88ace1d10c14cf9831bcce81bbb0f629f18ef533d7a0314b68d13",
+    "frus-source-map.json": "7d1a3413daf6ddc7193aad96e75dcef371158435a8a94be994ff2d589a15831d",
+    "run_tier.py": "4af5dededb95fa418fdf9be7826ab9f2ec64d0571fe5337bdcf717aa60670e02",
+    "score_tier.py": "4b0695524f72aaa20d4b170ee1f69ecf2746f16deb631614affea5bc9d8da1a2",
+    "evidence/combined_mplpb-2.1.0rc1-py3-none-any.whl": "4ff8bbeb3fa58975e085c79e1d5b637001d169679997d74de702e5454e408aea"
+  },
+  "tiers": [
+    22,
+    23,
+    58,
+    100,
+    500,
+    1000
+  ],
+  "full_tiers": [
+    22,
+    23
+  ],
+  "chunk_character_target": 32768,
+  "oversize": "One intact chunk under shared aggregate limits.",
+  "limits": {
+    "records": 2048,
+    "input_html_characters": 8000000,
+    "canonical_characters": 6000000,
+    "candidate_characters": 200000,
+    "candidate_lines": 1000,
+    "max_passages": 12,
+    "max_chars": 8000,
+    "chunk_visits": 512
+  },
+  "benchmark": {
+    "tier": 1000,
+    "warm_queries_per_route_and_arm": 12,
+    "matched_flat_reuse": true,
+    "min_warm_lookup_and_proof_savings": 0.15,
+    "min_cold_plus_12_warm_savings": 0.1,
+    "rule": "Both thresholds for both routes. First functional and efficiency gates before opening held fresh."
+  },
+  "expected": "Exact native status, text, claims, missing obligations and citations on paired cases. The directory-only contrasts withhold at index coverage; insertion after lookup withholds at source change and then duplicate target verification.",
+  "frozen_sha256": {
+    "replay.py": "263cb9ec3f0628406f5d2fd31decfedf50c1077b2149caea51f08e275697c7fd",
+    "development.json": "d83b6e5c6109ecb7def733e9a8265e275c6d71e6500cdbe6ef6b13800b5a891e",
+    "PROTOCOL.md": "5765ff1051129da3ec27347f20f461b425f2d69d2abe824ffcaa23960cb5f929"
+  },
+  "fresh_commitment": {
+    "sha256": "ea2a80d687de325415360e7e773209e9a60a2c070d87072b86bc7853b40c8d29",
+    "count": 6,
+    "sealed_at_utc": "2026-11-29T16:02:56.910286+00:00",
+    "custody": "Same operator. Persistent permission-restricted workspace. No publication of held bytes or generating parameters."
+  }
+}

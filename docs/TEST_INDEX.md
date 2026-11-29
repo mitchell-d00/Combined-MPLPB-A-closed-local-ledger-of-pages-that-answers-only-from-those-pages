@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-11-29.
 
+[Argus-01](../evaluation/archival-inspection/argus-01/RESULTS.md) measured intact-document chunk routing, newly eligible membership and its separately frozen efficiency gate.
+
 [Pantheon-03](../evaluation/archival-inspection/pantheon-03/RESULTS.md) retained both exact memorandum links through 1,000 pages. The original 22 replay and the six-case held check have separate comparison records.
 
 ## Gremlin system map and Al-note relay

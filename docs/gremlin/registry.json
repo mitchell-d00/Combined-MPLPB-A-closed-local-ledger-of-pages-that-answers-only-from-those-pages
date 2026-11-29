@@ -983,6 +983,18 @@
         "docs/gremlin/README.md"
       ],
       "note": "Use the earlier retirement and source admission contrasts when freezing candidate-index freshness cases. The original tests do not run Pantheon."
+    },
+    {
+      "from": "study:archival-inspection",
+      "to": "reader",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        "evaluation/archival-inspection/argus-01/RESULTS.md",
+        "evaluation/archival-inspection/argus-01/FREEZE.json",
+        "evaluation/archival-inspection/argus-01/chunk_directory.py"
+      ],
+      "note": "Argus-01 tested chunk coverage and exact native membership invalidation as a lab adapter. The result and efficiency decision stay on the report pin."
     }
   ],
   "open_work": [
