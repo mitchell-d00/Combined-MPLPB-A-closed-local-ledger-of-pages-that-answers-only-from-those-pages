@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-11-29.
 
+[Connected collection](../evaluation/archival-inspection/connected-collection/resume/RESULTS.md) retained two exact original-byte witnesses and matched nine forced resume cases with zero executor attempts.
+
 [Pantheon-03](../evaluation/archival-inspection/pantheon-03/RESULTS.md) retained both exact memorandum links through 1,000 pages. The original 22 replay and the six-case held check have separate comparison records.
 
 ## Gremlin system map and Al-note relay

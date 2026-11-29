@@ -983,6 +983,18 @@
         "docs/gremlin/README.md"
       ],
       "note": "Use the earlier retirement and source admission contrasts when freezing candidate-index freshness cases. The original tests do not run Pantheon."
+    },
+    {
+      "from": "study:archival-inspection",
+      "to": "reader",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "evidence": [
+        "evaluation/archival-inspection/connected-collection/resume/RESULTS.md",
+        "evaluation/archival-inspection/connected-collection/byte-readback/evidence/first.json",
+        "evaluation/archival-inspection/connected-collection/resume/FREEZE.json"
+      ],
+      "note": "Connected lab used the deployed native proof, pinned readback, Concordance ordering and Chronos traversal with real fresh-process resume. The outcome is read-only."
     }
   ],
   "open_work": [

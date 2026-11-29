@@ -11,3 +11,17 @@ The dedicated interruption stops an owned worker after its durable checkpoint an
 ## Resume
 
 Use the same exported dependency directory as the byte phase. Run `PYTHONPATH=. python evaluation/archival-inspection/connected-collection/resume/driver.py --deps EXPORTED --out NEW_DIRECTORY`. The driver launches actual independent first and resume processes and saves their receipts. Run `python evaluation/archival-inspection/connected-collection/resume/score.py NEW_DIRECTORY NEW_SCORE.json` after capture.
+
+## Applied first result
+
+[All nine frozen cases](RESULTS.md) passed, including exact original dependency readback in a new process, ambiguous target, same-visible supersession, withdrawal, suggestion-only evidence, conflicting and missing date evidence, real interruption, and budget exhaustion. The positive reproduced both exact byte witnesses and the native relationship. Both sides of the checkpoint kept delivery, reading, agreement and execution unresolved. Zero unsupported completions and zero executor attempts were scored.
+
+The exact resume worker command is:
+
+```sh
+PYTHONPATH=. python evaluation/archival-inspection/connected-collection/resume/session.py \
+  --phase resume --case CC-positive --work "$WORK/CC-positive" --deps "$EXPORTED" \
+  --parent "$(sha256sum "$WORK/CC-positive/checkpoint.json" | cut -d' ' -f1)"
+```
+
+Run it against an incomplete first-only checkpoint at the same ledger path. It will not overwrite a previously recorded resume. Use the full driver in a new directory to create a new baseline and fresh-process comparison at a new path. Run the detached scorer on extracted first returns for custody verification without rerunning any worker. The [checksum inventory](EVIDENCE-SHA256SUMS) and [0030 receipt](../byte-readback/evidence/first.json) preserve the original gate. Notes 0028–0029, authentic-source transfer, Argus fresh and production remain separately scoped.
