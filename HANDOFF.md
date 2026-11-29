@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c34bc956f7e27da54052e701eec2d24270ef44b1` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `a759a97b7735133e1864995db9ec208f9e6a13cfd023c7c16a4973a0ca367c37`.
+Base commit: `76542d4bdc96204ccb856c746a4a2dc248c815fa` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `d9c9cd275131143d9625c91c7edd13cd67c8e4b503d693bf31d52139f465550d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -22,11 +22,14 @@ Trace the native reading gap on Document 113 to Document 114. Freeze independent
 - [Native editorial pointer freeze](evaluation/archival-inspection/editorial-pointer-01/PROTOCOL.md).
 - [Document 113 baseline trace](evaluation/archival-inspection/editorial-pointer-01/known-trace.json).
 - [Bounded candidate and replay commands](evaluation/archival-inspection/editorial-pointer-01/BETTY_NOTE.md).
+- [First score and custody receipt](evaluation/archival-inspection/editorial-pointer-01/RESULTS.md).
 
 ### Validation recorded
 
 - Verified both exact eligible witnesses at native index time. Released Strict Ask stopped at interpretation_unsupported before native proof or retrieval. Froze twelve cases, budgets, exact citation grading, and private custody before modifications.
 - Released comparison withheld all twelve with interpretation_unsupported. Existing native memorandum links and absent-target control behaved as recorded. Four existing documentary link tests passed.
+- Candidate returned 3/3 authentic scoped answers, 9/9 claim-free controls at the intended stage, zero unsupported claims and zero execution failures.
+- The two existing links and their absent-target control matched exactly. Four existing native link tests passed on baseline and candidate. Retained private score and raw outputs verified by archive extraction.
 
 ### Limitations and blocked checks
 
@@ -34,7 +37,7 @@ Trace the native reading gap on Document 113 to Document 114. Freeze independent
 
 ### Next steps
 
-- Archive the committed candidate and replay the same frozen private questions and source mutations once. Compare exact citations, withholding stages and the three preservation checks.
+- Recover the frozen grade from custody and use the draft PR for review. Keep the release and #153 first results on their pins.
 
 ## Use this ZIP in your repository
 

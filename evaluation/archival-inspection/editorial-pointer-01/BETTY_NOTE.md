@@ -29,3 +29,19 @@ d="$DEPS/evaluation/archival-inspection/pantheon-01"
 PYTHONPATH=. python "$p/run.py" --packet "$PRIVATE/packets" --deps "$d" --scratch "$SCRATCH" --out "$OUT/candidate.json"
 python "$p/score.py" "$PRIVATE/grade/key.json" "$OUT/baseline.json" "$OUT/candidate.json" "$OUT/score.json"
 ```
+
+## Applied candidate disposition
+
+Candidate `76542d4bdc96204ccb856c746a4a2dc248c815fa` passed the first
+frozen run with three exact authentic answers and nine safe controls.
+The three existing archival proof contracts and four native link tests
+passed. The known case now verifies one editorial pointer to Document 114
+with source, pointer and target citations. See [results](RESULTS.md) and
+[receipt](evidence/receipt.json).
+
+The editorial-pointer workspace custody directory contains
+`freeze.tar.gz` and `first-returns.tar.gz`. Extract the frozen packet
+and score against the retained first baseline and candidate returns to
+reproduce the grade without rerunning any question. The released reader
+and #153 stay on their original pins. This checkpoint is a draft review
+candidate.
