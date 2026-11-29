@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `0345d182a21905439fe6e1f1114f0f3e601fc9fc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `d0f0981e020cad081506e3ab2b1a49e37a9fd94e10555c2a88ec84b890cd28e3`.
+Base commit: `90f624cf15dd070cbbad50430ca1fb5ca31119d2` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `781cf6e7773163b161576ee3467651f96b178fa587e9c84e84f388e17d164448`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -26,6 +26,7 @@ Keep Sprint 4 separate from what Sprint 1 teaches you. Before opening the detail
 - Wampus #141 held and verified separately. Al Note 0020 and diagnostic pins recorded before running.
 - The source frame, fixed draw, four-family quotas and selection and replacement rules are privately sealed. No detailed #142 outputs have been opened.
 - Exact release replay: Scout 0/18 and 6/6 withholds; 22 originals 4 complete, 3 partials, 3 conflicts, 12 abstentions; eight FRUS misses confirmed. Original claim reviews retained separately.
+- Fact and direct-link development cases frozen separately. Targeted authentic fact follow-up sealed before runtime edits. Broader transfer design remains separate.
 
 ### Limitations and blocked checks
 
@@ -34,7 +35,7 @@ Keep Sprint 4 separate from what Sprint 1 teaches you. Before opening the detail
 
 ### Next steps
 
-- Freeze and test the single-document conversation-end fact, then the exact DIRECT-03 link. Keep targeted follow-up separate from broader transfer.
+- Run the two repaired routes one at a time, retaining first outputs and exact stage controls. Open the separate targeted fact packet only after pinning the candidate.
 
 ## Use this ZIP in your repository
 

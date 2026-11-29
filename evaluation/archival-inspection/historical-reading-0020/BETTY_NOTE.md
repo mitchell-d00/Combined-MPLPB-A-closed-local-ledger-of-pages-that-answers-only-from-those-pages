@@ -18,3 +18,7 @@ Mitchell froze the instruction to separate Sprint 4 from the diagnostic findings
 [Diagnosis](DIAGNOSIS.md) and [per-case stopping stages](evidence/stopping-stages.json) are pinned. Scout remains 0/18 complete with 6/6 correct withholds. The original 22 returned four complete answers, three partials, three conflicts and twelve abstentions. The #140 published replay confirms eight FRUS misses. The next bounded stage is a separate freeze of the recorded conversation-end proof on P04-1 and the DIRECT-03 exact comment-memorandum link. Keep each score and implementation separate.
 
 Resume from this branch with `(cd evaluation/archival-inspection/historical-reading-0020 && sha256sum -c EVIDENCE-SHA256SUMS)`. Commands above regenerate from the released engine. No broader held payload was opened.
+
+## Repair freeze
+
+[Repair freeze](REPAIR-FREEZE.json) binds the accepted fact and direct-link classes, the unchanged baseline, two development packets and keys, and targeted fact follow-up hashes. Use the existing FRUS `runner.py UNUSED_CORPUS OPERATOR RAW.json` with inline fixture sources and then `repair_score.py OPERATOR KEY RAW.json SCORE.json`. Use a corpus envelope with an empty sources list. Do not open the targeted follow-up until the candidate revision is committed and pinned. The broader transfer draw and original FRUS held draw are separate.
