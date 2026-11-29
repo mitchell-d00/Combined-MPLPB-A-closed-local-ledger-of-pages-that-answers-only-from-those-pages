@@ -35,12 +35,12 @@ class LimitExhausted(Exception):
 
 
 class Meter:
-    def __init__(self, limits, ledger, corpus, spent):
+    def __init__(self, limits, ledger, corpus, spent, entered):
         self.limits=limits
         self.spent=dict(spent)
         self.ledger=ledger.resolve()
         self.corpus=corpus.resolve()
-        self.start=perf_counter()
+        self.start=entered
 
     def used(self):
         return {**self.spent,'seconds':self.spent['seconds']+perf_counter()-self.start}
@@ -229,7 +229,33 @@ def persist(path,data):
         os.close(fd)
 
 
+def dependency_binding(exported, runtime):
+    repository=LOC.parents[3]
+    seal=read(LOC/'DEPENDENCIES.json')
+    body=exported/'evaluation/archival-inspection'
+    observed={}
+    matched=seal['runtime_commit']==runtime
+    for prefix,root,files in (
+        ('released',repository,seal['released_files']),
+        ('exported',body,seal['exported_files']),
+    ):
+        for name,expected in files.items():
+            path=root/name
+            found=digest(path.read_bytes()) if path.is_file() else None
+            observed[f'{prefix}/{name}']=found
+            matched &= found==expected
+    for name in ('session.py','driver.py','../byte-readback/core.py','DEPENDENCIES.json'):
+        observed[f'lab/{name}']=digest((LOC/name).read_bytes())
+    for name,module in tuple(sys.modules.items()):
+        if name.startswith(('mplpb_answers.','mplpb_combined.','mplpb_work.')) or name in {
+                'test_tools.chronos','test_tools.gremlin','tools.source_roundtrip','tools.unprepared_sources'}:
+            path=getattr(module,'__file__',None)
+            matched &= path is not None and Path(path).resolve().is_relative_to(repository)
+    return digest(observed),matched
+
+
 def run(args):
+    entered=perf_counter()
     op=read(LOC/'operator.json')
     case=next(c for c in op['cases'] if c['id']==args.case)
     assert op['profile']=='internal' and op['native_budget']==BOUNDS
@@ -241,18 +267,21 @@ def run(args):
              input_manifest=digest((corpus/'corpus-manifest.json').read_bytes()),
              import_receipt=digest(receipt), study_freeze=digest((LOC/'FREEZE.json').read_bytes()),
              operator=digest(op),byte_receipt=digest((LOC.parent/'byte-readback/evidence/first.json').read_bytes()))
+    code_pin, trusted=dependency_binding(args.deps,op['runtime'])
+    cfg['dependency_sha256']=code_pin
     limits={**op['budgets'],'native_calls':case['native_calls']}
     saved=None
     if args.phase!='first':
         raw=(args.work/'checkpoint.json').read_bytes()
         assert digest(raw)==args.parent
         saved=json.loads(raw)
-        assert saved['input']==cfg and saved['limits']==limits
+        assert saved['limits']==limits
         assert saved['remaining']=={k:max(v-saved['spent'][k],0) for k,v in limits.items()}
-    meter=Meter(limits,ledger,corpus,saved['spent'] if saved else {key:0 for key in limits})
+    meter=Meter(limits,ledger,corpus,saved['spent'] if saved else {key:0 for key in limits},entered)
     decision=choose_check(args.next,saved,meter)
+    if not trusted or saved is not None and saved['input']!=cfg:
+        decision={'stage':'checkpoint_dependency_changed','reason':'Current dependency bytes do not match the checked identity.'}
     effect_status='indeterminate' if case['retry_marker'] else 'disabled'
-    adapter=deps(args.deps)
     with ExitStack() as hooks:
         for name in ('read_text','read_bytes'):
             hooks.enter_context(patch.object(Path,name,meter.reader(getattr(Path,name))))
@@ -271,6 +300,7 @@ def run(args):
                     for witness in saved['findings']['raw_witnesses']:
                         raw=source_in_view(index,corpus,receipt,witness['canonical'])
                         assert raw==witness['original']
+                adapter=deps(args.deps)
                 findings=probe(ledger,corpus,receipt,op,adapter,meter,
                                args.phase=='first' and case['pause'])
                 if verification_snapshot(ledger,op['question'],'internal')!=snapshot:
