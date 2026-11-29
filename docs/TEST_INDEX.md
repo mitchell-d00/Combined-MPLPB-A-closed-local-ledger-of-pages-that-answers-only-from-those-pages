@@ -8,6 +8,8 @@ Last reviewed: 2026-11-29.
 
 [Native editorial pointers](../evaluation/archival-inspection/editorial-pointer-01/RESULTS.md) proved 3/3 scoped references with nine expected withholds and three unchanged earlier contracts. The result is a draft candidate.
 
+[Authentic editorial-reference transfer](../evaluation/archival-inspection/editorial-transfer-01/RESULTS.md) recorded three positive recognition misses and two claim-free controls in both releases, with exact ranking and existing memorandum parity.
+
 ## Gremlin system map and Al-note relay
 
 [FRUS literal-location repair](../evaluation/archival-inspection/frus-literal-01/RESULTS.md) recovered 15 original textual locations and preserved the other 62 original contracts. The prior supplied-evidence diagnostic is maintained separately.
