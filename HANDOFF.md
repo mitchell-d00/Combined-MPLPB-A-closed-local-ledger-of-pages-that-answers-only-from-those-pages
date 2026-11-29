@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `895b2f4c0e71491b9ab64aa97527bdee019f56af` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `da90c47ab664ff8d352e76d6b24ed47af44b0f82758a9aefcfed32cae7cb41cf`.
+Base commit: `650772edc4e1212ea4bb09609138f5ca64b1d004` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `89f46f4cbe2890c2e0f626ef66a09c8d38a9a97c51107282fcdb2529db6ba309`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -20,6 +20,7 @@ Test one publisher-reference adapter under Al Note 0032. Score printed pointer r
 ### Implemented scope
 
 - [Publisher-reference lab freeze](evaluation/archival-inspection/concordance-publisher-01/PROTOCOL.md).
+- [Pinned lab candidate and resume commands](evaluation/archival-inspection/concordance-publisher-01/BETTY_NOTE.md).
 
 ### Validation recorded
 
@@ -31,7 +32,7 @@ Test one publisher-reference adapter under Al Note 0032. Score printed pointer r
 
 ### Next steps
 
-- Implement the frozen adapter, run recognition before opening discovery, score independently, and verify both late duplicate controls.
+- Archive the committed candidate. Run the consumed recognition diagnostic, detached score, frozen discovery comparison and synthetic duplicate guards exactly once.
 
 ## Use this ZIP in your repository
 
