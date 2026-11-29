@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a651560618f2fdb9efb285038cc9452ebfc06301` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `8b983415adea7f6c0f3e73619aeffc6f93c54d993c4ff3ca2ff06463fd4443d1`.
+Base commit: `efa0d59b1194642fede9826b3785309260444ba0` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `7678984ade3fbc65931bb1ccbfb71bd57e21ac6f6d00fc972c090c9cbf358e48`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Close the risk that Sprint 1 results steer the held Sprint 4 transfer packet.
+Get Betty back on the historical sprint and record the Algorithmic Fame smoke test and how to repeat it as a history milestone.
 
 ### Implemented scope
 
-- Adds prospective source and question selection and exposure recording in Al Note 0021.
+- Records the smoke run, scoring seal, reveal, artifact hashes and replay steps in Al Note 0022.
 
 ### Validation recorded
 
-- Verified released main, the first historical freeze in #142, and the separate Wampus hold in #141.
+- Verified the published #142 closeout and local runner, evaluator, rubric and source receipts.
 
 ### Limitations and blocked checks
 
-- Betty's detailed exposure and held packet freeze require her readback. No transfer result is claimed.
+- Exact reproduction requires authorized private packet and result access. Historical Sprint 4 and independent review remain NOT_RUN.
 
 ### Next steps
 
-- Betty acknowledges Note 0021, records exposure, and seals source and question selection or names the blocker while continuing the historical long run.
+- Betty records the smoke-test milestone in Chronos project history and resumes runnable #142 work with the archived candidate and existing gates.
 
 ## Use this ZIP in your repository
 

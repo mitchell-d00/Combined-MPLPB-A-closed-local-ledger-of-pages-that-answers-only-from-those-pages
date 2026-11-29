@@ -133,3 +133,7 @@ evaluation boundaries.
 
 [Note 0021](0021-sprint-4-transfer-selection.md) locks historical transfer
 source and question selection before exposure to the detailed diagnostic.
+
+[Note 0022](0022-algorithmic-fame-smoke-milestone.md) records the blinded
+Algorithmic Fame smoke-test milestone, reproduction steps, and historical
+sprint continuation.
