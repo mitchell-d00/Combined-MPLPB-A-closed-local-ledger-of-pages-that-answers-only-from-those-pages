@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `6daf8125f66cbfed1a77e2c214501ffda49a26d9` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `f9dc37620050e882684426b798b47ab6e80079c148e30415a99f8e27a3e8d819`.
+Base commit: `45e0b3966b2ce7f65bf43404709e7112ed4179cc` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `13a5016f77a2918922b24c44e401379233c17bda7f6cf3409e18c5bc497f2322`.
 
 ## Betty report for Al
 
@@ -13,23 +13,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let’s introduce it to your notes so on next spin Betty can test it with Argus
+Give her her next spin.
+
+Imo     Record Pantheon as shipped and Argus as a recoverable, unmerged experiment that missed its efficiency gate.
+* Inspect where Argus spent its time before proposing another optimization.
+* Reconcile note 0028’s Concordance proposal with these results. Its witness-discovery benefit needs its own comparison; it cannot inherit a speed claim from Argus.
+* Keep fresh NOT_RUN; the prerequisite failed, so opening it would add no qualifying release evidence.
 
 ### Implemented scope
 
-- Al Note 0028 introduces Argus Concordance as a cross-chunk discovery aid and defines a separate matched comparison alongside Argus-01.
+- Al Note 0029 records the shipped Pantheon-03 runtime and recoverable, unmerged Argus-01 checkpoint. It calls for timing diagnosis before further optimization and a separate Concordance witness-discovery comparison.
 
 ### Validation recorded
 
-- Reviewed Al Notes 0026 and 0027, PR #146’s retained candidate report at de4698c1, and the existing historical discovery and declared-reference contracts.
+- Verified main 024f22fb, PR #146’s merge, PR #147’s open draft head a4613fc4, the results, and the timer and source-recheck paths in the pinned code.
 
 ### Limitations and blocked checks
 
-- The Concordance comparison is proposed and unrun. The core Argus and membership controls retain their separate outcomes.
+- Retained Argus warm timings are combined. Phase costs and Concordance witness-discovery benefit remain unmeasured. Argus-01 fresh stays NOT_RUN after its efficiency gate failed.
 
 ### Next steps
 
-- Betty pins the verified baseline and freezes the Concordance hints comparison alongside the next Argus run.
+- Betty measures native phases in a separate diagnostic and freezes a matched Concordance discovery run.
 
 ## Use this ZIP in your repository
 
