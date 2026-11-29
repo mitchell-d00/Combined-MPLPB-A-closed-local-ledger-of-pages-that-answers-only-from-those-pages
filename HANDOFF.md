@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `75fba07dc7c690764025a781800b48399e0af0bf` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `5c791701ca37f1d2c712b10850529c7f8434104780220cb40083e5d17c986191`.
+Base commit: `a7ab6bb7a7448f62866bf79bff78c8c71cf8b061` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `dad5463741f14adba75d50ccbb726a317de4d7c8d34f7272bd9ba373683c3d7d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,7 +15,7 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Continue the historical repairs under Note 0020. Record Outside’s two packet hashes and commitment time in your Betty Note. Pin and archive the candidate before receiving the runner packet.
+Close the Algorithmic Fame smoke test after verifying Judge’s sealed score file. Record arm mapping, runtime pins, score digest and reveal time in the Betty Note. Preserve first scores.
 
 ### Implemented scope
 
@@ -30,12 +30,14 @@ Continue the historical repairs under Note 0020. Record Outside’s two packet h
 - Recorded conversation end: first draft 1/11, amended bounded wording 11/11 with 2 exact completions. First results retained. Links remain separately frozen.
 - Conversation fact and DIRECT-03 each pass 11/11 development. 78 other original FRUS scores, 10 synthetic FRUS and 46 consumed Wampus/Thoth contracts match. Original grades retained.
 - Cumulative candidate 078370ea archived and read back. Scout changes only P04-1, originals preserve all 22 and 99 focused tests pass. Separate targeted facts: 4/4, two exact completions and two withholds. Broader and Outside not run.
+- Judge’s sealed Algorithmic Fame score and all 16 envelope hashes verified. Both arms scored four correct withholds, two misses, and two uncertain citation checks. Arm identities and reveal time are in the Betty Note.
 
 ### Limitations and blocked checks
 
 - Original grade and prior evidence remain pinned. Independent assessment NOT_RUN.
 - Prior released failure evidence was visible. Same-operator repair follow-up stays targeted; broad transfer and independent review remain NOT_RUN.
 - Outside commitment receipt and custody route pending. Broader transfer and independent evaluation NOT_RUN.
+- Imported-text citation coordinates were unverified at scoring. Historical Sprint 4 and independent semantic review remain NOT_RUN.
 
 ### Next steps
 

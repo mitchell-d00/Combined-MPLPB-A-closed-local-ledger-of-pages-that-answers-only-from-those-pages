@@ -40,3 +40,14 @@ Outside evaluation follows [Mitchell's relayed instruction](https://github.com/m
 Candidate `078370eab8dbf5e6c5a8c59b96e07ea3ab079fba`. [Recoverable native archive](evidence/cumulative-native.tar.gz) SHA-256 `1417f18d2088d9d205e80e7b4886b754e8d9949853166f460038981bf78014ba`. The candidate changed only Scout P04-1 among all 24 native cases, preserves the full original 22 and passes 99 focused checks. The separate isolated targeted comparison scored 4/4 with two exact positives and two correct withholds. It does not open the broader sealed draw.
 
 Outside runner SHA-256, evaluator-packet SHA-256, and Outside commitment UTC: pending receipt. The public instruction at 2026-11-29T12:37:44Z records the requested procedure. No Outside packet or key has entered Betty's runner. First Before/After executions, neutral result delivery, and the independently held mapping are NOT_RUN. See [evidence checksums](EVIDENCE-SHA256SUMS) for the approved artifacts. Start from the archived pin and verify the Outside runner digest and its authorized delivery location before staging its inputs.
+
+## Algorithmic Fame smoke test closed
+
+Judge sealed the score at 2026-11-29T13:19:53Z. The supplied file matched SHA-256 `1671cb6d28c91ebb4cdcbd9b7faedc3493ad1704689c9b910148e8e4a30feb08` and all 16 scored envelopes matched the original neutral queue. The arm mapping was revealed at 2026-11-29T13:24:40Z.
+
+- **Arm A · candidate** `078370eab8dbf5e6c5a8c59b96e07ea3ab079fba`
+- **Arm B · baseline** `fc3c6550c3accc7ba1391295c180a33d5182abe4`
+
+Judge’s first score for each arm was four correct withholds, two misses, and two uncertain citation checks. The literal quotes matched the original paper. Coordinates in the imported text were unverified at scoring. Exact first-score bytes stay in approved private custody. Any later coordinate check belongs in a separate record.
+
+Historical Sprint 4 and independent semantic review remain NOT_RUN.
