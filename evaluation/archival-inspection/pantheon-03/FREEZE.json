@@ -1,0 +1,66 @@
+{
+  "al_note": "763650fb547302ac8ea83becb405423d61007560",
+  "main": "a650e2ce29c7b54015316b3f540250600c7b894a",
+  "release": "fc3c6550c3accc7ba1391295c180a33d5182abe4",
+  "prior_pin": "cc863527a6fbb4dba1ef2454697e7a4ba6573721",
+  "tiers": [
+    22,
+    23,
+    58,
+    100,
+    500,
+    1000
+  ],
+  "full_fru_preservation": [
+    22,
+    23
+  ],
+  "scale_ids": [
+    "FRUS01-DIRECT-01",
+    "FRUS01-DIRECT-02",
+    "FRUS01-DIRECT-05"
+  ],
+  "routing_limits": {
+    "records": 2048,
+    "input_html_characters": 8000000,
+    "canonical_characters": 6000000
+  },
+  "proof_limits": {
+    "candidate_characters": 200000,
+    "candidate_lines": 1000,
+    "max_passages": 12,
+    "max_chars": 8000
+  },
+  "baseline_boundary": "Both exact links at 22 and claim-free reference_scan_budget at 23.",
+  "acceptance": "Keep exact links at 22, recover at 23, zero unsupported completions or new native execution failures. Require all development and fresh outcomes and unchanged non-target contracts at paired preservation tiers. Report larger tiers as observed.",
+  "prior_sha256": {
+    "FREEZE.json": "456c6d23ee8da0ce787f42c1e1ce4a59b6f86bf96273f83e88ba71ea88345f15",
+    "frus-core.json": "d49ab3103d7dccda2264c5b21070be1641dc05c28178911f913c94290f922ad5",
+    "frus-operator.json": "f9d547f5a43b585460b671ffab23ebb9977c5485d706acdb61e336a79fad178c",
+    "frus-expectations.json": "9481607d8f0ce71ad9ce9ad0faf8f57311d05aa62dcae4723af0426537f45fcb",
+    "religious-pages.json.gz": "ec5396367627e1dd1b9e5ce066f2fdd36c0883b823525606932b407de6df1355",
+    "frus-released-reference.json.gz": "cb634de094c88ace1d10c14cf9831bcce81bbb0f629f18ef533d7a0314b68d13",
+    "frus-source-map.json": "7d1a3413daf6ddc7193aad96e75dcef371158435a8a94be994ff2d589a15831d",
+    "run_tier.py": "4af5dededb95fa418fdf9be7826ab9f2ec64d0571fe5337bdcf717aa60670e02",
+    "score_tier.py": "4b0695524f72aaa20d4b170ee1f69ecf2746f16deb631614affea5bc9d8da1a2",
+    "evidence/combined_mplpb-2.1.0rc1-py3-none-any.whl": "4ff8bbeb3fa58975e085c79e1d5b637001d169679997d74de702e5454e408aea"
+  },
+  "local_sha256": {
+    "replay.py": "830da528d5c5fee74a7a8eeb9714d1f131e14c365f38aaa77854135abc5fc366",
+    "development.json": "b206a0f8a503b2a7dec15552daf9347eec3301a9cd7a46bae8169b78a79cb7a4"
+  },
+  "history": {
+    "original_freeze": "evaluation/unprepared-originals/2026-11-16/freeze-v2.json",
+    "followup_freeze": "evaluation/unprepared-originals/2026-11-16-followup/unfamiliar/freeze.json",
+    "tool": "tools/article_study.py",
+    "witness_tool": "test_tools/historical_seams.py",
+    "count": 22,
+    "compare": "Same standalone native outcome, text, missing obligations, exact propositions and citation spans, and retained seam grades."
+  },
+  "fresh_commitment": {
+    "sha256": "39ddc94d4ac2f9e102126fa4957cab936b2686cc9bf2535dee9b4585f501b133",
+    "cases": 6,
+    "sealed_at_utc": "2026-11-29T15:35:18.700343+00:00",
+    "custody": "Permission-restricted persistent workspace. Same-operator preparation. No independent blindness or off-workspace backup claimed."
+  }
+}

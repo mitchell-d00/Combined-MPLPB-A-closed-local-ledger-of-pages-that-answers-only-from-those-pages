@@ -1,0 +1,752 @@
+[
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "proved",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-exact",
+    "mode": "exact"
+  },
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "target_verification",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-duplicate-target",
+    "mode": "duplicate-target"
+  },
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "reference_verification",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-duplicate-reference",
+    "mode": "duplicate-reference"
+  },
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "target_verification",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-absent",
+    "mode": "absent"
+  },
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "target_verification",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-wrong-topic",
+    "mode": "wrong-topic"
+  },
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "target_verification",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-wrong-addressee",
+    "mode": "wrong-addressee"
+  },
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "target_verification",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-wrapped-header",
+    "mode": "wrapped-header"
+  },
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "proved",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-withdrawn-duplicate",
+    "mode": "withdrawn-duplicate"
+  },
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "source_changed",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-withdraw-after-selection",
+    "mode": "withdraw-after-selection"
+  },
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "source_changed",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-revise-after-selection",
+    "mode": "revise-after-selection"
+  },
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "index_coverage",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-stale",
+    "mode": "stale"
+  },
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "index_coverage",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-incomplete",
+    "mode": "incomplete"
+  },
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "scan_budget",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-candidate-limit",
+    "mode": "candidate-limit"
+  },
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "display_budget",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-display-limit",
+    "mode": "display-limit"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President March 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "proved",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-exact",
+    "mode": "exact"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President March 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "target_verification",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-duplicate-target",
+    "mode": "duplicate-target"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President March 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "reference_verification",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-duplicate-reference",
+    "mode": "duplicate-reference"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President March 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "target_verification",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-absent",
+    "mode": "absent"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President March 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "target_verification",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-wrong-topic",
+    "mode": "wrong-topic"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President March 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "target_verification",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-wrong-addressee",
+    "mode": "wrong-addressee"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President March 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "target_verification",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-wrapped-header",
+    "mode": "wrapped-header"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President March 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "proved",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-withdrawn-duplicate",
+    "mode": "withdrawn-duplicate"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President March 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "source_changed",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-withdraw-after-selection",
+    "mode": "withdraw-after-selection"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President March 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "source_changed",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-revise-after-selection",
+    "mode": "revise-after-selection"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President March 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "index_coverage",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-stale",
+    "mode": "stale"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President March 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "index_coverage",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-incomplete",
+    "mode": "incomplete"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President March 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "scan_budget",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-candidate-limit",
+    "mode": "candidate-limit"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President March 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "display_budget",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-display-limit",
+    "mode": "display-limit"
+  },
+  {
+    "route": "subject",
+    "question": "What memorandum is identified by the subject line of Ella Moore\u2019s memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nSUBJECT\nReservoir Sampling Memorandum submitted to the President\nMarch 3, 1964 by Nora Trent\nI have examined the available files."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Director of Works (Trent) to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month.\nNora Trent"
+      }
+    ],
+    "expected": "proved",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "subject-wrapped-office",
+    "mode": "exact"
+  },
+  {
+    "route": "response",
+    "question": "Which March 3, 1964 memorandum did Ella Moore explicitly respond to in her March 12, 1964 memorandum?",
+    "sources": [
+      {
+        "id": "from",
+        "original_path": "source memorandum",
+        "text": "24. Memorandum From Ella Moore to President Gray\nEditorial note: Source: Released records.\nRaleigh, March 12, 1964.\nI am replying to the memorandum addressed to you by Nora Trent on March 3, 1964 concerning Reservoir Sampling."
+      },
+      {
+        "id": "target",
+        "original_path": "target memorandum",
+        "text": "21. Memorandum From Nora Trent to President Gray\nRaleigh, March 3, 1964.\nSUBJECT\nReservoir Sampling\nI recommend a review next month."
+      }
+    ],
+    "expected": "target_verification",
+    "target": "target",
+    "required": [
+      "Raleigh, March 3, 1964.",
+      "Raleigh, March 12, 1964.",
+      "Reservoir Sampling"
+    ],
+    "id": "response-editorial-heading",
+    "mode": "quoted-heading"
+  }
+]

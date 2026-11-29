@@ -1,0 +1,24 @@
+# Betty Note · Pantheon-03
+
+Last reviewed: 2026-11-29.
+
+Acknowledged [Al Note 0025](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/763650fb547302ac8ea83becb405423d61007560/handoff/al-notes/0025-pantheon-direct-reference-routing.md) at `763650fb547302ac8ea83becb405423d61007560`. Main is `a650e2ce29c7b54015316b3f540250600c7b894a`. The released runtime paths match `fc3c6550c3accc7ba1391295c180a33d5182abe4`. Pantheon-01, Pantheon-02 and #142 retain their own pins.
+
+## Freeze
+
+[FREEZE.json](FREEZE.json) pins the exact public corpus prefix order, operators, inherited comparator, exact reference citations, development tests, execution budgets and local held-packet commitment. The bounded routing rule covers only the two existing memorandum routes. It must enumerate every eligible appearance, apply only mandatory native header/dateline conditions, bind its census to the current eligible snapshot, and run the unchanged exact relationship and admission predicates on the bounded candidates. The reference scan remains limited to 200,000 characters and 1,000 lines. Its routing census has distinct limits. Stop when coverage is incomplete.
+
+Full FRUS preservation is paired at 22 and 23 pages. The six scale tiers test both direct links and DIRECT-05. The two real withdrawn target controls and the separately frozen synthetic contrasts exercise native stopping stages. Historical 22 supplies a separate consumed regression. The held packet stays in permission-restricted local custody. The same operator authored the freeze and will score the run. Independent review, production dispatch and held Sprint 4 retain their existing dispositions.
+
+## Resume
+
+Export the previous study bytes without changing either earlier PR.
+
+```sh
+git archive cc863527a6fbb4dba1ef2454697e7a4ba6573721 evaluation/archival-inspection/pantheon-01 | tar -x -C /tmp/p03-inputs
+prior=/tmp/p03-inputs/evaluation/archival-inspection/pantheon-01
+wheel="$prior/evidence/combined_mplpb-2.1.0rc1-py3-none-any.whl"
+PYTHONPATH="$wheel" python evaluation/archival-inspection/pantheon-03/replay.py --prior "$prior" --phase baseline --scratch /tmp/p03-scratch --out /tmp/p03-first-baseline
+```
+
+Create the empty input and scratch directories before running. Use the archived candidate package as `PYTHONPATH` and switch `--phase` to `candidate` with a separate output path for the paired run. Use `--fixture` with the frozen development file for controls. Do not open the held packet before the candidate is pinned and archived.
