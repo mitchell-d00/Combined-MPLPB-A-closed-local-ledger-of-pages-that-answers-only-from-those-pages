@@ -4580,6 +4580,26 @@
       "implementation_departments": [
         "reader"
       ]
+    },
+    {
+      "family": "wampus-generic-adjunct",
+      "artifacts": "evaluation/cryptid/wampus-generic-adjunct",
+      "tests": [
+        "evaluation/cryptid/wampus-generic-adjunct/FREEZE.json",
+        "evaluation/cryptid/wampus-generic-adjunct/development-operator.json",
+        "evaluation/cryptid/wampus-generic-adjunct/EXECUTABLE-DEVELOPMENT.sha256"
+      ],
+      "runners": [
+        "evaluation/cryptid/wampus-generic-adjunct/runner.py",
+        "evaluation/cryptid/wampus-generic-adjunct/score.py",
+        "evaluation/cryptid/wampus-generic-adjunct/preflight.py"
+      ],
+      "scope": "Recognized generic opening adjunct on existing named compound fields, with unchanged original eligibility and field proof.",
+      "measurement_status": "Parser candidate held at 27/28 development, exact X02 and X03 gained. 46 Wampus and Thoth contracts and 89 FRUS scores preserved. One-slot budget exception; held fresh NOT_RUN.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader"
+      ]
     }
   ],
   "experimental_track": {

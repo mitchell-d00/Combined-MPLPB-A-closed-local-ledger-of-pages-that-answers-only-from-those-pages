@@ -1,10 +1,12 @@
 # Test Index for humans and AI
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-29.
 
 ## Gremlin system map and Al-note relay
 
 [FRUS literal-location repair](../evaluation/archival-inspection/frus-literal-01/RESULTS.md) recovered 15 original textual locations and preserved the other 62 original contracts. The prior supplied-evidence diagnostic is maintained separately.
+
+[Wampus Cat generic source adjunct](../evaluation/cryptid/wampus-generic-adjunct/RESULTS.md) recovered an exact two-field answer and a checked partial. The one-slot budget case blocks release; the held draw remains NOT_RUN.
 
 [God and Cryptid open-test results](../evaluation/god-cryptid-closure/RESULTS.md) records the exact F05 replay, the Egyptian and Wampus interpretation misses, and the three separately frozen local effect matrices.
 

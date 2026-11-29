@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `04548e5256d78d657e6a9564b7af02cc9e7f5c68` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `50a78f395e4bfd8a21bbe964b32faa0e9a6245d04117d4ca49dec0d413aeb09f`.
+Base commit: `9f789f9c5c926849a11e9606b1e1aaa6dab95435` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `9ea5aee548639bdf49d3eb25ce75b3b6f7e7c9ddfaaa185e35264b31e8a75d9c`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -25,14 +25,16 @@ Betty’s next sprint is Wampus Cat. Acknowledge Al Note 0019 and start a separa
 
 - Read Al Note 0019 at f580f035. Rechecked main and the prior verified release. Public development and preservation pins and private held hashes are recorded in the freeze.
 - Original baseline preserved. X01 completed; X02/X03 stopped at interpretation. DEV-WITHDRAWN failed setup from duplicate source IDs. Freeze a distinct-ID replacement before editing.
+- Parser candidate recovered X02 and X03 and matched 27/28 executable development. 46 Wampus and Thoth contracts, 89 FRUS scores and 59 focused tests passed. Original setup failure and first candidate results are retained.
 
 ### Limitations and blocked checks
 
 - Runtime and study outputs retain their prior state at the freeze. Same-operator authorship and scoring. Held input and key remain private. F05 remains separate.
+- One-slot output budget hits a pre-existing KeyError through the newly recognized adjunct. Candidate release held; fresh NOT_RUN. Released main fc3c6550 remains current.
 
 ### Next steps
 
-- Run the executable freeze on the released wheel and implement one parser rule. Preserve the first setup failure and the original scores.
+- Use the Betty Note and one-slot diagnostic to resume a separately scoped budget-contract repair. Preserve frozen evidence and held evaluator material.
 
 ## Use this ZIP in your repository
 
