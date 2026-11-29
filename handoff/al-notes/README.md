@@ -130,3 +130,6 @@ boundary.
 [Note 0020](0020-historical-reading-continuation.md) appends four historical
 reader sprints to Betty's active Wampus run and records the continuation and
 evaluation boundaries.
+
+[Note 0021](0021-sprint-4-transfer-selection.md) locks historical transfer
+source and question selection before exposure to the detailed diagnostic.

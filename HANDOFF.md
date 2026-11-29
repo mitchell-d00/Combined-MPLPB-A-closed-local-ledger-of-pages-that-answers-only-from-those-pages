@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f580f0351c4730725a2a6e424d30f196b7fd1289` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `44cce0e0a4aac955620c7880697cb6ae96cec266ca65bcf8c75d68cb5f5b5b16`.
+Base commit: `a651560618f2fdb9efb285038cc9452ebfc06301` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `8b983415adea7f6c0f3e73619aeffc6f93c54d993c4ff3ca2ff06463fd4443d1`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Add sprints to Betty to address it. Let her add it to that in a long run.
+Close the risk that Sprint 1 results steer the held Sprint 4 transfer packet.
 
 ### Implemented scope
 
-- Coordinates four historical reading sprints after the existing Wampus checkpoint through Al Note 0020.
+- Adds prospective source and question selection and exposure recording in Al Note 0021.
 
 ### Validation recorded
 
-- Verified deployed #140, Betty's active #141 preimplementation checkpoint, original historical and Scout studies, and pinned FRUS diagnosis.
+- Verified released main, the first historical freeze in #142, and the separate Wampus hold in #141.
 
 ### Limitations and blocked checks
 
-- New historical replays, repairs and transfer results belong to Betty. Independent semantic assessment remains NOT_RUN.
+- Betty's detailed exposure and held packet freeze require her readback. No transfer result is claimed.
 
 ### Next steps
 
-- Betty completes the current Wampus sprint and continues in the same session with historical baseline, one documentary interpretation repair, one direct link repair, and an authentic held transfer check.
+- Betty acknowledges Note 0021, records exposure, and seals source and question selection or names the blocker while continuing the historical long run.
 
 ## Use this ZIP in your repository
 
