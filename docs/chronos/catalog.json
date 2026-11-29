@@ -150,6 +150,11 @@
       "commit": "1282300ea5718311adc23d2363f45ab86aa2ea27",
       "path": "evaluation/archival-inspection/connected-collection/resume/RESULTS.md",
       "sha256": "69611bb4691e9d5dd5306ea98d5a6172b386b086a92ce8b3ab3721b4f36124e7"
+    },
+    "connected-resume-dependency-revalidation": {
+      "commit": "7a3ffab59abda5cedb63893ea91c04585391a74c",
+      "path": "evaluation/archival-inspection/connected-collection/resume/evidence/dependency-contrast-resume.json",
+      "sha256": "21c349278f4fac787a65925a4e03b1532beafc580269a058aa1a749b3bf01293"
     }
   },
   "events": [
@@ -859,6 +864,36 @@
         "production_effects": false
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/150"
+    },
+    {
+      "id": "CONNECTED-RESUME-DEPENDENCY-REVALIDATION",
+      "revision_id": "7a3ffab59abda5cedb63893ea91c04585391a74c",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader",
+        "reference-data"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T16:58:59Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "connected-resume-dependency-revalidation",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "connected-resume-dependency-revalidation"
+      ],
+      "assessment": {
+        "reverified_cases": 9,
+        "adapter_change": "checkpoint_dependency_changed",
+        "executor_attempts": 0
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/150"
     }
   ],
   "links": [
@@ -1025,6 +1060,17 @@
       "evidence_refs": [
         "connected-resume-freeze",
         "connected-resume-application"
+      ]
+    },
+    {
+      "from": "CONNECTED-RESUME-APPLICATION",
+      "to": "CONNECTED-RESUME-DEPENDENCY-REVALIDATION",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "connected-resume-application",
+        "connected-resume-dependency-revalidation"
       ]
     }
   ]

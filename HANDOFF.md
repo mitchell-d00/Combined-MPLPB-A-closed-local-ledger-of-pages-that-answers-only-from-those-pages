@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `34c91988570e95c49983650e4450cb667d707c24` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `0d5a2a282e64c992a13c7ee4cd7792c91afb3193846a87a426bec4746eac5ba6`.
+Base commit: `7a3ffab59abda5cedb63893ea91c04585391a74c` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b891f14bcf3de0ddc8213aae53928c31ab6f354a0838b37cc1eab126ae1a7d2e`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -29,6 +29,7 @@ Catch up through Al Note 0031. Freeze and run 0030 original-byte readback before
 - First readback matched both exact original and canonical witnesses. Wrong occurrence and same-visible-text stale revision withheld, revised receipt was checked, and d157 TEI remained fragment-only.
 - Pinned both passing original-byte witnesses and froze separate connected collection case inputs, stages and budgets before implementation.
 - All nine connected cases passed. Fresh processes revalidated exact raw witness dependencies. Pointer ambiguity and changed snapshots stopped. Chronos kept date roles separate. Actual interruption and simulated effect denial passed with zero executor attempts.
+- Active dependency-byte verification retained 9/9 on unchanged inputs. A changed adapter with identical eligible sources withheld at checkpoint_dependency_changed before native proof.
 
 ### Limitations and blocked checks
 
