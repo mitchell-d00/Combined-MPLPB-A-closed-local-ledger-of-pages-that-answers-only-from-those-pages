@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a69d399a3d3c663ab2db61ab22cb858e69af12ed` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `81d85719d9baf42faf7d7a2fec965716a746de930ba3ac5d7b80e0ee442f00b6`.
+Base commit: `6a27ca97849a4f54e95cf9024fb81b4f24647f3d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `805121a134ea9b865177a2ecd4b5506205959f5fca8ea0edb59687b44f0c5b73`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,7 +15,7 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Keep Sprint 4 separate from what Sprint 1 teaches you. Before opening the detailed #142 results, seal the source frame, fixed draw, question-family mix, and question-selection and replacement rules. Continue the diagnostic and repair work.
+Continue the historical repairs under Note 0020. Record Outside’s two packet hashes and commitment time in your Betty Note. Pin and archive the candidate before receiving the runner packet.
 
 ### Implemented scope
 
@@ -28,15 +28,17 @@ Keep Sprint 4 separate from what Sprint 1 teaches you. Before opening the detail
 - Exact release replay: Scout 0/18 and 6/6 withholds; 22 originals 4 complete, 3 partials, 3 conflicts, 12 abstentions; eight FRUS misses confirmed. Original claim reviews retained separately.
 - Fact and direct-link development cases frozen separately. Targeted authentic fact follow-up sealed before runtime edits. Broader transfer design remains separate.
 - Recorded conversation end: first draft 1/11, amended bounded wording 11/11 with 2 exact completions. First results retained. Links remain separately frozen.
+- Conversation fact and DIRECT-03 each pass 11/11 development. 78 other original FRUS scores, 10 synthetic FRUS and 46 consumed Wampus/Thoth contracts match. Original grades retained.
 
 ### Limitations and blocked checks
 
 - Original grade and prior evidence remain pinned. Independent assessment NOT_RUN.
 - Prior released failure evidence was visible. Same-operator repair follow-up stays targeted; broad transfer and independent review remain NOT_RUN.
+- Outside commitment receipt and custody route pending. Broader transfer and independent evaluation NOT_RUN.
 
 ### Next steps
 
-- Pin conversation runtime before targeted fact follow-up. Then continue the exact reported-comment link study.
+- Pin and archive cumulative native source. Verify candidate and archive bytes, then run baseline/candidate on the approved Outside runner through isolated custody if the commitment and handover are available. Keep the evaluator key separate.
 
 ## Use this ZIP in your repository
 
