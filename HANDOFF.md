@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `824d28ce71aafeb69abed1d615cb6081c7aaf365` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `bbb724ad67bb1c93a14424bc1364bb88bc1b1bb8f9b291b69e3b31db2a455068`.
+Base commit: `7bd717b7641271fa02b241dbe448072adf34284a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `1e27a5579c2cecdb79c765199281255e04c18c8453e70cbcaaf8e50f71252dc5`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -21,18 +21,24 @@ Published Al Note 0036 at 77cd196f294de9a93acbb7d534e171c789ff03bd. #156 stays d
 
 - [Pre-execution freeze](evaluation/archival-inspection/editorial-footnote-01/FREEZE.json).
 - [Betty Note and resume command](evaluation/archival-inspection/editorial-footnote-01/BETTY_NOTE.md).
+- [First native footnote trace](evaluation/archival-inspection/editorial-footnote-01/RESULTS.md).
+- [Preservation and first-return receipt](evaluation/archival-inspection/editorial-footnote-01/evidence/first-receipt.json).
+- [Open mapping blocker](docs/OPEN_WORK.md).
 
 ### Validation recorded
 
 - Verified main at shipped #154 and #156 at its separate draft pin. Recovered three original publisher fragments and froze exact note and reference byte offsets before reader execution.
+- Both selected pointers and eligible target headings were in the index. Both requests abstained at interpretation with no rank calls, native proposals, claims or execution failures.
+- Source-unit observation inspected all 1,658 canonical source characters in 17 units. Neither note number or original locator mapping reached native fields.
+- Replayed all twelve #154 contracts and three earlier memorandum and absent-target contracts with exact parity. Four existing native documentary link tests passed.
 
 ### Limitations and blocked checks
 
-- Same-operator diagnostic. Strict Ask, candidate and fresh results are pending. Production dispatch stays inactive.
+- No native rule or release change. Numbered-annotation mapping blocked. The successor controls, fresh transfer and independent review are NOT_RUN. #156 retains its own draft and first results. Production dispatch stays inactive.
 
 ### Next steps
 
-- Run the two frozen questions on shipped #154 and score the native marker and citation evidence separately. Stop if native note mapping is missing.
+- Resume by rescoring the retained first returns using the frozen key and scorer. Revisit only after separately freezing a trusted projection or import receipt that binds an original note locator to exact annotation and pointer coordinates.
 
 ## Use this ZIP in your repository
 

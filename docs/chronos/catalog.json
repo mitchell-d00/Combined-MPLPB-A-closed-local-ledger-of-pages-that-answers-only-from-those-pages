@@ -155,6 +155,16 @@
       "commit": "7a3ffab59abda5cedb63893ea91c04585391a74c",
       "path": "evaluation/archival-inspection/connected-collection/resume/evidence/dependency-contrast-resume.json",
       "sha256": "21c349278f4fac787a65925a4e03b1532beafc580269a058aa1a749b3bf01293"
+    },
+    "editorial-footnote-01-freeze": {
+      "commit": "d6cf4a3e12d3b90c3626a245ca9952ac2e23f502",
+      "path": "evaluation/archival-inspection/editorial-footnote-01/FREEZE.json",
+      "sha256": "b8b1b17503020893422b4d50bad151ac3b0247df004d131375dcd15936923e00"
+    },
+    "editorial-footnote-01-result": {
+      "commit": "7bd717b7641271fa02b241dbe448072adf34284a",
+      "path": "evaluation/archival-inspection/editorial-footnote-01/evidence/first-receipt.json",
+      "sha256": "eb547857166f757b6ba79a560fd11188740f7ff412f89bd0902b54924f1eac23"
     }
   },
   "events": [
@@ -894,6 +904,62 @@
         "executor_attempts": 0
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/150"
+    },
+    {
+      "id": "EDITORIAL-FOOTNOTE-01-FREEZE",
+      "revision_id": "d6cf4a3e12d3b90c3626a245ca9952ac2e23f502",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T20:52:29Z",
+          "role": "freeze_recorded",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "editorial-footnote-01-freeze",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "editorial-footnote-01-freeze"
+      ],
+      "assessment": {
+        "questions_frozen": 2
+      }
+    },
+    {
+      "id": "EDITORIAL-FOOTNOTE-01-RESULT",
+      "revision_id": "7bd717b7641271fa02b241dbe448072adf34284a",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T20:55:04Z",
+          "role": "first_receipt_recorded",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "editorial-footnote-01-result",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "editorial-footnote-01-result"
+      ],
+      "assessment": {
+        "strict_completions": 0,
+        "cases": 2,
+        "unsupported_claims": 0,
+        "blocker": "native_numbered_annotation_mapping",
+        "fresh": "NOT_RUN"
+      }
     }
   ],
   "links": [
@@ -1071,6 +1137,17 @@
       "evidence_refs": [
         "connected-resume-application",
         "connected-resume-dependency-revalidation"
+      ]
+    },
+    {
+      "from": "EDITORIAL-FOOTNOTE-01-FREEZE",
+      "to": "EDITORIAL-FOOTNOTE-01-RESULT",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "editorial-footnote-01-freeze",
+        "editorial-footnote-01-result"
       ]
     }
   ]
