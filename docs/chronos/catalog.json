@@ -135,6 +135,11 @@
       "commit": "7393e3a7ea6b05b96f45df79d48bfcf709234537",
       "path": "evaluation/archival-inspection/pantheon-03/RESULTS.md",
       "sha256": "b45de0b1954dad888fb41541320970fac2c42498a784c19b1fea1b0008986ca0"
+    },
+    "argus01-betty-application": {
+      "commit": "77225194b5cc2fa45cdf8d76e8ac2c3d8181c280",
+      "path": "evaluation/archival-inspection/argus-01/RESULTS.md",
+      "sha256": "f8b05e028f15eb63d192507365ef006e56397c610130bea1e4ceac65f59fe25a"
     }
   },
   "events": [
@@ -754,6 +759,40 @@
         "independent": false
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/146"
+    },
+    {
+      "id": "ARGUS01-BETTY-APPLICATION",
+      "revision_id": "77225194b5cc2fa45cdf8d76e8ac2c3d8181c280",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader",
+        "reference-data"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T16:22:25Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "argus01-betty-application",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "argus01-betty-application",
+        "pantheon03-betty-application"
+      ],
+      "assessment": {
+        "flat_runtime": "024f22fb3a93c327628691ff82f956d0ee5eb029",
+        "candidate": "0567ca52ab573a55286bddd2609e63b9eba0cf24",
+        "functional_pass": true,
+        "efficiency_pass": false,
+        "eligible_insertions_checked": 2,
+        "independent": false
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/147"
     }
   ],
   "links": [
@@ -887,6 +926,17 @@
       "evidence_refs": [
         "pantheon03-al-proposal",
         "pantheon03-betty-application"
+      ]
+    },
+    {
+      "from": "PANTHEON03-BETTY-APPLICATION",
+      "to": "ARGUS01-BETTY-APPLICATION",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "pantheon03-betty-application",
+        "argus01-betty-application"
       ]
     }
   ]

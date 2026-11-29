@@ -1,14 +1,25 @@
 {
   "schema": "chronos-index-v1",
   "inputs": {
-    "docs/gremlin/map.json": "25d21795ba77da2c658f6b706ddf931487dcac0e31d7281cad0259e57ac4980e",
-    "docs/gremlin/registry.json": "f398cdb4c6ba56e4961f7163bbcf5bc4919d1acd130624cfd032b9099f9f14e9",
-    "docs/results.json": "73cf4d1ed5328203b23fd6f2d51661a376afdfcb73ce67b8c31f94c164b4d046",
-    "docs/OPEN_WORK.md": "d0ed744b49a03c4af829678eb2218318ea5de6993fdf865646a94490c5a312fa",
-    "docs/TEST_INDEX.md": "d6101951aaa7b4d19fe5ac46904daf3aea6b3c76a1ae7be732c816119dd85a58",
-    "docs/chronos/catalog.json": "489d87f01c08fab33061531d73f0943816bc54b9a27e22bfdd0422fc08813215"
+    "docs/gremlin/map.json": "40edfbd9040b2c11ea7fe12d35bae13da6fbd81f65782424ff8fe9a70406938e",
+    "docs/gremlin/registry.json": "1d5baba888110c25d68e1ef6a4642041dcf5d22b940a7b2d62ad3519aea42566",
+    "docs/results.json": "28cc6524a657c38f8d88a7be1138b0d2ba2edc8a561e87bd6ac49faaa190bf38",
+    "docs/OPEN_WORK.md": "c31d9a1635c0327046d239bb9e23e7c24f29852011c8bc88300aabd7428cfcf0",
+    "docs/TEST_INDEX.md": "f11be835498c48421bfd7c381f2bb42511d5f4843e7de53973c0ac9b9c229858",
+    "docs/chronos/catalog.json": "102002aa658c9d88f14aa07e02bfa81d0af85af6c7f17c3b111804e47fc09d58"
   },
   "events": [
+    {
+      "id": "ARGUS01-BETTY-APPLICATION",
+      "revision_id": "77225194b5cc2fa45cdf8d76e8ac2c3d8181c280",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader",
+        "reference-data"
+      ]
+    },
     {
       "id": "FRUS-D157-WRITTEN",
       "timeline": "source",
@@ -198,9 +209,9 @@
     }
   ],
   "coverage": {
-    "project": 18,
+    "project": 19,
     "source": 2
   },
   "unresolved": [],
-  "snapshot": "ab58a32015b28e23c53b4fe7fa94114ed66bed2ab68351a8091e886f85bcfa29"
+  "snapshot": "287c4a91b22db379ce167511aeab99717c68827e56ece99f4a51a3593afde6f0"
 }
