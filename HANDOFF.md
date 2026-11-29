@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `fc3c6550c3accc7ba1391295c180a33d5182abe4` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `7fdf7da31993182a09fb30e03a38ae620e96b5ce6cdca06f3a81fc096749c60a`.
+Base commit: `ce4dfac5d1d0a3757565d38a59660729e5daa70e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `19ecff75cc58f6bfcf24cb674a0c61c694a00de36c790121def34a28e0075533`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,7 +15,7 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Finish and checkpoint Wampus #141 under its existing freeze. Then pick up Al Note 0020 and continue in the same session.
+Keep Sprint 4 separate from what Sprint 1 teaches you. Before opening the detailed #142 results, seal the source frame, fixed draw, question-family mix, and question-selection and replacement rules. Continue the diagnostic and repair work.
 
 ### Implemented scope
 
@@ -24,10 +24,12 @@ Finish and checkpoint Wampus #141 under its existing freeze. Then pick up Al Not
 ### Validation recorded
 
 - Wampus #141 held and verified separately. Al Note 0020 and diagnostic pins recorded before running.
+- The source frame, fixed draw, four-family quotas and selection and replacement rules are privately sealed. No detailed #142 outputs have been opened.
 
 ### Limitations and blocked checks
 
 - Original grade and prior evidence remain pinned. Independent assessment NOT_RUN.
+- Prior released failure evidence was visible. Same-operator repair follow-up stays targeted; broad transfer and independent review remain NOT_RUN.
 
 ### Next steps
 
