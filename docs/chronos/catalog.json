@@ -120,6 +120,16 @@
       "commit": "f485709dc08c0f8fb8efdf94238fb5f5650f4612",
       "path": "evaluation/archival-inspection/pantheon-01/RESULTS.md",
       "sha256": "101743ef055017c9d184501a70bb3ca704e5ab0d0db1e4f4a3728c0b406dfc00"
+    },
+    "pantheon-02-freeze": {
+      "commit": "ae2c7fdb0a1b5614f5820889735509f088c764ad",
+      "path": "evaluation/archival-inspection/pantheon-02/FREEZE.json",
+      "sha256": "b0e882af533c64ea99ced443d032380e1c96944b60d7992e8c920d2ccd2dab19"
+    },
+    "pantheon-02-results": {
+      "commit": "1380d785e17779f04eae8a38e9a11983afc7f837",
+      "path": "evaluation/archival-inspection/pantheon-02/RESULTS.md",
+      "sha256": "a3d70ec02310ef8eb4e2c780c5076b120e1f3859947b2d0915a4bad8e96b9a60"
     }
   },
   "events": [
@@ -732,6 +742,61 @@
         "independent": false
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/143"
+    },
+    {
+      "id": "PANTHEON-02-FREEZE",
+      "revision_id": "ae2c7fdb0a1b5614f5820889735509f088c764ad",
+      "timeline": "project",
+      "event_kind": "evaluation_freeze",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T14:42:12Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "pantheon-02-freeze",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "pantheon-02-freeze"
+      ],
+      "assessment": {
+        "prefixes": 84,
+        "short_questions": 8
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/144"
+    },
+    {
+      "id": "PANTHEON-02-RESULTS",
+      "revision_id": "1380d785e17779f04eae8a38e9a11983afc7f837",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T14:49:11Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "pantheon-02-results",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "pantheon-02-results"
+      ],
+      "assessment": {
+        "first_reference_loss_pages": 23,
+        "first_literal_loss_pages": 58,
+        "independent": false
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/144"
     }
   ],
   "links": [
@@ -865,6 +930,28 @@
       "evidence_refs": [
         "pantheon-01-freeze",
         "pantheon-01-results"
+      ]
+    },
+    {
+      "from": "PANTHEON-01-RESULTS",
+      "to": "PANTHEON-02-FREEZE",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "pantheon-01-results",
+        "pantheon-02-freeze"
+      ]
+    },
+    {
+      "from": "PANTHEON-02-FREEZE",
+      "to": "PANTHEON-02-RESULTS",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "pantheon-02-freeze",
+        "pantheon-02-results"
       ]
     }
   ]

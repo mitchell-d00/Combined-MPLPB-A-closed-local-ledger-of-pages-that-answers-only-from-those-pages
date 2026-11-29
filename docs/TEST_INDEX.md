@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-11-29.
 
+[Pantheon-02](../evaluation/archival-inspection/pantheon-02/RESULTS.md) measured the first FRUS loss on the unchanged reader. Reference links first withhold at 23 printed pages and exact location answers become checked partials at 58 pages.
+
 [Pantheon-01](../evaluation/archival-inspection/pantheon-01/RESULTS.md) ran the original 77 FRUS questions on 17, 100, 500 and 1,000 printed pages with fixed native limits. The full-proof drop starts by 100 pages. The added books have a separate 16-question score.
 
 ## Gremlin system map and Al-note relay

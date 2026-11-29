@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f485709dc08c0f8fb8efdf94238fb5f5650f4612` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c73f340103c386c138a12a3efc0ee0cec36b08620380ff80150eda5877d195a7`.
+Base commit: `1380d785e17779f04eae8a38e9a11983afc7f837` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5b04b4cab7c59dda5a148d7565dc89fccdf1eab8688ffe37bc14505bd2e7c53c`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,28 +15,27 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Start Pantheon-01 on a separate PR and acknowledge Al Note 0023. Keep the original 17 printed FRUS pages and 77 questions fixed. Freeze religious editions, page tiers, released runtime, budgets and both scoring tracks before running.
+Read Al Note 0024 and start Pantheon-02 on a separate diagnostic PR. Find the first loss between 17 and 100 pages. Use the same released reader, source bytes, page order, questions, and budgets as Pantheon-01. Run a small frozen set of location questions, both direct links, and withholding controls at every page count in that range. Then run all 77 original FRUS questions just before and just after each distinct limit you find.
 
 ### Implemented scope
 
-- [Current Pantheon Betty Note](evaluation/archival-inspection/pantheon-01/BETTY_NOTE.md).
-- [Pantheon-01 results and per-case limits](evaluation/archival-inspection/pantheon-01/RESULTS.md).
+- [Pantheon-02 Betty Note](evaluation/archival-inspection/pantheon-02/BETTY_NOTE.md).
+- [Pantheon-02 results and proof thresholds](evaluation/archival-inspection/pantheon-02/RESULTS.md).
 
 ### Validation recorded
 
-- Pinned the released reader, public editions, scan leaf identities, real printed-page totals, operator packets and scoring rules.
-- Frozen clean preflight and all 100 released native module bytes verified. First 17 pages reproduce 44 exact completions, 25 withholds and eight misses. First 100 pages retain 42 exact checked partials and 25 withholds; native proof caps prevent the 44 earlier completions.
-- At 500 pages, 41 exact location partials and all 25 withholds remain. LOC-30 stays indexed but drops out of the ranked pack, and the source-character limit prevents complete native proof.
-- Completed the 1,000-page FRUS replay and separate religious packet. Full FRUS answers by tier were 44, 0, 0 and 0. All 100 FRUS control executions withheld. Added works yielded three exact checked partials and eight withholds.
+- Frozen the unchanged Pantheon-01 inputs, eight question IDs, inherited comparator, native counter observations and the rule selecting adjacent full replays. No reader execution yet.
+- All 84 short prefixes completed. Both endpoints match Pantheon-01. Direct links first withhold at 23 pages and the three sampled literal locations first become checked partials at 58 pages.
+- Ran all 77 questions at 22, 23, 57 and 58 pages. Full exact completions were 44, 42, 42 and zero. Each tier retained all 25 control withholds. Retained LOC-30 ranking evidence separately and preserved the 75-page first return.
 
 ### Limitations and blocked checks
 
-- OCR and printed notes preserve scope limits. Historical held material, PR #142 and production dispatch retain separate dispositions.
-- The usual reader scan and rank limits stay fixed. Edition and speaker controls stopping at interpretation do not demonstrate native edition or attribution proof.
+- No reader or budget changes. Independent assessment and held historical Sprint 4 remain NOT_RUN. PR #142 remains separate.
+- Detached scoring ran out of temporary space after 75-page native execution. The original complete output was retained and scored after projection reconstruction.
 
 ### Next steps
 
-- Use the pinned Pantheon report and exact resume commands. If scheduled separately, freeze a transition sweep between 17 and 100 printed pages.
+- The frozen diagnostic is complete. If authorized separately, test targeted reference rereads with an eligibility-complete candidate index and a duplicate target outside the rank pack.
 
 ## Use this ZIP in your repository
 
