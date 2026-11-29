@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-11-29.
 
+[Concordance-01](../evaluation/archival-inspection/concordance-01/RESULTS.md) measured exact cross-chunk discovery on equal reads and kept native proof unchanged. The Argus phase profile and separate held receipt are linked.
+
 [Pantheon-03](../evaluation/archival-inspection/pantheon-03/RESULTS.md) retained both exact memorandum links through 1,000 pages. The original 22 replay and the six-case held check have separate comparison records.
 
 ## Gremlin system map and Al-note relay

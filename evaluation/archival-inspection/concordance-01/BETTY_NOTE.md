@@ -23,3 +23,9 @@ From the study directory run `python profile.py --prior PANTHEON --argus ARGUS -
 The first development run found 7/11 exact witnesses with hints off and 11/11 with hints on. Both made 18 reads. False leads went from 11 to 7. All six native decisions and exact claims/citations matched. The three native safety arms matched all 82 shared FRUS and withdrawal contracts. All 23 Argus-derived chunk controls passed. The inserted duplicate tests used actual explicit hints, withheld in flight on source change, and withheld again after seeing two verified targets.
 
 The first public returns, profile and evaluation scores are archived. The separate proof timing uses consumed explicit cases and is not part of the discovery score. Freeze the advisory candidate before running the held packet.
+
+## Held first result and disposition
+
+After archive and remote candidate readback, the separate held comparison found 2/5 exact witnesses with hints off and 5/5 with hints on, with six reads per arm and false leads reduced from four to one. Both native answers matched their frozen outcomes with exact parity. Same-operator preparation and scoring apply. The private raw returns remain outside Git. See the [held receipt](evidence/held-receipt.json), [results](RESULTS.md) and [evidence checksums](EVIDENCE-SHA256SUMS).
+
+Use the archived first runs and the existing detached score commands to regrade public development and guards without invoking the reader. The supplemental consumed timing command is `python nav_timing.py --prior PANTHEON --argus ARGUS --out NEW_TIMING.json --scratch EMPTY_SCRATCH`. Hints improved exact discovery within the tested budget. They did not demonstrate a warm or end-to-end speed gain. The flat release stays active and the Concordance PR stays lab-only. #147 and its held packet remain unchanged.
