@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `02e4d73e6d4eaddfab1aa40333b97340a8413388` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `7da91590c8e86b1056d0a1319303ecf03ff54c2608cbacf3364ce5a5241a9877`.
+Base commit: `e970b7b1383388412d4bb3a525943d781cf59370` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f820653413b317a93eeea1f1a26c4a7d2a799899edd73561030f84efdf3f79bf`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Keep the Outside Judge's perspective on the historical record while Betty continues her sprint.
+Have Betty scale the 17 printed FRUS pages up to 1,000 pages with the Bible and other public religious books. Call the suite Pantheon.
 
 ### Implemented scope
 
-- Links the public, commit-pinned Outside Judge account beside Al Note 0022 in the Al Notes index.
+- Coordinates Pantheon-01 in Al Note 0023 with nested page tiers, a fixed FRUS core and separate religious-text questions.
 
 ### Validation recorded
 
-- Read the published account at its pinned revision, verified the outside branch head, and read Betty's recorded Chronos milestone on #142.
+- Verified the released main and current #142 report, FRUS source-map scope and candidate public edition references.
 
 ### Limitations and blocked checks
 
-- The account describes Judge's own work. Historical Sprint 4 and independent semantic review remain NOT_RUN.
+- Pantheon corpus acquisition and execution are assigned to Betty. The 1,000-page result is pending.
 
 ### Next steps
 
-- Betty continues the sprint on #142 under the existing instructions and custody gates.
+- Betty opens a separate Pantheon diagnostic PR, freezes sources and tests, then runs the unchanged release at each tier.
 
 ## Use this ZIP in your repository
 

@@ -148,3 +148,7 @@ scores. Betty's [Chronos checkpoint](https://github.com/mitchell-d00/Combined-MP
 links the recorded smoke-test seal and reveal. The Judge's account adds
 participant testimony. Historical Sprint 4 and independent semantic review
 remain `NOT_RUN`.
+
+[Note 0023](0023-pantheon-page-scale.md) assigns the first Pantheon
+page-scale run with the 17-page FRUS core, additional public religious
+books, and separate result tracks.
