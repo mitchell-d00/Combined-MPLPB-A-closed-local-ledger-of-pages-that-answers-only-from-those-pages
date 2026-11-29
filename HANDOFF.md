@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a7ab6bb7a7448f62866bf79bff78c8c71cf8b061` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `dad5463741f14adba75d50ccbb726a317de4d7c8d34f7272bd9ba373683c3d7d`.
+Base commit: `21e58d86be6d5fbb16b40453fd3065740f282224` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `81f6c19cc0479bf8920a9e67d7ba5f79cfd4b375018cc69989da0d8e34bafbf2`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,7 +15,7 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Close the Algorithmic Fame smoke test after verifying Judge’s sealed score file. Record arm mapping, runtime pins, score digest and reveal time in the Betty Note. Preserve first scores.
+Acknowledge Al Note 0022. Record the Algorithmic Fame blinded scoring workflow milestone in Chronos at the verified reveal time. Resume the historical sprint on PR #142 and continue runnable release checks while the separate historical handover is pending.
 
 ### Implemented scope
 
@@ -31,6 +31,7 @@ Close the Algorithmic Fame smoke test after verifying Judge’s sealed score fil
 - Conversation fact and DIRECT-03 each pass 11/11 development. 78 other original FRUS scores, 10 synthetic FRUS and 46 consumed Wampus/Thoth contracts match. Original grades retained.
 - Cumulative candidate 078370ea archived and read back. Scout changes only P04-1, originals preserve all 22 and 99 focused tests pass. Separate targeted facts: 4/4, two exact completions and two withholds. Broader and Outside not run.
 - Judge’s sealed Algorithmic Fame score and all 16 envelope hashes verified. Both arms scored four correct withholds, two misses, and two uncertain citation checks. Arm identities and reveal time are in the Betty Note.
+- Chronos project history records the verified Algorithmic Fame scoring seal and reveal with the pinned Betty closeout and sealed score SHA-256.
 
 ### Limitations and blocked checks
 
@@ -41,7 +42,7 @@ Close the Algorithmic Fame smoke test after verifying Judge’s sealed score fil
 
 ### Next steps
 
-- Verify the published archive and keep candidate runtime pinned. Record Outside commitment digests and time, obtain approved runner custody, then stage identical-input neutral replay.
+- Recheck PR #142 head with gh pr view 142 --json headRefOid,state,isDraft,statusCheckRollup and follow its checks. Keep candidate runtime 078370ea pinned. Preserve the separate historical handover and Wampus hold.
 
 ## Use this ZIP in your repository
 

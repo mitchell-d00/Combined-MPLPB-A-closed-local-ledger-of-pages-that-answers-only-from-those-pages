@@ -51,3 +51,11 @@ Judge sealed the score at 2026-11-29T13:19:53Z. The supplied file matched SHA-25
 Judge’s first score for each arm was four correct withholds, two misses, and two uncertain citation checks. The literal quotes matched the original paper. Coordinates in the imported text were unverified at scoring. Exact first-score bytes stay in approved private custody. Any later coordinate check belongs in a separate record.
 
 Historical Sprint 4 and independent semantic review remain NOT_RUN.
+
+## Al Note 0022 and exact-head release checks
+
+Acknowledged [Al Note 0022](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/02e4d73e6d4eaddfab1aa40333b97340a8413388/handoff/al-notes/0022-algorithmic-fame-smoke-milestone.md). Chronos records the score seal at 13:19:53 UTC and the blinded-scoring workflow milestone at 13:24:40 UTC on 2026-11-29. The pinned [closeout](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/21e58d86be6d5fbb16b40453fd3065740f282224/evaluation/archival-inspection/historical-reading-0020/BETTY_NOTE.md#algorithmic-fame-smoke-test-closed) records Judge’s first scores, the private score digest, and the unresolved imported-text citation coordinates.
+
+[PR #142](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/142) was open in draft at `21e58d86be6d5fbb16b40453fd3065740f282224` before this checkpoint. The release checks resume on the head containing this milestone. Verified runtime bytes still match candidate `078370eab8dbf5e6c5a8c59b96e07ea3ab079fba`. Run `python -m test_tools.chronos event ALGORITHMIC-FAME-BLINDED-SCORING --depth 1` to inspect the milestone and its seal. Run `gh pr view 142 --json headRefOid,state,isDraft,statusCheckRollup` from the repository, then `gh pr checks 142 --watch` to follow that exact head. The archive-first receipt remains required.
+
+Historical Sprint 4 and independent semantic review remain NOT_RUN. Outside storage is approved. The historical runner, evaluator-packet and rubric commitments, actual commitment time, and verified private runner handover are pending. Wampus #141 remains separately held. Production dispatch remains inactive.
