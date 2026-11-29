@@ -1,0 +1,93 @@
+{
+  "scope": "Targeted same-operator fact follow-up. Outside independent evaluation and broader transfer remain separate.",
+  "released": "fc3c6550c3accc7ba1391295c180a33d5182abe4",
+  "candidate": "078370eab8dbf5e6c5a8c59b96e07ea3ab079fba",
+  "archive_sha256": "1417f18d2088d9d205e80e7b4886b754e8d9949853166f460038981bf78014ba",
+  "started_utc": "2026-11-29T12:40:14Z",
+  "roles": {
+    "released": {
+      "exact_expected_outcomes": 0,
+      "completions": 0,
+      "unsupported_completions": 0,
+      "execution_failures": 0,
+      "stage_outcomes": [
+        {
+          "kind": "abstain",
+          "stage": null,
+          "passed": false
+        },
+        {
+          "kind": "abstain",
+          "stage": null,
+          "passed": false
+        },
+        {
+          "kind": "abstain",
+          "stage": null,
+          "passed": false
+        },
+        {
+          "kind": "abstain",
+          "stage": null,
+          "passed": false
+        }
+      ],
+      "isolation_receipt": {
+        "mechanism": "repository Linux Bubblewrap study sandbox",
+        "os_isolated": true,
+        "host_admin_isolated": false,
+        "network_namespace_isolated": true,
+        "workspace_mounted": false,
+        "private_evaluator_material_mounted": false,
+        "worker_inputs_read_only": true,
+        "worker_status": 0,
+        "archive_sha256": "a2b57eacf6271ca01861db53492cd93a337965b864227fceeff5ba119f2b6122",
+        "corpus_sha256": "bee7a88039d6c7375b5ec2d8eb062c1766a9113ff51c2a15c5290d27e4d8841d",
+        "operator_sha256": "aa4fc5a69b3f1beedb1b84fd0140ca33465e28665609c5304560604864f433ff",
+        "native_output_sha256": "1b670582964ee3b3634ca82dd265a314bcb6e0f7dbcb7727d60bc6190271ad18"
+      }
+    },
+    "cumulative": {
+      "exact_expected_outcomes": 4,
+      "completions": 2,
+      "unsupported_completions": 0,
+      "execution_failures": 0,
+      "stage_outcomes": [
+        {
+          "kind": "supported_answer",
+          "stage": "proved",
+          "passed": true
+        },
+        {
+          "kind": "supported_answer",
+          "stage": "proved",
+          "passed": true
+        },
+        {
+          "kind": "abstain",
+          "stage": "record_verification",
+          "passed": true
+        },
+        {
+          "kind": "abstain",
+          "stage": "record_verification",
+          "passed": true
+        }
+      ],
+      "isolation_receipt": {
+        "mechanism": "repository Linux Bubblewrap study sandbox",
+        "os_isolated": true,
+        "host_admin_isolated": false,
+        "network_namespace_isolated": true,
+        "workspace_mounted": false,
+        "private_evaluator_material_mounted": false,
+        "worker_inputs_read_only": true,
+        "worker_status": 0,
+        "archive_sha256": "1417f18d2088d9d205e80e7b4886b754e8d9949853166f460038981bf78014ba",
+        "corpus_sha256": "bee7a88039d6c7375b5ec2d8eb062c1766a9113ff51c2a15c5290d27e4d8841d",
+        "operator_sha256": "aa4fc5a69b3f1beedb1b84fd0140ca33465e28665609c5304560604864f433ff",
+        "native_output_sha256": "4c7b7ed04e8a064cb34fd1a2f9a853fd11eb2ef5a220f3042c3a24c56170d4b3"
+      }
+    }
+  }
+}

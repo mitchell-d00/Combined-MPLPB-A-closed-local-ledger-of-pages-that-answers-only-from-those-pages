@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f59973e510f1de15fd5f908acbd2691fdc54c53a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c25b064088fb22707d6a05a46c6060dc497b2f5d9e908d8bed46ee285c53200f`.
+Base commit: `21e58d86be6d5fbb16b40453fd3065740f282224` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `81f6c19cc0479bf8920a9e67d7ba5f79cfd4b375018cc69989da0d8e34bafbf2`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,28 +15,34 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-I Mitchell approve
+Acknowledge Al Note 0022. Record the Algorithmic Fame blinded scoring workflow milestone in Chronos at the verified reveal time. Resume the historical sprint on PR #142 and continue runnable release checks while the separate historical handover is pending.
 
 ### Implemented scope
 
-- [Current Betty Note](evaluation/archival-inspection/frus-literal-01/BETTY_NOTE.md) for the separate FRUS reader sprint.
-- Apply the approved prospective J/Opass expectation for P06-2 and add a separate whole-quote boundary control. Keep the [original release failures](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/140) at f59973e5.
+- [Current Betty Note](evaluation/archival-inspection/historical-reading-0020/BETTY_NOTE.md). Trace historical reading on the verified release.
 
 ### Validation recorded
 
-- Live HTML and all 100 native modules matched verified main 381b7224. Original and synthetic operands, scorer and held hashes are frozen before runtime edits.
-- Frozen checkpoint and clean preflight verified. Consumed development recovered 15/15, 62/62 original contracts preserved, 2/2 withdrawal controls held, 10/10 development controls, and 126 focused tests passed. Initial sparse-fixture failure retained.
-- Candidate a2bed83d archive isolated preflight 10/10 and first fresh 6/6. Keys and held text stayed outside public Git and the worker evaluator view. Local custody hash verified.
-- Seven J/Opass tests passed after restoring the pinned sparse-checkout fixture. P06-2 abstains with both applicable warnings. In the new control both clauses cite, the whole quote has zero claims, and quote_unit_boundary applies.
+- Wampus #141 held and verified separately. Al Note 0020 and diagnostic pins recorded before running.
+- The source frame, fixed draw, four-family quotas and selection and replacement rules are privately sealed. No detailed #142 outputs have been opened.
+- Exact release replay: Scout 0/18 and 6/6 withholds; 22 originals 4 complete, 3 partials, 3 conflicts, 12 abstentions; eight FRUS misses confirmed. Original claim reviews retained separately.
+- Fact and direct-link development cases frozen separately. Targeted authentic fact follow-up sealed before runtime edits. Broader transfer design remains separate.
+- Recorded conversation end: first draft 1/11, amended bounded wording 11/11 with 2 exact completions. First results retained. Links remain separately frozen.
+- Conversation fact and DIRECT-03 each pass 11/11 development. 78 other original FRUS scores, 10 synthetic FRUS and 46 consumed Wampus/Thoth contracts match. Original grades retained.
+- Cumulative candidate 078370ea archived and read back. Scout changes only P04-1, originals preserve all 22 and 99 focused tests pass. Separate targeted facts: 4/4, two exact completions and two withholds. Broader and Outside not run.
+- Judge’s sealed Algorithmic Fame score and all 16 envelope hashes verified. Both arms scored four correct withholds, two misses, and two uncertain citation checks. Arm identities and reveal time are in the Betty Note.
+- Chronos project history records the verified Algorithmic Fame scoring seal and reveal with the pinned Betty closeout and sealed score SHA-256.
 
 ### Limitations and blocked checks
 
-- Fresh and keys are private. Wampus generic adjunct is the next separate Cryptid repair. Preserve F05 named attribution and independent NOT_RUN labels.
-- This test-only approval leaves runtime, workflows, historical scores and the first-fresh artifacts unchanged.
+- Original grade and prior evidence remain pinned. Independent assessment NOT_RUN.
+- Prior released failure evidence was visible. Same-operator repair follow-up stays targeted; broad transfer and independent review remain NOT_RUN.
+- Outside commitment receipt and custody route pending. Broader transfer and independent evaluation NOT_RUN.
+- Imported-text citation coordinates were unverified at scoring. Historical Sprint 4 and independent semantic review remain NOT_RUN.
 
 ### Next steps
 
-- Require all twelve checks on the exact PR #140 head before merge. Verify Pages bytes and replay the published native distribution. Wampus remains queued separately.
+- Recheck PR #142 head with gh pr view 142 --json headRefOid,state,isDraft,statusCheckRollup and follow its checks. Keep candidate runtime 078370ea pinned. Preserve the separate historical handover and Wampus hold.
 
 ## Use this ZIP in your repository
 

@@ -110,6 +110,26 @@
       "commit": "e1e24b903bbdd9b3b8a3651a981d375a03cd5afc",
       "path": "evaluation/archival-inspection/frus-literal-01/evidence/fresh-first-score.json",
       "sha256": "446ad01c2d6ab7c304138de281406d35ecfe7b04f8cec993802f4e0a0ae4ee89"
+    },
+    "historical-0020-transfer-design": {
+      "commit": "0345d182a21905439fe6e1f1114f0f3e601fc9fc",
+      "path": "evaluation/archival-inspection/historical-reading-0020/TRANSFER-DESIGN.json",
+      "sha256": "47ca0469dd71b5c919a9deadf70bf1784fb31c370b291ef1c9d6e89eaa3cf8c3"
+    },
+    "historical-0020-released-replay": {
+      "commit": "90f624cf15dd070cbbad50430ca1fb5ca31119d2",
+      "path": "evaluation/archival-inspection/historical-reading-0020/evidence/stopping-stages.json",
+      "sha256": "a355ce6ce1c0f43b24383e0d70cf59c8be74b1125c366b00dc9be03d61b2ae69"
+    },
+    "historical-0020-candidate": {
+      "commit": "078370eab8dbf5e6c5a8c59b96e07ea3ab079fba",
+      "path": "evaluation/archival-inspection/historical-reading-0020/REPAIRS.md",
+      "sha256": "30d5e3a2472b260dcba7180144114e275e10a06f0136840327b31df3fcefae2d"
+    },
+    "algorithmic-fame-smoke-closeout": {
+      "commit": "21e58d86be6d5fbb16b40453fd3065740f282224",
+      "path": "evaluation/archival-inspection/historical-reading-0020/BETTY_NOTE.md",
+      "sha256": "efa1650ba8347fd27f6ee6ef470c94c08958aa5f2b26420542d6491d4dca17ff"
     }
   },
   "events": [
@@ -656,6 +676,190 @@
         "independent": false
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/140"
+    },
+    {
+      "id": "HISTORICAL-0020-TRANSFER-DESIGN",
+      "revision_id": "0345d182a21905439fe6e1f1114f0f3e601fc9fc",
+      "timeline": "project",
+      "event_kind": "freeze",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T12:29:13Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "historical-0020-transfer-design",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "historical-0020-transfer-design"
+      ],
+      "assessment": {
+        "opened": false
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/142"
+    },
+    {
+      "id": "HISTORICAL-0020-RELEASED-REPLAY",
+      "revision_id": "90f624cf15dd070cbbad50430ca1fb5ca31119d2",
+      "timeline": "project",
+      "event_kind": "comparison",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T12:31:30Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "historical-0020-released-replay",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "historical-0020-released-replay"
+      ],
+      "assessment": {
+        "scout_cases": 24,
+        "archival_cases": 22,
+        "frus_misses": 8
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/142"
+    },
+    {
+      "id": "HISTORICAL-0020-CANDIDATE",
+      "revision_id": "078370eab8dbf5e6c5a8c59b96e07ea3ab079fba",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T12:39:45Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "historical-0020-candidate",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "historical-0020-candidate"
+      ],
+      "assessment": {
+        "fact_development": "11/11",
+        "link_development": "11/11",
+        "outside": "NOT_RUN"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/142"
+    },
+    {
+      "id": "ALGORITHMIC-FAME-SCORE-SEALED",
+      "revision_id": "21e58d86be6d5fbb16b40453fd3065740f282224",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T13:19:53Z",
+          "role": "judge_score_sealed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "algorithmic-fame-smoke-closeout",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "algorithmic-fame-smoke-closeout"
+      ],
+      "assessment": {
+        "sealed_score_sha256": "1671cb6d28c91ebb4cdcbd9b7faedc3493ad1704689c9b910148e8e4a30feb08",
+        "citation_coordinates": "unverified",
+        "scope": "eight smoke questions, one previously used paper",
+        "historical_sprint_4": "NOT_RUN",
+        "independent_semantic_review": "NOT_RUN",
+        "al_note": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/02e4d73e6d4eaddfab1aa40333b97340a8413388/handoff/al-notes/0022-algorithmic-fame-smoke-milestone.md",
+        "first_scores_by_arm": {
+          "Arm A": {
+            "role": "candidate",
+            "runtime_pin": "078370eab8dbf5e6c5a8c59b96e07ea3ab079fba",
+            "first_scores": {
+              "correct_withhold": 4,
+              "miss": 2,
+              "uncertain": 2
+            }
+          },
+          "Arm B": {
+            "role": "baseline",
+            "runtime_pin": "fc3c6550c3accc7ba1391295c180a33d5182abe4",
+            "first_scores": {
+              "correct_withhold": 4,
+              "miss": 2,
+              "uncertain": 2
+            }
+          }
+        }
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/21e58d86be6d5fbb16b40453fd3065740f282224/evaluation/archival-inspection/historical-reading-0020/BETTY_NOTE.md#algorithmic-fame-smoke-test-closed"
+    },
+    {
+      "id": "ALGORITHMIC-FAME-BLINDED-SCORING",
+      "revision_id": "21e58d86be6d5fbb16b40453fd3065740f282224",
+      "timeline": "project",
+      "event_kind": "milestone",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T13:24:40Z",
+          "role": "arm_mapping_revealed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "algorithmic-fame-smoke-closeout",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "algorithmic-fame-smoke-closeout"
+      ],
+      "assessment": {
+        "sealed_score_sha256": "1671cb6d28c91ebb4cdcbd9b7faedc3493ad1704689c9b910148e8e4a30feb08",
+        "citation_coordinates": "unverified",
+        "scope": "eight smoke questions, one previously used paper",
+        "historical_sprint_4": "NOT_RUN",
+        "independent_semantic_review": "NOT_RUN",
+        "al_note": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/02e4d73e6d4eaddfab1aa40333b97340a8413388/handoff/al-notes/0022-algorithmic-fame-smoke-milestone.md",
+        "first_scores_by_arm": {
+          "Arm A": {
+            "role": "candidate",
+            "runtime_pin": "078370eab8dbf5e6c5a8c59b96e07ea3ab079fba",
+            "first_scores": {
+              "correct_withhold": 4,
+              "miss": 2,
+              "uncertain": 2
+            }
+          },
+          "Arm B": {
+            "role": "baseline",
+            "runtime_pin": "fc3c6550c3accc7ba1391295c180a33d5182abe4",
+            "first_scores": {
+              "correct_withhold": 4,
+              "miss": 2,
+              "uncertain": 2
+            }
+          }
+        }
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/21e58d86be6d5fbb16b40453fd3065740f282224/evaluation/archival-inspection/historical-reading-0020/BETTY_NOTE.md#algorithmic-fame-smoke-test-closed"
     }
   ],
   "links": [
@@ -778,6 +982,48 @@
       "evidence_refs": [
         "frus01-literal-candidate",
         "frus01-literal-first-fresh"
+      ]
+    },
+    {
+      "from": "HISTORICAL-0020-TRANSFER-DESIGN",
+      "to": "HISTORICAL-0020-RELEASED-REPLAY",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "historical-0020-transfer-design",
+        "historical-0020-released-replay"
+      ]
+    },
+    {
+      "from": "HISTORICAL-0020-RELEASED-REPLAY",
+      "to": "HISTORICAL-0020-CANDIDATE",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "historical-0020-released-replay",
+        "historical-0020-candidate"
+      ]
+    },
+    {
+      "from": "HISTORICAL-0020-CANDIDATE",
+      "to": "ALGORITHMIC-FAME-SCORE-SEALED",
+      "kind": "prerequisite",
+      "basis": "verified_smoke_workflow_order",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "algorithmic-fame-smoke-closeout"
+      ]
+    },
+    {
+      "from": "ALGORITHMIC-FAME-SCORE-SEALED",
+      "to": "ALGORITHMIC-FAME-BLINDED-SCORING",
+      "kind": "prerequisite",
+      "basis": "verified_smoke_workflow_order",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "algorithmic-fame-smoke-closeout"
       ]
     }
   ]
