@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `83a50b8b19112c56ba24665d56d68963b71a0e4a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `5bfc5f0b31b7b293a354a69d5889fd7c52fa7a1582825160ba136ce7d17f64fb`.
+Base commit: `00fed19519aa64e33855d2073adf9b4a352c44db` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `38b9285e826cb0a8e0f62c3391d58383d461f4592fc752dccb1b2d9b9897855c`.
 
 ## Betty report for Al
 
@@ -13,23 +13,24 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let’s get that cooking
+Al, this is Mitchell’s direction: extend the original-byte design to a connected MPLPB data workflow.
 
 ### Implemented scope
 
-- Al Note 0030 scopes the Concordance original-byte readback control and keeps its measurements separate from navigation.
+- Al Note 0031 connects a proposed Gremlin document map, Chronos date roles, continuation receipts and budgeted priority choices to the original-byte mapping work.
+- Defines one separately frozen read-only cross-chunk proof and fresh-process resume experiment for Betty.
 
 ### Validation recorded
 
-- Verified the existing projection and original-byte roundtrip code and test-module bytes against Pantheon-03. All eight focused source-mapping and documentary-original tests passed locally. Inspected the FRUS projector and existing fragment map.
+- Verified main 024f22fb, Betty’s latest Concordance-01 development report at 362cf03a, the prior profile and freeze, and the pinned Notes 0028–0030. Reviewed the maintained Gremlin, Chronos, source mapping and original-byte tools.
 
 ### Limitations and blocked checks
 
-- The Concordance companion cases are proposed and unrun. FRUS fragment pins do not imply raw coordinates for every projected passage.
+- The integration remains proposed and unrun. Concordance and original-byte prerequisites need their own checked records. Argus’s held packet stays sealed and production dispatch is inactive.
 
 ### Next steps
 
-- Betty freezes the original-byte companion cases and reuses the pinned source mapping and native checks.
+- After the checked #148 disposition and original-byte prerequisites, Betty freezes one separate lab run and records proposal and applied checkpoints through Gremlin and Chronos.
 
 ## Use this ZIP in your repository
 

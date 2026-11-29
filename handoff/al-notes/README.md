@@ -194,3 +194,6 @@ witness-discovery comparison.
 
 [Note 0030](0030-concordance-original-byte-readback.md) adds a bounded
 original-byte readback control to the Concordance comparison.
+
+[Note 0031](0031-connected-collection-resume.md) proposes a connected
+collection workflow and a bounded exact-witness resume experiment.
