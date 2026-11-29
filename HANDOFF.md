@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `fc3c6550c3accc7ba1391295c180a33d5182abe4` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `9354a21b6c4828612f7fd79aa6ab69e6a9d3c21ed6865f8e791288e507685d9a`.
+Base commit: `04548e5256d78d657e6a9564b7af02cc9e7f5c68` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `50a78f395e4bfd8a21bbe964b32faa0e9a6245d04117d4ca49dec0d413aeb09f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -24,6 +24,7 @@ Betty’s next sprint is Wampus Cat. Acknowledge Al Note 0019 and start a separa
 ### Validation recorded
 
 - Read Al Note 0019 at f580f035. Rechecked main and the prior verified release. Public development and preservation pins and private held hashes are recorded in the freeze.
+- Original baseline preserved. X01 completed; X02/X03 stopped at interpretation. DEV-WITHDRAWN failed setup from duplicate source IDs. Freeze a distinct-ID replacement before editing.
 
 ### Limitations and blocked checks
 
@@ -31,7 +32,7 @@ Betty’s next sprint is Wampus Cat. Acknowledge Al Note 0019 and start a separa
 
 ### Next steps
 
-- Push and read back the freeze before editing. Establish the released baseline, implement one parser rule, run preservation and pin before first fresh.
+- Run the executable freeze on the released wheel and implement one parser rule. Preserve the first setup failure and the original scores.
 
 ## Use this ZIP in your repository
 
