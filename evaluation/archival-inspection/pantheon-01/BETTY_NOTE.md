@@ -20,3 +20,7 @@ Run `python evaluation/archival-inspection/pantheon-01/preflight.py` in a clean 
 The freeze was read back at `48213094735b0f98547ed567f45e2fe090598224`. The clean checkout verified the frozen projection and operator files, and all 100 published native wheel modules matched the released Git source.
 
 The 17-page first run reproduced 44 exact completions, 25 correct withholds, and eight prior misses. At 100 pages, 42 location answers returned checked partials with exact citations and an explicit source-character scan limit. Both previously supported direct links stopped at the bounded reference scan. All 25 original withholds were preserved, with zero execution failures on both tiers. The 500- and 1,000-page FRUS runs and the separate religious track continue from the same freeze. [Evidence checksums](EVIDENCE-SHA256SUMS)
+
+## 500-page checkpoint
+
+All 77 questions returned. The reader produced 41 checked location partials with exact citations and retained all 25 claim-free control withholds. At 500 pages, LOC-30's original witness stayed indexed but fell outside the ranked pack. Its proof scan also reached the source-character cap and certified no claim. The two direct links still stopped at the reference scan. The first raw return and per-case grades are in the [evidence inventory](EVIDENCE-SHA256SUMS).

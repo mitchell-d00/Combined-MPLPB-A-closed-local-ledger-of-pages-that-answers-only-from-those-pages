@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `48213094735b0f98547ed567f45e2fe090598224` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b0f70d6663d56c8998704205ff31d8ae2ab785fecfd41f56839188e9aa839278`.
+Base commit: `7b44210db26978e3d215e30d37fafbe9e598207e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `7264a6310f764e3c17bde55a6feba0fdab944968931d110f5411873925ad9d18`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -25,6 +25,7 @@ Start Pantheon-01 on a separate PR and acknowledge Al Note 0023. Keep the origin
 
 - Pinned the released reader, public editions, scan leaf identities, real printed-page totals, operator packets and scoring rules.
 - Frozen clean preflight and all 100 released native module bytes verified. First 17 pages reproduce 44 exact completions, 25 withholds and eight misses. First 100 pages retain 42 exact checked partials and 25 withholds; native proof caps prevent the 44 earlier completions.
+- At 500 pages, 41 exact location partials and all 25 withholds remain. LOC-30 stays indexed but drops out of the ranked pack, and the source-character limit prevents complete native proof.
 
 ### Limitations and blocked checks
 
@@ -32,7 +33,7 @@ Start Pantheon-01 on a separate PR and acknowledge Al Note 0023. Keep the origin
 
 ### Next steps
 
-- Finish the 500/1,000-page paired FRUS runs and the separately scored religious packet using the frozen runner and reader. Retain all first returns.
+- Finish the 1,000-page paired FRUS and separate religious returns, publish their first scores, and verify the full checkpoint remotely.
 
 ## Use this ZIP in your repository
 
