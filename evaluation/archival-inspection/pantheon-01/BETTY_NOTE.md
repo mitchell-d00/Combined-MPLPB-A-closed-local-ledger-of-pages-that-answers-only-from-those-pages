@@ -1,0 +1,16 @@
+# Betty Note · Pantheon-01
+
+Last reviewed: 2026-11-29.
+
+Acknowledged [Al Note 0023](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/d76a4b7e6ef28fe2f060e4231b01530246522c3d/handoff/al-notes/0023-pantheon-page-scale.md).
+This diagnostic starts from verified released main `fc3c6550c3accc7ba1391295c180a33d5182abe4`. PR #142 and both historical held draws retain their separate state. Production dispatch remains inactive.
+
+## Published freeze
+
+[Freeze](FREEZE.json) pins the release receipt, acquisition digests, confirmed title-page OCR, projection source, page selections, operators, expectations, working limits, runner and score code. The unchanged FRUS core has seven records and 17 printed pages. Each added record is a real uniquely identified printed scan leaf. The largest target reserves 1,000 printed pages. The nested tiers preserve all earlier source bytes and the same 77 questions. Religious questions have their own denominator on the largest tier. Unnumbered leaves, blank/minimal OCR, non-text scan leaves, unspecified part material, and exact duplicate projected pages have explicit exclusions.
+
+The archive OCR uses the provider's line order. Two-column layout, OCR mistakes, print notes and local breaks can affect answers. Each scan leaf remains separate. The provenance title discloses edition and part; it is import metadata. No translator, speaker, narrated outcome, or cross-tradition identity follows from metadata alone. Original scans are referenced through exact acquisition URLs and digests. Store only the bounded projections and public results in Git.
+
+## Resume
+
+Run `python evaluation/archival-inspection/pantheon-01/preflight.py` in a clean checkout of this branch. Use the verified published native wheel for the reader. With `PYTHONPATH=/absolute/pinned.whl`, run `python /absolute/pantheon-01/run_tier.py --track frus --tier 17 --spec /absolute/pantheon-01 --scratch /tmp/pantheon-frus-17 --out /tmp/pantheon-frus-17.jsonl.gz`. Repeat once for the frozen 100, 500, and 1,000 totals. Run the religious track once at 1,000. Invoke `score_tier.py SPEC RAW SCRATCH/projections.json.gz SCORE` outside the native execution. Preserve every tier's first output and actual resource use.

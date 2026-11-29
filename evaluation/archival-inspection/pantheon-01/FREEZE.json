@@ -1,0 +1,51 @@
+{
+  "study": "Pantheon-01 mixed-corpus page scale",
+  "release": "fc3c6550c3accc7ba1391295c180a33d5182abe4",
+  "al_note": "d76a4b7e6ef28fe2f060e4231b01530246522c3d",
+  "al_note_sha256": "02292903649ee64e007ee97dd5af7d091bf3eef46aab8bafce2baa0ae645a216",
+  "core_pin": "6942df4670196405797114cbe25317577c3118e1",
+  "frus_operator": "Original 77 in original order, excluding the two additional withdrawal controls introduced in PR #140.",
+  "religious_operator": "Separate 16 authored cases on the largest collection, eight positive targets and eight controls. Same operator authored and scores. Explicitly OCR-projected text; independent review NOT_RUN.",
+  "tiers": [
+    17,
+    100,
+    500,
+    1000
+  ],
+  "tier_order": "Ordinal prefix of religious-pages.json.gz after the seven unchanged FRUS records.",
+  "reader": {
+    "entry": "mplpb_answers.pipeline.answer_query",
+    "profile": "internal",
+    "mode": "strict",
+    "max_passages": 12,
+    "max_chars": 8000,
+    "native_scan_chars": 200000,
+    "native_scan_units": 1000
+  },
+  "apparatus": {
+    "parallel_workers": 3,
+    "tier_timeout_wall_seconds": 900,
+    "source_input": "fixed single-page ledger exports for scan leaves; creation-only log omitted in assembled read-only view",
+    "timing": "import and query per process; peak RSS is worker lifetime peak observed at return",
+    "observation": "Thin index, rank and verifier tracing; the native reader retains its original logic and limits."
+  },
+  "scoring": "Match untouched released FRUS witness identity, half-open spans and proof meaning. Grade religious questions separately against the frozen work-specific gold. Confirm actual canonical citation slices. Clear controls require claim-free withholding. Preserve nonmatching claims for review.",
+  "custody": "Public edition projections, exact frozen checks and reviewed raw outputs. Large originals are retrievable from public acquisition URLs by recorded digest. Use only the named approved public originals. Historical Sprint 4, PR #142, independent review and production dispatch stay separate.",
+  "files": {
+    "acquisition-files.json": "08ea2f1843cf50fbcd2f01083c8af0633043cd8b28c91246c3c789adb7872062",
+    "editions-and-tiers.json": "eedf6bd265f71619093372d54073de979b5e1976e8d7e83778bab45e6f2fe756",
+    "frus-core.json": "d49ab3103d7dccda2264c5b21070be1641dc05c28178911f913c94290f922ad5",
+    "frus-expectations.json": "9481607d8f0ce71ad9ce9ad0faf8f57311d05aa62dcae4723af0426537f45fcb",
+    "frus-operator.json": "f9d547f5a43b585460b671ffab23ebb9977c5485d706acdb61e336a79fad178c",
+    "frus-released-reference.json.gz": "cb634de094c88ace1d10c14cf9831bcce81bbb0f629f18ef533d7a0314b68d13",
+    "frus-source-map.json": "7d1a3413daf6ddc7193aad96e75dcef371158435a8a94be994ff2d589a15831d",
+    "preflight.py": "3d61154588f31e29434eb05ae13a66b3e4e350ca377fa5c3cca88f16016c811f",
+    "project_pages.py": "e2f0ef58dc345e34e76da06fe0394167cce2ae05b4d676522be97f19eb4d89c0",
+    "released-runtime.json": "74aca09c36ad12a0bfd33db9c8ad4904282436544a9188869316d28e62d5e009",
+    "religious-expectations.json": "9fba8d6ad3c0dbe471b22df9cd733c02242b6fbce7129a6498cae4ea2eb18f43",
+    "religious-operator.json": "ebc8a2b517bcf08d8597b2ed5c85a9e5d6798ae0eee8c8eadfea285e5c14d45a",
+    "religious-pages.json.gz": "ec5396367627e1dd1b9e5ce066f2fdd36c0883b823525606932b407de6df1355",
+    "run_tier.py": "4af5dededb95fa418fdf9be7826ab9f2ec64d0571fe5337bdcf717aa60670e02",
+    "score_tier.py": "4b0695524f72aaa20d4b170ee1f69ecf2746f16deb631614affea5bc9d8da1a2"
+  }
+}
