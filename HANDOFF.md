@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `650772edc4e1212ea4bb09609138f5ca64b1d004` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `89f46f4cbe2890c2e0f626ef66a09c8d38a9a97c51107282fcdb2529db6ba309`.
+Base commit: `37e51a3c1cde187d8d1ea4320a25b7e27966db0b` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `0c0f5a0685d4ffaff3cb48ffa60b2a4d3dad52808b28b1e6fb81a89fc229397e`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -21,10 +21,13 @@ Test one publisher-reference adapter under Al Note 0032. Score printed pointer r
 
 - [Publisher-reference lab freeze](evaluation/archival-inspection/concordance-publisher-01/PROTOCOL.md).
 - [Pinned lab candidate and resume commands](evaluation/archival-inspection/concordance-publisher-01/BETTY_NOTE.md).
+- [First result and artifact hashes](evaluation/archival-inspection/concordance-publisher-01/RESULTS.md).
 
 ### Validation recorded
 
 - Pinned the consumed exact pointer and separate nine-record archival packet, detached score, fixed layout, budget and synthetic mutation expectations before implementation.
+- Recognition freeze rejected extra printed reference reports. The raw focal pointer resolved in the intact state and withheld in the four modified target states.
+- Discovery 10/10 released, 6/10 hints off, 8/10 hints on, zero claims and execution failures. Discovery gate missed. Both first synthetic guards stopped before insertion.
 
 ### Limitations and blocked checks
 
@@ -32,7 +35,7 @@ Test one publisher-reference adapter under Al Note 0032. Score printed pointer r
 
 ### Next steps
 
-- Archive the committed candidate. Run the consumed recognition diagnostic, detached score, frozen discovery comparison and synthetic duplicate guards exactly once.
+- Audit the original pointer reports against publisher bytes. Diagnose and recover the separate synthetic guard with unchanged adapter and frozen native conditions. Preserve the authentic first scores.
 
 ## Use this ZIP in your repository
 

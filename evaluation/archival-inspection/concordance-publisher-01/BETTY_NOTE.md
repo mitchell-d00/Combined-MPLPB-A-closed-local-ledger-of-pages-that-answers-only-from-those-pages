@@ -29,3 +29,15 @@ python "$p/run.py" discovery --deps "$v" --scratch "$SCRATCH" --out "$OUT/discov
 python "$p/score.py" discovery "$OUT/discovery.json" "$OUT/discovery-score.json"
 python "$p/run.py" guards --deps "$v" --scratch "$SCRATCH" --out "$OUT/guards.json"
 ```
+
+## First returns
+
+Results from candidate `37e51a3c1cde187d8d1ea4320a25b7e27966db0b`
+and archive `35ea8db9182c617bac77841ea4c362c66392774686d0bc4e646c770de70e1a25`
+are retained in [RESULTS.md](RESULTS.md). The exact focal publisher pointer
+resolved, but the original recognition key rejected authentic extra tag
+reports. Ranking found 10/10, hints off 6/10, and hints on 8/10.
+The transfer threshold missed. Both guards stopped before insertion.
+Next step is a retrospective byte audit of the same raw reports and
+recovery of the frozen synthetic mutation checks without another
+archival comparison or adaptation.
