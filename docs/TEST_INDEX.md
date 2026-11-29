@@ -1,6 +1,8 @@
 # Test Index for humans and AI
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-29.
+
+[Pantheon-03](../evaluation/archival-inspection/pantheon-03/RESULTS.md) retained both exact memorandum links through 1,000 pages. The original 22 replay and the six-case held check have separate comparison records.
 
 ## Gremlin system map and Al-note relay
 

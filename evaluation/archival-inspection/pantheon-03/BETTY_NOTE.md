@@ -32,3 +32,11 @@ Gremlin identified `PassageIndex`, native witness `Budget`, the two native verif
 The focused checks passed 21/21 after attaching two missing sparse-checkout inputs. The first historical seam setup needed the pinned graph catalogue. A redundant candidate seam retry stopped on the existing output path. The first complete native and seam outputs and all setup logs remain in the public run archive. No reader decision was replaced.
 
 The limited candidate archive must be pinned before first fresh. Independent historical and semantic review remain NOT_RUN. The run is limited to this shared route.
+
+## First fresh and verified application
+
+Candidate . Native archive SHA-256 . Verified remote candidate bytes before opening the held packet. The archived candidate and released wheel each matched 6/6 on first fresh with two exact positives and four stage-correct controls. Same-operator custody applies to both. Only counts and integrity receipts are public.
+
+[Results](RESULTS.md) give the six scale rows, exact citations and separate index and proof costs. [Checksums](EVIDENCE-SHA256SUMS) cover the source archive, first runs, comparison, and fresh receipt. To repeat the public comparison without executing the reader, extract  into an empty directory and run . Rerun the original 22 with  and  from an exact runtime checkout containing the two original source collections and the pinned graph catalogue. Use the first-run archive to identify the paired runtime hashes and source receipts.
+
+Complete exact-head CI and remote readback before a qualifying merge. Reader and native release verification are separate events. Held historical Sprint 4 and PR #142 remain separate.
