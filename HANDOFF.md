@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e9645fb020ca95aa33dc4e6ca8108e8b45f6e715` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `105ccce7c8e2c2819da2c74ed41e0df2f0a0b542a37f25b80653310d9e9d2af1`.
+Base commit: `efd45a8bf1a68bd9d8b6b256f4487fa6f3875046` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f071dbcc9473c572011aa523e4bc101d970c58823179592744f16909001af9dd`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Clear #154’s documentation gate while preserving frozen protocol bytes. Rerun the exact-head checks and verify readback before merge and deployment. Run a separate frozen authentic editorial-reference transfer test.
+Run one separate frozen authentic editorial-reference transfer comparison after #154’s release. Keep the prior first results, ranking, budgets and deployed procedure intact.
 
 ### Implemented scope
 
-- [Native editorial pointer freeze](evaluation/archival-inspection/editorial-pointer-01/PROTOCOL.md).
-- [Document 113 baseline trace](evaluation/archival-inspection/editorial-pointer-01/known-trace.json).
-- [Bounded candidate and replay commands](evaluation/archival-inspection/editorial-pointer-01/BETTY_NOTE.md).
-- [First score and custody receipt](evaluation/archival-inspection/editorial-pointer-01/RESULTS.md).
-- [Release gate disposition](evaluation/archival-inspection/editorial-pointer-01/BETTY_NOTE.md).
+- [Transfer protocol and sealed packet receipt](evaluation/archival-inspection/editorial-transfer-01/PROTOCOL.md).
 
 ### Validation recorded
 
-- Verified both exact eligible witnesses at native index time. Released Strict Ask stopped at interpretation_unsupported before native proof or retrieval. Froze twelve cases, budgets, exact citation grading, and private custody before modifications.
-- Released comparison withheld all twelve with interpretation_unsupported. Existing native memorandum links and absent-target control behaved as recorded. Four existing documentary link tests passed.
-- Candidate returned 3/3 authentic scoped answers, 9/9 claim-free controls at the intended stage, zero unsupported claims and zero execution failures.
-- The two existing links and their absent-target control matched exactly. Four existing native link tests passed on baseline and candidate. Retained private score and raw outputs verified by archive extraction.
-- Identified the frozen protocol’s current-guide review-marker mismatch and the first report’s missing historical hash. Registered both as historical with their exact original SHA-256 values. Runtime and first score bytes remain on their tested pins.
+- Verified the reviewer’s sealed packet digest without reading its questions or key. The sealer worked independently of the known grammar and outcomes.
 
 ### Limitations and blocked checks
 
-- One native question family. Publisher fragment provenance and canonical answer coordinates are distinct. No independent reviewer. Production release remains at main.
+- One authentic packet with three positive requests and two controls. Separate Codex reviewer in the same workflow. The held materials stay in workspace custody.
 
 ### Next steps
 
-- Verify this exact head remotely and wait for all release gates. Merge and verify Pages if they pass. Run a separate authentically sourced frozen transfer comparison against released main and the unchanged candidate runtime.
+- Wait for #154 exact-head checks, merge and verify its live deployment. Run the pre-release and released runtimes once against the frozen packet, score and retain both first outputs.
 
 ## Use this ZIP in your repository
 
