@@ -1,0 +1,186 @@
+{
+  "pass_gate": true,
+  "shared": {
+    "FRUS01-DIRECT-02-withdrawn.json.gz": 1,
+    "FRUS01-DIRECT-01-withdrawn.json.gz": 1,
+    "scale-1000.json.gz": 3,
+    "scale-23.json.gz": 77
+  },
+  "synthetic": {
+    "subject-wrapped-subject.json.gz": true,
+    "subject-aggregate-limit.json.gz": true,
+    "subject-wrapped-heading.json.gz": true,
+    "subject-oversize.json.gz": true,
+    "subject-supersede-after-lookup.json.gz": true,
+    "subject-withdraw-after-lookup.json.gz": true,
+    "subject-insert-after-lookup.json.gz": true,
+    "subject-stale-chunk.json.gz": true,
+    "subject-missing-chunk.json.gz": true,
+    "subject-withdrawn-duplicate.json.gz": true,
+    "subject-duplicate-target.json.gz": true,
+    "subject-exact.json.gz": true,
+    "response-aggregate-limit.json.gz": true,
+    "response-wrapped-heading.json.gz": true,
+    "response-oversize.json.gz": true,
+    "response-supersede-after-lookup.json.gz": true,
+    "response-withdraw-after-lookup.json.gz": true,
+    "response-insert-after-lookup.json.gz": true,
+    "response-stale-chunk.json.gz": true,
+    "response-missing-chunk.json.gz": true,
+    "response-withdrawn-duplicate.json.gz": true,
+    "response-duplicate-target.json.gz": true,
+    "response-exact.json.gz": true
+  },
+  "insertions": {
+    "subject-insert-after-lookup.json.gz": {
+      "before": {
+        "kind": "abstain",
+        "text": "",
+        "claims": [],
+        "missing": [],
+        "diagnostic": {
+          "code": "source_changed",
+          "stage": "state_recheck",
+          "message": "Source eligibility or serving policy changed during this query; no old evidence was accepted. Ask again against current sources.",
+          "category": "source_state_changed",
+          "corpus_answerability": "not_established",
+          "next_steps": [
+            "Check source integrity and delivery restrictions; restore or revise the source through the normal workflow, then ask again."
+          ]
+        },
+        "answer_supported": false,
+        "stage": null
+      },
+      "after": {
+        "kind": "abstain",
+        "text": "",
+        "claims": [],
+        "missing": [],
+        "diagnostic": {
+          "code": "documentary_subject_target_unverified",
+          "stage": "bounded_records",
+          "message": "See the cited statements and any unresolved parts.",
+          "category": "insufficient_evidence",
+          "corpus_answerability": "not_established",
+          "next_steps": [
+            "Review the diagnostic and source evidence before retrying."
+          ]
+        },
+        "answer_supported": false,
+        "stage": "target_verification"
+      },
+      "eligible_targets": 2,
+      "initial_and_followup": [
+        {
+          "eligible_records": 2,
+          "classified_records": 2,
+          "input_html_characters": 34988,
+          "canonical_characters": 34907,
+          "candidate_records": 2,
+          "chunk_headers": 2,
+          "advisory_status": "current",
+          "explicit_hints": 1,
+          "idea_hints": 0,
+          "advisory_read_count": 2,
+          "advisory_read_characters": 34907,
+          "appendix_build_s": 0.0005693290004273877,
+          "advisory_navigation_s": 4.387599983601831e-05,
+          "headers_checked": 2,
+          "candidate_chunks": 2
+        },
+        {
+          "eligible_records": 3,
+          "classified_records": 3,
+          "input_html_characters": 52449,
+          "canonical_characters": 52328,
+          "candidate_records": 3,
+          "chunk_headers": 3,
+          "advisory_status": "current",
+          "explicit_hints": 2,
+          "idea_hints": 0,
+          "advisory_read_count": 3,
+          "advisory_read_characters": 52328,
+          "appendix_build_s": 0.0008924060020945035,
+          "advisory_navigation_s": 7.681599890929647e-05,
+          "headers_checked": 3,
+          "candidate_chunks": 3
+        }
+      ]
+    },
+    "response-insert-after-lookup.json.gz": {
+      "before": {
+        "kind": "abstain",
+        "text": "",
+        "claims": [],
+        "missing": [],
+        "diagnostic": {
+          "code": "source_changed",
+          "stage": "state_recheck",
+          "message": "Source eligibility or serving policy changed during this query; no old evidence was accepted. Ask again against current sources.",
+          "category": "source_state_changed",
+          "corpus_answerability": "not_established",
+          "next_steps": [
+            "Check source integrity and delivery restrictions; restore or revise the source through the normal workflow, then ask again."
+          ]
+        },
+        "answer_supported": false,
+        "stage": null
+      },
+      "after": {
+        "kind": "abstain",
+        "text": "",
+        "claims": [],
+        "missing": [],
+        "diagnostic": {
+          "code": "documentary_response_target_unverified",
+          "stage": "bounded_records",
+          "message": "See the cited statements and any unresolved parts.",
+          "category": "insufficient_evidence",
+          "corpus_answerability": "not_established",
+          "next_steps": [
+            "Review the diagnostic and source evidence before retrying."
+          ]
+        },
+        "answer_supported": false,
+        "stage": "target_verification"
+      },
+      "eligible_targets": 2,
+      "initial_and_followup": [
+        {
+          "eligible_records": 2,
+          "classified_records": 2,
+          "input_html_characters": 34979,
+          "canonical_characters": 34898,
+          "candidate_records": 2,
+          "chunk_headers": 2,
+          "advisory_status": "current",
+          "explicit_hints": 1,
+          "idea_hints": 0,
+          "advisory_read_count": 2,
+          "advisory_read_characters": 34898,
+          "appendix_build_s": 0.0005686979966412764,
+          "advisory_navigation_s": 4.531800004770048e-05,
+          "headers_checked": 2,
+          "candidate_chunks": 2
+        },
+        {
+          "eligible_records": 3,
+          "classified_records": 3,
+          "input_html_characters": 52440,
+          "canonical_characters": 52319,
+          "candidate_records": 3,
+          "chunk_headers": 3,
+          "advisory_status": "current",
+          "explicit_hints": 2,
+          "idea_hints": 0,
+          "advisory_read_count": 3,
+          "advisory_read_characters": 52319,
+          "appendix_build_s": 0.0010285210009897128,
+          "advisory_navigation_s": 9.579399920767173e-05,
+          "headers_checked": 3,
+          "candidate_chunks": 3
+        }
+      ]
+    }
+  }
+}

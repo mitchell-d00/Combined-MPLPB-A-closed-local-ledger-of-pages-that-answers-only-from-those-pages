@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `024f22fb3a93c327628691ff82f956d0ee5eb029` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `124c7f3168d5ab8bcbe43803c3a7c3c92f4b3a4b72f6a0172d9a83d1e7f4ab99`.
+Base commit: `45123026836b0c9ed6d0bae186982b118c744eae` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `08013feda095e171875dfed0f6c8ec05005b138a5d3356dcf7ca2ffd9ba31e3d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -24,6 +24,7 @@ Measure where Argus spent time first, then test Concordance for witness discover
 ### Validation recorded
 
 - Argus timing reproduced and split into phases. Final recheck dominates the warm route. Froze public synthetic cases, matched budgets, the independent key, and local held commitments before implementing navigation.
+- Development discovery 7/11 to 11/11 on equal reads; 82 shared and 23 synthetic native safety controls held. Added separate consumed navigation proof timing.
 
 ### Limitations and blocked checks
 
@@ -31,7 +32,7 @@ Measure where Argus spent time first, then test Concordance for witness discover
 
 ### Next steps
 
-- Implement advisory ordering, run frozen paired discovery and native safety, then gate Concordance held execution.
+- Verify and archive the candidate, then run the sealed held navigation comparison without repair.
 
 ## Use this ZIP in your repository
 

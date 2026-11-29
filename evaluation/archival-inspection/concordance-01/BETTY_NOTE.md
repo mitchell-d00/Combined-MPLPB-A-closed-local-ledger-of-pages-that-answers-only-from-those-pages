@@ -17,3 +17,9 @@ The registered development gate requires four additional exact eligible witnesse
 Export `evaluation/archival-inspection/pantheon-01` at `b48bae0313d76e83cc9cf8aa946cc7eca6453cb5` and `evaluation/archival-inspection/argus-01` at `0567ca52ab573a55286bddd2609e63b9eba0cf24`. Set `PYTHONPATH` to the released wheel recorded in the freeze. Use new directories for each first return.
 
 From the study directory run `python profile.py --prior PANTHEON --argus ARGUS --out NEW_PROFILE --scratch EMPTY_SCRATCH`. Run `python trial.py --prior PANTHEON --argus ARGUS --op dev-operator.json --out NEW_DEV --scratch EMPTY_SCRATCH` and `python score.py NEW_DEV NEW_DEV_SCORE.json --key dev-key.json --threshold 4`. Omit `--op` for the shared and synthetic safety packet and score its output with `python score.py NEW_GUARDS NEW_GUARD_SCORE.json`. Keep held material in approved private custody.
+
+## Candidate before held
+
+The first development run found 7/11 exact witnesses with hints off and 11/11 with hints on. Both made 18 reads. False leads went from 11 to 7. All six native decisions and exact claims/citations matched. The three native safety arms matched all 82 shared FRUS and withdrawal contracts. All 23 Argus-derived chunk controls passed. The inserted duplicate tests used actual explicit hints, withheld in flight on source change, and withheld again after seeing two verified targets.
+
+The first public returns, profile and evaluation scores are archived. The separate proof timing uses consumed explicit cases and is not part of the discovery score. Freeze the advisory candidate before running the held packet.

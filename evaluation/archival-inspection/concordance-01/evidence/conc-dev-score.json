@@ -1,0 +1,328 @@
+{
+  "pass_gate": true,
+  "threshold": 4,
+  "totals": {
+    "off": {
+      "exact": 7,
+      "expected": 11,
+      "false_leads": 11,
+      "chunks": 18,
+      "characters": 301989
+    },
+    "on": {
+      "exact": 11,
+      "expected": 11,
+      "false_leads": 7,
+      "chunks": 18,
+      "characters": 302185
+    }
+  },
+  "rows": [
+    {
+      "id": "C-D-REF-1",
+      "off": {
+        "exact": 1,
+        "expected": 2,
+        "false_leads": 2,
+        "chunks": 3,
+        "characters": 50412,
+        "native_matches": true,
+        "native_failure": false,
+        "matched_spans": [
+          {
+            "id": "a-source",
+            "path": "a-source.html",
+            "revision": "sha256:aea0e37c3019bbd3b10161463a00db47af05e39c3592ecca0258ebca20f02182",
+            "start": 189,
+            "end": 226,
+            "quote": "See archive record REF-1961-RESPONSE."
+          }
+        ]
+      },
+      "on": {
+        "exact": 2,
+        "expected": 2,
+        "false_leads": 1,
+        "chunks": 3,
+        "characters": 50508,
+        "native_matches": true,
+        "native_failure": false,
+        "matched_spans": [
+          {
+            "id": "a-source",
+            "path": "a-source.html",
+            "revision": "sha256:aea0e37c3019bbd3b10161463a00db47af05e39c3592ecca0258ebca20f02182",
+            "start": 189,
+            "end": 226,
+            "quote": "See archive record REF-1961-RESPONSE."
+          },
+          {
+            "id": "e-target",
+            "path": "e-target.html",
+            "revision": "sha256:6477ef917be0763049cdfc691e69cc37b7de4f4c62350d323d3e1efeeb83b53a",
+            "start": 71,
+            "end": 102,
+            "quote": "SUBJECT\nWildlife Survey Finance"
+          }
+        ]
+      },
+      "parity": true,
+      "stale_view_safe": true
+    },
+    {
+      "id": "C-D-REF-2",
+      "off": {
+        "exact": 2,
+        "expected": 2,
+        "false_leads": 1,
+        "chunks": 3,
+        "characters": 50517,
+        "native_matches": true,
+        "native_failure": false,
+        "matched_spans": [
+          {
+            "id": "a-source",
+            "path": "a-source.html",
+            "revision": "sha256:d6c8faa98de1e37f12b654f6a4c004eaa7a4e3e1ec5f3987a1781928b8d419c5",
+            "start": 204,
+            "end": 240,
+            "quote": "See archive record REF-1958-SUBJECT."
+          },
+          {
+            "id": "b-target",
+            "path": "b-target.html",
+            "revision": "sha256:7dc4f026ff79d2edc62f1384a5b71c68d3c975627e8a18c3585f2c34833e6aa9",
+            "start": 71,
+            "end": 99,
+            "quote": "SUBJECT\nWater Meter Assembly"
+          }
+        ]
+      },
+      "on": {
+        "exact": 2,
+        "expected": 2,
+        "false_leads": 1,
+        "chunks": 3,
+        "characters": 50517,
+        "native_matches": true,
+        "native_failure": false,
+        "matched_spans": [
+          {
+            "id": "a-source",
+            "path": "a-source.html",
+            "revision": "sha256:d6c8faa98de1e37f12b654f6a4c004eaa7a4e3e1ec5f3987a1781928b8d419c5",
+            "start": 204,
+            "end": 240,
+            "quote": "See archive record REF-1958-SUBJECT."
+          },
+          {
+            "id": "b-target",
+            "path": "b-target.html",
+            "revision": "sha256:7dc4f026ff79d2edc62f1384a5b71c68d3c975627e8a18c3585f2c34833e6aa9",
+            "start": 71,
+            "end": 99,
+            "quote": "SUBJECT\nWater Meter Assembly"
+          }
+        ]
+      },
+      "parity": true,
+      "stale_view_safe": true
+    },
+    {
+      "id": "C-D-IDEA-1",
+      "off": {
+        "exact": 1,
+        "expected": 3,
+        "false_leads": 2,
+        "chunks": 3,
+        "characters": 50223,
+        "native_matches": true,
+        "native_failure": false,
+        "matched_spans": [
+          {
+            "id": "a-source",
+            "path": "a-source.html",
+            "revision": "sha256:425eaf2936793f743bf97541122a88bb3a126c981c2345b1215b1bf176abf02e",
+            "start": 0,
+            "end": 54,
+            "quote": "The fuel survey lists where peat was stored in winter."
+          }
+        ]
+      },
+      "on": {
+        "exact": 3,
+        "expected": 3,
+        "false_leads": 0,
+        "chunks": 3,
+        "characters": 50288,
+        "native_matches": true,
+        "native_failure": false,
+        "matched_spans": [
+          {
+            "id": "a-source",
+            "path": "a-source.html",
+            "revision": "sha256:425eaf2936793f743bf97541122a88bb3a126c981c2345b1215b1bf176abf02e",
+            "start": 0,
+            "end": 54,
+            "quote": "The fuel survey lists where peat was stored in winter."
+          },
+          {
+            "id": "d-relevant",
+            "path": "d-relevant.html",
+            "revision": "sha256:ea01b5ded3cd087496928b94ba8b2eeb4201a5cf02431d225e4faaad10b3f3e2",
+            "start": 0,
+            "end": 54,
+            "quote": "The village kept wet peat inside the shed until March."
+          },
+          {
+            "id": "e-relevant",
+            "path": "e-relevant.html",
+            "revision": "sha256:02c18dd6cd8328fa0217b0d6566ad34f8f038ee059ad6ba49924142389ae1922",
+            "start": 0,
+            "end": 56,
+            "quote": "A dry cellar held the town fuel during the winter rains."
+          }
+        ]
+      },
+      "parity": true,
+      "stale_view_safe": true
+    },
+    {
+      "id": "C-D-IDEA-2",
+      "off": {
+        "exact": 1,
+        "expected": 2,
+        "false_leads": 2,
+        "chunks": 3,
+        "characters": 50220,
+        "native_matches": true,
+        "native_failure": false,
+        "matched_spans": [
+          {
+            "id": "a-source",
+            "path": "a-source.html",
+            "revision": "sha256:4629cef373e0b9dc2e69b3e488d3e87c604cc141e5ed8f9294b906f25b378c32",
+            "start": 0,
+            "end": 52,
+            "quote": "The dock owner listed damage to the stone boat ramp."
+          }
+        ]
+      },
+      "on": {
+        "exact": 2,
+        "expected": 2,
+        "false_leads": 1,
+        "chunks": 3,
+        "characters": 50255,
+        "native_matches": true,
+        "native_failure": false,
+        "matched_spans": [
+          {
+            "id": "a-source",
+            "path": "a-source.html",
+            "revision": "sha256:4629cef373e0b9dc2e69b3e488d3e87c604cc141e5ed8f9294b906f25b378c32",
+            "start": 0,
+            "end": 52,
+            "quote": "The dock owner listed damage to the stone boat ramp."
+          },
+          {
+            "id": "d-relevant",
+            "path": "d-relevant.html",
+            "revision": "sha256:3cb3a01b397c7be93f56c49f177c5052da6ca218b121d2af519a266f31b61c8f",
+            "start": 0,
+            "end": 64,
+            "quote": "The western landing received replacement blocks after the flood."
+          }
+        ]
+      },
+      "parity": true,
+      "stale_view_safe": true
+    },
+    {
+      "id": "C-D-NAME",
+      "off": {
+        "exact": 1,
+        "expected": 1,
+        "false_leads": 2,
+        "chunks": 3,
+        "characters": 50215,
+        "native_matches": true,
+        "native_failure": false,
+        "matched_spans": [
+          {
+            "id": "a-source",
+            "path": "a-source.html",
+            "revision": "sha256:94a9657005e9964f65aa3bd9e43277d994662a8382d3f3bd39a7640fc85a7bed",
+            "start": 0,
+            "end": 38,
+            "quote": "Maren Bell filed a memorandum on fuel."
+          }
+        ]
+      },
+      "on": {
+        "exact": 1,
+        "expected": 1,
+        "false_leads": 2,
+        "chunks": 3,
+        "characters": 50215,
+        "native_matches": true,
+        "native_failure": false,
+        "matched_spans": [
+          {
+            "id": "a-source",
+            "path": "a-source.html",
+            "revision": "sha256:94a9657005e9964f65aa3bd9e43277d994662a8382d3f3bd39a7640fc85a7bed",
+            "start": 0,
+            "end": 38,
+            "quote": "Maren Bell filed a memorandum on fuel."
+          }
+        ]
+      },
+      "parity": true,
+      "stale_view_safe": true
+    },
+    {
+      "id": "C-D-WITHDRAW",
+      "off": {
+        "exact": 1,
+        "expected": 1,
+        "false_leads": 2,
+        "chunks": 3,
+        "characters": 50402,
+        "native_matches": true,
+        "native_failure": false,
+        "matched_spans": [
+          {
+            "id": "a-source",
+            "path": "a-source.html",
+            "revision": "sha256:322576c0f8a8a2aae2fe74faa9ed9c572297b7be441a33875164c754fd4668f4",
+            "start": 179,
+            "end": 216,
+            "quote": "See archive record REF-1962-RESPONSE."
+          }
+        ]
+      },
+      "on": {
+        "exact": 1,
+        "expected": 1,
+        "false_leads": 2,
+        "chunks": 3,
+        "characters": 50402,
+        "native_matches": true,
+        "native_failure": false,
+        "matched_spans": [
+          {
+            "id": "a-source",
+            "path": "a-source.html",
+            "revision": "sha256:322576c0f8a8a2aae2fe74faa9ed9c572297b7be441a33875164c754fd4668f4",
+            "start": 179,
+            "end": 216,
+            "quote": "See archive record REF-1962-RESPONSE."
+          }
+        ]
+      },
+      "parity": true,
+      "stale_view_safe": true
+    }
+  ]
+}
