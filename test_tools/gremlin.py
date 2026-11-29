@@ -227,7 +227,8 @@ def render(report):
     rows.extend(['', '## Curated relationships', '',
                  'Source and documentation references require human interpretation; existence and hashes do not prove a relationship.', ''])
     for edge in report['relations']:
-        if edge['kind'] == 'tested_by' and edge['to'].startswith('study:'):
+        if (edge['kind'] == 'tested_by' and edge['from'] in DEPARTMENTS
+                and edge['to'].startswith('study:')):
             continue
         refs = ', '.join('[' + Path(e['path']).name + '](../../' + e['path'] + ')' for e in edge['evidence'])
         rows.append(f"- `{edge['from']}` → **{edge['kind']}** → `{edge['to']}` ({edge['basis']}): {edge['note']} {refs}")
