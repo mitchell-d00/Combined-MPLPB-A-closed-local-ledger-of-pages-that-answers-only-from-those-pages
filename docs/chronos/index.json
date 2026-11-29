@@ -1,12 +1,12 @@
 {
   "schema": "chronos-index-v1",
   "inputs": {
-    "docs/gremlin/map.json": "6b0f3b04594c93559088c0cd56ac07f2fba952fb8adc6132f7979a167521d8d5",
+    "docs/gremlin/map.json": "e3b3a14f5ef4177f63ff3ebd18025b8fc1a0943f8eb656064185c28534170863",
     "docs/gremlin/registry.json": "afcc2171e901d79deb0cc03d09650cf0ee54565d5dfb234602a8fe61869c906f",
     "docs/results.json": "853049c4bfcbfc09e937937294a2deac172feabc053a9bd4c16774d2b3f0d20e",
     "docs/OPEN_WORK.md": "fcb4c413f348c5123071e2f6e102050bc42b3f5ca96fd635b257b50aa8fe3fff",
     "docs/TEST_INDEX.md": "ac8b98bd350ea7ff5c1a8b57d55e36c4326702db848913e02ddc1b0d3e19628c",
-    "docs/chronos/catalog.json": "34085b13f8baab2548f1bf31bde89f2334b5bfd6b27fee4f80ebcc34dd56c208"
+    "docs/chronos/catalog.json": "8ed1f722f9f975d36aa15963eabf97c024fc06661c10b2bf8ce76051b8ef4d13"
   },
   "events": [
     {
@@ -171,12 +171,39 @@
       "subjects": [
         "reader"
       ]
+    },
+    {
+      "id": "WAMPUS-ADJUNCT-CANDIDATE-HOLD",
+      "revision_id": "27321887ff403f857828757a6c80b53fcd535d45",
+      "timeline": "project",
+      "event_kind": "disposition",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
+      "id": "WAMPUS-ADJUNCT-FIXTURE-CORRECTION",
+      "revision_id": "9f789f9c5c926849a11e9606b1e1aaa6dab95435",
+      "timeline": "project",
+      "event_kind": "freeze",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
+      "id": "WAMPUS-ADJUNCT-FREEZE",
+      "revision_id": "04548e5256d78d657e6a9564b7af02cc9e7f5c68",
+      "timeline": "project",
+      "event_kind": "freeze",
+      "subjects": [
+        "reader"
+      ]
     }
   ],
   "coverage": {
-    "project": 16,
+    "project": 19,
     "source": 2
   },
   "unresolved": [],
-  "snapshot": "c7f9365f88c2dfe18343432eec0f73e2f6558835198194358a3d078f82b0828f"
+  "snapshot": "1767fd4a8e46f1d9b668f95a455ff57468efa2538839871816bda2de0c96a0b0"
 }

@@ -110,6 +110,21 @@
       "commit": "e1e24b903bbdd9b3b8a3651a981d375a03cd5afc",
       "path": "evaluation/archival-inspection/frus-literal-01/evidence/fresh-first-score.json",
       "sha256": "446ad01c2d6ab7c304138de281406d35ecfe7b04f8cec993802f4e0a0ae4ee89"
+    },
+    "wampus-adjunct-freeze": {
+      "commit": "04548e5256d78d657e6a9564b7af02cc9e7f5c68",
+      "path": "evaluation/cryptid/wampus-generic-adjunct/FREEZE.json",
+      "sha256": "172c7075357fa2274b7844cd6ba81ab8d81e86bfca28d7b0c5834eea21a33137"
+    },
+    "wampus-adjunct-fixture-correction": {
+      "commit": "9f789f9c5c926849a11e9606b1e1aaa6dab95435",
+      "path": "evaluation/cryptid/wampus-generic-adjunct/EXECUTABLE-DEVELOPMENT.sha256",
+      "sha256": "b04ff1fed25081d98dc2c18ec55d815cb3ad7a07e2ce26e33e61ecfe9bc7b7ac"
+    },
+    "wampus-adjunct-candidate-hold": {
+      "commit": "27321887ff403f857828757a6c80b53fcd535d45",
+      "path": "evaluation/cryptid/wampus-generic-adjunct/evidence/candidate-first-score.json",
+      "sha256": "9fa0a7f41dc327a0ff85589843b45f0bf47b69524f6f32248b7d13f4bf0e4bac"
     }
   },
   "events": [
@@ -656,6 +671,90 @@
         "independent": false
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/140"
+    },
+    {
+      "id": "WAMPUS-ADJUNCT-FREEZE",
+      "revision_id": "04548e5256d78d657e6a9564b7af02cc9e7f5c68",
+      "timeline": "project",
+      "event_kind": "freeze",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T12:15:57Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "wampus-adjunct-freeze",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "wampus-adjunct-freeze"
+      ],
+      "assessment": {
+        "development_arms": 28,
+        "held_arms": 10
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/141"
+    },
+    {
+      "id": "WAMPUS-ADJUNCT-FIXTURE-CORRECTION",
+      "revision_id": "9f789f9c5c926849a11e9606b1e1aaa6dab95435",
+      "timeline": "project",
+      "event_kind": "freeze",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T12:17:40Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "wampus-adjunct-fixture-correction",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "wampus-adjunct-fixture-correction"
+      ],
+      "assessment": {
+        "first_setup_failures": 1,
+        "replacement_arms": 1
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/141"
+    },
+    {
+      "id": "WAMPUS-ADJUNCT-CANDIDATE-HOLD",
+      "revision_id": "27321887ff403f857828757a6c80b53fcd535d45",
+      "timeline": "project",
+      "event_kind": "disposition",
+      "subjects": [
+        "reader"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T12:22:27Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "wampus-adjunct-candidate-hold",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "wampus-adjunct-candidate-hold"
+      ],
+      "assessment": {
+        "development_pass": 27,
+        "development_total": 28,
+        "execution_failures": 1,
+        "unsupported_completions": 0,
+        "fresh": "NOT_RUN"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/141"
     }
   ],
   "links": [
@@ -778,6 +877,28 @@
       "evidence_refs": [
         "frus01-literal-candidate",
         "frus01-literal-first-fresh"
+      ]
+    },
+    {
+      "from": "WAMPUS-ADJUNCT-FREEZE",
+      "to": "WAMPUS-ADJUNCT-FIXTURE-CORRECTION",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "wampus-adjunct-freeze",
+        "wampus-adjunct-fixture-correction"
+      ]
+    },
+    {
+      "from": "WAMPUS-ADJUNCT-FIXTURE-CORRECTION",
+      "to": "WAMPUS-ADJUNCT-CANDIDATE-HOLD",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "wampus-adjunct-fixture-correction",
+        "wampus-adjunct-candidate-hold"
       ]
     }
   ]
