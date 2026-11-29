@@ -45,3 +45,13 @@ and score against the retained first baseline and candidate returns to
 reproduce the grade without rerunning any question. The released reader
 and #153 stay on their original pins. This checkpoint is a draft review
 candidate.
+
+## Release gate checkpoint
+
+Infrastructure, regression, and archive-first stopped on the protocol's
+current-guide review-marker requirement at `e9645fb0`. The investigative
+protocol was frozen before implementation. The inventory now registers it
+as historical and hashes its exact bytes. The original historical result
+also receives its recorded digest. The protocol, first results, and
+native reader runtime retain their tested bytes. The separate transfer
+comparison will receive a new freeze and disposition. #153 remains fixed.
