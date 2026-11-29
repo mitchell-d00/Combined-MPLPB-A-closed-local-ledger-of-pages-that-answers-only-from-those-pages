@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `6b302f8a8b46ab468fdfcaad901700f56215241d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `536665acec068f1ada64dbb8d5e6a1da971469653013a613fc976462e90f6782`.
+Base commit: `895b2f4c0e71491b9ab64aa97527bdee019f56af` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `64830e5638f1a35abf3f786595003e37d42ed7005fcdfdb5d216ff0781383773`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run one authentic-source Concordance test, then merge the verified lab work. Freeze one small archival packet. Compare three paths. Merge #149 first, then #150.
+Freeze one matched comparison on a new authentic packet. Both paths start with the same ranked passages and share one total read budget. Score every exact witness added, retained, or displaced. Use the same native proof and citation checks in both arms, repeat the late-duplicate control, and preserve the first results.
 
 ### Implemented scope
 
-- [Original-byte Betty Note](evaluation/archival-inspection/connected-collection/byte-readback/BETTY_NOTE.md).
-- [Connected collection Betty Note](evaluation/archival-inspection/connected-collection/resume/BETTY_NOTE.md).
-- [Connected collection first result](evaluation/archival-inspection/connected-collection/resume/RESULTS.md).
+- [Search plus Concordance freeze](evaluation/archival-inspection/search-concordance-01/PROTOCOL.md).
 
 ### Validation recorded
 
-- Verified existing Concordance and Argus PR pins and froze original bytes, exact witness ranges and detached expected outcomes.
-- First readback matched both exact original and canonical witnesses. Wrong occurrence and same-visible-text stale revision withheld, revised receipt was checked, and d157 TEI remained fragment-only.
-- Pinned both passing original-byte witnesses and froze separate connected collection case inputs, stages and budgets before implementation.
-- All nine connected cases passed. Fresh processes revalidated exact raw witness dependencies. Pointer ambiguity and changed snapshots stopped. Chronos kept date roles separate. Actual interruption and simulated effect denial passed with zero executor attempts.
-- Active dependency-byte verification retained 9/9 on unchanged inputs. A changed adapter with identical eligible sources withheld at checkpoint_dependency_changed before native proof.
-- #149 at 5970b75a passed all 12 exact-head checks. The original-byte receipt reproduced exactly. The merged tree at 7d63e55f matched the checked source tree, with 21 remote paths verified.
-- Separate authentic transfer missed its discovery threshold. Released ranking 6/6; both chunk arms 3/6; all native outputs claim-free. Both synthetic late-duplicate routes passed.
+- Verified the held packet archive and its detached key in workspace custody. Pinned the matched budget, one-hop rule, retention and gain threshold before implementation or retrieval.
 
 ### Limitations and blocked checks
 
-- Lab only. Authentic transfer remains open. #147 fresh stays sealed and NOT_RUN. Flat reader and production dispatch are outside this change.
+- Lab only. Same-operator evaluation. Flat reader remains deployed. Argus-01 fresh sealed and NOT_RUN.
 
 ### Next steps
 
-- Reproduce both archived scores and fresh-process resume from a clean checkout of #150 after retargeting to main. Verify exact-head checks and all changed remote bytes, then merge if they pass.
+- Implement the prospective routing rule, archive the committed candidate, execute once, score the returns, and repeat both duplicate controls.
 
 ## Use this ZIP in your repository
 
