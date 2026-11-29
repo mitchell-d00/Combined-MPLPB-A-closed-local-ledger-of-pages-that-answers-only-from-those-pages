@@ -29,3 +29,9 @@ Independent historical and semantic review and held historical Sprint 4 stay `NO
 All 84 eight-question prefixes completed and both original endpoints matched. The two direct links first withheld at 23 pages as the reference count rose from 844 to 1,075 lines. The three literal targets first became checked partials at 58 pages. The literal verifier reached 200,000 characters and observed 989 statement units.
 
 At 75 pages, the native returns were complete and the detached scoring stage ran out of temporary storage. The first raw result survived. Verified its eight stored answers and ledger footer, rebuilt the projection through the original assembler, and graded the saved output with the original scorer. The recovery then ran 76–99 through the frozen wrapper with intact endpoint returns. See the [recovery script](recover.py) and [first outputs, logs and boundary selection](EVIDENCE-SHA256SUMS).
+
+## Final diagnostic checkpoint
+
+The full 77-question replays at 22, 23, 57 and 58 pages yielded 44, 42, 42 and zero exact completions. At 58 pages, 42 location targets retained exact citations in checked partials. All 25 controls withheld in each confirmation. No sampled answer that lost completion returned by 100 pages. The 500-page LOC-30 trace separately confirms a ranking loss alongside the proof character cap.
+
+[Results](RESULTS.md) include the actual counters, witness placement, per-tier runtime and one bounded reference-routing proposal. The [evidence inventory](EVIDENCE-SHA256SUMS) provides two verified packs of first returns and scores. To render the same report without invoking the reader, extract both tar archives into one empty directory and run `PYTHONPATH="$wheel" python report.py EXTRACTED_DIRECTORY FREEZE_COMMIT PR_URL`. Verify the report against the pinned file. The full replay, reader bytes, held Sprint 4 and PR #142 retain their separate states.
