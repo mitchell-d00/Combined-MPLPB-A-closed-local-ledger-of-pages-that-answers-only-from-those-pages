@@ -22,3 +22,9 @@ Resume from this branch with `(cd evaluation/archival-inspection/historical-read
 ## Repair freeze
 
 [Repair freeze](REPAIR-FREEZE.json) binds the accepted fact and direct-link classes, the unchanged baseline, two development packets and keys, and targeted fact follow-up hashes. Use the existing FRUS `runner.py UNUSED_CORPUS OPERATOR RAW.json` with inline fixture sources and then `repair_score.py OPERATOR KEY RAW.json SCORE.json`. Use a corpus envelope with an empty sources list. Do not open the targeted follow-up until the candidate revision is committed and pinned. The broader transfer draw and original FRUS held draw are separate.
+
+## Recorded conversation-end candidate
+
+The released baseline withheld all 11 fact requests at interpretation. The first draft routed the alternate wording and completed one answer. It missed the original “At what time did the June 30 discussion…” construction. Both first raw output and first score are retained. A single optional preposition in the existing bounded request recovered the original P04-1 and its negative controls. The frozen development score is 11/11 with two exact checked facts, zero unsupported completions and zero execution failures.
+
+The verifier requires a unique eligible conversation memorandum with the named place, requested date, and one explicitly printed chronological time range. It cites the heading and whole dateline. It withholds on missing, duplicate, withdrawn, quoted, scheduled, overnight or multi-session evidence and insufficient citation budget. The claims establish printed times only.
