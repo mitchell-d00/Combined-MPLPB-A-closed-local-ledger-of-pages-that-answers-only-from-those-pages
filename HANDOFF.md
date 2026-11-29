@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `024f22fb3a93c327628691ff82f956d0ee5eb029` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `089b4ab45f40b504cf6a9d719c8fc29b2b9dc34841c0f7f3a8e10f3c7cc2454a`.
+Base commit: `ac5d4def0441ab084a1a55acf787067e996ea4af` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5418ffc32d8083f9f190ce769d72555fab5a411a840bcf4f3525d43a59414254`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -24,6 +24,7 @@ Finish Pantheon-03, then run Argus-01. Freeze chunk routing and require a newly 
 ### Validation recorded
 
 - Pantheon-03 passed all 12 exact-head checks and merged with an identical tree. Argus plan, parity cases, efficiency threshold and held commitment are frozen before implementation.
+- Implemented only the lab chunk adapter. The flat runtime and existing exact verifiers remain byte-identical.
 
 ### Limitations and blocked checks
 
@@ -31,7 +32,7 @@ Finish Pantheon-03, then run Argus-01. Freeze chunk routing and require a newly 
 
 ### Next steps
 
-- Verify the published Pantheon-03 package. Run the flat control and scale arms before evaluating the chunk prototype.
+- Run the frozen flat and chunk first arms after live baseline verification. Report coverage controls, actual membership change and efficiency independently.
 
 ## Use this ZIP in your repository
 

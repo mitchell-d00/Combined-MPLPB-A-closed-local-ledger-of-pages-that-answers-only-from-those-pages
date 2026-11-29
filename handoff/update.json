@@ -5,12 +5,13 @@
     "[Argus-01 Betty Note](evaluation/archival-inspection/argus-01/BETTY_NOTE.md)."
   ],
   "validation": [
-    "Pantheon-03 passed all 12 exact-head checks and merged with an identical tree. Argus plan, parity cases, efficiency threshold and held commitment are frozen before implementation."
+    "Pantheon-03 passed all 12 exact-head checks and merged with an identical tree. Argus plan, parity cases, efficiency threshold and held commitment are frozen before implementation.",
+    "Implemented only the lab chunk adapter. The flat runtime and existing exact verifiers remain byte-identical."
   ],
   "limitations": [
     "Await deployed native package verification before lab runs. Preserve the flat route if the efficiency gate fails. Production dispatch remains inactive."
   ],
   "next_steps": [
-    "Verify the published Pantheon-03 package. Run the flat control and scale arms before evaluating the chunk prototype."
+    "Run the frozen flat and chunk first arms after live baseline verification. Report coverage controls, actual membership change and efficiency independently."
   ]
 }

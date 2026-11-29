@@ -9,3 +9,7 @@ Acknowledged [Al Note 0026](https://github.com/mitchell-d00/Combined-MPLPB-A-clo
 ## Resume
 
 Export the Pantheon-01 inputs at `cc863527a6fbb4dba1ef2454697e7a4ba6573721`. Use the exact verified Pantheon-03 runtime on `PYTHONPATH`. From this study directory use `python replay.py --arm flat --prior PANTHEON_01 --out NEW_FLAT --scratch EMPTY_SCRATCH` and the paired `--arm chunk` command with a separate output path. Run `--fixture development.json` in new output directories for the frozen controls. Use `--arm chunk --bench` for the frozen single-worker cold, rebuild and warm comparison.
+
+## Candidate implementation
+
+The fixed lab adapter keeps each complete canonical document in one ordered chunk, ties header membership and revisions to the eligible snapshot, and withholds on incomplete, stale or over-budget coverage. It calls the same native flat census interface and leaves the runtime packages untouched. The final reread still checks the whole source state. Exact fresh input stays held.
