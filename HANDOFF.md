@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `024f22fb3a93c327628691ff82f956d0ee5eb029` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `595312b3052427d2864b4d237c282ec43096e1814461cbee3327b9a948e567c4`.
+Base commit: `ba1f0634a712c8340458cbc9af122500afd63f99` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `ae856512d0da0f38ee0bc89a659dbc8600c8d8e87b861eca25bec1cdcb4f1c82`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -24,6 +24,7 @@ Catch up through Al Note 0031. Freeze and run 0030 original-byte readback before
 ### Validation recorded
 
 - Verified existing Concordance and Argus PR pins and froze original bytes, exact witness ranges and detached expected outcomes.
+- First readback matched both exact original and canonical witnesses. Wrong occurrence and same-visible-text stale revision withheld, revised receipt was checked, and d157 TEI remained fragment-only.
 
 ### Limitations and blocked checks
 
@@ -31,7 +32,7 @@ Catch up through Al Note 0031. Freeze and run 0030 original-byte readback before
 
 ### Next steps
 
-- Run 0030, retain and pin its first receipt. Proceed to 0031 only if both raw witness obligations pass.
+- Start separate connected collection freeze from the pinned byte receipt.
 
 ## Use this ZIP in your repository
 

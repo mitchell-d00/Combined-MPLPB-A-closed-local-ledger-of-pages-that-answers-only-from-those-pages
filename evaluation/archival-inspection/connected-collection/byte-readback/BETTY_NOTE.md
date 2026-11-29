@@ -9,3 +9,11 @@ Acknowledged [0030](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-loca
 ## Resume
 
 From the released source checkout, export the Concordance adapter from `fd3b0cd8e26775e876fb321762b5a2e963078426` and the Argus directory from `0567ca52ab573a55286bddd2609e63b9eba0cf24`, preserving repository paths under an empty dependency directory. Run `PYTHONPATH=. python evaluation/archival-inspection/connected-collection/byte-readback/run.py --deps EXPORTED --scratch NEW_SCRATCH --out NEW_RECEIPT.json`. The connected trial waits for a pinned receipt covering both exact original witnesses. Production dispatch stays inactive.
+
+## First result
+
+Both canonical witness obligations and both original UTF-8 span obligations passed. The [first receipt](evidence/first.json) contains raw slices, exact canonical citations, projection versions, publisher and synthetic fragment pins, original byte hashes, and slice SHA-256 values. Both hints arms produced the same exact native proof.
+
+The referring occurrence maps to bytes [134, 243). Identical wording at [310, 419) was rejected as a substitute. The target maps to [132, 159). Replacing a numeric HTML entity with an equivalent spelling preserved the projection and changed the bytes. The in-flight answer withheld on source change, the stale mapping was rejected, and a new native readback mapped the revised target to [132, 160). The publisher TEI example received fragment provenance only with zero original-span credit. The exact TEI passage transform was not verified here.
+
+0030 passes for these authored HTML witness formats. The source-bound 0031 trial may proceed on its own freeze. Authentic-source transfer remains separate.
