@@ -35,8 +35,10 @@ The limited candidate archive must be pinned before first fresh. Independent his
 
 ## First fresh and verified application
 
-Candidate . Native archive SHA-256 . Verified remote candidate bytes before opening the held packet. The archived candidate and released wheel each matched 6/6 on first fresh with two exact positives and four stage-correct controls. Same-operator custody applies to both. Only counts and integrity receipts are public.
+The candidate native archive was checked against the checksum inventory. Verified remote candidate bytes before opening the held packet. The archived candidate and released wheel each matched 6/6 on first fresh with two exact positives and four stage-correct controls. Same-operator custody applies to both. Only counts and integrity receipts are public.
 
-[Results](RESULTS.md) give the six scale rows, exact citations and separate index and proof costs. [Checksums](EVIDENCE-SHA256SUMS) cover the source archive, first runs, comparison, and fresh receipt. To repeat the public comparison without executing the reader, extract  into an empty directory and run . Rerun the original 22 with  and  from an exact runtime checkout containing the two original source collections and the pinned graph catalogue. Use the first-run archive to identify the paired runtime hashes and source receipts.
+[Results](RESULTS.md) pin the actual candidate and give the six scale rows, exact citations and separate index and proof costs. [Checksums](EVIDENCE-SHA256SUMS) cover the source archive, first runs, comparison and fresh receipt. To reproduce the public comparison without executing the reader, extract `evidence/first-public-runs.tar.gz` into an empty directory and run `python compare.py EXTRACTED_DIRECTORY NEW_COMPARISON.json` from this study directory.
 
-Complete exact-head CI and remote readback before a qualifying merge. Reader and native release verification are separate events. Held historical Sprint 4 and PR #142 remain separate.
+From an exact runtime checkout containing both original source collections and the pinned graph catalogue, run `python -m tools.article_study --output NEW_ORIGINALS` and `python -m test_tools.historical_seams --original-replay NEW_ORIGINALS --output NEW_SEAMS.json`. Use the first-run archive to identify the runtime hashes and source receipts. An attempted note append evaluated command examples in a shell. The partial setup output was kept separate from all first runs, and the example strings were restored as literal Markdown.
+
+Complete exact-head CI and remote readback before a qualifying merge. Verification state after release belongs to the PR receipt. Held historical Sprint 4 and PR #142 remain separate.

@@ -130,6 +130,11 @@
       "commit": "763650fb547302ac8ea83becb405423d61007560",
       "path": "handoff/al-notes/0025-pantheon-direct-reference-routing.md",
       "sha256": "24a26022cff4ab222e2e9e35e29da7f4fdae505e1bb533ffb450c3e978dffaa2"
+    },
+    "pantheon03-betty-application": {
+      "commit": "7393e3a7ea6b05b96f45df79d48bfcf709234537",
+      "path": "evaluation/archival-inspection/pantheon-03/RESULTS.md",
+      "sha256": "b45de0b1954dad888fb41541320970fac2c42498a784c19b1fea1b0008986ca0"
     }
   },
   "events": [
@@ -712,6 +717,43 @@
         "application_checkpoint": "Pending Betty's pinned report of actual tool use, candidate revision, and tests run."
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/763650fb547302ac8ea83becb405423d61007560/handoff/al-notes/0025-pantheon-direct-reference-routing.md"
+    },
+    {
+      "id": "PANTHEON03-BETTY-APPLICATION",
+      "revision_id": "7393e3a7ea6b05b96f45df79d48bfcf709234537",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "study:documentary-articles",
+        "reader",
+        "reference-data"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T15:44:06Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "pantheon03-betty-application",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "pantheon03-betty-application",
+        "historical-22-original-freeze",
+        "historical-22-followup-freeze"
+      ],
+      "assessment": {
+        "status": "measured",
+        "candidate": "4461544271a38bb3969adb2777b3499feb48f662",
+        "exact_direct_completions": 12,
+        "original_contracts_matched": 22,
+        "original_seam_rows_matched": 22,
+        "first_fresh_matched": 6,
+        "independent": false
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/146"
     }
   ],
   "links": [
@@ -834,6 +876,17 @@
       "evidence_refs": [
         "frus01-literal-candidate",
         "frus01-literal-first-fresh"
+      ]
+    },
+    {
+      "from": "PANTHEON03-HISTORICAL22-PROPOSAL",
+      "to": "PANTHEON03-BETTY-APPLICATION",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "pantheon03-al-proposal",
+        "pantheon03-betty-application"
       ]
     }
   ]
