@@ -6,7 +6,9 @@ Last reviewed: 2026-11-29.
 
 [Pantheon-03](../evaluation/archival-inspection/pantheon-03/RESULTS.md) retained both exact memorandum links through 1,000 pages. The original 22 replay and the six-case held check have separate comparison records.
 
-[Native editorial pointers](../evaluation/archival-inspection/editorial-pointer-01/RESULTS.md) proved 3/3 scoped references with nine expected withholds and three unchanged earlier contracts. The result is a draft candidate.
+[Native editorial pointers](../evaluation/archival-inspection/editorial-pointer-01/RESULTS.md) proved 3/3 scoped references with nine expected withholds and three unchanged earlier contracts. The reviewed reader shipped in #154.
+
+[Exact editorial footnotes](../evaluation/archival-inspection/editorial-footnote-01/RESULTS.md) indexed both pointers and target headings. Strict Ask completed 0/2. The imported projection discards the numbered note identity, blocking exact locator proof.
 
 ## Gremlin system map and Al-note relay
 

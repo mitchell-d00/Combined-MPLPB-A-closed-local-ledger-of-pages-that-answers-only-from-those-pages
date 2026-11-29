@@ -1,12 +1,12 @@
 {
   "schema": "chronos-index-v1",
   "inputs": {
-    "docs/gremlin/map.json": "f9c79328c4aeda8ca2e4f71ffaf0eb455b731d5ea1734174ed61c79dde490d63",
-    "docs/gremlin/registry.json": "6cff6961e1359f5590075e7233d8a2b8e1c8a30b1a64ba65072afc7b89629633",
-    "docs/results.json": "7b0720c5c8cc393d675bad24ef7f3c329b5426b850a1cc4b37b3d468cf316c62",
-    "docs/OPEN_WORK.md": "d0ed744b49a03c4af829678eb2218318ea5de6993fdf865646a94490c5a312fa",
-    "docs/TEST_INDEX.md": "6ccc7890a28da51e0c0b7ffbb7dfeea4c81634e81d8d308ed63fd20fed08a04c",
-    "docs/chronos/catalog.json": "a4d56e121f858325c45e0cef4e49910a09dfe6320345cd64dbe0ec29180ab4be"
+    "docs/gremlin/map.json": "41009c1a6c38094d3058549c795e6fa70ebf32a46589b7eb6923130ce0d7dfd5",
+    "docs/gremlin/registry.json": "62cfd0243d60ab72f7c2127d582b331cbc81a47f1d768e86b36e2590be6a1ee0",
+    "docs/results.json": "167f2e2bffc4d9d2b019d1ddbfc9a3fc0505523d4b471118564725128b854ee0",
+    "docs/OPEN_WORK.md": "9fbac3f1a42ffd66926e1780ecbfe69609e20390eaddf83888c978e8b6e57495",
+    "docs/TEST_INDEX.md": "d3bebcf54cbffb03463565f2d10bfa521a6f64b5be9fa1f1651e1eed7bcfdf23",
+    "docs/chronos/catalog.json": "585e24ead6455cd21b35080215389851c7d7fa10e81659242d62b1738826bad0"
   },
   "events": [
     {
@@ -51,6 +51,26 @@
         "study:archival-inspection",
         "reader",
         "reference-data"
+      ]
+    },
+    {
+      "id": "EDITORIAL-FOOTNOTE-01-FREEZE",
+      "revision_id": "d6cf4a3e12d3b90c3626a245ca9952ac2e23f502",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader"
+      ]
+    },
+    {
+      "id": "EDITORIAL-FOOTNOTE-01-RESULT",
+      "revision_id": "7bd717b7641271fa02b241dbe448072adf34284a",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader"
       ]
     },
     {
@@ -242,9 +262,9 @@
     }
   ],
   "coverage": {
-    "project": 22,
+    "project": 24,
     "source": 2
   },
   "unresolved": [],
-  "snapshot": "586f46bd5af326e5ca2c4614aaa105b8eb3abf885c4a3158fc5917d36756d6cd"
+  "snapshot": "c05d8437b74a16daadff47b05f77f9936e3b7d518993dd558d60e5b4843589ed"
 }
