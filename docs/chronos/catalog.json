@@ -135,6 +135,21 @@
       "commit": "7393e3a7ea6b05b96f45df79d48bfcf709234537",
       "path": "evaluation/archival-inspection/pantheon-03/RESULTS.md",
       "sha256": "b45de0b1954dad888fb41541320970fac2c42498a784c19b1fea1b0008986ca0"
+    },
+    "concordance-byte-readback": {
+      "commit": "5970b75a39234fccdefbcb704fbfb3615c375306",
+      "path": "evaluation/archival-inspection/connected-collection/byte-readback/evidence/first.json",
+      "sha256": "7acaf5b57c4b8d532d9da0f3137c25d37c1bad2a14800f6b0ce0287d87de326b"
+    },
+    "connected-resume-freeze": {
+      "commit": "4ea89ab49eab078372eb256b2f1b4af46ed3ce94",
+      "path": "evaluation/archival-inspection/connected-collection/resume/FREEZE.json",
+      "sha256": "0eaef917e8ef7bb75ef05a6c0b60aa3034c5417c8b19fbaaf678ad79a5f5a980"
+    },
+    "connected-resume-application": {
+      "commit": "1282300ea5718311adc23d2363f45ab86aa2ea27",
+      "path": "evaluation/archival-inspection/connected-collection/resume/RESULTS.md",
+      "sha256": "69611bb4691e9d5dd5306ea98d5a6172b386b086a92ce8b3ab3721b4f36124e7"
     }
   },
   "events": [
@@ -754,6 +769,96 @@
         "independent": false
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/146"
+    },
+    {
+      "id": "CONCORDANCE-BYTE-READBACK",
+      "revision_id": "5970b75a39234fccdefbcb704fbfb3615c375306",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader",
+        "reference-data"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T16:49:48Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "concordance-byte-readback",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "concordance-byte-readback"
+      ],
+      "assessment": {
+        "exact_original_spans": 2,
+        "canonical_witnesses": 2,
+        "fragment_only": 1
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/149"
+    },
+    {
+      "id": "CONNECTED-RESUME-FREEZE",
+      "revision_id": "4ea89ab49eab078372eb256b2f1b4af46ed3ce94",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader",
+        "reference-data"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T16:51:09Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "connected-resume-freeze",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "connected-resume-freeze"
+      ],
+      "assessment": {
+        "cases": 9,
+        "status": "frozen"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/150"
+    },
+    {
+      "id": "CONNECTED-RESUME-APPLICATION",
+      "revision_id": "1282300ea5718311adc23d2363f45ab86aa2ea27",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "study:archival-inspection",
+        "reader",
+        "reference-data"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29T16:55:41Z",
+          "role": "evidence_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "connected-resume-application",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "connected-resume-application"
+      ],
+      "assessment": {
+        "cases_passed": 9,
+        "unsupported_completions": 0,
+        "executor_attempts": 0,
+        "production_effects": false
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/150"
     }
   ],
   "links": [
@@ -887,6 +992,39 @@
       "evidence_refs": [
         "pantheon03-al-proposal",
         "pantheon03-betty-application"
+      ]
+    },
+    {
+      "from": "PANTHEON03-BETTY-APPLICATION",
+      "to": "CONCORDANCE-BYTE-READBACK",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "pantheon03-betty-application",
+        "concordance-byte-readback"
+      ]
+    },
+    {
+      "from": "CONCORDANCE-BYTE-READBACK",
+      "to": "CONNECTED-RESUME-FREEZE",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "concordance-byte-readback",
+        "connected-resume-freeze"
+      ]
+    },
+    {
+      "from": "CONNECTED-RESUME-FREEZE",
+      "to": "CONNECTED-RESUME-APPLICATION",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "connected-resume-freeze",
+        "connected-resume-application"
       ]
     }
   ]
