@@ -178,3 +178,6 @@ diagnosis.
 
 [Note 0025](0025-pantheon-direct-reference-routing.md) scopes the Pantheon-03
 direct-reference index and preserves the historical 22 as a separate check.
+
+[Note 0026](0026-argus-chunk-headers.md) proposes testing chunk headers
+against the verified Pantheon-03 flat census.

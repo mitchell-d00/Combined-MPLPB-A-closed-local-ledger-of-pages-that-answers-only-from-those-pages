@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f524ef104e79fddcf7f57b8d00936b61febc7a77` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `9909c26422dd1baef5ae63adcf79c2670e7813c8f1d14951f2d231df29503937`.
+Base commit: `763650fb547302ac8ea83becb405423d61007560` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `0b303073a3f47a371aabdc5a4caa3a9762311370d5ae507756186b58b97c7b53`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Write Betty's next Pantheon run and check how Mitchell's historical 22 can help.
+Write it up for Betty her next run
 
 ### Implemented scope
 
-- Coordinates Pantheon-03 direct-reference routing and historical 22 preservation through Al Note 0025.
+- Al Note 0026 proposes Argus-01, a chunk-header comparison with Pantheon-03’s flat memorandum census.
 
 ### Validation recorded
 
-- Verified the released baseline, Pantheon-02 boundary, shared native memorandum parser and historical source-witness replay.
+- Verified main a650e2ce, PR #146’s draft head ceb66d96, and its pinned freeze and Betty report.
 
 ### Limitations and blocked checks
 
-- The candidate index and larger-tier recovery remain to be tested. Historical 22 is consumed preservation evidence.
+- Argus remains proposed. The checked flat-census candidate is the prerequisite for the matched comparison.
 
 ### Next steps
 
-- Betty freezes and tests one conservative candidate index with exact proof and separate historical preservation.
+- After #146 closes out, Betty freezes and compares the two routing paths with exact-witness and cross-chunk controls.
 
 ## Use this ZIP in your repository
 
