@@ -13,3 +13,9 @@ Export the Pantheon-01 inputs at `cc863527a6fbb4dba1ef2454697e7a4ba6573721`. Use
 ## Candidate implementation
 
 The fixed lab adapter keeps each complete canonical document in one ordered chunk, ties header membership and revisions to the eligible snapshot, and withholds on incomplete, stale or over-budget coverage. It calls the same native flat census interface and leaves the runtime packages untouched. The final reread still checks the whole source state. Exact fresh input stays held.
+
+## First comparison and decision
+
+[Results](RESULTS.md) record the first flat and chunk arms against the verified Pages package from PR #146. The live package remained byte-identical to 101 native candidate modules and reproduced both exact links at 23 pages. Argus used the pinned Pantheon input assembler and exact citation scorer, native witness admission and the original source-state recheck. [Evidence checksums](EVIDENCE-SHA256SUMS) cover the candidate archive, first returns, timing measurements and receipt for the held packet.
+
+To regrade without running the reader, extract the first-public-runs tar into an empty directory and run `python compare.py EXTRACTED_DIRECTORY FREEZE.json NEW_COMPARISON.json`. The reader and deployment workflows are unchanged on this lab branch. Apply the efficiency decision recorded in the results. No new study or runtime change follows this comparison.
