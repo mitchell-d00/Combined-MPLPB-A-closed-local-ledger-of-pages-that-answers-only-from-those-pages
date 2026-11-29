@@ -24,3 +24,11 @@ The 17-page first run reproduced 44 exact completions, 25 correct withholds, and
 ## 500-page checkpoint
 
 All 77 questions returned. The reader produced 41 checked location partials with exact citations and retained all 25 claim-free control withholds. At 500 pages, LOC-30's original witness stayed indexed but fell outside the ranked pack. Its proof scan also reached the source-character cap and certified no claim. The two direct links still stopped at the reference scan. The first raw return and per-case grades are in the [evidence inventory](EVIDENCE-SHA256SUMS).
+
+## Completed first results
+
+All four FRUS tiers ran on the released native reader. The 1,000-page run matched 500 pages with 41 exact location partials and 25 correct control withholds. Complete FRUS answers fell from 44 at 17 pages to zero at the larger tiers. The added-work packet returned three exact location partials, five positive misses without a claim and eight correct withholds. There were zero unsupported completions or execution failures across 324 first question executions. [Results, limits and per-case checkpoints](RESULTS.md)
+
+The exact published wheel is retained in [evidence](evidence/combined_mplpb-2.1.0rc1-py3-none-any.whl). Its digest and the digests of canonical projections and raw first returns are in [EVIDENCE-SHA256SUMS](EVIDENCE-SHA256SUMS). To reproduce the grades without running the reader, pass the retained raw output and its same-tier `*-projections.json.gz` to `score_tier.py` as in the resume commands above. The 1,000-page FRUS and added-work projections decompress to identical bytes.
+
+No reader patch or deploy was performed. The next bounded question, if scheduled, is where full proof first drops between 17 and 100 pages under the unchanged budgets. Independent assessment and the held historical Sprint 4 remain NOT_RUN. PR #142 stays separate.
