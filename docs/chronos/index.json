@@ -1,12 +1,12 @@
 {
   "schema": "chronos-index-v1",
   "inputs": {
-    "docs/gremlin/map.json": "2cfe250ec2279bcb4102e6839c13322326e18070c589e811e76f4beea73f36d7",
-    "docs/gremlin/registry.json": "2ca87c7741ddd4dbda78ab130ff25dc358955e5eb080cb6491d0d963e8a01358",
-    "docs/results.json": "d73c8f3ed39c7525a1d92560948b6f539e1a391a774e844ab34cb6a2c034dc62",
-    "docs/OPEN_WORK.md": "e7fbe30a38eca84dffbac241293ac0cc559ee6a78771af7b015426c3a88df576",
-    "docs/TEST_INDEX.md": "59439fe2b65363d2e5e2c4c7b46e4cf1866174d5ac897790fba2ee0f5b4994fb",
-    "docs/chronos/catalog.json": "aa53a89693b29110c8e3a7c4b00d1a3c1ebf2b030ccd78223385a351b7f3158d"
+    "docs/gremlin/map.json": "d03a18125436f66fd9808c8257e8eb2b4f46a1bfb9437d5488e53902d92b5e4b",
+    "docs/gremlin/registry.json": "cb99735ebb1805ccdfade8d1d51203af914c8b64dfca8c7c01ef030f706a0ad9",
+    "docs/results.json": "1403a5c495bb13dc4171fb2cfe98795b8ea8b8f16e1f857db7d4c2d50529c651",
+    "docs/OPEN_WORK.md": "7c0df8515753a4b62426cacb0716f57de7b5c13f5ae8f286b8d92fee56be2ff0",
+    "docs/TEST_INDEX.md": "d92cf12dc23f0c65ecbe6df0ea036f6c0f3a80b77b5f219c5a1beacfa6fcdf50",
+    "docs/chronos/catalog.json": "28b0a42a2d8b38da439c6382eea267343c4b55d3cd60b83a86997cd40d177cd2"
   },
   "events": [
     {
@@ -189,12 +189,30 @@
       "subjects": [
         "reader"
       ]
+    },
+    {
+      "id": "PANTHEON-02-FREEZE",
+      "revision_id": "ae2c7fdb0a1b5614f5820889735509f088c764ad",
+      "timeline": "project",
+      "event_kind": "evaluation_freeze",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
+      "id": "PANTHEON-02-RESULTS",
+      "revision_id": "1380d785e17779f04eae8a38e9a11983afc7f837",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "reader"
+      ]
     }
   ],
   "coverage": {
-    "project": 18,
+    "project": 20,
     "source": 2
   },
   "unresolved": [],
-  "snapshot": "8507d02e8684f9094799d201703d1259755502cd8005b69f878c6063ed417d4f"
+  "snapshot": "92c786cfd24a53affcd05cf405a8f317bf52ab9837fa102a0599b8552e636bd1"
 }

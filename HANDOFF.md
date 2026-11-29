@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ae2c7fdb0a1b5614f5820889735509f088c764ad` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `4f65cffc72297a4ce311ac2ea3ac02193692d79ff0e27bc0e25a19b9ca77206b`.
+Base commit: `1380d785e17779f04eae8a38e9a11983afc7f837` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5b04b4cab7c59dda5a148d7565dc89fccdf1eab8688ffe37bc14505bd2e7c53c`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -20,11 +20,13 @@ Read Al Note 0024 and start Pantheon-02 on a separate diagnostic PR. Find the fi
 ### Implemented scope
 
 - [Pantheon-02 Betty Note](evaluation/archival-inspection/pantheon-02/BETTY_NOTE.md).
+- [Pantheon-02 results and proof thresholds](evaluation/archival-inspection/pantheon-02/RESULTS.md).
 
 ### Validation recorded
 
 - Frozen the unchanged Pantheon-01 inputs, eight question IDs, inherited comparator, native counter observations and the rule selecting adjacent full replays. No reader execution yet.
 - All 84 short prefixes completed. Both endpoints match Pantheon-01. Direct links first withhold at 23 pages and the three sampled literal locations first become checked partials at 58 pages.
+- Ran all 77 questions at 22, 23, 57 and 58 pages. Full exact completions were 44, 42, 42 and zero. Each tier retained all 25 control withholds. Retained LOC-30 ranking evidence separately and preserved the 75-page first return.
 
 ### Limitations and blocked checks
 
@@ -33,7 +35,7 @@ Read Al Note 0024 and start Pantheon-02 on a separate diagnostic PR. Find the fi
 
 ### Next steps
 
-- Retain the full packet at 22, 23, 57 and 58, and compare the LOC-30 first larger-tier retrieval traces.
+- The frozen diagnostic is complete. If authorized separately, test targeted reference rereads with an eligibility-complete candidate index and a duplicate target outside the rank pack.
 
 ## Use this ZIP in your repository
 
