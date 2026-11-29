@@ -39,3 +39,20 @@ python "$p/score.py" "$KEY" "$OUT/released.json" "$OUT/candidate.json" "$OUT/sco
 
 Capture both first returns before opening the fresh key. Replay #154
 through its original runner and compare the saved answer contracts.
+
+## First results and disposition
+
+The executed candidate is `874a4d523a6a5d464b000ec196e78d66a54cfd00`.
+It passed all three development positives and twelve controls, preserved
+the twelve original #154 and three earlier memorandum contracts, and
+failed both independently worded fresh positives at interpretation.
+The fresh first results and subsequent matcher-only audit identify
+a quoted subject and cross-sentence reference as the concrete blockers.
+The attribution and withdrawal controls withheld without claims.
+The withdrawal path stopped before target verification.
+
+See [results](RESULTS.md) and the [receipt](evidence/first-comparison.json).
+Decode the private `sprint-first-returns.tar.gz` and the respective
+frozen keys to reproduce both detached scores, with the score command
+above. The first raw outputs and seals remain in private custody.
+The candidate remains a draft, and the shipped release retains its pin.

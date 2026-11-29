@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `0dba81595882ccf02f102941304b3ff9e7df21ec` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `544e8fd652b536529132bdcf482a109346dcf95cb634ae811b3237f6268a87e7`.
+Base commit: `874a4d523a6a5d464b000ec196e78d66a54cfd00` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `1a1f3cbd028b36f3dbe57a8f96739d88962fbd691a1252ffff9d2a58dd6ca25b`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -22,12 +22,16 @@ Diagnose the three #155 misses with faithful wording pairs and fixed source stat
 - [Editorial wording protocol](evaluation/archival-inspection/editorial-memo-scope-01/PROTOCOL.md).
 - [Consumed diagnostic receipt](evaluation/archival-inspection/editorial-memo-scope-01/evidence/diagnostic-receipt.json).
 - [Candidate scope binding and resume commands](evaluation/archival-inspection/editorial-memo-scope-01/BETTY_NOTE.md).
+- [First development and fresh results](evaluation/archival-inspection/editorial-memo-scope-01/RESULTS.md).
 
 ### Validation recorded
 
 - Two faithful canonical rewrites proved their references on the released reader with exact three-span citations. A third request requires corroboration of a specific proposal and has no faithful pointer-only rewrite. The original #155 score is retained.
 - Verified independent fresh seal for two authentic positives, withdrawal and author attribution. Kept the questions and key in private custody. Released baseline withheld on all 15 development cases.
 - Implemented only the descriptive memorandum source binding. Existing verifier witnesses, ranking and budgets remain unchanged. Held questions and witness key were unopened at implementation.
+- Development reached three exact positives and twelve frozen control stages, with preserved ranking. The original twelve #154 answers, three earlier memorandum contracts and four native link tests passed.
+- On the independently sealed fresh packet, both positives stopped at recognition. A quoted subject failed the literal slot and a two-sentence antecedent remained unbound. Both controls withheld; the withdrawn target stage was unreached. Zero unsupported claims and failures.
+- Retained the private raw returns and detached grades. No fresh-informed runtime change.
 
 ### Limitations and blocked checks
 
@@ -35,7 +39,7 @@ Diagnose the three #155 misses with faithful wording pairs and fixed source stat
 
 ### Next steps
 
-- Archive and verify the exact candidate. Run the development and #154 preservation comparisons. Open the sealed fresh packet only after those stages pass and retain its first results.
+- Keep the candidate draft and retain the exact first results. Recover the raw archives under workspace custody using the pinned commands.
 
 ## Use this ZIP in your repository
 

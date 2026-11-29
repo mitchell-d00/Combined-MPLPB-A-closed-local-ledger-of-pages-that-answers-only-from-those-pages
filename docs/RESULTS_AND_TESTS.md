@@ -8,6 +8,8 @@ Last reviewed: 2026-11-29.
 
 [Native editorial pointers](../evaluation/archival-inspection/editorial-pointer-01/RESULTS.md) proved 3/3 scoped references with nine expected withholds and three unchanged earlier contracts. The result is a draft candidate.
 
+[Editorial wording diagnosis](../evaluation/archival-inspection/editorial-memo-scope-01/RESULTS.md) records two faithful canonical recoveries, one additional corroboration obligation, and a descriptive binding that passed development and missed fresh recognition.
+
 ## Gremlin system map and Al-note relay
 
 [Gremlin](gremlin/README.md) maps tracked ownership, explicit component links,
