@@ -1,6 +1,6 @@
 # Unfinished work and dated dispositions
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-29.
 
 Reviewed main `cb7ed70a57d3fab38c458f278a42ffd040108d98`. The
 [Test Index](TEST_INDEX.md) and [results inventory](results.json) retain
@@ -32,6 +32,7 @@ applicable contract says so.
 | EGYPTIAN-COMBOS | Testing and Reader · scoped combinations | [8 executed](../evaluation/god-cryptid-closure/RESULTS.md). Four withholds and four misses. | **Open interpretation gaps.** | Freeze selected-writer plus polarity or condition composition before a repair. |
 | WAMPUS-ATTR | Testing and Reader · generic source adjunct | [Single-source comparison](../evaluation/god-cryptid-closure/RESULTS.md) completed direct compound fields and missed both adjunct targets. | **Open interpretation gap.** | Queued as the next separate Cryptid reader sprint. Prospectively freeze the generic source adjunct with checked-partial and wrong-entity controls. |
 | KOMNENE-OUTSIDE | Outside custodian and Testing · historical review | 22 sealed questions/44 arms; mapping verified locally. [Pole receipts](../evaluation/pole/open-items/README.md) | **NOT_RUN** independent reviewer scoring. Eligible source/key separation prepared; no adjudicated outside return. | P2. Recruit non-exposed reviewer and custodian, log receipt and return through held mapping. |
+| HIST-0020-OUTSIDE | Mitchell and Outside custodian · historical transfer | [Published candidate and development evidence](../evaluation/archival-inspection/historical-reading-0020/REPAIRS.md). | **NOT_RUN** Outside runner comparison. Commitment digests and approved custody pending. | Verify receipt and identical-input isolated replays, then deliver neutral output labels to Outside with the mapping held separately. |
 | HIST-ACCURACY-INDEPENDENT | Independent historical reviewers · reference data | Software and same-operator historical reports exist. [Independent protocol](../evaluation/archival-inspection/2026-11-19/independent-protocol.json) | **NOT_RUN**. No independent semantic/historical gold or adjudicated evaluation. Public review sources available. | P2. Recruit two eligible reviewers and an adjudicator; retain separate reports, proof boundaries and disagreements. |
 | NATIVE-OOCC | Testing and independent custodian · experimental lab | Related study routes and their original outcomes indexed in [Test Index](TEST_INDEX.md). | **NOT_RUN** native OOCC. A distinct accepted protocol and appropriate independently held inputs are needed. Earlier proxy tests keep their own labels. | P2. Revisit on defined native task and authorized custodian. |
 | ONBOARD-12 | Mitchell and research operator · applications | Original prepared packages/software fixtures retained in [onboarding](../evaluation/onboarding/2026-11-25/README.md); human observations NOT_RUN. | **Prepared / NOT_RUN**. Actual first-time participants and exposure records are unavailable. | P2. Recruit and run unchanged protocol under its specified assignments. |

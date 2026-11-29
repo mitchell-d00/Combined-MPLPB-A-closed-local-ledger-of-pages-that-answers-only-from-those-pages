@@ -1,12 +1,12 @@
 {
   "schema": "chronos-index-v1",
   "inputs": {
-    "docs/gremlin/map.json": "f07d2a72c4820dd5e0f06acf85853f3613114284b7543705994f590e0df2b99c",
-    "docs/gremlin/registry.json": "e3680d97c3264f22ff554db18e2b0ed91ebba9269667dd362a41acba7d76542b",
-    "docs/results.json": "9e52101201f9df14581f4e0012a0c558645f5e9addc607778d6bdfbeaf23ea7d",
-    "docs/OPEN_WORK.md": "0ccc882f7a3a218e194ff5a3e1730410ea09b73061c3877e6018597caeefaabe",
-    "docs/TEST_INDEX.md": "14004a26f118aa365cfccfa3e7ea66c676b28e3a9b6e2d013af73659c0ca6181",
-    "docs/chronos/catalog.json": "34085b13f8baab2548f1bf31bde89f2334b5bfd6b27fee4f80ebcc34dd56c208"
+    "docs/gremlin/map.json": "175fd104ed9e404a321bcd88a124f878b88ee077d6ccc5ac76e6f294131fd438",
+    "docs/gremlin/registry.json": "e20af6e80a808503a9bb41d07d3e8651350467e06ea2fa7b3a863f282caf18e9",
+    "docs/results.json": "eb9db9df99b37af9b8342081abb261037f1abafae575173ccfcc71d81e625060",
+    "docs/OPEN_WORK.md": "7b55d79ff39d8186cbaf2c024604f9a3b179491b9a40b50fa167bab2cc87e9b0",
+    "docs/TEST_INDEX.md": "867581ee37f56312eb7f0702b10ef348c75c0a122373f7e9192589227caccfc1",
+    "docs/chronos/catalog.json": "ed109f8f2c48f5ec747e87652e7042f67eea049bb84fe2212e941ae343e66c4d"
   },
   "events": [
     {
@@ -146,6 +146,33 @@
       ]
     },
     {
+      "id": "HISTORICAL-0020-CANDIDATE",
+      "revision_id": "078370eab8dbf5e6c5a8c59b96e07ea3ab079fba",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
+      "id": "HISTORICAL-0020-RELEASED-REPLAY",
+      "revision_id": "90f624cf15dd070cbbad50430ca1fb5ca31119d2",
+      "timeline": "project",
+      "event_kind": "comparison",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
+      "id": "HISTORICAL-0020-TRANSFER-DESIGN",
+      "revision_id": "0345d182a21905439fe6e1f1114f0f3e601fc9fc",
+      "timeline": "project",
+      "event_kind": "freeze",
+      "subjects": [
+        "reader"
+      ]
+    },
+    {
       "id": "IR130-BLOCKED",
       "revision_id": "fdeb46a063d7a88da62d7d588356e33a3251883f",
       "timeline": "project",
@@ -174,9 +201,9 @@
     }
   ],
   "coverage": {
-    "project": 16,
+    "project": 19,
     "source": 2
   },
   "unresolved": [],
-  "snapshot": "10b270598eacb98224c9c37150a17a3cbba1513c7b1a89af8a128b8443953ff8"
+  "snapshot": "43c7f90fdb7b5b905966e71dcf9f46872056f6ba4a403bf157f843682fe2b155"
 }

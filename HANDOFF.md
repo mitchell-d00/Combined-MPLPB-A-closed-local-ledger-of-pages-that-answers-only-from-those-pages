@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `6a27ca97849a4f54e95cf9024fb81b4f24647f3d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `805121a134ea9b865177a2ecd4b5506205959f5fca8ea0edb59687b44f0c5b73`.
+Base commit: `078370eab8dbf5e6c5a8c59b96e07ea3ab079fba` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `eb7ee9e76d708c7ac176781daec8d0022da527f508419c894dc84d47b43b5ac4`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -29,6 +29,7 @@ Continue the historical repairs under Note 0020. Record Outside’s two packet h
 - Fact and direct-link development cases frozen separately. Targeted authentic fact follow-up sealed before runtime edits. Broader transfer design remains separate.
 - Recorded conversation end: first draft 1/11, amended bounded wording 11/11 with 2 exact completions. First results retained. Links remain separately frozen.
 - Conversation fact and DIRECT-03 each pass 11/11 development. 78 other original FRUS scores, 10 synthetic FRUS and 46 consumed Wampus/Thoth contracts match. Original grades retained.
+- Cumulative candidate 078370ea archived and read back. Scout changes only P04-1, originals preserve all 22 and 99 focused tests pass. Separate targeted facts: 4/4, two exact completions and two withholds. Broader and Outside not run.
 
 ### Limitations and blocked checks
 
@@ -38,7 +39,7 @@ Continue the historical repairs under Note 0020. Record Outside’s two packet h
 
 ### Next steps
 
-- Pin and archive cumulative native source. Verify candidate and archive bytes, then run baseline/candidate on the approved Outside runner through isolated custody if the commitment and handover are available. Keep the evaluator key separate.
+- Verify the published archive and keep candidate runtime pinned. Record Outside commitment digests and time, obtain approved runner custody, then stage identical-input neutral replay.
 
 ## Use this ZIP in your repository
 

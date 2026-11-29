@@ -4580,6 +4580,26 @@
       "implementation_departments": [
         "reader"
       ]
+    },
+    {
+      "family": "historical-reading-0020",
+      "artifacts": "evaluation/archival-inspection/historical-reading-0020",
+      "tests": [
+        "evaluation/archival-inspection/historical-reading-0020/FREEZE.json",
+        "evaluation/archival-inspection/historical-reading-0020/REPAIR-FREEZE.json",
+        "evaluation/archival-inspection/historical-reading-0020/TRANSFER-DESIGN.json"
+      ],
+      "runners": [
+        "evaluation/archival-inspection/historical-reading-0020/replay_scout.py",
+        "evaluation/archival-inspection/historical-reading-0020/repair_score.py",
+        "tools/article_study.py"
+      ],
+      "scope": "Released historical diagnosis, two scoped source-proof repairs, same-operator targeted fact follow-up and separately sealed broader design.",
+      "measurement_status": "Development 11/11 twice; Scout P04-1 and FRUS DIRECT-03 recover. Initial targeted facts 4/4. Broader transfer and Outside runner remain NOT_RUN.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader"
+      ]
     }
   ],
   "experimental_track": {

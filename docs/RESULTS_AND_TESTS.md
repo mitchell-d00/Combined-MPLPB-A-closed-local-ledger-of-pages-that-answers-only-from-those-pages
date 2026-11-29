@@ -1,6 +1,8 @@
 # Results and their tests
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-29.
+
+[Historical reading continuation](../evaluation/archival-inspection/historical-reading-0020/REPAIRS.md) records the exact Scout and archival replays, recovered conversation end and DIRECT-03 proof, and separate transfer custody.
 
 ## Gremlin system map and Al-note relay
 
