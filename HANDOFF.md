@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e970b7b1383388412d4bb3a525943d781cf59370` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `f820653413b317a93eeea1f1a26c4a7d2a799899edd73561030f84efdf3f79bf`.
+Base commit: `d76a4b7e6ef28fe2f060e4231b01530246522c3d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f3481a0a958f8229322c726cf1ca543ef7ab694ee09265568a61c598a07d09ca`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Have Betty scale the 17 printed FRUS pages up to 1,000 pages with the Bible and other public religious books. Call the suite Pantheon.
+Give Betty the next sprint after the Pantheon-01 scale results.
 
 ### Implemented scope
 
-- Coordinates Pantheon-01 in Al Note 0023 with nested page tiers, a fixed FRUS core and separate religious-text questions.
+- Coordinates Pantheon-02 in Al Note 0024.
 
 ### Validation recorded
 
-- Verified the released main and current #142 report, FRUS source-map scope and candidate public edition references.
+- Verified released main, the pinned Pantheon-01 results, the original runner limits and the native literal proof path.
 
 ### Limitations and blocked checks
 
-- Pantheon corpus acquisition and execution are assigned to Betty. The 1,000-page result is pending.
+- The intermediate proof thresholds are pending the new diagnostic. First results remain at their recorded scope.
 
 ### Next steps
 
-- Betty opens a separate Pantheon diagnostic PR, freezes sources and tests, then runs the unchanged release at each tier.
+- Betty freezes and runs a separate intermediate-prefix diagnostic on the same reader and corpus order.
 
 ## Use this ZIP in your repository
 

@@ -152,3 +152,7 @@ remain `NOT_RUN`.
 [Note 0023](0023-pantheon-page-scale.md) assigns the first Pantheon
 page-scale run with the 17-page FRUS core, additional public religious
 books, and separate result tracks.
+
+[Note 0024](0024-pantheon-first-proof-boundary.md) assigns the bounded
+Pantheon follow-up for the first proof limits and the separate retrieval
+diagnosis.
