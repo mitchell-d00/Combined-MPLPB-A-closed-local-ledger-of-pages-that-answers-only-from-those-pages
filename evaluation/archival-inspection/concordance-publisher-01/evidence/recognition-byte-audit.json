@@ -1,0 +1,58 @@
+{
+  "focal_byte_and_stage_checks": {
+    "intact": {
+      "focal_disposition": "resolved",
+      "verified_tags": 4,
+      "usable_hints": 1
+    },
+    "absent": {
+      "focal_disposition": "dangling_target",
+      "verified_tags": 4,
+      "usable_hints": 0
+    },
+    "withdrawn": {
+      "focal_disposition": "ineligible_target",
+      "verified_tags": 4,
+      "usable_hints": 0
+    },
+    "duplicate": {
+      "focal_disposition": "ambiguous_target",
+      "verified_tags": 4,
+      "usable_hints": 0
+    },
+    "same_visible_revision": {
+      "focal_disposition": "stale_target",
+      "verified_tags": 4,
+      "usable_hints": 0
+    }
+  },
+  "extra_verified_tags": [
+    {
+      "source": "d106",
+      "target": "d105",
+      "volume_start": 1697100,
+      "observed_states": [
+        "dangling_target"
+      ]
+    },
+    {
+      "source": "d106",
+      "target": "d92",
+      "volume_start": 1702210,
+      "observed_states": [
+        "dangling_target"
+      ]
+    },
+    {
+      "source": "d114",
+      "target": "d93",
+      "volume_start": 1780988,
+      "observed_states": [
+        "dangling_target",
+        "stale_or_ineligible_source"
+      ]
+    }
+  ],
+  "cached_snapshot": "snapshot_changed",
+  "original_frozen_grade_retained": true
+}

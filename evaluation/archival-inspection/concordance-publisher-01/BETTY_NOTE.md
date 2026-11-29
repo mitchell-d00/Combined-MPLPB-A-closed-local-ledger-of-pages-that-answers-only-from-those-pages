@@ -60,3 +60,24 @@ stay at 8,000 characters and 12 passages. The two pinned fictional
 questions, memo bodies, mutation point, and conditions stay fixed.
 The real discovery packet stays at 8,000. The adapter file is unchanged.
 Only the two synthetic controls will execute again.
+
+## Applied lab disposition
+
+The [byte audit and synthetic replay](SUPPLEMENT.md) used supplement pin
+`2c3e2117f511e69e9369577e2750d44749b8cc59` with archive SHA-256
+`929001158567a2abbd66356e4f62b6508fd0e4299038d01fd5c0e878c26ee63e`.
+Both corrected synthetic guards passed and retained exact positive citations.
+Their in-flight executions stopped on source change. Fresh executions found
+two eligible targets and withheld. The original recognition grade and the
+authentic discovery miss stand. Four existing native link tests passed.
+The deployment succeeding on #150 preserved the flat reader, and this lab
+checkpoint does not alter the main runtime. Argus-01 fresh remains sealed
+and NOT_RUN. Production dispatch remains inactive.
+
+Reproduce the first scores without executing a reader by expanding
+`evidence/first-recognition.json.gz` and `evidence/first-discovery.json.gz`
+to fresh output paths and passing them to the matching `score.py` commands.
+To reproduce the retrospective check, run
+`python "$p/audit_recognition.py" "$v/concordance-authentic-01" "$OUT/recognition.json" "$OUT/byte-audit.json"`.
+The guard command at the supplement pin uses only the two synthetic
+scenarios. A further authentic transfer claim requires a new freeze.
