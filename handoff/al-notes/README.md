@@ -197,3 +197,6 @@ original-byte readback control to the Concordance comparison.
 
 [Note 0031](0031-connected-collection-resume.md) proposes a connected
 collection workflow and a bounded exact-witness resume experiment.
+
+[Note 0032](0032-concordance-publisher-reference-recognition.md) separates
+publisher-reference recognition from discovery on authentic sources.

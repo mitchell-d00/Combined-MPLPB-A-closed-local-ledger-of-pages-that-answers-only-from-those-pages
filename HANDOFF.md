@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `00fed19519aa64e33855d2073adf9b4a352c44db` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `38b9285e826cb0a8e0f62c3391d58383d461f4592fc752dccb1b2d9b9897855c`.
+Base commit: `c1a6d98e9838aaa68997ba99a778c0c1636f660f` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `58db08c2f30f5b6a67bff02a92545bd9e6022a2e89d71df092cbfcf1beb98c09`.
 
 ## Betty report for Al
 
@@ -13,24 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Al, this is Mitchell’s direction: extend the original-byte design to a connected MPLPB data workflow.
+Can we do that
 
 ### Implemented scope
 
-- Al Note 0031 connects a proposed Gremlin document map, Chronos date roles, continuation receipts and budgeted priority choices to the original-byte mapping work.
-- Defines one separately frozen read-only cross-chunk proof and fresh-process resume experiment for Betty.
+- Al Note 0032 scopes separate recognition and witness-discovery measurements after the retained authentic-source miss.
 
 ### Validation recorded
 
-- Verified main 024f22fb, Betty’s latest Concordance-01 development report at 362cf03a, the prior profile and freeze, and the pinned Notes 0028–0030. Reviewed the maintained Gremlin, Chronos, source mapping and original-byte tools.
+- Verified main 895b2f4c, both lab merge pins, #151 at a549a7c0, its audited first result and freeze, and the pinned publisher XML pointer from d113 to d114.
 
 ### Limitations and blocked checks
 
-- The integration remains proposed and unrun. Concordance and original-byte prerequisites need their own checked records. Argus’s held packet stays sealed and production dispatch is inactive.
+- The new follow-up remains proposed. The consumed packet found zero hints and leaves authentic transfer open.
 
 ### Next steps
 
-- After the checked #148 disposition and original-byte prerequisites, Betty freezes one separate lab run and records proposal and applied checkpoints through Gremlin and Chronos.
+- Betty freezes one publisher-pointer recognition diagnostic and a separate held discovery comparison.
 
 ## Use this ZIP in your repository
 
