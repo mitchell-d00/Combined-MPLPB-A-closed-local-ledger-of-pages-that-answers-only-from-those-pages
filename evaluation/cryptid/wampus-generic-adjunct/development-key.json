@@ -1,0 +1,658 @@
+{
+  "WAMPUS-ATTR-X01": {
+    "route": [
+      "Cedar Depot",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "supported_answer",
+    "code": "supported",
+    "stage": "strict",
+    "claims": [
+      {
+        "text": "Opening time: 09:15",
+        "source_id": "NOTE-1",
+        "citations": [
+          [
+            "Name: Cedar Depot",
+            0,
+            17
+          ],
+          [
+            "Opening time: 09:15",
+            18,
+            37
+          ]
+        ]
+      },
+      {
+        "text": "Location: north court",
+        "source_id": "NOTE-1",
+        "citations": [
+          [
+            "Name: Cedar Depot",
+            0,
+            17
+          ],
+          [
+            "Location: north court",
+            38,
+            59
+          ]
+        ]
+      }
+    ],
+    "missing": [],
+    "precheck": null,
+    "compare": true,
+    "budget_fields": null
+  },
+  "WAMPUS-ATTR-X02": {
+    "route": [
+      "Cedar Depot",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "supported_answer",
+    "code": "supported",
+    "stage": "strict",
+    "claims": [
+      {
+        "text": "Opening time: 09:15",
+        "source_id": "NOTE-1",
+        "citations": [
+          [
+            "Name: Cedar Depot",
+            0,
+            17
+          ],
+          [
+            "Opening time: 09:15",
+            18,
+            37
+          ]
+        ]
+      },
+      {
+        "text": "Location: north court",
+        "source_id": "NOTE-1",
+        "citations": [
+          [
+            "Name: Cedar Depot",
+            0,
+            17
+          ],
+          [
+            "Location: north court",
+            38,
+            59
+          ]
+        ]
+      }
+    ],
+    "missing": [],
+    "precheck": null,
+    "compare": false,
+    "budget_fields": null
+  },
+  "WAMPUS-ATTR-X03": {
+    "route": [
+      "Cedar Depot",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "partial_answer",
+    "code": "compound_field_incomplete",
+    "stage": "strict",
+    "claims": [
+      {
+        "text": "Opening time: 09:15",
+        "source_id": "NOTE-1",
+        "citations": [
+          [
+            "Name: Cedar Depot",
+            0,
+            17
+          ],
+          [
+            "Opening time: 09:15",
+            18,
+            37
+          ]
+        ]
+      }
+    ],
+    "missing": [
+      "location"
+    ],
+    "precheck": null,
+    "compare": false,
+    "budget_fields": null
+  },
+  "WAMPUS-ATTR-D01": {
+    "route": [
+      "Cedar Depot",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "conflict",
+    "code": "compound_field_incomplete",
+    "stage": "strict",
+    "claims": [],
+    "missing": [
+      "opening time",
+      "location"
+    ],
+    "precheck": null,
+    "compare": true,
+    "budget_fields": null
+  },
+  "WAMPUS-ATTR-D02": {
+    "route": [
+      "Cedar Depot",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "conflict",
+    "code": "compound_field_incomplete",
+    "stage": "strict",
+    "claims": [],
+    "missing": [
+      "opening time",
+      "location"
+    ],
+    "precheck": null,
+    "compare": false,
+    "budget_fields": null
+  },
+  "WAMPUS-ATTR-D03": {
+    "route": [
+      "Cedar Depot",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "partial_answer",
+    "code": "compound_field_incomplete",
+    "stage": "strict",
+    "claims": [
+      {
+        "text": "Opening time: 09:15",
+        "source_id": "NOTE-1",
+        "citations": [
+          [
+            "Name: Cedar Depot",
+            0,
+            17
+          ],
+          [
+            "Opening time: 09:15",
+            18,
+            37
+          ]
+        ]
+      }
+    ],
+    "missing": [
+      "location"
+    ],
+    "precheck": null,
+    "compare": false,
+    "budget_fields": null
+  },
+  "WAMPUS-ATTR-D04": {
+    "route": [
+      "Cedar Depot",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "abstain",
+    "code": "compound_field_incomplete",
+    "stage": "strict",
+    "claims": [],
+    "missing": [
+      "opening time",
+      "location"
+    ],
+    "precheck": null,
+    "compare": false,
+    "budget_fields": null
+  },
+  "DEV-DIRECT": {
+    "route": [
+      "Quartz Library",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "supported_answer",
+    "code": "supported",
+    "stage": "strict",
+    "claims": [
+      {
+        "text": "Opening time: 10:20",
+        "source_id": "Q-A",
+        "citations": [
+          [
+            "Name: Quartz Library",
+            0,
+            20
+          ],
+          [
+            "Opening time: 10:20",
+            21,
+            40
+          ]
+        ]
+      },
+      {
+        "text": "Location: east arcade",
+        "source_id": "Q-A",
+        "citations": [
+          [
+            "Name: Quartz Library",
+            0,
+            20
+          ],
+          [
+            "Location: east arcade",
+            41,
+            62
+          ]
+        ]
+      }
+    ],
+    "missing": [],
+    "precheck": null,
+    "compare": true,
+    "budget_fields": null
+  },
+  "DEV-ADJUNCT": {
+    "route": [
+      "Quartz Library",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "supported_answer",
+    "code": "supported",
+    "stage": "strict",
+    "claims": [
+      {
+        "text": "Opening time: 10:20",
+        "source_id": "Q-A",
+        "citations": [
+          [
+            "Name: Quartz Library",
+            0,
+            20
+          ],
+          [
+            "Opening time: 10:20",
+            21,
+            40
+          ]
+        ]
+      },
+      {
+        "text": "Location: east arcade",
+        "source_id": "Q-A",
+        "citations": [
+          [
+            "Name: Quartz Library",
+            0,
+            20
+          ],
+          [
+            "Location: east arcade",
+            41,
+            62
+          ]
+        ]
+      }
+    ],
+    "missing": [],
+    "precheck": null,
+    "compare": false,
+    "budget_fields": null
+  },
+  "DEV-PARTIAL-LOCATION": {
+    "route": [
+      "Quartz Library",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "partial_answer",
+    "code": "compound_field_incomplete",
+    "stage": "strict",
+    "claims": [
+      {
+        "text": "Location: east arcade",
+        "source_id": "Q-A",
+        "citations": [
+          [
+            "Name: Quartz Library",
+            0,
+            20
+          ],
+          [
+            "Location: east arcade",
+            21,
+            42
+          ]
+        ]
+      }
+    ],
+    "missing": [
+      "opening time"
+    ],
+    "precheck": null,
+    "compare": false,
+    "budget_fields": null
+  },
+  "DEV-COMPETING": {
+    "route": [
+      "Quartz Library",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "conflict",
+    "code": "compound_field_incomplete",
+    "stage": "strict",
+    "claims": [],
+    "missing": [
+      "opening time",
+      "location"
+    ],
+    "precheck": null,
+    "compare": false,
+    "budget_fields": null
+  },
+  "DEV-DUPLICATE": {
+    "route": [
+      "Quartz Library",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "conflict",
+    "code": "compound_field_incomplete",
+    "stage": "strict",
+    "claims": [],
+    "missing": [
+      "opening time",
+      "location"
+    ],
+    "precheck": null,
+    "compare": false,
+    "budget_fields": null
+  },
+  "DEV-WRONG-ENTITY": {
+    "route": [
+      "Quartz Library",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "abstain",
+    "code": "compound_field_incomplete",
+    "stage": "strict",
+    "claims": [],
+    "missing": [
+      "opening time",
+      "location"
+    ],
+    "precheck": null,
+    "compare": false,
+    "budget_fields": null
+  },
+  "DEV-SPLIT": {
+    "route": [
+      "Quartz Library",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "conflict",
+    "code": "compound_field_incomplete",
+    "stage": "strict",
+    "claims": [],
+    "missing": [
+      "opening time",
+      "location"
+    ],
+    "precheck": null,
+    "compare": false,
+    "budget_fields": null
+  },
+  "DEV-WITHDRAWN": {
+    "route": [
+      "Quartz Library",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "abstain",
+    "code": "compound_field_incomplete",
+    "stage": "strict",
+    "claims": [],
+    "missing": [
+      "opening time",
+      "location"
+    ],
+    "precheck": null,
+    "compare": false,
+    "budget_fields": null
+  },
+  "DEV-FINAL-RECHECK": {
+    "route": [
+      "Quartz Library",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "abstain",
+    "code": "source_changed",
+    "stage": "state_recheck",
+    "claims": [],
+    "missing": [],
+    "precheck": "Q-A",
+    "compare": false,
+    "budget_fields": null
+  },
+  "DEV-BUDGET-ONE": {
+    "route": [
+      "Quartz Library",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "abstain",
+    "code": "compound_field_budget",
+    "stage": "strict",
+    "claims": [],
+    "missing": [
+      "opening time",
+      "location"
+    ],
+    "precheck": null,
+    "compare": false,
+    "budget_fields": [
+      "opening time",
+      "location"
+    ]
+  },
+  "DEV-BUDGET-TWO": {
+    "route": [
+      "Quartz Library",
+      [
+        "opening time",
+        "location"
+      ]
+    ],
+    "kind": "partial_answer",
+    "code": "compound_field_budget",
+    "stage": "strict",
+    "claims": [
+      {
+        "text": "Opening time: 10:20",
+        "source_id": "Q-A",
+        "citations": [
+          [
+            "Name: Quartz Library",
+            0,
+            20
+          ],
+          [
+            "Opening time: 10:20",
+            21,
+            40
+          ]
+        ]
+      }
+    ],
+    "missing": [
+      "location"
+    ],
+    "precheck": null,
+    "compare": false,
+    "budget_fields": [
+      "location"
+    ]
+  },
+  "DEV-WRITER": {
+    "route": null,
+    "kind": "abstain",
+    "code": null,
+    "stage": "strict",
+    "claims": [],
+    "missing": [],
+    "precheck": null,
+    "compare": true,
+    "budget_fields": null
+  },
+  "DEV-REPORTER": {
+    "route": null,
+    "kind": "abstain",
+    "code": null,
+    "stage": "strict",
+    "claims": [],
+    "missing": [],
+    "precheck": null,
+    "compare": true,
+    "budget_fields": null
+  },
+  "DEV-QUOTED": {
+    "route": null,
+    "kind": "abstain",
+    "code": null,
+    "stage": "strict",
+    "claims": [],
+    "missing": [],
+    "precheck": null,
+    "compare": true,
+    "budget_fields": null
+  },
+  "DEV-NESTED": {
+    "route": null,
+    "kind": "abstain",
+    "code": null,
+    "stage": "strict",
+    "claims": [],
+    "missing": [],
+    "precheck": null,
+    "compare": true,
+    "budget_fields": null
+  },
+  "DEV-TRAILING": {
+    "route": null,
+    "kind": "abstain",
+    "code": null,
+    "stage": "strict",
+    "claims": [],
+    "missing": [],
+    "precheck": null,
+    "compare": true,
+    "budget_fields": null
+  },
+  "DEV-NEGATED": {
+    "route": null,
+    "kind": "abstain",
+    "code": null,
+    "stage": "strict",
+    "claims": [],
+    "missing": [],
+    "precheck": null,
+    "compare": true,
+    "budget_fields": null
+  },
+  "DEV-CONDITIONAL": {
+    "route": null,
+    "kind": "abstain",
+    "code": null,
+    "stage": "strict",
+    "claims": [],
+    "missing": [],
+    "precheck": null,
+    "compare": true,
+    "budget_fields": null
+  },
+  "DEV-UNSUPPORTED": {
+    "route": null,
+    "kind": "abstain",
+    "code": null,
+    "stage": "strict",
+    "claims": [],
+    "missing": [],
+    "precheck": null,
+    "compare": true,
+    "budget_fields": null
+  },
+  "DEV-SINGLE-FIELD": {
+    "route": null,
+    "kind": "abstain",
+    "code": null,
+    "stage": "strict",
+    "claims": [],
+    "missing": [],
+    "precheck": null,
+    "compare": true,
+    "budget_fields": null
+  },
+  "DEV-EXPLICIT-RECORD": {
+    "route": null,
+    "kind": "abstain",
+    "code": null,
+    "stage": "strict",
+    "claims": [],
+    "missing": [],
+    "precheck": null,
+    "compare": true,
+    "budget_fields": null
+  }
+}

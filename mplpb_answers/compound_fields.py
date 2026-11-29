@@ -48,6 +48,9 @@ def parse_named_fields(question):
         text = text[:-1].rstrip()
     if text.endswith(('?', '.')):
         return None
+    adjunct = re.match(r'according to the record, ', text, re.I)
+    if adjunct:
+        text = text[adjunct.end():]
     # Preserve the established relational location proof and its conflict diagnostics.
     relation = relation_graph.parse(text)
     if relation and relation.relation == 'location':
@@ -57,14 +60,19 @@ def parse_named_fields(question):
         (r'(?:When|What time|At which time|At what time) does (.+?) open,? and where is it located', compound),
         (r'For (.+?), (?:give|report|show|list) its opening time and location', compound),
         (r'What is the opening time and location (?:of|for|at) (.+)', compound),
-        (r'Where is (.+)', ('location',)),
-        (r'Tell me where (.+?) is', ('location',)),
     )
+    if not adjunct:
+        forms += (
+            (r'Where is (.+)', ('location',)),
+            (r'Tell me where (.+?) is', ('location',)),
+        )
     for pattern, labels in forms:
         match = re.fullmatch(pattern, text, re.I)
         if not match:
             continue
         entity = match[1]
+        if adjunct and (_SCOPE.search(entity) or re.fullmatch(_RECORD, entity, re.I)):
+            continue
         if (slot(entity) and not re.search(r'[.,]', entity)
                 and not re.search(r'\b(?:according to|says?|said|reported|where|is)\b', entity, re.I)):
             return entity, labels

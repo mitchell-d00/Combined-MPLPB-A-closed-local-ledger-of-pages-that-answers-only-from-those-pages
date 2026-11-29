@@ -1,6 +1,8 @@
 # Results and their tests
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-29.
+
+[Wampus Cat generic adjunct](../evaluation/cryptid/wampus-generic-adjunct/RESULTS.md) is a held parser candidate. X02 completes, X03 is a checked partial, and 27/28 development arms pass. The one-slot budget exception blocks release.
 
 ## Gremlin system map and Al-note relay
 
