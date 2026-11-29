@@ -14,3 +14,9 @@ The archive OCR uses the provider's line order. Two-column layout, OCR mistakes,
 ## Resume
 
 Run `python evaluation/archival-inspection/pantheon-01/preflight.py` in a clean checkout of this branch. Use the verified published native wheel for the reader. With `PYTHONPATH=/absolute/pinned.whl`, run `python /absolute/pantheon-01/run_tier.py --track frus --tier 17 --spec /absolute/pantheon-01 --scratch /tmp/pantheon-frus-17 --out /tmp/pantheon-frus-17.jsonl.gz`. Repeat once for the frozen 100, 500, and 1,000 totals. Run the religious track once at 1,000. Invoke `score_tier.py SPEC RAW SCRATCH/projections.json.gz SCORE` outside the native execution. Preserve every tier's first output and actual resource use.
+
+## First two tiers
+
+The freeze was read back at `48213094735b0f98547ed567f45e2fe090598224`. The clean checkout verified the frozen projection and operator files, and all 100 published native wheel modules matched the released Git source.
+
+The 17-page first run reproduced 44 exact completions, 25 correct withholds, and eight prior misses. At 100 pages, 42 location answers returned checked partials with exact citations and an explicit source-character scan limit. Both previously supported direct links stopped at the bounded reference scan. All 25 original withholds were preserved, with zero execution failures on both tiers. The 500- and 1,000-page FRUS runs and the separate religious track continue from the same freeze. [Evidence checksums](EVIDENCE-SHA256SUMS)

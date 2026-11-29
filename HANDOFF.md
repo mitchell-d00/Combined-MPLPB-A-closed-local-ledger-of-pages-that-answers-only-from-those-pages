@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `fc3c6550c3accc7ba1391295c180a33d5182abe4` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `13f9a0420ed71049927334190e8502ff38605c181555a0e9f6927e3f07ecd3e3`.
+Base commit: `48213094735b0f98547ed567f45e2fe090598224` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b0f70d6663d56c8998704205ff31d8ae2ab785fecfd41f56839188e9aa839278`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -24,6 +24,7 @@ Start Pantheon-01 on a separate PR and acknowledge Al Note 0023. Keep the origin
 ### Validation recorded
 
 - Pinned the released reader, public editions, scan leaf identities, real printed-page totals, operator packets and scoring rules.
+- Frozen clean preflight and all 100 released native module bytes verified. First 17 pages reproduce 44 exact completions, 25 withholds and eight misses. First 100 pages retain 42 exact checked partials and 25 withholds; native proof caps prevent the 44 earlier completions.
 
 ### Limitations and blocked checks
 
@@ -31,7 +32,7 @@ Start Pantheon-01 on a separate PR and acknowledge Al Note 0023. Keep the origin
 
 ### Next steps
 
-- Read back the freeze, run a clean preflight, then replay all four tiers and score the separate religious packet.
+- Finish the 500/1,000-page paired FRUS runs and the separately scored religious packet using the frozen runner and reader. Retain all first returns.
 
 ## Use this ZIP in your repository
 
