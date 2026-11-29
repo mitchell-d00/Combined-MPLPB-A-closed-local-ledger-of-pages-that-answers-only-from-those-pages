@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f59973e510f1de15fd5f908acbd2691fdc54c53a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c25b064088fb22707d6a05a46c6060dc497b2f5d9e908d8bed46ee285c53200f`.
+Base commit: `f485709dc08c0f8fb8efdf94238fb5f5650f4612` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `c73f340103c386c138a12a3efc0ee0cec36b08620380ff80150eda5877d195a7`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,28 +15,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-I Mitchell approve
+Start Pantheon-01 on a separate PR and acknowledge Al Note 0023. Keep the original 17 printed FRUS pages and 77 questions fixed. Freeze religious editions, page tiers, released runtime, budgets and both scoring tracks before running.
 
 ### Implemented scope
 
-- [Current Betty Note](evaluation/archival-inspection/frus-literal-01/BETTY_NOTE.md) for the separate FRUS reader sprint.
-- Apply the approved prospective J/Opass expectation for P06-2 and add a separate whole-quote boundary control. Keep the [original release failures](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/140) at f59973e5.
+- [Current Pantheon Betty Note](evaluation/archival-inspection/pantheon-01/BETTY_NOTE.md).
+- [Pantheon-01 results and per-case limits](evaluation/archival-inspection/pantheon-01/RESULTS.md).
 
 ### Validation recorded
 
-- Live HTML and all 100 native modules matched verified main 381b7224. Original and synthetic operands, scorer and held hashes are frozen before runtime edits.
-- Frozen checkpoint and clean preflight verified. Consumed development recovered 15/15, 62/62 original contracts preserved, 2/2 withdrawal controls held, 10/10 development controls, and 126 focused tests passed. Initial sparse-fixture failure retained.
-- Candidate a2bed83d archive isolated preflight 10/10 and first fresh 6/6. Keys and held text stayed outside public Git and the worker evaluator view. Local custody hash verified.
-- Seven J/Opass tests passed after restoring the pinned sparse-checkout fixture. P06-2 abstains with both applicable warnings. In the new control both clauses cite, the whole quote has zero claims, and quote_unit_boundary applies.
+- Pinned the released reader, public editions, scan leaf identities, real printed-page totals, operator packets and scoring rules.
+- Frozen clean preflight and all 100 released native module bytes verified. First 17 pages reproduce 44 exact completions, 25 withholds and eight misses. First 100 pages retain 42 exact checked partials and 25 withholds; native proof caps prevent the 44 earlier completions.
+- At 500 pages, 41 exact location partials and all 25 withholds remain. LOC-30 stays indexed but drops out of the ranked pack, and the source-character limit prevents complete native proof.
+- Completed the 1,000-page FRUS replay and separate religious packet. Full FRUS answers by tier were 44, 0, 0 and 0. All 100 FRUS control executions withheld. Added works yielded three exact checked partials and eight withholds.
 
 ### Limitations and blocked checks
 
-- Fresh and keys are private. Wampus generic adjunct is the next separate Cryptid repair. Preserve F05 named attribution and independent NOT_RUN labels.
-- This test-only approval leaves runtime, workflows, historical scores and the first-fresh artifacts unchanged.
+- OCR and printed notes preserve scope limits. Historical held material, PR #142 and production dispatch retain separate dispositions.
+- The usual reader scan and rank limits stay fixed. Edition and speaker controls stopping at interpretation do not demonstrate native edition or attribution proof.
 
 ### Next steps
 
-- Require all twelve checks on the exact PR #140 head before merge. Verify Pages bytes and replay the published native distribution. Wampus remains queued separately.
+- Use the pinned Pantheon report and exact resume commands. If scheduled separately, freeze a transition sweep between 17 and 100 printed pages.
 
 ## Use this ZIP in your repository
 

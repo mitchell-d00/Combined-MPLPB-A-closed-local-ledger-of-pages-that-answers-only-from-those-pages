@@ -1,6 +1,8 @@
 # Test Index for humans and AI
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-29.
+
+[Pantheon-01](../evaluation/archival-inspection/pantheon-01/RESULTS.md) ran the original 77 FRUS questions on 17, 100, 500 and 1,000 printed pages with fixed native limits. The full-proof drop starts by 100 pages. The added books have a separate 16-question score.
 
 ## Gremlin system map and Al-note relay
 

@@ -1,6 +1,6 @@
 # Unfinished work and dated dispositions
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-29.
 
 Reviewed main `cb7ed70a57d3fab38c458f278a42ffd040108d98`. The
 [Test Index](TEST_INDEX.md) and [results inventory](results.json) retain
@@ -18,6 +18,7 @@ applicable contract says so.
 
 | Stable ID | Owner · component | Last execution and evidence pin | Disposition, blocker and access | Priority and next executable step |
 | --- | --- | --- | --- | --- |
+| PANTHEON-01-PROOF-SCALE | testing-evaluation · reader | [Pantheon-01](../evaluation/archival-inspection/pantheon-01/RESULTS.md) on released `fc3c6550` | Frozen four-tier study completed. Full proof drops between 17 and 100 pages. The exact transition and independent impact remain unmeasured. | P2. Freeze a smaller sweep with fixed corpus order and caps if scheduled. |
 | PUB-INCIDENT-106 | Mitchell and Delivery · Cryptid custody | PR #106 closed unmerged; clean release containment recorded in [incident and release disposition](recovery/THOTH_CLEAN_RELEASE.md) | **Open** historical Git exposure. No remediation or erasure verified. Provider administration and exact destructive scope need separate authority. | P0. Preserve incident links and authoritative manifests. Present an affected-ref/artifact recovery and removal plan before acting. |
 | CRYPT-BUNYIP-R02-ORIG-17 | Evidence custodian · Cryptid preservation | Incomplete on the original #106 recovery attempt at its pinned [historical record](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tree/cc54c4276bb4895c33df46cc782e758f4c8e5a0b/evaluation/cryptid/bunyip/round2) | **Retired** INTERRUPTED / UNRECOVERED. Exact original private preservation inputs and receipts unavailable. | Low. Revisit only with verifiable original custody. Retain replacement evidence separately. |
 | CRYPT-BUNYIP-R02-ORIG-100 | Evidence custodian · Cryptid transfer | Original 36 routing and 64 cross-family held cases **NOT_RUN**, same #106 pin | **Retired**. Unavailable exact held packets/key material after interrupted recovery. Replacement packets have their own IDs and grades. | Low. Reopen solely on exact recovery and source/key verification. |

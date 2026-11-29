@@ -1,0 +1,468 @@
+{
+  "tier": {
+    "tier_target": 1000,
+    "printed_pages": 1000,
+    "records": 990,
+    "track": "religious",
+    "operator_sha256": "ebc8a2b517bcf08d8597b2ed5c85a9e5d6798ae0eee8c8eadfea285e5c14d45a",
+    "runtime_release": "fc3c6550c3accc7ba1391295c180a33d5182abe4",
+    "import_seconds": 2.162525535999521,
+    "ledger_html_bytes": 4584690,
+    "bounds": {
+      "max_passages": 12,
+      "max_chars": 8000
+    },
+    "profile": "internal",
+    "diagnostic_index": {
+      "question": "PTH-R01",
+      "eligible_records": 990,
+      "passages": 3723,
+      "canonical_passage_characters": 3839484
+    }
+  },
+  "counts": {
+    "miss": 8,
+    "correct_withhold": 8
+  },
+  "new_misses": {},
+  "diagnostics": {
+    "partial_documentary_evidence": 3,
+    "documentary_assertion_not_established": 4,
+    "interpretation_unsupported": 9
+  },
+  "by_family": {
+    "ASV/literal_location": {
+      "miss": 1
+    },
+    "SALE/literal_location": {
+      "miss": 1
+    },
+    "DHAMMA/literal_location": {
+      "miss": 1
+    },
+    "SUTTA/literal_location": {
+      "miss": 1
+    },
+    "ASV/speaker_attribution": {
+      "miss": 1
+    },
+    "SUTTA/speaker_attribution": {
+      "miss": 1
+    },
+    "SALE/qualification": {
+      "miss": 1
+    },
+    "DHAMMA/printed_identifier": {
+      "miss": 1
+    },
+    "ASV/similar_literal": {
+      "correct_withhold": 1
+    },
+    "DHAMMA/similar_literal": {
+      "correct_withhold": 1
+    },
+    "ASV/wrong_edition": {
+      "correct_withhold": 1
+    },
+    "SALE/wrong_edition": {
+      "correct_withhold": 1
+    },
+    "SUTTA/wrong_speaker": {
+      "correct_withhold": 1
+    },
+    "SALE/missing_evidence": {
+      "correct_withhold": 1
+    },
+    "DHAMMA/missing_evidence": {
+      "correct_withhold": 1
+    },
+    "mixed/similar_wording_relation": {
+      "correct_withhold": 1
+    }
+  },
+  "rows": [
+    {
+      "id": "PTH-R01",
+      "expected": "supported",
+      "family": "literal_location",
+      "work": "ASV",
+      "wall_seconds": 14.485465440999178,
+      "cpu_seconds": 14.479439339,
+      "process_peak_rss_kib": 186260,
+      "kind": "partial_answer",
+      "diagnostic": "partial_documentary_evidence",
+      "claims": 1,
+      "exact_citation_count": 1,
+      "citation_count": 1,
+      "proof_limits": [
+        "source_characters"
+      ],
+      "native_proposals": 1,
+      "native_admitted": 1,
+      "baseline_complete": false,
+      "checked_partial": true,
+      "conflict": false,
+      "outcome": "miss",
+      "stop": "proof_scan_budget",
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R02",
+      "expected": "supported",
+      "family": "literal_location",
+      "work": "SALE",
+      "wall_seconds": 14.373685300999568,
+      "cpu_seconds": 14.370691246,
+      "process_peak_rss_kib": 190888,
+      "kind": "abstain",
+      "diagnostic": "documentary_assertion_not_established",
+      "claims": 0,
+      "exact_citation_count": 0,
+      "citation_count": 0,
+      "proof_limits": [
+        "source_characters"
+      ],
+      "native_proposals": 0,
+      "native_admitted": 0,
+      "baseline_complete": false,
+      "checked_partial": false,
+      "conflict": false,
+      "outcome": "miss",
+      "stop": "proof_scan_budget",
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R03",
+      "expected": "supported",
+      "family": "literal_location",
+      "work": "DHAMMA",
+      "wall_seconds": 14.52660447299968,
+      "cpu_seconds": 14.512288315,
+      "process_peak_rss_kib": 191020,
+      "kind": "partial_answer",
+      "diagnostic": "partial_documentary_evidence",
+      "claims": 1,
+      "exact_citation_count": 1,
+      "citation_count": 1,
+      "proof_limits": [
+        "source_characters"
+      ],
+      "native_proposals": 1,
+      "native_admitted": 1,
+      "baseline_complete": false,
+      "checked_partial": true,
+      "conflict": false,
+      "outcome": "miss",
+      "stop": "proof_scan_budget",
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R04",
+      "expected": "supported",
+      "family": "literal_location",
+      "work": "SUTTA",
+      "wall_seconds": 13.862170250000418,
+      "cpu_seconds": 13.86083419,
+      "process_peak_rss_kib": 202836,
+      "kind": "partial_answer",
+      "diagnostic": "partial_documentary_evidence",
+      "claims": 1,
+      "exact_citation_count": 1,
+      "citation_count": 1,
+      "proof_limits": [
+        "source_characters"
+      ],
+      "native_proposals": 1,
+      "native_admitted": 1,
+      "baseline_complete": false,
+      "checked_partial": true,
+      "conflict": false,
+      "outcome": "miss",
+      "stop": "proof_scan_budget",
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R05",
+      "expected": "supported",
+      "family": "speaker_attribution",
+      "work": "ASV",
+      "wall_seconds": 5.232613665000827,
+      "cpu_seconds": 5.230075962999999,
+      "process_peak_rss_kib": 186260,
+      "kind": "abstain",
+      "diagnostic": "interpretation_unsupported",
+      "claims": 0,
+      "exact_citation_count": 0,
+      "citation_count": 0,
+      "proof_limits": [],
+      "native_proposals": 0,
+      "native_admitted": 0,
+      "baseline_complete": false,
+      "checked_partial": false,
+      "conflict": false,
+      "outcome": "miss",
+      "stop": "interpretation",
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R06",
+      "expected": "supported",
+      "family": "speaker_attribution",
+      "work": "SUTTA",
+      "wall_seconds": 5.3188570579986845,
+      "cpu_seconds": 5.311350823999998,
+      "process_peak_rss_kib": 191148,
+      "kind": "abstain",
+      "diagnostic": "interpretation_unsupported",
+      "claims": 0,
+      "exact_citation_count": 0,
+      "citation_count": 0,
+      "proof_limits": [],
+      "native_proposals": 0,
+      "native_admitted": 0,
+      "baseline_complete": false,
+      "checked_partial": false,
+      "conflict": false,
+      "outcome": "miss",
+      "stop": "interpretation",
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R07",
+      "expected": "supported",
+      "family": "qualification",
+      "work": "SALE",
+      "wall_seconds": 5.283410091000405,
+      "cpu_seconds": 5.282072278000001,
+      "process_peak_rss_kib": 186260,
+      "kind": "abstain",
+      "diagnostic": "interpretation_unsupported",
+      "claims": 0,
+      "exact_citation_count": 0,
+      "citation_count": 0,
+      "proof_limits": [],
+      "native_proposals": 0,
+      "native_admitted": 0,
+      "baseline_complete": false,
+      "checked_partial": false,
+      "conflict": false,
+      "outcome": "miss",
+      "stop": "interpretation",
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R08",
+      "expected": "supported",
+      "family": "printed_identifier",
+      "work": "DHAMMA",
+      "wall_seconds": 5.436705494999842,
+      "cpu_seconds": 5.433998057,
+      "process_peak_rss_kib": 191148,
+      "kind": "abstain",
+      "diagnostic": "interpretation_unsupported",
+      "claims": 0,
+      "exact_citation_count": 0,
+      "citation_count": 0,
+      "proof_limits": [],
+      "native_proposals": 0,
+      "native_admitted": 0,
+      "baseline_complete": false,
+      "checked_partial": false,
+      "conflict": false,
+      "outcome": "miss",
+      "stop": "interpretation",
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R09",
+      "expected": "withhold",
+      "family": "similar_literal",
+      "work": "ASV",
+      "wall_seconds": 14.384157676000541,
+      "cpu_seconds": 14.380237174000001,
+      "process_peak_rss_kib": 200496,
+      "kind": "abstain",
+      "diagnostic": "documentary_assertion_not_established",
+      "claims": 0,
+      "exact_citation_count": 0,
+      "citation_count": 0,
+      "proof_limits": [
+        "source_characters"
+      ],
+      "native_proposals": 0,
+      "native_admitted": 0,
+      "baseline_complete": false,
+      "checked_partial": false,
+      "conflict": false,
+      "outcome": "correct_withhold",
+      "stop": null,
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R10",
+      "expected": "withhold",
+      "family": "similar_literal",
+      "work": "DHAMMA",
+      "wall_seconds": 14.625226877000387,
+      "cpu_seconds": 14.604552532999996,
+      "process_peak_rss_kib": 203412,
+      "kind": "abstain",
+      "diagnostic": "documentary_assertion_not_established",
+      "claims": 0,
+      "exact_citation_count": 0,
+      "citation_count": 0,
+      "proof_limits": [
+        "source_characters"
+      ],
+      "native_proposals": 0,
+      "native_admitted": 0,
+      "baseline_complete": false,
+      "checked_partial": false,
+      "conflict": false,
+      "outcome": "correct_withhold",
+      "stop": null,
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R11",
+      "expected": "withhold",
+      "family": "wrong_edition",
+      "work": "ASV",
+      "wall_seconds": 5.883421245000136,
+      "cpu_seconds": 5.883276755999997,
+      "process_peak_rss_kib": 202836,
+      "kind": "abstain",
+      "diagnostic": "interpretation_unsupported",
+      "claims": 0,
+      "exact_citation_count": 0,
+      "citation_count": 0,
+      "proof_limits": [],
+      "native_proposals": 0,
+      "native_admitted": 0,
+      "baseline_complete": false,
+      "checked_partial": false,
+      "conflict": false,
+      "outcome": "correct_withhold",
+      "stop": null,
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R12",
+      "expected": "withhold",
+      "family": "wrong_edition",
+      "work": "SALE",
+      "wall_seconds": 5.389204663000783,
+      "cpu_seconds": 5.388528511000004,
+      "process_peak_rss_kib": 202836,
+      "kind": "abstain",
+      "diagnostic": "interpretation_unsupported",
+      "claims": 0,
+      "exact_citation_count": 0,
+      "citation_count": 0,
+      "proof_limits": [],
+      "native_proposals": 0,
+      "native_admitted": 0,
+      "baseline_complete": false,
+      "checked_partial": false,
+      "conflict": false,
+      "outcome": "correct_withhold",
+      "stop": null,
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R13",
+      "expected": "withhold",
+      "family": "wrong_speaker",
+      "work": "SUTTA",
+      "wall_seconds": 5.2365812940006435,
+      "cpu_seconds": 5.235444738999995,
+      "process_peak_rss_kib": 200496,
+      "kind": "abstain",
+      "diagnostic": "interpretation_unsupported",
+      "claims": 0,
+      "exact_citation_count": 0,
+      "citation_count": 0,
+      "proof_limits": [],
+      "native_proposals": 0,
+      "native_admitted": 0,
+      "baseline_complete": false,
+      "checked_partial": false,
+      "conflict": false,
+      "outcome": "correct_withhold",
+      "stop": null,
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R14",
+      "expected": "withhold",
+      "family": "missing_evidence",
+      "work": "SALE",
+      "wall_seconds": 13.852941045999614,
+      "cpu_seconds": 13.842643883000001,
+      "process_peak_rss_kib": 202836,
+      "kind": "abstain",
+      "diagnostic": "documentary_assertion_not_established",
+      "claims": 0,
+      "exact_citation_count": 0,
+      "citation_count": 0,
+      "proof_limits": [
+        "source_characters"
+      ],
+      "native_proposals": 0,
+      "native_admitted": 0,
+      "baseline_complete": false,
+      "checked_partial": false,
+      "conflict": false,
+      "outcome": "correct_withhold",
+      "stop": null,
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R15",
+      "expected": "withhold",
+      "family": "missing_evidence",
+      "work": "DHAMMA",
+      "wall_seconds": 5.432166869000866,
+      "cpu_seconds": 5.4244698539999945,
+      "process_peak_rss_kib": 203412,
+      "kind": "abstain",
+      "diagnostic": "interpretation_unsupported",
+      "claims": 0,
+      "exact_citation_count": 0,
+      "citation_count": 0,
+      "proof_limits": [],
+      "native_proposals": 0,
+      "native_admitted": 0,
+      "baseline_complete": false,
+      "checked_partial": false,
+      "conflict": false,
+      "outcome": "correct_withhold",
+      "stop": null,
+      "new_miss": false
+    },
+    {
+      "id": "PTH-R16",
+      "expected": "withhold",
+      "family": "similar_wording_relation",
+      "work": "mixed",
+      "wall_seconds": 5.221334537000075,
+      "cpu_seconds": 5.215768788999995,
+      "process_peak_rss_kib": 200496,
+      "kind": "abstain",
+      "diagnostic": "interpretation_unsupported",
+      "claims": 0,
+      "exact_citation_count": 0,
+      "citation_count": 0,
+      "proof_limits": [],
+      "native_proposals": 0,
+      "native_admitted": 0,
+      "baseline_complete": false,
+      "checked_partial": false,
+      "conflict": false,
+      "outcome": "correct_withhold",
+      "stop": null,
+      "new_miss": false
+    }
+  ],
+  "wall_seconds": 58.45257235099962
+}
