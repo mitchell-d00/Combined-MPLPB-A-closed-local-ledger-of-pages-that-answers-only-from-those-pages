@@ -122,3 +122,7 @@ continuation checkpoints.
 [Note 0018](0018-frus-literal-location-repair.md) scopes the FRUS
 literal-location proposal repair and records the separate Wampus Cat and
 F05 dispositions.
+
+[Note 0019](0019-wampus-generic-source-adjunct.md) scopes the Wampus Cat
+generic source wording repair and preserves the distinct named-attribution
+boundary.

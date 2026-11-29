@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `cfecf89392f8b99a897a02e4802b4ab8d151c3dd` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `69e9dbffb885fba12dfba22e4b3c1185f72924cb1d8b8ed400be3853d7b1dbe7`.
+Base commit: `d2d61f4a7e829615432810f362326635ffee00e1` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5ede520bd76786131de010bbfbcfbcd885793fbb6263ee9c91b60ceb747991af`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run one narrow FRUS literal-location repair first and keep Wampus Cat and named F05 attribution separate.
+Give Betty her next sprint.
 
 ### Implemented scope
 
-- Coordinates one proposal-only native reader change under Al Note 0018.
+- Coordinates the bounded Wampus Cat generic source wording reader sprint through Al Note 0019.
 
 ### Validation recorded
 
-- Reviewed main, PR #138's paired trace, verified #139 closure, and the maintained literal proposal and verifier paths.
+- Verified PR #140 release and deployment, open PRs and PR #139's Wampus diagnostics. Locally reproduced the three published Wampus outcomes with equivalent synthetic inputs on released source.
 
 ### Limitations and blocked checks
 
-- The repair, test outcomes and deployment verification are assigned to Betty. The 15 original normal misses and original grades retain their evidence.
+- Wampus implementation and frozen candidate runs belong to Betty. Bunyip F05 and the remaining FRUS cases retain their existing dispositions.
 
 ### Next steps
 
-- Betty acknowledges note 0018, opens a separate reader PR and freezes development, controls, preservation and separate held fresh before any edit.
+- Betty acknowledges note 0019, opens a separate reader PR and freezes development, controls, preservation and held fresh before editing.
 
 ## Use this ZIP in your repository
 
