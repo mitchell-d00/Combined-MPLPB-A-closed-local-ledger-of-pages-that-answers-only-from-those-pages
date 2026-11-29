@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `636e7443cdb240ca041de91a6db4d7a98172a7da` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `105f47733542bf197edffb2fa9d56a57c4dcc33d251e286b4ee9f354e99a8cdb`.
+Base commit: `6fcede931365dd8d1992eb611d3e2442c15ee033` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `bcb132c8a2585fa8ceda6403ca56d1f1f2e670fb1286150f4537aa1439c2d54c`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-The next useful comparison is search alone versus search plus Concordance, under a shared total budget.
+Betty’s next test should ask: “Which document does this editorial note point to?” Then verify the pointing passage and target passage. A supported answer would establish the editors’ reference. The original writer’s intention would remain unresolved. Yes let’s set that to path
 
 ### Implemented scope
 
-- Al Note 0033 proposes a bounded ordinary-search and publisher-reference comparison with one total budget.
+- Al Note 0034 sets a narrow native editorial-reference query and proof experiment with separate interpretation and verification traces.
 
 ### Validation recorded
 
-- Verified main 895b2f4c, the #151 and #152 draft pins and results, and the earlier D12 matched-budget discovery comparison.
+- Verified main 895b2f4c, the #153 first stopping stages, the Document 113 publisher pointer from #151 and #152, and the shipped memorandum-response contract.
 
 ### Limitations and blocked checks
 
-- Combined search and Concordance remain proposed. Original recognition grades, authentic transfer results and the Argus-01 held packet retain their own pins.
+- The experiment is proposed and unrun. #153’s scores and failed discovery gate stay pinned.
 
 ### Next steps
 
-- Betty freezes a single search-first routing policy and compares the two paths at matched budgets, preserving native checks.
+- Betty freezes the original case, contrasting controls and held variants and traces the released reader before extending one rule.
 
 ## Use this ZIP in your repository
 

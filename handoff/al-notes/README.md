@@ -203,3 +203,6 @@ publisher-reference recognition from discovery on authentic sources.
 
 [Note 0033](0033-search-plus-concordance.md) proposes a common-budget
 comparison of released search with and without a Concordance follow-up.
+
+[Note 0034](0034-native-editorial-reference.md) scopes the next native
+question and proof experiment for an explicit editorial reference.
