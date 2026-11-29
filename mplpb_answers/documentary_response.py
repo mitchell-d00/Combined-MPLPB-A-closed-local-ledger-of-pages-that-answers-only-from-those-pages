@@ -1,9 +1,10 @@
 """Verify explicit memorandum responses against one eligible earlier original."""
 
 from datetime import date
+from itertools import islice
 import re
 
-from .body_text import body_text
+from . import documentary_reference_index
 from .documentary_verify import MONTHS, _date_value, citation, context_ranges, source_question
 from .passage_admission import Budget
 from .source_attribution import unqualified_span
@@ -60,18 +61,31 @@ def _verified_lines(record, body, lines, ranges):
     return all(unqualified_span(record, body, *line.span(), ranges=ranges) for line in lines)
 
 
-def _document(record, body):
-    lines = list(re.finditer(r'[^\n]+', body))
+def _heading(record, lines):
     if len(lines) < 3 or record.kind != 'page' or record.derived_from or record.fields.get('corrects-field'):
         return None
     header = _HEADER.fullmatch(lines[0][0])
-    if header is None or any(_HEADER.fullmatch(line[0]) for line in lines[1:]):
+    if header is None:
         return None
     start = 2 if lines[1][0].startswith('Editorial note: Source: ') else 1
     dateline = _DATELINE.fullmatch(lines[start][0])
     written = _date_value(dateline['date']) if dateline else None
     if written is None or written['year'] is None:
         return None
+    return header, written, start
+
+
+def _could_be_document(record, body):
+    lines = list(islice(re.finditer(r'[^\n]+', body), 3))
+    return _heading(record, lines) is not None
+
+
+def _document(record, body):
+    lines = list(re.finditer(r'[^\n]+', body))
+    heading = _heading(record, lines)
+    if heading is None or any(_HEADER.fullmatch(line[0]) for line in lines[1:]):
+        return None
+    header, written, start = heading
     ranges = context_ranges(record)
     head = [lines[0], lines[start]]
     if not _verified_lines(record, body, head, ranges):
@@ -143,14 +157,16 @@ def verify(index, max_passages, max_chars):
     support = {'scope': 'documentary_response_target', 'original_question': index.question,
                'source_support_claims': 0, 'response_stage': 'response_verification'}
     result = {'documentary_support': support}
-    bodies = [(record, body_text(record.body_html)) for record in index.records]
-    if (sum(len(body) for _, body in bodies) > _MAX_CHARS
-            or sum(body.count('\n')+1 for _, body in bodies) > _MAX_LINES):
-        support['response_stage'] = 'scan_budget'
-        return 'abstain', 'reference_scan_budget', result
+    stop, bodies, routing = documentary_reference_index.reread(index, _could_be_document, _MAX_CHARS, _MAX_LINES)
+    support['routing'] = routing
+    if stop:
+        support['response_stage'] = stop
+        reason = 'reference_scan_budget' if stop == 'scan_budget' else 'reference_index_unverified'
+        return 'abstain', reason, result
     documents = [doc for record, body in bodies if (doc := _document(record, body))]
     selected = [doc for doc in documents if _same_date(response_date, doc['date'])
                 and _named_writer(doc['header']['writer'], writer)]
+    support['eligible_reference_count'] = len(selected)
     if len(selected) != 1 or (relation := _response(selected[0])) is None:
         return 'abstain', 'documentary_response_unverified', result
     response = selected[0]
@@ -158,6 +174,7 @@ def verify(index, max_passages, max_chars):
     support['response_stage'] = 'target_verification'
     targets = [(doc, evidence) for doc in documents if
                (evidence := _target(doc, response, reference, date_mentioned, number, target_date))]
+    support['eligible_target_count'] = len(targets)
     if len(targets) != 1:
         return 'abstain', 'documentary_response_target_unverified', result
     target, fields = targets[0]
@@ -181,7 +198,8 @@ def verify(index, max_passages, max_chars):
     text = ('The cited memorandum explicitly responds to the earlier memorandum by '
             + reference['author'] + ' on ' + reference['subject'] + '.')
     qualifier = 'The cited statements identify the documentary response target. Authorship, agreement, receipt and execution remain unverified.'
-    support.update(response_stage='proved', source_support_claims=1, admission=budget.report())
+    support.update(response_stage='proved', source_support_claims=1, admission=budget.report(),
+                   final_source_state='unchanged')
     result.update(answer_supported=True, text=text, missing=[],
                   claims=[{'proposition': proposition, 'citations': spans, 'text': text,
                            'source_support_established': True, 'qualifiers': [qualifier]}],

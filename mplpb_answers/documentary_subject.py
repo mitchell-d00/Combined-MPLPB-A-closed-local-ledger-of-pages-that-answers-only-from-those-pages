@@ -3,10 +3,10 @@
 from datetime import date
 import re
 
-from .body_text import body_text
+from . import documentary_reference_index
 from .documentary_response import (
     _DAY, _FULL_NAME, _MAX_CHARS, _MAX_LINES, _NAME,
-    _citations, _document, _verified_lines,
+    _citations, _could_be_document, _document, _verified_lines,
 )
 from .documentary_verify import _date_value, source_question
 from .passage_admission import Budget
@@ -123,14 +123,14 @@ def verify(index, max_passages, max_chars):
                'requested_reference_writer':writer, 'source_support_claims':0,
                'subject_stage':'reference_verification'}
     result = {'documentary_support':support}
-    bodies = [(record, body_text(record.body_html)) for record in index.records]
-    characters = sum(len(body) for _, body in bodies)
-    lines = sum(body.count('\n') + 1 for _, body in bodies)
-    support['scan'] = {'characters':characters, 'lines':lines,
+    stop, bodies, routing = documentary_reference_index.reread(index, _could_be_document, _MAX_CHARS, _MAX_LINES)
+    support['routing'] = routing
+    support['scan'] = {'characters':routing['candidate_characters'], 'lines':routing['candidate_lines'],
                        'max_characters':_MAX_CHARS, 'max_lines':_MAX_LINES}
-    if characters > _MAX_CHARS or lines > _MAX_LINES:
-        support['subject_stage'] = 'scan_budget'
-        return 'abstain', 'reference_scan_budget', result
+    if stop:
+        support['subject_stage'] = stop
+        reason = 'reference_scan_budget' if stop == 'scan_budget' else 'reference_index_unverified'
+        return 'abstain', reason, result
     documents = [doc for record, body in bodies if (doc := _document(record, body)) and doc['date']['year']]
     references = [doc for doc in documents if _declares_writer(doc['header']['writer'], writer)]
     support['eligible_reference_count'] = len(references)

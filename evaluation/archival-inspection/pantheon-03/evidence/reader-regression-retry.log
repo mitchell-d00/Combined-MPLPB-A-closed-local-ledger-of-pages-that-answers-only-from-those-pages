@@ -1,0 +1,173 @@
+======================================================================
+ERROR: test_explicit_negative_troubleshooting_topic_remains_findable (tests.test_integrity_hunt.RetrievalSafetyHunt.test_explicit_negative_troubleshooting_topic_remains_findable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/dev/shm/pantheon-03/tests/test_integrity_hunt.py", line 105, in test_explicit_negative_troubleshooting_topic_remains_findable
+    result = R.answer(root, problem)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_combined/reader.py", line 253, in answer
+    ledger = Ledger(root)
+             ^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_combined/ledger.py", line 112, in __init__
+    raise FileNotFoundError(f"not a directory: {self.root}")
+FileNotFoundError: not a directory: /dev/shm/pantheon-03/examples/studio
+
+======================================================================
+ERROR: test_negation_must_not_be_ignored (tests.test_integrity_hunt.RetrievalSafetyHunt.test_negation_must_not_be_ignored)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/dev/shm/pantheon-03/tests/test_integrity_hunt.py", line 100, in test_negation_must_not_be_ignored
+    self.assertNotEqual(R.answer(root, negative).kind, R.RETURN)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_combined/reader.py", line 253, in answer
+    ledger = Ledger(root)
+             ^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_combined/ledger.py", line 112, in __init__
+    raise FileNotFoundError(f"not a directory: {self.root}")
+FileNotFoundError: not a directory: /dev/shm/pantheon-03/examples/studio
+
+======================================================================
+ERROR: test_numeric_glaze_variants_do_not_return_cone_six (tests.test_integrity_hunt.RetrievalSafetyHunt.test_numeric_glaze_variants_do_not_return_cone_six) (q='What is the glaze firing schedule to cone 04 in the electric kiln?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/dev/shm/pantheon-03/tests/test_integrity_hunt.py", line 87, in test_numeric_glaze_variants_do_not_return_cone_six
+    result = R.answer(root, q)
+             ^^^^^^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_combined/reader.py", line 253, in answer
+    ledger = Ledger(root)
+             ^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_combined/ledger.py", line 112, in __init__
+    raise FileNotFoundError(f"not a directory: {self.root}")
+FileNotFoundError: not a directory: /dev/shm/pantheon-03/examples/studio
+
+======================================================================
+ERROR: test_numeric_glaze_variants_do_not_return_cone_six (tests.test_integrity_hunt.RetrievalSafetyHunt.test_numeric_glaze_variants_do_not_return_cone_six) (q='What is the glaze firing schedule to cone 10 in the electric kiln?')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/dev/shm/pantheon-03/tests/test_integrity_hunt.py", line 87, in test_numeric_glaze_variants_do_not_return_cone_six
+    result = R.answer(root, q)
+             ^^^^^^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_combined/reader.py", line 253, in answer
+    ledger = Ledger(root)
+             ^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_combined/ledger.py", line 112, in __init__
+    raise FileNotFoundError(f"not a directory: {self.root}")
+FileNotFoundError: not a directory: /dev/shm/pantheon-03/examples/studio
+
+======================================================================
+ERROR: test_severe_burn_does_not_bypass_serious_injury_exclusion (tests.test_integrity_hunt.RetrievalSafetyHunt.test_severe_burn_does_not_bypass_serious_injury_exclusion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/dev/shm/pantheon-03/tests/test_integrity_hunt.py", line 93, in test_severe_burn_does_not_bypass_serious_injury_exclusion
+    self.assertNotEqual(R.answer(root, question).kind, R.RETURN)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_combined/reader.py", line 253, in answer
+    ledger = Ledger(root)
+             ^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_combined/ledger.py", line 112, in __init__
+    raise FileNotFoundError(f"not a directory: {self.root}")
+FileNotFoundError: not a directory: /dev/shm/pantheon-03/examples/studio
+
+======================================================================
+ERROR: test_unicode_words_stay_whole (tests.test_integrity_hunt.RetrievalSafetyHunt.test_unicode_words_stay_whole)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/dev/shm/pantheon-03/tests/test_integrity_hunt.py", line 113, in test_unicode_words_stay_whole
+    result = R.answer(root, "Что такое обжиг?")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_combined/reader.py", line 253, in answer
+    ledger = Ledger(root)
+             ^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_combined/ledger.py", line 112, in __init__
+    raise FileNotFoundError(f"not a directory: {self.root}")
+FileNotFoundError: not a directory: /dev/shm/pantheon-03/examples/studio
+
+======================================================================
+ERROR: test_unsupportable_ask_has_no_empty_candidate_tags (tests.test_integrity_hunt.RetrievalSafetyHunt.test_unsupportable_ask_has_no_empty_candidate_tags)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/dev/shm/pantheon-03/tests/test_integrity_hunt.py", line 118, in test_unsupportable_ask_has_no_empty_candidate_tags
+    result = app.query({"corpus":"studio", "question":
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/tools/ledger_ui.py", line 244, in query
+    return self._query(data)
+           ^^^^^^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/tools/ledger_ui.py", line 267, in _query
+    result = answer_query(root, question, profile, mode='assisted' if data.get('mode') == 'assisted' else 'strict', reader=self.local_reader)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_answers/pipeline.py", line 206, in answer_query
+    result = _answer_query(root,question,profile,mode=mode,reader=reader,min_confidence=min_confidence,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_answers/pipeline.py", line 262, in _answer_query
+    initial_gate = gather()
+                   ^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_answers/pipeline.py", line 260, in gather
+    return G.gather(root, question, profile)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/mplpb_combined/provenance_gate.py", line 153, in gather
+    raise FileNotFoundError('not a directory: ' + str(path))
+FileNotFoundError: not a directory: /dev/shm/pantheon-03/examples/studio
+
+======================================================================
+ERROR: test_inspected_squad_development_excerpt (tests.test_literal_evidence.LiteralEvidenceTests.test_inspected_squad_development_excerpt)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/dev/shm/pantheon-03/tests/test_literal_evidence.py", line 130, in test_inspected_squad_development_excerpt
+    result = run()
+             ^^^^^
+  File "/dev/shm/pantheon-03/tools/evaluate_literal_coverage.py", line 20, in run
+    sample = json.loads(SAMPLE.read_text(encoding="utf-8"))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/pantheon-03/evaluation/reliability/squad-sample.json'
+
+======================================================================
+ERROR: test_desktop_browser_query_contract_and_reload (tests.test_answer_reliability.ReliabilityTests.test_desktop_browser_query_contract_and_reload)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/dev/shm/pantheon-03/tests/test_answer_reliability.py", line 61, in test_desktop_browser_query_contract_and_reload
+    from browser import bridge as B
+ModuleNotFoundError: No module named 'browser'
+
+======================================================================
+ERROR: test_development_pairs (tests.test_answer_reliability.ReliabilityTests.test_development_pairs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/dev/shm/pantheon-03/tests/test_answer_reliability.py", line 11, in test_development_pairs
+    spec=json.loads(Path('evaluation/reliability/development-cases.json').read_text())
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'evaluation/reliability/development-cases.json'
+
+======================================================================
+ERROR: test_expanded_frozen_suite_and_coverage (tests.test_answer_support.AnswerSupportTests.test_expanded_frozen_suite_and_coverage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/dev/shm/pantheon-03/tests/test_answer_support.py", line 28, in test_expanded_frozen_suite_and_coverage
+    r=evaluate(root/'expanded-input.jsonl')
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/dev/shm/pantheon-03/tools/evaluate_ownership.py", line 32, in evaluate
+    cases=[json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+                                        ^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/pantheon-03/evaluation/ownership/expanded-input.jsonl'
+
+----------------------------------------------------------------------
+Ran 78 tests in 0.724s
+
+FAILED (errors=11)

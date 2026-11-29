@@ -669,17 +669,19 @@
     {
       "from": "study:archival-inspection",
       "to": "reader",
-      "kind": "possible_reuse",
-      "basis": "proposal",
+      "kind": "uses_data",
+      "basis": "documentation",
       "evidence": [
         "docs/gremlin/README.md",
         "mplpb_answers/passage_admission.py",
         "mplpb_answers/passages.py",
         "mplpb_answers/documentary_response.py",
         "mplpb_answers/documentary_subject.py",
-        "test_tools/historical_seams.py"
+        "test_tools/historical_seams.py",
+        "evaluation/archival-inspection/pantheon-03/RESULTS.md",
+        "mplpb_answers/documentary_reference_index.py"
       ],
-      "note": "Pantheon-03 proposes reuse of exact witness admission, the eligible snapshot and historical seam diagnostics for DIRECT-01 and DIRECT-02. The existing native verifiers still establish support."
+      "note": "Pantheon-03 applied the native eligible snapshot and exact witness admission to both reference verifiers. The report pins actual tests and results."
     },
     {
       "from": "study:archival-inspection",
@@ -722,16 +724,17 @@
       "from": "study:archival-inspection",
       "to": "study:documentary-articles",
       "kind": "tested_by",
-      "basis": "proposal",
+      "basis": "documentation",
       "evidence": [
         "docs/gremlin/README.md",
         "tools/article_study.py",
         "test_tools/historical_seams.py",
         "evaluation/unprepared-originals/2026-11-16/freeze-v2.json",
         "evaluation/unprepared-originals/2026-11-16-followup/unfamiliar/freeze.json",
-        "evaluation/documentary-articles/2026-11-19/REPORT.md"
+        "evaluation/documentary-articles/2026-11-19/REPORT.md",
+        "evaluation/archival-inspection/pantheon-03/RESULTS.md"
       ],
-      "note": "Proposed separate consumed replay of all 22 native contracts, including arrangement versus delivery, date roles and false cross-archive bridges. Betty's application and scores are pending."
+      "note": "Pantheon-03 ran the separate original 22 and matched all native contracts and seam rows. This is consumed preservation."
     },
     {
       "from": "chronos",
@@ -1139,12 +1142,14 @@
     {
       "id": "PANTHEON03-DIRECT-REFERENCE",
       "component": "reader",
-      "question": "Can the two pinned memo routes find all eligible target candidates and stay within native proof budgets as the collection grows?",
-      "revisit_when": "Follow the applicable proposal and blockers in the authoritative unfinished-work register.",
+      "question": "Do the measured exact memorandum proofs and withholding controls preserve their contracts on the exact release head?",
+      "revisit_when": "Complete release verification and revisit on a measured coverage or source-state regression.",
       "evidence": [
         "docs/OPEN_WORK.md",
         "docs/gremlin/README.md",
-        "docs/chronos/catalog.json"
+        "docs/chronos/catalog.json",
+        "evaluation/archival-inspection/pantheon-03/RESULTS.md",
+        "evaluation/archival-inspection/pantheon-03/FREEZE.json"
       ]
     }
   ]
