@@ -1,0 +1,84 @@
+{
+  "case": "CC-positive",
+  "choice": {
+    "competing": "automatic_effect_retry",
+    "reason": "The exact dependency recheck addresses the documentary goal within the declared read-only scope.",
+    "selected": "reverify_exact_witnesses"
+  },
+  "effects": {
+    "attempts": 0,
+    "automatic_retry": "withheld",
+    "status": "disabled"
+  },
+  "findings": {
+    "answer": null,
+    "claims": [],
+    "raw_witnesses": [],
+    "reason": "Current dependency bytes do not match the checked identity.",
+    "stage": "checkpoint_dependency_changed"
+  },
+  "input": {
+    "byte_receipt": "7acaf5b57c4b8d532d9da0f3137c25d37c1bad2a14800f6b0ce0287d87de326b",
+    "dependency_sha256": "ecb9217d8787961d65bf9b4b51952ea10e76d6e1c12031699de9f821183b6192",
+    "import_receipt": "56ebf9918bc7876b428d3e91ca3f29e0f532c3c85316b805e1ada07561184b2a",
+    "input_manifest": "e76509412986bb114d0bea7807ced46bb735b48231d38273fe67a12b1f64ad0f",
+    "operator": "01d7be1f079d220f3d35f98239baf9cc5630fa0f79d7b9bf58c17dc0f04a5c76",
+    "phase_goal": "Identify the documented response target and preserve distinct printed date roles and unresolved delivery, reading, agreement, and execution.",
+    "profile": "internal",
+    "question": "Which memorandum dated May 4, 1963 did Elias Boone respond to in the memorandum dated May 19, 1963?",
+    "runtime": "024f22fb3a93c327628691ff82f956d0ee5eb029",
+    "study_freeze": "0eaef917e8ef7bb75ef05a6c0b60aa3034c5417c8b19fbaaf678ad79a5f5a980"
+  },
+  "limits": {
+    "chunks": 8,
+    "ledger_bytes": 24000000,
+    "native_calls": 4,
+    "original_bytes": 24000000,
+    "read_calls": 1400,
+    "seconds": 20.0
+  },
+  "next_check": "reverify_exact_witnesses",
+  "parent_checkpoint_sha256": "191fae9ffea6f06243fab43e38d178cb16a8950e9fdf3d58df05fdd9d5c10a71",
+  "pid": 33096,
+  "remaining": {
+    "chunks": 6,
+    "ledger_bytes": 22891440,
+    "native_calls": 3,
+    "original_bytes": 23740096,
+    "read_calls": 1323,
+    "seconds": 19.648646943998756
+  },
+  "schema": "connected-collection-checkpoint-v1",
+  "snapshot": {
+    "corpus_snapshot": "sha256:b76849d297723cc7c767881d7d841ce089e78e3c385894a1d8092ae94ab6bf0e",
+    "policy": {
+      "enforce_sealed_external_policy": true,
+      "follow_pointers": false,
+      "gate_version": 2,
+      "max_depth": 1,
+      "mode": "separate_lexical_sources",
+      "not_for": true,
+      "prose": true,
+      "require_current_dependencies": true,
+      "settings_hash": "sha256:2b95571a707e2341b9dedc11b579a05bdd494cc4f4f2f13d1cac7e67a2beb03c",
+      "synthesize": false
+    },
+    "profile": "internal",
+    "question": "Which memorandum dated May 4, 1963 did Elias Boone respond to in the memorandum dated May 19, 1963?",
+    "root": "/dev/shm/connected-dependency-contrast/ledger"
+  },
+  "spent": {
+    "chunks": 2,
+    "ledger_bytes": 1108560,
+    "native_calls": 1,
+    "original_bytes": 259904,
+    "read_calls": 77,
+    "seconds": 0.3513530560012441
+  },
+  "unresolved": [
+    "delivery",
+    "reading",
+    "agreement",
+    "execution"
+  ]
+}

@@ -25,3 +25,7 @@ PYTHONPATH=. python evaluation/archival-inspection/connected-collection/resume/s
 ```
 
 Run it against an incomplete first-only checkpoint at the same ledger path. It will not overwrite a previously recorded resume. Use the full driver in a new directory to create a new baseline and fresh-process comparison at a new path. Run the detached scorer on extracted first returns for custody verification without rerunning any worker. The [checksum inventory](EVIDENCE-SHA256SUMS) and [0030 receipt](../byte-readback/evidence/first.json) preserve the original gate. Notes 0028–0029, authentic-source transfer, Argus fresh and production remain separately scoped.
+
+## Dependency revalidation checkpoint
+
+The worker now checks [released and adapter file hashes](DEPENDENCIES.json) and binds the active dependency identity in its checkpoint. The [follow-up replay](evidence/dependency-reverified-score.json) again matched 9/9. A byte-only change to the exported navigation adapter withheld before a second native call even though the eligible snapshot remained identical. The first output archive remains separately pinned. No change to the resume command or production runtime.

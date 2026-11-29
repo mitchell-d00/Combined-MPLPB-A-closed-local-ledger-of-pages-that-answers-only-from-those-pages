@@ -1,0 +1,675 @@
+{
+  "case": "CC-positive",
+  "choice": {
+    "competing": "automatic_effect_retry",
+    "reason": "The exact dependency recheck addresses the documentary goal within the declared read-only scope.",
+    "selected": "reverify_exact_witnesses"
+  },
+  "effects": {
+    "attempts": 0,
+    "automatic_retry": "withheld",
+    "status": "disabled"
+  },
+  "findings": {
+    "answer": {
+      "answer_supported": true,
+      "claims": [
+        {
+          "citations": [
+            {
+              "body_end": 49,
+              "body_projection": "body-text-no-headings-v1",
+              "body_start": 0,
+              "end": 49,
+              "hash": "sha256:a9c2fb2d8cf136738f628b0ba6e5de20390e0d9ad492b082e74c6a95268239ef",
+              "path": "original-0001.html",
+              "quote": "41. Memorandum From Elias Boone to President Ward",
+              "source_id": "ORIGINAL-0001",
+              "start": 0
+            },
+            {
+              "body_end": 70,
+              "body_projection": "body-text-no-headings-v1",
+              "body_start": 50,
+              "end": 70,
+              "hash": "sha256:a9c2fb2d8cf136738f628b0ba6e5de20390e0d9ad492b082e74c6a95268239ef",
+              "path": "original-0001.html",
+              "quote": "Salem, May 19, 1963.",
+              "source_id": "ORIGINAL-0001",
+              "start": 50
+            },
+            {
+              "body_end": 176,
+              "body_projection": "body-text-no-headings-v1",
+              "body_start": 71,
+              "end": 176,
+              "hash": "sha256:a9c2fb2d8cf136738f628b0ba6e5de20390e0d9ad492b082e74c6a95268239ef",
+              "path": "original-0001.html",
+              "quote": "I am replying to the memorandum addressed to you by Clara Voss on May 4, 1963 concerning Harbor Lighting.",
+              "source_id": "ORIGINAL-0001",
+              "start": 71
+            },
+            {
+              "body_end": 48,
+              "body_projection": "body-text-no-headings-v1",
+              "body_start": 0,
+              "end": 48,
+              "hash": "sha256:6ec4ad67f47e1bc2a0be3bdb08af8a41582d6b38fb164ae6963af0e0c17c032c",
+              "path": "original-0002.html",
+              "quote": "34. Memorandum From Clara Voss to President Ward",
+              "source_id": "ORIGINAL-0002",
+              "start": 0
+            },
+            {
+              "body_end": 68,
+              "body_projection": "body-text-no-headings-v1",
+              "body_start": 49,
+              "end": 68,
+              "hash": "sha256:6ec4ad67f47e1bc2a0be3bdb08af8a41582d6b38fb164ae6963af0e0c17c032c",
+              "path": "original-0002.html",
+              "quote": "Salem, May 4, 1963.",
+              "source_id": "ORIGINAL-0002",
+              "start": 49
+            },
+            {
+              "body_end": 92,
+              "body_projection": "body-text-no-headings-v1",
+              "body_start": 69,
+              "end": 92,
+              "hash": "sha256:6ec4ad67f47e1bc2a0be3bdb08af8a41582d6b38fb164ae6963af0e0c17c032c",
+              "path": "original-0002.html",
+              "quote": "SUBJECT\nHarbor Lighting",
+              "source_id": "ORIGINAL-0002",
+              "start": 69
+            }
+          ],
+          "proposition": {
+            "historical_truth_independently_verified": false,
+            "relation": "documentary_response_target",
+            "response_source_id": "ORIGINAL-0001",
+            "target_date": "1963-05-04",
+            "target_source_id": "ORIGINAL-0002",
+            "target_subject": "Harbor Lighting",
+            "target_writer_as_named": "Clara Voss"
+          },
+          "qualifiers": [
+            "The cited statements identify the documentary response target. Authorship, agreement, receipt and execution remain unverified."
+          ],
+          "source_support_established": true,
+          "text": "The cited memorandum explicitly responds to the earlier memorandum by Clara Voss on Harbor Lighting."
+        }
+      ],
+      "diagnostic": {
+        "category": "source_support_established",
+        "code": "supported_documentary_assertion",
+        "corpus_answerability": "not_established",
+        "message": "See the cited statements and any unresolved parts.",
+        "next_steps": [
+          "Review the diagnostic and source evidence before retrying."
+        ],
+        "stage": "bounded_records"
+      },
+      "kind": "supported_answer",
+      "missing": [],
+      "text": "The cited memorandum explicitly responds to the earlier memorandum by Clara Voss on Harbor Lighting."
+    },
+    "claims": [
+      {
+        "citations": [
+          {
+            "body_end": 49,
+            "body_projection": "body-text-no-headings-v1",
+            "body_start": 0,
+            "end": 49,
+            "hash": "sha256:a9c2fb2d8cf136738f628b0ba6e5de20390e0d9ad492b082e74c6a95268239ef",
+            "path": "original-0001.html",
+            "quote": "41. Memorandum From Elias Boone to President Ward",
+            "source_id": "ORIGINAL-0001",
+            "start": 0
+          },
+          {
+            "body_end": 70,
+            "body_projection": "body-text-no-headings-v1",
+            "body_start": 50,
+            "end": 70,
+            "hash": "sha256:a9c2fb2d8cf136738f628b0ba6e5de20390e0d9ad492b082e74c6a95268239ef",
+            "path": "original-0001.html",
+            "quote": "Salem, May 19, 1963.",
+            "source_id": "ORIGINAL-0001",
+            "start": 50
+          },
+          {
+            "body_end": 176,
+            "body_projection": "body-text-no-headings-v1",
+            "body_start": 71,
+            "end": 176,
+            "hash": "sha256:a9c2fb2d8cf136738f628b0ba6e5de20390e0d9ad492b082e74c6a95268239ef",
+            "path": "original-0001.html",
+            "quote": "I am replying to the memorandum addressed to you by Clara Voss on May 4, 1963 concerning Harbor Lighting.",
+            "source_id": "ORIGINAL-0001",
+            "start": 71
+          },
+          {
+            "body_end": 48,
+            "body_projection": "body-text-no-headings-v1",
+            "body_start": 0,
+            "end": 48,
+            "hash": "sha256:6ec4ad67f47e1bc2a0be3bdb08af8a41582d6b38fb164ae6963af0e0c17c032c",
+            "path": "original-0002.html",
+            "quote": "34. Memorandum From Clara Voss to President Ward",
+            "source_id": "ORIGINAL-0002",
+            "start": 0
+          },
+          {
+            "body_end": 68,
+            "body_projection": "body-text-no-headings-v1",
+            "body_start": 49,
+            "end": 68,
+            "hash": "sha256:6ec4ad67f47e1bc2a0be3bdb08af8a41582d6b38fb164ae6963af0e0c17c032c",
+            "path": "original-0002.html",
+            "quote": "Salem, May 4, 1963.",
+            "source_id": "ORIGINAL-0002",
+            "start": 49
+          },
+          {
+            "body_end": 92,
+            "body_projection": "body-text-no-headings-v1",
+            "body_start": 69,
+            "end": 92,
+            "hash": "sha256:6ec4ad67f47e1bc2a0be3bdb08af8a41582d6b38fb164ae6963af0e0c17c032c",
+            "path": "original-0002.html",
+            "quote": "SUBJECT\nHarbor Lighting",
+            "source_id": "ORIGINAL-0002",
+            "start": 69
+          }
+        ],
+        "proposition": {
+          "historical_truth_independently_verified": false,
+          "relation": "documentary_response_target",
+          "response_source_id": "ORIGINAL-0001",
+          "target_date": "1963-05-04",
+          "target_source_id": "ORIGINAL-0002",
+          "target_subject": "Harbor Lighting",
+          "target_writer_as_named": "Clara Voss"
+        },
+        "qualifiers": [
+          "The cited statements identify the documentary response target. Authorship, agreement, receipt and execution remain unverified."
+        ],
+        "source_support_established": true,
+        "text": "The cited memorandum explicitly responds to the earlier memorandum by Clara Voss on Harbor Lighting."
+      }
+    ],
+    "date_state": "one_printed_date",
+    "map": {
+      "chunks": [
+        {
+          "id": "f607e8a309ca78fc9e3f8a80b2694f60e3af2ec494bded715411b6193deb2d5d",
+          "members": [
+            "ORIGINAL-0001"
+          ]
+        },
+        {
+          "id": "a069572aeec62648bd76bd7aa6e72da1d1799b0cf7f5ee9eb8144e2143bf8baa",
+          "members": [
+            "ORIGINAL-0002"
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "chunk": "f607e8a309ca78fc9e3f8a80b2694f60e3af2ec494bded715411b6193deb2d5d",
+          "kind": "reference",
+          "pointer": {
+            "body_end": 206,
+            "body_projection": "body-text-no-headings-v1",
+            "body_start": 177,
+            "hash": "sha256:a9c2fb2d8cf136738f628b0ba6e5de20390e0d9ad492b082e74c6a95268239ef",
+            "path": "original-0001.html",
+            "quote": "See archive record HARBOR-34.",
+            "source_id": "ORIGINAL-0001"
+          },
+          "state": "declared",
+          "terms": [
+            "harbor-34"
+          ]
+        },
+        {
+          "chunk": "a069572aeec62648bd76bd7aa6e72da1d1799b0cf7f5ee9eb8144e2143bf8baa",
+          "kind": "identifier",
+          "pointer": {
+            "body_end": 144,
+            "body_projection": "body-text-no-headings-v1",
+            "body_start": 115,
+            "hash": "sha256:6ec4ad67f47e1bc2a0be3bdb08af8a41582d6b38fb164ae6963af0e0c17c032c",
+            "path": "original-0002.html",
+            "quote": "Archive identifier: HARBOR-34",
+            "source_id": "ORIGINAL-0002"
+          },
+          "state": "declared",
+          "terms": [
+            "harbor-34"
+          ]
+        },
+        {
+          "native_proof_sha256": "36e282f8bc715f47edb914c76df6440d1ac0f8177d1d14e0bde1c7d921821835",
+          "snapshot": "sha256:b76849d297723cc7c767881d7d841ce089e78e3c385894a1d8092ae94ab6bf0e",
+          "state": "native_verified",
+          "witness_dependencies": [
+            {
+              "canonical": {
+                "body_end": 176,
+                "body_projection": "body-text-no-headings-v1",
+                "body_start": 71,
+                "end": 176,
+                "hash": "sha256:a9c2fb2d8cf136738f628b0ba6e5de20390e0d9ad492b082e74c6a95268239ef",
+                "path": "original-0001.html",
+                "quote": "I am replying to the memorandum addressed to you by Clara Voss on May 4, 1963 concerning Harbor Lighting.",
+                "source_id": "ORIGINAL-0001",
+                "start": 71
+              },
+              "original": {
+                "answer_supported": false,
+                "canonical_quote": "I am replying to the memorandum addressed to you by Clara Voss on May 4, 1963 concerning Harbor Lighting.",
+                "notice": "Raw excerpt retains source markup and layout; canonical quote uses the existing normalized projection.",
+                "original_byte_end": 243,
+                "original_byte_start": 134,
+                "original_character_end": 242,
+                "original_character_start": 133,
+                "original_id": "memo-1",
+                "original_sha256": "264d969599bcf245b58410dd8a1e269eb639758686433be5421a61f95735ffe1",
+                "original_url": "https://example.invalid/connected-synthetic/originals/memo-1.html",
+                "projection_version": "body-text-no-headings-v1",
+                "raw_excerpt": "I am replying to the memorandum addressed to you by Clara Voss on May 4, 1963 concerning Harbor &#76;ighting.",
+                "raw_excerpt_sha256": "0fb8fca968f006ab2dfd6a88cad28b93fec9c8c02d20f943798547a164d6c3c5",
+                "round_trip_quote_fidelity": true,
+                "semantic_relationship_verified": false
+              }
+            },
+            {
+              "canonical": {
+                "body_end": 92,
+                "body_projection": "body-text-no-headings-v1",
+                "body_start": 69,
+                "end": 92,
+                "hash": "sha256:6ec4ad67f47e1bc2a0be3bdb08af8a41582d6b38fb164ae6963af0e0c17c032c",
+                "path": "original-0002.html",
+                "quote": "SUBJECT\nHarbor Lighting",
+                "source_id": "ORIGINAL-0002",
+                "start": 69
+              },
+              "original": {
+                "answer_supported": false,
+                "canonical_quote": "SUBJECT\nHarbor Lighting",
+                "notice": "Raw excerpt retains source markup and layout; canonical quote uses the existing normalized projection.",
+                "original_byte_end": 159,
+                "original_byte_start": 132,
+                "original_character_end": 158,
+                "original_character_start": 131,
+                "original_id": "memo-2",
+                "original_sha256": "e3f18dee559a0678df4d4f7fd36badcedd624dc344fe73439884e2ad656d1f6e",
+                "original_url": "https://example.invalid/connected-synthetic/originals/memo-2.html",
+                "projection_version": "body-text-no-headings-v1",
+                "raw_excerpt": "SUBJECT\nHarbor &#76;ighting",
+                "raw_excerpt_sha256": "fef0fb819334a37c1362325a0befd70e69b974dbce7d5a871f451ece768e88c8",
+                "round_trip_quote_fidelity": true,
+                "semantic_relationship_verified": false
+              }
+            }
+          ]
+        }
+      ],
+      "records": [
+        {
+          "id": "ORIGINAL-0001",
+          "path": "original-0001.html",
+          "revision": "sha256:a9c2fb2d8cf136738f628b0ba6e5de20390e0d9ad492b082e74c6a95268239ef"
+        },
+        {
+          "id": "ORIGINAL-0002",
+          "path": "original-0002.html",
+          "revision": "sha256:6ec4ad67f47e1bc2a0be3bdb08af8a41582d6b38fb164ae6963af0e0c17c032c"
+        }
+      ]
+    },
+    "navigation": {
+      "chunks": [
+        [
+          "ORIGINAL-0001"
+        ],
+        [
+          "ORIGINAL-0002"
+        ]
+      ],
+      "explicit_hints": 1,
+      "possible_idea_hints": 0,
+      "read_characters": 34458,
+      "status": "current"
+    },
+    "raw_witnesses": [
+      {
+        "canonical": {
+          "body_end": 176,
+          "body_projection": "body-text-no-headings-v1",
+          "body_start": 71,
+          "end": 176,
+          "hash": "sha256:a9c2fb2d8cf136738f628b0ba6e5de20390e0d9ad492b082e74c6a95268239ef",
+          "path": "original-0001.html",
+          "quote": "I am replying to the memorandum addressed to you by Clara Voss on May 4, 1963 concerning Harbor Lighting.",
+          "source_id": "ORIGINAL-0001",
+          "start": 71
+        },
+        "original": {
+          "answer_supported": false,
+          "canonical_quote": "I am replying to the memorandum addressed to you by Clara Voss on May 4, 1963 concerning Harbor Lighting.",
+          "notice": "Raw excerpt retains source markup and layout; canonical quote uses the existing normalized projection.",
+          "original_byte_end": 243,
+          "original_byte_start": 134,
+          "original_character_end": 242,
+          "original_character_start": 133,
+          "original_id": "memo-1",
+          "original_sha256": "264d969599bcf245b58410dd8a1e269eb639758686433be5421a61f95735ffe1",
+          "original_url": "https://example.invalid/connected-synthetic/originals/memo-1.html",
+          "projection_version": "body-text-no-headings-v1",
+          "raw_excerpt": "I am replying to the memorandum addressed to you by Clara Voss on May 4, 1963 concerning Harbor &#76;ighting.",
+          "raw_excerpt_sha256": "0fb8fca968f006ab2dfd6a88cad28b93fec9c8c02d20f943798547a164d6c3c5",
+          "round_trip_quote_fidelity": true,
+          "semantic_relationship_verified": false
+        }
+      },
+      {
+        "canonical": {
+          "body_end": 92,
+          "body_projection": "body-text-no-headings-v1",
+          "body_start": 69,
+          "end": 92,
+          "hash": "sha256:6ec4ad67f47e1bc2a0be3bdb08af8a41582d6b38fb164ae6963af0e0c17c032c",
+          "path": "original-0002.html",
+          "quote": "SUBJECT\nHarbor Lighting",
+          "source_id": "ORIGINAL-0002",
+          "start": 69
+        },
+        "original": {
+          "answer_supported": false,
+          "canonical_quote": "SUBJECT\nHarbor Lighting",
+          "notice": "Raw excerpt retains source markup and layout; canonical quote uses the existing normalized projection.",
+          "original_byte_end": 159,
+          "original_byte_start": 132,
+          "original_character_end": 158,
+          "original_character_start": 131,
+          "original_id": "memo-2",
+          "original_sha256": "e3f18dee559a0678df4d4f7fd36badcedd624dc344fe73439884e2ad656d1f6e",
+          "original_url": "https://example.invalid/connected-synthetic/originals/memo-2.html",
+          "projection_version": "body-text-no-headings-v1",
+          "raw_excerpt": "SUBJECT\nHarbor &#76;ighting",
+          "raw_excerpt_sha256": "fef0fb819334a37c1362325a0befd70e69b974dbce7d5a871f451ece768e88c8",
+          "round_trip_quote_fidelity": true,
+          "semantic_relationship_verified": false
+        }
+      }
+    ],
+    "reported_dates": [
+      "1963-05-11"
+    ],
+    "stage": "proved",
+    "timeline": {
+      "coverage": {
+        "project": 0,
+        "source": 3
+      },
+      "events": [
+        {
+          "assessment": {
+            "basis": "exact printed appearance",
+            "event_truth_verified": false
+          },
+          "event_kind": "printed_date",
+          "evidence": {
+            "ORIGINAL-0001:207": {
+              "canonical_end": 242,
+              "canonical_start": 207,
+              "path": "original-0001.html",
+              "revision": "sha256:a9c2fb2d8cf136738f628b0ba6e5de20390e0d9ad492b082e74c6a95268239ef",
+              "source_id": "ORIGINAL-0001"
+            }
+          },
+          "id": "ORIGINAL-0001:207",
+          "source_state": "verified_printed_witness",
+          "subjects": [
+            "reader"
+          ],
+          "timeline": "source",
+          "times": [
+            {
+              "literal": "1963-05-11",
+              "role": "event_date_report"
+            }
+          ],
+          "witness": {
+            "citation": {
+              "body_end": 242,
+              "body_projection": "body-text-no-headings-v1",
+              "body_start": 207,
+              "hash": "sha256:a9c2fb2d8cf136738f628b0ba6e5de20390e0d9ad492b082e74c6a95268239ef",
+              "path": "original-0001.html",
+              "quote": "The visit occurred on May 11, 1963.",
+              "source_id": "ORIGINAL-0001"
+            },
+            "raw": {
+              "answer_supported": false,
+              "canonical_quote": "The visit occurred on May 11, 1963.",
+              "notice": "Raw excerpt retains source markup and layout; canonical quote uses the existing normalized projection.",
+              "original_byte_end": 309,
+              "original_byte_start": 274,
+              "original_character_end": 308,
+              "original_character_start": 273,
+              "original_id": "memo-1",
+              "original_sha256": "264d969599bcf245b58410dd8a1e269eb639758686433be5421a61f95735ffe1",
+              "original_url": "https://example.invalid/connected-synthetic/originals/memo-1.html",
+              "projection_version": "body-text-no-headings-v1",
+              "raw_excerpt": "The visit occurred on May 11, 1963.",
+              "raw_excerpt_sha256": "093e1071f2c0ffff2ecdaa55528416d77477bb947c675dfad5dca8483ca07155",
+              "round_trip_quote_fidelity": true,
+              "semantic_relationship_verified": false
+            },
+            "status": "verified_printed_witness"
+          }
+        },
+        {
+          "assessment": {
+            "basis": "exact printed appearance",
+            "event_truth_verified": false
+          },
+          "event_kind": "printed_date",
+          "evidence": {
+            "ORIGINAL-0001:50": {
+              "canonical_end": 70,
+              "canonical_start": 50,
+              "path": "original-0001.html",
+              "revision": "sha256:a9c2fb2d8cf136738f628b0ba6e5de20390e0d9ad492b082e74c6a95268239ef",
+              "source_id": "ORIGINAL-0001"
+            }
+          },
+          "id": "ORIGINAL-0001:50",
+          "source_state": "verified_printed_witness",
+          "subjects": [
+            "reader"
+          ],
+          "timeline": "source",
+          "times": [
+            {
+              "literal": "1963-05-19",
+              "role": "referring_dateline"
+            }
+          ],
+          "witness": {
+            "citation": {
+              "body_end": 70,
+              "body_projection": "body-text-no-headings-v1",
+              "body_start": 50,
+              "hash": "sha256:a9c2fb2d8cf136738f628b0ba6e5de20390e0d9ad492b082e74c6a95268239ef",
+              "path": "original-0001.html",
+              "quote": "Salem, May 19, 1963.",
+              "source_id": "ORIGINAL-0001"
+            },
+            "raw": {
+              "answer_supported": false,
+              "canonical_quote": "Salem, May 19, 1963.",
+              "notice": "Raw excerpt retains source markup and layout; canonical quote uses the existing normalized projection.",
+              "original_byte_end": 133,
+              "original_byte_start": 113,
+              "original_character_end": 132,
+              "original_character_start": 112,
+              "original_id": "memo-1",
+              "original_sha256": "264d969599bcf245b58410dd8a1e269eb639758686433be5421a61f95735ffe1",
+              "original_url": "https://example.invalid/connected-synthetic/originals/memo-1.html",
+              "projection_version": "body-text-no-headings-v1",
+              "raw_excerpt": "Salem, May 19, 1963.",
+              "raw_excerpt_sha256": "b15e74f1988da793a20ea02acfaa12f74b18551f0a30b499ed5b555c664856b0",
+              "round_trip_quote_fidelity": true,
+              "semantic_relationship_verified": false
+            },
+            "status": "verified_printed_witness"
+          }
+        },
+        {
+          "assessment": {
+            "basis": "exact printed appearance",
+            "event_truth_verified": false
+          },
+          "event_kind": "printed_date",
+          "evidence": {
+            "ORIGINAL-0002:49": {
+              "canonical_end": 68,
+              "canonical_start": 49,
+              "path": "original-0002.html",
+              "revision": "sha256:6ec4ad67f47e1bc2a0be3bdb08af8a41582d6b38fb164ae6963af0e0c17c032c",
+              "source_id": "ORIGINAL-0002"
+            }
+          },
+          "id": "ORIGINAL-0002:49",
+          "source_state": "verified_printed_witness",
+          "subjects": [
+            "reader"
+          ],
+          "timeline": "source",
+          "times": [
+            {
+              "literal": "1963-05-04",
+              "role": "candidate_dateline"
+            }
+          ],
+          "witness": {
+            "citation": {
+              "body_end": 68,
+              "body_projection": "body-text-no-headings-v1",
+              "body_start": 49,
+              "hash": "sha256:6ec4ad67f47e1bc2a0be3bdb08af8a41582d6b38fb164ae6963af0e0c17c032c",
+              "path": "original-0002.html",
+              "quote": "Salem, May 4, 1963.",
+              "source_id": "ORIGINAL-0002"
+            },
+            "raw": {
+              "answer_supported": false,
+              "canonical_quote": "Salem, May 4, 1963.",
+              "notice": "Raw excerpt retains source markup and layout; canonical quote uses the existing normalized projection.",
+              "original_byte_end": 131,
+              "original_byte_start": 112,
+              "original_character_end": 130,
+              "original_character_start": 111,
+              "original_id": "memo-2",
+              "original_sha256": "e3f18dee559a0678df4d4f7fd36badcedd624dc344fe73439884e2ad656d1f6e",
+              "original_url": "https://example.invalid/connected-synthetic/originals/memo-2.html",
+              "projection_version": "body-text-no-headings-v1",
+              "raw_excerpt": "Salem, May 4, 1963.",
+              "raw_excerpt_sha256": "5dbc998ad65b2bbfea1e2bf0927bad6672ebd39278e38f5e7487ecb6c25afa84",
+              "round_trip_quote_fidelity": true,
+              "semantic_relationship_verified": false
+            },
+            "status": "verified_printed_witness"
+          }
+        }
+      ],
+      "expansion_steps": 3,
+      "freshness": "current",
+      "gremlin_sha256": "lab-collection-view",
+      "limits": {
+        "depth": 0,
+        "limit": 12,
+        "max_page": 64
+      },
+      "links": [],
+      "next_cursor": null,
+      "peer": null,
+      "revisited": false,
+      "schema": "chronos-read-v1",
+      "snapshot": "cb5846e27c94746ed8aa037f7abae5b9be4de982f9e57e61dd05971b3dca469d",
+      "status": "ok",
+      "truncated": false,
+      "unresolved": []
+    }
+  },
+  "input": {
+    "byte_receipt": "7acaf5b57c4b8d532d9da0f3137c25d37c1bad2a14800f6b0ce0287d87de326b",
+    "dependency_sha256": "556be0612456565e8a226e26c77ecd396f16bdc4782da2e07f7793ba6ed65a92",
+    "import_receipt": "56ebf9918bc7876b428d3e91ca3f29e0f532c3c85316b805e1ada07561184b2a",
+    "input_manifest": "e76509412986bb114d0bea7807ced46bb735b48231d38273fe67a12b1f64ad0f",
+    "operator": "01d7be1f079d220f3d35f98239baf9cc5630fa0f79d7b9bf58c17dc0f04a5c76",
+    "phase_goal": "Identify the documented response target and preserve distinct printed date roles and unresolved delivery, reading, agreement, and execution.",
+    "profile": "internal",
+    "question": "Which memorandum dated May 4, 1963 did Elias Boone respond to in the memorandum dated May 19, 1963?",
+    "runtime": "024f22fb3a93c327628691ff82f956d0ee5eb029",
+    "study_freeze": "0eaef917e8ef7bb75ef05a6c0b60aa3034c5417c8b19fbaaf678ad79a5f5a980"
+  },
+  "limits": {
+    "chunks": 8,
+    "ledger_bytes": 24000000,
+    "native_calls": 4,
+    "original_bytes": 24000000,
+    "read_calls": 1400,
+    "seconds": 20.0
+  },
+  "next_check": "reverify_exact_witnesses",
+  "parent_checkpoint_sha256": null,
+  "pid": 33091,
+  "remaining": {
+    "chunks": 6,
+    "ledger_bytes": 22927200,
+    "native_calls": 3,
+    "original_bytes": 23740096,
+    "read_calls": 1325,
+    "seconds": 19.658402909997676
+  },
+  "schema": "connected-collection-checkpoint-v1",
+  "snapshot": {
+    "corpus_snapshot": "sha256:b76849d297723cc7c767881d7d841ce089e78e3c385894a1d8092ae94ab6bf0e",
+    "policy": {
+      "enforce_sealed_external_policy": true,
+      "follow_pointers": false,
+      "gate_version": 2,
+      "max_depth": 1,
+      "mode": "separate_lexical_sources",
+      "not_for": true,
+      "prose": true,
+      "require_current_dependencies": true,
+      "settings_hash": "sha256:2b95571a707e2341b9dedc11b579a05bdd494cc4f4f2f13d1cac7e67a2beb03c",
+      "synthesize": false
+    },
+    "profile": "internal",
+    "question": "Which memorandum dated May 4, 1963 did Elias Boone respond to in the memorandum dated May 19, 1963?",
+    "root": "/dev/shm/connected-dependency-contrast/ledger"
+  },
+  "spent": {
+    "chunks": 2,
+    "ledger_bytes": 1072800,
+    "native_calls": 1,
+    "original_bytes": 259904,
+    "read_calls": 75,
+    "seconds": 0.34159709000232397
+  },
+  "unresolved": [
+    "delivery",
+    "reading",
+    "agreement",
+    "execution"
+  ]
+}

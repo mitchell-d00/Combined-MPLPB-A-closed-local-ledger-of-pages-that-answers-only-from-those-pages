@@ -35,3 +35,9 @@ The interruption driver waited for a synced checkpoint and terminated the owned 
 **9/9 frozen cases passed, with zero unsupported completions and zero executor attempts.** This is a same-operator synthetic and read-only result. Authentic-source transfer and publisher TEI passage mapping remain separate. The flat reader stays deployed, Argus fresh stays sealed and NOT_RUN, and production dispatch stays inactive.
 
 [Betty Note and commands](BETTY_NOTE.md) · [First score](evidence/first-score.json) · [Checksums](EVIDENCE-SHA256SUMS)
+
+## Active dependency revalidation
+
+The retained first run is unchanged. A follow-up pinned the released runtime source modules, reused original and Chronos tools, and exported navigation and chunk adapters by byte hash. The checkpoint now binds the observed dependency identity, including the lab worker code. A fresh process checks it before using saved findings or loading the exported adapter.
+
+All nine frozen cases passed again without changing their inputs or expected outcomes. In a separately pinned contrast, an inert byte change to the disposable navigation adapter left the eligible source snapshot unchanged. Resume withheld at `checkpoint_dependency_changed` before another native proof call. It returned zero claims, raw receipts and executor attempts. [Dependency seal](DEPENDENCIES.json) · [Follow-up score](evidence/dependency-reverified-score.json) · [Before](evidence/dependency-contrast-checkpoint.json) · [After](evidence/dependency-contrast-resume.json)
