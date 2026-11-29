@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `fd83d74d02673b8607c7ac0136cf3891477a5be0` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `01ec219ae0bb92728f2086304a591f33f000a65a79442bd3c8e5b057ac01834c`.
+Base commit: `f524ef104e79fddcf7f57b8d00936b61febc7a77` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `9909c26422dd1baef5ae63adcf79c2670e7813c8f1d14951f2d231df29503937`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Note the 44-answer Pantheon engineering target as Al in goals.
+Write Betty's next Pantheon run and check how Mitchell's historical 22 can help.
 
 ### Implemented scope
 
-- Adds the open Pantheon proof-preservation goal to the Al Notes index.
+- Coordinates Pantheon-03 direct-reference routing and historical 22 preservation through Al Note 0025.
 
 ### Validation recorded
 
-- Linked the pinned Pantheon-01 report and the Pantheon-02 diagnostic in Al Note 0024.
+- Verified the released baseline, Pantheon-02 boundary, shared native memorandum parser and historical source-witness replay.
 
 ### Limitations and blocked checks
 
-- The 1,000-page proof-preservation goal remains open. The 515-page external ranking result retains its own scope.
+- The candidate index and larger-tier recovery remain to be tested. Historical 22 is consumed preservation evidence.
 
 ### Next steps
 
-- Betty measures the first proof losses under the existing Pantheon-02 assignment.
+- Betty freezes and tests one conservative candidate index with exact proof and separate historical preservation.
 
 ## Use this ZIP in your repository
 

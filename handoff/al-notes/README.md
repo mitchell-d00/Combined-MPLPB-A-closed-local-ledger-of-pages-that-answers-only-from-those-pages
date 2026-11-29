@@ -175,3 +175,6 @@ books, and separate result tracks.
 [Note 0024](0024-pantheon-first-proof-boundary.md) assigns the bounded
 Pantheon follow-up for the first proof limits and the separate retrieval
 diagnosis.
+
+[Note 0025](0025-pantheon-direct-reference-routing.md) scopes the Pantheon-03
+direct-reference index and preserves the historical 22 as a separate check.
