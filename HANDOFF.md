@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `492c0fe5352067a9a194b2027b7cd29b18bd6f35` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `abe2fe5f962ae64a041b3d5323195c69bc3f2fe27b2c4b8d86819b2d0c65bc87`.
+Base commit: `6daf8125f66cbfed1a77e2c214501ffda49a26d9` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f9dc37620050e882684426b798b47ab6e80079c148e30415a99f8e27a3e8d819`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-I added After building the directory, insert a new eligible chunk containing a duplicate target before final verification. Require snapshot invalidation, revalidation, or a claim-free withhold. Testing an already-known stale chunk alone does not cover newly added membership.
+Let’s introduce it to your notes so on next spin Betty can test it with Argus
 
 ### Implemented scope
 
-- Al Note 0027 adds a prospective Argus-01 control for a newly eligible duplicate chunk after lookup.
+- Al Note 0028 introduces Argus Concordance as a cross-chunk discovery aid and defines a separate matched comparison alongside Argus-01.
 
 ### Validation recorded
 
-- Reviewed Al Note 0026 at 492c0fe5 and Pantheon-03’s draft evidence snapshot at de4698c1.
+- Reviewed Al Notes 0026 and 0027, PR #146’s retained candidate report at de4698c1, and the existing historical discovery and declared-reference contracts.
 
 ### Limitations and blocked checks
 
-- The new-membership control remains proposed and unrun.
+- The Concordance comparison is proposed and unrun. The core Argus and membership controls retain their separate outcomes.
 
 ### Next steps
 
-- Betty records the declared insertion stage, changed membership pins and first disposition in the Argus freeze and results.
+- Betty pins the verified baseline and freezes the Concordance hints comparison alongside the next Argus run.
 
 ## Use this ZIP in your repository
 

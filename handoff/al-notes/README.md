@@ -184,3 +184,6 @@ against the verified Pantheon-03 flat census.
 
 [Note 0027](0027-argus-new-chunk-membership.md) adds Mitchell's control for
 a new eligible duplicate chunk arriving after lookup.
+
+[Note 0028](0028-argus-concordance.md) introduces Argus Concordance as a
+cross-chunk discovery aid and defines its matched companion test.
