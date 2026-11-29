@@ -1,0 +1,48 @@
+{
+  "schema": "concordance-authentic-01-v1",
+  "baseline": "024f22fb3a93c327628691ff82f956d0ee5eb029",
+  "source_publisher_commit": "216cdb7649a8e29504377d4f2858351dc46331a8",
+  "projection_code": {
+    "path": "evaluation/archival-inspection/frus-correspondence-01/project.py",
+    "sha256": "598ca3fcd9f8d8f35cd494c0dc1483346bc5fa7544286484679ede5683100993"
+  },
+  "pinned_exports": {
+    "evaluation/archival-inspection/concordance-01": "fd3b0cd8e26775e876fb321762b5a2e963078426",
+    "evaluation/archival-inspection/argus-01": "0567ca52ab573a55286bddd2609e63b9eba0cf24",
+    "evaluation/archival-inspection/pantheon-01": "b48bae0313d76e83cc9cf8aa946cc7eca6453cb5"
+  },
+  "budgets": {
+    "profile": "internal",
+    "source_characters": 16000,
+    "passages": 12,
+    "chunks": 3,
+    "chunk_target": 4000
+  },
+  "cases": [
+    "AUTH-01",
+    "AUTH-02",
+    "AUTH-03"
+  ],
+  "minimum_gain": {
+    "at_least_one_new_witness_over_each_other_arm": true,
+    "witness_losses_allowed": 0
+  },
+  "synthetic_guard_replay": "Separate prior #148 safety packet, including both late-insertion routes.",
+  "operator_exposure": "Same operator authored, ran and graded; no independent reviewer.",
+  "files": {
+    "corpus.json": "15f2497488a5c526bcd78ff2f12bf9bec33a801c1c049f25a59a46f0769b124e",
+    "expectations.json": "67582109b7bf931cbe3b19a905ad1a0fe0df643d16e3d65ec9f2edb9d4614bb4",
+    "operator.json": "585b1ee62ba927aa827d3b1eab3bf8203487b536d47c777eedf6be64908619bd",
+    "project.py": "32ca08bf09706fa7e157eb16734d0dc13cae27a1b7d0de7fbf18940bb424b796",
+    "run.py": "659f25d7213d3480b6af54f6af64d694fe7619896f27287e5d4949d7999ce528",
+    "score.py": "2d8c84905c1520bdfa74b9bcff0bb383f6dbb53dde080f7128dd61aa0cc31339",
+    "source-map.json": "b041c70079b7bd3a74cf52e71c48fd608d1f1e25663380aba5d98f1768fa17ac",
+    "sources/d106.xml": "01ab5f5df149d1ce30ad8330381860c40ec973ac9397cbbb4c000f1ede59a9e4",
+    "sources/d110.xml": "ddb7d2d849b7fb8f2e682f3342a3aa795b306fa76c840ba3f14eba510388b568",
+    "sources/d111.xml": "fd4f35ba9e4c768b0f50d665206081ca75f9e45f9bff0b591887fbc76eba59f2",
+    "sources/d113.xml": "2aa4126783329e6604df29bab995f37ce8f88747c75736f7ff1cc9c37cb4a1b3",
+    "sources/d114.xml": "8e794b83c7201d0a0832a746c6ea3caab37b2d76a19cf4bc4c5ea7a2b29638f0",
+    "sources/d115.xml": "9c94acad10474d48c2a8d99f9e2ee41e2c28fc5c4a198506417565ed874987bc",
+    "sources/publisher-license.log": "832ba2061e56721ec56f349dac4fa2bc27683c1e937a768088050f302cd73ca4"
+  }
+}
