@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `efa0d59b1194642fede9826b3785309260444ba0` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `7678984ade3fbc65931bb1ccbfb71bd57e21ac6f6d00fc972c090c9cbf358e48`.
+Base commit: `02e4d73e6d4eaddfab1aa40333b97340a8413388` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `7da91590c8e86b1056d0a1319303ecf03ff54c2608cbacf3364ce5a5241a9877`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Get Betty back on the historical sprint and record the Algorithmic Fame smoke test and how to repeat it as a history milestone.
+Keep the Outside Judge's perspective on the historical record while Betty continues her sprint.
 
 ### Implemented scope
 
-- Records the smoke run, scoring seal, reveal, artifact hashes and replay steps in Al Note 0022.
+- Links the public, commit-pinned Outside Judge account beside Al Note 0022 in the Al Notes index.
 
 ### Validation recorded
 
-- Verified the published #142 closeout and local runner, evaluator, rubric and source receipts.
+- Read the published account at its pinned revision, verified the outside branch head, and read Betty's recorded Chronos milestone on #142.
 
 ### Limitations and blocked checks
 
-- Exact reproduction requires authorized private packet and result access. Historical Sprint 4 and independent review remain NOT_RUN.
+- The account describes Judge's own work. Historical Sprint 4 and independent semantic review remain NOT_RUN.
 
 ### Next steps
 
-- Betty records the smoke-test milestone in Chronos project history and resumes runnable #142 work with the archived candidate and existing gates.
+- Betty continues the sprint on #142 under the existing instructions and custody gates.
 
 ## Use this ZIP in your repository
 

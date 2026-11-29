@@ -137,3 +137,14 @@ source and question selection before exposure to the detailed diagnostic.
 [Note 0022](0022-algorithmic-fame-smoke-milestone.md) records the blinded
 Algorithmic Fame smoke-test milestone, reproduction steps, and historical
 sprint continuation.
+
+**Outside Judge account · 2026-11-29.** Mitchell published the
+[Judge's first-person account](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/228d715e2c945e681e6f2b80016d3a25b8685ecc/outside-judge-experiment/OUTSIDE-JUDGE.txt)
+as a companion to note 0022. The account is signed Outside Judge (Codex).
+It describes judging one blinded answer at a time, checking the cited
+coordinates and the full claim, recording uncertainty, and sealing the
+first judgment before any follow-up. It contains no private evidence or
+scores. Betty's [Chronos checkpoint](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/37bc08115d1ecbdf4562eb9193c48cf6329f9cac/evaluation/archival-inspection/historical-reading-0020/BETTY_NOTE.md)
+links the recorded smoke-test seal and reveal. The Judge's account adds
+participant testimony. Historical Sprint 4 and independent semantic review
+remain `NOT_RUN`.
