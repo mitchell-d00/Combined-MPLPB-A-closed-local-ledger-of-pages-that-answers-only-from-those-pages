@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `7393e3a7ea6b05b96f45df79d48bfcf709234537` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `3495c2ddae8ab6c799fd7167888af773793b7f19bfb148d0f0c6570a4aabc6e8`.
+Base commit: `024f22fb3a93c327628691ff82f956d0ee5eb029` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `595312b3052427d2864b4d237c282ec43096e1814461cbee3327b9a948e567c4`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,26 +15,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Pantheon-03. Keep both verified memorandum links working as the collection grows. Read Al Note 0025, reproduce 22 to 23, freeze the held packet, and preserve original historical scores and separate tracks.
+Catch up through Al Note 0031. Freeze and run 0030 original-byte readback before starting the connected collection experiment.
 
 ### Implemented scope
 
-- [Pantheon-03 Betty Note](evaluation/archival-inspection/pantheon-03/BETTY_NOTE.md).
-- [Pantheon-03 results, application and preservation](evaluation/archival-inspection/pantheon-03/RESULTS.md).
+- [Original-byte Betty Note](evaluation/archival-inspection/connected-collection/byte-readback/BETTY_NOTE.md).
 
 ### Validation recorded
 
-- Pinned main, verified unchanged released reader source paths, froze corpus prefixes and boundary controls. Held packet hashed before implementation.
-- Baseline reproduced both direct links at 22 and reference scan withholding at 23. Candidate exact links 12/12 across six tiers, development 30/30, non-target preservation 150/150 and separate historical 22/22 plus seam rows 22/22.
-- Verified held hash after candidate pin and archive, then recorded candidate and release first fresh 6/6 each. Historical 22 native and seam rows matched. Four exact matching memo candidates at every one of the six scale tiers.
+- Verified existing Concordance and Argus PR pins and froze original bytes, exact witness ranges and detached expected outcomes.
 
 ### Limitations and blocked checks
 
-- Routing only. PR #142, literal proof, LOC-30, two-link composition, Wampus and held Sprint 4 remain separate. Production dispatch stays inactive.
+- Lab only. Authentic-source transfer, #147 held and production dispatch are separate.
 
 ### Next steps
 
-- Verify exact-head checks, then merge a qualifying candidate and verify live deployment. Preserve other study dispositions.
+- Run 0030, retain and pin its first receipt. Proceed to 0031 only if both raw witness obligations pass.
 
 ## Use this ZIP in your repository
 
