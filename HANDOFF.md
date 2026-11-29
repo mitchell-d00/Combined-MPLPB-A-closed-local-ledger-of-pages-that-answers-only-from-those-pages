@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `6b302f8a8b46ab468fdfcaad901700f56215241d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `536665acec068f1ada64dbb8d5e6a1da971469653013a613fc976462e90f6782`.
+Base commit: `2c3e2117f511e69e9369577e2750d44749b8cc59` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `abe51af63530b6117ba9f1207591362e712aae60b1082e6ead2057ec022a9b30`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,32 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run one authentic-source Concordance test, then merge the verified lab work. Freeze one small archival packet. Compare three paths. Merge #149 first, then #150.
+Test one publisher-reference adapter under Al Note 0032. Score printed pointer recognition first. Compare released ranking, hints off and hints on on a new authentic packet and a fixed read budget. Repeat the late duplicate.
 
 ### Implemented scope
 
-- [Original-byte Betty Note](evaluation/archival-inspection/connected-collection/byte-readback/BETTY_NOTE.md).
-- [Connected collection Betty Note](evaluation/archival-inspection/connected-collection/resume/BETTY_NOTE.md).
-- [Connected collection first result](evaluation/archival-inspection/connected-collection/resume/RESULTS.md).
+- [Publisher-reference lab freeze](evaluation/archival-inspection/concordance-publisher-01/PROTOCOL.md).
+- [Pinned lab candidate and resume commands](evaluation/archival-inspection/concordance-publisher-01/BETTY_NOTE.md).
+- [First result and artifact hashes](evaluation/archival-inspection/concordance-publisher-01/RESULTS.md).
+- [Read-only byte audit and supplemental guard results](evaluation/archival-inspection/concordance-publisher-01/SUPPLEMENT.md).
 
 ### Validation recorded
 
-- Verified existing Concordance and Argus PR pins and froze original bytes, exact witness ranges and detached expected outcomes.
-- First readback matched both exact original and canonical witnesses. Wrong occurrence and same-visible-text stale revision withheld, revised receipt was checked, and d157 TEI remained fragment-only.
-- Pinned both passing original-byte witnesses and froze separate connected collection case inputs, stages and budgets before implementation.
-- All nine connected cases passed. Fresh processes revalidated exact raw witness dependencies. Pointer ambiguity and changed snapshots stopped. Chronos kept date roles separate. Actual interruption and simulated effect denial passed with zero executor attempts.
-- Active dependency-byte verification retained 9/9 on unchanged inputs. A changed adapter with identical eligible sources withheld at checkpoint_dependency_changed before native proof.
-- #149 at 5970b75a passed all 12 exact-head checks. The original-byte receipt reproduced exactly. The merged tree at 7d63e55f matched the checked source tree, with 21 remote paths verified.
-- Separate authentic transfer missed its discovery threshold. Released ranking 6/6; both chunk arms 3/6; all native outputs claim-free. Both synthetic late-duplicate routes passed.
+- Pinned the consumed exact pointer and separate nine-record archival packet, detached score, fixed layout, budget and synthetic mutation expectations before implementation.
+- Recognition freeze rejected extra printed reference reports. The raw focal pointer resolved in the intact state and withheld in the four modified target states.
+- Discovery 10/10 released, 6/10 hints off, 8/10 hints on, zero claims and execution failures. Discovery gate missed. Both first synthetic guards stopped before insertion.
+- Diagnosed the failed synthetic precondition from generated URL headings and the oversized guard chunks under the archival cap. Prospective supplemental setup uses relative synthetic IDs and the original 63000-character navigation cap.
+- All four reported publisher tags verified against frozen original XML. The 113-to-114 focal disposition matched across all five states. The original frozen score and authentic miss are preserved.
+- Both synthetic-only replay controls admitted one initial publisher hint and demonstrated exact native success parity, source-change withholding, then ambiguity on a fresh census of two targets. Four existing native link checks passed.
+- Verified #150 Pages publication completed. The publisher adapter remains lab-only.
 
 ### Limitations and blocked checks
 
-- Lab only. Authentic transfer remains open. #147 fresh stays sealed and NOT_RUN. Flat reader and production dispatch are outside this change.
+- Lab only. Same-operator evaluation. Argus-01 fresh sealed and NOT_RUN.
 
 ### Next steps
 
-- Reproduce both archived scores and fresh-process resume from a clean checkout of #150 after retargeting to main. Verify exact-head checks and all changed remote bytes, then merge if they pass.
+- Recover the first score and guard receipts via the pinned Betty Note. Keep the authentic transfer gate open. Any further adaptation or discovery comparison needs a separate prospective freeze.
 
 ## Use this ZIP in your repository
 
