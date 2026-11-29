@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `6fcede931365dd8d1992eb611d3e2442c15ee033` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `bcb132c8a2585fa8ceda6403ca56d1f1f2e670fb1286150f4537aa1439c2d54c`.
+Base commit: `6a4e11c33f6284d14534ac485a6f7e77294bc772` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `18afb45542cbf88c6e1466908a5fc7abc61cc929f6dd1c81cc5340d2c09d693b`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Betty’s next test should ask: “Which document does this editorial note point to?” Then verify the pointing passage and target passage. A supported answer would establish the editors’ reference. The original writer’s intention would remain unresolved. Yes let’s set that to path
+Give her next sprint I want to figure it out
 
 ### Implemented scope
 
-- Al Note 0034 sets a narrow native editorial-reference query and proof experiment with separate interpretation and verification traces.
+- Al Note 0035 assigns a bounded diagnosis of unfamiliar editorial wording and a conditional one-rule reader sprint.
 
 ### Validation recorded
 
-- Verified main 895b2f4c, the #153 first stopping stages, the Document 113 publisher pointer from #151 and #152, and the shipped memorandum-response contract.
+- Verified shipped main 824d28ce, Betty’s #155 report at 021f0d21, and the three shipped whole-question forms and existing proof checks.
 
 ### Limitations and blocked checks
 
-- The experiment is proposed and unrun. #153’s scores and failed discovery gate stay pinned.
+- The cause of each wording miss and the native proof result on a meaning-preserving alternate question are unmeasured. Keep the original transfer grade.
 
 ### Next steps
 
-- Betty freezes the original case, contrasting controls and held variants and traces the released reader before extending one rule.
+- Betty runs paired wording diagnostics in approved custody, freezes one general change if justified, and stops at any separate proof blocker.
 
 ## Use this ZIP in your repository
 

@@ -206,3 +206,6 @@ comparison of released search with and without a Concordance follow-up.
 
 [Note 0034](0034-native-editorial-reference.md) scopes the next native
 question and proof experiment for an explicit editorial reference.
+
+[Note 0035](0035-editorial-question-transfer-diagnosis.md) assigns a
+meaning-preserving wording diagnosis after the first editorial transfer miss.
