@@ -29,3 +29,24 @@ Run it against an incomplete first-only checkpoint at the same ledger path. It w
 ## Dependency revalidation checkpoint
 
 The worker now checks [released and adapter file hashes](DEPENDENCIES.json) and binds the active dependency identity in its checkpoint. The [follow-up replay](evidence/dependency-reverified-score.json) again matched 9/9. A byte-only change to the exported navigation adapter withheld before a second native call even though the eligible snapshot remained identical. The first output archive remains separately pinned. No change to the resume command or production runtime.
+
+## Ordered merge checkpoint
+
+PR #149 merged first at `7d63e55f2ccee84a98277b7ccf11d0cfa666b318`.
+Its twelve exact-head checks passed. Local original-byte replay reproduced
+the first receipt byte for byte. The merged tree matched the checked head,
+and all 21 changed paths passed public readback on both pins.
+
+PR #150 now targets main. Its remaining diff carries only the connected
+lab implementation, retained outputs and lab documentation. The exact
+head requires hosted checks, remote byte readback and clean-checkout
+reproduction of both archived scores and the first-to-resume comparison.
+The resume commands above apply unchanged.
+
+The separate [authentic freeze](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/8c570059e50af341f5c1a69ef745090fed5c303c/evaluation/archival-inspection/concordance-authentic-01/FREEZE.json)
+missed its discovery threshold. Released ranking found 6/6 exact witnesses;
+hints off and on each found 3/6 with zero hint entries. All nine native
+executions withheld without claims. The separate synthetic late-duplicate
+replay withheld in flight and again on a fresh read with two eligible
+targets. Authentic transfer stays open. The flat reader, the sealed #147
+fresh packet, and inactive production dispatch retain their original scope.
