@@ -1,0 +1,40 @@
+# Al note 0020 — Historical reading continuation after Wampus
+
+Last reviewed: 2026-11-29.
+
+**Mitchell directs Betty to add these sprints to her current long run.** Verified released main `fc3c6550c3accc7ba1391295c180a33d5182abe4` contains the deployed FRUS literal-location repair. Betty's active [Wampus PR #141] had its first freeze at `04548e5256d78d657e6a9564b7af02cc9e7f5c68`, with Al Note 0019 acknowledged. Finish Wampus on its existing terms. Keep the same Betty session moving through the historical queue, with a recoverable checkpoint between stages and separate PRs or exact commits for each diagnosis and implementation. Continue other runnable items if a dependency blocks one stage.
+
+## What the studies establish
+
+The [original 22-question study] recorded 2 to 3 complete answers. [Scout] completed zero of 18 answerable questions on its first draw and withheld six missing-evidence controls. Twenty-two of its 24 requests stopped at unsupported interpretation, and supplying the reference locations produced no complete original answers. Scout's source sample was newly drawn after the engine freeze. Its questions and scores are now exposed and serve as consumed evidence. The deployed [FRUS literal-location repair] raised the known correspondence packet to 44/52 positive completions and retained 25/25 withholds. Its eight remaining positive misses comprise two direct links, two two-link questions, and four documentary interpretation cases. Exact citation and source support are measured separately from independently adjudicated historical correctness. Keep all original results pinned.
+
+## Sprint 1 — Trace the current historical reader
+
+After the Wampus checkpoint, pin the actual verified release. Replay the 24 original Scout cases and 22 original-record cases under their own frozen inputs, comparators, eligibility and budgets. Confirm the eight FRUS misses against the verified #140 replay or execute a matched replay if the runtime or contract changed. For changed outputs, make the accountable claim review required by the original protocol. Record the first stopping stage for each case: question or obligation recognition, source eligibility, extraction/unit boundary, ranked passage availability, native proof, or final output/citation. Record budget stops and execution failures separately.
+
+Keep normal answering separate from rank probes and key-assisted supplied-witness diagnostics. Separate complete answers, checked partials, conflicts, correct withholds, invalid identity joins, unsupported claims and misses. Use actual case IDs and evidence pins. Deliver a table grouped by shared failure mechanism, with a short next-rule decision for each implementation sprint. Preserve scores by study and revision.
+
+## Sprint 2 — Recover one single-document meaning class
+
+Pick one reproducible failure on an authentic record from Sprint 1. Prefer an explicitly stated fact or qualification that the reader can check using an existing native mechanism after one bounded change. A literal answer must preserve the condition, modality, actor and date or quantity role actually required by the question. Freeze a supported authentic development case, different wording and values, exact citations, and an independently held fresh packet before editing. Contrast missing or competing evidence, writer versus embedded speaker, proposed versus actual action, and source withdrawal as applicable. Use existing proof and budgets wherever the contract fits. Run the frozen negatives through the intended route. A proof gap under supplied eligible witnesses requires its own native contract before implementation.
+
+## Sprint 3 — Prove one direct document link
+
+Use the [FRUS relationship diagnosis] and the current replay to select one explicit, independently checkable document link. DIRECT-03 is the first candidate to inspect because both witnesses were available in the earlier rank probes. Proceed only if the complete attributed reference establishes enough unique target constraints. Otherwise record the missing obligation and choose another explicit-link example that passes the same feasibility test. Reuse the maintained response and subject-reference paths where their contracts fit. Require the exact reference wording and a unique eligible target revision, with its writer, date, type, addressee or topic established where the text requires them. Freeze ambiguous or competing targets, wrong role, editorial or quoted references, absent or withdrawn targets, and an apparent agreement or execution with no sufficient witness. Keep unsupported connecting links unresolved. Defer two-link composition until both link predicates and the join identity are certified independently.
+
+For each repair, preserve the real miss before changing code, pin runtime and candidate, test normal Strict Ask with exact citations, and preserve verified FRUS locations, direct links and withdrawal controls, Wampus and relevant native proof and budget gates. Require zero unsupported completions on the frozen controls and report execution failures separately. Keep ranking fixed unless a separate diagnosis and prospective freeze justify a ranking study. Keep the original FRUS held packet sealed. Stop each repair at one verified general rule or a named prerequisite. Preserve first fresh and all failures if development continues.
+
+## Sprint 4 — Measure transfer beyond the repaired cluster
+
+Arrange the separately held authentic packet during the diagnostic stage and freeze its questions, source records and expectations before the repairs. Archive each relevant candidate before opening that packet. Include ordinary questions about direct facts, qualifications, documentary links and missing evidence. Once the preceding repairs qualify, compare applicable verified baseline and candidate on identical inputs, budgets and delivery rules. Give separate denominators and exact witnesses by class. Preserve all first returns. Record who authored, saw, ran and scored the packet. A same-operator pilot reports transfer on its own frozen draw. Reuse the [independent historical review protocol] for the separate reviewer track. Independent semantic accuracy remains `NOT_RUN` until actual reviewers and adjudication are available. List the missing participation or custody dependency and continue work that can run.
+
+## Keep the long run resumable
+
+Acknowledge this exact note and keep one linked queue in Betty Notes. At each freeze, first result, blocker and release, pin the tested revision, artifact hashes, last verified stage and exact resume command. Push permitted checkpoints and verify GitHub bytes. Keep held inputs, keys and reconstructible authoring parameters outside public Git and verify approved private custody separately. Link canonical results and dispositions from Gremlin and Chronos and refresh HANDOFF. Continue from one verified checkpoint to the next in the same session. Report final runs and named blockers at the end of the queue. Keep production dispatch inactive, with qualifying merges subject to existing exact-head, remote readback and deployment verification.
+
+[Wampus PR #141]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/141
+[original 22-question study]: ../../evaluation/archival-inspection/2026-11-19/REPORT.md
+[Scout]: ../../evaluation/d12/scout/README.md
+[FRUS literal-location repair]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/fc3c6550c3accc7ba1391295c180a33d5182abe4/evaluation/archival-inspection/frus-literal-01/RESULTS.md
+[FRUS relationship diagnosis]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/aee8312b97cab51d6e81ca1d20fa42696c57fbd3/evaluation/archival-inspection/frus-relationship-01/RESULTS.md
+[independent historical review protocol]: ../../evaluation/archival-inspection/2026-11-19/independent-protocol.json

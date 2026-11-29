@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-29.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -126,3 +126,7 @@ F05 dispositions.
 [Note 0019](0019-wampus-generic-source-adjunct.md) scopes the Wampus Cat
 generic source wording repair and preserves the distinct named-attribution
 boundary.
+
+[Note 0020](0020-historical-reading-continuation.md) appends four historical
+reader sprints to Betty's active Wampus run and records the continuation and
+evaluation boundaries.

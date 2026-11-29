@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `d2d61f4a7e829615432810f362326635ffee00e1` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `5ede520bd76786131de010bbfbcfbcd885793fbb6263ee9c91b60ceb747991af`.
+Base commit: `f580f0351c4730725a2a6e424d30f196b7fd1289` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `44cce0e0a4aac955620c7880697cb6ae96cec266ca65bcf8c75d68cb5f5b5b16`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Give Betty her next sprint.
+Add sprints to Betty to address it. Let her add it to that in a long run.
 
 ### Implemented scope
 
-- Coordinates the bounded Wampus Cat generic source wording reader sprint through Al Note 0019.
+- Coordinates four historical reading sprints after the existing Wampus checkpoint through Al Note 0020.
 
 ### Validation recorded
 
-- Verified PR #140 release and deployment, open PRs and PR #139's Wampus diagnostics. Locally reproduced the three published Wampus outcomes with equivalent synthetic inputs on released source.
+- Verified deployed #140, Betty's active #141 preimplementation checkpoint, original historical and Scout studies, and pinned FRUS diagnosis.
 
 ### Limitations and blocked checks
 
-- Wampus implementation and frozen candidate runs belong to Betty. Bunyip F05 and the remaining FRUS cases retain their existing dispositions.
+- New historical replays, repairs and transfer results belong to Betty. Independent semantic assessment remains NOT_RUN.
 
 ### Next steps
 
-- Betty acknowledges note 0019, opens a separate reader PR and freezes development, controls, preservation and held fresh before editing.
+- Betty completes the current Wampus sprint and continues in the same session with historical baseline, one documentary interpretation repair, one direct link repair, and an authentic held transfer check.
 
 ## Use this ZIP in your repository
 
