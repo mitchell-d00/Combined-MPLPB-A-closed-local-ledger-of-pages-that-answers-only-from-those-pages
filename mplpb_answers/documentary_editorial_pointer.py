@@ -1,9 +1,11 @@
 """Verify an explicit editorial pointer in one numbered FRUS edition."""
+from itertools import islice
 import re
 
 from . import documentary_reference_index
-from .documentary_response import _MAX_CHARS, _MAX_LINES
-from .documentary_verify import citation, context_ranges
+from .documentary_response import _DAY, _HEADER as _MEMO_HEADING, _MAX_CHARS, _MAX_LINES, _named_writer
+from .documentary_verify import _date_value, citation, context_ranges
+from .ordinary_questions import editorial_memo_scope
 from .passage_admission import Budget
 from .source_attribution import unqualified_span
 
@@ -56,9 +58,55 @@ def _pointer(record, body, ranges):
     return None
 
 
+_MEMO_DATELINE = re.compile(rf"[A-Za-z][A-Za-z .'-]{{1,70}}, (?P<date>{_DAY})\.?")
+
+
+def _printed_role_matches(label, requested):
+    named = re.search(r' \(([^()]+)\)$', label)
+    return _named_writer(label, requested) or (named is not None and _named_writer(named[1], requested))
+
+
+def _matches_memo_scope(record, body, scope, written):
+    lines = list(islice(re.finditer(r'[^\n]+', body), 5))
+    if len(lines) < 4:
+        return False
+    heading = _MEMO_HEADING.fullmatch(lines[0][0])
+    if heading is None or not heading['number']:
+        return False
+    if (not _printed_role_matches(heading['writer'], scope['author'])
+            or not _printed_role_matches(heading['recipient'], scope['recipient'])):
+        return False
+
+    start = 2 if lines[1][0].startswith('Editorial note: Source: ') else 1
+    printed = lines[start:start+3]
+    if len(printed) != 3 or printed[1][0] != 'SUBJECT' or printed[2][0].casefold() != scope['subject'].casefold():
+        return False
+    dateline = _MEMO_DATELINE.fullmatch(printed[0][0])
+    actual = _date_value(dateline['date']) if dateline else None
+    if (not actual or actual['year'] is None
+            or any(actual[key] != value for key,value in written.items() if value is not None)):
+        return False
+    ranges = context_ranges(record)
+    return all(unqualified_span(record, body, *line.span(), ranges=ranges)
+               for line in (lines[0], *printed))
+
+
+def _source_candidates(addresses, goal, scope, written):
+    if goal is not None:
+        return [entry for entry in addresses if entry[2]['number'] == goal['number']]
+    matched = [(record, body, address) for record, body, address in addresses
+               if _matches_memo_scope(record, body, scope, written)]
+    if len(matched) != 1:
+        return matched
+    title = matched[0][0].title
+    return [entry for entry in addresses if entry[0].title == title]
+
+
 def verify(index, max_passages, max_chars):
     goal = next((m for form in _REQUESTS if (m := form.fullmatch(index.question.strip()))), None)
-    if goal is None:
+    scope = editorial_memo_scope(index.question) if goal is None else None
+    written = _date_value(scope['written']) if scope else None
+    if goal is None and written is None:
         return None
 
     support = {'scope':'publisher_editorial_reference', 'source_support_claims':0,
@@ -71,14 +119,16 @@ def verify(index, max_passages, max_chars):
         support['editorial_stage'] = stop
         return 'abstain', 'reference_scan_budget' if stop == 'scan_budget' else 'reference_index_unverified', result
     addresses = [(record, body, _address(record)) for record, body in bodies]
-    sources = [(record, body, address['edition']) for record, body, address in addresses
-               if address['number'] == goal['number']]
+    sources = _source_candidates(addresses, goal, scope, written)
     support['eligible_reference_count'] = len(sources)
+    if scope is not None:
+        support['source_selector'] = 'printed_memorandum_fields'
     if len(sources) != 1:
         return 'abstain', 'editorial_source_unverified', result
-    (source, source_body, edition), = sources
+    (source, source_body, address), = sources
+    edition = address['edition']
     ranges = context_ranges(source)
-    source_heading = _printed_heading(source, source_body, goal['number'], ranges)
+    source_heading = _printed_heading(source, source_body, address['number'], ranges)
     if source_heading is None:
         return 'abstain', 'editorial_source_unverified', result
 

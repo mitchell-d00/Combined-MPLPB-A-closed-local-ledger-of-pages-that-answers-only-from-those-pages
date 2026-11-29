@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e9645fb020ca95aa33dc4e6ca8108e8b45f6e715` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `105ccce7c8e2c2819da2c74ed41e0df2f0a0b542a37f25b80653310d9e9d2af1`.
+Base commit: `874a4d523a6a5d464b000ec196e78d66a54cfd00` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `1a1f3cbd028b36f3dbe57a8f96739d88962fbd691a1252ffff9d2a58dd6ca25b`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,31 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Clear #154’s documentation gate while preserving frozen protocol bytes. Rerun the exact-head checks and verify readback before merge and deployment. Run a separate frozen authentic editorial-reference transfer test.
+Diagnose the three #155 misses with faithful wording pairs and fixed source state and budgets. Preserve every first grade. If justified, isolate one parser rule and compare a separate fresh packet.
 
 ### Implemented scope
 
-- [Native editorial pointer freeze](evaluation/archival-inspection/editorial-pointer-01/PROTOCOL.md).
-- [Document 113 baseline trace](evaluation/archival-inspection/editorial-pointer-01/known-trace.json).
-- [Bounded candidate and replay commands](evaluation/archival-inspection/editorial-pointer-01/BETTY_NOTE.md).
-- [First score and custody receipt](evaluation/archival-inspection/editorial-pointer-01/RESULTS.md).
-- [Release gate disposition](evaluation/archival-inspection/editorial-pointer-01/BETTY_NOTE.md).
+- [Editorial wording protocol](evaluation/archival-inspection/editorial-memo-scope-01/PROTOCOL.md).
+- [Consumed diagnostic receipt](evaluation/archival-inspection/editorial-memo-scope-01/evidence/diagnostic-receipt.json).
+- [Candidate scope binding and resume commands](evaluation/archival-inspection/editorial-memo-scope-01/BETTY_NOTE.md).
+- [First development and fresh results](evaluation/archival-inspection/editorial-memo-scope-01/RESULTS.md).
 
 ### Validation recorded
 
-- Verified both exact eligible witnesses at native index time. Released Strict Ask stopped at interpretation_unsupported before native proof or retrieval. Froze twelve cases, budgets, exact citation grading, and private custody before modifications.
-- Released comparison withheld all twelve with interpretation_unsupported. Existing native memorandum links and absent-target control behaved as recorded. Four existing documentary link tests passed.
-- Candidate returned 3/3 authentic scoped answers, 9/9 claim-free controls at the intended stage, zero unsupported claims and zero execution failures.
-- The two existing links and their absent-target control matched exactly. Four existing native link tests passed on baseline and candidate. Retained private score and raw outputs verified by archive extraction.
-- Identified the frozen protocol’s current-guide review-marker mismatch and the first report’s missing historical hash. Registered both as historical with their exact original SHA-256 values. Runtime and first score bytes remain on their tested pins.
+- Two faithful canonical rewrites proved their references on the released reader with exact three-span citations. A third request requires corroboration of a specific proposal and has no faithful pointer-only rewrite. The original #155 score is retained.
+- Verified independent fresh seal for two authentic positives, withdrawal and author attribution. Kept the questions and key in private custody. Released baseline withheld on all 15 development cases.
+- Implemented only the descriptive memorandum source binding. Existing verifier witnesses, ranking and budgets remain unchanged. Held questions and witness key were unopened at implementation.
+- Development reached three exact positives and twelve frozen control stages, with preserved ranking. The original twelve #154 answers, three earlier memorandum contracts and four native link tests passed.
+- On the independently sealed fresh packet, both positives stopped at recognition. A quoted subject failed the literal slot and a two-sentence antecedent remained unbound. Both controls withheld; the withdrawn target stage was unreached. Zero unsupported claims and failures.
+- Retained the private raw returns and detached grades. No fresh-informed runtime change.
 
 ### Limitations and blocked checks
 
-- One native question family. Publisher fragment provenance and canonical answer coordinates are distinct. No independent reviewer. Production release remains at main.
+- The new scope is a printed dated memorandum selector for one outgoing editorial reference. No footnote-anchor or corroboration expansion. No production activation.
 
 ### Next steps
 
-- Verify this exact head remotely and wait for all release gates. Merge and verify Pages if they pass. Run a separate authentically sourced frozen transfer comparison against released main and the unchanged candidate runtime.
+- Keep the candidate draft and retain the exact first results. Recover the raw archives under workspace custody using the pinned commands.
 
 ## Use this ZIP in your repository
 
