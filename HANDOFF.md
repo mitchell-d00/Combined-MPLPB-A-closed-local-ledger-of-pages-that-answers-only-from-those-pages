@@ -4,8 +4,8 @@ Last reviewed: 2026-11-29.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `7bd717b7641271fa02b241dbe448072adf34284a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `1e27a5579c2cecdb79c765199281255e04c18c8453e70cbcaaf8e50f71252dc5`.
+Base commit: `60b4dcf5862d59f0dd4ba71ea41096e46e48d89a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `96db5e53c9f488a2fc86533a51593b407498a93ba2ff13b645a539e10e99baa8`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -31,6 +31,7 @@ Published Al Note 0036 at 77cd196f294de9a93acbb7d534e171c789ff03bd. #156 stays d
 - Both selected pointers and eligible target headings were in the index. Both requests abstained at interpretation with no rank calls, native proposals, claims or execution failures.
 - Source-unit observation inspected all 1,658 canonical source characters in 17 units. Neither note number or original locator mapping reached native fields.
 - Replayed all twelve #154 contracts and three earlier memorandum and absent-target contracts with exact parity. Four existing native documentary link tests passed.
+- Rebuilt all three publisher fragments and the canonical and auditor spans byte-for-byte from the pinned volume. Extracted and compared first raw and score bytes from local private custody and reproduced the detached score.
 
 ### Limitations and blocked checks
 
