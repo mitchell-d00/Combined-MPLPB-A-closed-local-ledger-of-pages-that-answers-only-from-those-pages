@@ -2,6 +2,7 @@
 import re
 
 from . import documentary_reference_index
+from .body_text import body_text
 from .documentary_response import _MAX_CHARS, _MAX_LINES
 from .documentary_verify import citation, context_ranges
 from .passage_admission import Budget
@@ -68,7 +69,9 @@ def _selected_pointer(record, body, ranges, note):
     ref, = note['references']
     start, end = note['canonical_characters']
     match = _FOOTNOTE_POINTER.fullmatch(body[start:end])
-    if not match or not unqualified_span(record, body, start, end, ranges=ranges):
+    if (not match or not note.get('editorial_scope_verified')
+            or body_text(record.body_html) != body
+            or any(a < end and b > start for a, b in ranges)):
         return None
     a, b = match.span('pointer')
     span = [start + a, start + b]

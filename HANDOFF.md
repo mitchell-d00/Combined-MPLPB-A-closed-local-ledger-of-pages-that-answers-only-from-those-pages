@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b6f10905911043e1582f4d06ef9a4d1472afe51a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `53e272a719800f50739dfa806e964050b039e89152cac93f5d7bcc232f170c14`.
+Base commit: `14ffb759f543aa31b6b923c0325047a8568e914d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `53dcda67926240ca3174223b2d5c138fb0dfa2d0df1bde70a21977f795bf724f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,32 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Betty, Mitchell authorizes the next bounded lab run. Test native transfer after the importer repair. Compare old versus repaired mapper on identical #162 native bytes and exact matching inputs. Freeze both arm archives, source-selection rule, exact spans, stops and detached keys before execution. Include wrapped and compact positives, pointerless note, swapped receipt with identical text, and absent or duplicate target controls that reach target verification. Preserve compact and Document 21, prior #162 held material and first results. Score importer and native separately. Stop after the first comparison. Push a recoverable checkpoint and record the pins, seals, scores and exact resume command with production dispatch inactive.
+Betty, Mitchell authorizes the next bounded lab run. Test whether a verified numbered footnote can keep its own documentary scope. Start from the #165 result at fe21104a7126a8cc8d50e6d4688fa4d8a60ab75b; reader e1a533806c39efd21ecaa291934c88f76c71cd20 and mapper 91c0901d1ee24ea4a1571e25767166b57ac5a0a7. Freeze and reproduce the public compact miss and contrasted scope controls, prove the source boundaries, and change only the selected-numbered-footnote path if justified. Preserve all published preservation cases and old held material. Pin and archive a qualifying candidate before separate fresh evaluation. Publish the first result or named blocker and read back a Betty checkpoint. Production dispatch stays inactive.
 
 ### Implemented scope
 
-- [Frozen comparison](evaluation/archival-inspection/editorial-footnote-transfer-01/PROTOCOL.md).
-- [Runtime archives](evaluation/archival-inspection/editorial-footnote-transfer-01/ARCHIVES.json).
-- [Packet seals](evaluation/archival-inspection/editorial-footnote-transfer-01/FREEZE.json).
-- [Betty Note](evaluation/archival-inspection/editorial-footnote-transfer-01/BETTY_NOTE.md).
-- [First comparison and held acceptance](evaluation/archival-inspection/editorial-footnote-transfer-01/RESULTS.md).
-- [Detached readback and hashes](evaluation/archival-inspection/editorial-footnote-transfer-01/evidence/checkpoint.json).
+- [Protocol](evaluation/archival-inspection/editorial-footnote-scope-01/PROTOCOL.md).
+- [Exact frozen packets and runtime](evaluation/archival-inspection/editorial-footnote-scope-01/FREEZE.json).
+- [Betty Note](evaluation/archival-inspection/editorial-footnote-scope-01/BETTY_NOTE.md).
+- [Exact public governing-context readback](evaluation/archival-inspection/editorial-footnote-scope-01/evidence/diagnosis.json).
+- [First outcomes and named stop](evaluation/archival-inspection/editorial-footnote-scope-01/RESULTS.md).
+- [Archive and custody receipt](evaluation/archival-inspection/editorial-footnote-scope-01/evidence/checkpoint.json).
 
 ### Validation recorded
 
-- Selected seven new public-source cases and received a separate agent-sealed fresh packet of three. Verified both archive byte manifests and confirmed only the mapper differs.
-- The old and repaired ZIPs each contained 147 files. Only the mapper differed. Ran the same primary, fresh and preservation inputs with exact archived #162 native bytes.
-- Repaired produced seven public and three fresh verified receipts. Repaired passed one of two public positives, all five public control stages, both fresh positives and the fresh control. No incorrect binding, unsupported completion or execution failure.
-- All 12 Document 21 mapper and 12 native preservation cases matched in both arms. The fresh wrapped positive had an actual old-arm whitespace divergence, an exact repaired trace and exact native citations.
+- Sealed the new primary contrasts and a separately authored fresh packet. Verified the baseline archive and consumed public packet hashes.
+- Reproduced the public compact miss at pointer verification. Proved the earlier original example cue was in a closed, separate XML paragraph with one exact canonical line.
+- Only the selected numbered-note path changed. Candidate passed both public positives, all five public controls, the separate-p synthetic positive and all five scope controls. The latter include quoted, reported, same-paragraph, ambiguous and open-quote cases.
+- Preserved twelve #161 mapping and twelve #162 native contracts, twelve original #154 editorial and three memorandum checks. All 120 documentary and 19 maintenance tests passed.
+- The candidate archive was pinned and verified before opening the separately authored fresh packet. Both first fresh arms stopped at publisher_revision_mismatch. Sealed XML digest matches; corpus original_ref and stock projector PIN differ.
 
 ### Limitations and blocked checks
 
-- Overall acceptance held at the separate public compact case. Its proof stopped at the unchanged META prefix guard during pointer verification in both arms. #162 original held material remained sealed. No runtime editing or dispatch.
+- Development and preservation passed. Final acceptance held before native fresh execution because of the frozen packet provenance contract. Older held packets and first outcomes remain closed.
 
 ### Next steps
 
-- Recover first responses and detached grades from the Betty Note. Stop at the first comparison; any native compact guard work requires a separate direction and freeze.
+- Resume by reproducing archives and detached scores using the Betty Note. Stop at the named blocker; a new transfer requires a separate authorized freeze.
 
 ## Use this ZIP in your repository
 
