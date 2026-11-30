@@ -365,3 +365,6 @@ prompt and first return and indexes the earlier Charon prompts.
 
 [Note 0044](0044-temporary-gitlab-lab-custody.md) records Mitchell’s temporary GitLab
 custody method for blind runs and workspace recovery.
+
+[Note 0045](0045-tartarus-closeout-and-morning-handoff.md) records the Tartarus merge, open custody
+and recovery work, and Betty’s morning handoff.
