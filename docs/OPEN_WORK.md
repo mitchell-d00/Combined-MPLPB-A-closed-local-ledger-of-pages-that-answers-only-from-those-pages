@@ -1,6 +1,6 @@
 # Unfinished work and dated dispositions
 
-Last reviewed: 2026-11-29.
+Last reviewed: 2026-11-30.
 
 Reviewed main `fc3c6550c3accc7ba1391295c180a33d5182abe4` and the pinned
 open PRs linked below. The
@@ -52,6 +52,17 @@ applicable contract says so.
 | PROD-DISPATCH | Mitchell and Delivery · workflow authority | Local Git gate, readback and reservations studied in isolated lab, latest #132 boundary. | **Inactive**. No authorization or qualified production resource, identity, receipt or durability contract. | P2. Revisit only after explicit authorization and separately tested production boundaries. |
 | BROADER-COMPONENT-ROUTES | Product and Testing · optional classing and WorkStore | Direct import/reader and independent WorkStore routes documented in [package guide](PACKAGE_GUIDE.md). | **NOT_RUN** raw dump through sorting, reviewed admission and effect as one composed experiment. Existing tested parts are available. | P2. Freeze actual route and boundaries if Mitchell assigns integration. |
 | DESKTOP-MINIMAL | Product and Delivery · applications | Browser/native routes and existing Desktop bundle described in [distribution](PRODUCT_DISTRIBUTION.json). | **Open packaging**. Minimal desktop imports/data list unverified. Existing full distribution available. | P2. Pin dependencies and smoke the smaller package before claiming coverage. |
+
+## Argus-01
+
+The pinned [Argus-01 report] records functional preservation and a missed
+efficiency gate. The draft remains unmerged, and the flat route remains
+deployed. The original fresh packet stays sealed and `NOT_RUN` under its
+freeze. A separate possible use is tracked as [JANUS-001], a P2 proposal
+pending Mitchell’s selection.
+
+[Argus-01 report]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4613fc445afd3e8cafc79445a6ff59efadb46eb/evaluation/archival-inspection/argus-01/RESULTS.md
+[JANUS-001]: JANUS.md#janus-001--argus-at-a-different-scale
 
 Draft PR #119 retains the early lab plan, #128 retains Al notes, and #130
 retains the held native prerequisite. Current dated outcomes supersede

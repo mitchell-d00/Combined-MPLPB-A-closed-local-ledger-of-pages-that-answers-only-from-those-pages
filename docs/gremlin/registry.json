@@ -1,7 +1,7 @@
 {
   "schema": "gremlin-registry-v1",
-  "reviewed_on": "2026-11-29",
-  "inspected_revision": "fc3c6550c3accc7ba1391295c180a33d5182abe4",
+  "reviewed_on": "2026-11-30",
+  "inspected_revision": "824d28ce71aafeb69abed1d615cb6081c7aaf365",
   "departments": {
     "reader": {
       "label": "Deterministic reader",
@@ -430,6 +430,23 @@
         "evaluation/egyptian-gods/instruction-record-01/CONTRACT.md"
       ],
       "note": "Projects the checked instruction into an exact bound record and exercises Heka. Authorization and verification retain separate stages."
+    },
+    {
+      "id": "janus",
+      "label": "Janus Possible Paths Index",
+      "scopes": [
+        "project",
+        "experiment"
+      ],
+      "status": "developer register",
+      "paths": [
+        "docs/JANUS.md"
+      ],
+      "evidence": [
+        "docs/JANUS.md",
+        "docs/TRACK_WORK_AND_EVIDENCE.md"
+      ],
+      "note": "Tracks proposed development paths and links to their original evidence, with no execution or release authority."
     }
   ],
   "relations": [
@@ -995,6 +1012,61 @@
         "evaluation/archival-inspection/connected-collection/resume/FREEZE.json"
       ],
       "note": "Connected lab used the deployed native proof, pinned readback, Concordance ordering and Chronos traversal with real fresh-process resume. The outcome is read-only."
+    },
+    {
+      "from": "gremlin",
+      "to": "janus",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        "docs/JANUS.md",
+        "docs/gremlin/README.md"
+      ],
+      "note": "Maps the proposal register and its potential reuse."
+    },
+    {
+      "from": "chronos",
+      "to": "janus",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        "docs/JANUS.md",
+        "docs/chronos/catalog.json"
+      ],
+      "note": "Dates the Argus result and the separate JANUS-001 proposal."
+    },
+    {
+      "from": "janus",
+      "to": "handoff",
+      "kind": "depends_on",
+      "basis": "documentation",
+      "evidence": [
+        "docs/JANUS.md",
+        "docs/TRACK_WORK_AND_EVIDENCE.md"
+      ],
+      "note": "Uses Al and Betty Notes for versioned design and implementation handoffs."
+    },
+    {
+      "from": "janus",
+      "to": "reader",
+      "kind": "possible_reuse",
+      "basis": "proposal",
+      "evidence": [
+        "docs/JANUS.md",
+        "docs/OPEN_WORK.md"
+      ],
+      "note": "JANUS-001 could reuse exact witness, eligibility and snapshot checks."
+    },
+    {
+      "from": "janus",
+      "to": "study:archival-inspection",
+      "kind": "possible_reuse",
+      "basis": "proposal",
+      "evidence": [
+        "docs/JANUS.md",
+        "docs/OPEN_WORK.md"
+      ],
+      "note": "JANUS-001 could reuse public source and comparison tools from Argus and Pantheon."
     }
   ],
   "open_work": [
