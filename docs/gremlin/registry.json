@@ -485,6 +485,25 @@
         "evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md"
       ],
       "note": "A separately scoped approved destination remains unverified. The Betty Note distinguishes the blocker from private execution and lists the resume condition."
+    },
+    {
+      "id": "argus-pr-watch",
+      "label": "Argus relationship watch",
+      "scopes": [
+        "project",
+        "experiment"
+      ],
+      "status": "lab-only",
+      "paths": [
+        "docs/argus",
+        "test_tools/argus.py",
+        "tests/test_argus.py",
+        ".github/workflows/argus-pr-watch.yml"
+      ],
+      "evidence": [
+        "docs/argus/README.md"
+      ],
+      "note": "Reports changed and stale Gremlin relationship evidence by component at each submitted PR head."
     }
   ],
   "relations": [
@@ -1085,6 +1104,16 @@
         "evaluation/comparative-tests/tartarus-03/OUTCOME.json"
       ],
       "note": "The verified synthetic restore is a transport precedent. Private authorization, retrieval and denial still need their own run."
+    },
+    {
+      "from": "argus-pr-watch",
+      "to": "gremlin",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "test_tools/argus.py"
+      ],
+      "note": "Reads the Gremlin snapshots and checks their declared relationship evidence against the submitted head."
     }
   ],
   "open_work": [

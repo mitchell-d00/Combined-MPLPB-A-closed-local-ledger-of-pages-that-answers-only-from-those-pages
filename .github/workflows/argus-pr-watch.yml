@@ -1,0 +1,39 @@
+name: Argus PR relationship watch
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  argus:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pin and fetch the PR merge base
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARGUS_BASE: ${{ github.event.pull_request.base.sha }}
+          ARGUS_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          baseline=$(gh api "repos/$GITHUB_REPOSITORY/compare/$ARGUS_BASE...$ARGUS_HEAD" --jq '.merge_base_commit.sha')
+          [[ "$baseline" =~ ^[a-f0-9]{40}$ ]]
+          git fetch --no-tags --depth=1 origin "$baseline"
+          printf 'ARGUS_MERGE_BASE=%s\n' "$baseline" >> "$GITHUB_ENV"
+      - name: Check the relationship watcher boundaries
+        run: python -m unittest tests.test_argus -q
+      - name: Report changed and stale relationships
+        env:
+          ARGUS_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          python -m test_tools.argus --base "$ARGUS_MERGE_BASE" --head "$ARGUS_HEAD" --format markdown | tee -a "$GITHUB_STEP_SUMMARY"
