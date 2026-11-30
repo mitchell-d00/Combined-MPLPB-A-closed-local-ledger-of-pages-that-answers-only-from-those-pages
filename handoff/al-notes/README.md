@@ -59,6 +59,27 @@ own account.
 > experiment preserves what happened and informs the next design. This
 > documents how I work; its broader advantages remain open to comparison.
 
+### Subnote · Public reconstruction and reuse
+
+**Criticism → executable question → test → measurement → repair,
+restriction, removal, or reuse.**
+
+Public MPLPB should preserve enough permitted artifacts for another
+participant to reconstruct the work, challenge a result, change its scope,
+reuse a piece, or take it elsewhere. Keep the tested revision, setup,
+first results, and reasons for repairs, restrictions, and cuts together.
+Keep the reasons for rejection alongside the successful components.
+Those reasons give the next participant a starting point for a new test.
+
+A component can lose its original standing and still supply a mechanism
+for a narrower tool or a different task. Preserve the original grade and
+give the new use its own question and acceptance criteria. Argus missed
+the reader’s efficiency gate. [JANUS-001] retains staged review as a
+proposed use with a separate test. [Al Note 0039] records the handoff.
+
+[JANUS-001]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md#janus-001--argus-at-a-different-scale
+[Al Note 0039]: 0039-janus-possible-paths.md
+
 ## Roles and authority
 
 Al normally reviews evidence and proposes bounded next work. Publishing an Al
