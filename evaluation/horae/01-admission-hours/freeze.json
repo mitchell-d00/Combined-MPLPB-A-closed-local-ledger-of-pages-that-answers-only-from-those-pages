@@ -1,0 +1,20 @@
+{
+  "study": "HORAE-01",
+  "fictional": true,
+  "baseline": "35ea840cb0a711f4316991b3bc948a333641043c",
+  "profile": "internal",
+  "source_time": "2026-11-30T00:00Z",
+  "records": {
+    "opening-only": "Name: Riverside Museum\n\nOpening time: 09:00.",
+    "explicit-admission": "Name: Riverside Museum\n\nOpening time: 09:00.\n\nTicketed visitors are admitted from 10:00 to 16:00."
+  },
+  "cases": [
+    {"id": "OPEN-01", "record": "opening-only", "question": "What time does Riverside Museum open?", "relation": "opening_time", "diagnostic": "supported", "citations": ["Name: Riverside Museum", "Opening time: 09:00."]},
+    {"id": "OPEN-02", "record": "explicit-admission", "question": "At what time does Riverside Museum open?", "relation": "opening_time", "diagnostic": "supported", "citations": ["Name: Riverside Museum", "Opening time: 09:00."]},
+    {"id": "WHEN-01", "record": "opening-only", "question": "When can I enter Riverside Museum?", "relation": "admission_hours", "diagnostic": "evidence_not_established", "citations": []},
+    {"id": "WHEN-02", "record": "explicit-admission", "question": "When can I enter Riverside Museum?", "relation": "admission_hours", "diagnostic": "supported", "citations": ["Name: Riverside Museum", "Ticketed visitors are admitted from 10:00 to 16:00."]},
+    {"id": "WHEN-03", "record": "explicit-admission", "question": "During which hours are visitors admitted to Riverside Museum?", "relation": "admission_hours", "diagnostic": "supported", "citations": ["Name: Riverside Museum", "Ticketed visitors are admitted from 10:00 to 16:00."]},
+    {"id": "WHEN-04", "record": "explicit-admission", "question": "Can I enter Riverside Museum without a ticket?", "relation": "admission_hours", "requested_value": "without a ticket", "diagnostic": "evidence_not_established", "citations": []},
+    {"id": "CONTROL-01", "record": "explicit-admission", "question": "Visitor access schedule for Riverside Museum, please.", "relation": null, "diagnostic": "interpretation_unsupported", "citations": []}
+  ]
+}

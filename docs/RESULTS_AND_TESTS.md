@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-11-30.
 
+[Horae-01](../evaluation/horae/01-admission-hours/BETTY_NOTE.md) freezes the distinction between a museum’s opening time and ticketed visitor admission. The baseline preserves both opening forms and leaves the admission route unresolved.
+
 [Tartarus-03](../evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md) is blocked before provisioning. Distinct private role credentials remain unverified. All private access tests are `NOT_RUN`.
 
 [Tartarus-02](../evaluation/comparative-tests/tartarus-02/RESULTS.md) matched 10/10 frozen synthetic recovery checks from Codex Cloud to a new GitHub-hosted VM. It preserved the first return and completed the remaining turns once. Private custody and Codex-to-Codex recovery retain separate statuses.

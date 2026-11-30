@@ -4599,6 +4599,22 @@
       "implementation_departments": [
         "reader"
       ]
+    },
+    {
+      "family": "horae",
+      "artifacts": "evaluation/horae",
+      "tests": [
+        "evaluation/horae/01-admission-hours/freeze.json"
+      ],
+      "runners": [
+        "evaluation/horae/01-admission-hours/replay.py"
+      ],
+      "scope": "Synthetic, native Strict Ask opening-time and admission-hour question comparisons.",
+      "measurement_status": "Horae-01 baseline matched 3/7 checks, including both existing opening-time forms and the unsupported wording control.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader"
+      ]
     }
   ],
   "experimental_track": {
