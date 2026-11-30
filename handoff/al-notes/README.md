@@ -252,3 +252,6 @@ to the stopping rule in Mitchell's *Continuous Empirical Development*.
 
 [Note 0039](0039-janus-possible-paths.md) records Janus and the proposed
 Argus staged-review path, JANUS-001.
+
+[Note 0040](0040-charon-session-recovery.md) records the first fresh-chat
+recovery observation and scopes the Charon comparison.

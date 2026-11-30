@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e3ce7fa593e690f801b2134039b1ad8af484bdaf` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `15f54a9a18fc87a8453c03cc2e46e37f8b862793eb2e2d37a0a7cb59173c9047`.
+Base commit: `67384909a78996b1713bd161b5898c816e08c237` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `68648936df811c0c920ce4928e9d8a462253e75543d3d49e94e117f07bf883e4`.
 
 ## Betty report for Al
 
@@ -13,28 +13,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Note that as well please
+Make notes etc let it a new al Betty or outside follow paths call it after the boat man on river Styx Charon I can’t spell it but let it guide new instances to grimline and Charon and the supporting tools so a new instance understands context like an active al or Betty just from read
 
-It got cut Your purpose is to make complex ideas executable, inspect what happens, and use the result to choose the next experiment. Keeping that statement in the handoff helps future sessions follow your intent without inventing larger claims for you.
-
-It was written about me but it fits us Al and m
+Put it in the js API
 
 ### Implemented scope
 
-- Add Mitchell’s statement on using accessible technology to demonstrate complex, looping logic as a subnote under Al goals.
-- Mitchell’s statement: “I use accessible software tools and AI assistance to build executable demonstrations of complex coordination and evidence problems. Each experiment preserves what happened and informs the next design. This documents how I work; its broader advantages remain open to comparison.”
+- Al Note 0040 records the first incoming-session result and the Charon comparison for Al, Betty, and Outside.
 
 ### Validation recorded
 
-- Checked the quoted statement against Mitchell’s wording and placed it beside the deterministic junction subnote.
+- Verified the #162 pinned source report and retained the observed distinction between broad goal recovery and exact Al goals recovery.
 
 ### Limitations and blocked checks
 
-- The quoted statement describes the working method and leaves its broader advantages open to comparison.
+- First fresh-session recovery through Charon remains NOT_RUN.
 
 ### Next steps
 
-- This describes Mitchell’s purpose and also guides how Mitchell and Al work together. “Your purpose is to make complex ideas executable, inspect what happens, and use the result to choose the next experiment. Keeping that statement in the handoff helps future sessions follow your intent without inventing larger claims for you.” [Al goals subnote](handoff/al-notes/README.md#subnote--using-accessible-technology-to-demonstrate-complex-looping-logic).
+- After Charon is discoverable, run the repository-link comparison at a known revision and preserve the first replies.
 
 ## Use this ZIP in your repository
 
