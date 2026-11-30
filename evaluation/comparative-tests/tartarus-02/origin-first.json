@@ -1,0 +1,61 @@
+{
+  "responses": [
+    {
+      "code": "frozen",
+      "receipt": {
+        "action": "freeze",
+        "actor": "preparer",
+        "artifact_sha256": "ef24d03b03e8b8774bab26cdb582e514777a9fe62a0e2f5231ce4a77a7b3b683",
+        "id": "freeze",
+        "manifest_sha256": "ef24d03b03e8b8774bab26cdb582e514777a9fe62a0e2f5231ce4a77a7b3b683",
+        "previous": "ef24d03b03e8b8774bab26cdb582e514777a9fe62a0e2f5231ce4a77a7b3b683",
+        "version": 1
+      },
+      "stage": "run"
+    },
+    {
+      "code": "returns_sealed",
+      "receipt": {
+        "action": "seal_returns",
+        "actor": "runner",
+        "artifact_sha256": "ffd8808049d36528a70ade198020c9096ea2250581fabbe69e397bc8e2ea9c68",
+        "id": "first-returns",
+        "manifest_sha256": "ef24d03b03e8b8774bab26cdb582e514777a9fe62a0e2f5231ce4a77a7b3b683",
+        "previous": "4ef0cdd907f712531589ae5a4208c74942cad156084f9a2fb877e23dbda6e3e5",
+        "version": 2
+      },
+      "stage": "judge"
+    }
+  ],
+  "snapshot": {
+    "artifact_sha256": {
+      "key": "56dc1363c663f468e42216c69c32f0d914b05a5ef0931a77add3bb9a877bbcec",
+      "mapping": "5014b9b700a3aa3d9ffd8b27279a2d7b801ee4a25fa8e6ffe4a9847a1f1c02d0",
+      "packet": "9570fe13e0a2b26c4028fa5c86feecb2072cd7def92f9c933f55af0e98b21c73",
+      "returns": "ffd8808049d36528a70ade198020c9096ea2250581fabbe69e397bc8e2ea9c68"
+    },
+    "receipts": [
+      {
+        "action": "freeze",
+        "actor": "preparer",
+        "artifact_sha256": "ef24d03b03e8b8774bab26cdb582e514777a9fe62a0e2f5231ce4a77a7b3b683",
+        "id": "freeze",
+        "manifest_sha256": "ef24d03b03e8b8774bab26cdb582e514777a9fe62a0e2f5231ce4a77a7b3b683",
+        "previous": "ef24d03b03e8b8774bab26cdb582e514777a9fe62a0e2f5231ce4a77a7b3b683",
+        "version": 1
+      },
+      {
+        "action": "seal_returns",
+        "actor": "runner",
+        "artifact_sha256": "ffd8808049d36528a70ade198020c9096ea2250581fabbe69e397bc8e2ea9c68",
+        "id": "first-returns",
+        "manifest_sha256": "ef24d03b03e8b8774bab26cdb582e514777a9fe62a0e2f5231ce4a77a7b3b683",
+        "previous": "4ef0cdd907f712531589ae5a4208c74942cad156084f9a2fb877e23dbda6e3e5",
+        "version": 2
+      }
+    ],
+    "snapshot_sha256": "61d155904572bf2493a27865db086d88ec60518f29abe90ba44c8f3b17614be8",
+    "stage": "judge",
+    "version": 2
+  }
+}

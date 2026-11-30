@@ -1,0 +1,38 @@
+{
+  "run_id": "tartarus-02-synthetic",
+  "packet": {
+    "questions": [
+      {"id": "Q1", "prompt": "What color appears on the synthetic card?"},
+      {"id": "Q2", "prompt": "What digit appears on the synthetic ticket?"}
+    ]
+  },
+  "key": {
+    "answers": {"Q1": "green", "Q2": "7"},
+    "salt": "PUBLIC-TARTARUS-02-SYNTHETIC-KEY"
+  },
+  "mapping": {
+    "arms": {"marble": "dummy-baseline", "paper": "dummy-candidate"},
+    "salt": "PUBLIC-TARTARUS-02-SYNTHETIC-MAPPING"
+  },
+  "neutral_returns": {
+    "marble": {"Q1": "green", "Q2": "7"},
+    "paper": {"Q1": "orange", "Q2": "7"}
+  },
+  "roles": {
+    "preparer": "preparer",
+    "runner": "runner",
+    "operator": "mitchell-operator",
+    "judges": ["judge-a"],
+    "watchers": ["watch-a"]
+  },
+  "expected": {
+    "pre_restore": {"stage": "judge", "version": 2},
+    "after_judge": {"stage": "reveal", "version": 3},
+    "after_reveal": {"stage": "revealed", "version": 4},
+    "grades": {
+      "marble": {"Q1": true, "Q2": true},
+      "paper": {"Q1": false, "Q2": true}
+    },
+    "committed_receipts": ["freeze", "first-returns", "judge-score", "reveal"]
+  }
+}

@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `01d06e49aee34ecd18994069199a1b9bfcdec6b1` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `340bce71ed494d5c466330170673abc58484a5c1319b223bc7b3ea557c3a7773`.
+Base commit: `5883f4434db290ff7833a371efd4ff70513427cf` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `9e101c0459ef945c497b73e8cdf4ed7e95cf814db9503241e5cbdd3ce2a958f8`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,32 +15,26 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-New handoff
+Al sent you can spin
 
 ### Implemented scope
 
-- [Tartarus-01 authorization](evaluation/comparative-tests/tartarus-01/AUTHORIZATION.md)
-- [Tartarus-01 protocol](evaluation/comparative-tests/tartarus-01/PROTOCOL.md)
-- [First and corrected results](evaluation/comparative-tests/tartarus-01/RESULTS.md)
-- [Betty Note and exact resume](evaluation/comparative-tests/tartarus-01/BETTY_NOTE.md)
-- [Gremlin lab component](docs/gremlin/MAP.md)
-- [Chronos authorization, freeze and outcome](docs/chronos/catalog.json)
+- [Tartarus-02 prospective protocol](evaluation/comparative-tests/tartarus-02/PROTOCOL.md)
+- [Origin seal](evaluation/comparative-tests/tartarus-02/origin-seal.json)
+- [Betty Note for Al](evaluation/comparative-tests/tartarus-02/BETTY_NOTE.md)
 
 ### Validation recorded
 
-- Archived candidate 4b2a7f358ea2864576335a8055688414511d5529 recorded 39 infrastructure failures on reply and four matching checks. Preserved the first returns and stored-state observations.
-- Archived candidate be0d47e184b6574daf8ffb9353671bcdef7659f8 matched 43/43 frozen checks. Both judge configurations reached reveal. Twenty prohibited-operation controls left state unchanged and the unavailable-store control failed closed.
-- Fresh processes verified the exact committed return receipt and the rolled-back score state after two unacknowledged process exits. Only the uncommitted score could be retried.
-- Reproduced the passing first-result and trace bytes from the published synthetic release archives.
-- Refreshed and verified Gremlin and Chronos. Passed the documentation audit after synchronizing review metadata, nine Gremlin tests and twelve frozen Chronos controls.
+- Pinned the original Tartarus-01 base and reused its byte-identical gate and role launcher. The public synthetic fixture and checks were frozen before the origin run.
+- The origin stopped with an exact sealed first return. Verified the SQLite image and ZIP bytes locally.
 
 ### Limitations and blocked checks
 
-- Same-operator synthetic study. The host administrator can override the experiment. Recovery after host loss, independent private custody, independent judges and live #168 transfer remain NOT_RUN.
+- Destination restore is pending. Codex-to-Codex restore, private role access, independent judging and the real #168 packet remain NOT_RUN.
 
 ### Next steps
 
-- Use the Betty Note reproduction command. For actual blind custody, first verify a private destination with distinct identities from a replacement Cloud environment. Keep production dispatch inactive.
+- Download the frozen ZIP by exact commit to a fresh hosted VM and execute the ten frozen checks.
 
 ## Use this ZIP in your repository
 
