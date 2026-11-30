@@ -110,6 +110,11 @@ claim under pressure. Treat a first impression as a question to test.
 
 ## Write and consume a note
 
+For a prompt-driven experiment, retain the exact submitted prompt and
+entry links beside the first return. Record the environment, observed
+repository access, exact revision when known, and any later change in
+prompt, inputs, or exposure. Label what the record cannot establish.
+
 Use a numbered Markdown file and the [template](TEMPLATE.md). Record the
 reviewed base revision, evidence, recommendations, authorization scope,
 implementation under any override, checks actually performed, limits and next
@@ -296,3 +301,6 @@ incoming-Al return through Charon, with the prompt and evidence pins.
 
 [Note 0042](0042-charon-first-betty-recovery.md) records the first read-only
 Betty return and its route from the default repository through PR #163.
+
+[Note 0043](0043-charon-grok-web-discovery.md) preserves the Grok web
+prompt and first return and indexes the earlier Charon prompts.

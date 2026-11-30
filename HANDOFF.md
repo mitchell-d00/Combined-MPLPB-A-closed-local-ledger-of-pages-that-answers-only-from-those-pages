@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `d058beb1127df5b6fabc58ea71c9ab413844053d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `0f427281c99bea543426c5dc39066cea6be7c576a98c3ccd398d5d20a45a7487`.
+Base commit: `7c6f056d28f1c48018473059ca8340f3a997d9a8` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `4860b1e5dc1ee8a53be1a98834636adfdece21dde9ea929852088ce36d5de9fe`.
 
 ## Betty report for Al
 
@@ -13,34 +13,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Record the supplied first read-only Betty Charon recovery report.
+And record prompts used in experiments
 
-And note outside is meant to be outside so it’s fed over etc is meant to expose weakness outsides are never the same really but they do same thing external stress
-
-O I ask them to read it don’t assign roles don’t tell the, I’m working on it and have them test it critically
-
-It’s from the outside humans or external Ai can be outsides like Ben and my own critical views of Ai etc I like boundaries
-
-But make it method not a way everything breaks it only the method breaks it a neutral review or knee jerk don’t and it promotes ballanced fairness
+It’s tested on GitHub capable machines
 
 ### Implemented scope
 
-- Al Note 0042 retains the first read-only Betty prompt and response. The entry link opened the default repository. Betty reported finding the candidate through PR #163 and its pinned README.
-- Al Notes record Outside as external stress. Mitchell asks for a critical test without assigning a team role or disclosing his involvement in the prompt. Mitchell chooses the materials and decides what to relay.
-- Record human and external AI reviews as possible sources of Outside critique. Attribute Mitchell’s own critique to him and preserve the exposure and independence boundaries.
-- [Outside stress-test method](handoff/al-notes/README.md#method-for-a-fair-stress-test) defines the claim and fair criteria before checking, keeps the first result, and weighs favorable evidence alongside failures and uncertainty.
+- Al Note 0043 retains the Grok web prompt and supplied first response. It indexes the earlier Charon prompts and records the GitHub-capable scope.
 
 ### Validation recorded
 
-- Verified the current #160, #162 and #163 heads and preserved the first return and its evidence boundaries.
+- Verified the candidate head of open PR #163. Grok’s answer named repository files and summarized broad roles and history. Its exact source revision and use of Charon were unverified.
 
 ### Limitations and blocked checks
 
-- Al and Betty used different entry links. Outside remains NOT_RUN. The test return does not establish product deployment or reader transfer.
+- The Grok web prompt, incoming Al prompt and read-only Betty prompt had different run conditions. The Grok reply does not establish exact Charon recovery.
 
 ### Next steps
 
-- Preserve any neutral-prompt Outside stress review separately from Al and Betty orientation, including the supplied materials and observed exposure.
+- Record the exact submitted prompt, link, and first response for each prompt-driven experiment. Keep the observed access path and revision uncertainty with the report.
 
 ## Use this ZIP in your repository
 
