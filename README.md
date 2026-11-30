@@ -1,6 +1,6 @@
 # MPLPB
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-30.
 
 MPLPB keeps a local collection of documents and answers supported questions from
 their text. Each supported claim points back to a source passage. It is useful
@@ -18,6 +18,22 @@ leave unresolved.
 - [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
 [Responsibility and distribution map](docs/RESPONSIBILITY_BOUNDARIES.md) · [Component map](docs/COMPONENT_MAP.md)
+
+## Released product and research lab
+
+**Released product.** Use the local ledger and strict reader in the
+browser, terminal, or desktop app to organize sources, ask supported
+questions, and inspect exact citations. Start with the [user guide](docs/MPLPB.md)
+and [installation options](docs/INSTALLATION.md).
+
+**Research lab.** The repository is a version-controlled computational
+laboratory for evidence-bounded machine reasoning. Its code is the
+instrument. Git history, frozen tests, first results, rejected candidates,
+and earlier implementations are part of the research record.
+Start with the [lab guide](docs/EXPERIMENTAL_LAB.md) and [Test Index](docs/TEST_INDEX.md).
+
+A lab result applies to the revision and cases it measures. The combined
+package, release checks, and deployment readback identify what users can run.
 
 ## What can I do today?
 

@@ -1,12 +1,14 @@
 # Experimental Lab
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-30.
 
 [MPLPB](MPLPB.md) · [Testing apparatus and evidence](TESTING_APPARATUS.md)
 · [Component map](COMPONENT_MAP.md) · [Test Index](TEST_INDEX.md)
 
-This area holds proposed capabilities, reader experiments, candidate repairs
-and research. Use the [MPLPB guide](MPLPB.md) for the released user path.
+The repository is the research laboratory. Code, frozen protocols, first
+results, rejected candidates, and the reasons for keeping or cutting an
+approach let another participant reconstruct and challenge the work.
+Use the [MPLPB guide](MPLPB.md) for the released product.
 An experiment's success establishes its measured cases, not general reading
 ability. A branch candidate is not released merely because its report exists.
 
