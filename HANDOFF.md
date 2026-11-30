@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `da422d98820d825d6cccd8f44eb6b4d80a177568` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `0481927b880e0588888abee1ac6a049e1e5dc4620ba47d21414dad0504e8b39f`.
+Base commit: `ff2a0f1c337d1cd1d856a958e1992b3c5022a9f7` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5f6ba4f25e582d0dc857f08eca60c5bf52c393ad99dba1169f437170ba4734f5`.
 
 ## Betty report for Al
 
@@ -13,27 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let’s give Betty her next spin
-
-Note in Al notes experiment of paper 158
+Al, add Janus as a register of possible development paths.
 
 ### Implemented scope
 
-- Al Note 0037 scopes a lab-only verified original-footnote mapping after the #158 diagnosis.
-- Al Note 0038 pins the author-supplied Continuous Empirical Development v1.0 PDF by SHA-256 and records #158 as a separate example of stopping at a diagnosed blocker.
+- Al Note 0039 scopes JANUS-001 as an optional staged-review experiment distinct from the Argus release comparison.
 
 ### Validation recorded
 
-- Verified main 824d28ce, #158’s exact checkpoint c72ca4cb, the retained first result and frozen protocol, and the released FRUS projector.
-- Read the paper’s scope and stopping rule and checked the PDF digest and #158’s first diagnostic results.
+- Checked the pinned Argus report and its frozen functional and efficiency dispositions.
 
 ### Limitations and blocked checks
 
-- The mapping experiment remains proposed. The original #158 native misses, #156 fresh misses and unrun downstream stages retain their recorded scope.
+- The path is proposed and confers no authority. Argus’s original held fresh packet remains sealed and NOT_RUN.
 
 ### Next steps
 
-- Betty freezes and tests one source-derived locator receipt for Document 21 with exact-span and stale-binding controls.
+- If Mitchell selects JANUS-001, Betty freezes a separate public staged-review task before implementation.
 
 ## Use this ZIP in your repository
 

@@ -218,3 +218,6 @@ original-note-to-canonical-span mapping prerequisite found in #158.
 
 [Note 0038](0038-ced-footnote-diagnostic.md) links the pinned #158 diagnosis
 to the stopping rule in Mitchell's *Continuous Empirical Development*.
+
+[Note 0039](0039-janus-possible-paths.md) records Janus and the proposed
+Argus staged-review path, JANUS-001.
