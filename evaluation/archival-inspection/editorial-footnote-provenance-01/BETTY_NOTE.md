@@ -83,3 +83,56 @@ The [private GitLab correction](https://github.com/mitchell-d00/Combined-MPLPB-A
 supersedes the prior iCloud proposal. The workspace API currently
 returns GitLab HTTP 401 with no configured identity. No new fresh
 packet was opened. Public preservation is the next runnable step.
+
+## Paused checkpoint pending GitLab authentication
+
+The verified public repair checkpoint is
+`3357dce8330c8db375243369b4795f6e2cfe53f5`. The
+[preservation and custody receipt](evidence/preservation-and-custody.json)
+records the exact two archive hashes and all consumed input and
+first-output hashes. Both arms matched all 13 public and synthetic
+#167 scope grades. Each preserved 12 #161 mapper outcomes, 12 #162
+native outcomes, 12 #154 editorial contracts and three earlier
+memorandum checks. The archived public and synthetic operators
+passed the new full preflight. The local preservation returns
+archive was re-extracted and matched. This was public-fixture
+preservation, with the original held packets kept sealed.
+
+Temporary private GitLab setup is authorized. The API identity
+check returned HTTP 401. The browser is now at GitLab sign-in.
+The earlier Cloud disk exhaustion was cleared by relocating
+regenerable bytecode caches; saved source, keys and outcomes
+were preserved. No GitLab project or off-workspace readback has
+been verified. New fresh transfer remains NOT_RUN.
+
+On resumption, recover this branch and check the recorded outcome
+before any rerun.
+
+```sh
+git fetch origin refs/heads/lab/editorial-footnote-provenance-01
+git switch --detach FETCH_HEAD
+git rev-parse HEAD
+p=evaluation/archival-inspection/editorial-footnote-provenance-01
+cat "$p/evidence/preservation-and-custody.json"
+```
+
+After a secure `GITLAB_TOKEN` is configured, verify the identity
+without displaying its credential or response body.
+
+```sh
+python - <<'PYCODE'
+import os
+from urllib.request import Request, urlopen
+request = Request('https://gitlab.com/api/v4/user',
+                  headers={'PRIVATE-TOKEN': os.environ['GITLAB_TOKEN']})
+with urlopen(request, timeout=20) as response:
+    print('GitLab identity HTTP', response.status)
+PYCODE
+```
+
+Alternatively resume from the shared GitLab tab after user sign-in.
+Verify private visibility and SHA-256 upload/readback with public
+fixture bytes before any held material moves. Keep the new runner
+packet and returns separate from the detached evaluator key.
+Record private recovery references with the custodian. Release
+and production dispatch are outside this sprint.

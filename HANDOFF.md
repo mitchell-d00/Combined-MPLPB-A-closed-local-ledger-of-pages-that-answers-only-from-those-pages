@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `77095ed2457d8eb1ce3a710d5b093babcf272ca6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b08f3b67c8fafa029bb69f4536b32375832b05bdb2044f2504141871e145d763`.
+Base commit: `3357dce8330c8db375243369b4795f6e2cfe53f5` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `feca688a3e14750c8ca0a12088f3a72cc936043ae032558d1034545fe3063657`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -24,6 +24,7 @@ Mitchell authorizes continuing verified editorial-footnote blockers from #167 at
 - [Frozen fixture digests](evaluation/archival-inspection/editorial-footnote-provenance-01/FREEZE.json).
 - [First public outcomes](evaluation/archival-inspection/editorial-footnote-provenance-01/RESULTS.md).
 - [Artifact hashes](evaluation/archival-inspection/editorial-footnote-provenance-01/evidence/checkpoint.json).
+- [Paused checkpoint, frozen pins and full preservation receipt](evaluation/archival-inspection/editorial-footnote-provenance-01/evidence/preservation-and-custody.json).
 
 ### Validation recorded
 
@@ -31,14 +32,15 @@ Mitchell authorizes continuing verified editorial-footnote blockers from #167 at
 - Committed new synthetic matching, wrong revision and single changed byte inputs and exact spans before execution.
 - Reproduced both original fixture refusals before edits. Preparation now derives compatibility from the stock projector, verifies exact projection and raw bytes, and refuses wrong inputs before native execution.
 - The matching packet yielded exact note binding and native citations on the unchanged candidate.
+- Both pinned arms reproduced all thirteen published scope grades and thirty-nine earlier contracts. Both consumed operator sets passed exact preflight. Local preservation archive independently re-extracted and compared. Nineteen maintenance tests passed.
 
 ### Limitations and blocked checks
 
-- The approved private GitLab setup remains blocked by HTTP 401 without configured identity. Fresh transfer has not opened.
+- Actual GitLab API read returned 401 and the browser reached sign-in. No authenticated private lab or off-workspace readback is established. Fresh packet opening and execution remain NOT_RUN.
 
 ### Next steps
 
-- Replay public and historical preservation on the pinned runtimes and continue private transfer only when durable custody works.
+- Recover pinned state from Betty Note. Resume after secure GitLab authentication, private visibility and sealed custody SHA-256 readback.
 
 ## Use this ZIP in your repository
 
