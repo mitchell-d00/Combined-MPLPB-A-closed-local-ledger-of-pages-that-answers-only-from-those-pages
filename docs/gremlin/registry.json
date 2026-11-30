@@ -449,6 +449,24 @@
         "evaluation/comparative-tests/tartarus-01/BETTY_NOTE.md"
       ],
       "note": "#168 is the custody blocker (https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/168). The synthetic study is in draft #169 (https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/169). The Betty Note contains the resume command."
+    },
+    {
+      "id": "tartarus-02",
+      "label": "Tartarus replacement environment restore",
+      "scopes": [
+        "project",
+        "experiment"
+      ],
+      "status": "lab-only",
+      "paths": [
+        "evaluation/comparative-tests/tartarus-02"
+      ],
+      "evidence": [
+        "evaluation/comparative-tests/tartarus-02/PROTOCOL.md",
+        "evaluation/comparative-tests/tartarus-02/OUTCOME.json",
+        "evaluation/comparative-tests/tartarus-02/BETTY_NOTE.md"
+      ],
+      "note": "Synthetic Codex Cloud to fresh GitHub-hosted VM recovery. The Betty Note links the verified pins and reproduction."
     }
   ],
   "relations": [
@@ -1025,6 +1043,18 @@
         "evaluation/comparative-tests/tartarus-01/PROTOCOL.md"
       ],
       "note": "#111 (https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/111) supplies the trusted actor, revision and receipt precedent. The prototype does not call its code."
+    },
+    {
+      "from": "tartarus-02",
+      "to": "tartarus-01",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "evaluation/comparative-tests/tartarus-02/checkpoint.json",
+        "evaluation/comparative-tests/tartarus-02/OUTCOME.json",
+        "evaluation/comparative-tests/tartarus-02/prepare_checkpoint.py"
+      ],
+      "note": "Both origin and replacement execute the byte-identical pinned Tartarus-01 gate and role launcher."
     }
   ],
   "open_work": [

@@ -185,6 +185,21 @@
       "commit": "824d28ce71aafeb69abed1d615cb6081c7aaf365",
       "path": "evaluation/comparative-tests/workflow-controller/POLICY.md",
       "sha256": "cd184b96e6d404808c8d30194548f3558c5ddccbddf6de01a602d0cb3bbbab2e"
+    },
+    "tartarus-02-checkpoint": {
+      "commit": "ef191f8f5295e6a43cf793ecc4ee715aaada6d31",
+      "path": "evaluation/comparative-tests/tartarus-02/checkpoint.json",
+      "sha256": "6264b3b6e1849ae09fe0e1a22211a6dbcea1153988ace5d5457e124e2ce17186"
+    },
+    "tartarus-02-outcome": {
+      "commit": "6a058d5e9b8db9090f42f7ac911cdd3335bc4d76",
+      "path": "evaluation/comparative-tests/tartarus-02/OUTCOME.json",
+      "sha256": "0bdb2d53ed7c415745b9d91f43b064a859c38d174a9b6a1c65263ec45740cb15"
+    },
+    "tartarus-02-resume": {
+      "commit": "6a058d5e9b8db9090f42f7ac911cdd3335bc4d76",
+      "path": "evaluation/comparative-tests/tartarus-02/BETTY_NOTE.md",
+      "sha256": "150741ec39e704fd48af99d6311cb565ab3a3c70f874803783f09f53aa92ef6c"
     }
   },
   "events": [
@@ -1011,6 +1026,65 @@
         "live_footnote_transfer": "NOT_RUN"
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/169"
+    },
+    {
+      "id": "TARTARUS-02-CHECKPOINT",
+      "revision_id": "ef191f8f5295e6a43cf793ecc4ee715aaada6d31",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-02"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-30T18:46:20Z",
+          "role": "evidence_checkpoint",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "tartarus-02-checkpoint",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "tartarus-02-checkpoint"
+      ],
+      "assessment": {
+        "status": "sealed",
+        "stage": "judge",
+        "version": 2
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/169#issuecomment-7288204730"
+    },
+    {
+      "id": "TARTARUS-02-RESTORATION",
+      "revision_id": "6a058d5e9b8db9090f42f7ac911cdd3335bc4d76",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-02"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-30T18:49:17Z",
+          "role": "evidence_checkpoint",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "tartarus-02-outcome",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "tartarus-02-outcome",
+        "tartarus-02-resume"
+      ],
+      "assessment": {
+        "status": "passed",
+        "matched": 10,
+        "replacement": "GitHub-hosted VM",
+        "codex_to_codex": "NOT_RUN",
+        "private_custody": "NOT_RUN"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/46488456666/job/142094243459"
     }
   ],
   "links": [
@@ -1210,6 +1284,28 @@
       "evidence_refs": [
         "tartarus-freeze",
         "tartarus-outcome"
+      ]
+    },
+    {
+      "from": "TARTARUS-01-OUTCOME",
+      "to": "TARTARUS-02-CHECKPOINT",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "tartarus-outcome",
+        "tartarus-02-checkpoint"
+      ]
+    },
+    {
+      "from": "TARTARUS-02-CHECKPOINT",
+      "to": "TARTARUS-02-RESTORATION",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "tartarus-02-checkpoint",
+        "tartarus-02-outcome"
       ]
     }
   ]

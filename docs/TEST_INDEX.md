@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-11-30.
 
+[Tartarus-02](../evaluation/comparative-tests/tartarus-02/RESULTS.md) matched 10/10 frozen synthetic recovery checks from Codex Cloud to a new GitHub-hosted VM. It preserved the first return and completed the remaining turns once. Private custody and Codex-to-Codex recovery retain separate statuses.
+
 [Tartarus-01](../evaluation/comparative-tests/tartarus-01/RESULTS.md) checks a lab-only synthetic blind turn gate. The first transport run had 39 execution failures. The corrected archive matched 43/43, including two reveals and two process-interruption reconciliations. Host-loss recovery and independent private custody remain `NOT_RUN`.
 
 [Connected collection](../evaluation/archival-inspection/connected-collection/resume/RESULTS.md) retained two exact original-byte witnesses and matched nine forced resume cases with zero executor attempts.

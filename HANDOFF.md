@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `2cf90e703042b0a53aa09278aad2080fe6287370` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `a98799d3f73259fe5882e31d0df2325d3925377674a8ee6a0b9e91667154bc87`.
+Base commit: `6a058d5e9b8db9090f42f7ac911cdd3335bc4d76` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `132fa7eb7875027017cb7939e5710dd3e3d284cf596aaefd7d8baa979dd440aa`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -23,6 +23,8 @@ Al sent you can spin
 - [Origin seal](evaluation/comparative-tests/tartarus-02/origin-seal.json)
 - [Betty Note for Al](evaluation/comparative-tests/tartarus-02/BETTY_NOTE.md)
 - [First replacement restore results](evaluation/comparative-tests/tartarus-02/RESULTS.md)
+- [Gremlin applied dependency](docs/gremlin/MAP.md)
+- [Chronos checkpoint and hosted result](docs/chronos/catalog.json)
 
 ### Validation recorded
 

@@ -1,12 +1,12 @@
 {
   "schema": "chronos-index-v1",
   "inputs": {
-    "docs/gremlin/map.json": "98b1ed37445ea562d21345a55d85bc205b1784c9e0dc44bdbd0d19cbaa5eb06f",
-    "docs/gremlin/registry.json": "b4f5f76c0b5baf3c83444bb1d44b5df40de877fdd1de4bcc52edf1f812ea3a27",
-    "docs/results.json": "79adf776d287809c9fc124933ed7085045813a2685fbb43f05ccb398f9a11ab2",
+    "docs/gremlin/map.json": "0814f9ca2c231bfe7d329439d92000f522ce816bca63bf78ec80e8c9cebda691",
+    "docs/gremlin/registry.json": "00707188126b1c7225b1dec1fc1daa2d1b8459995de6146b7b870f9cbdc884c8",
+    "docs/results.json": "ab01d3ece0d1291a7c778b68608544971ca3d16371d76075ca089a152716638b",
     "docs/OPEN_WORK.md": "d0ed744b49a03c4af829678eb2218318ea5de6993fdf865646a94490c5a312fa",
-    "docs/TEST_INDEX.md": "a3f3118dd7da346c4bb9865a92f7d737ea2ac8312cefe6d4f65ba4b46fd2a4c1",
-    "docs/chronos/catalog.json": "11cd47d90277e273b68d3684232a58f177a026984b78a29032beec89591dcebb"
+    "docs/TEST_INDEX.md": "37e002cb3459d474aca355f96548de4fabcb711504a493ce010f36f2cdbddc2b",
+    "docs/chronos/catalog.json": "f43574ef8e7eb57e8b4b523dd3d479cc3d425df6094887e345d6823d60421090"
   },
   "events": [
     {
@@ -266,12 +266,30 @@
       "subjects": [
         "tartarus-01"
       ]
+    },
+    {
+      "id": "TARTARUS-02-CHECKPOINT",
+      "revision_id": "ef191f8f5295e6a43cf793ecc4ee715aaada6d31",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-02"
+      ]
+    },
+    {
+      "id": "TARTARUS-02-RESTORATION",
+      "revision_id": "6a058d5e9b8db9090f42f7ac911cdd3335bc4d76",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-02"
+      ]
     }
   ],
   "coverage": {
-    "project": 25,
+    "project": 27,
     "source": 2
   },
   "unresolved": [],
-  "snapshot": "3e4ad4ec6719cc091801d940e7d315e92f1b7cd59a330afc9869e4f00ae57414"
+  "snapshot": "bd923e126442daeb1b54d203b4cb51d69d6b2e99903413f70453937a4efa7c37"
 }
