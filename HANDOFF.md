@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `859eed3b903ce1a2012a3216128b2e23277a92a8` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `f2c21f941966cdf3372f1b01bff3d2605ac048de0ccd628f24f9d4afd7d808e1`.
+Base commit: `2e62a03210175a442b679072fa48455842b4b45e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `2726942fdc47fc7ef649b83efcfa543998674a7749672cd6ec3964bfdfac4fd1`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -28,6 +28,8 @@ Let’s get it up and testing I’ll use you then let Betty spin test it
 - Five focused Git fixtures and nine existing Gremlin checks passed.
 - The pinned baseline self-comparison found 156 unchanged relationship groups. The earlier Nabu candidate e7c3f8b1 produced seven review findings.
 - The first real-map smoke exposed parallel indexed and curated declarations. The watcher now keeps both sets of witnesses and reports stale evidence from either.
+- The first hosted Argus report at 2e62a032 had 14 relationship groups for review and 143 unchanged. Al reproduced those counts from the pinned revisions.
+- The draft incorporates released main 8382ab16 for Betty’s follow-up comparison. The first hosted head and report are preserved.
 
 ### Limitations and blocked checks
 

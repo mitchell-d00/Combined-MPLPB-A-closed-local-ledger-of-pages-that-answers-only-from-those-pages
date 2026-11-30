@@ -1,6 +1,6 @@
 # MPLPB
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-30.
 
 MPLPB keeps a local collection of documents and answers supported questions from
 their text. Each supported claim points back to a source passage. It is useful
@@ -12,10 +12,13 @@ leave unresolved.
 
 ## Choose a route
 
-- [Use MPLPB](docs/MPLPB.md) for installation, importing documents and checking citations.
-- [Develop MPLPB](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling.
-- [Inspect the evidence](docs/TESTING_APPARATUS.md) for frozen tests, results and custody.
-- [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
+- [Shamash — Read the Ledger](docs/MPLPB.md) for installation, importing documents and checking citations.
+- [Enki — Build the Ledger](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling.
+- [Nabu — Explore the Record](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, see what happened, and follow its evidence.
+
+<a href="https://nabu-observation-index.games-inc-5395.chatgpt.site/"><img src="docs/assets/nabu-tablet.webp" alt="Cuneiform tablet illustration for Nabu" width="440"></a>
+
+[Inspect the evidence](docs/TESTING_APPARATUS.md) for frozen tests, results and custody. [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
 [Responsibility and distribution map](docs/RESPONSIBILITY_BOUNDARIES.md) · [Component map](docs/COMPONENT_MAP.md)
 
@@ -58,21 +61,27 @@ python3 -m venv .venv
 python -c "import urllib.request; urllib.request.urlretrieve('https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/downloads/mplpb-native.zip', 'mplpb-native.zip')"
 python -m zipfile -e mplpb-native.zip mplpb-native
 python -m pip install --no-index mplpb-native/combined_mplpb-2.1.0rc1-py3-none-any.whl
-mplpb-combined write demo-ledger --title "Museum hours" --scope "museum hours" --body "Opening time: 09:00."
-mplpb-combined ask demo-ledger "When does the museum open?" --record-id DOC-0001 --field "Opening time"
-mplpb-combined ask demo-ledger "When does the museum close?" --record-id DOC-0001 --field "Closing time"
+mplpb-combined write demo-ledger --title "Museum hours" --scope "museum hours" --body "Name: Riverside Museum
+
+Opening time: 09:00."
+mplpb-combined ask demo-ledger "What time does Riverside Museum open?"
+mplpb-combined ask demo-ledger "When does Riverside Museum close?" --record-id DOC-0001 --field "Closing time"
 ```
 <!-- quickstart:end -->
 
-**Input format:** `--body` takes plain text; `--title` and `--scope` supply metadata.
-No metadata header or prepared input file is required for this example.
-The explicit record and field options select the source fact to check.
+`--body` takes plain text. A blank line keeps the name and opening time in
+separate paragraphs so the reader can verify both fields. `--title` and
+`--scope` supply metadata. The closing-time command checks a specific field
+with `--record-id` and `--field`.
 
 Expected answer lines (the command also prints diagnostic and source-scope notes):
 
 ```text
 SUPPORTED ANSWER
-Opening time: 09:00.
+Museum hours
+
+  Name: Riverside Museum
+  Opening time: 09:00.
 ```
 
 The final command instead begins:
@@ -89,17 +98,16 @@ The write command reports `wrote DOC-0001` plus its file and content hash.
 
 ## Follow an answer to its source
 
-In this example the source body is **Opening time: 09:00.** The question selects
-**Opening time** in **DOC-0001**, and the checked answer repeats that field.
-To inspect its machine-readable citation, run:
+The opening-time answer in **DOC-0001** quotes the name and time from the
+body. To inspect the citations, add `--json`.
 
 ```sh
-mplpb-combined ask demo-ledger "When does the museum open?" --record-id DOC-0001 --field "Opening time" --json
+mplpb-combined ask demo-ledger "What time does Riverside Museum open?" --json
 ```
 
-Inspect `answer_contract.claims[].citations[]`: the quote is **Opening time: 09:00.**, alongside
-the source identifier, revision hash and text coordinates. The browser shows
-supporting passages with its answer. [Adding documents and inspecting citations](docs/MPLPB.md)
+Each entry in `answer_contract.claims[].citations[]` includes a quote, source
+identifier, revision hash and text coordinates. The browser shows supporting
+passages with its answer. [Adding documents and inspecting citations](docs/MPLPB.md)
 
 ## Limitations and evidence
 

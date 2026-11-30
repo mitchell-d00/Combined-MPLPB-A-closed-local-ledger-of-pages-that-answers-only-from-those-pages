@@ -1,6 +1,6 @@
 # MPLPB product — the usable artifact
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-30.
 
 [Open browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/) · [Installation](INSTALLATION.md)
 · [Components](COMPONENT_MAP.md) · [Test Index](TEST_INDEX.md)
@@ -79,7 +79,7 @@ relevant records. Storage is not automatic awareness of your entire collection.
 
 | Outcome | Meaning | Try it with the museum quick-start ledger |
 |---|---|---|
-| Complete | The reader checked every requested obligation | Select DOC-0001's Opening time field |
+| Complete | The reader checked every requested obligation | Ask `What time does Riverside Museum open?` |
 | Partial | Some parts have witnesses; other parts remain unresolved | Ask `What are Opening time and Closing time for record DOC-0001?` |
 | Conflict | Eligible sources offer competing claims | Add a second explicit owner for the same studio, then repeat the ownership question |
 | No supported answer | The available proof path did not establish the requested claim | Select the missing Closing time field |

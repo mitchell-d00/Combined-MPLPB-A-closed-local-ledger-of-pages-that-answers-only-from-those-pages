@@ -67,6 +67,43 @@ class OrdinaryQuestionTests(unittest.TestCase):
         a=self.answer('When does Elm Reach Office open?');self.assertTrue(a['answer_supported']);self.assertEqual(len(a['claims'][0]['citations']),2)
         self.source('<p>Name: Elm Reach Office</p><p>Opening time: 09:10</p>',ident='PAGE-2')
         a=self.answer('When does Elm Reach Office open?');self.assertFalse(a['answer_supported']);self.assertEqual(a['kind'],'conflict')
+    def test_opening_time_phrasings_prove_exact_plain_text_fields(self):
+        write(self.root, title='Office hours', scope='opening hours',
+              body='Name: Elm Reach Office\n\nOpening time: 08:45.')
+        for question in (
+            'What time does Elm Reach Office open?',
+            'What is the opening time of Elm Reach Office?',
+            "What's the opening time for Elm Reach Office?",
+            'Could you tell me when Elm Reach Office opens?',
+        ):
+            with self.subTest(question=question):
+                result = self.answer(question)
+                self.assertTrue(result['answer_supported'], result['diagnostic'])
+                self.assertEqual(result['question'], question)
+                self.assertEqual(
+                    [(cite['source_id'], cite['quote']) for cite in result['claims'][0]['citations']],
+                    [('DOC-0001', 'Name: Elm Reach Office'), ('DOC-0001', 'Opening time: 08:45.')],
+                )
+        for question in (
+            'What is the opening time for Hazel Office?',
+            'What is the opening time for Elm Reach Office on Sundays?',
+            'What is the opening time for Elm Reach Office if the permit is approved?',
+            'What are the opening hours for Elm Reach Office?',
+        ):
+            with self.subTest(question=question):
+                self.assertFalse(self.answer(question)['answer_supported'])
+    def test_opening_time_title_does_not_bind_an_unnamed_body(self):
+        write(self.root, title='Elm Reach Office', scope='Elm Reach Office hours',
+              body='Opening time: 08:45.')
+        result = self.answer('What is the opening time for Elm Reach Office?')
+        self.assertFalse(result['answer_supported'])
+        self.assertEqual(result['claims'], [])
+    def test_opening_time_preserves_explicit_nominal_witness(self):
+        self.source('<p>The opening time for Elm Reach Office is 08:45.</p>')
+        result = self.answer('What is the opening time for Elm Reach Office?')
+        self.assertTrue(result['answer_supported'], result['diagnostic'])
+        self.assertEqual(result['claims'][0]['citations'][0]['quote'],
+                         'The opening time for Elm Reach Office is 08:45.')
     def test_extra_obligations_and_time_scope_do_not_disappear(self):
         self.source('<p>Lira Snow owns Cloud Finch Workshop.</p>')
         for q in ['Who does Cloud Finch Workshop belong to and who operates it?','Who does Cloud Finch Workshop belong to before June 8?']:
