@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `cf4364a0e7fbb5f2007582cfaa6e579128e79166` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `60a7d420db78a4ee1261879186d877d524b5ac96fabd8357ea6f49a321b2d7a5`.
+Base commit: `c7c4f92c7e52c430551c2037381ff2374ec0c47a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `203ed74c2911468585299b20623da3200494ebdc6e033cbbba35fbcc8f6c87d0`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -22,18 +22,23 @@ Betty, run the next Strict Ask experiment from the Al handoff on #161 comment 72
 - [Frozen native query contract](evaluation/archival-inspection/editorial-footnote-ask-01/PROTOCOL.md).
 - [Manifest](evaluation/archival-inspection/editorial-footnote-ask-01/FREEZE.json).
 - [Betty Note](evaluation/archival-inspection/editorial-footnote-ask-01/BETTY_NOTE.md).
+- [Development and first transfer](evaluation/archival-inspection/editorial-footnote-ask-01/RESULTS.md).
+- [Evidence hashes and archive pin](evaluation/archival-inspection/editorial-footnote-ask-01/evidence/checkpoint.json).
 
 ### Validation recorded
 
 - Sealed the development grading expectations and a separate three-case transfer packet before editing the reader. Verified the pinned #161 base.
+- Unchanged baseline abstained at interpretation on all twelve. Candidate completed the two expected development answers and all ten stage-specific controls with no unsupported claims or failures.
+- Replayed original twelve editorial and three memorandum contracts. All 120 documentary and 19 maintenance tests passed. Archived the exact candidate and verified 136 files before opening transfer.
+- The replacement fresh packet stopped at unmapped_projection in all three cases before Strict Ask. Importer-only readback identified a one-character divergence after trace-marker stripping. Retained raw returns without repair.
 
 ### Limitations and blocked checks
 
-- Same-operator study. Frozen reader and ranking unchanged at this checkpoint. No dispatch or release change.
+- Held at the first fresh importer layout failure. Native transfer and independent assessment remain unmeasured. Original #158 and #161 grades and production deployment remain untouched.
 
 ### Next steps
 
-- Run the unchanged native baseline. Implement one bounded receipt-consuming proof route. Open transfer only after development, preservation and archive readback pass.
+- Recover the exact candidate archive and detached score using the Betty Note. Revisit only after a separately frozen importer layout experiment.
 
 ## Use this ZIP in your repository
 
