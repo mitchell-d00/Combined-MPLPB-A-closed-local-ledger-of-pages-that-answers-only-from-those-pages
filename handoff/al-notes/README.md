@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-11-29.
+Last reviewed: 2026-11-30.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -212,3 +212,6 @@ meaning-preserving wording diagnosis after the first editorial transfer miss.
 
 [Note 0036](0036-exact-editorial-footnote.md) records the #156 result and
 scopes a separate test for selecting one exact editorial footnote.
+
+[Note 0037](0037-bind-footnotes-to-original-spans.md) isolates the
+original-note-to-canonical-span mapping prerequisite found in #158.

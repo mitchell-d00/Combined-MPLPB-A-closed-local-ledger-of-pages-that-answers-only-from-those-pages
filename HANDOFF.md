@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-11-29.
+Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `3c17fcb4a7141d7a340da8483eeacd93eceb5362` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `a829ab6b230f2d87abe63e64f376d8289690293db5198737ad34dbfce9e2b27b`.
+Base commit: `77cd196f294de9a93acbb7d534e171c789ff03bd` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `06f4e16d3d6a6351aa3e5474c8301725a3ea12dfb78ddea657b577383c672700`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-I’ll let her finish and we will start her cooking she just finished as I typed this
+Let’s give Betty her next spin
 
 ### Implemented scope
 
-- Al Note 0036 records the #156 development and fresh dispositions and sets a separate exact-footnote experiment.
+- Al Note 0037 scopes a lab-only verified original-footnote mapping after the #158 diagnosis.
 
 ### Validation recorded
 
-- Verified shipped main 824d28ce, Betty’s #156 report at 084a12d6, and the current FRUS projector, source units and editorial verifier.
+- Verified main 824d28ce, #158’s exact checkpoint c72ca4cb, the retained first result and frozen protocol, and the released FRUS projector.
 
 ### Limitations and blocked checks
 
-- The selected-note experiment is proposed. #156 retains its first fresh recognition misses and stays draft.
+- The mapping experiment remains proposed. The original #158 native misses, #156 fresh misses and unrun downstream stages retain their recorded scope.
 
 ### Next steps
 
-- Betty freezes one authentic two-note comparison and traces the projection, note selection and native proof before any bounded change.
+- Betty freezes and tests one source-derived locator receipt for Document 21 with exact-span and stale-binding controls.
 
 ## Use this ZIP in your repository
 
