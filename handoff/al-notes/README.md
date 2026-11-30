@@ -215,3 +215,6 @@ scopes a separate test for selecting one exact editorial footnote.
 
 [Note 0037](0037-bind-footnotes-to-original-spans.md) isolates the
 original-note-to-canonical-span mapping prerequisite found in #158.
+
+[Note 0038](0038-ced-footnote-diagnostic.md) links the pinned #158 diagnosis
+to the stopping rule in Mitchell's *Continuous Empirical Development*.
