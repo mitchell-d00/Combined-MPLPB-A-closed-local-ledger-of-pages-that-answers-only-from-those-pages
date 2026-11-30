@@ -1,6 +1,6 @@
 # Repository update and handoff instructions
 
-Last reviewed: 2026-11-27. See [current status and result-to-test index](docs/CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
+Last reviewed: 2026-11-30. See [current status and result-to-test index](docs/CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
 
 Package role: [how this part fits Combined MPLPB](docs/PACKAGE_GUIDE.md#delivery-and-packaging). This operational guide covers one delivery or maintenance surface of the combined package.
 
@@ -8,6 +8,8 @@ Read `HANDOFF.md`, `handoff/update.json`, README release requirements, and the a
 
 Betty, Al and Outside share the [shared-rule criterion](docs/TEAMBUILDING.md#shared-rule-criterion-for-betty-al-and-outside): claim simplification only when duplication is reduced, valid outcomes survive and fresh contrasts hold; report coverage separately. Specialized proof still requires exact eligible evidence.
 Use the canonical [broader-coverage criterion](docs/TEAMBUILDING.md#broader-coverage-with-preserved-constraints), version coverage-with-preserved-constraints-v1, through the checked pin/manual relay; software counts alone are not numerical ΦUP measurements.
+
+For a new Al, Betty or Outside session, start with [Charon](docs/CHARON.md) to recover the role, current working state and evidence pins.
 
 ## Versioned Al-note relay
 
@@ -35,10 +37,9 @@ Al** in the generated `HANDOFF.md`. Betty also posts the report on each PR
 she opens or updates. The maintainer starts Betty first and opens a separate
 Al chat after Betty leaves the report. Both roles inspect the repository in
 depth first, then read the [agent API manifest](.well-known/mplpb.json).
-Confirm the step named by the Run command. Open the newest PR by creation
-time and read its last
-Betty report to recover the current applied state. Use an explicit PR link
-when the maintainer provides one. Include closed and merged PRs in discovery. The maintainer pastes Al’s response
+Confirm the step named by the Run command. Inspect the newest PR by creation
+time and verify that it belongs to the relevant track before using its Betty
+report. Use an explicit PR link when the maintainer provides one. Include closed and merged PRs in discovery. The maintainer pastes Al’s response
 and their direction to Betty, who runs the authorized tests and updates
 the same PR. Keep the live PR report current with the last applied change,
 checked head, measured outcomes, and next authorized step. Reconcile a stale

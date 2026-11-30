@@ -68,9 +68,9 @@ def render(record, manifest):
           'Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.', '',
           'Base commit: `'+manifest['base_revision']+'` (ancestry, not the final self-containing commit).',
           'Source inventory SHA-256: `'+manifest['inventory_sha256']+'`.', '',
-          '[Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.', '',
+          '[Start with Charon](docs/CHARON.md) to recover your role and active track. [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.', '',
           '## Betty report for Al', '',
-          'Run the Betty implementation step first, then the Al review step in a separate chat. Both inspect the repository and the public API manifest, confirm their step, then read the last Betty report on the newest PR by creation time. A specific PR link selects that PR. The maintainer pastes Al’s response and direction to Betty, who tests and updates that PR. Resume from the last applied state after a pause.', '',
+          'Run the Betty implementation step first, then the Al review step in a separate chat. Both inspect the repository and the public API manifest, confirm their step, then read the last Betty report on the relevant PR. Check whether the newest PR by creation time belongs to that track. A specific PR link selects that PR. The maintainer pastes Al’s response and direction to Betty, who tests and updates that PR. Resume from the last applied state after a pause.', '',
           '### Latest user update instructions', '', record['instruction'], '']
     for field,title in (('scope','Implemented scope'),('validation','Validation recorded'),
                         ('limitations','Limitations and blocked checks'),('next_steps','Next steps')):

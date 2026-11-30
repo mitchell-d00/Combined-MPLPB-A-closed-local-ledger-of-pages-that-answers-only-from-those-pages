@@ -1,6 +1,6 @@
 # MPLPB local JavaScript API · v1.0.0
 
-Last reviewed: 2026-11-25. See [current status and result-to-test index](docs/CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
+Last reviewed: 2026-11-30. See [current status and result-to-test index](docs/CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
 
 Package role: [how this part fits Combined MPLPB](docs/PACKAGE_GUIDE.md#connections-and-acquisition). The page-local API preserves strict answers, candidates, gated retrieval and assisted interpretations as distinct outcomes.
 
@@ -87,6 +87,25 @@ creative suggestions or other labeled non-source responses. Use `query()` when
 you require the strict source-answer path; inspect chat authority/support labels
 before treating a chat response as evidence.
 
+## Recover a role with Charon
+
+```js
+const all = await window.MPLPB.charon();
+const outside = await window.MPLPB.charon('outside');
+console.log(all.data.working_method, outside.data.role.guide);
+```
+
+Call with no argument for all paths, or pass `'al'`, `'betty'` or
+`'outside'` for the corresponding role. The result has the same
+`{ok, data}` contract as other calls. It returns public metadata from
+the installed manifest, including pinned goal and handoff links, links to
+live PR discovery and the evidence tools, and the selected role’s guide.
+Callers follow the links and verify the current work revision themselves.
+Charon makes no outbound requests to linked services and reads no ledger.
+For HTTP discovery,
+read the `charon` object in the [agent manifest](.well-known/mplpb.json).
+The [Charon guide](docs/CHARON.md) also works directly from the repository.
+
 ## Methods
 
 Supported answers, lexical candidates, gated page retrieval, and separate source
@@ -95,6 +114,7 @@ bundles have different authority. See [page retrieval contracts](docs/PAGE_RETRI
 | Method | Result in `data` / behavior |
 | --- | --- |
 | `ready()` / `getState()` | Engine state: corpora, profiles, rules and notice |
+| `charon(role?)` | Public links to goals, active-track discovery, supporting tools, and all roles or one selected role |
 | `betty()` / `al()` | Public TeamBuilding role, live PR discovery URL, and tested source archive metadata |
 | `listCorpora()` | Array of available corpus keys, labels and counts |
 | `query(question, {corpus, profile?, mode?})` | Full query result; mode defaults to `supported`, or explicitly `candidates`; `assisted` requires a configured native local host |

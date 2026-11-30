@@ -1,6 +1,6 @@
 # Track work and evidence
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-30.
 
 **Gremlin** shows components, dependencies, tests, and open work. Open the [component map] or check changes locally. **Chronos** shows project changes and source-reported events in two linked timelines. The [Test Index], [results inventory] and [open work register] keep their own responsibilities. Start in a Git checkout with the pinned history available.
 
@@ -16,6 +16,10 @@ python -m test_tools.gremlin refresh
 python -m test_tools.chronos refresh
 python -m test_tools.chronos check
 ```
+
+## Recover a session
+
+[Charon](CHARON.md) routes incoming Al, Betty and Outside sessions to the pinned goals, relevant handoff and these evidence tools.
 
 ## From the reader component to the blocked instruction and its successors
 

@@ -6,6 +6,7 @@
   "site": "https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/",
   "discovery": {
     "manifest": ".well-known/mplpb.json",
+    "charon": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/CHARON.md",
     "agent_notes": "llms.txt",
     "public_ledger": "mplpb-public-ledger.json",
     "instructions": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/AGENT_MIDDLEWARE.md",
@@ -17,6 +18,37 @@
     "documentation_index": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/README.md",
     "team_building_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md"
   },
+    "charon": {
+      "schema": "mplpb-charon-v1",
+      "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/CHARON.md",
+      "working_method": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/67384909a78996b1713bd161b5898c816e08c237/handoff/al-notes/README.md#al-goals",
+      "collaboration_handoff": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/67384909a78996b1713bd161b5898c816e08c237/HANDOFF.md",
+      "al_notes_relay": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/128",
+      "live_pull_requests": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pulls",
+      "released_handoff": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/HANDOFF.md",
+      "tools": {
+        "gremlin": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/gremlin/README.md",
+        "chronos": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/chronos/README.md",
+        "janus_proposal": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/160",
+        "open_work": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/OPEN_WORK.md",
+        "test_index": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEST_INDEX.md"
+      },
+      "roles": {
+        "al": {
+          "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md#al--review-evidence-and-propose-the-next-test",
+          "task": "Verify pinned evidence and propose a bounded next experiment."
+        },
+        "betty": {
+          "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md#betty--implement-test-and-retain-the-result",
+          "task": "Recover the exact authorized step and retain checked results."
+        },
+        "outside": {
+          "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md#outside",
+          "task": "Give a bounded critique or review within Mitchell’s declared scope."
+        }
+      },
+      "boundary": "Public navigation metadata. Verify live heads and authority separately."
+    },
   "runtime": {
     "engine": "full Python MPLPB via browser WebAssembly",
     "python_server_required": false,
@@ -26,6 +58,7 @@
   },
   "methods": {
     "handshake": "window.MPLPB.handshake()",
+    "charon": "window.MPLPB.charon(role?)",
     "strict_query": "window.MPLPB.relay(question,{corpus})",
     "page_retrieval": "window.MPLPB.retrieve(question,{corpus,profile})",
     "session_chat": "window.MPLPB.relay(message,{corpus,mode:'chat',session})",

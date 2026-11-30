@@ -1,45 +1,43 @@
 # Repository handoff
 
-Last reviewed: 2026-11-29.
+Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e9645fb020ca95aa33dc4e6ca8108e8b45f6e715` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `105ccce7c8e2c2819da2c74ed41e0df2f0a0b542a37f25b80653310d9e9d2af1`.
+Base commit: `b4995910ef553a663123c5fe8e78411c4cf90e94` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `98cf3367c9950af82529092f693364c39616a3de5124e095560b6d1067aa7775`.
 
-[Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
+[Start with Charon](docs/CHARON.md) to recover your role and active track. [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
 ## Betty report for Al
 
-Run the Betty implementation step first, then the Al review step in a separate chat. Both inspect the repository and the public API manifest, confirm their step, then read the last Betty report on the newest PR by creation time. A specific PR link selects that PR. The maintainer pastes Al’s response and direction to Betty, who tests and updates that PR. Resume from the last applied state after a pause.
+Run the Betty implementation step first, then the Al review step in a separate chat. Both inspect the repository and the public API manifest, confirm their step, then read the last Betty report on the relevant PR. Check whether the newest PR by creation time belongs to that track. A specific PR link selects that PR. The maintainer pastes Al’s response and direction to Betty, who tests and updates that PR. Resume from the last applied state after a pause.
 
 ### Latest user update instructions
 
-Clear #154’s documentation gate while preserving frozen protocol bytes. Rerun the exact-head checks and verify readback before merge and deployment. Run a separate frozen authentic editorial-reference transfer test.
+Make notes etc let it a new al Betty or outside follow paths call it after the boat man on river Styx Charon I can’t spell it but let it guide new instances to grimline and Charon and the supporting tools so a new instance understands context like an active al or Betty just from read
+
+Put it in the js API
 
 ### Implemented scope
 
-- [Native editorial pointer freeze](evaluation/archival-inspection/editorial-pointer-01/PROTOCOL.md).
-- [Document 113 baseline trace](evaluation/archival-inspection/editorial-pointer-01/known-trace.json).
-- [Bounded candidate and replay commands](evaluation/archival-inspection/editorial-pointer-01/BETTY_NOTE.md).
-- [First score and custody receipt](evaluation/archival-inspection/editorial-pointer-01/RESULTS.md).
-- [Release gate disposition](evaluation/archival-inspection/editorial-pointer-01/BETTY_NOTE.md).
+- [Charon](docs/CHARON.md) gives Al, Betty, and Outside a path to the exact Al goals, current working state, Gremlin, Chronos, and the Janus proposal.
+- The public manifest and JavaScript charon(role) surface the same navigation metadata through desktop and standalone browser transports.
 
 ### Validation recorded
 
-- Verified both exact eligible witnesses at native index time. Released Strict Ask stopped at interpretation_unsupported before native proof or retrieval. Froze twelve cases, budgets, exact citation grading, and private custody before modifications.
-- Released comparison withheld all twelve with interpretation_unsupported. Existing native memorandum links and absent-target control behaved as recorded. Four existing documentary link tests passed.
-- Candidate returned 3/3 authentic scoped answers, 9/9 claim-free controls at the intended stage, zero unsupported claims and zero execution failures.
-- The two existing links and their absent-target control matched exactly. Four existing native link tests passed on baseline and candidate. Retained private score and raw outputs verified by archive extraction.
-- Identified the frozen protocol’s current-guide review-marker mismatch and the first report’s missing historical hash. Registered both as historical with their exact original SHA-256 values. Runtime and first score bytes remain on their tested pins.
+- The first fresh chat reported broad goals and roles, cited main without an exact goals revision, and did not recover both newer Al goals subnotes.
+- Passed the JavaScript API suite against the real Python browser bridge. Verified the Charon manifest payload, role selection, invalid roles and zero network calls.
+- Passed seven desktop API and handoff tests, including the three Charon role paths and blank and unknown role rejection. The restricted run failed to initialize loopback sockets; the authorized retry passed.
+- The documentation inventory audit passed.
 
 ### Limitations and blocked checks
 
-- One native question family. Publisher fragment provenance and canonical answer coordinates are distinct. No independent reviewer. Production release remains at main.
+- Fresh-session recovery through Charon remains NOT_RUN. The API supplies public links; callers verify current heads and Mitchell’s authority separately.
 
 ### Next steps
 
-- Verify this exact head remotely and wait for all release gates. Merge and verify Pages if they pass. Run a separate authentically sourced frozen transfer comparison against released main and the unchanged candidate runtime.
+- Run a fresh repository-link comparison for each role. Preserve the first answers and separately score any direct-link retry.
 
 ## Use this ZIP in your repository
 
