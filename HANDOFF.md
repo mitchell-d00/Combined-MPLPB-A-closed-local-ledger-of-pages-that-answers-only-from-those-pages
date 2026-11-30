@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c7c4f92c7e52c430551c2037381ff2374ec0c47a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `203ed74c2911468585299b20623da3200494ebdc6e033cbbba35fbcc8f6c87d0`.
+Base commit: `91c0901d1ee24ea4a1571e25767166b57ac5a0a7` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3c30f4d983ef17c6a77a1b109ad8550244b15ca857f96b445c963a156275479f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,30 +15,30 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Betty, run the next Strict Ask experiment from the Al handoff on #161 comment 7280635325. Use verified mapping checkpoint cf4364a0e7fbb5f2007582cfaa6e579128e79166. Freeze the unchanged baseline, exact question forms, source and receipt revisions, expected citations, scorer, budgets, and stage-specific controls before editing. Recover the two exact editorial pointer answers while withholding for missing, stale, swapped or withdrawn note mappings, a pointerless note, and missing, withdrawn or ambiguous targets. Preserve #158, #161, #154 and previous memorandum results. Archive the candidate before first frozen transfer. Push a recoverable result and verify readback. Update the Betty Note and stop at transfer or a named blocker.
+Betty, Mitchell wants you to run the next bounded experiment. Repair the footnote mapping importer on a separate lab branch. Start from #162 at e1a533806c39efd21ecaa291934c88f76c71cd20 and the #161 mapper at cf4364a0e7fbb5f2007582cfaa6e579128e79166. Freeze and reproduce the exact byte divergence using new public or synthetic XML and the unchanged mapper. Change one general tracing rule, preserve exact UTF-8 equality, and replay all twelve #161 cases. Keep the projector, canonical text, reader, ranking and budgets fixed. Preserve the first held transfer grades and custody. Push a recoverable checkpoint, verify GitHub readback, record the freeze, first divergence, candidate, scores, hashes and resume command, and stop at the importer boundary. Production dispatch stays inactive.
 
 ### Implemented scope
 
-- [Frozen native query contract](evaluation/archival-inspection/editorial-footnote-ask-01/PROTOCOL.md).
-- [Manifest](evaluation/archival-inspection/editorial-footnote-ask-01/FREEZE.json).
-- [Betty Note](evaluation/archival-inspection/editorial-footnote-ask-01/BETTY_NOTE.md).
-- [Development and first transfer](evaluation/archival-inspection/editorial-footnote-ask-01/RESULTS.md).
-- [Evidence hashes and archive pin](evaluation/archival-inspection/editorial-footnote-ask-01/evidence/checkpoint.json).
+- [Protocol](evaluation/archival-inspection/editorial-footnote-layout-01/PROTOCOL.md).
+- [Frozen hashes and expected spans](evaluation/archival-inspection/editorial-footnote-layout-01/FREEZE.json).
+- [Betty Note](evaluation/archival-inspection/editorial-footnote-layout-01/BETTY_NOTE.md).
+- [First divergence and results](evaluation/archival-inspection/editorial-footnote-layout-01/RESULTS.md).
+- [Checkpoint hashes](evaluation/archival-inspection/editorial-footnote-layout-01/evidence/checkpoint.json).
 
 ### Validation recorded
 
-- Sealed the development grading expectations and a separate three-case transfer packet before editing the reader. Verified the pinned #161 base.
-- Unchanged baseline abstained at interpretation on all twelve. Candidate completed the two expected development answers and all ten stage-specific controls with no unsupported claims or failures.
-- Replayed original twelve editorial and three memorandum contracts. All 120 documentary and 19 maintenance tests passed. Archived the exact candidate and verified 136 files before opening transfer.
-- The replacement fresh packet stopped at unmapped_projection in all three cases before Strict Ask. Importer-only readback identified a one-character divergence after trace-marker stripping. Retained raw returns without repair.
+- Pinned the unchanged #161 mapper and archived FRUS projector. Specified exact expected UTF-8 display, bindings, and stops for three author-disclosed synthetic layouts before execution.
+- The unchanged mapper reproduced an extra canonical space at UTF-8 byte 107. Variant reference wrapping added two spaces. The compact synthetic layout still verified.
+- Moving marker anchors to visible XML text edges recovered both wrapped receipts, with exact UTF-8 equality and exact frozen note and reference spans. Zero incorrect accepted bindings and errors.
+- All 12 original Document 21 cases matched the original receipts except timings. Native reader, projector, ranking, budgets and production dispatch are unchanged.
 
 ### Limitations and blocked checks
 
-- Held at the first fresh importer layout failure. Native transfer and independent assessment remain unmeasured. Original #158 and #161 grades and production deployment remain untouched.
+- Importer-only result. The held #162 first transfer grades remain intact. No held packet or key was opened. Native transfer after this repair is NOT_RUN.
 
 ### Next steps
 
-- Recover the exact candidate archive and detached score using the Betty Note. Revisit only after a separately frozen importer layout experiment.
+- Resume from the tested mapper and exact commands in Betty Note. Stop at the proved importer repair; a new native transfer needs its own authorization and freeze.
 
 ## Use this ZIP in your repository
 
