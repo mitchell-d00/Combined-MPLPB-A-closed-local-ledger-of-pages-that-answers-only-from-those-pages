@@ -104,6 +104,37 @@ class OrdinaryQuestionTests(unittest.TestCase):
         self.assertTrue(result['answer_supported'], result['diagnostic'])
         self.assertEqual(result['claims'][0]['citations'][0]['quote'],
                          'The opening time for Elm Reach Office is 08:45.')
+    def test_ticketed_admission_uses_the_named_source_and_exact_window(self):
+        self.source('<p>Name: Juniper Gallery</p>'
+                    '<p>Ticketed visitors are admitted from 11:30 to 17:00.</p>')
+        question = 'When can I enter Juniper Gallery?'
+        result = self.answer(question)
+        self.assertTrue(result['answer_supported'], result['diagnostic'])
+        self.assertEqual([cite['quote'] for cite in result['claims'][0]['citations']],
+                         ['Name: Juniper Gallery',
+                          'Ticketed visitors are admitted from 11:30 to 17:00.'])
+        other = self.answer('When can I enter Linden Studio?')
+        self.assertEqual(other['diagnostic']['code'], 'evidence_not_established')
+        self.assertEqual(other['claims'], [])
+
+    def test_ticketed_admission_withholds_unresolved_source_scope(self):
+        question = 'When can I enter Juniper Gallery?'
+        name = '<p>Name: Juniper Gallery</p>'
+        hours = '<p>Ticketed visitors are admitted from 11:30 to 17:00.</p>'
+        for statement in (
+            '<blockquote>' + hours + '</blockquote>',
+            '<p>Only if the hall is clear.</p>' + hours,
+            '<p>Suppose this rule is in force.</p>' + hours,
+            '<p>Ticketed visitors are admitted from 17:00 to 11:30.</p>',
+            '<p>Ticketed visitors are not admitted from 11:30 to 17:00.</p>',
+            hours + '<p>Name: Linden Studio</p>',
+        ):
+            with self.subTest(statement=statement), tempfile.TemporaryDirectory() as work:
+                write(Path(work), title='Source', scope='visitor admission', body_html=name + statement)
+                result = answer_query(Path(work), question, PROFILES['internal']).contract
+                self.assertFalse(result['answer_supported'])
+                self.assertEqual(result['claims'], [])
+
     def test_extra_obligations_and_time_scope_do_not_disappear(self):
         self.source('<p>Lira Snow owns Cloud Finch Workshop.</p>')
         for q in ['Who does Cloud Finch Workshop belong to and who operates it?','Who does Cloud Finch Workshop belong to before June 8?']:

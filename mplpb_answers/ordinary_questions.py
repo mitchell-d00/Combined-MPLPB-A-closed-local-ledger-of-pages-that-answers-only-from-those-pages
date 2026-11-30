@@ -38,6 +38,16 @@ def request(question):
         m = re.fullmatch(pattern, q, re.I)
         if m:
             return result('opening_time', entity=m[1])
+    for pattern in (
+        r'When can I enter (.+)',
+        r'During which hours are visitors admitted to (.+)',
+    ):
+        m = re.fullmatch(pattern, q, re.I)
+        if m:
+            return result('admission_hours', entity=m[1])
+    m = re.fullmatch(r'Can I enter (.+) without a ticket', q, re.I)
+    if m:
+        return result('admission_hours', entity=m[1], ticketless=True)
     m=re.fullmatch(r'(?:What (?:kind|type) of place is|How is) (.+?)(?: described)?',q,re.I)
     if m:return result('description',entity=m[1])
     for pattern in [r'How would you classify (.+)',r'(?:What|Which) category does (.+) fall into',r'Under what category is (.+?)(?: described)?',r'What is (.+)']:
