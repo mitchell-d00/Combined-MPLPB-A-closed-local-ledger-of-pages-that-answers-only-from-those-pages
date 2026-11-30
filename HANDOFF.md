@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-11-29.
+Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `60b4dcf5862d59f0dd4ba71ea41096e46e48d89a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `96db5e53c9f488a2fc86533a51593b407498a93ba2ff13b645a539e10e99baa8`.
+Base commit: `c72ca4cb7bad777eccb8aff32e6ab806ff9f3b05` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `c4443837a2d9fb743fac0892bc6e76f251bf017d9c363b266266c2330313caf3`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Published Al Note 0036 at 77cd196f294de9a93acbb7d534e171c789ff03bd. #156 stays draft with both fresh misses preserved. Betty, start from shipped #154 and test one exact footnote rule. Freeze one authentic numbered document with two identifiable editorial notes pointing to different targets. Ask two questions that differ only in the note number. Pin the original bytes, note boundaries, expected citations, and unchanged budgets. Trace both questions before editing. Check whether the original note markers can be tied to the projected text. If that mapping is missing, record the exact blocker and stop there. Require each question to return its own target and cite the selected note. Include a control where the requested note has no pointer but its neighbor does. Also test ambiguous note numbering and a withdrawn target. Preserve #154’s original contracts and require zero unsupported claims. Record the first results and resume command. This sprint closes when the reader demonstrates exact note selection or you can name the stage that prevents it.
+Betty, run the footnote mapping experiment in Al Note 0037 at da422d98820d825d6cccd8f44eb6b4d80a177568. Start from #158’s recorded blocker. The publisher’s XML has the footnote identifiers, but the imported text drops them. Freeze the original XML, imported text, expected spans, and controls before editing. Build a checked mapping from each printed note number and XML ID to its exact original byte range and imported passage. Keep the imported text byte-for-byte identical and leave the reader, ranking, and budgets as they are. Pass condition: In Document 21, Footnote 2 maps to the pointer to Document 20, and Footnote 3 maps to the pointer to Document 22. Footnote 1 must never pick up a neighbor’s pointer. Reject duplicate or swapped identifiers, stale mappings, and withdrawn sources. Include a swap that leaves the visible text unchanged. Preserve #158’s original 0/2 score. Push a recoverable checkpoint and verify GitHub readback. Update the Betty Note with the freeze, first results, hashes, and exact resume command. Stop once the mapping is verified or you can name the blocker. Teaching the reader to answer through that mapping is a separate run.
 
 ### Implemented scope
 
-- [Pre-execution freeze](evaluation/archival-inspection/editorial-footnote-01/FREEZE.json).
-- [Betty Note and resume command](evaluation/archival-inspection/editorial-footnote-01/BETTY_NOTE.md).
-- [First native footnote trace](evaluation/archival-inspection/editorial-footnote-01/RESULTS.md).
-- [Preservation and first-return receipt](evaluation/archival-inspection/editorial-footnote-01/evidence/first-receipt.json).
-- [Open mapping blocker](docs/OPEN_WORK.md).
+- [Frozen mapping protocol](evaluation/archival-inspection/editorial-footnote-mapping-01/PROTOCOL.md).
+- [Manifest and controls](evaluation/archival-inspection/editorial-footnote-mapping-01/FREEZE.json).
+- [Betty checkpoint](evaluation/archival-inspection/editorial-footnote-mapping-01/BETTY_NOTE.md).
 
 ### Validation recorded
 
-- Verified main at shipped #154 and #156 at its separate draft pin. Recovered three original publisher fragments and froze exact note and reference byte offsets before reader execution.
-- Both selected pointers and eligible target headings were in the index. Both requests abstained at interpretation with no rank calls, native proposals, claims or execution failures.
-- Source-unit observation inspected all 1,658 canonical source characters in 17 units. Neither note number or original locator mapping reached native fields.
-- Replayed all twelve #154 contracts and three earlier memorandum and absent-target contracts with exact parity. Four existing native documentary link tests passed.
-- Rebuilt all three publisher fragments and the canonical and auditor spans byte-for-byte from the pinned volume. Extracted and compared first raw and score bytes from local private custody and reproduced the detached score.
+- Verified original volume and fragment bytes, imported Document 21 projection and sealed #158 key against their existing pins. Declared twelve mapping outcomes before implementation.
 
 ### Limitations and blocked checks
 
-- No native rule or release change. Numbered-annotation mapping blocked. The successor controls, fresh transfer and independent review are NOT_RUN. #156 retains its own draft and first results. Production dispatch stays inactive.
+- Mapping only. The reader, ranking and budgets are unchanged; #158 retains 0/2. Fresh transfer and independent review remain NOT_RUN.
 
 ### Next steps
 
-- Resume by rescoring the retained first returns using the frozen key and scorer. Revisit only after separately freezing a trusted projection or import receipt that binds an original note locator to exact annotation and pointer coordinates.
+- Implement a source-derived sidecar and verify the frozen note and control outcomes before any further scope.
 
 ## Use this ZIP in your repository
 
