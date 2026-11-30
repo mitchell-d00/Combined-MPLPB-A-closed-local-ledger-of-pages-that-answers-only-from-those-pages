@@ -64,6 +64,7 @@ def original_notes(fragment, volume_start):
     numbers, ids = set(), set()
     notes = []
     note = reference = None
+    excluded = 0
 
     def bounds():
         start = parser.CurrentByteIndex
@@ -73,7 +74,9 @@ def original_notes(fragment, volume_start):
         return start, match.end()
 
     def start(tag, attrs):
-        nonlocal note, reference
+        nonlocal note, reference, excluded
+        if tag in ('figure', 'graphic'):
+            excluded += 1
         if tag == 'note':
             if note is not None:
                 raise Rejected('nested_note')
@@ -92,21 +95,42 @@ def original_notes(fragment, volume_start):
                 raise Rejected('unmapped_reference')
             reference = {'start': bounds()[0], 'target': attrs['target']}
 
+    def characters(value):
+        if note is None or excluded or not value.strip():
+            return
+        offset = parser.CurrentByteIndex
+        encoded = value.encode()
+        if fragment.startswith(encoded, offset):
+            first = offset + len(value[:len(value) - len(value.lstrip())].encode())
+            last = offset + len(value.rstrip().encode())
+        elif value == value.strip() and fragment.startswith(b'&', offset):
+            # Expat delivers a decoded character reference separately.
+            first = offset
+            last = fragment.index(b';', offset) + 1
+        else:
+            raise Rejected('unmapped_xml_text')
+        for owner in (note, reference):
+            if owner is not None:
+                extent = owner.setdefault('visible', [first, last])
+                extent[1] = last
+
     def end(tag):
-        nonlocal note, reference
+        nonlocal note, reference, excluded
+        if tag in ('figure', 'graphic'):
+            excluded -= 1
         if tag == 'ref' and reference is not None:
             reference['extent'] = reference.pop('start'), bounds()[1]
             note['references'].append(reference)
             reference = None
         elif tag == 'note' and note is not None:
-            close_start, close_end = bounds()
+            _, close_end = bounds()
             note['extent'] = note['marker'][0], close_end
-            note['inner'] = note['marker'][1], close_start
             notes.append(note)
             note = None
 
     parser.StartElementHandler = start
     parser.EndElementHandler = end
+    parser.CharacterDataHandler = characters
     try:
         parser.Parse(fragment, True)
     except expat.ExpatError as exc:
@@ -123,19 +147,23 @@ def trace_coordinates(volume, pin, projector_path, notes, body):
 
     positions = []
 
-    def locate(pair):
+    def locate(owner):
+        visible = owner.get('visible')
+        if visible is None:
+            raise Rejected('unmapped_projection')
         first = len(positions)
-        positions.extend(pin.fragment_start + offset for offset in pair)
+        positions.extend(pin.fragment_start + offset for offset in visible)
         return first, first + 1
 
+    # Anchors touch visible glyphs so markers cannot separate whitespace
+    # that the pinned projector would otherwise collapse in one run.
     for note in notes:
-        note['trace'] = locate(note['inner'])
+        note['trace'] = locate(note)
         for ref in note['references']:
-            ref['trace'] = locate(ref['extent'])
+            ref['trace'] = locate(ref)
     marked = bytearray()
     cursor = 0
-    # At a shared byte boundary, preserve parent-start / child-start and
-    # child-end / parent-end order. The spans remain half-open either way.
+    # Multiple markers at a shared byte boundary resolve to one position.
     for offset, number in sorted((offset, number) for number, offset in enumerate(positions)):
         marked.extend(volume[cursor:offset])
         marked.extend(f'\ue000{number}\ue001'.encode())
