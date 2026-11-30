@@ -77,6 +77,22 @@ give the new use its own question and acceptance criteria. Argus missed
 the reader’s efficiency gate. [JANUS-001] retains staged review as a
 proposed use with a separate test. [Al Note 0039] records the handoff.
 
+#### Reproduction by outside participants
+
+**Status · Proposed, awaiting participants.** Give each participant the
+public repository and a common starting prompt. Freeze the list of
+publicly runnable experiments and the random draw rule. Keep each first
+draw and outcome, including differing results and blocked runs. Record the
+exact prompt, experiment and revision, environment, commands, tool
+assistance, and what the participant personally verified.
+
+A participant can direct Codex to draw and run an experiment, then inspect
+the evidence. Record this as human-directed and AI-assisted. Mitchell can
+run a separate fresh-instance pilot using the approach of the 30 OOCC
+sessions to check whether the public materials are recoverable. Record
+that pilot under his direction and keep its results separate from
+outside-participant runs.
+
 [JANUS-001]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md#janus-001--argus-at-a-different-scale
 [Al Note 0039]: 0039-janus-possible-paths.md
 

@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b3f2f409835e45e074df0e9a1d94db2fd27046d0` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `ed55c11bea0ca36a5711e6c8f4868018406ca0a0c41c42110119503e46c25181`.
+Base commit: `1593f9e9287397e5e710b42f6f74d04ee7f896ae` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f6c78d472092843e73bfb88a9ac1b78a1241235cc4479f00d1646a0912c91f12`.
 
 ## Betty report for Al
 
@@ -13,27 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-That’s worth noting in goals etc would you agree? Or is it covered
-
-Yes, that belongs in the goals if the connection isn’t already explicit: make the work recoverable enough that someone else can challenge it, change its scope, reuse a piece, or take it elsewhere.
-
-Keeping the reasons for rejection matters as much as keeping the successful component. It gives the next person a starting point for their own test.
+Note that as once we get folks
 
 ### Implemented scope
 
-- Add the public reconstruction and reuse subnote under Al goals. Preserve the link from criticism and measurement to changes and retained failures.
+- Record the proposed random-draw reproduction study under public reconstruction. Preserve the first run and document human direction, tool assistance, and what the participant verified.
 
 ### Validation recorded
 
-- Reviewed Al goals and the pinned Janus entry. Argus’s original efficiency result and staged-review proposal keep their separate scopes.
+- Checked that the proposal builds on the public reconstruction subnote and preserves the distinction between Mitchell-directed runs and outside-participant runs.
 
 ### Limitations and blocked checks
 
-- JANUS-001 remains a proposed experiment.
+- Outside-participant reproduction is proposed and awaits participants. This note records no executed trials.
 
 ### Next steps
 
-- Use the [public reconstruction subnote](handoff/al-notes/README.md#subnote--public-reconstruction-and-reuse) to retain the reasons for cuts and separately evaluate proposed reuse.
+- Once participants are available, freeze the eligible public experiment list, common prompt, and draw rule before running.
 
 ## Use this ZIP in your repository
 
