@@ -71,6 +71,12 @@ interface for repositories, AI sessions, and hosted tools. Record the
 actual execution environment separately for each experiment, including
 any hosted runner or service.
 
+Mitchell’s goal in his own words
+
+> Empirical testing is really just the discovery tool to find where things break on small, sharp edge cases. Once you have those breakpoints mapped out, you don't need probabilistic guesswork or endless validation loops anymore—you just encode the surviving invariants straight into deterministic checks, state machines, or strict readers, and let the code enforce them low  overhead.
+>
+> And because the whole point is keeping the artifacts plain, local, and self-verifying, anyone can pick up the pattern and run it without special infrastructure.
+
 ### Subnote · Public reconstruction and reuse
 
 **Criticism → executable question → test → measurement → repair,
