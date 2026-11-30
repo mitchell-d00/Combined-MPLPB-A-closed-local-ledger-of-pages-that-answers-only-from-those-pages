@@ -1,0 +1,87 @@
+{
+  "freeze": "f66b140596d751b82cc286c595a4ae42473c56f3",
+  "candidate": "91c0901d1ee24ea4a1571e25767166b57ac5a0a7",
+  "candidate_mapper_sha256": "79d3e40119843ae73b319524d8d203429aa712faee7755108934dec06e363151",
+  "projector_sha256": "598ca3fcd9f8d8f35cd494c0dc1483346bc5fa7544286484679ede5683100993",
+  "synthetic_cases": {
+    "baseline_verified": 1,
+    "candidate_verified": 3,
+    "total": 3,
+    "candidate_incorrect_acceptances": 0,
+    "candidate_execution_failures": 0
+  },
+  "baseline_first_differences": {
+    "d901": {
+      "offset": 107,
+      "expected_hex": "53",
+      "actual_hex": "20",
+      "expected_length": 124,
+      "actual_length": 125
+    },
+    "d902": null,
+    "d903": {
+      "offset": 96,
+      "expected_hex": "44",
+      "actual_hex": "20",
+      "expected_length": 114,
+      "actual_length": 116
+    }
+  },
+  "document21": {
+    "baseline_score": {
+      "matches": {
+        "N2": true,
+        "N3": true,
+        "N1": true,
+        "MISSING": true,
+        "CONFLICT": true,
+        "DUP-N": true,
+        "DUP-ID": true,
+        "SWAP-XML": true,
+        "SWAP-MAP": true,
+        "STALE-PROJECTION": true,
+        "STALE-ORIGINAL": true,
+        "WITHDRAWN": true
+      },
+      "passed": 12,
+      "required": 12,
+      "incorrect_accepted_bindings": 0,
+      "execution_failures": 0,
+      "byte_and_state_guards": true,
+      "accepted": true
+    },
+    "candidate_score": {
+      "matches": {
+        "N2": true,
+        "N3": true,
+        "N1": true,
+        "MISSING": true,
+        "CONFLICT": true,
+        "DUP-N": true,
+        "DUP-ID": true,
+        "SWAP-XML": true,
+        "SWAP-MAP": true,
+        "STALE-PROJECTION": true,
+        "STALE-ORIGINAL": true,
+        "WITHDRAWN": true
+      },
+      "passed": 12,
+      "required": 12,
+      "incorrect_accepted_bindings": 0,
+      "execution_failures": 0,
+      "byte_and_state_guards": true,
+      "accepted": true
+    },
+    "all_fields_match_original_except_timing": true,
+    "first_baseline_sha256": "0ba918ed18026e820bcf721adebdbe2e8f855fdb0e9ad7ec70c254df9f5a0893",
+    "first_candidate_sha256": "7a93117d89e2c2e31c643c56a5f16a980eb4049c3885493b04785f6d1b34dfff",
+    "local_archive_sha256": "2881854c099f9387c7c719bfc6c29e58fcd70134faf6b57b725f2a6cd58009bd"
+  },
+  "public_evidence_sha256": {
+    "baseline-score.json": "ab52e76c061826c43ef27db5b21ebd6afb12ae0aa393cdefb355d6e4177106d3",
+    "baseline.json": "333f1de9fcab0f3be9477e009bd76c6a9703128c50c2c72f89f5edc0a1a9f527",
+    "candidate-score.json": "ab52e76c061826c43ef27db5b21ebd6afb12ae0aa393cdefb355d6e4177106d3",
+    "candidate.json": "ea2b20110fb8df27974f02504266e83261dfa74eeaa1bea961859bec86308397"
+  },
+  "native_transfer": "NOT_RUN"
+}

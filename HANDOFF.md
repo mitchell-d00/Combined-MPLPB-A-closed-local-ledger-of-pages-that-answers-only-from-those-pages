@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e1a533806c39efd21ecaa291934c88f76c71cd20` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `8ca9645c4c1931858183debf27bf7ca86d1dc3d723a9d239081151b2f9f5e947`.
+Base commit: `91c0901d1ee24ea4a1571e25767166b57ac5a0a7` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3c30f4d983ef17c6a77a1b109ad8550244b15ca857f96b445c963a156275479f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -22,18 +22,23 @@ Betty, Mitchell wants you to run the next bounded experiment. Repair the footnot
 - [Protocol](evaluation/archival-inspection/editorial-footnote-layout-01/PROTOCOL.md).
 - [Frozen hashes and expected spans](evaluation/archival-inspection/editorial-footnote-layout-01/FREEZE.json).
 - [Betty Note](evaluation/archival-inspection/editorial-footnote-layout-01/BETTY_NOTE.md).
+- [First divergence and results](evaluation/archival-inspection/editorial-footnote-layout-01/RESULTS.md).
+- [Checkpoint hashes](evaluation/archival-inspection/editorial-footnote-layout-01/evidence/checkpoint.json).
 
 ### Validation recorded
 
 - Pinned the unchanged #161 mapper and archived FRUS projector. Specified exact expected UTF-8 display, bindings, and stops for three author-disclosed synthetic layouts before execution.
+- The unchanged mapper reproduced an extra canonical space at UTF-8 byte 107. Variant reference wrapping added two spaces. The compact synthetic layout still verified.
+- Moving marker anchors to visible XML text edges recovered both wrapped receipts, with exact UTF-8 equality and exact frozen note and reference spans. Zero incorrect accepted bindings and errors.
+- All 12 original Document 21 cases matched the original receipts except timings. Native reader, projector, ranking, budgets and production dispatch are unchanged.
 
 ### Limitations and blocked checks
 
-- Importer only. Native reader, prior grading, held transfer material and production remain unchanged.
+- Importer-only result. The held #162 first transfer grades remain intact. No held packet or key was opened. Native transfer after this repair is NOT_RUN.
 
 ### Next steps
 
-- Run the unchanged mapper against the frozen test and first set of historical controls. Continue only after reproducing the exact class of divergence.
+- Resume from the tested mapper and exact commands in Betty Note. Stop at the proved importer repair; a new native transfer needs its own authorization and freeze.
 
 ## Use this ZIP in your repository
 
