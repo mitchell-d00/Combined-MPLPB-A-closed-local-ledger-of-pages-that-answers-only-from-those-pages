@@ -29,3 +29,31 @@ cp "$lab/candidate-runtime.zip.sha256" "$work/"
 (cd "$work" && sha256sum -c candidate-runtime.zip.sha256 && python -m zipfile -e candidate-runtime.zip runtime)
 (cd "$work/runtime" && PYTHONPATH=. python "$lab/replay.py" "$lab/freeze.json" "$work/replay.json" --require-match && python -m unittest tests.test_ordinary_questions)
 ```
+
+## Horae-01B — Explain the withhold
+
+**Draft #174.** Baseline `bd2635d49dc57b33ce478243054dc829d5db8b32`, freeze `f89bf2d3580a7d6daa49b4371691510a8010815d`, tested runtime `ebac16f5bd42e36f2ca3becaf6512b148bdbd765`. The scoped runtime ZIP measures `76f62c73768bbbcc8bf91fc80a72b5b8d30442fc4bc82d9c222f657af2868038` by SHA-256. [Freeze](explain-withhold/cli-freeze.json) · [Result and hashes](explain-withhold/RESULT.json).
+
+The existing text-mode Strict Ask diagnostic now explains the stop. It uses the reader's diagnostic code and parsed admission obligation. The same display path handles the installed command and `--why`.
+
+| Case | Machine code | Normal CLI explanation |
+|---|---|---|
+| `CONTROL-01` | `interpretation_unsupported` | The strict reader couldn’t interpret this wording. |
+| `WHEN-01` | `evidence_not_established` | The eligible sources don’t establish visitor admission hours. |
+| `WHEN-04` | `evidence_not_established` | The eligible sources don’t establish whether visitors can enter without a ticket. |
+
+**First results.** The baseline matched 0/3 exact explanations, and the candidate matched 3/3 in normal output and 3/3 with `--why`. All three cases withheld with exit code 3 and zero claims on both arms. The CLI JSON payloads matched after accounting for the temporary ledger root and verifying the changed CLI code fingerprint. All seven Horae-01 native contracts matched after verifying that same fingerprint, including exact citation spans, the ticket condition and both opening-time answers. The 41 related tests passed. [Baseline CLI](explain-withhold/baseline-cli-first.json) · [Candidate CLI](explain-withhold/candidate-cli-first.json) · [Candidate native replay](explain-withhold/candidate-native-first.json) · [Tests](explain-withhold/candidate-tests.log).
+
+**Resume from draft #174.**
+
+```sh
+lab=evaluation/horae/01-admission-hours
+study="$lab/explain-withhold"
+(cd "$study" && sha256sum -c FREEZE-SHA256SUMS)
+(cd "$lab" && sha256sum -c FREEZE-SHA256SUMS)
+work=$(mktemp -d)
+git archive --format=zip -o "$work/candidate-runtime.zip" ebac16f5bd42e36f2ca3becaf6512b148bdbd765 'mplpb_*' "$lab/replay.py" "$lab/freeze.json" "$study/replay_cli.py" "$study/cli-freeze.json"
+cp "$study/candidate-runtime.zip.sha256" "$work/"
+(cd "$work" && sha256sum -c candidate-runtime.zip.sha256 && python -m zipfile -e candidate-runtime.zip runtime)
+(cd "$work/runtime" && PYTHONPATH=. python "$study/replay_cli.py" "$study/cli-freeze.json" "$lab/freeze.json" "$work/cli.json" --require-match && PYTHONPATH=. python "$lab/replay.py" "$lab/freeze.json" "$work/native.json" --require-match)
+```

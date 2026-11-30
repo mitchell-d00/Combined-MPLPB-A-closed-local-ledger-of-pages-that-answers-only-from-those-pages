@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-11-30.
 
-[Horae-01](../evaluation/horae/01-admission-hours/BETTY_NOTE.md). Horae-01 matched 3/7 → 7/7 on six synthetic questions. Both opening forms retain identical claims and citations. Recognized admission questions require an exact ticketed window and distinguish missing evidence from unsupported wording.
+[Horae-01](../evaluation/horae/01-admission-hours/BETTY_NOTE.md). Horae-01 matched 3/7 → 7/7 on six synthetic questions. Both opening forms retain identical claims and citations. Recognized admission questions require an exact ticketed window and distinguish missing evidence from unsupported wording. Horae-01B made all three frozen withhold explanations visible in the normal CLI and with `--why`. The seven native outcomes, including citations and the ticket condition, passed again.
 
 [Tartarus-03](../evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md) is blocked before provisioning. Distinct private role credentials remain unverified. All private access tests are `NOT_RUN`.
 

@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b38eca85858a5e4d516152008b7f21dff3baa463` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `8d74674f7f3738b4af0657a46f37ec1769c560091e807d025bbddb870c57a90f`.
+Base commit: `ebac16f5bd42e36f2ca3becaf6512b148bdbd765` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `fca11eeb25fd8013efe8cbfa81bcf9cdb7b9ceef378486e8fc7e83f0c3707178`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,25 +15,13 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Betty, start Horae-01 — When can I enter?
-
-Horae covers When, What, Where, and Who. This spin tests one distinction within When. Can the reader tell the difference between a museum’s opening time and the hours when visitors are admitted?
-
-Pin current main and freeze the fixtures and expected results before editing. Preserve both working questions, “What time does Riverside Museum open?” and “At what time does Riverside Museum open?”
-
-Run “When can I enter Riverside Museum?” against two synthetic records.
-
-- Opening time only. The museum opens at 09:00. Recognize the admission-hours question and give a claim-free withhold because the source doesn’t establish visitor admission hours.
-- Explicit admission hours. The museum opens at 09:00. Ticketed visitors are admitted from 10:00 to 16:00. Return the admission window with the ticket condition and cite the exact passage.
-
-Check one independently worded admission question and one control asking whether someone can enter without a ticket. Verify that the diagnostic distinguishes unsupported wording from a recognized question with missing evidence.
-
-Stop after this rule passes or you find the exact blocker. Preserve the first results, push a separate draft PR, and record the baseline, candidate, results, and resume command in your Betty Note.
+Run Horae-01B on draft #174. Freeze and verify the CLI explanations for unsupported wording, missing admission hours, and missing ticketless evidence. Replay all seven original cases and retain the draft for review.
 
 ### Implemented scope
 
 - [Horae-01 frozen protocol](evaluation/horae/01-admission-hours/PROTOCOL.md)
 - [Betty Note](evaluation/horae/01-admission-hours/BETTY_NOTE.md)
+- [Horae-01B results](evaluation/horae/01-admission-hours/explain-withhold/RESULT.json)
 
 ### Validation recorded
 
@@ -41,6 +29,8 @@ Stop after this rule passes or you find the exact blocker. Preserve the first re
 - Baseline matched 3/7 conditions. Two opening answers preserved. Admission requests were unresolved or unsupported before the proposed rule.
 - Archived candidate b38eca85858a5e4d516152008b7f21dff3baa463 matched 7/7 frozen checks with both opening claims and citations identical.
 - All 19 ordinary-question tests and 83 related tests passed. Zero unsupported completions or execution failures.
+- Archived CLI candidate ebac16f5bd42e36f2ca3becaf6512b148bdbd765 matches all 3 frozen CLI explanations in normal output and with --why.
+- All 7 original native contracts replayed. Native and JSON comparisons preserve diagnostics and evidence after accounting for the CLI fingerprint and the temporary CLI ledger paths. 41 related tests passed.
 
 ### Limitations and blocked checks
 
@@ -48,7 +38,7 @@ Stop after this rule passes or you find the exact blocker. Preserve the first re
 
 ### Next steps
 
-- Review the separate Horae-01 draft PR. The Betty Note carries the exact resume commands.
+- Review the current draft #174. The Betty Note links first outputs, tested revisions, and exact replay commands.
 
 ## Use this ZIP in your repository
 

@@ -1,20 +1,23 @@
 {
-  "instruction": "Betty, start Horae-01 — When can I enter?\n\nHorae covers When, What, Where, and Who. This spin tests one distinction within When. Can the reader tell the difference between a museum’s opening time and the hours when visitors are admitted?\n\nPin current main and freeze the fixtures and expected results before editing. Preserve both working questions, “What time does Riverside Museum open?” and “At what time does Riverside Museum open?”\n\nRun “When can I enter Riverside Museum?” against two synthetic records.\n\n- Opening time only. The museum opens at 09:00. Recognize the admission-hours question and give a claim-free withhold because the source doesn’t establish visitor admission hours.\n- Explicit admission hours. The museum opens at 09:00. Ticketed visitors are admitted from 10:00 to 16:00. Return the admission window with the ticket condition and cite the exact passage.\n\nCheck one independently worded admission question and one control asking whether someone can enter without a ticket. Verify that the diagnostic distinguishes unsupported wording from a recognized question with missing evidence.\n\nStop after this rule passes or you find the exact blocker. Preserve the first results, push a separate draft PR, and record the baseline, candidate, results, and resume command in your Betty Note.",
+  "instruction": "Run Horae-01B on draft #174. Freeze and verify the CLI explanations for unsupported wording, missing admission hours, and missing ticketless evidence. Replay all seven original cases and retain the draft for review.",
   "reviewed_on": "2026-11-30",
   "scope": [
     "[Horae-01 frozen protocol](evaluation/horae/01-admission-hours/PROTOCOL.md)",
-    "[Betty Note](evaluation/horae/01-admission-hours/BETTY_NOTE.md)"
+    "[Betty Note](evaluation/horae/01-admission-hours/BETTY_NOTE.md)",
+    "[Horae-01B results](evaluation/horae/01-admission-hours/explain-withhold/RESULT.json)"
   ],
   "validation": [
     "Verified and froze main 35ea840cb0a711f4316991b3bc948a333641043c.",
     "Baseline matched 3/7 conditions. Two opening answers preserved. Admission requests were unresolved or unsupported before the proposed rule.",
     "Archived candidate b38eca85858a5e4d516152008b7f21dff3baa463 matched 7/7 frozen checks with both opening claims and citations identical.",
-    "All 19 ordinary-question tests and 83 related tests passed. Zero unsupported completions or execution failures."
+    "All 19 ordinary-question tests and 83 related tests passed. Zero unsupported completions or execution failures.",
+    "Archived CLI candidate ebac16f5bd42e36f2ca3becaf6512b148bdbd765 matches all 3 frozen CLI explanations in normal output and with --why.",
+    "All 7 original native contracts replayed. Native and JSON comparisons preserve diagnostics and evidence after accounting for the CLI fingerprint and the temporary CLI ledger paths. 41 related tests passed."
   ],
   "limitations": [
     "Fictional cases, finite admission wording and explicit proof."
   ],
   "next_steps": [
-    "Review the separate Horae-01 draft PR. The Betty Note carries the exact resume commands."
+    "Review the current draft #174. The Betty Note links first outputs, tested revisions, and exact replay commands."
   ]
 }
