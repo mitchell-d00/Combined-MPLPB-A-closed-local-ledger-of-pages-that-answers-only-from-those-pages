@@ -12,9 +12,13 @@ leave unresolved.
 
 ## Choose a route
 
-- [Shamash — Read the Ledger](docs/MPLPB.md) for installation, importing documents and checking citations.
-- [Enki — Build the Ledger](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling.
-- [Nabu — Explore the Record](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, see what happened, and follow its evidence.
+**Use, Experiment, Look** makes a sprawling lab approachable. You can try the
+tool, dig into how it works, or just follow the evidence. Each route starts
+with what the reader came to do.
+
+- [**Use · Shamash**](docs/MPLPB.md) — try MPLPB, import documents, and check citations.
+- [**Experiment · Enki**](docs/EXPERIMENTAL_LAB.md) — inspect the implementation, run tests, and follow candidate repairs.
+- [**Look · Nabu**](https://nabu-observation-index.games-inc-5395.chatgpt.site/) — browse projects and trace results back to their evidence.
 
 <a href="https://nabu-observation-index.games-inc-5395.chatgpt.site/"><img src="docs/assets/nabu-tablet.webp" alt="Cuneiform tablet illustration for Nabu" width="440"></a>
 
