@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `0fbb46d5c50579b826bba4a62ce5b394a060c545` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `cbb1034688173d9da1326920479aa98deebf9565f6e2c259bb775ec078c4fe96`.
+Base commit: `1b06de883277138432ad38b84b5f2ac16d5b8d83` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `7b91afeb44f994733b6a1424f34011f10021c3963d9465632621913babea2d05`.
 
 ## Betty report for Al
 
@@ -13,23 +13,31 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Experiment ran
+Record the supplied first read-only Betty Charon recovery report.
+
+And note outside is meant to be outside so it’s fed over etc is meant to expose weakness outsides are never the same really but they do same thing external stress
+
+O I ask them to read it don’t assign roles don’t tell the, I’m working on it and have them test it critically
+
+It’s from the outside humans or external Ai can be outsides like Ben and my own critical views of Ai etc I like boundaries
 
 ### Implemented scope
 
-- Al Note 0041 retains Mitchell’s first incoming-Al prompt and response through Charon from pinned PR #163.
+- Al Note 0042 retains the first read-only Betty prompt and response. The entry link opened the default repository. Betty reported finding the candidate through PR #163 and its pinned README.
+- Al Notes record Outside as external stress. Mitchell asks for a critical test without assigning a team role or disclosing his involvement in the prompt. Mitchell chooses the materials and decides what to relay.
+- Record human and external AI reviews as possible sources of Outside critique. Attribute Mitchell’s own critique to him and preserve the exposure and independence boundaries.
 
 ### Validation recorded
 
-- Verified PR #163 and #162 heads named in the return. Checked the reported read-only outcome against the criteria from the Charon guide.
+- Verified the current #160, #162 and #163 heads and preserved the first return and its evidence boundaries.
 
 ### Limitations and blocked checks
 
-- The first Al observation uses a pinned candidate and a more explicit prompt than the earlier repository-link run. Betty and Outside remain NOT_RUN.
+- Al and Betty used different entry links. Outside remains NOT_RUN. The test return does not establish product deployment or reader transfer.
 
 ### Next steps
 
-- Retain any Betty and Outside returns with their own role, exact prompt and evidence pins. Keep JavaScript validation and reader transfer evidence separate.
+- Preserve any neutral-prompt Outside stress review separately from Al and Betty orientation, including the supplied materials and observed exposure.
 
 ## Use this ZIP in your repository
 

@@ -73,6 +73,25 @@ and the note's claimed role. An author or role label is not authentication.
 Nothing reads this directory and automatically dispatches work, grants a
 capability, changes release requirements, or merges a PR.
 
+### Outside · External stress
+
+Mitchell gives a fresh reviewer the repository or selected materials and
+asks for a critical reading or test. The prompt assigns no team role
+and leaves Mitchell’s involvement unstated. Outside names how Mitchell
+uses the resulting critique. A human reviewer such as Ben or an external
+AI can provide it. Reviewers can see different material and bring
+different perspectives. Their shared function is to expose weak
+assumptions, missing evidence, and claims the evidence cannot carry.
+Mitchell also applies that critical stance himself. Attribute those
+observations to Mitchell and record his involvement.
+
+Mitchell decides what to relay into the Al–Betty loop. Preserve the
+prompt, materials shown, checks actually run, and observed exposure.
+Record any role or authorship the reviewer discovers while reading.
+Blinded or independent evaluation requires its own documented conditions.
+Treat this external stress review separately from an Al or Betty
+orientation run.
+
 ## Write and consume a note
 
 Use a numbered Markdown file and the [template](TEMPLATE.md). Record the
@@ -258,3 +277,6 @@ recovery observation and scopes the Charon comparison.
 
 [Note 0041](0041-charon-first-al-recovery.md) records Mitchell’s first
 incoming-Al return through Charon, with the prompt and evidence pins.
+
+[Note 0042](0042-charon-first-betty-recovery.md) records the first read-only
+Betty return and its route from the default repository through PR #163.
