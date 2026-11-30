@@ -5,15 +5,20 @@
     "[Frozen comparison](evaluation/archival-inspection/editorial-footnote-transfer-01/PROTOCOL.md).",
     "[Runtime archives](evaluation/archival-inspection/editorial-footnote-transfer-01/ARCHIVES.json).",
     "[Packet seals](evaluation/archival-inspection/editorial-footnote-transfer-01/FREEZE.json).",
-    "[Betty Note](evaluation/archival-inspection/editorial-footnote-transfer-01/BETTY_NOTE.md)."
+    "[Betty Note](evaluation/archival-inspection/editorial-footnote-transfer-01/BETTY_NOTE.md).",
+    "[First comparison and held acceptance](evaluation/archival-inspection/editorial-footnote-transfer-01/RESULTS.md).",
+    "[Detached readback and hashes](evaluation/archival-inspection/editorial-footnote-transfer-01/evidence/checkpoint.json)."
   ],
   "validation": [
-    "Selected seven new public-source cases and received a separate agent-sealed fresh packet of three. Verified both archive byte manifests and confirmed only the mapper differs."
+    "Selected seven new public-source cases and received a separate agent-sealed fresh packet of three. Verified both archive byte manifests and confirmed only the mapper differs.",
+    "The old and repaired ZIPs each contained 147 files. Only the mapper differed. Ran the same primary, fresh and preservation inputs with exact archived #162 native bytes.",
+    "Repaired produced seven public and three fresh verified receipts. Repaired passed one of two public positives, all five public control stages, both fresh positives and the fresh control. No incorrect binding, unsupported completion or execution failure.",
+    "All 12 Document 21 mapper and 12 native preservation cases matched in both arms. The fresh wrapped positive had an actual old-arm whitespace divergence, an exact repaired trace and exact native citations."
   ],
   "limitations": [
-    "No code edits in either runtime. The old held #162 packet remains sealed. No comparison output was viewed before this freeze."
+    "Overall acceptance held at the separate public compact case. Its proof stopped at the unchanged META prefix guard during pointer verification in both arms. #162 original held material remained sealed. No runtime editing or dispatch."
   ],
   "next_steps": [
-    "Run first public, fresh and Document 21 preservation receipts from the pinned archives, then score separately with the frozen oracle."
+    "Recover first responses and detached grades from the Betty Note. Stop at the first comparison; any native compact guard work requires a separate direction and freeze."
   ]
 }

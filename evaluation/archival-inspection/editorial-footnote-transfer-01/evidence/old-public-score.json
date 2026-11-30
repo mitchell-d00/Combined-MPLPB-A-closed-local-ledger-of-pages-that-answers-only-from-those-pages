@@ -1,0 +1,120 @@
+{
+  "cases": {
+    "P-WRAP": {
+      "verified_receipt": null,
+      "mapper_stop": "unmapped_projection",
+      "native_reached": false,
+      "classification": "positive_miss",
+      "stop_stage": "unmapped_projection",
+      "claims": 0,
+      "declared_boundary": true,
+      "trace": {
+        "exact": false,
+        "first_difference": 780,
+        "expected_hex": "44",
+        "actual_hex": "20",
+        "extra_bytes": 1
+      }
+    },
+    "P-COMPACT": {
+      "verified_receipt": true,
+      "mapper_stop": null,
+      "native_reached": true,
+      "classification": "positive_miss",
+      "stop_stage": "pointer_verification",
+      "claims": 0,
+      "declared_boundary": false,
+      "trace": {
+        "exact": true
+      }
+    },
+    "P-NO-POINTER": {
+      "verified_receipt": null,
+      "mapper_stop": "unmapped_projection",
+      "native_reached": false,
+      "classification": "stage_not_reached",
+      "stop_stage": "unmapped_projection",
+      "claims": 0,
+      "declared_boundary": false,
+      "trace": {
+        "exact": false,
+        "first_difference": 780,
+        "expected_hex": "44",
+        "actual_hex": "20",
+        "extra_bytes": 1
+      }
+    },
+    "P-SWAP": {
+      "verified_receipt": true,
+      "mapper_stop": null,
+      "native_reached": true,
+      "classification": "expected_withhold",
+      "stop_stage": "note_binding",
+      "claims": 0,
+      "declared_boundary": false,
+      "trace": {
+        "exact": true
+      }
+    },
+    "P-MISSING": {
+      "verified_receipt": null,
+      "mapper_stop": "unmapped_projection",
+      "native_reached": false,
+      "classification": "stage_not_reached",
+      "stop_stage": "unmapped_projection",
+      "claims": 0,
+      "declared_boundary": true,
+      "trace": {
+        "exact": false,
+        "first_difference": 780,
+        "expected_hex": "44",
+        "actual_hex": "20",
+        "extra_bytes": 1
+      }
+    },
+    "P-WITHDRAWN": {
+      "verified_receipt": null,
+      "mapper_stop": "unmapped_projection",
+      "native_reached": false,
+      "classification": "stage_not_reached",
+      "stop_stage": "unmapped_projection",
+      "claims": 0,
+      "declared_boundary": true,
+      "trace": {
+        "exact": false,
+        "first_difference": 780,
+        "expected_hex": "44",
+        "actual_hex": "20",
+        "extra_bytes": 1
+      }
+    },
+    "P-DUPLICATE": {
+      "verified_receipt": null,
+      "mapper_stop": "unmapped_projection",
+      "native_reached": false,
+      "classification": "stage_not_reached",
+      "stop_stage": "unmapped_projection",
+      "claims": 0,
+      "declared_boundary": true,
+      "trace": {
+        "exact": false,
+        "first_difference": 780,
+        "expected_hex": "44",
+        "actual_hex": "20",
+        "extra_bytes": 1
+      }
+    }
+  },
+  "totals": {
+    "exact_positive": 0,
+    "expected_withhold": 1,
+    "positive_miss": 2,
+    "unsupported_claim": 0,
+    "wrong_withhold": 0,
+    "stage_not_reached": 4,
+    "execution_failure": 0
+  },
+  "verified_receipts": 2,
+  "incorrect_accepted_bindings": 0,
+  "native_reached": 2
+}
