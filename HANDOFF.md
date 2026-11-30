@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `6a058d5e9b8db9090f42f7ac911cdd3335bc4d76` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `132fa7eb7875027017cb7939e5710dd3e3d284cf596aaefd7d8baa979dd440aa`.
+Base commit: `7ad80120c2c81b48cef0a9973bd406bc5cd2d5d2` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `387a24943dd6c5dd0b05fe901407a873021a9f144a9c7f47baa802d92872cb00`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -25,6 +25,7 @@ Al sent you can spin
 - [First replacement restore results](evaluation/comparative-tests/tartarus-02/RESULTS.md)
 - [Gremlin applied dependency](docs/gremlin/MAP.md)
 - [Chronos checkpoint and hosted result](docs/chronos/catalog.json)
+- [Tartarus-03 destination blocker and resume](evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md)
 
 ### Validation recorded
 
@@ -32,14 +33,17 @@ Al sent you can spin
 - The origin stopped with an exact sealed first return. Verified the SQLite image and ZIP bytes locally.
 - Hosted GitHub Actions run 46488456666 attempt 1 matched all ten checks. Recovered the exact judge turn, denied duplicate first returns, committed judge and reveal once, and refused both altered files. Confirmed the original Codex Cloud state and image bytes are intact.
 - Downloaded the original workflow artifact through the GitHub connector after the CLI redirect was denied. Its digest and both internal checksums matched.
+- Read back all 29 changed files on the published Tartarus-02 checkpoint before checking the conditional Tartarus-03 prerequisite.
+- Current environment had no credential bindings or outbound identities. The earlier iCloud approval did not establish separately scoped runner, evaluator and ordinary operator access in the replacement.
 
 ### Limitations and blocked checks
 
 - Tartarus-02 restored publicly redistributable dummy data on a newly provisioned GitHub-hosted VM. Codex-to-Codex recovery, private role-account custody, independent judging and the real #168 packet remain NOT_RUN.
+- Tartarus-03 stopped at destination verification. Dummy uploads, private retrieval, access denials and administrator override checks remain NOT_RUN.
 
 ### Next steps
 
-- Verify Tartarus-02 public readback, then check the Tartarus-03 destination and separately scoped credentials before using any dummy archives.
+- Verify a separately scoped approved storage destination before opening the Tartarus-03 path. Use only its frozen dummy archive checks. The real #168 packet stays sealed and NOT_RUN.
 
 ## Use this ZIP in your repository
 
