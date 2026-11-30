@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `25b9a759356de558f0638763623668f371292454` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `bb91d307caece8b05c39b690a00b2743b469b0bbb31010e6e6bb799246180d41`.
+Base commit: `b38eca85858a5e4d516152008b7f21dff3baa463` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `8d74674f7f3738b4af0657a46f37ec1769c560091e807d025bbddb870c57a90f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -39,6 +39,8 @@ Stop after this rule passes or you find the exact blocker. Preserve the first re
 
 - Verified and froze main 35ea840cb0a711f4316991b3bc948a333641043c.
 - Baseline matched 3/7 conditions. Two opening answers preserved. Admission requests were unresolved or unsupported before the proposed rule.
+- Archived candidate b38eca85858a5e4d516152008b7f21dff3baa463 matched 7/7 frozen checks with both opening claims and citations identical.
+- All 19 ordinary-question tests and 83 related tests passed. Zero unsupported completions or execution failures.
 
 ### Limitations and blocked checks
 
@@ -46,7 +48,7 @@ Stop after this rule passes or you find the exact blocker. Preserve the first re
 
 ### Next steps
 
-- Implement the bounded admission relation and run the frozen packet from an archived candidate.
+- Review the separate Horae-01 draft PR. The Betty Note carries the exact resume commands.
 
 ## Use this ZIP in your repository
 

@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-11-30.
 
-[Horae-01](../evaluation/horae/01-admission-hours/BETTY_NOTE.md) freezes the distinction between a museum’s opening time and ticketed visitor admission. The baseline preserves both opening forms and leaves the admission route unresolved.
+[Horae-01](../evaluation/horae/01-admission-hours/BETTY_NOTE.md). Horae-01 matched 3/7 → 7/7 on six synthetic questions. Both opening forms retain identical claims and citations. Recognized admission questions require an exact ticketed window and distinguish missing evidence from unsupported wording.
 
 [Tartarus-03](../evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md) is blocked before provisioning. Distinct private role credentials remain unverified. All private access tests are `NOT_RUN`.
 
