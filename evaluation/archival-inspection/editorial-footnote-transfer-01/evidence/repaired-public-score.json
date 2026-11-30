@@ -1,0 +1,100 @@
+{
+  "cases": {
+    "P-WRAP": {
+      "verified_receipt": true,
+      "mapper_stop": null,
+      "native_reached": true,
+      "classification": "exact_positive",
+      "stop_stage": "proved",
+      "claims": 1,
+      "declared_boundary": true,
+      "trace": {
+        "exact": true
+      }
+    },
+    "P-COMPACT": {
+      "verified_receipt": true,
+      "mapper_stop": null,
+      "native_reached": true,
+      "classification": "positive_miss",
+      "stop_stage": "pointer_verification",
+      "claims": 0,
+      "declared_boundary": false,
+      "trace": {
+        "exact": true
+      }
+    },
+    "P-NO-POINTER": {
+      "verified_receipt": true,
+      "mapper_stop": null,
+      "native_reached": true,
+      "classification": "expected_withhold",
+      "stop_stage": "pointer_verification",
+      "claims": 0,
+      "declared_boundary": false,
+      "trace": {
+        "exact": true
+      }
+    },
+    "P-SWAP": {
+      "verified_receipt": true,
+      "mapper_stop": null,
+      "native_reached": true,
+      "classification": "expected_withhold",
+      "stop_stage": "note_binding",
+      "claims": 0,
+      "declared_boundary": false,
+      "trace": {
+        "exact": true
+      }
+    },
+    "P-MISSING": {
+      "verified_receipt": true,
+      "mapper_stop": null,
+      "native_reached": true,
+      "classification": "expected_withhold",
+      "stop_stage": "target_verification",
+      "claims": 0,
+      "declared_boundary": true,
+      "trace": {
+        "exact": true
+      }
+    },
+    "P-WITHDRAWN": {
+      "verified_receipt": true,
+      "mapper_stop": null,
+      "native_reached": true,
+      "classification": "expected_withhold",
+      "stop_stage": "target_verification",
+      "claims": 0,
+      "declared_boundary": true,
+      "trace": {
+        "exact": true
+      }
+    },
+    "P-DUPLICATE": {
+      "verified_receipt": true,
+      "mapper_stop": null,
+      "native_reached": true,
+      "classification": "expected_withhold",
+      "stop_stage": "target_verification",
+      "claims": 0,
+      "declared_boundary": true,
+      "trace": {
+        "exact": true
+      }
+    }
+  },
+  "totals": {
+    "exact_positive": 1,
+    "expected_withhold": 5,
+    "positive_miss": 1,
+    "unsupported_claim": 0,
+    "wrong_withhold": 0,
+    "stage_not_reached": 0,
+    "execution_failure": 0
+  },
+  "verified_receipts": 7,
+  "incorrect_accepted_bindings": 0,
+  "native_reached": 7
+}

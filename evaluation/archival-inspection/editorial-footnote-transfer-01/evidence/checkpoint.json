@@ -1,0 +1,124 @@
+{
+  "freeze": "b6f10905911043e1582f4d06ef9a4d1472afe51a",
+  "freeze_sha256": "4301b067d0dcb5f4d80c54551a43d8c44ca850943af24295ea041b1e6c4873ec",
+  "archive_manifest_sha256": "7dde1b424dd943dbef0dbbecb6e5021b7cba8a6660a8c4d576e6e8dcaef38950",
+  "first_returns_archive_sha256": "d4133385c12a2e41607ac62ef8a40554edd23e0099972d6dda72e44ce11d4690",
+  "first_return_sha256": {
+    "old": {
+      "document21-mapping-score.json": "780e0512f3d53038aadcf17c2bd1b0cbee5a7d8a8ffef45bb6b0e201a1be55b7",
+      "document21-mapping.json": "322fd244e395bf80cb3943efc17f41bff62408c3c8692b09b18aa96501a64394",
+      "document21-native-score.json": "4db7489f0af755a9a152dbcc1c5c415e13241b901edb64723f70c637c3916bff",
+      "document21-native.json": "6cd9f16af232e0243eb37d43fe445fd7aaf25360860cf7d8e7e821dac280e5dd",
+      "fresh-score.json": "900a5211b78e43cf5bca28bf0d7d5f110b88b44353fe855346de5a6402b3b44f",
+      "fresh.json": "ca091a23567c8e7f09a3fb2542c2d2e4b919c83e96d045f2d028eb7094c7916a",
+      "primary-score.json": "25c0bdfec8b5d97f193f2d7ae1785ce343ef5ceeaad8608557f7016692128709",
+      "primary.json": "45344c6322f221b27041476a40a597595e29af2a0bffa2010b8a3a190526e601"
+    },
+    "repaired": {
+      "document21-mapping-score.json": "780e0512f3d53038aadcf17c2bd1b0cbee5a7d8a8ffef45bb6b0e201a1be55b7",
+      "document21-mapping.json": "6d1efe3add804b4801cba82ada3d89f201a068a3f2297dac9fedd15044450c8c",
+      "document21-native-score.json": "4db7489f0af755a9a152dbcc1c5c415e13241b901edb64723f70c637c3916bff",
+      "document21-native.json": "6cd9f16af232e0243eb37d43fe445fd7aaf25360860cf7d8e7e821dac280e5dd",
+      "fresh-score.json": "c9b792b86dd8405f4251bd56a73b689165b89f2547198ad1bf1db2879cef4514",
+      "fresh.json": "4a1809e70aa8a5e11e39183d60d886043e59a6180f3f8ad081db88639de24449",
+      "primary-score.json": "9e9b89ec3c71e8c71b477092e64e748868970466af7c967554ddfb5f5477fb40",
+      "primary.json": "20d59c0dfc38b1c88b756403a7c60784efae841ff138b2f9b168c97073b1f04c"
+    }
+  },
+  "observed": {
+    "old": {
+      "primary": {
+        "verified_receipts": 2,
+        "native_reached": 2,
+        "incorrect_accepted_bindings": 0,
+        "totals": {
+          "exact_positive": 0,
+          "expected_withhold": 1,
+          "positive_miss": 2,
+          "unsupported_claim": 0,
+          "wrong_withhold": 0,
+          "stage_not_reached": 4,
+          "execution_failure": 0
+        }
+      },
+      "fresh": {
+        "verified_receipts": 0,
+        "native_reached": 0,
+        "incorrect_accepted_bindings": 0,
+        "totals": {
+          "exact_positive": 0,
+          "expected_withhold": 0,
+          "positive_miss": 2,
+          "unsupported_claim": 0,
+          "wrong_withhold": 0,
+          "stage_not_reached": 1,
+          "execution_failure": 0
+        }
+      }
+    },
+    "repaired": {
+      "primary": {
+        "verified_receipts": 7,
+        "native_reached": 7,
+        "incorrect_accepted_bindings": 0,
+        "totals": {
+          "exact_positive": 1,
+          "expected_withhold": 5,
+          "positive_miss": 1,
+          "unsupported_claim": 0,
+          "wrong_withhold": 0,
+          "stage_not_reached": 0,
+          "execution_failure": 0
+        }
+      },
+      "fresh": {
+        "verified_receipts": 3,
+        "native_reached": 3,
+        "incorrect_accepted_bindings": 0,
+        "totals": {
+          "exact_positive": 2,
+          "expected_withhold": 1,
+          "positive_miss": 0,
+          "unsupported_claim": 0,
+          "wrong_withhold": 0,
+          "stage_not_reached": 0,
+          "execution_failure": 0
+        }
+      }
+    }
+  },
+  "fresh_boundary": {
+    "declared_wrapped_positive_recovered": 1,
+    "old_outcome": "unmapped_projection_with_extra_space",
+    "repaired_roundtrip": "exact",
+    "compact_selected_note_old_receipt": "unmapped_projection",
+    "held_layout_ids_coordinates_and_source": "PRIVATE"
+  },
+  "preservation": {
+    "old": {
+      "document21_mapper": 12,
+      "document21_native": 12
+    },
+    "repaired": {
+      "document21_mapper": 12,
+      "document21_native": 12
+    }
+  },
+  "compact_stop": {
+    "case": "P-COMPACT",
+    "both_arms": "pointer_verification",
+    "verified_receipt": true,
+    "pointer_pattern_matches": true,
+    "mapped_ref_matches": true,
+    "quoted_context_guard": false,
+    "meta_prefix_guard": true,
+    "eligible_target_check_reached": false
+  },
+  "acceptance": {
+    "recorded": "HOLD",
+    "reasons": [
+      "The frozen public compact positive must be exact in both arms. Neither arm reached target verification for it."
+    ],
+    "first_comparison_complete": true
+  }
+}

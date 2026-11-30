@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `91c0901d1ee24ea4a1571e25767166b57ac5a0a7` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `3c30f4d983ef17c6a77a1b109ad8550244b15ca857f96b445c963a156275479f`.
+Base commit: `b6f10905911043e1582f4d06ef9a4d1472afe51a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `53e272a719800f50739dfa806e964050b039e89152cac93f5d7bcc232f170c14`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,30 +15,31 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Betty, Mitchell wants you to run the next bounded experiment. Repair the footnote mapping importer on a separate lab branch. Start from #162 at e1a533806c39efd21ecaa291934c88f76c71cd20 and the #161 mapper at cf4364a0e7fbb5f2007582cfaa6e579128e79166. Freeze and reproduce the exact byte divergence using new public or synthetic XML and the unchanged mapper. Change one general tracing rule, preserve exact UTF-8 equality, and replay all twelve #161 cases. Keep the projector, canonical text, reader, ranking and budgets fixed. Preserve the first held transfer grades and custody. Push a recoverable checkpoint, verify GitHub readback, record the freeze, first divergence, candidate, scores, hashes and resume command, and stop at the importer boundary. Production dispatch stays inactive.
+Betty, Mitchell authorizes the next bounded lab run. Test native transfer after the importer repair. Compare old versus repaired mapper on identical #162 native bytes and exact matching inputs. Freeze both arm archives, source-selection rule, exact spans, stops and detached keys before execution. Include wrapped and compact positives, pointerless note, swapped receipt with identical text, and absent or duplicate target controls that reach target verification. Preserve compact and Document 21, prior #162 held material and first results. Score importer and native separately. Stop after the first comparison. Push a recoverable checkpoint and record the pins, seals, scores and exact resume command with production dispatch inactive.
 
 ### Implemented scope
 
-- [Protocol](evaluation/archival-inspection/editorial-footnote-layout-01/PROTOCOL.md).
-- [Frozen hashes and expected spans](evaluation/archival-inspection/editorial-footnote-layout-01/FREEZE.json).
-- [Betty Note](evaluation/archival-inspection/editorial-footnote-layout-01/BETTY_NOTE.md).
-- [First divergence and results](evaluation/archival-inspection/editorial-footnote-layout-01/RESULTS.md).
-- [Checkpoint hashes](evaluation/archival-inspection/editorial-footnote-layout-01/evidence/checkpoint.json).
+- [Frozen comparison](evaluation/archival-inspection/editorial-footnote-transfer-01/PROTOCOL.md).
+- [Runtime archives](evaluation/archival-inspection/editorial-footnote-transfer-01/ARCHIVES.json).
+- [Packet seals](evaluation/archival-inspection/editorial-footnote-transfer-01/FREEZE.json).
+- [Betty Note](evaluation/archival-inspection/editorial-footnote-transfer-01/BETTY_NOTE.md).
+- [First comparison and held acceptance](evaluation/archival-inspection/editorial-footnote-transfer-01/RESULTS.md).
+- [Detached readback and hashes](evaluation/archival-inspection/editorial-footnote-transfer-01/evidence/checkpoint.json).
 
 ### Validation recorded
 
-- Pinned the unchanged #161 mapper and archived FRUS projector. Specified exact expected UTF-8 display, bindings, and stops for three author-disclosed synthetic layouts before execution.
-- The unchanged mapper reproduced an extra canonical space at UTF-8 byte 107. Variant reference wrapping added two spaces. The compact synthetic layout still verified.
-- Moving marker anchors to visible XML text edges recovered both wrapped receipts, with exact UTF-8 equality and exact frozen note and reference spans. Zero incorrect accepted bindings and errors.
-- All 12 original Document 21 cases matched the original receipts except timings. Native reader, projector, ranking, budgets and production dispatch are unchanged.
+- Selected seven new public-source cases and received a separate agent-sealed fresh packet of three. Verified both archive byte manifests and confirmed only the mapper differs.
+- The old and repaired ZIPs each contained 147 files. Only the mapper differed. Ran the same primary, fresh and preservation inputs with exact archived #162 native bytes.
+- Repaired produced seven public and three fresh verified receipts. Repaired passed one of two public positives, all five public control stages, both fresh positives and the fresh control. No incorrect binding, unsupported completion or execution failure.
+- All 12 Document 21 mapper and 12 native preservation cases matched in both arms. The fresh wrapped positive had an actual old-arm whitespace divergence, an exact repaired trace and exact native citations.
 
 ### Limitations and blocked checks
 
-- Importer-only result. The held #162 first transfer grades remain intact. No held packet or key was opened. Native transfer after this repair is NOT_RUN.
+- Overall acceptance held at the separate public compact case. Its proof stopped at the unchanged META prefix guard during pointer verification in both arms. #162 original held material remained sealed. No runtime editing or dispatch.
 
 ### Next steps
 
-- Resume from the tested mapper and exact commands in Betty Note. Stop at the proved importer repair; a new native transfer needs its own authorization and freeze.
+- Recover first responses and detached grades from the Betty Note. Stop at the first comparison; any native compact guard work requires a separate direction and freeze.
 
 ## Use this ZIP in your repository
 
