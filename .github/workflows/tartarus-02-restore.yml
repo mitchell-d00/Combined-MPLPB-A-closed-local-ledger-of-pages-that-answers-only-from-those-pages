@@ -1,0 +1,39 @@
+name: Tartarus-02 replacement restore
+
+on:
+  push:
+    branches: ["lab/tartarus-01"]
+    paths: [".github/workflows/tartarus-02-restore.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  restore:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Fetch and restore the public synthetic checkpoint
+        shell: bash
+        run: |
+          set -euo pipefail
+          evidence="$RUNNER_TEMP/tartarus-02-evidence"
+          mkdir "$evidence"
+          cd "$evidence"
+          url='https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/ef191f8f5295e6a43cf793ecc4ee715aaada6d31/evaluation/comparative-tests/tartarus-02/sealed-checkpoint.zip'
+          archive_pin='90f790afc37fd41917b333688e0684a5e91feddf6f239463115200112abafd5e'
+          checkpoint_pin='6264b3b6e1849ae09fe0e1a22211a6dbcea1153988ace5d5457e124e2ce17186'
+          curl --fail --silent --show-error --location "$url" -o sealed-checkpoint.zip
+          printf '%s  %s\n' "$archive_pin" sealed-checkpoint.zip | sha256sum --check
+          python3 -m zipfile -e sealed-checkpoint.zip extracted
+          printf '%s  %s\n' "$checkpoint_pin" extracted/checkpoint.json | sha256sum --check
+          PYTHONDONTWRITEBYTECODE=1 python3 extracted/restore.py \
+            sealed-checkpoint.zip "$archive_pin" "$checkpoint_pin" first-result.json 2>&1 | tee first.log
+          sha256sum first-result.json first.log > OUTCOME-SHA256SUMS
+      - name: Preserve the first hosted observation
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tartarus-02-first-hosted-observation
+          path: ${{ runner.temp }}/tartarus-02-evidence/
+          retention-days: 30
