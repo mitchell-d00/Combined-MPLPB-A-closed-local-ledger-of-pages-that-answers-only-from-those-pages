@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `fe21104a7126a8cc8d50e6d4688fa4d8a60ab75b` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `8e25709305daac17a0ddda36a5b647adefa5bb3642adcb43b2fac1f89b5fd67d`.
+Base commit: `14ffb759f543aa31b6b923c0325047a8568e914d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `53dcda67926240ca3174223b2d5c138fb0dfa2d0df1bde70a21977f795bf724f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -22,18 +22,25 @@ Betty, Mitchell authorizes the next bounded lab run. Test whether a verified num
 - [Protocol](evaluation/archival-inspection/editorial-footnote-scope-01/PROTOCOL.md).
 - [Exact frozen packets and runtime](evaluation/archival-inspection/editorial-footnote-scope-01/FREEZE.json).
 - [Betty Note](evaluation/archival-inspection/editorial-footnote-scope-01/BETTY_NOTE.md).
+- [Exact public governing-context readback](evaluation/archival-inspection/editorial-footnote-scope-01/evidence/diagnosis.json).
+- [First outcomes and named stop](evaluation/archival-inspection/editorial-footnote-scope-01/RESULTS.md).
+- [Archive and custody receipt](evaluation/archival-inspection/editorial-footnote-scope-01/evidence/checkpoint.json).
 
 ### Validation recorded
 
 - Sealed the new primary contrasts and a separately authored fresh packet. Verified the baseline archive and consumed public packet hashes.
+- Reproduced the public compact miss at pointer verification. Proved the earlier original example cue was in a closed, separate XML paragraph with one exact canonical line.
+- Only the selected numbered-note path changed. Candidate passed both public positives, all five public controls, the separate-p synthetic positive and all five scope controls. The latter include quoted, reported, same-paragraph, ambiguous and open-quote cases.
+- Preserved twelve #161 mapping and twelve #162 native contracts, twelve original #154 editorial and three memorandum checks. All 120 documentary and 19 maintenance tests passed.
+- The candidate archive was pinned and verified before opening the separately authored fresh packet. Both first fresh arms stopped at publisher_revision_mismatch. Sealed XML digest matches; corpus original_ref and stock projector PIN differ.
 
 ### Limitations and blocked checks
 
-- Prospective freeze. No baseline has been rerun and no code edited at this checkpoint. Prior held packs remain sealed.
+- Development and preservation passed. Final acceptance held before native fresh execution because of the frozen packet provenance contract. Older held packets and first outcomes remain closed.
 
 ### Next steps
 
-- Reproduce the compact miss on the baseline archive and prove or reject the hypothesized scope distinction.
+- Resume by reproducing archives and detached scores using the Betty Note. Stop at the named blocker; a new transfer requires a separate authorized freeze.
 
 ## Use this ZIP in your repository
 

@@ -8,6 +8,8 @@ Last reviewed: 2026-11-30.
 
 [Native editorial pointers](../evaluation/archival-inspection/editorial-pointer-01/RESULTS.md) proved 3/3 scoped references with nine expected withholds and three unchanged earlier contracts. The reviewed reader shipped in #154.
 
+[Numbered footnote scope](../evaluation/archival-inspection/editorial-footnote-scope-01/RESULTS.md) recovered the public compact positive and preserved the required controls and older outcomes. Fresh comparison stopped at the sealed packet’s projector revision mismatch.
+
 [Footnote transfer comparison](../evaluation/archival-inspection/editorial-footnote-transfer-01/RESULTS.md) reached both fresh exact positives and the fresh control after mapping repair. Acceptance was held at a separate public compact pointer check.
 
 [Footnote importer layout tracing](../evaluation/archival-inspection/editorial-footnote-layout-01/RESULTS.md) recovered both wrapped synthetic receipts and preserved the compact layout and all twelve Document 21 cases. The first native transfer stop remains on its historical pin.
