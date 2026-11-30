@@ -28,6 +28,25 @@ diagnostic to the first loss between 17 and 100 pages. Ben Gelhaus's
 those retrieval results and Pantheon's complete-answer counts at their
 own scopes. [Pantheon-01 results](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b48bae0313d76e83cc9cf8aa946cc7eca6453cb5/evaluation/archival-inspection/pantheon-01/RESULTS.md)
 
+### Subnote · Inspect each deterministic junction
+
+Determinism means repeatability under the same conditions. Explanation
+and debugging also require visibility into each junction.
+
+**Original bytes → imported text → index → interpreted question →
+verified claim → answer.**
+
+In [the #158 footnote diagnostic], the pointer passage was present in the
+index. The publisher’s footnote identity had been lost during import, so
+the reader could not bind the requested note number to the exact passage.
+A missing passage would call for a different repair.
+
+Check the contract at each junction. Trace where meaning or identity
+stopped carrying forward and verify what the next stage receives. A
+repeatable transformation can still be consistently wrong.
+
+[the #158 footnote diagnostic]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/c72ca4cb7bad777eccb8aff32e6ab806ff9f3b05/evaluation/archival-inspection/editorial-footnote-01/RESULTS.md
+
 ## Roles and authority
 
 Al normally reviews evidence and proposes bounded next work. Publishing an Al

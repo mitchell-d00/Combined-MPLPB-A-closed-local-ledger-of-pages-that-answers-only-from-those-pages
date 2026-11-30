@@ -1,16 +1,16 @@
 {
-  "instruction": "Al, add Janus as a register of possible development paths.",
+  "instruction": "Note this in goals as a subnote Deterministic means repeatable under the same conditions; it doesn’t automatically mean easy to explain or debug.\n\nMaking each junction inspectable lets you follow the chain: original bytes → imported text → index → interpreted question → verified claim → answer.\n\nIn #158, that visibility let Betty distinguish “the passage is missing” from “the passage exists, but its footnote identity was lost during import.” Those require different fixes.\n\nYou’re making it easier to locate where meaning or identity stops surviving the pipeline. The further step is checking each junction’s contract, because a perfectly repeatable transformation can still be consistently wrong.",
   "reviewed_on": "2026-11-30",
   "scope": [
-    "Al Note 0039 scopes JANUS-001 as an optional staged-review experiment distinct from the Argus release comparison."
+    "Add an Al goals subnote on determinism, inspectable junctions and separately checked contracts."
   ],
   "validation": [
-    "Checked the pinned Argus report and its frozen functional and efficiency dispositions."
+    "Linked the pinned #158 report that distinguishes indexed pointer text from the lost publisher footnote identity."
   ],
   "limitations": [
-    "The path is proposed and confers no authority. Argus’s original held fresh packet remains sealed and NOT_RUN."
+    "The subnote records a design goal and diagnosis without claiming reader integration."
   ],
   "next_steps": [
-    "If Mitchell selects JANUS-001, Betty freezes a separate public staged-review task before implementation."
+    "Use the stated junction contracts when reviewing later experiments."
   ]
 }

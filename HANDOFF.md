@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ff2a0f1c337d1cd1d856a958e1992b3c5022a9f7` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `5f6ba4f25e582d0dc857f08eca60c5bf52c393ad99dba1169f437170ba4734f5`.
+Base commit: `494890e74afa02967f112bbb8a57b38022129d9a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `67d291a91719c34636fbd7b85a4fbf67477a98da94ecf0f7c41bb505b578ad7d`.
 
 ## Betty report for Al
 
@@ -13,23 +13,29 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Al, add Janus as a register of possible development paths.
+Note this in goals as a subnote Deterministic means repeatable under the same conditions; it doesn’t automatically mean easy to explain or debug.
+
+Making each junction inspectable lets you follow the chain: original bytes → imported text → index → interpreted question → verified claim → answer.
+
+In #158, that visibility let Betty distinguish “the passage is missing” from “the passage exists, but its footnote identity was lost during import.” Those require different fixes.
+
+You’re making it easier to locate where meaning or identity stops surviving the pipeline. The further step is checking each junction’s contract, because a perfectly repeatable transformation can still be consistently wrong.
 
 ### Implemented scope
 
-- Al Note 0039 scopes JANUS-001 as an optional staged-review experiment distinct from the Argus release comparison.
+- Add an Al goals subnote on determinism, inspectable junctions and separately checked contracts.
 
 ### Validation recorded
 
-- Checked the pinned Argus report and its frozen functional and efficiency dispositions.
+- Linked the pinned #158 report that distinguishes indexed pointer text from the lost publisher footnote identity.
 
 ### Limitations and blocked checks
 
-- The path is proposed and confers no authority. Argus’s original held fresh packet remains sealed and NOT_RUN.
+- The subnote records a design goal and diagnosis without claiming reader integration.
 
 ### Next steps
 
-- If Mitchell selects JANUS-001, Betty freezes a separate public staged-review task before implementation.
+- Use the stated junction contracts when reviewing later experiments.
 
 ## Use this ZIP in your repository
 
