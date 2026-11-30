@@ -25,7 +25,9 @@ exact revision as unavailable coverage.
 
 Before rollout, only draft PR #172 uses the audited bootstrap watcher at
 `d355fc3c67ed3ee81327f46c6d7f7934af02d325` when the target has no watcher.
-The target takes precedence once its watcher is present. The [frozen replay
+The target takes precedence once its watcher is present. The [rollout
+receipt](rollout-outcome.json) and [replay archive](rollout-replay.zip)
+preserve both reports, the fixture pins and the missing-map contrast. The [frozen replay
 pins](rollout-acceptance.json) include the older, pre-watcher PR #168
 comparison for testing the target-runtime path. That test supplies an explicit
 watcher-bearing target pin as a stand-in for the as-yet unmerged rollout.

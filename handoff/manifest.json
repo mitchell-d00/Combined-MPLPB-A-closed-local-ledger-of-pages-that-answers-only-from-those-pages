@@ -1,5 +1,5 @@
 {
-  "base_revision": "d355fc3c67ed3ee81327f46c6d7f7934af02d325",
+  "base_revision": "efc6be2cf98c34434ae3e7dc8c5233ace9325db6",
   "files": {
     ".gitattributes": "2e7eea36014410eae72f6f6a896086381df7dabd52d0893bd411812985a680a3",
     ".github/workflows/argus-pr-watch.yml": "fd3f228b6e629088e80dbd3342bd41e0f5fff9f628131d6291e5ef1dfaf9ee09",
@@ -230,8 +230,10 @@
     "docs/USER_BUILT_COLLECTIONS.md": "b307c1ed778c7382fece54c11d2d8ca06e6d8cf72acccfd5c19e5d9c59526721",
     "docs/WIKI_CAPTURE_FIX.md": "da535079d615ea701220930b9b5d463fc1b999d683c6cec29833fb3d983351d5",
     "docs/ZIP_FIRST_RELEASE_TESTING.md": "56a96f42726a8d1b367ce6256d7bf60beecaea1811f01aec73344eeee82c0530",
-    "docs/argus/README.md": "5683c445dc25a610218cefaecba9899c953ccfa2551ab7757955e4e71ec579a9",
+    "docs/argus/README.md": "cce7cbdbbd0e3716f95a6274c82b5115b2ca92b8f6448c4e5db9d913b661e21c",
     "docs/argus/rollout-acceptance.json": "6d3693fbcf3ab38486dad426cb8fd81ece821503d5a471df784b5a9985c01f06",
+    "docs/argus/rollout-outcome.json": "da7be15661e9e2fc90ea7b287d1ef81bf589b159958cc47494c79e5ea923d5ae",
+    "docs/argus/rollout-replay.zip": "4c7e29d4ef2da83a57e8ad0e3e5eec4856948194b28aca1227312b11b4482010",
     "docs/assets/nabu-tablet.webp": "3ad2439754f158f0231b4baa9ba861489fc9ea9febf755346a7adeb0bfa944f7",
     "docs/benchmarks/dashboard.json": "2f197a8425089ee88fd7b9d6c689788015f9a8f2ceec79ae688551e2d625c77d",
     "docs/benchmarks/dashboard.md": "2080d3132006ca4d5899b3f2487daf1244ff2e3f6298b308626794e7d50c88af",
@@ -254,7 +256,7 @@
     "docs/chronos/catalog.json": "1e16394a097942666dfd185f2cd14e4351178d5ca0ef7b2f24919da50f32cd93",
     "docs/chronos/check_experiment.py": "943b342248c93e6452c5d0e905d69293299748a11c5d8818c98ff8d852640f9a",
     "docs/chronos/first-test.log": "acb8405fa49faec49da0be8b13591ba6a2b2f94e05870072244b7c7ac17ea625",
-    "docs/chronos/index.json": "38c99c9ad3b847a78fa31719fdef326535a0fe9f5f3da8129318d9b0db9c7acf",
+    "docs/chronos/index.json": "44cc22d6ef0d4d95e7b4a36327067a39c679b9e3f39bdbb0665c63959609ae0e",
     "docs/chronos/readback/SHA256SUMS": "8a819f9f587f9da2b2c237a88cdd5f564a8d155f21e9f40eae79982061e2a20b",
     "docs/chronos/readback/clean-acceptance.log": "b23f659d686148ed80db09deb2fa5582cb97c7346e432fdbc341064d053f6643",
     "docs/chronos/readback/clean-chronos.json": "1e114b94f0698d4bde1613d378577914611998d236ba54c310ba136d4bb86542",
@@ -280,9 +282,9 @@
     "docs/departments/work-coordination.md": "e4254f72bd8b10245a908cfebc18b3b1da12541983afcfe7cfb62f527e40381c",
     "docs/documentation.json": "0d792c43fc16eb2a3a3f62aa829b9a03e03e08766d0cb971f4a9416a9b995a7e",
     "docs/gremlin/BETTY-NOTE.md": "7ac87c06431195a1a43ce99cd86614b1b6ec6c5067c812a784b24f4b42db6cc1",
-    "docs/gremlin/MAP.md": "0d0f200e4fd25e9f15061f0447b9a24de5520fe6d3c6faa1cec288fc53f07ceb",
+    "docs/gremlin/MAP.md": "7cf7f7790cf385c33394d8d35045aa7c52907e8cde9f5865b02f40b47e4bdc80",
     "docs/gremlin/README.md": "adb2db8b2ccabea21115576c6df2300b677028d64d2f482edfe14352665e3d42",
-    "docs/gremlin/map.json": "1c13e7d067f89a8e95d13ec3f87c05a8663f221e78af278518a8884a098e3cec",
+    "docs/gremlin/map.json": "9c0b41377f8df32254d7032fdaa29e79de4ef13452b617b3ef351b4913f3d52c",
     "docs/gremlin/registry.json": "55f521d3274a52e35b15843ddf90ccd30d657b26779102bf2490564b7ad34108",
     "docs/past-documentation/2026-10-08-before-provenance-gate/manifest.json": "315da27a8f5caef44faa125ebf1bba3e63c5820c95bcda9d9784cae1473a2e7b",
     "docs/past-documentation/2026-10-08-before-provenance-gate/original-cli.py": "0ff0a9dc84376c6c2cbc041c39202328b9627b034314baa9a1acaf512b1c4c94",
@@ -76644,7 +76646,7 @@
     "handoff/al-notes/TEMPLATE.md": "2d771a7abdbaf9e286751d42c141bad1da290fb3bd9b86dc01102fc2008cc9a5",
     "handoff/duplicate-source-members.json.gz": "8a249d11bd38cc296d05caf825a0b73b7a23f484b8849bf8c6c45f488b4ca899",
     "handoff/duplicate-source-retention.json": "92d95befcc8617be4a19e5135547d7bacae4b968d3b07f55cd69498d24dd6529",
-    "handoff/update.json": "c1629a70d6da814783ae0f116b57c50ac7c1faf7ae7b5f1736d9007657124485",
+    "handoff/update.json": "aed3cadd74b371ab756e4e952f7d153fdcd2c2e622e0f7fd3f7db1f8e446932b",
     "index.html": "f6f6fb36298a9ad7b8a0ce7078d36cc7d47e4d8572c965d7fa3daa209a154583",
     "killtest/probes.json": "fd0f8b1d61a206dcbb612fdc7503ab339a09ec02aebf576b27554c1fb4cb9076",
     "killtest/probes.sha256": "1c4556f219981adb7902c593d3c2204a66327bbb3f6f3d578b4f2308aa2c3b3d",
@@ -77827,6 +77829,6 @@
     "training/owner-work/inventory.json": "d0c1b326bbf191e4514a747fd09ad6532e9882dde175a4b13b6012997afc82b5",
     "training/owner-work/public-dataset-candidate.json": "42207d153f3e325b7435caa53bc70d75e64eca346b023b4ac733dc92ff9d6091"
   },
-  "inventory_sha256": "e5696dab51780cdc761358cd4fdef615ad25cba538183a870acc25dc38558f27",
+  "inventory_sha256": "498101dc900e3aa7ee0047e42c9ea5017063f3fe377765b19281768e58867034",
   "schema": "repository-handoff-v1"
 }
