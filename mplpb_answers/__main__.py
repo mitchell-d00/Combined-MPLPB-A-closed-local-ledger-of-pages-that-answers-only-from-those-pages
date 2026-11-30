@@ -67,7 +67,18 @@ def cmd_ask(args):
                 for citation in claim['citations']:
                     print('[{source_id} {hash}] {quote}'.format(**citation))
         if result.strict.kind != 'return':
-            print('Diagnostic: '+result.contract['diagnostic']['code']+' — '+result.contract['diagnostic']['message'])
+            diagnostic = result.contract['diagnostic']
+            code = diagnostic['code']
+            message = diagnostic['message']
+            frame = result.strict.support.get('frame') or {}
+            if code == 'interpretation_unsupported' and not diagnostic.get('evidence_gap'):
+                message = 'The strict reader couldn’t interpret this wording.'
+            elif code == 'evidence_not_established' and frame.get('relation') == 'admission_hours':
+                if frame.get('requested_value') == 'without a ticket':
+                    message = 'The eligible sources don’t establish whether visitors can enter without a ticket.'
+                else:
+                    message = 'The eligible sources don’t establish visitor admission hours.'
+            print(f'Diagnostic: {code} — {message}')
         if result.contract['diagnostic'].get('evidence_gap'):
             for step in result.contract['diagnostic']['next_steps']:
                 print('Next: ' + step)
