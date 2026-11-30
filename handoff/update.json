@@ -4,16 +4,19 @@
   "scope": [
     "[Tartarus-02 prospective protocol](evaluation/comparative-tests/tartarus-02/PROTOCOL.md)",
     "[Origin seal](evaluation/comparative-tests/tartarus-02/origin-seal.json)",
-    "[Betty Note for Al](evaluation/comparative-tests/tartarus-02/BETTY_NOTE.md)"
+    "[Betty Note for Al](evaluation/comparative-tests/tartarus-02/BETTY_NOTE.md)",
+    "[First replacement restore results](evaluation/comparative-tests/tartarus-02/RESULTS.md)"
   ],
   "validation": [
     "Pinned the original Tartarus-01 base and reused its byte-identical gate and role launcher. The public synthetic fixture and checks were frozen before the origin run.",
-    "The origin stopped with an exact sealed first return. Verified the SQLite image and ZIP bytes locally."
+    "The origin stopped with an exact sealed first return. Verified the SQLite image and ZIP bytes locally.",
+    "Hosted GitHub Actions run 46488456666 attempt 1 matched all ten checks. Recovered the exact judge turn, denied duplicate first returns, committed judge and reveal once, and refused both altered files. Confirmed the original Codex Cloud state and image bytes are intact.",
+    "Downloaded the original workflow artifact through the GitHub connector after the CLI redirect was denied. Its digest and both internal checksums matched."
   ],
   "limitations": [
-    "Destination restore is pending. Codex-to-Codex restore, private role access, independent judging and the real #168 packet remain NOT_RUN."
+    "Tartarus-02 restored publicly redistributable dummy data on a newly provisioned GitHub-hosted VM. Codex-to-Codex recovery, private role-account custody, independent judging and the real #168 packet remain NOT_RUN."
   ],
   "next_steps": [
-    "Download the frozen ZIP by exact commit to a fresh hosted VM and execute the ten frozen checks."
+    "Verify Tartarus-02 public readback, then check the Tartarus-03 destination and separately scoped credentials before using any dummy archives."
   ]
 }

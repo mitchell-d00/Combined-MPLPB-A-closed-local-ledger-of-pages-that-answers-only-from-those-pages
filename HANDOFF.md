@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ef191f8f5295e6a43cf793ecc4ee715aaada6d31` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `15f66ad3e549021cd2646ab187b1f5732ddafe56e48ea50541c82a7bf0224c14`.
+Base commit: `2cf90e703042b0a53aa09278aad2080fe6287370` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `a98799d3f73259fe5882e31d0df2325d3925377674a8ee6a0b9e91667154bc87`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -22,19 +22,22 @@ Al sent you can spin
 - [Tartarus-02 prospective protocol](evaluation/comparative-tests/tartarus-02/PROTOCOL.md)
 - [Origin seal](evaluation/comparative-tests/tartarus-02/origin-seal.json)
 - [Betty Note for Al](evaluation/comparative-tests/tartarus-02/BETTY_NOTE.md)
+- [First replacement restore results](evaluation/comparative-tests/tartarus-02/RESULTS.md)
 
 ### Validation recorded
 
 - Pinned the original Tartarus-01 base and reused its byte-identical gate and role launcher. The public synthetic fixture and checks were frozen before the origin run.
 - The origin stopped with an exact sealed first return. Verified the SQLite image and ZIP bytes locally.
+- Hosted GitHub Actions run 46488456666 attempt 1 matched all ten checks. Recovered the exact judge turn, denied duplicate first returns, committed judge and reveal once, and refused both altered files. Confirmed the original Codex Cloud state and image bytes are intact.
+- Downloaded the original workflow artifact through the GitHub connector after the CLI redirect was denied. Its digest and both internal checksums matched.
 
 ### Limitations and blocked checks
 
-- Destination restore is pending. Codex-to-Codex restore, private role access, independent judging and the real #168 packet remain NOT_RUN.
+- Tartarus-02 restored publicly redistributable dummy data on a newly provisioned GitHub-hosted VM. Codex-to-Codex recovery, private role-account custody, independent judging and the real #168 packet remain NOT_RUN.
 
 ### Next steps
 
-- Download the frozen ZIP by exact commit to a fresh hosted VM and execute the ten frozen checks.
+- Verify Tartarus-02 public readback, then check the Tartarus-03 destination and separately scoped credentials before using any dummy archives.
 
 ## Use this ZIP in your repository
 

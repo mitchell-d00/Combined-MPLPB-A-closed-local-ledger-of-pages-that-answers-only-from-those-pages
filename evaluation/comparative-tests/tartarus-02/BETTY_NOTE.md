@@ -15,3 +15,20 @@ sha256sum sealed-checkpoint.zip checkpoint.json
 ```
 
 The synthetic archive is public. Private custody and independent judging require separate evidence.
+
+## First hosted result
+
+Freeze commit `ef191f8f5295e6a43cf793ecc4ee715aaada6d31`. Hosted workflow commit `2cf90e703042b0a53aa09278aad2080fe6287370`. [Run 46488456666, attempt 1](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/46488456666) matched 10/10 checks. The original workspace and image stayed intact. The original committed return survived the restore and its repeat was denied. One judge score and one reveal committed in the replacement VM. A change to either the ZIP or its SQLite image was rejected.
+
+From a clean checkout, verify the preserved first evidence:
+
+```sh
+cd evaluation/comparative-tests/tartarus-02
+sha256sum -c PROTOCOL-SHA256SUMS
+printf '%s  %s\n' a32d22df3acb4ba907961028b20ef99adb78a9609adf966ff683ca04a3588c08 first-hosted-artifact.zip | sha256sum -c
+proof=$(mktemp -d)
+python -m zipfile -e first-hosted-artifact.zip "$proof"
+(cd "$proof" && sha256sum -c OUTCOME-SHA256SUMS)
+```
+
+The exact hosted experiment can be reproduced as a new attempt of run `46488456666` with `gh run rerun 46488456666 --repo mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages`. Keep the first artifact separate. See [results](RESULTS.md), the [machine receipt](OUTCOME.json), [Gremlin](../../../docs/gremlin/MAP.md) and [Chronos](../../../docs/chronos/catalog.json). Tartarus-03 requires a verified privately scoped destination. The real packet on #168 remains `NOT_RUN`.
