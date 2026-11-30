@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `67384909a78996b1713bd161b5898c816e08c237` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `68648936df811c0c920ce4928e9d8a462253e75543d3d49e94e117f07bf883e4`.
+Base commit: `0fbb46d5c50579b826bba4a62ce5b394a060c545` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `cbb1034688173d9da1326920479aa98deebf9565f6e2c259bb775ec078c4fe96`.
 
 ## Betty report for Al
 
@@ -13,25 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Make notes etc let it a new al Betty or outside follow paths call it after the boat man on river Styx Charon I can’t spell it but let it guide new instances to grimline and Charon and the supporting tools so a new instance understands context like an active al or Betty just from read
-
-Put it in the js API
+Experiment ran
 
 ### Implemented scope
 
-- Al Note 0040 records the first incoming-session result and the Charon comparison for Al, Betty, and Outside.
+- Al Note 0041 retains Mitchell’s first incoming-Al prompt and response through Charon from pinned PR #163.
 
 ### Validation recorded
 
-- Verified the #162 pinned source report and retained the observed distinction between broad goal recovery and exact Al goals recovery.
+- Verified PR #163 and #162 heads named in the return. Checked the reported read-only outcome against the criteria from the Charon guide.
 
 ### Limitations and blocked checks
 
-- First fresh-session recovery through Charon remains NOT_RUN.
+- The first Al observation uses a pinned candidate and a more explicit prompt than the earlier repository-link run. Betty and Outside remain NOT_RUN.
 
 ### Next steps
 
-- After Charon is discoverable, run the repository-link comparison at a known revision and preserve the first replies.
+- Retain any Betty and Outside returns with their own role, exact prompt and evidence pins. Keep JavaScript validation and reader transfer evidence separate.
 
 ## Use this ZIP in your repository
 

@@ -255,3 +255,6 @@ Argus staged-review path, JANUS-001.
 
 [Note 0040](0040-charon-session-recovery.md) records the first fresh-chat
 recovery observation and scopes the Charon comparison.
+
+[Note 0041](0041-charon-first-al-recovery.md) records Mitchell’s first
+incoming-Al return through Charon, with the prompt and evidence pins.
