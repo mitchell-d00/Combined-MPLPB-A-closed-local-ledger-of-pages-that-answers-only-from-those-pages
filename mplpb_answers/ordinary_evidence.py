@@ -8,6 +8,9 @@ def patterns(frame,negative=False):
     e=re.escape(frame.entity)
     if frame.relation=='owner':
         result.extend([rf'{e} is '+('not ' if negative else '')+r'owned by (?P<value>.+)',rf'{e} '+('does not belong' if negative else 'belongs')+r' to (?P<value>.+)'])
+    if frame.relation == 'opening_time':
+        polarity = 'not ' if negative else ''
+        result.append(rf'(?:the )?opening time (?:of|for) {e} is {polarity}(?P<value>.+)')
     return result
 
 def unscoped(record,body,start,end):
@@ -73,7 +76,7 @@ def named_fields(frame, record, label, *, exact_offsets=False):
         return {'status': 'conflict', 'spans': [], 'reason': f'Competing explicit {label.replace("opening time", "opening-time")} fields.'}
     value=next(iter(values))
     if label == 'opening time':
-        if not re.fullmatch(r'(?:[01]?\d|2[0-3]):[0-5]\d(?: ?(?:am|pm))?', value, re.I):
+        if not re.fullmatch(r'(?:[01]?\d|2[0-3]):[0-5]\d(?: ?(?:am|pm))?\.?', value, re.I):
             return unresolved_fields()
         reason = 'Explicit body name and opening-time fields checked together; no closing time or timezone inferred.'
     else:
