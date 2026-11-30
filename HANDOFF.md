@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `4edafa52918093193d855d77a36c9bfc4233f0ee` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `e9370252ffb70a15a6b9deeaa098327cf64ace8be1d5ccf78aa1a014b7d0960d`.
+Base commit: `a5472a610a05f5427f6d21eb8b81838d2fe195d7` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `bcfb5ff1fa2b53ca500c1708659aa8233d0df06834b46dede096831096d898f7`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,23 +15,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Na no5 in a not under the image a Al note image in Readme can go to Al note too
+Also I’d go with Shamash for using MPLPB and Enki for developing it. Both come from the same Mesopotamian tradition as Nabu.
 
 ### Implemented scope
 
-- Present Nabu as the third README route and include the tablet illustration.
+- Name the README routes Shamash — Read the Ledger, Enki — Build the Ledger, and Nabu — Explore the Record.
 
 ### Validation recorded
 
-- Checked the route order and preserved the tablet image and evidence links.
+- Checked all three names and their destinations in the intended order.
 
 ### Limitations and blocked checks
 
-- The observation route links to the public Nabu website.
+- The README names identify entry routes to the existing product guide, lab guide, and public index.
 
 ### Next steps
 
-- Follow Nabu from the README to inspect public project records.
+- Use the named routes to read, develop, or observe the work.
 
 ## Use this ZIP in your repository
 

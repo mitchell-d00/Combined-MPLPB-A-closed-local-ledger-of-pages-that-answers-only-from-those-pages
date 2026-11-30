@@ -12,9 +12,9 @@ leave unresolved.
 
 ## Choose a route
 
-- [Use MPLPB](docs/MPLPB.md) for installation, importing documents and checking citations.
-- [Develop MPLPB](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling.
-- [Observe the work with Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, see what happened, and follow its evidence.
+- [Shamash — Read the Ledger](docs/MPLPB.md) for installation, importing documents and checking citations.
+- [Enki — Build the Ledger](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling.
+- [Nabu — Explore the Record](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, see what happened, and follow its evidence.
 
 <a href="https://nabu-observation-index.games-inc-5395.chatgpt.site/"><img src="docs/assets/nabu-tablet.webp" alt="Cuneiform tablet illustration for Nabu" width="440"></a>
 
