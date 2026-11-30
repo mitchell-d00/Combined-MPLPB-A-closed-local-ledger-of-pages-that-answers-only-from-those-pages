@@ -5,6 +5,7 @@ from hashlib import sha256
 from html import escape
 import importlib.util
 import json
+import re
 from pathlib import Path
 import sys
 from tempfile import TemporaryDirectory
@@ -68,7 +69,10 @@ def run(args):
         packet = args.packet
         source_map = read(packet / 'source-map.json')
         operator = read(packet / 'questions.json')
-        source_id = 'd85'
+        numbers = {re.search(r'\bDocument ([0-9]+)\b', row['question'], re.I)[1]
+                   for row in operator}
+        number, = numbers
+        source_id = 'd' + number
     else:
         packet = args.packet
         source_map = read(HERE.parent / 'editorial-footnote-01/source-map.json')
