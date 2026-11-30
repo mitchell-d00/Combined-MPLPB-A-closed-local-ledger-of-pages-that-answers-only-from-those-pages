@@ -368,3 +368,6 @@ custody method for blind runs and workspace recovery.
 
 [Note 0045](0045-tartarus-closeout-and-morning-handoff.md) records the Tartarus merge, open custody
 and recovery work, and Betty’s morning handoff.
+
+[Note 0046](0046-separate-session-ai-blind-judging.md) records the separate-session AI blind judging
+method and Tartarus’s first manually relayed judge receipt.

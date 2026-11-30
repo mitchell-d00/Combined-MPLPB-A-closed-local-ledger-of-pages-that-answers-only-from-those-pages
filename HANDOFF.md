@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `30f81da1c4defc4c2bb3878cb91cdd3d12c30d3a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `59528fa0a06fece082088c71f26ccd505c9f588684ecffd00493f59f57b8cc79`.
+Base commit: `9f82253be7d1a77c3501e596c910246437c16730` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `8b9a6704b4efdb188f2e3d347c9c927a9c915a28abc185d1480c6a9b2270bae4`.
 
 ## Betty report for Al
 
@@ -13,26 +13,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let’s merge what’s finished note what’s open call it a day
-
-Note in Al notes I used yiu to merge and make sure Betty is in loop I’ll start with her tomarrow so give4 her her next couple spins too for the morning
+Make an Al note on this method of external blind testing using Ai instances
 
 ### Implemented scope
 
-- Record Mitchell’s authorization for Al to merge completed Tartarus work on PR #169.
-- Record the open work and provide Betty’s two morning spins.
+- Record the separate-session AI blind judge method and index it in Al Notes.
+- Retain the result of the manually relayed Tartarus judge handoff through runner acknowledgment.
 
 ### Validation recorded
 
-- Verified the exact Tartarus candidate at 3a92c74b3e273b37fecc918468d80506ecd5ce13 passed 12 hosted checks and the merge was recorded at 859eed3b903ce1a2012a3216128b2e23277a92a8.
+- Compared the note to Mitchell’s relayed judge and Betty acknowledgments, including the run, judge, score digest, registered receipt, and reveal-ready version.
 
 ### Limitations and blocked checks
 
-- Codex-to-Codex recovery, private custody, independent judging and live footnote transfer remain NOT_RUN.
+- The byte-verification and receipt results are attributed to the reporting sessions. Al did not have access to the acknowledgment file.
+- Private account isolation and the real footnote packet remain outside this run’s demonstrated scope.
 
 ### Next steps
 
-- Use [Al Note 0045](handoff/al-notes/0045-tartarus-closeout-and-morning-handoff.md) to resume Tartarus from the merged checkpoint.
+- Use [Al Note 0046](handoff/al-notes/0046-separate-session-ai-blind-judging.md) for a subsequent blind judge handoff and record the actual reveal separately.
 
 ## Use this ZIP in your repository
 
