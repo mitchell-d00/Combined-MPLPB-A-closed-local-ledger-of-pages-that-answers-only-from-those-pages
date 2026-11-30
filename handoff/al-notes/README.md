@@ -190,6 +190,9 @@ working-state records and reconcile deliberately.
 
 ## Visibility and custody
 
+[Note 0044](0044-temporary-gitlab-lab-custody.md) records the temporary private GitLab lab
+for blind packets, answer keys, verified backups and recovery.
+
 Only publish approved public coordination material here. Do not copy held keys,
 restricted source text, private correspondence, or hidden scoring material.
 An unlinked public file remains public. A fresh evaluation participant must
@@ -359,3 +362,6 @@ Betty return and its route from the default repository through PR #163.
 
 [Note 0043](0043-charon-grok-web-discovery.md) preserves the Grok web
 prompt and first return and indexes the earlier Charon prompts.
+
+[Note 0044](0044-temporary-gitlab-lab-custody.md) records Mitchell’s temporary GitLab
+custody method for blind runs and workspace recovery.
