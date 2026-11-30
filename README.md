@@ -18,8 +18,6 @@ leave unresolved.
 
 <a href="https://nabu-observation-index.games-inc-5395.chatgpt.site/"><img src="docs/assets/nabu-tablet.webp" alt="Cuneiform tablet illustration for Nabu" width="440"></a>
 
-Mitchell D. McPhetridge tested Nabu.
-
 [Inspect the evidence](docs/TESTING_APPARATUS.md) for frozen tests, results and custody. [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
 [Responsibility and distribution map](docs/RESPONSIBILITY_BOUNDARIES.md) · [Component map](docs/COMPONENT_MAP.md)

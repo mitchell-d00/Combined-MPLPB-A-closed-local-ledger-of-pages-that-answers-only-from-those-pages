@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `2c76bc141c5557d28bd0b9abf332495dfd870e17` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `996bad46b4c8351c93a39319603072b84f9568b179cbecba387692647c065d47`.
+Base commit: `4edafa52918093193d855d77a36c9bfc4233f0ee` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `e9370252ffb70a15a6b9deeaa098327cf64ace8be1d5ccf78aa1a014b7d0960d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,24 +15,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-The image not test lol just not
-Te I tested Nabu
+Na no5 in a not under the image a Al note image in Readme can go to Al note too
 
 ### Implemented scope
 
-- Use Nabu as the third README route. Include its tablet illustration and note that Mitchell D. McPhetridge tested Nabu.
+- Present Nabu as the third README route and include the tablet illustration.
 
 ### Validation recorded
 
-- Copied the public Nabu tablet image byte for byte and checked the README route order and image path.
+- Checked the route order and preserved the tablet image and evidence links.
 
 ### Limitations and blocked checks
 
-- The README attributes testing to Mitchell.
+- The observation route links to the public Nabu website.
 
 ### Next steps
 
-- Follow the README observation route to browse Nabu.
+- Follow Nabu from the README to inspect public project records.
 
 ## Use this ZIP in your repository
 
