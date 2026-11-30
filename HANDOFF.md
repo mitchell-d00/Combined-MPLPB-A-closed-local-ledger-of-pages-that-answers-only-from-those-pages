@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `be0ba0693c2e3d385743d2cc9120532aaa6bc01b` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b045d9462831f1ea100eada64ae182b8122c65a13bba76c5a7c3e70e2934aa32`.
+Base commit: `54ec8841948489564a05ee9011f51b1449918db7` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `16220229a1b84031aa783cbeb241213966e586fc3f96c4a2837503bdbf2e67de`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Na no5 in a not under the image a Al note image in Readme can go to Al note too
+Mitchell is using Al for infrastructure fixes and will start Betty’s research spins with her.
 
 ### Implemented scope
 
-- Record that Mitchell D. McPhetridge tested Nabu and include the same tablet illustration in Al Note 0047.
+- [Al Note 0048](handoff/al-notes/0048-infrastructure-and-argus-pr-watch.md) ties the two infrastructure candidates and the Argus draft to Betty’s handoff.
 
 ### Validation recorded
 
-- Checked the wording against Mitchell’s report and used the exact README tablet image revision.
+- GitHub readback matched all 12 Argus draft paths. Its hosted report and local replay both found 14 relationship groups to review and 143 unchanged.
 
 ### Limitations and blocked checks
 
-- The testing credit records Mitchell’s reported observation.
+- Argus reads Gremlin’s declared relationships. The separate Betty trial and follow-up disposition remain open.
 
 ### Next steps
 
-- Find the testing credit and image in [Al Note 0047](handoff/al-notes/0047-nabu-observation-route.md).
+- Use Note 0048 for the Argus trial. The Tartarus recovery and custody prerequisites are recorded in Note 0045.
 
 ## Use this ZIP in your repository
 

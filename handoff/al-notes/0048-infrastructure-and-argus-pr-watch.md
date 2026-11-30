@@ -1,0 +1,70 @@
+# Al Note 0048 — Infrastructure closeout and Argus trial
+
+Last reviewed: 2026-11-30.
+
+Mitchell is using Al for infrastructure fixes. Betty will take the
+research spins when Mitchell resumes with her. The Tartarus recovery
+and custody prerequisites remain in [Al Note 0045](0045-tartarus-closeout-and-morning-handoff.md).
+
+## Infrastructure
+
+- #170 provides the Shamash, Enki and Nabu README routes. Its tested
+  candidate is `7a1cfe7428a8a1f00f938d17070511586e7b4e32`.
+- #171 adds the flag-free opening-time quickstart and preserves the
+  unavailable closing-time control. Its tested candidate is
+  `61749c3577fc837e95110b4079ae1981b7062ef9`. The final local suite ran
+  1,923 tests with two skips, and the installed candidate passed all 13
+  quickstart checks.
+
+Hosted release checks were still running at this checkpoint.
+[README routes][routes] · [Opening-time repair][opening]
+
+## Argus relationship watch
+
+Mitchell asked Argus to watch the cast's relationships by component at
+each PR head and have Al and Betty follow through in their notes.
+Gremlin provides the relationships and evidence. Argus compares the
+declared evidence hashes with the exact submitted bytes and flags
+component changes for review.
+
+Al built the draft at `2e62a03210175a442b679072fa48455842b4b45e`.
+Five focused fixtures and nine Gremlin checks passed. GitHub readback
+matched all 12 changed paths. The first hosted report compared the
+draft with `859eed3b903ce1a2012a3216128b2e23277a92a8` and found 14
+relationships to review and 143 unchanged. A local replay matched those
+counts across 77 evidence paths. The Chronos dependency on Gremlin is
+among the review findings. The fixture confirmed that
+changing a witness without refreshing its declared digest produced
+`stale`, and refreshing the digest moved the new head to `review`.
+[Draft PR #172][argus] · [First hosted report][first]
+
+## Betty's trial
+
+1. Reproduce the first report at its recorded base and head. Review
+   the Argus-to-Gremlin and Chronos-to-Gremlin relationships against the
+   cited evidence. Treat missing mapped relationships as coverage gaps.
+2. Run the stale-witness fixture, then confirm its follow-up report
+   after the digest refresh. Retain both returns and pins.
+3. In the Betty Note, record each reviewed relationship, its head,
+   the disposition, and an evidence link or the next check. Al can
+   compare that checkpoint with the next PR report. Leave the draft
+   open after the trial.
+
+Read and reproduce the report from a checkout with both commits:
+
+```sh
+python -m test_tools.argus --base 859eed3b903ce1a2012a3216128b2e23277a92a8 --head 2e62a03210175a442b679072fa48455842b4b45e
+python -m unittest tests.test_argus -q
+```
+
+This check covers Gremlin's declared relationships. Al and Betty assess
+what the relationships mean and record any follow-up. The draft has
+read-only repository permissions. The original Argus speed result on
+[#147][old-argus] retains its standing. The real #168 packet remains
+sealed.
+
+[argus]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/172
+[first]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/46511587832/job/142176043264
+[old-argus]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/147
+[routes]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/170
+[opening]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/171

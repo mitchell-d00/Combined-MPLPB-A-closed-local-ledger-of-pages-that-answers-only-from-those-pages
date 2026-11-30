@@ -374,3 +374,6 @@ method and Tartarus’s first manually relayed judge receipt.
 
 [Note 0047](0047-nabu-observation-route.md) records Mitchell’s test of Nabu and includes
 the tablet illustration.
+
+[Note 0048](0048-infrastructure-and-argus-pr-watch.md) records Al’s infrastructure closeout and
+Betty’s Argus relationship-watch trial.
