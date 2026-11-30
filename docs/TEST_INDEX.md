@@ -8,6 +8,8 @@ Last reviewed: 2026-11-29.
 
 [Native editorial pointers](../evaluation/archival-inspection/editorial-pointer-01/RESULTS.md) proved 3/3 scoped references with nine expected withholds and three unchanged earlier contracts. The reviewed reader shipped in #154.
 
+[Publisher footnote import mapping](../evaluation/archival-inspection/editorial-footnote-mapping-01/RESULTS.md) passed all 12 frozen checks with exact source and canonical spans. Native use of the receipt remains NOT_RUN.
+
 [Exact editorial footnotes](../evaluation/archival-inspection/editorial-footnote-01/RESULTS.md) indexed both pointers and target headings. Strict Ask completed 0/2. The imported projection discards the numbered note identity, blocking exact locator proof.
 
 ## Gremlin system map and Al-note relay
