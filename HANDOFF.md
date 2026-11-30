@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `9f82253be7d1a77c3501e596c910246437c16730` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `8b9a6704b4efdb188f2e3d347c9c927a9c915a28abc185d1480c6a9b2270bae4`.
+Base commit: `be0ba0693c2e3d385743d2cc9120532aaa6bc01b` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b045d9462831f1ea100eada64ae182b8122c65a13bba76c5a7c3e70e2934aa32`.
 
 ## Betty report for Al
 
@@ -13,25 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Make an Al note on this method of external blind testing using Ai instances
+Na no5 in a not under the image a Al note image in Readme can go to Al note too
 
 ### Implemented scope
 
-- Record the separate-session AI blind judge method and index it in Al Notes.
-- Retain the result of the manually relayed Tartarus judge handoff through runner acknowledgment.
+- Record that Mitchell D. McPhetridge tested Nabu and include the same tablet illustration in Al Note 0047.
 
 ### Validation recorded
 
-- Compared the note to Mitchell’s relayed judge and Betty acknowledgments, including the run, judge, score digest, registered receipt, and reveal-ready version.
+- Checked the wording against Mitchell’s report and used the exact README tablet image revision.
 
 ### Limitations and blocked checks
 
-- The byte-verification and receipt results are attributed to the reporting sessions. Al did not have access to the acknowledgment file.
-- Private account isolation and the real footnote packet remain outside this run’s demonstrated scope.
+- The testing credit records Mitchell’s reported observation.
 
 ### Next steps
 
-- Use [Al Note 0046](handoff/al-notes/0046-separate-session-ai-blind-judging.md) for a subsequent blind judge handoff and record the actual reveal separately.
+- Find the testing credit and image in [Al Note 0047](handoff/al-notes/0047-nabu-observation-route.md).
 
 ## Use this ZIP in your repository
 

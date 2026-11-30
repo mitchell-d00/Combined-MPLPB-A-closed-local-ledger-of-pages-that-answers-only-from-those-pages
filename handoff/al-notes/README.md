@@ -371,3 +371,6 @@ and recovery work, and Betty’s morning handoff.
 
 [Note 0046](0046-separate-session-ai-blind-judging.md) records the separate-session AI blind judging
 method and Tartarus’s first manually relayed judge receipt.
+
+[Note 0047](0047-nabu-observation-route.md) records Mitchell’s test of Nabu and includes
+the tablet illustration.
