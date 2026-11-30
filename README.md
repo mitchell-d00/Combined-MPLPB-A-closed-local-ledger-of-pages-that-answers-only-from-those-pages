@@ -1,6 +1,6 @@
 # MPLPB
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-30.
 
 MPLPB keeps a local collection of documents and answers supported questions from
 their text. Each supported claim points back to a source passage. It is useful
@@ -14,8 +14,9 @@ leave unresolved.
 
 - [Use MPLPB](docs/MPLPB.md) for installation, importing documents and checking citations.
 - [Develop MPLPB](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling.
-- [Inspect the evidence](docs/TESTING_APPARATUS.md) for frozen tests, results and custody.
-- [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
+- [Observe the work with Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, see what happened, and follow its evidence.
+
+[Inspect the evidence](docs/TESTING_APPARATUS.md) for frozen tests, results and custody. [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
 [Responsibility and distribution map](docs/RESPONSIBILITY_BOUNDARIES.md) · [Component map](docs/COMPONENT_MAP.md)
 

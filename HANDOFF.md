@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `820bc5252f89d1d413163e8add4621e4f92c9720` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `80025b10e28060f3dbff9a8e96178a987e44ea256a5659470acb7e9fa76239ff`.
+Base commit: `859eed3b903ce1a2012a3216128b2e23277a92a8` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `accbd1bb2550d8ddaefcd67253aad9456dd651b0ebcd53c24cd5b3dc6a3456f1`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,35 +15,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Al sent you can spin
+Note it in Readme as a 3rd path observation
 
 ### Implemented scope
 
-- [Tartarus-02 prospective protocol](evaluation/comparative-tests/tartarus-02/PROTOCOL.md)
-- [Origin seal](evaluation/comparative-tests/tartarus-02/origin-seal.json)
-- [Betty Note for Al](evaluation/comparative-tests/tartarus-02/BETTY_NOTE.md)
-- [First replacement restore results](evaluation/comparative-tests/tartarus-02/RESULTS.md)
-- [Gremlin applied dependency](docs/gremlin/MAP.md)
-- [Chronos checkpoint and hosted result](docs/chronos/catalog.json)
-- [Tartarus-03 destination blocker and resume](evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md)
+- Add Nabu as the third route in the root README after Use MPLPB and Develop MPLPB.
 
 ### Validation recorded
 
-- Pinned the original Tartarus-01 base and reused its byte-identical gate and role launcher. The public synthetic fixture and checks were frozen before the origin run.
-- The origin stopped with an exact sealed first return. Verified the SQLite image and ZIP bytes locally.
-- Hosted GitHub Actions run 46488456666 attempt 1 matched all ten checks. Recovered the exact judge turn, denied duplicate first returns, committed judge and reveal once, and refused both altered files. Confirmed the original Codex Cloud state and image bytes are intact.
-- Downloaded the original workflow artifact through the GitHub connector after the CLI redirect was denied. Its digest and both internal checksums matched.
-- Read back all 29 changed files on the published Tartarus-02 checkpoint before checking the conditional Tartarus-03 prerequisite.
-- Current environment had no credential bindings or outbound identities. The earlier iCloud approval did not establish separately scoped runner, evaluator and ordinary operator access in the replacement.
+- Checked the route order and retained the evidence guide and Gremlin and Chronos links.
 
 ### Limitations and blocked checks
 
-- Tartarus-02 restored publicly redistributable dummy data on a newly provisioned GitHub-hosted VM. Codex-to-Codex recovery, private role-account custody, independent judging and the real #168 packet remain NOT_RUN.
-- Tartarus-03 stopped at destination verification. Dummy uploads, private retrieval, access denials and administrator override checks remain NOT_RUN.
+- The Nabu link leads to a separate public project index.
 
 ### Next steps
 
-- Verify a separately scoped approved storage destination before opening the Tartarus-03 path. Use only its frozen dummy archive checks. The real #168 packet stays sealed and NOT_RUN.
+- Follow the README observation route to inspect projects and public evidence through Nabu.
 
 ## Use this ZIP in your repository
 
