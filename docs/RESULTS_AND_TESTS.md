@@ -8,6 +8,8 @@ Last reviewed: 2026-11-30.
 
 [Native editorial pointers](../evaluation/archival-inspection/editorial-pointer-01/RESULTS.md) proved 3/3 scoped references with nine expected withholds and three unchanged earlier contracts. The reviewed reader shipped in #154.
 
+[Footnote packet preflight](../evaluation/archival-inspection/editorial-footnote-provenance-01/RESULTS.md) verified the matching canonical projection and exact native citations and caught both incorrect provenance inputs before native execution.
+
 [Numbered footnote scope](../evaluation/archival-inspection/editorial-footnote-scope-01/RESULTS.md) recovered the public compact positive and preserved the required controls and older outcomes. Fresh comparison stopped at the sealed packet’s projector revision mismatch.
 
 [Footnote transfer comparison](../evaluation/archival-inspection/editorial-footnote-transfer-01/RESULTS.md) reached both fresh exact positives and the fresh control after mapping repair. Acceptance was held at a separate public compact pointer check.
