@@ -8,8 +8,8 @@ publisher volume, original fragments, unchanged projector, imported
 body, detached grader inputs, and exact expected stops. The #158
 first Strict Ask score remains 0/2 at the prior [checkpoint](../editorial-footnote-01/RESULTS.md).
 
-The mapper, validation run and verification of the new receipt are
-pending. No released reader change, fresh packet or dispatch is planned.
+At the freeze, the mapper, validation run and new receipt were pending.
+No released reader change, fresh packet or dispatch was planned.
 
 ## Verified mapping checkpoint
 

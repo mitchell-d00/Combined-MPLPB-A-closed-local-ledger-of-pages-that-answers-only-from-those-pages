@@ -1,6 +1,6 @@
 # Unfinished work and dated dispositions
 
-Last reviewed: 2026-11-29.
+Last reviewed: 2026-11-30.
 
 Reviewed main `fc3c6550c3accc7ba1391295c180a33d5182abe4` and the pinned
 open PRs linked below. The

@@ -1,6 +1,6 @@
 # Test Index for humans and AI
 
-Last reviewed: 2026-11-29.
+Last reviewed: 2026-11-30.
 
 [Connected collection](../evaluation/archival-inspection/connected-collection/resume/RESULTS.md) retained two exact original-byte witnesses and matched nine forced resume cases with zero executor attempts.
 
