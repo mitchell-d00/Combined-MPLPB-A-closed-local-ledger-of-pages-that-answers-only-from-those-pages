@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `2e62a03210175a442b679072fa48455842b4b45e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `2726942fdc47fc7ef649b83efcfa543998674a7749672cd6ec3964bfdfac4fd1`.
+Base commit: `d355fc3c67ed3ee81327f46c6d7f7934af02d325` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `e5696dab51780cdc761358cd4fdef615ad25cba538183a870acc25dc38558f27`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,13 +15,15 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let’s get it up and testing I’ll use you then let Betty spin test it
+next spin is to pin the watcher separately from the snapshots it checks, then replay both the current draft and the older PR. I published the exact pins and acceptance checks in Al Note 0049.
 
 ### Implemented scope
 
 - [Argus relationship watch](docs/argus/README.md)
 - [Gremlin relationship map](docs/gremlin/MAP.md)
 - [PR watcher checks](tests/test_argus.py)
+- [Separate watcher and data pins](docs/argus/README.md#runtime-and-snapshot-pins)
+- [Frozen rollout acceptance](docs/argus/rollout-acceptance.json)
 
 ### Validation recorded
 
@@ -30,16 +32,18 @@ Let’s get it up and testing I’ll use you then let Betty spin test it
 - The first real-map smoke exposed parallel indexed and curated declarations. The watcher now keeps both sets of witnesses and reports stale evidence from either.
 - The first hosted Argus report at 2e62a032 had 14 relationship groups for review and 143 unchanged. Al reproduced those counts from the pinned revisions.
 - The draft incorporates released main 8382ab16 for Betty’s follow-up comparison. The first hosted head and report are preserved.
+- Verified Al Note 0049 at a5f1b926dbf823ab4f03521eae3078fc27a3d025 and froze both exact comparisons and the retained witness fixture before changing the workflow.
 
 ### Limitations and blocked checks
 
 - A digest match checks stored bytes. Al and Betty assess whether the relationship still holds.
 - The watcher covers declared Gremlin relationships. External destinations and relationships absent from Gremlin are outside this run.
 - The original Argus efficiency result remains in PR #147. This trial measures relationship freshness.
+- The reviewed workflow reads snapshot blobs separately from its watcher code. The draft uses the audited bootstrap while main lacks the watcher. The older comparison exercises the target-runtime path with a stand-in target pin.
 
 ### Next steps
 
-- Betty should run one PR comparison, one stale-witness check and a recheck at a new head. Record the reviewed relationships and dispositions with both pins.
+- Replay the frozen pairs and fixture from the archived candidate workflow. Keep #172 open for rollout review.
 
 ## Use this ZIP in your repository
 

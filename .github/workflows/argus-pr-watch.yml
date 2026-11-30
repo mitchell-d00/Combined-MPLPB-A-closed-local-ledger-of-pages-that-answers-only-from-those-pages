@@ -13,27 +13,65 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.event.pull_request.base.sha }}
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Pin and fetch the PR merge base
+      - name: Pin watcher and snapshots
         env:
           GH_TOKEN: ${{ github.token }}
-          ARGUS_BASE: ${{ github.event.pull_request.base.sha }}
+          ARGUS_TARGET: ${{ github.event.pull_request.base.sha }}
           ARGUS_HEAD: ${{ github.event.pull_request.head.sha }}
+          ARGUS_PR: ${{ github.event.pull_request.number }}
         run: |
           set -euo pipefail
-          baseline=$(gh api "repos/$GITHUB_REPOSITORY/compare/$ARGUS_BASE...$ARGUS_HEAD" --jq '.merge_base_commit.sha')
+          [[ "$ARGUS_TARGET" =~ ^[a-f0-9]{40}$ && "$ARGUS_HEAD" =~ ^[a-f0-9]{40}$ ]]
+          [[ "$(git rev-parse HEAD)" == "$ARGUS_TARGET" ]]
+          baseline=$(gh api "repos/$GITHUB_REPOSITORY/compare/$ARGUS_TARGET...$ARGUS_HEAD" --jq '.merge_base_commit.sha')
           [[ "$baseline" =~ ^[a-f0-9]{40}$ ]]
-          git fetch --no-tags --depth=1 origin "$baseline"
-          printf 'ARGUS_MERGE_BASE=%s\n' "$baseline" >> "$GITHUB_ENV"
+          git fetch --no-tags --depth=1 origin "$baseline" "$ARGUS_HEAD"
+
+          watcher=$ARGUS_TARGET
+          source=target
+          if ! git cat-file -e "$watcher:test_tools/argus.py" 2>/dev/null; then
+            if [[ "$ARGUS_PR" != 172 ]]; then
+              printf 'Argus watcher unavailable at target %s\n' "$watcher" | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 1
+            fi
+            # The pre-rollout draft exercises the watcher already reviewed in Note 0048.
+            watcher=d355fc3c67ed3ee81327f46c6d7f7934af02d325
+            source=draft-bootstrap
+            git fetch --no-tags --depth=1 origin "$watcher"
+          fi
+
+          runtime="$RUNNER_TEMP/argus-watcher"
+          mkdir "$runtime"
+          git archive "$watcher" test_tools/argus.py test_tools/gremlin.py \
+            tools/audit_departments.py tests/__init__.py tests/test_argus.py |
+            tar -x -C "$runtime"
+          printf 'Watcher `%s` (%s) · Target `%s`\n\n' "$watcher" "$source" "$ARGUS_TARGET" |
+            tee -a "$GITHUB_STEP_SUMMARY"
+          printf 'ARGUS_MERGE_BASE=%s\nARGUS_WATCHER=%s\nARGUS_WATCHER_SOURCE=%s\n' \
+            "$baseline" "$watcher" "$source" >> "$GITHUB_ENV"
       - name: Check the relationship watcher boundaries
+        working-directory: ${{ runner.temp }}/argus-watcher
         run: python -m unittest tests.test_argus -q
       - name: Report changed and stale relationships
+        working-directory: ${{ runner.temp }}/argus-watcher
         env:
           ARGUS_HEAD: ${{ github.event.pull_request.head.sha }}
         run: |
           set -euo pipefail
-          python -m test_tools.argus --base "$ARGUS_MERGE_BASE" --head "$ARGUS_HEAD" --format markdown | tee -a "$GITHUB_STEP_SUMMARY"
+          coverage=true
+          for revision in "$ARGUS_MERGE_BASE" "$ARGUS_HEAD"; do
+            if ! git -C "$GITHUB_WORKSPACE" cat-file -e "$revision:docs/gremlin/map.json" 2>/dev/null; then
+              printf 'Argus coverage unavailable at `%s`: missing Gremlin map.\n' "$revision" |
+                tee -a "$GITHUB_STEP_SUMMARY"
+              coverage=false
+            fi
+          done
+          [[ "$coverage" == true ]]
+          python -m test_tools.argus --root "$GITHUB_WORKSPACE" \
+            --base "$ARGUS_MERGE_BASE" --head "$ARGUS_HEAD" --format markdown |
+            tee -a "$GITHUB_STEP_SUMMARY"
