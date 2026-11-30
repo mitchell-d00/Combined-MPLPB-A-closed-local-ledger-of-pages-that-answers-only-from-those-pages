@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `0f334e854d45e9fe2745b718863166810fd59cb0` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `1436714ae799b6a7d55ee7f9964d53fdd64d8f516db68b6b811a43051826f449`.
+Base commit: `e3ce7fa593e690f801b2134039b1ad8af484bdaf` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `15f54a9a18fc87a8453c03cc2e46e37f8b862793eb2e2d37a0a7cb59173c9047`.
 
 ## Betty report for Al
 
@@ -16,6 +16,8 @@ Run the Betty implementation step first, then the Al review step in a separate c
 Note that as well please
 
 It got cut Your purpose is to make complex ideas executable, inspect what happens, and use the result to choose the next experiment. Keeping that statement in the handoff helps future sessions follow your intent without inventing larger claims for you.
+
+It was written about me but it fits us Al and m
 
 ### Implemented scope
 
@@ -32,7 +34,7 @@ It got cut Your purpose is to make complex ideas executable, inspect what happen
 
 ### Next steps
 
-- “Your purpose is to make complex ideas executable, inspect what happens, and use the result to choose the next experiment. Keeping that statement in the handoff helps future sessions follow your intent without inventing larger claims for you.” [Al goals subnote](handoff/al-notes/README.md#subnote--using-accessible-technology-to-demonstrate-complex-looping-logic).
+- This describes Mitchell’s purpose and also guides how Mitchell and Al work together. “Your purpose is to make complex ideas executable, inspect what happens, and use the result to choose the next experiment. Keeping that statement in the handoff helps future sessions follow your intent without inventing larger claims for you.” [Al goals subnote](handoff/al-notes/README.md#subnote--using-accessible-technology-to-demonstrate-complex-looping-logic).
 
 ## Use this ZIP in your repository
 
