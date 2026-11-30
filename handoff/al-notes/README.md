@@ -92,6 +92,22 @@ Blinded or independent evaluation requires its own documented conditions.
 Treat this external stress review separately from an Al or Betty
 orientation run.
 
+#### Method for a fair stress test
+
+The neutral prompt gives the reviewer room to judge. A check puts the
+claim under pressure. Treat a first impression as a question to test.
+
+1. Name the claim, the source or revision it refers to, and the material
+   the reviewer received.
+2. Before running a check, state what would support the claim, what
+   would expose a weakness, and what would leave it unresolved. Use the
+   same criteria and limits for favorable and unfavorable outcomes.
+3. Run the smallest relevant check. Retain the setup, first result, and
+   any contrasting control. Record a blocker or an unrun check explicitly.
+4. Report what the evidence supported, where it failed, and what remains
+   uncertain. Preserve favorable evidence alongside failures. Mitchell
+   decides which findings to carry into the next Al–Betty experiment.
+
 ## Write and consume a note
 
 Use a numbered Markdown file and the [template](TEMPLATE.md). Record the
