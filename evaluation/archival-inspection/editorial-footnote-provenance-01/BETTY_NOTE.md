@@ -29,3 +29,20 @@ Use the pinned #167 archive recovery described in its
 [Betty Note](../editorial-footnote-scope-01/BETTY_NOTE.md) to obtain
 the fixed runtime. Then freeze the new public inputs and comparator
 before executing them.
+
+## Frozen public fixture
+
+The [prospective protocol](PROTOCOL.md) and [freeze](FREEZE.json)
+pin the matching source, wrong revision and changed raw byte controls.
+The public test generator and oracle are separate from the runner.
+iCloud Drive is the approved off-workspace destination for a future
+fresh packet. Runner packet and returns will travel separately from
+the evaluator's archive. Fresh open remains pending each side's
+verified readback. Resume the public fixture without opening any held
+packet.
+
+```sh
+p=evaluation/archival-inspection/editorial-footnote-provenance-01
+python "$p/fixture.py" "$RUNTIME" "$FIXTURE"
+python "$p/probe.py" "$RUNTIME" "$FIXTURE" "$FIRST_RETURN"
+```

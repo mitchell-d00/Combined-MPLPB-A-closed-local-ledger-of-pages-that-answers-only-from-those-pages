@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `33b00620568f96fbd1a4a83f47d8e617d390d4fc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `ce3ea27e826a50bdf3f15f810c9ffc08142d68b361f7a97c4e7aee8b9a523950`.
+Base commit: `bb373507bc1ee5ad496d495a6638f990f54209cd` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `51cf0669c6dc60fdf783ea90b6be91339fb50eee67f7c0123da9eb7ab096a4bf`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -20,10 +20,13 @@ Mitchell authorizes continuing verified editorial-footnote blockers from #167 at
 ### Implemented scope
 
 - [Initial resume and custody checkpoint](evaluation/archival-inspection/editorial-footnote-provenance-01/BETTY_NOTE.md).
+- [Prospective protocol](evaluation/archival-inspection/editorial-footnote-provenance-01/PROTOCOL.md).
+- [Frozen fixture digests](evaluation/archival-inspection/editorial-footnote-provenance-01/FREEZE.json).
 
 ### Validation recorded
 
 - Verified the base #167 head, checked its original result and asserted the native fresh stage was never reached.
+- Committed new synthetic matching, wrong revision and single changed byte inputs and exact spans before execution.
 
 ### Limitations and blocked checks
 
@@ -31,7 +34,7 @@ Mitchell authorizes continuing verified editorial-footnote blockers from #167 at
 
 ### Next steps
 
-- Freeze and run the public three-case provenance diagnostic. Add a preflight in preparation while retaining native and projector pins.
+- Run the frozen mapper reproduction and record first outcomes before changing packet preparation.
 
 ## Use this ZIP in your repository
 
