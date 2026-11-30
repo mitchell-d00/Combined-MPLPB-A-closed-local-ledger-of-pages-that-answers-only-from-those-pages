@@ -1,12 +1,12 @@
 {
   "schema": "chronos-index-v1",
   "inputs": {
-    "docs/gremlin/map.json": "f9c79328c4aeda8ca2e4f71ffaf0eb455b731d5ea1734174ed61c79dde490d63",
-    "docs/gremlin/registry.json": "6cff6961e1359f5590075e7233d8a2b8e1c8a30b1a64ba65072afc7b89629633",
-    "docs/results.json": "7b0720c5c8cc393d675bad24ef7f3c329b5426b850a1cc4b37b3d468cf316c62",
+    "docs/gremlin/map.json": "a75fe5ee8142ad4c1726c519c42265df90383ed6242259d25959c739e8e3b254",
+    "docs/gremlin/registry.json": "b4f5f76c0b5baf3c83444bb1d44b5df40de877fdd1de4bcc52edf1f812ea3a27",
+    "docs/results.json": "79adf776d287809c9fc124933ed7085045813a2685fbb43f05ccb398f9a11ab2",
     "docs/OPEN_WORK.md": "d0ed744b49a03c4af829678eb2218318ea5de6993fdf865646a94490c5a312fa",
-    "docs/TEST_INDEX.md": "6ccc7890a28da51e0c0b7ffbb7dfeea4c81634e81d8d308ed63fd20fed08a04c",
-    "docs/chronos/catalog.json": "a4d56e121f858325c45e0cef4e49910a09dfe6320345cd64dbe0ec29180ab4be"
+    "docs/TEST_INDEX.md": "a3f3118dd7da346c4bb9865a92f7d737ea2ac8312cefe6d4f65ba4b46fd2a4c1",
+    "docs/chronos/catalog.json": "11cd47d90277e273b68d3684232a58f177a026984b78a29032beec89591dcebb"
   },
   "events": [
     {
@@ -239,12 +239,39 @@
         "reader",
         "reference-data"
       ]
+    },
+    {
+      "id": "TARTARUS-01-AUTHORIZATION",
+      "revision_id": "feb8fad90ffae270931c3b0dbc9e02e29493da8a",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-01"
+      ]
+    },
+    {
+      "id": "TARTARUS-01-FREEZE",
+      "revision_id": "feb8fad90ffae270931c3b0dbc9e02e29493da8a",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-01"
+      ]
+    },
+    {
+      "id": "TARTARUS-01-OUTCOME",
+      "revision_id": "01d06e49aee34ecd18994069199a1b9bfcdec6b1",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-01"
+      ]
     }
   ],
   "coverage": {
-    "project": 22,
+    "project": 25,
     "source": 2
   },
   "unresolved": [],
-  "snapshot": "586f46bd5af326e5ca2c4614aaa105b8eb3abf885c4a3158fc5917d36756d6cd"
+  "snapshot": "4f77b0cd4a9b2774cdf59f7747709376308dcef1e60fc6451329253fc1391e66"
 }

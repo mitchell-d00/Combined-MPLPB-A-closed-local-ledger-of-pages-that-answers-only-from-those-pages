@@ -1,6 +1,6 @@
 {
   "schema": "gremlin-registry-v1",
-  "reviewed_on": "2026-11-29",
+  "reviewed_on": "2026-11-30",
   "inspected_revision": "fc3c6550c3accc7ba1391295c180a33d5182abe4",
   "departments": {
     "reader": {
@@ -430,6 +430,25 @@
         "evaluation/egyptian-gods/instruction-record-01/CONTRACT.md"
       ],
       "note": "Projects the checked instruction into an exact bound record and exercises Heka. Authorization and verification retain separate stages."
+    },
+    {
+      "id": "tartarus-01",
+      "label": "Tartarus synthetic blind turn gate",
+      "scopes": [
+        "project",
+        "experiment"
+      ],
+      "status": "lab-only",
+      "paths": [
+        "evaluation/comparative-tests/tartarus-01"
+      ],
+      "evidence": [
+        "evaluation/comparative-tests/tartarus-01/AUTHORIZATION.md",
+        "evaluation/comparative-tests/tartarus-01/PROTOCOL.md",
+        "evaluation/comparative-tests/tartarus-01/OUTCOME.json",
+        "evaluation/comparative-tests/tartarus-01/BETTY_NOTE.md"
+      ],
+      "note": "#168 is the custody blocker (https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/168). The synthetic study is in draft #169 (https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/169). The Betty Note contains the resume command."
     }
   ],
   "relations": [
@@ -995,6 +1014,17 @@
         "evaluation/archival-inspection/connected-collection/resume/FREEZE.json"
       ],
       "note": "Connected lab used the deployed native proof, pinned readback, Concordance ordering and Chronos traversal with real fresh-process resume. The outcome is read-only."
+    },
+    {
+      "from": "tartarus-01",
+      "to": "workflow-controller",
+      "kind": "possible_reuse",
+      "basis": "proposal",
+      "evidence": [
+        "evaluation/comparative-tests/workflow-controller/POLICY.md",
+        "evaluation/comparative-tests/tartarus-01/PROTOCOL.md"
+      ],
+      "note": "#111 (https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/111) supplies the trusted actor, revision and receipt precedent. The prototype does not call its code."
     }
   ],
   "open_work": [
@@ -1162,6 +1192,17 @@
         "docs/chronos/catalog.json",
         "evaluation/archival-inspection/pantheon-03/RESULTS.md",
         "evaluation/archival-inspection/pantheon-03/FREEZE.json"
+      ]
+    },
+    {
+      "id": "TARTARUS-01-HOST-LOSS",
+      "component": "tartarus-01",
+      "question": "Can a replacement Cloud environment recover sealed archives using independently enforced private roles?",
+      "revisit_when": "An approved private destination and an isolated replacement Cloud environment can be verified using dummy bytes.",
+      "evidence": [
+        "evaluation/comparative-tests/tartarus-01/AUTHORIZATION.md",
+        "evaluation/comparative-tests/tartarus-01/OUTCOME.json",
+        "evaluation/comparative-tests/tartarus-01/BETTY_NOTE.md"
       ]
     }
   ]

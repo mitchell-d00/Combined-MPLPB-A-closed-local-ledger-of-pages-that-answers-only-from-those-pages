@@ -155,6 +155,36 @@
       "commit": "7a3ffab59abda5cedb63893ea91c04585391a74c",
       "path": "evaluation/archival-inspection/connected-collection/resume/evidence/dependency-contrast-resume.json",
       "sha256": "21c349278f4fac787a65925a4e03b1532beafc580269a058aa1a749b3bf01293"
+    },
+    "tartarus-authorization": {
+      "commit": "feb8fad90ffae270931c3b0dbc9e02e29493da8a",
+      "path": "evaluation/comparative-tests/tartarus-01/AUTHORIZATION.md",
+      "sha256": "9badf77f6e31effe845562546ad9b7e85e29768335cdc86c2c1630ad7f2db550"
+    },
+    "tartarus-origin": {
+      "commit": "d5821ec5795641776bbc3a0f01fbae01a0e5ecb6",
+      "path": "evaluation/archival-inspection/editorial-footnote-provenance-01/BETTY_NOTE.md",
+      "sha256": "bdce644a075bde0d540ca6e9aae898d1a23182960c5c4103c957c9d8e1afa033"
+    },
+    "tartarus-freeze": {
+      "commit": "feb8fad90ffae270931c3b0dbc9e02e29493da8a",
+      "path": "evaluation/comparative-tests/tartarus-01/PROTOCOL.md",
+      "sha256": "2268b9b401fc9dbb71af928c97449fde06c46ff9a40934cc8a7cc688108a9f74"
+    },
+    "tartarus-outcome": {
+      "commit": "01d06e49aee34ecd18994069199a1b9bfcdec6b1",
+      "path": "evaluation/comparative-tests/tartarus-01/OUTCOME.json",
+      "sha256": "16f6e40f900c30053e6dd343a2dd8dfbdf79b343c2efab09784ab904bf9d0c91"
+    },
+    "tartarus-resume": {
+      "commit": "01d06e49aee34ecd18994069199a1b9bfcdec6b1",
+      "path": "evaluation/comparative-tests/tartarus-01/BETTY_NOTE.md",
+      "sha256": "92a5d057eaf4fc0365f123f20a0bb578f51e55f8fa5806486ad425278f806e87"
+    },
+    "tartarus-precedent": {
+      "commit": "824d28ce71aafeb69abed1d615cb6081c7aaf365",
+      "path": "evaluation/comparative-tests/workflow-controller/POLICY.md",
+      "sha256": "cd184b96e6d404808c8d30194548f3558c5ddccbddf6de01a602d0cb3bbbab2e"
     }
   },
   "events": [
@@ -894,6 +924,93 @@
         "executor_attempts": 0
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/150"
+    },
+    {
+      "id": "TARTARUS-01-AUTHORIZATION",
+      "revision_id": "feb8fad90ffae270931c3b0dbc9e02e29493da8a",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-01"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-30T17:41:31Z",
+          "role": "authorized",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "tartarus-authorization",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "tartarus-authorization",
+        "tartarus-origin",
+        "tartarus-precedent"
+      ],
+      "assessment": {
+        "status": "synthetic_lab_authorized"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/168#issuecomment-7286700430"
+    },
+    {
+      "id": "TARTARUS-01-FREEZE",
+      "revision_id": "feb8fad90ffae270931c3b0dbc9e02e29493da8a",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-01"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-30T17:46:14Z",
+          "role": "protocol_frozen",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "tartarus-freeze",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "tartarus-freeze"
+      ],
+      "assessment": {
+        "status": "frozen",
+        "checks": 43
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/169"
+    },
+    {
+      "id": "TARTARUS-01-OUTCOME",
+      "revision_id": "01d06e49aee34ecd18994069199a1b9bfcdec6b1",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-01"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-30T17:53:18Z",
+          "role": "outcome_observed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "tartarus-outcome",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "tartarus-outcome",
+        "tartarus-resume"
+      ],
+      "assessment": {
+        "matched": 43,
+        "first_execution_failures": 39,
+        "retry_execution_failures": 0,
+        "reveals": 2,
+        "host_loss": "NOT_RUN",
+        "live_footnote_transfer": "NOT_RUN"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/169"
     }
   ],
   "links": [
@@ -1071,6 +1188,28 @@
       "evidence_refs": [
         "connected-resume-application",
         "connected-resume-dependency-revalidation"
+      ]
+    },
+    {
+      "from": "TARTARUS-01-AUTHORIZATION",
+      "to": "TARTARUS-01-FREEZE",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "tartarus-authorization",
+        "tartarus-freeze"
+      ]
+    },
+    {
+      "from": "TARTARUS-01-FREEZE",
+      "to": "TARTARUS-01-OUTCOME",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "tartarus-freeze",
+        "tartarus-outcome"
       ]
     }
   ]
