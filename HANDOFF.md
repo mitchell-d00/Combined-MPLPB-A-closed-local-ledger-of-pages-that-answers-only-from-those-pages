@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `859eed3b903ce1a2012a3216128b2e23277a92a8` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `accbd1bb2550d8ddaefcd67253aad9456dd651b0ebcd53c24cd5b3dc6a3456f1`.
+Base commit: `2c76bc141c5557d28bd0b9abf332495dfd870e17` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `996bad46b4c8351c93a39319603072b84f9568b179cbecba387692647c065d47`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,23 +15,24 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Note it in Readme as a 3rd path observation
+The image not test lol just not
+Te I tested Nabu
 
 ### Implemented scope
 
-- Add Nabu as the third route in the root README after Use MPLPB and Develop MPLPB.
+- Use Nabu as the third README route. Include its tablet illustration and note that Mitchell D. McPhetridge tested Nabu.
 
 ### Validation recorded
 
-- Checked the route order and retained the evidence guide and Gremlin and Chronos links.
+- Copied the public Nabu tablet image byte for byte and checked the README route order and image path.
 
 ### Limitations and blocked checks
 
-- The Nabu link leads to a separate public project index.
+- The README attributes testing to Mitchell.
 
 ### Next steps
 
-- Follow the README observation route to inspect projects and public evidence through Nabu.
+- Follow the README observation route to browse Nabu.
 
 ## Use this ZIP in your repository
 
