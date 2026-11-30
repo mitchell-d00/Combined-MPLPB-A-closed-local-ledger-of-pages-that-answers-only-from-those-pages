@@ -1,6 +1,6 @@
 # Chronos timeline lab
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-30.
 
 Start with [Track work and evidence](../TRACK_WORK_AND_EVIDENCE.md).
 The first slice covers five project events and two public FRUS source
@@ -25,6 +25,18 @@ details. The browsable index carries metadata without source quotes. Read-only
 Chronos does not run components or dispatch production work. Independent
 historical accuracy, semantic review, native OOCC and human onboarding
 remain NOT_RUN.
+
+## Janus project history
+
+Follow [JANUS-001](../JANUS.md#janus-001--argus-at-a-different-scale)
+from the recorded Argus outcome to the 30 November proposal. These
+events describe project decisions. Future experiments receive their
+own dated events and result pins.
+
+```sh
+python -m test_tools.chronos event ARGUS01-EFFICIENCY-HELD --depth 1
+python -m test_tools.chronos context JANUS-001-PROPOSED --depth 1
+```
 
 The [freeze](ACCEPTANCE.json) and [first acceptance transcript](first-test.log)
 retain the original grid. Run it from the repository root with

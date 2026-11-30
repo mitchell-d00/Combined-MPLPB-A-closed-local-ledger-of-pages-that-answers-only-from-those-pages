@@ -155,6 +155,16 @@
       "commit": "7a3ffab59abda5cedb63893ea91c04585391a74c",
       "path": "evaluation/archival-inspection/connected-collection/resume/evidence/dependency-contrast-resume.json",
       "sha256": "21c349278f4fac787a65925a4e03b1532beafc580269a058aa1a749b3bf01293"
+    },
+    "argus01-held-result": {
+      "commit": "a4613fc445afd3e8cafc79445a6ff59efadb46eb",
+      "path": "evaluation/archival-inspection/argus-01/RESULTS.md",
+      "sha256": "f8b05e028f15eb63d192507365ef006e56397c610130bea1e4ceac65f59fe25a"
+    },
+    "janus001-proposal": {
+      "commit": "494890e74afa02967f112bbb8a57b38022129d9a",
+      "path": "handoff/al-notes/0039-janus-possible-paths.md",
+      "sha256": "dcb84ccdb2548d3f037995055b0400b7d6f55b78becc4484f5f06e73462c3294"
     }
   },
   "events": [
@@ -894,6 +904,64 @@
         "executor_attempts": 0
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/150"
+    },
+    {
+      "id": "ARGUS01-EFFICIENCY-HELD",
+      "revision_id": "a4613fc445afd3e8cafc79445a6ff59efadb46eb",
+      "timeline": "project",
+      "event_kind": "disposition",
+      "subjects": [
+        "janus",
+        "reader",
+        "study:archival-inspection"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-29",
+          "role": "result_checkpoint",
+          "precision": "day",
+          "timezone": null,
+          "basis_ref": "argus01-held-result",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "argus01-held-result"
+      ],
+      "assessment": {
+        "status": "held",
+        "reason": "Argus preserved the measured outcomes and missed its frozen efficiency gate. The original report retains the grades and sealed fresh disposition."
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4613fc445afd3e8cafc79445a6ff59efadb46eb/evaluation/archival-inspection/argus-01/RESULTS.md"
+    },
+    {
+      "id": "JANUS-001-PROPOSED",
+      "revision_id": "494890e74afa02967f112bbb8a57b38022129d9a",
+      "timeline": "project",
+      "event_kind": "proposal",
+      "subjects": [
+        "janus",
+        "handoff",
+        "study:archival-inspection"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-30",
+          "role": "proposal_publication",
+          "precision": "day",
+          "timezone": null,
+          "basis_ref": "janus001-proposal",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "janus001-proposal"
+      ],
+      "assessment": {
+        "status": "proposed",
+        "reason": "Study staged review under a new workload and freeze if Mitchell selects the path."
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/494890e74afa02967f112bbb8a57b38022129d9a/handoff/al-notes/0039-janus-possible-paths.md"
     }
   ],
   "links": [
@@ -1071,6 +1139,17 @@
       "evidence_refs": [
         "connected-resume-application",
         "connected-resume-dependency-revalidation"
+      ]
+    },
+    {
+      "from": "ARGUS01-EFFICIENCY-HELD",
+      "to": "JANUS-001-PROPOSED",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "argus01-held-result",
+        "janus001-proposal"
       ]
     }
   ]

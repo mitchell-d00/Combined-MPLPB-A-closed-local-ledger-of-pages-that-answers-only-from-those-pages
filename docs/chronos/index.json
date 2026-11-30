@@ -1,14 +1,25 @@
 {
   "schema": "chronos-index-v1",
   "inputs": {
-    "docs/gremlin/map.json": "f9c79328c4aeda8ca2e4f71ffaf0eb455b731d5ea1734174ed61c79dde490d63",
-    "docs/gremlin/registry.json": "6cff6961e1359f5590075e7233d8a2b8e1c8a30b1a64ba65072afc7b89629633",
-    "docs/results.json": "7b0720c5c8cc393d675bad24ef7f3c329b5426b850a1cc4b37b3d468cf316c62",
-    "docs/OPEN_WORK.md": "d0ed744b49a03c4af829678eb2218318ea5de6993fdf865646a94490c5a312fa",
-    "docs/TEST_INDEX.md": "6ccc7890a28da51e0c0b7ffbb7dfeea4c81634e81d8d308ed63fd20fed08a04c",
-    "docs/chronos/catalog.json": "a4d56e121f858325c45e0cef4e49910a09dfe6320345cd64dbe0ec29180ab4be"
+    "docs/gremlin/map.json": "ada5726443ab0f8e9cbe619a22d1fb4052ac3fdcd5839f476a80b7cda66901b0",
+    "docs/gremlin/registry.json": "cf50e3f0c4545d1e7f78a13cd8bd009e6d9002a1b196b6fe8cd70226b0f30701",
+    "docs/results.json": "3173a877d447fc854d5d7cf360ec946ca69a3d493db3591cdffc4345db0e333d",
+    "docs/OPEN_WORK.md": "02a26662d57386cd2c4b35645799cae5b24fbf484856b9b3b4385d2d046af764",
+    "docs/TEST_INDEX.md": "83d061a267b7b4b2f0c587589d5203bdd7c83614a2e146f103c40e0025473af2",
+    "docs/chronos/catalog.json": "d701d02306590509d31283ed63e6a544cfb04814108a725d6c3e49525564ca5d"
   },
   "events": [
+    {
+      "id": "ARGUS01-EFFICIENCY-HELD",
+      "revision_id": "a4613fc445afd3e8cafc79445a6ff59efadb46eb",
+      "timeline": "project",
+      "event_kind": "disposition",
+      "subjects": [
+        "janus",
+        "reader",
+        "study:archival-inspection"
+      ]
+    },
     {
       "id": "CONCORDANCE-BYTE-READBACK",
       "revision_id": "5970b75a39234fccdefbcb704fbfb3615c375306",
@@ -217,6 +228,17 @@
       ]
     },
     {
+      "id": "JANUS-001-PROPOSED",
+      "revision_id": "494890e74afa02967f112bbb8a57b38022129d9a",
+      "timeline": "project",
+      "event_kind": "proposal",
+      "subjects": [
+        "janus",
+        "handoff",
+        "study:archival-inspection"
+      ]
+    },
+    {
       "id": "PANTHEON03-BETTY-APPLICATION",
       "revision_id": "7393e3a7ea6b05b96f45df79d48bfcf709234537",
       "timeline": "project",
@@ -242,9 +264,9 @@
     }
   ],
   "coverage": {
-    "project": 22,
+    "project": 24,
     "source": 2
   },
   "unresolved": [],
-  "snapshot": "586f46bd5af326e5ca2c4614aaa105b8eb3abf885c4a3158fc5917d36756d6cd"
+  "snapshot": "5c020879e54f947c0c066c3763647da17e32436fe5908b9f1c62fcbf9411e4bc"
 }

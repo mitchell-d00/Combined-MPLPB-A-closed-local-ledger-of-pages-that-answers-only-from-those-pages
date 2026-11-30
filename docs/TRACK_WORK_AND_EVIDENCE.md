@@ -1,6 +1,6 @@
 # Track work and evidence
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-30.
 
 **Gremlin** shows components, dependencies, tests, and open work. Open the [component map] or check changes locally. **Chronos** shows project changes and source-reported events in two linked timelines. The [Test Index], [results inventory] and [open work register] keep their own responsibilities. Start in a Git checkout with the pinned history available.
 
@@ -16,6 +16,14 @@ python -m test_tools.gremlin refresh
 python -m test_tools.chronos refresh
 python -m test_tools.chronos check
 ```
+
+## From an experiment to a possible path
+
+[Janus] keeps proposals that arise from completed or blocked runs.
+Start with [JANUS-001] to see how Argus’s original result informs a
+separate staged-review idea. Gremlin shows connected components and
+potential reuse. Chronos dates the observation and later decisions.
+The results and open-work records retain the original disposition.
 
 ## From the reader component to the blocked instruction and its successors
 
@@ -53,3 +61,5 @@ The [Chronos lab guide] gives coverage, bounds and reproducible checks. The [Gre
 [#131's native repair]: ../evaluation/egyptian-gods/instruction-date-01/README.md
 [#132's disposable Git integration]: ../evaluation/egyptian-gods/instruction-record-01/README.md
 [FRUS baseline and source mapping]: ../evaluation/archival-inspection/frus-correspondence-01/RESULTS.md
+[Janus]: JANUS.md
+[JANUS-001]: JANUS.md#janus-001--argus-at-a-different-scale

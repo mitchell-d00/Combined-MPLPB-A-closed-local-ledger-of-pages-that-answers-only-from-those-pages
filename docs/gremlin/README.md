@@ -1,6 +1,6 @@
 # Gremlin: remember components, boundaries and useful unfinished work
 
-Last reviewed: 2026-11-29.
+Last reviewed: 2026-11-30.
 
 [Track work and evidence](../TRACK_WORK_AND_EVIDENCE.md) links Gremlin dependencies to the Chronos timeline queries.
 
@@ -32,6 +32,13 @@ incomplete curated graph; it is not an exhaustive dependency analysis. Both
 queries explicitly report snapshot-only freshness. Run `check` first to validate
 the snapshot against current tracked bytes; queries do not rehash the full
 repository every time.
+
+## Janus
+
+[Janus](../JANUS.md) records possible development paths and points to
+their original outcomes. Use `python -m test_tools.gremlin show janus`
+and `python -m test_tools.gremlin impact docs/JANUS.md` to find its
+component and links. The map marks potential reuse as a proposal.
 
 ## Keep it active
 
