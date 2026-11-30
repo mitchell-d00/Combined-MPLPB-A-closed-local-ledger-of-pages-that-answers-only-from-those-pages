@@ -57,6 +57,22 @@ class LedgerUITests(unittest.TestCase):
         self.assertNotIn('betty_report', al)
         self.assertEqual(self.request('/api/team-building?role=unknown')[0], 400)
 
+    def test_charon_returns_public_routes_for_each_role(self):
+        status, body, _ = self.request('/api/charon')
+        self.assertEqual(status, 200)
+        guide = json.loads(body)
+        self.assertEqual(set(guide['roles']), {'al', 'betty', 'outside'})
+        for role, route in guide['roles'].items():
+            with self.subTest(role=role):
+                status, body, _ = self.request('/api/charon?' + urlencode({'role': role}))
+                self.assertEqual(status, 200)
+                result = json.loads(body)
+                self.assertEqual(result['role'], {'id': role, **route})
+                self.assertEqual(result['working_method'], guide['working_method'])
+                self.assertNotIn('roles', result)
+        for role in ('', 'unknown'):
+            self.assertEqual(self.request('/api/charon?' + urlencode({'role': role}))[0], 400)
+
     def test_canned_pair_and_single_title(self):
         result = self.ask('canned', 'Phrynomedusa vanzolinii Hyundai Engineering and Construction')
         self.assertEqual(result['reader']['kind'], 'ambiguous')

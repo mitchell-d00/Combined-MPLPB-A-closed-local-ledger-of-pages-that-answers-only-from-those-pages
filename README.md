@@ -1,6 +1,6 @@
 # MPLPB
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-11-30.
 
 MPLPB keeps a local collection of documents and answers supported questions from
 their text. Each supported claim points back to a source passage. It is useful
@@ -12,6 +12,7 @@ leave unresolved.
 
 ## Choose a route
 
+- [Start with Charon](docs/CHARON.md) to recover the active Al, Betty, or Outside handoff.
 - [Use MPLPB](docs/MPLPB.md) for installation, importing documents and checking citations.
 - [Develop MPLPB](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling.
 - [Inspect the evidence](docs/TESTING_APPARATUS.md) for frozen tests, results and custody.

@@ -139,6 +139,25 @@ async function tests(){
  assert.equal(discovered.remoteHttpQuery,false);
  assert(discovered.corpora.some(c=>c.key==='logic'));
  assert(api.functions().includes('relay'));
+ assert(discovered.operations.includes('charon'));
+ assert(api.functions().includes('charon'));
+ const manifest = JSON.parse(fs.readFileSync('.well-known/mplpb.json','utf8'));
+ const guide = success(await api.charon());
+ assert.deepEqual(JSON.parse(JSON.stringify(guide)), manifest.charon);
+ assert.match(guide.working_method, /67384909[a-f0-9]+.*#al-goals$/);
+ for (const id of ['al','betty','outside']) {
+  const selected = success(await api.charon(id));
+  const {roles,...common} = manifest.charon;
+  assert.deepEqual(JSON.parse(JSON.stringify(selected)), {...common,role:{id,...roles[id]}});
+ }
+ const requests = calls.length;
+ for (const invalid of ['', null, 'unknown', {role:'al'}]) {
+  const result = await api.charon(invalid);
+  assert.equal(result.ok,false);
+  assert.equal(result.code,'INVALID_ARGUMENT');
+ }
+ assert.equal(calls.length, requests);
+ assert.equal(await transport('test:network-count'),0);
  const betty = success(await api.betty());
  const al = success(await api.al());
  assert.equal(betty.role.starter,'Run Betty');

@@ -1,6 +1,6 @@
 # TeamBuilding
 
-Last reviewed: 2026-11-27.
+Last reviewed: 2026-11-30.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
@@ -246,15 +246,17 @@ assumptions against the checked revision, update record and retained receipts.
 Keep dated prior states intact. This is a manual recovery procedure, not automatic
 synchronization or a transfer of authority between chats.
 
+Start with [Charon](CHARON.md) to recover the pinned Al goals, role and relevant working track.
+
 With only the starter message, both roles follow the
 [full-package inspection directions](../README.md#directions-for-an-ai-to-inspect-the-full-combined-mplpb-package)
 first. Then read the [agent API manifest](../.well-known/mplpb.json) and
 select the entry named in the Run command. Confirm **Al review step active**
 or **Betty implementation step active**. Read the last Betty report on
 the selected live PR. Verify its head and
-last applied state and begin there. With just the repository link, open the
-newest PR by creation time across all states, including merged and closed.
-A PR link from the maintainer overrides that selection. If its report is
+last applied state and begin there. With just the repository link, consider the newest PR by creation time
+across all states, including merged and closed. Check that it matches the
+relevant work track. A PR link from the maintainer selects that track. If its report is
 missing or stale, read the handoff at the actual PR head.
 The terminal bridge ignores report-pin labels inside Markdown backtick and
 tilde fences. Its first exact unfenced current-head or legacy evidence-pin

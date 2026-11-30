@@ -113,6 +113,17 @@ class App:
         team = manifest['team_building']
         return {key: value for key, value in team.items() if key != 'roles'} | {'role': team['roles'][role]}
 
+    @staticmethod
+    def charon(role=None):
+        guide = json.loads((ROOT / '.well-known/mplpb.json').read_text(encoding='utf-8'))['charon']
+        if role is None:
+            return guide
+        if role not in guide['roles']:
+            raise ValueError('Choose the al, betty, or outside role')
+        return {key: value for key, value in guide.items() if key != 'roles'} | {
+            'role': {'id': role, **guide['roles'][role]},
+        }
+
     def state(self):
         corpora = []
         for key, (label, root) in self.roots().items():
@@ -612,6 +623,8 @@ def handler(app):
                 if route.path == '/api/inventory':
                     q = parse_qs(route.query)
                     return self.send(200, app.inventory(q['corpus'][0], q.get('profile', ['internal'])[0]))
+                if route.path == '/api/charon':
+                    return self.send(200, app.charon(parse_qs(route.query, keep_blank_values=True).get('role', [None])[0]))
                 if route.path == '/api/team-building':
                     return self.send(200, app.team_building_role(parse_qs(route.query).get('role', [None])[0]))
                 if route.path == '/api/state':

@@ -91,6 +91,7 @@ globalThis.MPLPB=(()=>{
  const descriptions={
   ready:'Wait for the engine and return its available corpora and profiles.',
   handshake:'Discover local engine, transport limitations, and available corpora.',
+  charon:'Discover the public handoff and tool paths for Al, Betty, and Outside.',
   betty:'Read the repository editor role, Betty report and source-archive instructions.',
   al:'Read the outside strategist role, Betty report and source-archive instructions.',
   relay:'Use MPLPB as strict query or session chat middleware. Only MPLPB writes the reply; suggestions require opt-in.',
@@ -141,6 +142,11 @@ globalThis.MPLPB=(()=>{
  const methods={
   ready:()=>action(()=>()=>api('/api/state')),
   getState:()=>action(()=>()=>api('/api/state')),
+  charon:(role)=>action(()=>{
+   if(role!==undefined&&!['al','betty','outside'].includes(role))
+    throw fail('role must be al, betty, or outside');
+   return ()=>get('/api/charon',role===undefined?{}:{role});
+  }),
   betty:()=>action(()=>()=>get('/api/team-building',{role:'betty'})),
   al:()=>action(()=>()=>get('/api/team-building',{role:'al'})),
   listCorpora:()=>action(()=>async()=>(await api('/api/state')).corpora),
@@ -148,7 +154,7 @@ globalThis.MPLPB=(()=>{
    const state=await api('/api/state');
    return {protocol:'mplpb-agent-handshake',version:'1.0',engine:'full MPLPB Python reader running in the selected browser runtime',
     transport:'browser-page-local',remoteHttpQuery:false,corpora:state.corpora,profiles:state.profiles,
-    operations:['betty','al','relay','query','chat','listPages','readPage','getHistory','resumeChat','exportChat'],
+    operations:['charon','betty','al','relay','query','chat','listPages','readPage','getHistory','resumeChat','exportChat'],
     policy:{reply:'verbatim MPLPB output',suggestions:'only when includeSuggestions:true',
      network:'local by default; explicit allowNetwork:true for optional chat acquisition',
      refusals:'preserve kind, authority, and citation; never promote an unsupported reply'}};
