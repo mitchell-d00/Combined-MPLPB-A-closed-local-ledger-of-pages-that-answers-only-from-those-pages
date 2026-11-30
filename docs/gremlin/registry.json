@@ -467,6 +467,24 @@
         "evaluation/comparative-tests/tartarus-02/BETTY_NOTE.md"
       ],
       "note": "Synthetic Codex Cloud to fresh GitHub-hosted VM recovery. The Betty Note links the verified pins and reproduction."
+    },
+    {
+      "id": "tartarus-03",
+      "label": "Tartarus private role custody",
+      "scopes": [
+        "project",
+        "experiment"
+      ],
+      "status": "blocked before provisioning",
+      "paths": [
+        "evaluation/comparative-tests/tartarus-03"
+      ],
+      "evidence": [
+        "evaluation/comparative-tests/tartarus-03/PROTOCOL.md",
+        "evaluation/comparative-tests/tartarus-03/OUTCOME.json",
+        "evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md"
+      ],
+      "note": "A separately scoped approved destination remains unverified. The Betty Note distinguishes the blocker from private execution and lists the resume condition."
     }
   ],
   "relations": [
@@ -1055,6 +1073,18 @@
         "evaluation/comparative-tests/tartarus-02/prepare_checkpoint.py"
       ],
       "note": "Both origin and replacement execute the byte-identical pinned Tartarus-01 gate and role launcher."
+    },
+    {
+      "from": "tartarus-03",
+      "to": "tartarus-02",
+      "kind": "depends_on",
+      "basis": "documentation",
+      "evidence": [
+        "evaluation/comparative-tests/tartarus-02/OUTCOME.json",
+        "evaluation/comparative-tests/tartarus-03/PROTOCOL.md",
+        "evaluation/comparative-tests/tartarus-03/OUTCOME.json"
+      ],
+      "note": "The verified synthetic restore is a transport precedent. Private authorization, retrieval and denial still need their own run."
     }
   ],
   "open_work": [
@@ -1233,6 +1263,17 @@
         "evaluation/comparative-tests/tartarus-01/AUTHORIZATION.md",
         "evaluation/comparative-tests/tartarus-01/OUTCOME.json",
         "evaluation/comparative-tests/tartarus-01/BETTY_NOTE.md"
+      ]
+    },
+    {
+      "id": "TARTARUS-03-PRIVATE-ROLE-CUSTODY",
+      "component": "tartarus-03",
+      "question": "Can each role recover only its own dummy archive from separate authorized storage after replacement?",
+      "revisit_when": "The approved destination, three separate role credentials and administrator/reveal boundaries can be verified.",
+      "evidence": [
+        "evaluation/comparative-tests/tartarus-03/OUTCOME.json",
+        "evaluation/comparative-tests/tartarus-03/PROTOCOL.md",
+        "evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md"
       ]
     }
   ]

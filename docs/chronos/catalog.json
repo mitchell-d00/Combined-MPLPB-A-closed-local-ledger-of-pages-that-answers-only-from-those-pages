@@ -200,6 +200,16 @@
       "commit": "6a058d5e9b8db9090f42f7ac911cdd3335bc4d76",
       "path": "evaluation/comparative-tests/tartarus-02/BETTY_NOTE.md",
       "sha256": "150741ec39e704fd48af99d6311cb565ab3a3c70f874803783f09f53aa92ef6c"
+    },
+    "tartarus-03-blocker": {
+      "commit": "820bc5252f89d1d413163e8add4621e4f92c9720",
+      "path": "evaluation/comparative-tests/tartarus-03/OUTCOME.json",
+      "sha256": "18b83997dac395f2ccdc1809186749b8b0e950efdb11b033572c3bbf3e00ac53"
+    },
+    "tartarus-03-resume": {
+      "commit": "820bc5252f89d1d413163e8add4621e4f92c9720",
+      "path": "evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md",
+      "sha256": "e4c8ff8008640b95a3acef5638bd0ed253108bb64a481ef346d24eb882f5792d"
     }
   },
   "events": [
@@ -1085,6 +1095,35 @@
         "private_custody": "NOT_RUN"
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/46488456666/job/142094243459"
+    },
+    {
+      "id": "TARTARUS-03-CUSTODY-BLOCKER",
+      "revision_id": "820bc5252f89d1d413163e8add4621e4f92c9720",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-03"
+      ],
+      "times": [
+        {
+          "literal": "2026-11-30T18:54:19Z",
+          "role": "destination_eligibility_checked",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "tartarus-03-blocker",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "tartarus-03-blocker",
+        "tartarus-03-resume"
+      ],
+      "assessment": {
+        "status": "blocked_before_provisioning",
+        "private_reads": "NOT_RUN",
+        "real_footnote_transfer": "NOT_RUN"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/169"
     }
   ],
   "links": [
@@ -1306,6 +1345,17 @@
       "evidence_refs": [
         "tartarus-02-checkpoint",
         "tartarus-02-outcome"
+      ]
+    },
+    {
+      "from": "TARTARUS-02-RESTORATION",
+      "to": "TARTARUS-03-CUSTODY-BLOCKER",
+      "kind": "prerequisite",
+      "basis": "pinned_project_checkpoint",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "tartarus-02-outcome",
+        "tartarus-03-blocker"
       ]
     }
   ]
