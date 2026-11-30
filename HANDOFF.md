@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `33bff1dd97d08af85b91ace244540a5af226851d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `d7c896bf5e18d9ac2013d55ec07be479ba358e7b2165d617afbacc20e764ec8b`.
+Base commit: `c7c4f92c7e52c430551c2037381ff2374ec0c47a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `203ed74c2911468585299b20623da3200494ebdc6e033cbbba35fbcc8f6c87d0`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,30 +15,30 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Betty, run the footnote mapping experiment in Al Note 0037 at da422d98820d825d6cccd8f44eb6b4d80a177568. Start from #158’s recorded blocker. The publisher’s XML has the footnote identifiers, but the imported text drops them. Freeze the original XML, imported text, expected spans, and controls before editing. Build a checked mapping from each printed note number and XML ID to its exact original byte range and imported passage. Keep the imported text byte-for-byte identical and leave the reader, ranking, and budgets as they are. Pass condition: In Document 21, Footnote 2 maps to the pointer to Document 20, and Footnote 3 maps to the pointer to Document 22. Footnote 1 must never pick up a neighbor’s pointer. Reject duplicate or swapped identifiers, stale mappings, and withdrawn sources. Include a swap that leaves the visible text unchanged. Preserve #158’s original 0/2 score. Push a recoverable checkpoint and verify GitHub readback. Update the Betty Note with the freeze, first results, hashes, and exact resume command. Stop once the mapping is verified or you can name the blocker. Teaching the reader to answer through that mapping is a separate run.
+Betty, run the next Strict Ask experiment from the Al handoff on #161 comment 7280635325. Use verified mapping checkpoint cf4364a0e7fbb5f2007582cfaa6e579128e79166. Freeze the unchanged baseline, exact question forms, source and receipt revisions, expected citations, scorer, budgets, and stage-specific controls before editing. Recover the two exact editorial pointer answers while withholding for missing, stale, swapped or withdrawn note mappings, a pointerless note, and missing, withdrawn or ambiguous targets. Preserve #158, #161, #154 and previous memorandum results. Archive the candidate before first frozen transfer. Push a recoverable result and verify readback. Update the Betty Note and stop at transfer or a named blocker.
 
 ### Implemented scope
 
-- [Frozen mapping protocol](evaluation/archival-inspection/editorial-footnote-mapping-01/PROTOCOL.md).
-- [Manifest and controls](evaluation/archival-inspection/editorial-footnote-mapping-01/FREEZE.json).
-- [Betty checkpoint](evaluation/archival-inspection/editorial-footnote-mapping-01/BETTY_NOTE.md).
-- [Mapping first result](evaluation/archival-inspection/editorial-footnote-mapping-01/RESULTS.md).
-- [Exact artifact hashes](evaluation/archival-inspection/editorial-footnote-mapping-01/evidence/checkpoint.json).
+- [Frozen native query contract](evaluation/archival-inspection/editorial-footnote-ask-01/PROTOCOL.md).
+- [Manifest](evaluation/archival-inspection/editorial-footnote-ask-01/FREEZE.json).
+- [Betty Note](evaluation/archival-inspection/editorial-footnote-ask-01/BETTY_NOTE.md).
+- [Development and first transfer](evaluation/archival-inspection/editorial-footnote-ask-01/RESULTS.md).
+- [Evidence hashes and archive pin](evaluation/archival-inspection/editorial-footnote-ask-01/evidence/checkpoint.json).
 
 ### Validation recorded
 
-- Verified original volume and fragment bytes, imported Document 21 projection and sealed #158 key against their existing pins. Declared twelve mapping outcomes before implementation.
-- Tested an extracted archive at 8ed569c2. All 12 frozen mapping outcomes passed. Footnote 1 retained no pointer; Footnotes 2 and 3 mapped exactly to Documents 20 and 22.
-- The XML swap and markup-only revision changed source hashes while preserving the canonical body. Wrong bindings, duplicate IDs, stale revisions and a withdrawn source all rejected. Zero incorrect bindings and execution failures.
-- All 12 editorial and three earlier memorandum contracts matched. Four native link tests passed. Documentation, Gremlin and handoff unit tests passed.
+- Sealed the development grading expectations and a separate three-case transfer packet before editing the reader. Verified the pinned #161 base.
+- Unchanged baseline abstained at interpretation on all twelve. Candidate completed the two expected development answers and all ten stage-specific controls with no unsupported claims or failures.
+- Replayed original twelve editorial and three memorandum contracts. All 120 documentary and 19 maintenance tests passed. Archived the exact candidate and verified 136 files before opening transfer.
+- The replacement fresh packet stopped at unmapped_projection in all three cases before Strict Ask. Importer-only readback identified a one-character divergence after trace-marker stripping. Retained raw returns without repair.
 
 ### Limitations and blocked checks
 
-- Mapping only. The reader, ranking and budgets are unchanged; #158 retains 0/2. Fresh transfer and independent review remain NOT_RUN.
+- Held at the first fresh importer layout failure. Native transfer and independent assessment remain unmeasured. Original #158 and #161 grades and production deployment remain untouched.
 
 ### Next steps
 
-- Resume the exact mapping run from the Betty Note if verification is needed. Native use of the receipt requires separate direction and a prospective freeze.
+- Recover the exact candidate archive and detached score using the Betty Note. Revisit only after a separately frozen importer layout experiment.
 
 ## Use this ZIP in your repository
 

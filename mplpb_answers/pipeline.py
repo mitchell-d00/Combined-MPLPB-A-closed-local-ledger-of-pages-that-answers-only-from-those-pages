@@ -176,7 +176,8 @@ def _competing_statements(strict, gate):
 
 def answer_query(root, question, profile=None, *, mode='strict', reader=None, min_confidence=0.8,
                  max_passages=12, max_chars=8000, record_id=None, field=None, exact_value=None,
-                 as_of=None, relation_hops=None, source_hints=None, experience_graph=None):
+                 as_of=None, relation_hops=None, source_hints=None, experience_graph=None,
+                 editorial_import=None):
     if not isinstance(question,str) or not question.strip() or len(question)>4000:
         raise ValueError('Question must contain 1–4000 characters')
     if type(max_passages) is not int or not 1<=max_passages<=64 or type(max_chars) is not int or not 1000<=max_chars<=64000:
@@ -205,7 +206,8 @@ def answer_query(root, question, profile=None, *, mode='strict', reader=None, mi
     with serving_view(as_of,request['field']),source_suggestions(source_hints):
         result = _answer_query(root,question,profile,mode=mode,reader=reader,min_confidence=min_confidence,
                              max_passages=max_passages,max_chars=max_chars,exact=request,relation_hops=relation_hops,
-                             compound=compound,as_of=as_of,identity=identity,filters=filters)
+                             compound=compound,as_of=as_of,identity=identity,filters=filters,
+                             editorial_import=editorial_import)
         if experience_graph is None or result.contract['diagnostic']['code'] == 'source_changed':
             return result
         from .experience_graph import recheck_path, sync_path
@@ -243,7 +245,8 @@ def _graph_withhold(result, code, message):
 
 
 def _answer_query(root, question, profile=None, *, mode, reader, min_confidence,
-                  max_passages, max_chars, exact, relation_hops, compound=None, as_of=None, identity=None, filters=None):
+                  max_passages, max_chars, exact, relation_hops, compound=None, as_of=None, identity=None, filters=None,
+                  editorial_import=None):
     if not isinstance(question, str) or not question.strip() or len(question) > 4000:
         raise ValueError('Question must contain 1–4000 characters')
     if mode not in {'strict', 'assisted'}:
@@ -579,7 +582,7 @@ def _answer_query(root, question, profile=None, *, mode, reader, min_confidence,
                 scoped = verify_subject(index, max_passages, max_chars)
             if scoped is None:
                 from .documentary_editorial_pointer import verify as verify_editorial_pointer
-                scoped = verify_editorial_pointer(index, max_passages, max_chars)
+                scoped = verify_editorial_pointer(index, max_passages, max_chars, editorial_import)
             if scoped is not None:
                 kind, code, evidence = scoped
                 if not index.unchanged():
