@@ -28,6 +28,16 @@ def request(question):
                     r'Who is (.+) owned by',r'Whose property is (.+)',r'Which person is the owner of (.+)']:
         m=re.fullmatch(pattern,q,re.I)
         if m:return result('owner',entity=m[1])
+    # Bind specific opening-time phrasing before generic descriptions.
+    for pattern in (
+        r'(?:When|What time|At what time|At which time) does (.+) open',
+        r"(?:What is|What['’]s) the opening time (?:of|for) (.+)",
+        r'What time is listed for (.+) to open',
+        r'(?:Please tell me|(?:Can|Could) you tell me) (?:when|what time) (.+) opens',
+    ):
+        m = re.fullmatch(pattern, q, re.I)
+        if m:
+            return result('opening_time', entity=m[1])
     m=re.fullmatch(r'(?:What (?:kind|type) of place is|How is) (.+?)(?: described)?',q,re.I)
     if m:return result('description',entity=m[1])
     for pattern in [r'How would you classify (.+)',r'(?:What|Which) category does (.+) fall into',r'Under what category is (.+?)(?: described)?',r'What is (.+)']:
@@ -35,11 +45,6 @@ def request(question):
         if m:return result('description',entity=m[1])
     m=re.fullmatch(r'Is (.+?) ((?:a|an) .+)',q,re.I)
     if m:return result('description',entity=m[1],requested_value=m[2])
-    m=re.fullmatch(r'(?:When|What time|At what time|At which time) does (.+) open',q,re.I)
-    if m:return result('opening_time',entity=m[1])
-    for pattern in [r'What is the opening time (?:of|for) (.+)',r'What time is listed for (.+) to open']:
-        m=re.fullmatch(pattern,q,re.I)
-        if m:return result('opening_time',entity=m[1])
     m=re.fullmatch(r'(?:When|On what date) was (.+) written',q,re.I)
     if m:return result('writing_date',entity=m[1])
     m=re.fullmatch(r'What (?:was|is) the date of writing of (.+)',q,re.I)
