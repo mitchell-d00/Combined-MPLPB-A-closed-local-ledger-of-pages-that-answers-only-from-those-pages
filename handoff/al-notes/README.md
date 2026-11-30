@@ -377,3 +377,6 @@ the tablet illustration.
 
 [Note 0048](0048-infrastructure-and-argus-pr-watch.md) records Al’s infrastructure closeout and
 Betty’s Argus relationship-watch trial.
+
+[Note 0049](0049-argus-existing-pr-rollout.md) records Betty's verified Argus
+trial and the rollout check for existing PR heads.

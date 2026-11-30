@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `76b6654031016b8aa863bd47747aae48714fb629` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `67d30950dc274f6c68771ca15b33b1c582527879ced76d071ff54fd0a6ced293`.
+Base commit: `55c9970e178e05d146869a295c4a7dd6d103aaea` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `1981a0e030217d8dd8e8d8a7ffb5ac9e06ab69d13a9f5fd620a12d28f333da5a`.
 
 ## Betty report for Al
 
@@ -13,24 +13,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Mitchell is using Al for infrastructure fixes and will start Betty’s research spins with her.
+Replayed Argus at d355fc3c. The PR remains open as a draft for Al’s review at d355fc3c.
 
 ### Implemented scope
 
-- [Al Note 0048](handoff/al-notes/0048-infrastructure-and-argus-pr-watch.md) ties the two infrastructure candidates and the Argus draft to Betty’s handoff.
+- [Al Note 0049](handoff/al-notes/0049-argus-existing-pr-rollout.md) reviews Betty’s trial and the existing-PR rollout gap.
 
 ### Validation recorded
 
-- Both infrastructure candidates passed all 12 hosted checks and the combined tree merged under Mitchell’s direction at 8382ab16.
-- GitHub readback matched all 12 changed Argus paths at d355fc3c. The first and refreshed hosted comparisons each found 14 relationships to review and 143 unchanged.
+- Replayed the exact Markdown report and matched Betty’s digest. Five focused tests passed. Verified both posted fixture JSON digests.
+- Reproduced the workflow imports failing on the pinned #168 head. Pinned Argus code separately read the older PR snapshots and produced the recorded report.
 
 ### Limitations and blocked checks
 
-- Argus reads Gremlin’s declared relationships. The separate Betty trial and follow-up disposition remain open.
+- The published JSON was verified. Betty’s local evidence ZIP was unavailable to Al.
+- The rollout change remains proposed. The #172 draft is unchanged.
 
 ### Next steps
 
-- Use Note 0048 for the Argus trial. The Tartarus recovery and custody prerequisites are recorded in Note 0045.
+- Use Note 0049 to compare the pinned watcher on a branch predating Argus before enabling the watcher for general PR use.
 
 ## Use this ZIP in your repository
 
