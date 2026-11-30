@@ -5,6 +5,7 @@ import errno
 import json
 import os
 from pathlib import Path
+import select
 import socket
 import subprocess
 import sys
@@ -81,7 +82,6 @@ def broker(path, pin, actor, plan, crash):
     gate = TurnGate(path, pin)
     parent, child = socket.socketpair(socket.AF_UNIX, socket.SOCK_SEQPACKET)
     with parent, child:
-        parent.settimeout(8)
         process = subprocess.Popen(
             [sys.executable, str(Path(__file__).resolve()), "worker", str(child.fileno()), encode(plan).decode()],
             env={"PATH": os.defpath, "LANG": "C"}, stdin=subprocess.DEVNULL,
@@ -94,10 +94,15 @@ def broker(path, pin, actor, plan, crash):
                 os._exit({"before_commit": 70, "after_commit": 71}[position])
 
         try:
-            while raw := parent.recv(MESSAGE_LIMIT + 1):
+            while True:
+                if not select.select([parent], [], [], 8)[0]:
+                    raise TimeoutError
+                raw = os.read(parent.fileno(), MESSAGE_LIMIT + 1)
+                if not raw:
+                    break
                 reply = ({"code": "invalid_request"} if len(raw) > MESSAGE_LIMIT
                          else gate.dispatch(actor, json.loads(raw), checkpoint=checkpoint))
-                parent.sendall(encode(reply))
+                os.write(parent.fileno(), encode(reply))
             stdout, stderr = process.communicate(timeout=8)
         except (TimeoutError, subprocess.TimeoutExpired):
             process.kill()
