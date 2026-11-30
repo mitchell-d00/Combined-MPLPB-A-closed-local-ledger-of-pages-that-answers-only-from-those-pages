@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `494890e74afa02967f112bbb8a57b38022129d9a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `67d291a91719c34636fbd7b85a4fbf67477a98da94ecf0f7c41bb505b578ad7d`.
+Base commit: `0f334e854d45e9fe2745b718863166810fd59cb0` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `1436714ae799b6a7d55ee7f9964d53fdd64d8f516db68b6b811a43051826f449`.
 
 ## Betty report for Al
 
@@ -13,29 +13,26 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Note this in goals as a subnote Deterministic means repeatable under the same conditions; it doesn’t automatically mean easy to explain or debug.
+Note that as well please
 
-Making each junction inspectable lets you follow the chain: original bytes → imported text → index → interpreted question → verified claim → answer.
-
-In #158, that visibility let Betty distinguish “the passage is missing” from “the passage exists, but its footnote identity was lost during import.” Those require different fixes.
-
-You’re making it easier to locate where meaning or identity stops surviving the pipeline. The further step is checking each junction’s contract, because a perfectly repeatable transformation can still be consistently wrong.
+It got cut Your purpose is to make complex ideas executable, inspect what happens, and use the result to choose the next experiment. Keeping that statement in the handoff helps future sessions follow your intent without inventing larger claims for you.
 
 ### Implemented scope
 
-- Add an Al goals subnote on determinism, inspectable junctions and separately checked contracts.
+- Add Mitchell’s statement on using accessible technology to demonstrate complex, looping logic as a subnote under Al goals.
+- Mitchell’s statement: “I use accessible software tools and AI assistance to build executable demonstrations of complex coordination and evidence problems. Each experiment preserves what happened and informs the next design. This documents how I work; its broader advantages remain open to comparison.”
 
 ### Validation recorded
 
-- Linked the pinned #158 report that distinguishes indexed pointer text from the lost publisher footnote identity.
+- Checked the quoted statement against Mitchell’s wording and placed it beside the deterministic junction subnote.
 
 ### Limitations and blocked checks
 
-- The subnote records a design goal and diagnosis without claiming reader integration.
+- The quoted statement describes the working method and leaves its broader advantages open to comparison.
 
 ### Next steps
 
-- Use the stated junction contracts when reviewing later experiments.
+- “Your purpose is to make complex ideas executable, inspect what happens, and use the result to choose the next experiment. Keeping that statement in the handoff helps future sessions follow your intent without inventing larger claims for you.” [Al goals subnote](handoff/al-notes/README.md#subnote--using-accessible-technology-to-demonstrate-complex-looping-logic).
 
 ## Use this ZIP in your repository
 

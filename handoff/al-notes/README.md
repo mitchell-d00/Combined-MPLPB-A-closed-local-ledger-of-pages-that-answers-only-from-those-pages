@@ -47,6 +47,18 @@ repeatable transformation can still be consistently wrong.
 
 [the #158 footnote diagnostic]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/c72ca4cb7bad777eccb8aff32e6ab806ff9f3b05/evaluation/archival-inspection/editorial-footnote-01/RESULTS.md
 
+### Subnote · Using accessible technology to demonstrate complex, looping logic
+
+Files, hashes, Git, Python, and chat handoffs make it possible to
+investigate who knows what, when evidence becomes available, what
+authorizes an action, and whether a check can contradict the actor’s
+own account.
+
+> I use accessible software tools and AI assistance to build executable
+> demonstrations of complex coordination and evidence problems. Each
+> experiment preserves what happened and informs the next design. This
+> documents how I work; its broader advantages remain open to comparison.
+
 ## Roles and authority
 
 Al normally reviews evidence and proposes bounded next work. Publishing an Al
