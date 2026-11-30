@@ -59,6 +59,18 @@ own account.
 > experiment preserves what happened and informs the next design. This
 > documents how I work; its broader advantages remain open to comparison.
 
+### Spartan tech principle
+
+Mitchell dates this body of research and engineering work from 2024
+through the present. He uses an iPad as his only personal device for the
+work, orchestrating it end to end from initial ideas and design through
+experiments, review, publication, and follow-up.
+
+He calls this the **Spartan tech principle**. The iPad is his working
+interface for repositories, AI sessions, and hosted tools. Record the
+actual execution environment separately for each experiment, including
+any hosted runner or service.
+
 ### Subnote · Public reconstruction and reuse
 
 **Criticism → executable question → test → measurement → repair,
