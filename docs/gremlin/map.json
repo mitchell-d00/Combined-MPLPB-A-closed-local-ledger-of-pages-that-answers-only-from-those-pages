@@ -3,8 +3,8 @@
   "reviewed_on": "2026-11-30",
   "inspected_revision": "fc3c6550c3accc7ba1391295c180a33d5182abe4",
   "meaning": "Maintenance index. Links and impact hints confer no evidence, release status or authority.",
-  "tracked_paths": 77822,
-  "pathset_sha256": "d826409926aa6d7541a98bb86b2dd8f5056224f6ceb3fb86e3c1aff3b19a46d2",
+  "tracked_paths": 77829,
+  "pathset_sha256": "25a5ed1f4c4fea03935541b4915cf459b03fd1c4e72cc1cf1b73f2b0f15a049e",
   "ownership_index": "docs/departments/components.json",
   "evidence_index": "docs/results.json",
   "content_exclusions": [
@@ -112,6 +112,31 @@
       "content_sha256": "e36db80d8b77bac8f6af7a5eb34bf0b81e8611d326ba62bd4217ef80b661be44"
     },
     {
+      "id": "argus-pr-watch",
+      "label": "Argus relationship watch",
+      "scopes": [
+        "project",
+        "experiment"
+      ],
+      "status": "lab-only",
+      "paths": [
+        "docs/argus",
+        "test_tools/argus.py",
+        "tests/test_argus.py",
+        ".github/workflows/argus-pr-watch.yml"
+      ],
+      "evidence": [
+        {
+          "path": "docs/argus/README.md",
+          "sha256": "cce7cbdbbd0e3716f95a6274c82b5115b2ca92b8f6448c4e5db9d913b661e21c"
+        }
+      ],
+      "note": "Reports changed and stale Gremlin relationship evidence by component at each submitted PR head.",
+      "kind": "component",
+      "tracked_files": 7,
+      "content_sha256": "3e7c5a32c6976f5bf6a4f56fa68eb721a595f92c43e3155c98c19ec8d4f07d18"
+    },
+    {
       "id": "browser-runtime",
       "label": "Browser interface and builder",
       "scopes": [
@@ -196,8 +221,8 @@
       "status": "mixed distribution and coordination",
       "note": "Ownership is not a minimal runtime/package manifest.",
       "paths": [],
-      "tracked_files": 417,
-      "content_sha256": "55819c62defeb0a58714926342ec7a6b17c49f99dbaacf1cd3891543d6e95876",
+      "tracked_files": 422,
+      "content_sha256": "6ef9a17a2850e2e6976c51970413c607246ce1fb12ddc923864d46e2876210bf",
       "evidence": [
         {
           "path": "docs/departments/delivery-operations.md",
@@ -321,7 +346,7 @@
       "note": "Maintenance graph and change-review hints; no effect authority or exhaustive dependency claim.",
       "kind": "component",
       "tracked_files": 8,
-      "content_sha256": "6d62d628626451538d17603e461ef014a7477ad1d8a7db16bff4b1c3bd3753d5"
+      "content_sha256": "f0d8c1f4601a17dcf4990dc6cfbb4698d6e7c6deae1b7831b7338faa521077c9"
     },
     {
       "id": "handoff",
@@ -1178,7 +1203,7 @@
       "scope_from_index": "Project-maintenance map for components, typed links, data, experiments and revisit conditions; no reader or effect-support claim.",
       "status_from_index": "Nine local maintenance boundary tests passed after correcting a fixture-only missing department entry. Repository-scale and extracted-candidate checks recorded in the Gremlin PR report. Independent assessment and relay benefit NOT_RUN. Chronos first slice passed 12/12 frozen software controls and both clean-checkout bidirectional routes, with 49 focused preservation tests. Independent and human assessments remain NOT_RUN.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "0c19c6deb3fbb7c6635023d6a6bdd8f36eaba8056d356491e5b57242ed05b0b0",
+      "content_sha256": "459b4abc1a3c5ff09ae133eaec52b4b802953c90627c2d6b71f5adb82b133475",
       "evidence": [
         {
           "path": "docs/results.json",
@@ -3293,8 +3318,8 @@
       "status": "apparatus and historical evidence",
       "note": "A test path is not a passing or independent measurement.",
       "paths": [],
-      "tracked_files": 76639,
-      "content_sha256": "aec5b91fce1cbc2bf99fe5e668f01b4a2bce9765bdba4c4f1f01f438e5dc3dd1",
+      "tracked_files": 76641,
+      "content_sha256": "c659d87e60d539c6ddc61b333248e73ff84bd7470a706d1f54a63c3e59712772",
       "evidence": [
         {
           "path": "docs/departments/testing-evaluation.md",
@@ -3540,6 +3565,19 @@
         }
       ],
       "note": "Pinned lab hook uses unchanged Heka controller, reader and Git writer."
+    },
+    {
+      "from": "argus-pr-watch",
+      "to": "gremlin",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        {
+          "path": "test_tools/argus.py",
+          "sha256": "942d67c77ee53dd6d96449b5f607b06e27d12fac129fb9bf423293e08af5fcbd"
+        }
+      ],
+      "note": "Reads the Gremlin snapshots and checks their declared relationship evidence against the submitted head."
     },
     {
       "from": "browser-runtime",

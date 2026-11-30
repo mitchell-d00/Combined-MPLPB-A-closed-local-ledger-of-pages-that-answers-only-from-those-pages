@@ -1,0 +1,71 @@
+{
+  "acceptance_sha256": "6d3693fbcf3ab38486dad426cb8fd81ece821503d5a471df784b5a9985c01f06",
+  "candidate_archive_sha256": "70a844cbdf503fb1b73a0cfef681c03c93c4980abf2379b6feb72b435a295391",
+  "candidate_commit": "efc6be2cf98c34434ae3e7dc8c5233ace9325db6",
+  "comparisons": [
+    {
+      "base": "8382ab16b8dc9bd16380505e7f1f0b460773bb36",
+      "counts": {
+        "review": 14,
+        "unchanged": 143
+      },
+      "evidence_paths": 77,
+      "head": "d355fc3c67ed3ee81327f46c6d7f7934af02d325",
+      "json_sha256": "a721d4a6679cf95df9e758e5521c74eda60d14329a404ec7b8f18decf7207135",
+      "markdown_sha256": "cdbe2a6f3af08a6e4295bf1acb4c35c8947e50068caa54fa1cd8cc7aa4ab7d06",
+      "pr": 172,
+      "target": "8382ab16b8dc9bd16380505e7f1f0b460773bb36",
+      "target_runtime_source": "draft-bootstrap",
+      "watcher": "d355fc3c67ed3ee81327f46c6d7f7934af02d325"
+    },
+    {
+      "base": "824d28ce71aafeb69abed1d615cb6081c7aaf365",
+      "counts": {
+        "review": 126,
+        "unchanged": 27
+      },
+      "evidence_paths": 72,
+      "head": "d5821ec5795641776bbc3a0f01fbae01a0e5ecb6",
+      "json_sha256": "04d923b163343067b3cde7b690026f44f3fa4753bcc9018492f691a8142dcea4",
+      "markdown_sha256": "0f07e6f43c7e68df827b09a5e0d6abe0c895d1db9c858637904f4c05c4c64306",
+      "pr": 168,
+      "target": "d355fc3c67ed3ee81327f46c6d7f7934af02d325",
+      "target_runtime_source": "target",
+      "watcher": "d355fc3c67ed3ee81327f46c6d7f7934af02d325"
+    }
+  ],
+  "controls": {
+    "missing_map": {
+      "base": {
+        "commit": "b7568a8f5648c25a3026bfc1b267cdbfbaf45898",
+        "diagnostic": "Argus coverage unavailable at `b7568a8f5648c25a3026bfc1b267cdbfbaf45898`: missing Gremlin map.",
+        "exit": 1
+      },
+      "head": {
+        "commit": "b7568a8f5648c25a3026bfc1b267cdbfbaf45898",
+        "diagnostic": "Argus coverage unavailable at `b7568a8f5648c25a3026bfc1b267cdbfbaf45898`: missing Gremlin map.",
+        "exit": 1
+      }
+    },
+    "replayed": {
+      "refreshed": {
+        "commit": "f4a69d7b5368ac5697da64ae5918c75676aec174",
+        "report_sha256": "201c2ff3c03f9f5578003e80292b31821a48ee7a5dc502d80af571df036829a9",
+        "status": "review"
+      },
+      "stale": {
+        "commit": "70a8dcbacdb5b5a4989df66432f3c592171f7c34",
+        "report_sha256": "0df988316b783dfb2b9de9357995c437d046b467a5fd5676c829ae33ffa6bc50",
+        "status": "stale"
+      }
+    }
+  },
+  "evidence_archive_members": 23,
+  "evidence_archive_sha256": "4c7e29d4ef2da83a57e8ad0e3e5eec4856948194b28aca1227312b11b4482010",
+  "initial_attempt": {
+    "cause": "The standalone test Git object store lacked the borrowed checkout\u2019s shallow boundaries. After copying that metadata, the unchanged archived workflow passed.",
+    "log": "first-replay.log",
+    "result": "execution_failure_before_report"
+  },
+  "workflow_sha256": "fd3f228b6e629088e80dbd3342bd41e0f5fff9f628131d6291e5ef1dfaf9ee09"
+}
