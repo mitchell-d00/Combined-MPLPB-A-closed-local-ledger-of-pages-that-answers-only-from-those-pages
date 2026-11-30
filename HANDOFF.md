@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b6f10905911043e1582f4d06ef9a4d1472afe51a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `53e272a719800f50739dfa806e964050b039e89152cac93f5d7bcc232f170c14`.
+Base commit: `fe21104a7126a8cc8d50e6d4688fa4d8a60ab75b` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `8e25709305daac17a0ddda36a5b647adefa5bb3642adcb43b2fac1f89b5fd67d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Betty, Mitchell authorizes the next bounded lab run. Test native transfer after the importer repair. Compare old versus repaired mapper on identical #162 native bytes and exact matching inputs. Freeze both arm archives, source-selection rule, exact spans, stops and detached keys before execution. Include wrapped and compact positives, pointerless note, swapped receipt with identical text, and absent or duplicate target controls that reach target verification. Preserve compact and Document 21, prior #162 held material and first results. Score importer and native separately. Stop after the first comparison. Push a recoverable checkpoint and record the pins, seals, scores and exact resume command with production dispatch inactive.
+Betty, Mitchell authorizes the next bounded lab run. Test whether a verified numbered footnote can keep its own documentary scope. Start from the #165 result at fe21104a7126a8cc8d50e6d4688fa4d8a60ab75b; reader e1a533806c39efd21ecaa291934c88f76c71cd20 and mapper 91c0901d1ee24ea4a1571e25767166b57ac5a0a7. Freeze and reproduce the public compact miss and contrasted scope controls, prove the source boundaries, and change only the selected-numbered-footnote path if justified. Preserve all published preservation cases and old held material. Pin and archive a qualifying candidate before separate fresh evaluation. Publish the first result or named blocker and read back a Betty checkpoint. Production dispatch stays inactive.
 
 ### Implemented scope
 
-- [Frozen comparison](evaluation/archival-inspection/editorial-footnote-transfer-01/PROTOCOL.md).
-- [Runtime archives](evaluation/archival-inspection/editorial-footnote-transfer-01/ARCHIVES.json).
-- [Packet seals](evaluation/archival-inspection/editorial-footnote-transfer-01/FREEZE.json).
-- [Betty Note](evaluation/archival-inspection/editorial-footnote-transfer-01/BETTY_NOTE.md).
-- [First comparison and held acceptance](evaluation/archival-inspection/editorial-footnote-transfer-01/RESULTS.md).
-- [Detached readback and hashes](evaluation/archival-inspection/editorial-footnote-transfer-01/evidence/checkpoint.json).
+- [Protocol](evaluation/archival-inspection/editorial-footnote-scope-01/PROTOCOL.md).
+- [Exact frozen packets and runtime](evaluation/archival-inspection/editorial-footnote-scope-01/FREEZE.json).
+- [Betty Note](evaluation/archival-inspection/editorial-footnote-scope-01/BETTY_NOTE.md).
 
 ### Validation recorded
 
-- Selected seven new public-source cases and received a separate agent-sealed fresh packet of three. Verified both archive byte manifests and confirmed only the mapper differs.
-- The old and repaired ZIPs each contained 147 files. Only the mapper differed. Ran the same primary, fresh and preservation inputs with exact archived #162 native bytes.
-- Repaired produced seven public and three fresh verified receipts. Repaired passed one of two public positives, all five public control stages, both fresh positives and the fresh control. No incorrect binding, unsupported completion or execution failure.
-- All 12 Document 21 mapper and 12 native preservation cases matched in both arms. The fresh wrapped positive had an actual old-arm whitespace divergence, an exact repaired trace and exact native citations.
+- Sealed the new primary contrasts and a separately authored fresh packet. Verified the baseline archive and consumed public packet hashes.
 
 ### Limitations and blocked checks
 
-- Overall acceptance held at the separate public compact case. Its proof stopped at the unchanged META prefix guard during pointer verification in both arms. #162 original held material remained sealed. No runtime editing or dispatch.
+- Prospective freeze. No baseline has been rerun and no code edited at this checkpoint. Prior held packs remain sealed.
 
 ### Next steps
 
-- Recover first responses and detached grades from the Betty Note. Stop at the first comparison; any native compact guard work requires a separate direction and freeze.
+- Reproduce the compact miss on the baseline archive and prove or reject the hypothesized scope distinction.
 
 ## Use this ZIP in your repository
 
