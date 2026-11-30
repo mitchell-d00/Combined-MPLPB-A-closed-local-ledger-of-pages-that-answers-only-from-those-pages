@@ -46,3 +46,40 @@ p=evaluation/archival-inspection/editorial-footnote-provenance-01
 python "$p/fixture.py" "$RUNTIME" "$FIXTURE"
 python "$p/probe.py" "$RUNTIME" "$FIXTURE" "$FIRST_RETURN"
 ```
+
+## Verified public preparation repair
+
+Freeze `63da85eeeb30243c6f4751ebc086b153c7aadeb2`.
+Preparation fix `77095ed2457d8eb1ce3a710d5b093babcf272ca6`.
+See [first results](RESULTS.md) and [first response hashes](evidence/checkpoint.json).
+One matching receipt and exact native citation passed on the pinned
+#167 archive. Wrong revision and changed byte variants withheld
+before the native stage. The mapper and reader revisions are fixed.
+
+### Exact public resume
+
+Set `ARCHIVE` to the exact #167 candidate ZIP using the
+[preceding archive recovery](../editorial-footnote-scope-01/BETTY_NOTE.md).
+
+```sh
+p=evaluation/archival-inspection/editorial-footnote-provenance-01
+work=$(mktemp -d)
+python -m zipfile -e "$ARCHIVE" "$work/runtime"
+python "$p/fixture.py" "$work/runtime" "$work/frozen"
+python "$p/probe.py" "$work/runtime" "$work/frozen" "$work/baseline.json"
+sha=$(sha256sum "$p/volume.xml" | cut -d' ' -f1)
+python "$p/preflight.py" prepare --archive "$ARCHIVE" --archive-sha256 23a34c0c02edbb3059f6de7a91786aafac66206a12c3754c96f5a1e9bd99700b --volume "$p/volume.xml" --volume-sha256 "$sha" --edition frus2089v01 --volume-url urn:synthetic:editorial-footnote-provenance-01 --operator "$work/prepared" --ids d821 d823
+cp "$work/frozen/matching/cases.json" "$work/prepared/cases.json"
+python "$work/runtime/transfer_run.py" "$p/volume.xml" "$work/prepared" "$work/native.json"
+python "$work/runtime/transfer_score.py" "$work/native.json" "$work/frozen/key.json" "$work/prepared" "$p/volume.xml" "$work/score.json"
+cmp "$work/score.json" "$p/evidence/matching-native-score.json"
+```
+
+Use `preflight.py check` with the independent pins and operator
+directory before sealing and again before a native run. Held keys
+belong to the detached evaluator.
+
+The [private GitLab correction](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/167#issuecomment-7285510662)
+supersedes the prior iCloud proposal. The workspace API currently
+returns GitLab HTTP 401 with no configured identity. No new fresh
+packet was opened. Public preservation is the next runnable step.

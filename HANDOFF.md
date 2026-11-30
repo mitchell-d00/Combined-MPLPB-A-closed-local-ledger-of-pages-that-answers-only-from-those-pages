@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `bb373507bc1ee5ad496d495a6638f990f54209cd` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `51cf0669c6dc60fdf783ea90b6be91339fb50eee67f7c0123da9eb7ab096a4bf`.
+Base commit: `77095ed2457d8eb1ce3a710d5b093babcf272ca6` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b08f3b67c8fafa029bb69f4536b32375832b05bdb2044f2504141871e145d763`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -22,19 +22,23 @@ Mitchell authorizes continuing verified editorial-footnote blockers from #167 at
 - [Initial resume and custody checkpoint](evaluation/archival-inspection/editorial-footnote-provenance-01/BETTY_NOTE.md).
 - [Prospective protocol](evaluation/archival-inspection/editorial-footnote-provenance-01/PROTOCOL.md).
 - [Frozen fixture digests](evaluation/archival-inspection/editorial-footnote-provenance-01/FREEZE.json).
+- [First public outcomes](evaluation/archival-inspection/editorial-footnote-provenance-01/RESULTS.md).
+- [Artifact hashes](evaluation/archival-inspection/editorial-footnote-provenance-01/evidence/checkpoint.json).
 
 ### Validation recorded
 
 - Verified the base #167 head, checked its original result and asserted the native fresh stage was never reached.
 - Committed new synthetic matching, wrong revision and single changed byte inputs and exact spans before execution.
+- Reproduced both original fixture refusals before edits. Preparation now derives compatibility from the stock projector, verifies exact projection and raw bytes, and refuses wrong inputs before native execution.
+- The matching packet yielded exact note binding and native citations on the unchanged candidate.
 
 ### Limitations and blocked checks
 
-- Initial checkpoint. No new run or edit to preparation/runtime. External private custody for the next packet is pending.
+- The approved private GitLab setup remains blocked by HTTP 401 without configured identity. Fresh transfer has not opened.
 
 ### Next steps
 
-- Run the frozen mapper reproduction and record first outcomes before changing packet preparation.
+- Replay public and historical preservation on the pinned runtimes and continue private transfer only when durable custody works.
 
 ## Use this ZIP in your repository
 
