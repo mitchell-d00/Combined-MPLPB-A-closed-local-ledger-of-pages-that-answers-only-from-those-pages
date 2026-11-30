@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `859eed3b903ce1a2012a3216128b2e23277a92a8` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `dd20118e9e32dfc1c90a3c644f4eeb8a8a3e1da89339aefefdb114608c41d3ad`.
+Base commit: `5b5f9beac82a1726f9f54b007e769d253e6bde5e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `19682d726758f5cb3ec7b768a3ea39d8a9df7d2a07d3406de218689b1040e650`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -21,12 +21,14 @@ Let’s fix it
 
 - Let the terminal quickstart answer the opening-time question without record or field flags by naming the museum in the body.
 - Route bounded opening-time paraphrases to the existing proof and retain the exact source quotations.
+- Include Shamash, Enki and Nabu from the observation-route candidate.
 
 ### Validation recorded
 
 - Reproduced the original flag-free refusal and the existing explicit-field answer on the released source revision.
 - Captured four pre-fix positive regressions. The 60 focused reader and field tests passed after the fix.
 - Installed the candidate native wheel in a clean environment. All 13 quickstart checks passed, including the flag-free paraphrase, exact citations, explicit field answer and missing closing time.
+- The broader 121 reader tests passed. The initial full-suite run could not create loopback sockets. All 32 affected-group tests then passed with loopback access.
 
 ### Limitations and blocked checks
 
