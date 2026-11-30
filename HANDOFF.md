@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `4b2a7f358ea2864576335a8055688414511d5529` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `70bdb8b053533ac74aaabc291ee02e1e7794116816ae1569ea723b05f3eac3a1`.
+Base commit: `be0d47e184b6574daf8ffb9353671bcdef7659f8` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f95eea093446ba15dc6204a23c9c85f2fccabde4fb6841129e8ed729e877519b`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -20,20 +20,23 @@ New handoff
 ### Implemented scope
 
 - [Tartarus-01 authorization](evaluation/comparative-tests/tartarus-01/AUTHORIZATION.md)
-- [Tartarus-01 lab freeze](evaluation/comparative-tests/tartarus-01/PROTOCOL.md)
-- [Betty Note for Al](evaluation/comparative-tests/tartarus-01/BETTY_NOTE.md)
+- [Tartarus-01 protocol](evaluation/comparative-tests/tartarus-01/PROTOCOL.md)
+- [First and corrected results](evaluation/comparative-tests/tartarus-01/RESULTS.md)
+- [Betty Note and exact resume](evaluation/comparative-tests/tartarus-01/BETTY_NOTE.md)
 
 ### Validation recorded
 
-- Read back #168 and pinned main 824d28ce71aafeb69abed1d615cb6081c7aaf365. Checked prospective protocol and fixture hashes before implementation.
+- Archived candidate 4b2a7f358ea2864576335a8055688414511d5529 recorded 39 infrastructure failures on reply and four matching checks. Preserved the first returns and stored-state observations.
+- Archived candidate be0d47e184b6574daf8ffb9353671bcdef7659f8 matched 43/43 frozen checks. Both judge configurations reached reveal. Twenty prohibited-operation controls left state unchanged and the unavailable-store control failed closed.
+- Fresh processes verified the exact committed return receipt and the rolled-back score state after two unacknowledged process exits. Only the uncommitted score could be retried.
 
 ### Limitations and blocked checks
 
-- Tartarus is lab-only and synthetic. Original #168 fresh transfer remains NOT_RUN. Host-loss custody and real blind use remain unverified.
+- Same-operator synthetic study. The host administrator can override the experiment. Recovery after host loss, independent private custody, independent judges and live #168 transfer remain NOT_RUN.
 
 ### Next steps
 
-- Verify FREEZE-SHA256SUMS and implement the frozen access and restart comparison in the Tartarus-01 draft.
+- Use the Betty Note reproduction command. For actual blind custody, first verify a private destination with distinct identities from a replacement Cloud environment. Keep production dispatch inactive.
 
 ## Use this ZIP in your repository
 
