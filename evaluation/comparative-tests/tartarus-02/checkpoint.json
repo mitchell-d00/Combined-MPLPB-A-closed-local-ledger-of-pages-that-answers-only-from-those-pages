@@ -1,0 +1,95 @@
+{
+  "files": {
+    "fixture.json": "6c62f84fc104d23b640984ada960e2ac4eb7c3f42ad58f056681d070c0a1a8af",
+    "restore.py": "660da7ff9fa8f25fe875498fbcd76d155676e528bcf2766189c12c2063e4870d",
+    "role_process.py": "8c93df63c107d30650a3badf4ce030e7b0aff654be9d3b0e5a42606586a6330e",
+    "turn_gate.py": "2f71fcd22fe3cb7fe45426561f298af62d77d645247eaad89e664895d9acb139",
+    "turns.sqlite": "8b0a09ea171d09a18dca63dc514a940ede373f6a46bac1ca61b2c89f182488b6"
+  },
+  "gate_revision": "be0d47e184b6574daf8ffb9353671bcdef7659f8",
+  "manifest": {
+    "arms": [
+      "marble",
+      "paper"
+    ],
+    "base_revision": "5883f4434db290ff7833a371efd4ff70513427cf",
+    "pins": {
+      "key": "56dc1363c663f468e42216c69c32f0d914b05a5ef0931a77add3bb9a877bbcec",
+      "mapping": "5014b9b700a3aa3d9ffd8b27279a2d7b801ee4a25fa8e6ffe4a9847a1f1c02d0",
+      "packet": "9570fe13e0a2b26c4028fa5c86feecb2072cd7def92f9c933f55af0e98b21c73"
+    },
+    "questions": [
+      "Q1",
+      "Q2"
+    ],
+    "roles": {
+      "judges": [
+        "judge-a"
+      ],
+      "operator": "mitchell-operator",
+      "preparer": "preparer",
+      "runner": "runner",
+      "watchers": [
+        "watch-a"
+      ]
+    },
+    "run_id": "tartarus-02-synthetic"
+  },
+  "manifest_sha256": "ef24d03b03e8b8774bab26cdb582e514777a9fe62a0e2f5231ce4a77a7b3b683",
+  "origin": {
+    "boot_pin": "24797bd8ba9fcf0f65a67fdf1cd96a0002d8db8e74dc96884866d888af7912c2",
+    "marker_path": "/workspace/shared/tartarus-02/origin/origin-marker-1a2ffa450a35fa38b3e82aadd217054d",
+    "nonce": "1a2ffa450a35fa38b3e82aadd217054d",
+    "provider": "Codex Cloud"
+  },
+  "original_request": {
+    "id": "first-returns",
+    "op": "seal_returns",
+    "sha256": "ffd8808049d36528a70ade198020c9096ea2250581fabbe69e397bc8e2ea9c68",
+    "value": {
+      "marble": {
+        "Q1": "green",
+        "Q2": "7"
+      },
+      "paper": {
+        "Q1": "orange",
+        "Q2": "7"
+      }
+    },
+    "version": 1
+  },
+  "release_sha256": "069c9c6b947639ec13338a5956764b4cf046330c21746c0b547bb6ecfac56b8c",
+  "sealed_at": "2026-11-30T18:46:20Z",
+  "snapshot": {
+    "artifact_sha256": {
+      "key": "56dc1363c663f468e42216c69c32f0d914b05a5ef0931a77add3bb9a877bbcec",
+      "mapping": "5014b9b700a3aa3d9ffd8b27279a2d7b801ee4a25fa8e6ffe4a9847a1f1c02d0",
+      "packet": "9570fe13e0a2b26c4028fa5c86feecb2072cd7def92f9c933f55af0e98b21c73",
+      "returns": "ffd8808049d36528a70ade198020c9096ea2250581fabbe69e397bc8e2ea9c68"
+    },
+    "receipts": [
+      {
+        "action": "freeze",
+        "actor": "preparer",
+        "artifact_sha256": "ef24d03b03e8b8774bab26cdb582e514777a9fe62a0e2f5231ce4a77a7b3b683",
+        "id": "freeze",
+        "manifest_sha256": "ef24d03b03e8b8774bab26cdb582e514777a9fe62a0e2f5231ce4a77a7b3b683",
+        "previous": "ef24d03b03e8b8774bab26cdb582e514777a9fe62a0e2f5231ce4a77a7b3b683",
+        "version": 1
+      },
+      {
+        "action": "seal_returns",
+        "actor": "runner",
+        "artifact_sha256": "ffd8808049d36528a70ade198020c9096ea2250581fabbe69e397bc8e2ea9c68",
+        "id": "first-returns",
+        "manifest_sha256": "ef24d03b03e8b8774bab26cdb582e514777a9fe62a0e2f5231ce4a77a7b3b683",
+        "previous": "4ef0cdd907f712531589ae5a4208c74942cad156084f9a2fb877e23dbda6e3e5",
+        "version": 2
+      }
+    ],
+    "snapshot_sha256": "61d155904572bf2493a27865db086d88ec60518f29abe90ba44c8f3b17614be8",
+    "stage": "judge",
+    "version": 2
+  },
+  "source_base": "5883f4434db290ff7833a371efd4ff70513427cf"
+}

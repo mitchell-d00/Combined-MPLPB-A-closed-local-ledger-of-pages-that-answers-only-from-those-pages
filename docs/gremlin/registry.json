@@ -1,6 +1,6 @@
 {
   "schema": "gremlin-registry-v1",
-  "reviewed_on": "2026-11-29",
+  "reviewed_on": "2026-11-30",
   "inspected_revision": "fc3c6550c3accc7ba1391295c180a33d5182abe4",
   "departments": {
     "reader": {
@@ -430,6 +430,61 @@
         "evaluation/egyptian-gods/instruction-record-01/CONTRACT.md"
       ],
       "note": "Projects the checked instruction into an exact bound record and exercises Heka. Authorization and verification retain separate stages."
+    },
+    {
+      "id": "tartarus-01",
+      "label": "Tartarus synthetic blind turn gate",
+      "scopes": [
+        "project",
+        "experiment"
+      ],
+      "status": "lab-only",
+      "paths": [
+        "evaluation/comparative-tests/tartarus-01"
+      ],
+      "evidence": [
+        "evaluation/comparative-tests/tartarus-01/AUTHORIZATION.md",
+        "evaluation/comparative-tests/tartarus-01/PROTOCOL.md",
+        "evaluation/comparative-tests/tartarus-01/OUTCOME.json",
+        "evaluation/comparative-tests/tartarus-01/BETTY_NOTE.md"
+      ],
+      "note": "#168 is the custody blocker (https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/168). The synthetic study is in draft #169 (https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/169). The Betty Note contains the resume command."
+    },
+    {
+      "id": "tartarus-02",
+      "label": "Tartarus replacement environment restore",
+      "scopes": [
+        "project",
+        "experiment"
+      ],
+      "status": "lab-only",
+      "paths": [
+        "evaluation/comparative-tests/tartarus-02"
+      ],
+      "evidence": [
+        "evaluation/comparative-tests/tartarus-02/PROTOCOL.md",
+        "evaluation/comparative-tests/tartarus-02/OUTCOME.json",
+        "evaluation/comparative-tests/tartarus-02/BETTY_NOTE.md"
+      ],
+      "note": "Synthetic Codex Cloud to fresh GitHub-hosted VM recovery. The Betty Note links the verified pins and reproduction."
+    },
+    {
+      "id": "tartarus-03",
+      "label": "Tartarus private role custody",
+      "scopes": [
+        "project",
+        "experiment"
+      ],
+      "status": "blocked before provisioning",
+      "paths": [
+        "evaluation/comparative-tests/tartarus-03"
+      ],
+      "evidence": [
+        "evaluation/comparative-tests/tartarus-03/PROTOCOL.md",
+        "evaluation/comparative-tests/tartarus-03/OUTCOME.json",
+        "evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md"
+      ],
+      "note": "A separately scoped approved destination remains unverified. The Betty Note distinguishes the blocker from private execution and lists the resume condition."
     }
   ],
   "relations": [
@@ -995,6 +1050,41 @@
         "evaluation/archival-inspection/connected-collection/resume/FREEZE.json"
       ],
       "note": "Connected lab used the deployed native proof, pinned readback, Concordance ordering and Chronos traversal with real fresh-process resume. The outcome is read-only."
+    },
+    {
+      "from": "tartarus-01",
+      "to": "workflow-controller",
+      "kind": "possible_reuse",
+      "basis": "proposal",
+      "evidence": [
+        "evaluation/comparative-tests/workflow-controller/POLICY.md",
+        "evaluation/comparative-tests/tartarus-01/PROTOCOL.md"
+      ],
+      "note": "#111 (https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/111) supplies the trusted actor, revision and receipt precedent. The prototype does not call its code."
+    },
+    {
+      "from": "tartarus-02",
+      "to": "tartarus-01",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "evaluation/comparative-tests/tartarus-02/checkpoint.json",
+        "evaluation/comparative-tests/tartarus-02/OUTCOME.json",
+        "evaluation/comparative-tests/tartarus-02/prepare_checkpoint.py"
+      ],
+      "note": "Both origin and replacement execute the byte-identical pinned Tartarus-01 gate and role launcher."
+    },
+    {
+      "from": "tartarus-03",
+      "to": "tartarus-02",
+      "kind": "depends_on",
+      "basis": "documentation",
+      "evidence": [
+        "evaluation/comparative-tests/tartarus-02/OUTCOME.json",
+        "evaluation/comparative-tests/tartarus-03/PROTOCOL.md",
+        "evaluation/comparative-tests/tartarus-03/OUTCOME.json"
+      ],
+      "note": "The verified synthetic restore is a transport precedent. Private authorization, retrieval and denial still need their own run."
     }
   ],
   "open_work": [
@@ -1162,6 +1252,28 @@
         "docs/chronos/catalog.json",
         "evaluation/archival-inspection/pantheon-03/RESULTS.md",
         "evaluation/archival-inspection/pantheon-03/FREEZE.json"
+      ]
+    },
+    {
+      "id": "TARTARUS-01-HOST-LOSS",
+      "component": "tartarus-01",
+      "question": "Can a replacement Cloud environment recover sealed archives using independently enforced private roles?",
+      "revisit_when": "An approved private destination and an isolated replacement Cloud environment can be verified using dummy bytes.",
+      "evidence": [
+        "evaluation/comparative-tests/tartarus-01/AUTHORIZATION.md",
+        "evaluation/comparative-tests/tartarus-01/OUTCOME.json",
+        "evaluation/comparative-tests/tartarus-01/BETTY_NOTE.md"
+      ]
+    },
+    {
+      "id": "TARTARUS-03-PRIVATE-ROLE-CUSTODY",
+      "component": "tartarus-03",
+      "question": "Can each role recover only its own dummy archive from separate authorized storage after replacement?",
+      "revisit_when": "The approved destination, three separate role credentials and administrator/reveal boundaries can be verified.",
+      "evidence": [
+        "evaluation/comparative-tests/tartarus-03/OUTCOME.json",
+        "evaluation/comparative-tests/tartarus-03/PROTOCOL.md",
+        "evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md"
       ]
     }
   ]

@@ -1,0 +1,45 @@
+{
+  "base": "824d28ce71aafeb69abed1d615cb6081c7aaf365",
+  "candidate": "be0d47e184b6574daf8ffb9353671bcdef7659f8",
+  "freeze": "feb8fad90ffae270931c3b0dbc9e02e29493da8a",
+  "outcome_observed_at": "2026-11-30T17:53:18Z",
+  "protected_state_controls": 20,
+  "recovery_cases": {
+    "indeterminate": [
+      "multi-interrupt-after-commit",
+      "multi-interrupt-before-commit"
+    ],
+    "reconciled_committed": [
+      "multi-resume-committed"
+    ],
+    "reconciled_uncommitted": [
+      "multi-resume-rolled-back"
+    ]
+  },
+  "sha256": {
+    "first-attempt.zip": "b1c6328d3bafc680bca31fb9619632a810fef5f7401cf4f0e9e5f58b5f41d458",
+    "passing-evidence.zip": "6752ead5051d00bc657b5f097f0853526d8604c1fa82689fb11f388d5ba6effa",
+    "released-dummy-inputs.json": "74e243283e2851dc9ada8e7e71d2df04555576c94c1acbf7582dc7f00709c0e3",
+    "retry-candidate.zip": "a2ff6e353da388c0944ef5a314b9f7bea3d2682cc8c66041329c9f84125198da",
+    "retry-execution.log": "ebc91f34de97887656d9ffca1f6431f38d9df3c97cff905fedd54c168ed005e8",
+    "retry-run/first-result.json": "09a5a8521202047344ed9ac13b71cb7259ef0ab3556c5b50ad6b88937892695d",
+    "retry-run/trace.jsonl": "218738a923599f385e14556f15edd9bb78b7184365921c8f941dea786e60083b"
+  },
+  "summary": {
+    "execution_failures": 0,
+    "independent_judges": "NOT_RUN",
+    "live_footnote_transfer": "NOT_RUN",
+    "matched": 43,
+    "missing": [],
+    "passed": true,
+    "planned": 43,
+    "private_storage_recovery": "NOT_RUN",
+    "recorded": 43,
+    "revealed_runs": [
+      "multiple",
+      "single"
+    ],
+    "whole_environment_loss": "NOT_RUN"
+  },
+  "unavailable_store_controls": 1
+}

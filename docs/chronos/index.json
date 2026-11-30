@@ -1,12 +1,12 @@
 {
   "schema": "chronos-index-v1",
   "inputs": {
-    "docs/gremlin/map.json": "f9c79328c4aeda8ca2e4f71ffaf0eb455b731d5ea1734174ed61c79dde490d63",
-    "docs/gremlin/registry.json": "6cff6961e1359f5590075e7233d8a2b8e1c8a30b1a64ba65072afc7b89629633",
-    "docs/results.json": "7b0720c5c8cc393d675bad24ef7f3c329b5426b850a1cc4b37b3d468cf316c62",
+    "docs/gremlin/map.json": "b9b545c516942ee5bda77618c1981efbd3dbf78ce016268c360e20ab43d5ce06",
+    "docs/gremlin/registry.json": "043d2deb9a57fdfa94afd11b6c85f6b8f95161d68a8440659fde27a977695c38",
+    "docs/results.json": "b886a196e41149dc760d1139ecf7067ddd7fae718048180aa56c7772f8a0ba87",
     "docs/OPEN_WORK.md": "d0ed744b49a03c4af829678eb2218318ea5de6993fdf865646a94490c5a312fa",
-    "docs/TEST_INDEX.md": "6ccc7890a28da51e0c0b7ffbb7dfeea4c81634e81d8d308ed63fd20fed08a04c",
-    "docs/chronos/catalog.json": "a4d56e121f858325c45e0cef4e49910a09dfe6320345cd64dbe0ec29180ab4be"
+    "docs/TEST_INDEX.md": "43664aa93a39f13e45517f91de85a9fc9217372f399acfddafeab52deab54e59",
+    "docs/chronos/catalog.json": "1e16394a097942666dfd185f2cd14e4351178d5ca0ef7b2f24919da50f32cd93"
   },
   "events": [
     {
@@ -239,12 +239,66 @@
         "reader",
         "reference-data"
       ]
+    },
+    {
+      "id": "TARTARUS-01-AUTHORIZATION",
+      "revision_id": "feb8fad90ffae270931c3b0dbc9e02e29493da8a",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-01"
+      ]
+    },
+    {
+      "id": "TARTARUS-01-FREEZE",
+      "revision_id": "feb8fad90ffae270931c3b0dbc9e02e29493da8a",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-01"
+      ]
+    },
+    {
+      "id": "TARTARUS-01-OUTCOME",
+      "revision_id": "01d06e49aee34ecd18994069199a1b9bfcdec6b1",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-01"
+      ]
+    },
+    {
+      "id": "TARTARUS-02-CHECKPOINT",
+      "revision_id": "ef191f8f5295e6a43cf793ecc4ee715aaada6d31",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-02"
+      ]
+    },
+    {
+      "id": "TARTARUS-02-RESTORATION",
+      "revision_id": "6a058d5e9b8db9090f42f7ac911cdd3335bc4d76",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-02"
+      ]
+    },
+    {
+      "id": "TARTARUS-03-CUSTODY-BLOCKER",
+      "revision_id": "820bc5252f89d1d413163e8add4621e4f92c9720",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "tartarus-03"
+      ]
     }
   ],
   "coverage": {
-    "project": 22,
+    "project": 28,
     "source": 2
   },
   "unresolved": [],
-  "snapshot": "586f46bd5af326e5ca2c4614aaa105b8eb3abf885c4a3158fc5917d36756d6cd"
+  "snapshot": "6389f02d48442bdb98ecf95df4b208b08aa146f7875d230eafbbb3db535825ef"
 }

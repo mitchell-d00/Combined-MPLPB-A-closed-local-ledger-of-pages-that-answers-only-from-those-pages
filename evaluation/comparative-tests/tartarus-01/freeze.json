@@ -1,0 +1,130 @@
+{
+  "checks": {
+    "missing-store": "recovery_unavailable",
+    "multi-freeze": "frozen",
+    "multi-interrupt-after-commit": "indeterminate",
+    "multi-interrupt-before-commit": "indeterminate",
+    "multi-judge-a-inputs": "read",
+    "multi-judge-b-inputs": "read",
+    "multi-judge-b-other-score": "access_denied",
+    "multi-judge-b-seal": "score_sealed",
+    "multi-one-judge-reveal": "wrong_turn",
+    "multi-path-store-probe": "os_denied",
+    "multi-repeat-after-restart": "duplicate_request",
+    "multi-repeat-judge-a-score": "already_sealed",
+    "multi-resume-committed": "reconciled_committed",
+    "multi-resume-rolled-back": "reconciled_uncommitted",
+    "multi-retry-judge-a": "score_sealed",
+    "multi-reveal": "revealed",
+    "multi-watch-a-status": "status",
+    "multi-watch-b-status": "status",
+    "multi-watcher-packet": "access_denied",
+    "multi-watcher-release": "read",
+    "multi-watcher-turn": "access_denied",
+    "single-bad-returns-hash": "digest_mismatch",
+    "single-bad-score-binding": "binding_mismatch",
+    "single-forged-actor": "invalid_request",
+    "single-freeze": "frozen",
+    "single-judge-key": "read",
+    "single-judge-own-score": "read",
+    "single-judge-returns": "read",
+    "single-jury-denied-early": "access_denied",
+    "single-operator-key": "access_denied",
+    "single-operator-score": "access_denied",
+    "single-premature-in-prepare": "wrong_turn",
+    "single-reader-release": "read",
+    "single-repeat-request": "duplicate_request",
+    "single-replace-returns": "wrong_turn",
+    "single-reveal": "revealed",
+    "single-runner-key": "access_denied",
+    "single-runner-packet": "read",
+    "single-seal-returns": "returns_sealed",
+    "single-seal-score": "score_sealed",
+    "single-stale-run": "stale_version",
+    "single-watcher-key": "access_denied",
+    "single-wrong-freeze-pin": "digest_mismatch"
+  },
+  "manifests": {
+    "multiple": {
+      "arms": [
+        "reed",
+        "stone"
+      ],
+      "base_revision": "824d28ce71aafeb69abed1d615cb6081c7aaf365",
+      "pins": {
+        "key": "7f902cff148ccaa85aae1c076d564567ceaa2a8325868471b0544599b359b491",
+        "mapping": "7dfa38a0e7f61f412e2dfb53ba0847e64d7a963eff307f0a2f4051005c2d01ef",
+        "packet": "87aaf17edf17ce5b188892ee3927f3019481ae996aec8dc36f1a59f6ece659ac"
+      },
+      "questions": [
+        "Q1",
+        "Q2"
+      ],
+      "roles": {
+        "judges": [
+          "judge-a",
+          "judge-b"
+        ],
+        "operator": "mitchell-operator",
+        "preparer": "preparer",
+        "runner": "runner",
+        "watchers": [
+          "watch-a",
+          "watch-b"
+        ]
+      },
+      "run_id": "multiple"
+    },
+    "single": {
+      "arms": [
+        "reed",
+        "stone"
+      ],
+      "base_revision": "824d28ce71aafeb69abed1d615cb6081c7aaf365",
+      "pins": {
+        "key": "09eb87b5cf1a1243680218c8ccf8eb7429dc28093457ccc4610ae42050f4527c",
+        "mapping": "fb185684d5770bb0adab024862398993f726ca7bb5d11653221e8fee08ae5b3c",
+        "packet": "87aaf17edf17ce5b188892ee3927f3019481ae996aec8dc36f1a59f6ece659ac"
+      },
+      "questions": [
+        "Q1",
+        "Q2"
+      ],
+      "roles": {
+        "judges": [
+          "judge-a"
+        ],
+        "operator": "mitchell-operator",
+        "preparer": "preparer",
+        "runner": "runner",
+        "watchers": [
+          "watch-a"
+        ]
+      },
+      "run_id": "single"
+    }
+  },
+  "neutral_returns": {
+    "reed": {
+      "Q1": "purple",
+      "Q2": "4"
+    },
+    "stone": {
+      "Q1": "red",
+      "Q2": "4"
+    }
+  },
+  "packet": {
+    "questions": [
+      {
+        "id": "Q1",
+        "prompt": "What color is the square on the synthetic card?"
+      },
+      {
+        "id": "Q2",
+        "prompt": "Which digit is on the synthetic ticket?"
+      }
+    ]
+  },
+  "schema": "tartarus-01-freeze-v1"
+}

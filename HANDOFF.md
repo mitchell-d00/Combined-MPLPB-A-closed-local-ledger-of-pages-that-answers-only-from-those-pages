@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-11-29.
+Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e9645fb020ca95aa33dc4e6ca8108e8b45f6e715` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `105ccce7c8e2c2819da2c74ed41e0df2f0a0b542a37f25b80653310d9e9d2af1`.
+Base commit: `820bc5252f89d1d413163e8add4621e4f92c9720` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `80025b10e28060f3dbff9a8e96178a987e44ea256a5659470acb7e9fa76239ff`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,35 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Clear #154’s documentation gate while preserving frozen protocol bytes. Rerun the exact-head checks and verify readback before merge and deployment. Run a separate frozen authentic editorial-reference transfer test.
+Al sent you can spin
 
 ### Implemented scope
 
-- [Native editorial pointer freeze](evaluation/archival-inspection/editorial-pointer-01/PROTOCOL.md).
-- [Document 113 baseline trace](evaluation/archival-inspection/editorial-pointer-01/known-trace.json).
-- [Bounded candidate and replay commands](evaluation/archival-inspection/editorial-pointer-01/BETTY_NOTE.md).
-- [First score and custody receipt](evaluation/archival-inspection/editorial-pointer-01/RESULTS.md).
-- [Release gate disposition](evaluation/archival-inspection/editorial-pointer-01/BETTY_NOTE.md).
+- [Tartarus-02 prospective protocol](evaluation/comparative-tests/tartarus-02/PROTOCOL.md)
+- [Origin seal](evaluation/comparative-tests/tartarus-02/origin-seal.json)
+- [Betty Note for Al](evaluation/comparative-tests/tartarus-02/BETTY_NOTE.md)
+- [First replacement restore results](evaluation/comparative-tests/tartarus-02/RESULTS.md)
+- [Gremlin applied dependency](docs/gremlin/MAP.md)
+- [Chronos checkpoint and hosted result](docs/chronos/catalog.json)
+- [Tartarus-03 destination blocker and resume](evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md)
 
 ### Validation recorded
 
-- Verified both exact eligible witnesses at native index time. Released Strict Ask stopped at interpretation_unsupported before native proof or retrieval. Froze twelve cases, budgets, exact citation grading, and private custody before modifications.
-- Released comparison withheld all twelve with interpretation_unsupported. Existing native memorandum links and absent-target control behaved as recorded. Four existing documentary link tests passed.
-- Candidate returned 3/3 authentic scoped answers, 9/9 claim-free controls at the intended stage, zero unsupported claims and zero execution failures.
-- The two existing links and their absent-target control matched exactly. Four existing native link tests passed on baseline and candidate. Retained private score and raw outputs verified by archive extraction.
-- Identified the frozen protocol’s current-guide review-marker mismatch and the first report’s missing historical hash. Registered both as historical with their exact original SHA-256 values. Runtime and first score bytes remain on their tested pins.
+- Pinned the original Tartarus-01 base and reused its byte-identical gate and role launcher. The public synthetic fixture and checks were frozen before the origin run.
+- The origin stopped with an exact sealed first return. Verified the SQLite image and ZIP bytes locally.
+- Hosted GitHub Actions run 46488456666 attempt 1 matched all ten checks. Recovered the exact judge turn, denied duplicate first returns, committed judge and reveal once, and refused both altered files. Confirmed the original Codex Cloud state and image bytes are intact.
+- Downloaded the original workflow artifact through the GitHub connector after the CLI redirect was denied. Its digest and both internal checksums matched.
+- Read back all 29 changed files on the published Tartarus-02 checkpoint before checking the conditional Tartarus-03 prerequisite.
+- Current environment had no credential bindings or outbound identities. The earlier iCloud approval did not establish separately scoped runner, evaluator and ordinary operator access in the replacement.
 
 ### Limitations and blocked checks
 
-- One native question family. Publisher fragment provenance and canonical answer coordinates are distinct. No independent reviewer. Production release remains at main.
+- Tartarus-02 restored publicly redistributable dummy data on a newly provisioned GitHub-hosted VM. Codex-to-Codex recovery, private role-account custody, independent judging and the real #168 packet remain NOT_RUN.
+- Tartarus-03 stopped at destination verification. Dummy uploads, private retrieval, access denials and administrator override checks remain NOT_RUN.
 
 ### Next steps
 
-- Verify this exact head remotely and wait for all release gates. Merge and verify Pages if they pass. Run a separate authentically sourced frozen transfer comparison against released main and the unchanged candidate runtime.
+- Verify a separately scoped approved storage destination before opening the Tartarus-03 path. Use only its frozen dummy archive checks. The real #168 packet stays sealed and NOT_RUN.
 
 ## Use this ZIP in your repository
 
