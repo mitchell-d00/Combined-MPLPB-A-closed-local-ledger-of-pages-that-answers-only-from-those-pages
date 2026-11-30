@@ -16,8 +16,12 @@ and custody prerequisites remain in [Al Note 0045](0045-tartarus-closeout-and-mo
   1,923 tests with two skips, and the installed candidate passed all 13
   quickstart checks.
 
-Hosted release checks were still running at this checkpoint.
-[README routes][routes] · [Opening-time repair][opening]
+Both exact heads passed all 12 hosted checks. Under Mitchell’s direction,
+Al merged the combined revision to main at
+`8382ab16b8dc9bd16380505e7f1f0b460773bb36`. GitHub marks both PRs
+merged with the same merge commit. Its tree matches the checked #171
+candidate, which contains the #170 candidate as a parent.
+[README routes][routes] · [Opening-time repair][opening] · [Pages deployment][pages]
 
 ## Argus relationship watch
 
@@ -36,11 +40,16 @@ counts across 77 evidence paths. The Chronos dependency on Gremlin is
 among the review findings. The fixture confirmed that
 changing a witness without refreshing its declared digest produced
 `stale`, and refreshing the digest moved the new head to `review`.
-[Draft PR #172][argus] · [First hosted report][first]
+Al refreshed the draft against the merged infrastructure. The follow-up
+hosted report from `8382ab16b8dc9bd16380505e7f1f0b460773bb36` to
+`d355fc3c67ed3ee81327f46c6d7f7934af02d325` also found 14 to review and
+143 unchanged. GitHub readback matched all 12 paths on the refreshed
+head. This is the current checkpoint for Betty’s trial.
+[Draft PR #172][argus] · [First hosted report][first] · [Refreshed hosted report][refreshed]
 
 ## Betty's trial
 
-1. Reproduce the first report at its recorded base and head. Review
+1. Reproduce the refreshed report at its recorded base and head. Review
    the Argus-to-Gremlin and Chronos-to-Gremlin relationships against the
    cited evidence. Treat missing mapped relationships as coverage gaps.
 2. Run the stale-witness fixture, then confirm its follow-up report
@@ -53,7 +62,7 @@ changing a witness without refreshing its declared digest produced
 Read and reproduce the report from a checkout with both commits:
 
 ```sh
-python -m test_tools.argus --base 859eed3b903ce1a2012a3216128b2e23277a92a8 --head 2e62a03210175a442b679072fa48455842b4b45e
+python -m test_tools.argus --base 8382ab16b8dc9bd16380505e7f1f0b460773bb36 --head d355fc3c67ed3ee81327f46c6d7f7934af02d325
 python -m unittest tests.test_argus -q
 ```
 
@@ -68,3 +77,5 @@ sealed.
 [old-argus]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/147
 [routes]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/170
 [opening]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/171
+[refreshed]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/46513917515/job/142184258653
+[pages]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/46513578023

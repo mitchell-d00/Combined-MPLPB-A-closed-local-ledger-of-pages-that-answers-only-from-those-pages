@@ -4,8 +4,8 @@ Last reviewed: 2026-11-30.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `54ec8841948489564a05ee9011f51b1449918db7` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `16220229a1b84031aa783cbeb241213966e586fc3f96c4a2837503bdbf2e67de`.
+Base commit: `76b6654031016b8aa863bd47747aae48714fb629` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `67d30950dc274f6c68771ca15b33b1c582527879ced76d071ff54fd0a6ced293`.
 
 ## Betty report for Al
 
@@ -21,7 +21,8 @@ Mitchell is using Al for infrastructure fixes and will start Betty’s research 
 
 ### Validation recorded
 
-- GitHub readback matched all 12 Argus draft paths. Its hosted report and local replay both found 14 relationship groups to review and 143 unchanged.
+- Both infrastructure candidates passed all 12 hosted checks and the combined tree merged under Mitchell’s direction at 8382ab16.
+- GitHub readback matched all 12 changed Argus paths at d355fc3c. The first and refreshed hosted comparisons each found 14 relationships to review and 143 unchanged.
 
 ### Limitations and blocked checks
 
