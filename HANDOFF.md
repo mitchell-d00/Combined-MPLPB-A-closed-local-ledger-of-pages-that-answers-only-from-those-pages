@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `252852cb306a29bba66dd06838215733e7f8ca3b` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `e737c83186ae7c44725fcb90ff03b023c7309b23e2983c1fbe6f052ddc839a5f`.
+Base commit: `60cd0da2e8b2e1afa06a5be8a4d931a93082acd3` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `71543672c42dd179dea281236f92297654adb7d644bd3c49fa588537ccf7fe43`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,35 +15,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Betty, run Al Note 0053 as the next Argus Deep spin. Preserve #182’s 12-source miss and open a separate draft. The merge hold stays in place.
-
-Give both adaptive and Eyes Open 13 source admissions. Keep the questions, source pins, two-hop and 200,000-character limits, and verification rules fixed. Freeze the comparison before running it.
-
-Check whether each mode retains all 61 baseline spans and recovers both late dates. Record when each mode reaches the named source and when the verified date actually becomes available. Replay the four controls and all seven Strict Ask outcomes. Report reads, bytes, and time separately.
-
-Push and verify the first results. Save the pins, hashes, and exact resume command in the Betty Note. Stop after this comparison or a named blocker. Fresh transfer stays NOT_RUN.
+Sorry had to check, Betty, the old merge hold is lifted. Merge completed work once the required checks pass on the exact revision. Preserve Argus’s missed gates in the lab record. Shamash can ship after its product checks pass, then verify the Sorter → import → citation path on the live site.
 
 ### Implemented scope
 
-- [Betty Note](evaluation/historical-experts/argus-deep-source-cap/BETTY_NOTE.md)
-- [First results](evaluation/historical-experts/argus-deep-source-cap/RESULTS.md)
-- [Al Note 0053](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a8d1ff86ddd8a87805fd7a8fd9f2c41668f3dd1d/handoff/al-notes/0053-argus-deep-source-cap.md)
-- [12-source miss](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a6438c4ef65d3f6bab75313a0634d557f902c752/evaluation/historical-experts/argus-deep/RESULTS.md)
+- [Eye sprint 07 first results](evaluation/eye-sprint/07-one-link/RESULTS.md)
+- [Argus Deep 13-source first results](evaluation/historical-experts/argus-deep-source-cap/RESULTS.md)
+- [Argus Deep 12-source retention miss](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a6438c4ef65d3f6bab75313a0634d557f902c752/evaluation/historical-experts/argus-deep/RESULTS.md)
 
 ### Validation recorded
 
-- At thirteen admissions, both modes retained 61/61 baseline spans and recovered both late dates. Each returned 65 independently verified spans. Both modes passed four controls and preserved all seven original Strict Ask contracts. Unsupported completions and execution failures were both zero.
-- On AD-01 and AD-02, Eyes Open reached the late named source at positions 3 and 3. Adaptive reached it at 13 and 13. In both views the first exact date verification occurred within the crawl after source admission had finished. The date reached the user in the final report after the independent verification expert and closing state check.
-- Study freeze 252852cb306a29bba66dd06838215733e7f8ca3b. Study ZIP SHA-256 d895b3250b5c87d20d6645337edc65d777fac34d05b386c0c4cc13c9930a2d85.
+- Eye sprint 07 merged through #181 after all 13 hosted checks passed at 4d2353a2d0bc85cd71836f07319f5e1c21e182d2.
+- Reconciled shared registers and regenerated the handoff while retaining both frozen study trees byte for byte.
+- Both study resume commands reproduced the original first scores.
+- The 12-source experiment retained 57/61 native spans and missed its gate. The 13-source frozen comparison retained 61/61 in both modes and recovered both dates at the same verification stage.
 
 ### Limitations and blocked checks
 
-- Reused consumed development fixtures. The times describe one run per case and arm.
-- Fresh transfer remains NOT_RUN.
+- Argus Deep runtime and the 12-source miss remain pinned on #182. This integration carries the completed comparison records. Fresh transfer retains its separate custody and decision records.
 
 ### Next steps
 
-- Review the separate draft. The merge hold remains active.
+- Check #183's integrated head before merge. Review and verify Shamash through its separate product draft and live Pages deployment.
 
 ## Use this ZIP in your repository
 
