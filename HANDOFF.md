@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b300cd7e8579a3e32d1a81311de728386822e94a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `75e018f47773cc745295e2b040f73e146df5c42b83090c15d8c2d9048caad648`.
+Base commit: `8f70f5f2aa0e220d9829173b1f3b4a6aad6cd29e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `2714754779568f9d79573ae9f12c72ca91856ddd3175737dda85a51268936042`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -63,12 +63,15 @@ any real packet.
 
 Map this full technique so we can do it again make al and co aware I do authorize
 
+I authorize revealing the Phrase Eye · Stop at Support mode mapping for PR #187 and recording the results for Al.
+
 ### Implemented scope
 
 - [Phrase Eye · Stop at Support](evaluation/sweeps/phrase-eye-stop-at-support/BETTY_NOTE.md) is a separate lab with four new synthetic cases, a metered review gateway and private role-separated commitments.
 - Prior PR #186 fresh review records the maintainer's supplied locked summary as a consumed result. The scripted checkpoint and original grades retain their scope.
 - The Tartarus supplement reuses the existing TurnGate for one local endpoint per reviewer and a separate judge endpoint. It preserves all experiment commitments.
 - [Repeat a blind review with Tartarus](docs/TARTARUS_BLIND_REVIEW.md) maps freeze, dummy preflight, subject seals, neutral judging, recovery, and authorized relay and reveal for Al and the team.
+- [First revealed results](evaluation/sweeps/phrase-eye-stop-at-support/RESULTS.md) preserve the original grades and freeze while publishing the neutral mode mapping and aggregate for Al.
 
 ### Validation recorded
 
@@ -76,6 +79,8 @@ Map this full technique so we can do it again make al and co aware I do authoriz
 - Separate fresh Tartarus dummy subject and judge sessions claimed verified archives, submitted directly and recovered their receipts. The default sandbox EPERM was retained; approved local socket access resolved it.
 - All four fresh reviewer sessions sealed all sixteen first returns and read back their receipts. A neutral judge archive was verified by ZIP readback.
 - The judge authored the score in a separate chat. Mitchell authorized Betty to relay the exact preserved score on the original host. Verified the file digest, judge/run ID and all 32 Boolean fields, then confirmed the version 3 seal with a fresh client.
+- Explicitly authorized reveal recorded at Tartarus version 4. Exact score, assignment, neutral returns and read logs verify. The private-custody scorer reproduced the public-safe result byte for byte.
+- Frozen gate missed. Traces alone 7/8 judgments, one link 8/8. Both arms 8/8 exact citation sets, zero premature stops and extra citations, 12 total reads, and eight decisive-read ties.
 
 ### Limitations and blocked checks
 
@@ -85,7 +90,7 @@ Map this full technique so we can do it again make al and co aware I do authoriz
 
 ### Next steps
 
-- Await Mitchell’s explicit reveal direction before joining any mode or reporting arm metrics.
+- Al can review the pinned draft result. The released reader and the previous #186 results retain their separate scope.
 
 ## Use this ZIP in your repository
 

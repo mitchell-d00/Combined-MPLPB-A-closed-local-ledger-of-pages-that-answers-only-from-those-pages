@@ -78,3 +78,21 @@ The [Tartarus blind-review runbook](../../../docs/TARTARUS_BLIND_REVIEW.md)
 maps the full sequence for Al, Betty, reviewers and judges. The mode mapping
 and read logs remain in runner custody. The first score is locked. Reveal,
 arm metrics, and any release action await Mitchell's separate direction.
+
+
+## Authorized reveal and first result
+
+Mitchell explicitly authorized the mapping reveal for PR #187. Tartarus
+advanced to version 4 and the receipt read back against the original
+store. The unchanged judge file and metered logs reproduce the
+[result and neutral mode mapping](RESULT.json).
+
+**Gate missed.** Traces alone earned 7/8 judgments and the inline arm
+earned 8/8. Both earned 8/8 exact citation sets, used 12 reads, and had
+zero premature stops or extra citations. The decisive read tied in all
+eight matches, with both arms at the minimum witness count. The frozen
+rule required 8/8 judgments in both arms and fewer inline reads.
+
+[Results and resume](RESULTS.md) · [Version 4 reveal receipt](REVEAL-RECEIPT.json).
+The old #186 outcomes and the version 3 score seal remain at their pins.
+This evidence draft is ready for Al's review.
