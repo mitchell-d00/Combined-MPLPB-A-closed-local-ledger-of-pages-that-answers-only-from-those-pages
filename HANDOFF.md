@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `30b1d14f1ac42b1422f52386befc7c335ff3da3e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `14f955eb1bfb378e9cef8d9e36e3390ee6e80a6d81d27c6b67bdc06656e384c4`.
+Base commit: `ec3fe1c4f5ebdab130b8869f330cc645373039a9` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5dee13e78a6e33f548449ac13f08ff5a779cacc72ff6149c057c7f08fd9a9ab6`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -34,6 +34,7 @@ Push Sweeps-01 as its own draft at the first measured result or exact blocker. R
 - Only ordinary whole-question interpretation changes. The existing admission verifier, citation path and eligibility checks are reused.
 - [Xaman Ek](evaluation/sweeps/xaman-ek/BETTY_NOTE.md) maps 16 public synthetic phrase-to-relation examples.
 - [Wepwawet](evaluation/sweeps/wepwawet-01/BETTY_NOTE.md) exposes bound clauses and unresolved requirements. It operates on native traces without altering the reader.
+- [Phrase Eye](evaluation/sweeps/phrase-eye-01/BETTY_NOTE.md) meters one link to a pinned trace in a scripted review.
 
 ### Validation recorded
 
@@ -42,16 +43,18 @@ Push Sweeps-01 as its own draft at the first measured result or exact blocker. R
 - Seven Horae-01 contracts, three CLI explanations, seven Horae-02 contracts and five Horae-02B contracts match. Initial invocation problems are staged separately from first returns.
 - The pushed candidate 264326c544a9bec6bcc5bb3b2577802039617cc1 was archived and checked before first fresh. Its extracted runtime matched 3/3 held CLI outcomes. All 58 focused tests passed.
 - On the pinned candidate, Xaman Ek verified park opening, admission and an exact gate opening. Wepwawet matched six lab expectations and kept the reproduced unique SQLite match with an extra time obligation lookup-only.
+- The first hosted evidence head reported missing department ownership and an out-of-date Gremlin map. Added the responsible department and refreshed the generated map without reader changes.
+- Phrase Eye matched all four judgments and exact citations in both arms. The inline link reduced total metered reads from 12 to 5 in the deterministic review.
 
 ### Limitations and blocked checks
 
 - Fresh is same-operator in persistent local custody. Independent review and off-workspace custody are NOT_RUN. Xaman Ek, Wepwawet and Eye use separate lab records.
+- The Eye replay is scripted; fresh human or model reviewers are NOT_RUN.
 
 ### Next steps
 
-- Verify the exact PR #185 head on the full hosted suite and verify deployed Shamash if released.
-- Continue Xaman Ek on a separate lab branch.
-- Freeze a separate matched Eye review on the stable Wepwawet traces.
+- Keep the research draft separate from the product release.
+- If studying reviewer behavior, prepare fresh matched review sessions under the preserved protocol and report their decisions separately.
 
 ## Use this ZIP in your repository
 

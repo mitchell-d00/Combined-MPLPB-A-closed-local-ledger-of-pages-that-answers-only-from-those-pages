@@ -609,3 +609,5 @@ Required exact-head gates rerun before merge; original strict-key failure retain
 [SW01-D01–D11 and SW01-F01–F03](../evaluation/sweeps/01-visitor-entry/BETTY_NOTE.md). Sweeps visitor-entry wording, proof, eligibility and CLI/Chromium parity. The fresh packet has same-operator custody. Exact-head release checks are tracked on PR #185.
 
 [XE-01–16](../evaluation/sweeps/xaman-ek/BETTY_NOTE.md) and [Wepwawet-01](../evaluation/sweeps/wepwawet-01/BETTY_NOTE.md) use separate reviewed-map and read-only request-binding records.
+
+[Phrase Eye](../evaluation/sweeps/phrase-eye-01/BETTY_NOTE.md) scores deterministic review lookup order, exact pinned citations and first decisions separately from reader changes.

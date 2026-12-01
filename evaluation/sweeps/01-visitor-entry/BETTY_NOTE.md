@@ -51,3 +51,12 @@ PYTHONPATH=. python evaluation/sweeps/01-visitor-entry/replay.py \
 
 [0055]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/506de860617986896242b0086dab81d68cdb674f/handoff/al-notes/0055-sweeps-relation-phrase-map.md
 [0056]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/506de860617986896242b0086dab81d68cdb674f/handoff/al-notes/0056-xaman-ek-prior-synonym-work.md
+
+## First hosted readback
+
+Head `30b1d14f1ac42b1422f52386befc7c335ff3da3e` recorded
+[missing department ownership](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/46723519577/job/142915071623)
+and a [stale Gremlin map](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/46723519981/job/142915073819).
+The follow-up assigns Testing and Evaluation with Reader implementation
+ownership and rebuilds the map. These fixes leave the tested reader and
+frozen scorer bytes identical. Rerun all existing exact-head gates.
