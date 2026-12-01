@@ -4626,6 +4626,25 @@
       "implementation_departments": [
         "reader"
       ]
+    },
+    {
+      "family": "eye-sprint",
+      "artifacts": "evaluation/eye-sprint",
+      "tests": [
+        "evaluation/eye-sprint/05-tartarus/cases.json",
+        "evaluation/eye-sprint/05-tartarus/scoring-key.json"
+      ],
+      "runners": [
+        "evaluation/eye-sprint/05-tartarus/report.py",
+        "evaluation/eye-sprint/05-tartarus/review.py",
+        "evaluation/eye-sprint/05-tartarus/score.py"
+      ],
+      "scope": "Matched review of retained public traces with a read-only report as the treatment.",
+      "measurement_status": "The navigation gate missed its frozen criterion. Both arms used the same three-trace budget. Exact decisions 6/6 → 6/6. Decisive reads earlier for Eye in 0 matched reviews, earlier for traces alone in 0, and tied in 6.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "testing-evaluation"
+      ]
     }
   ],
   "experimental_track": {
