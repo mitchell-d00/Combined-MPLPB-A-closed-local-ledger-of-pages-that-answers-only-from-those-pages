@@ -1,0 +1,45 @@
+{
+  "scope": "Separate fresh subject and judge sessions using the same Cloud environment.",
+  "first_launch_failure": "Default command sandbox denied Unix socket bind with EPERM. Approved tool-level networking allowed the local endpoint.",
+  "dummy": {
+    "dummy-subject": {
+      "claim": {
+        "action": "claim",
+        "archive_sha256": "fc7008b399f8a358d20f4ee5ca801128870fd7485af05d39299230e11eedcde6",
+        "artifact_sha256": "bdcb33ef3d14aa2f26016a7f107608e671ed04a350c7ed27bae9daad7b78e230",
+        "manifest_sha256": "409f2059d68a8e42b12600e06b81999617b42c02e9e66a3b76d66836906e966e"
+      },
+      "seal": {
+        "action": "seal_returns",
+        "actor": "runner",
+        "artifact_sha256": "5d674198affeba6195e123e7653eabadcce03efd936db38fb0c95eceedd91d7a",
+        "id": "first-2b176b36b3aecfe0dd901fa87c3c096b21abf0df01b346226acc24b4bd89b1cb",
+        "manifest_sha256": "409f2059d68a8e42b12600e06b81999617b42c02e9e66a3b76d66836906e966e",
+        "previous": "c68e582875651286fedee3c9ba4466adec920e869246192b58a18f3c2b363be2",
+        "version": 2
+      },
+      "resume_verified": true,
+      "stage": "judge"
+    },
+    "dummy-judge": {
+      "claim": {
+        "action": "claim",
+        "archive_sha256": "c9248b7346a83058cf60c44ea99f99b9394ff533d9a6936619f6ec4c190591e4",
+        "artifact_sha256": "b7c1bff40890ffe8e94b0e94bf35ef09c66e582cadd5b06ba28a3bb3b6dfcb3c",
+        "manifest_sha256": "c53c8d14dc8a5828f61f8a3e93ac0506dce9e5f7351c99f611c131e5ef78f67c"
+      },
+      "seal": {
+        "action": "seal_score",
+        "actor": "judge-a",
+        "artifact_sha256": "5a3f99e19b0f84eca2dc6ce317f6b549b04149c8e74f4d2aeeeefe31aec71e96",
+        "id": "first-1deb9d366f83f324fb30a81330eb97127e53841338a8fafe1447003d88ff2ab9",
+        "manifest_sha256": "c53c8d14dc8a5828f61f8a3e93ac0506dce9e5f7351c99f611c131e5ef78f67c",
+        "previous": "1467ede38299a7b4d72a64d530965d0701464f82b7b2ece9793985b042f7b02b",
+        "version": 3
+      },
+      "resume_verified": true,
+      "stage": "reveal"
+    }
+  },
+  "real_claims_at_preflight": 0
+}

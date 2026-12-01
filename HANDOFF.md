@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c362f5cb3d6385d2008b8abbf38b29a77e1cc7b6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `958c3ec9edbc96e5b296c8744deb0699c0dfdef1cc2dfa152289cb3f51b9d42d`.
+Base commit: `d9c13fff28e514bbc86b19e85816c844278cfb5e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `e5bf61e0058991814516c50df08d4781070b99cd615f191e6c633af1186d08b2`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -70,15 +70,17 @@ any real packet.
 ### Validation recorded
 
 - Verified main c362f5cb3d6385d2008b8abbf38b29a77e1cc7b6 and PR #186 head 03a4e4f3ddb75eafaad16446525bd795bb489527. Frozen deck, key, rubric and assignments were hashed before reviews.
+- Separate fresh Tartarus dummy subject and judge sessions claimed verified archives, submitted directly and recovered their receipts. The default sandbox EPERM was retained; approved local socket access resolved it.
+- All four fresh reviewer sessions sealed all sixteen first returns and read back their receipts. A neutral judge archive was verified by ZIP readback.
 
 ### Limitations and blocked checks
 
-- No runtime or release change. Prior private first-return bytes were unavailable here. Role separation in the shared execution environment is cooperative. New first returns and judge scores are pending.
+- The prior private #186 returns were unavailable here. The prior locked summary was recorded without a rerun or reconstruction.
+- Role separation is cooperative within the same Cloud environment. Separate-host access is unverified. Score and mode mapping remain separate and sealed.
 
 ### Next steps
 
-- Verify dummy subject claim, return and reconciliation and the judge dummy claim/score from separate sessions before opening real packets.
-- Seal the first returns into one blind judge ZIP. Pause before reveal for the locked score and digest.
+- Use the private judge capsule and assigned Tartarus endpoint. Wait for a verified locked score and Mitchell’s explicit reveal instruction before joining modes or reporting metrics.
 
 ## Use this ZIP in your repository
 

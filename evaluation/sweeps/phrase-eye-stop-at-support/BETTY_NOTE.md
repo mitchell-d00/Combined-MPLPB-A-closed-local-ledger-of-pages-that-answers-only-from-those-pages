@@ -30,3 +30,34 @@ python "$p/review.py" "$REVIEW_SESSION_DIR" start
 First returns and locked score are pending at this checkpoint. The judge
 receives a blind archive once the four sessions have returned. Arm
 assignments and trace-open logs stay in runner custody until scoring locks.
+
+
+## Judge checkpoint
+
+The published freeze at `d9c13fff28e514bbc86b19e85816c844278cfb5e` predates the
+real reviewer claims. The [dummy preflight](DUMMY-PREFLIGHT.json) used
+separate fresh subject and judge sessions in the same Cloud environment.
+Both independently verified their assigned archives, submitted directly
+and recovered the same seal from a new client. The default sandbox
+denied the first socket bind. Using the command tool's approved local
+network access resolved it before any real claim.
+
+Four separate fresh reviewer sessions submitted **16 first returns** to
+Tartarus, and each verified its persisted receipt. The [judge handoff](JUDGE-HANDOFF.json)
+binds the neutral first returns and offered archive. The packet contains
+the frozen deck, rubric, key, neutral first returns and score template.
+Mode assignments and read logs remain in runner custody. No new arm
+scores or navigation outcomes are available before the locked score and
+Mitchell's reveal direction.
+
+Resume the judge from the private instructions in `START-HERE.md`.
+Use the same role endpoint and supplied ZIP digest. After a submission,
+run the following command in the same Cloud environment to read back the
+receipt with a fresh client.
+
+```sh
+python "$TARTARUS_CLIENT" "$TARTARUS_JUDGE_ENDPOINT" resume
+```
+
+Judge score, premature stops, extra citations and paired navigation
+outcomes are pending. Release decisions remain outside this turn.
