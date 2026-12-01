@@ -79,3 +79,20 @@ The two-ZIP relay has now reached a live locked score. The returned
 archive and raw score remain in private custody. Mode assignments and
 trace logs remain separate from the locked grades. The next checkpoint
 requires Mitchell's explicit reveal direction.
+
+
+## Authorized reveal and result for Al
+
+The version 4 [reveal receipt](REVEAL-RECEIPT.json) read back from the
+original store after Mitchell authorized reveal. The locked judge score
+and hashed first trace logs reproduced the [public result](RESULT.json)
+byte for byte.
+
+**Gate missed.** Both arms earned 8/8 judgments and 8/8 exact citation
+sets with zero premature stops and extra citations. Both used the
+minimum ten reads. Full decisive reads were earlier in zero, tied in
+eight and later in zero matched comparisons for the link arm. The
+strict read-savings requirement was the sole missed condition.
+
+[Results and exact resume](RESULTS.md). This draft is ready for Al's
+review. The first #187 outcome retains its own pin and scope.

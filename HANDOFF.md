@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `02b7ab17524f77a7f736ff6b2b01e17d2d7ac74d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `6f481d6181cb20348500e4a6017df167bd93f5b326d8c4d6bf0c1f5d111b57b0`.
+Base commit: `76b8d1c6960a01df92d2aa309e06d87f1529b9e1` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `08e12825ee39226af21016abec62bbd234022fd12848e4bbfa589cd320c74a99`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -44,10 +44,13 @@ the first result and stop at the scored outcome or a named blocker.
 
 1fef807e079025d80f2efd94a830dc59ab4c0af18251b011caad7fc23bd7006a
 
+reveal authorization granted then tell Al
+
 ### Implemented scope
 
 - [Room to Save a Read](evaluation/sweeps/phrase-eye-room-to-save-read/BETTY_NOTE.md) is a separate draft stacked on PR #187 to reuse its committed gateways. The new cases, witnesses, judge key and assignment are frozen before live access.
 - The first #187 result remains at its pin. Its packet is consumed for the new study.
+- [Room to Save a Read first results for Al](evaluation/sweeps/phrase-eye-room-to-save-read/RESULTS.md) publish the authorized neutral mapping and unchanged frozen gate scores.
 
 ### Validation recorded
 
@@ -55,14 +58,16 @@ the first result and stop at the scored outcome or a named blocker.
 - The freeze read back from GitHub before access. A fresh file-only dummy judge round-tripped the two ZIPs. The wrong return digest was rejected before extraction, and the correct score seal read back at version 3.
 - Four fresh subjects sealed all 16 first returns directly and reconciled their receipts. The judge ZIP and its member digests verified. The live endpoint is awaiting claim at version 2.
 - Both live ZIP digests and the exact run, judge and 32 Boolean grade bindings verified. The unchanged judge-authored score sealed at Tartarus version 3 and read back from a fresh client.
+- Tartarus version 4 reveal and receipt read back after Mitchell authorized it. The locked grades, mapping and hashed trace logs reproduce the first public aggregate.
+- Both arms 8/8 judgments and 8/8 exact citation sets, zero premature stops and extras, ten openings each and eight decisive-read ties. The read-savings gate missed.
 
 ### Limitations and blocked checks
 
-- The raw judge capsule, score ZIP, grades, mapping and trace logs remain in private custody. Arm results await Mitchell’s separate reveal instruction.
+- Four synthetic cases, four fresh model reviews and one blind judge. The public result includes the neutral mapping and derived measures. Raw returns, the score ZIP and file, key and logs stay in private custody.
 
 ### Next steps
 
-- Await explicit authorization to reveal the Room to Save a Read mode mapping for PR #188 before joining its locked grades to modes or read logs.
+- Al can review the draft and its frozen result. The earlier #187 score retains its own pin and scope.
 
 ## Use this ZIP in your repository
 
