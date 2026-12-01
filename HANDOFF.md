@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f50570d009cbd97deb4bf9a8118500de57b477a2` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b11700bc7c61a94b88fbed1eefa7df71355e0a9a05eedaf12aeaa3e6b8d42df8`.
+Base commit: `615fa536c89579060f037cbc172fc6b9d08c68be` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `330b0b2ccbb472b185b642ee1e5b8819ebaa2d5640094d2833d4795a65bc89af`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -33,6 +33,7 @@ Sorry had to check, Betty, the old merge hold is lifted. Merge completed work on
 - 65 focused native sorter and browser bridge tests passed. Desktop HTTP preserved input bytes and rejected unsafe names and invalid UTF-8. Static UI, transport, infrastructure and documentation checks passed.
 - Combined the two completed evidence records with Shamash. The integration preserves each frozen study tree and the tested Shamash product files byte for byte.
 - The original 12-source Argus trial recovered both requested dates and lost four verified spans. The separate 13-source study recovered both dates and retained 61 of 61 in both modes.
+- The full Chromium preview passed with a shared synthetic file used for sorting and explicit import. The smoke checked that its cited accession date opens the imported source. The hosted Pages smoke will run the same journey on the deployed revision.
 
 ### Limitations and blocked checks
 
