@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `264326c544a9bec6bcc5bb3b2577802039617cc1` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `9b7255b88c8a111ff527c730e3bb740cd2299ee5aa75e7779abc6c6106114e32`.
+Base commit: `30b1d14f1ac42b1422f52386befc7c335ff3da3e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5d04a5444e9d4b0bcf2d15f566324f79d82468e4d9e77db8c608cf30a6dfbc9c`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -39,6 +39,7 @@ Push Sweeps-01 as its own draft at the first measured result or exact blocker. R
 - Sweeps development 3/11 released CLI to 11/11 candidate; released Chromium 2/6 to 6/6. Zero unsupported completions or execution failures on scoreable returns.
 - Seven Horae-01 contracts, three CLI explanations, seven Horae-02 contracts and five Horae-02B contracts match. Initial invocation problems are staged separately from first returns.
 - The pushed candidate 264326c544a9bec6bcc5bb3b2577802039617cc1 was archived and checked before first fresh. Its extracted runtime matched 3/3 held CLI outcomes. All 58 focused tests passed.
+- The first hosted evidence head reported missing department ownership and an out-of-date Gremlin map. Added the responsible department and refreshed the generated map without reader changes.
 
 ### Limitations and blocked checks
 
