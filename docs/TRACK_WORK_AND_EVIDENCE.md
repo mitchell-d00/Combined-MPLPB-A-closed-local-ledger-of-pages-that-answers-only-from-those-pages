@@ -1,12 +1,24 @@
 # Track work and evidence
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-12-01.
 
 **Gremlin** shows components, dependencies, tests, and open work. Open the [component map] or check changes locally. **Chronos** shows project changes and source-reported events in two linked timelines. The [Test Index], [results inventory] and [open work register] keep their own responsibilities. Start in a Git checkout with the pinned history available.
 
 ```sh
 python -m test_tools.gremlin check
 python -m test_tools.chronos check
+```
+
+## Shamash product milestone
+
+The first verified Shamash sorter candidate links document review, explicit
+import and cited answers. Gremlin connects Shamash to the browser runtime,
+sorter and reader. Chronos pins the tested candidate and tracks its local
+verification separately from the pending GitHub Pages deployment.
+[Shamash user guide](MPLPB.md#how-to-add-documents) · [Gremlin map](gremlin/MAP.md) · [Chronos catalog](chronos/catalog.json)
+
+```sh
+python -m test_tools.chronos context SHAMASH-SORTER-CANDIDATE
 ```
 
 When changing tracked inputs, refresh Gremlin first and Chronos second, then rebuild the repository handoff. Queries read the current snapshots. Refresh explicitly regenerates an index.

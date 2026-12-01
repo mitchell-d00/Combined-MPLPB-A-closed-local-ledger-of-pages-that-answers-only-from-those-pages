@@ -1,6 +1,6 @@
 {
   "schema": "gremlin-registry-v1",
-  "reviewed_on": "2026-11-30",
+  "reviewed_on": "2026-12-01",
   "inspected_revision": "fc3c6550c3accc7ba1391295c180a33d5182abe4",
   "departments": {
     "reader": {
@@ -504,6 +504,29 @@
         "docs/argus/README.md"
       ],
       "note": "Reports changed and stale Gremlin relationship evidence by component at each submitted PR head."
+    },
+    {
+      "id": "shamash",
+      "label": "Shamash · Read the Ledger",
+      "scopes": [
+        "product",
+        "project"
+      ],
+      "status": "sorter product candidate verified locally",
+      "paths": [
+        "docs/MPLPB.md",
+        "docs/PREPROCESSING_SORTER.md",
+        "index.html",
+        "tools/ledger_ui.py",
+        "mplpb_work/sorter.py",
+        "tools/browser_release_smoke.py"
+      ],
+      "evidence": [
+        "docs/MPLPB.md",
+        "docs/PREPROCESSING_SORTER.md",
+        "tools/browser_release_smoke.py"
+      ],
+      "note": "User route for local review, explicit import and cited answers. Shamash links to the released browser and native tools."
     }
   ],
   "relations": [
@@ -1114,6 +1137,40 @@
         "test_tools/argus.py"
       ],
       "note": "Reads the Gremlin snapshots and checks their declared relationship evidence against the submitted head."
+    },
+    {
+      "from": "shamash",
+      "to": "browser-runtime",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "index.html",
+        "browser/bridge.py",
+        "tools/build_browser_runtime.py"
+      ],
+      "note": "The browser carries the same local sorter into its Python runtime for a preview before admission."
+    },
+    {
+      "from": "shamash",
+      "to": "intake-research",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "tools/ledger_ui.py",
+        "mplpb_work/sorter.py"
+      ],
+      "note": "The product preview reuses the source-anchored sorter for excerpts and review proposals."
+    },
+    {
+      "from": "shamash",
+      "to": "reader",
+      "kind": "depends_on",
+      "basis": "documentation",
+      "evidence": [
+        "docs/MPLPB.md",
+        "tools/browser_release_smoke.py"
+      ],
+      "note": "After explicit import, the reader checks eligible source text and shows its citation."
     }
   ],
   "open_work": [
@@ -1303,6 +1360,17 @@
         "evaluation/comparative-tests/tartarus-03/OUTCOME.json",
         "evaluation/comparative-tests/tartarus-03/PROTOCOL.md",
         "evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md"
+      ]
+    },
+    {
+      "id": "SHAMASH-SORTER-LIVE-READBACK",
+      "component": "shamash",
+      "question": "Does the deployed Use path support sorting files, explicitly importing an original, and opening a citation?",
+      "revisit_when": "After Betty merges a qualifying product revision and GitHub Pages publishes its exact build.",
+      "evidence": [
+        "docs/MPLPB.md",
+        "tools/browser_release_smoke.py",
+        ".github/workflows/pages.yml"
       ]
     }
   ]

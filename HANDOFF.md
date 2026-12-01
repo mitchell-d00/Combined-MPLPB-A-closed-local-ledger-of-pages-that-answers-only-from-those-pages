@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `11b9007074e9cf8a19f7f1a7b9c2554ec4249687` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `afcb95c83947c4e33343c75d5ccef787a4b7f6cade1780b1d1ebc3c6b68b4fa3`.
+Base commit: `428b7dd4b536a74b37f579769774724660894a36` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `61df472037b372f9bd7190200ae4cda2b10ff14ec7601a5e79412b6deb507b60`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,12 +15,13 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let her merge and next I want to focus on Shamash — Read the Ledger the outside tools the product anyone can use for any data they want to organize make it functional we will update its ergonomics and ease of use and bring capabilities up live on the live use path the io site for mplpb etc. Don’t forget sorter
+Make sure and co is updated as well as Betty we can call this a milestone event if you think it deserves it
 
 ### Implemented scope
 
 - The Shamash browser and desktop entry adds a Sort documents panel with excerpts, optional proposed links, a downloadable review and a direct route to the existing explicit source import.
 - The UI reuses the native sorter on temporary copies of the selected source bytes. The review carries candidate context and precise source hashes and coordinates. Source admission and cited answers use the existing gates.
+- Gremlin maps Shamash’s dependencies and live follow-up. Chronos records SHAMASH-SORTER-CANDIDATE with source commit 428b7dd4b536a74b37f579769774724660894a36. The evidence guide and this handoff point to the same verified product candidate.
 
 ### Validation recorded
 
