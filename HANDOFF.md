@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-11-30.
+Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `35ea840cb0a711f4316991b3bc948a333641043c` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `04f6955c8a59833be752f44fdd40de3f4e590e5d4663d02a97297ec756110125`.
+Base commit: `4fec03b95b29b32d7ac9121a9b60c269a40663db` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `2bf15ea32671d803b363abc0b94181141bfb022b195e24ea495ca684870e3dd4`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,24 +15,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Make this explicit like very Use, Experiment, Look makes a sprawling lab approachable. You can try the tool, dig into how it works, or just follow the evidence. Each route starts with what the reader came to do. Use common names and my fluff * Use · Shamash — try MPLPB, import documents, and check citations.
-* Experiment · Enki — inspect the implementation, run tests, and follow candidate repairs.
-* Look · Nabu — browse projects and trace results back to their evidence.
+Something like this in Readme too , The reason for this research
 
 ### Implemented scope
 
-- The root README leads each route with the reader’s purpose and keeps the associated name.
+- README introduces the three routes and explains the research goal of observing how information survives as MPLPB evolves.
 
 ### Validation recorded
 
-- Verified all three route destinations and confirmed the Nabu endpoint returned HTTP 200. All 13 native quickstart checks passed using the published installation ZIP.
+- Verified all three route destinations and a successful response from Nabu. All 13 native quickstart checks passed using a fresh install from the published download.
 
 ### Limitations and blocked checks
 
-- The quickstart check is a software replay. Human onboarding remains NOT_RUN.
+- The quickstart check is software verification. Human onboarding is not measured by this run.
 
 ### Next steps
 
+- Review the README wording and the hosted checks for PR #173.
 
 ## Use this ZIP in your repository
 

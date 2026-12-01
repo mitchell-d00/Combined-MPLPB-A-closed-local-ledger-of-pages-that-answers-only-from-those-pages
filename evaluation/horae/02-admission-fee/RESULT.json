@@ -1,0 +1,44 @@
+{
+  "study": "HORAE-02",
+  "disposition": "held_first_fresh_miss",
+  "baseline": "31bedb4758bda1d4e47928988ce3222cfb9ceb6c",
+  "initial_freeze": "4b6f81f570c2d856e1dc20be6ec2536b4b9dd8a0",
+  "canonical_freeze": "3318cf38795fdc4ea888ab22281e97bb3100e4d0",
+  "candidate": "4c218e84738112ab391df5a325bcfb076b8e9e67",
+  "candidate_runtime_zip_sha256": "4b8a2fc7f06703edc770d3215f89557de9d0828e474feb708d715c816987b419",
+  "development": {
+    "baseline": 0,
+    "candidate": 7,
+    "cases": 7,
+    "candidate_supported": 2,
+    "candidate_claim_free_withholds": 5
+  },
+  "fresh": {
+    "candidate": 0,
+    "cases": 1,
+    "candidate_claim_free_withholds": 1,
+    "blocker": "Generic additive_amount proposal takes precedence over the parsed admission_fee frame."
+  },
+  "preservation": {
+    "native_cases": 7,
+    "cli_order_cases_per_mode": 3,
+    "unit_tests": 104
+  },
+  "unsupported_completions": 0,
+  "scored_execution_failures": 0,
+  "unscored_fixture_preflight_failures": 1,
+  "files": {
+    "baseline-first.json": "c181e8062cc7018dcd7589a866c0a66ed4f08c9caa780defa45e0336d8a14a5c",
+    "candidate-first.json": "caeb35e03476f88b21dbdba2cfa65d2612e87ccf5637fc98c9c317448921d273",
+    "candidate-fresh-first.json": "995be8e08082e8031c1ea0f7cd1b4797f425a03a1365b8e039e1babb526c03a9",
+    "fresh-wording.json": "8b87167729ed766acfaa4258096fbc53fb9d3b293d01d275ee89a0b9ed006239",
+    "fresh-route-diagnosis.log": "ce254e1f15d543b24c387656c33e1178a9ed506d533cd39895cdd4f01a17a1c4",
+    "candidate-tests.log": "bdd0b253fc33d12131ea886cf62a678e7fc353bf7337103594fc5322644ff548",
+    "candidate-runtime.zip.sha256": "5db8ec62811c7e2b55d3a0a42aa21263318210887f2f85bb26018e497ba61ab1",
+    "baseline-horae01.json": "fc9246347d30652b7c8892adb0d5dc1d56659612e2bfba3f38379c82379ccd1d",
+    "candidate-horae01.json": "322d9d36a4cf4962ee2ca7452e5e0f4c8a4566fa797b28ded46f50f55b388dff",
+    "baseline-horae01-cli.json": "5780560905f8e5c2e7dcf84300ca0d801c6691a1a9c76ee5124a7ece7de5af51",
+    "candidate-horae01-cli.json": "18360c6c736e126817d926652ddf82e954da185b924b518e1ee7b4bc42f17bf9",
+    "baseline-preflight-first.log": "683866cca1344121d044a06396abcfe648e510f9181f2f5c07b2519ca3fcdd11"
+  }
+}

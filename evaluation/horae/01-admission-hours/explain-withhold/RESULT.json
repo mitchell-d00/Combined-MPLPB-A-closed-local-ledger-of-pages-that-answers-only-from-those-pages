@@ -1,0 +1,46 @@
+{
+  "study": "HORAE-01B",
+  "baseline": "bd2635d49dc57b33ce478243054dc829d5db8b32",
+  "freeze": "f89bf2d3580a7d6daa49b4371691510a8010815d",
+  "tested_candidate": "ebac16f5bd42e36f2ca3becaf6512b148bdbd765",
+  "candidate_runtime_zip_sha256": "76f62c73768bbbcc8bf91fc80a72b5b8d30442fc4bc82d9c222f657af2868038",
+  "plain_cli_matches": {
+    "baseline": 0,
+    "candidate": 3,
+    "cases": 3
+  },
+  "why_cli_matches": {
+    "baseline": 0,
+    "candidate": 3,
+    "cases": 3
+  },
+  "claim_free_exit_3_cases": {
+    "baseline": 3,
+    "candidate": 3,
+    "cases": 3
+  },
+  "native_matches": {
+    "baseline": 7,
+    "candidate": 7,
+    "cases": 7,
+    "distinct_questions": 6
+  },
+  "contract_comparison": {
+    "native_matching_after_verified_cli_fingerprint": 7,
+    "cli_json_matching_after_verified_cli_fingerprint_and_temp_root": 3,
+    "cli_fingerprint": {
+      "baseline": "66e6c37f34cb95168466a82ec37e9384fc846c96db7cadcca51f2283e1e8cbc1",
+      "candidate": "927e56c8b07eff77cc189ffbb118a18963e26ab986d3439194996ec410e4cef2"
+    }
+  },
+  "related_tests_passed": 41,
+  "execution_failures": 0,
+  "files": {
+    "baseline-cli-first.json": "8c99d430414622ab5a541096395ff4252e53daec231d59ddcce483dfff77f806",
+    "candidate-cli-first.json": "6e92ff472e4ad3fb15ab36194df82fc06cb7628075e9ae17d99c63be46df1c2e",
+    "baseline-native-first.json": "e68389791461d80d9eaa9721b74c410d2c9598696771ddfe1b8105386041df26",
+    "candidate-native-first.json": "354cec21965e2184bcd9fd2fb33bd9a6a23293f52005e8bfbb764c061c958fba",
+    "candidate-tests.log": "94aab32c264dc71363d2134cf10426322a2a9ad85aacaa6b503ec1175199845e",
+    "candidate-runtime.zip.sha256": "aa5cff1edb425f93ac865bcd447d20ee878d586fb607568ec1952f0e17b9fd46"
+  }
+}

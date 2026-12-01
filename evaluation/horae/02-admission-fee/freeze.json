@@ -1,0 +1,94 @@
+{
+  "study": "HORAE-02",
+  "baseline": "31bedb4758bda1d4e47928988ce3222cfb9ceb6c",
+  "fictional": true,
+  "profile": "internal",
+  "source_time": "2026-12-01T00:00Z",
+  "records": {
+    "ordinary": "Name: Riverside Museum\n\nAdult admission: $12.\n\nChild admission: $5.\n\nParking: $3.",
+    "child-and-parking": "Name: Riverside Museum\n\nChild admission: $5.\n\nParking: $3.",
+    "both-days": "Name: Riverside Museum\n\nAdult admission: $12 on weekdays.\n\nChild admission: $5.\n\nAdult admission: $15 on weekends.\n\nParking: $3.",
+    "one-day": "Name: Riverside Museum\n\nAdult admission: $12 on weekdays.\n\nChild admission: $5.\n\nParking: $3.",
+    "competing-weekdays": "Name: Riverside Museum\n\nAdult admission: $12 on weekdays.\n\nAdult admission: $14 on weekdays.\n\nAdult admission: $15 on weekends.",
+    "additional-qualification": "Name: Riverside Museum\n\nAdult admission: $12 on weekdays.\n\nAdult admission: $15 on weekends.\n\nAdult admission: $18 on weekends if parking is included.",
+    "other-entity": "Name: Cedar Museum\n\nAdult admission: $12.\n\nChild admission: $5.\n\nParking: $3."
+  },
+  "cases": [
+    {
+      "id": "WHAT-01",
+      "record": "ordinary",
+      "question": "What does adult admission cost at Riverside Museum?",
+      "diagnostic": "supported",
+      "citations": [
+        {
+          "quote": "Name: Riverside Museum",
+          "body_start": 0,
+          "body_end": 22
+        },
+        {
+          "quote": "Adult admission: $12.",
+          "body_start": 23,
+          "body_end": 44
+        }
+      ]
+    },
+    {
+      "id": "WHAT-02",
+      "record": "child-and-parking",
+      "question": "What does adult admission cost at Riverside Museum?",
+      "diagnostic": "evidence_not_established",
+      "citations": []
+    },
+    {
+      "id": "WHAT-03",
+      "record": "both-days",
+      "question": "What does adult admission cost at Riverside Museum?",
+      "diagnostic": "supported",
+      "citations": [
+        {
+          "quote": "Name: Riverside Museum",
+          "body_start": 0,
+          "body_end": 22
+        },
+        {
+          "quote": "Adult admission: $12 on weekdays.",
+          "body_start": 23,
+          "body_end": 56
+        },
+        {
+          "quote": "Adult admission: $15 on weekends.",
+          "body_start": 78,
+          "body_end": 111
+        }
+      ]
+    },
+    {
+      "id": "GUARD-01",
+      "record": "one-day",
+      "question": "What does adult admission cost at Riverside Museum?",
+      "diagnostic": "unresolved_evidence",
+      "citations": []
+    },
+    {
+      "id": "GUARD-02",
+      "record": "competing-weekdays",
+      "question": "What does adult admission cost at Riverside Museum?",
+      "diagnostic": "unresolved_evidence",
+      "citations": []
+    },
+    {
+      "id": "GUARD-03",
+      "record": "additional-qualification",
+      "question": "What does adult admission cost at Riverside Museum?",
+      "diagnostic": "unresolved_evidence",
+      "citations": []
+    },
+    {
+      "id": "GUARD-04",
+      "record": "other-entity",
+      "question": "What does adult admission cost at Riverside Museum?",
+      "diagnostic": "evidence_not_established",
+      "citations": []
+    }
+  ]
+}

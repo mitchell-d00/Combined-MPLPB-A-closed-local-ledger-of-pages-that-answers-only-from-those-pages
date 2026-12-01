@@ -16,7 +16,7 @@ def statement_support(question, record):
     frame = parse(question)
     if frame is None:
         return {'status':'unsupported','reason':'Question is outside the supported statement grammar.','spans':[]}
-    from .ordinary_evidence import patterns as source_patterns, opening_fields, unscoped
+    from .ordinary_evidence import patterns as source_patterns, admission_fields, opening_fields, unscoped
     from .body_text import body_text
     fields=opening_fields(frame,record)
     if fields is not None:return fields
@@ -32,6 +32,8 @@ def statement_support(question, record):
                  text_of(body), re.I):
         return {'status': 'unsupported', 'spans': [],
                 'reason': 'Instructional or hypothetical source context is not factual evidence.'}
+    if frame.relation in {'admission_hours', 'admission_fee'}:
+        return admission_fields(frame, record)
     canonical_body=body_text(record.body_html);cursor=0
     for sentence in re.split(r'(?<=[.!?])\s+|\n+',canonical_body):
         raw=sentence.strip();line=normalize(raw)
@@ -159,7 +161,9 @@ def supported_answer(root, question, profile=None):
         if literal is not None:
             LE = OP
             practical = True  # Full question remains authoritative for exclusions.
-    if literal is None:
+    frame = parse(question) if literal is None else None
+    # A complete category-fee request is more specific than a generic amount.
+    if literal is None and (frame is None or frame.relation != 'admission_fee'):
         from . import relation_graph as RG
         literal = RG.parse(question)
         if literal is not None:
@@ -212,7 +216,6 @@ def supported_answer(root, question, profile=None):
                           'No eligible body statement supports the complete literal question.')
             out.support['reason'] = out.reason
         return out
-    frame = parse(question)
     canonical = frame.canonical if frame else question
     selected = answer(root, canonical, profile)
     out = SupportedAnswer(**selected.__dict__)

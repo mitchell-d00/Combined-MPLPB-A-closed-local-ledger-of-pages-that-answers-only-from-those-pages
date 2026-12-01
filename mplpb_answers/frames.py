@@ -28,6 +28,18 @@ def normalize(text):
 def parse(question):
     from .ordinary_questions import request
     proposal=request(question)
+    if proposal and proposal['kind'] == 'admission_fee':
+        entity = normalize(proposal['entity'])
+        category = normalize(proposal['category'])
+        return QuestionFrame('admission_fee', entity,
+                             f'what does {category} admission cost at {entity}', '',
+                             requested_value=category)
+    if proposal and proposal['kind'] == 'admission_hours':
+        entity = normalize(proposal['entity'])
+        if proposal.get('ticketless'):
+            return QuestionFrame('admission_hours', entity, f'can i enter {entity} without a ticket',
+                                 '', requested_value='without a ticket')
+        return QuestionFrame('admission_hours', entity, f'when can i enter {entity}', '')
     # A complete opening-time request is more specific than generic "what is".
     # Retain the original question on the index; this only proposes a relation.
     if proposal and proposal['kind']=='opening_time':

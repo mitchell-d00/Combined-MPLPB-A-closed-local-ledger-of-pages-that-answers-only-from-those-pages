@@ -1,6 +1,6 @@
 # MPLPB
 
-Last reviewed: 2026-11-30.
+Last reviewed: 2026-12-01.
 
 MPLPB keeps a local collection of documents and answers supported questions from
 their text. Each supported claim points back to a source passage. It is useful
@@ -16,15 +16,23 @@ leave unresolved.
 tool, dig into how it works, or just follow the evidence. Each route starts
 with what the reader came to do.
 
-- [**Use · Shamash**](docs/MPLPB.md) — try MPLPB, import documents, and check citations.
-- [**Experiment · Enki**](docs/EXPERIMENTAL_LAB.md) — inspect the implementation, run tests, and follow candidate repairs.
-- [**Look · Nabu**](https://nabu-observation-index.games-inc-5395.chatgpt.site/) — browse projects and trace results back to their evidence.
+- **Use** · [Shamash — Read the Ledger](docs/MPLPB.md) to install MPLPB, import documents, and check citations.
+- **Experiment** · [Enki — Build the Ledger](docs/EXPERIMENTAL_LAB.md) to implement changes, run experiments, and extend the tooling.
+- **Look** · [Nabu — Explore the Record](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to follow what happened and inspect the evidence.
 
 <a href="https://nabu-observation-index.games-inc-5395.chatgpt.site/"><img src="docs/assets/nabu-tablet.webp" alt="Cuneiform tablet illustration for Nabu" width="440"></a>
 
 [Inspect the evidence](docs/TESTING_APPARATUS.md) for frozen tests, results and custody. [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
 [Responsibility and distribution map](docs/RESPONSIBILITY_BOUNDARIES.md) · [Component map](docs/COMPONENT_MAP.md)
+
+## The reason for this research
+
+Walking the three paths lets you see whether information survives as MPLPB
+evolves under its own rules. The ledger keeps working, repairs change what
+it can do, and receipts preserve the source, revision, and limits of each
+result. Every experiment has a stopping point. Its results and failures
+give the next one a place to start. That is why the research continues.
 
 ## What can I do today?
 

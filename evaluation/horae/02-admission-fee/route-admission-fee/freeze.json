@@ -1,0 +1,78 @@
+{
+  "study": "HORAE-02B",
+  "baseline": "9a07872cebeef56de5638dc7ee27b0e1e943c9a7",
+  "fictional": true,
+  "source_time": "2026-12-01T00:00Z",
+  "profile": "internal",
+  "cases": [
+    {
+      "id": "REGRESSION-01",
+      "question": "How much is adult admission at Riverside Museum?",
+      "body": "Name: Riverside Museum\n\nAdult admission: $12.\n\nChild admission: $5.\n\nParking: $3.",
+      "not_for": "",
+      "expected": {
+        "diagnostic": "supported",
+        "ordinary": "admission_fee",
+        "graph": "additive_amount",
+        "selected": "admission_fee",
+        "citations": [
+          {
+            "quote": "Name: Riverside Museum",
+            "body_start": 0,
+            "body_end": 22
+          },
+          {
+            "quote": "Adult admission: $12.",
+            "body_start": 23,
+            "body_end": 44
+          }
+        ]
+      }
+    },
+    {
+      "id": "ADDITIVE-01",
+      "question": "How much archival sealant?",
+      "body": "Add two teaspoons of archival sealant before filing.",
+      "not_for": "",
+      "expected": {
+        "diagnostic": "supported",
+        "ordinary": null,
+        "graph": "additive_amount",
+        "selected": "additive_amount",
+        "citations": [
+          {
+            "quote": "Add two teaspoons of archival sealant before filing.",
+            "body_start": 0,
+            "body_end": 52
+          }
+        ]
+      }
+    },
+    {
+      "id": "QUALIFIER-01",
+      "question": "How much is adult admission at Riverside Museum if I bring a group?",
+      "body": "Name: Riverside Museum\n\nAdult admission: $12.\n\nChild admission: $5.\n\nParking: $3.",
+      "not_for": "",
+      "expected": {
+        "diagnostic": "interpretation_unsupported",
+        "ordinary": null,
+        "graph": null,
+        "selected": null,
+        "citations": []
+      }
+    },
+    {
+      "id": "ELIGIBILITY-01",
+      "question": "According to this source, how much is adult admission at Riverside Museum?",
+      "body": "Name: Riverside Museum\n\nAdult admission: $12.\n\nChild admission: $5.\n\nParking: $3.",
+      "not_for": "source",
+      "expected": {
+        "diagnostic": "restricted_or_unavailable",
+        "ordinary": "admission_fee",
+        "graph": null,
+        "selected": "admission_fee",
+        "citations": []
+      }
+    }
+  ]
+}

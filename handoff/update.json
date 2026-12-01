@@ -1,14 +1,16 @@
 {
-  "instruction": "Make this explicit like very Use, Experiment, Look makes a sprawling lab approachable. You can try the tool, dig into how it works, or just follow the evidence. Each route starts with what the reader came to do. Use common names and my fluff * Use · Shamash — try MPLPB, import documents, and check citations.\n* Experiment · Enki — inspect the implementation, run tests, and follow candidate repairs.\n* Look · Nabu — browse projects and trace results back to their evidence.",
-  "reviewed_on": "2026-11-30",
+  "instruction": "Something like this in Readme too , The reason for this research",
+  "reviewed_on": "2026-12-01",
   "scope": [
-    "The root README leads each route with the reader’s purpose and keeps the associated name."
+    "README introduces the three routes and explains the research goal of observing how information survives as MPLPB evolves."
   ],
   "validation": [
-    "Verified all three route destinations and confirmed the Nabu endpoint returned HTTP 200. All 13 native quickstart checks passed using the published installation ZIP."
+    "Verified all three route destinations and a successful response from Nabu. All 13 native quickstart checks passed using a fresh install from the published download."
   ],
   "limitations": [
-    "The quickstart check is a software replay. Human onboarding remains NOT_RUN."
+    "The quickstart check is software verification. Human onboarding is not measured by this run."
   ],
-  "next_steps": []
+  "next_steps": [
+    "Review the README wording and the hosted checks for PR #173."
+  ]
 }
