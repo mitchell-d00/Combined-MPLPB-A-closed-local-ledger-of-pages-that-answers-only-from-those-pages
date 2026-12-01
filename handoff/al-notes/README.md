@@ -476,3 +476,7 @@ the original score, and a contrast between opening time and visitor admission.
 
 [Note 0055](0055-sweeps-relation-phrase-map.md) starts Sweeps with visitor-entry
 wording and names its shared phrase map, Xaman Ek.
+
+[Note 0056](0056-xaman-ek-prior-synonym-work.md) reviews the earlier synonym,
+field form, and discovery studies for Xaman Ek. It records a focused replay
+and proposes a pinned Eye link for reviewing a phrase’s route to proof.

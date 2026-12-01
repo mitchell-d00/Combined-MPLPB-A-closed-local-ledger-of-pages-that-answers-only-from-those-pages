@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `34a182b075a767a1612ee4e18c28d716d5f08d42` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `edcb6949572540040df0f0a99da4d233c33b01d483ea59f76c8b10e52ea6089c`.
+Base commit: `bc3f5437981a794e50f3d301de49fffb0864ba50` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3b03eaa1cff82eb23b42c2b4ecde89be108d373aa85c43465df2ebf1616d0b02`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let’s spin Betty to fix those issues Billy noticed and find a broader fix. Call the series Sweeps like in tv. Appointments would be good too. And resedulings replanning. Xaman Ek as a map to it
+Also review past synonyms work. A eye could help. Betty is not spinning so give me full prompt when you finish
 
 ### Implemented scope
 
-- [Al Note 0055](handoff/al-notes/0055-sweeps-relation-phrase-map.md) starts Sweeps with a bounded visitor-entry repair and introduces Xaman Ek, the proposed synonym map covering schedules, dates, addresses, appointments, and changes to plans.
+- [Al Note 0056](handoff/al-notes/0056-xaman-ek-prior-synonym-work.md) reviews the prior synonym work for Sweeps and scopes one Xaman Ek Eye comparison based on a pinned inline link.
 
 ### Validation recorded
 
-- Read the existing synonym graph, exact-field aliases and ordinary question frames. Probed park, broadcast, presents and TV questions on the published CLI and retained their first diagnostics separately from Billy’s 7/8.
+- Replayed the persona synonym study with matching archived input digests and totals. All 41 focused synonym, graph, field alias, field form, and Dice Bag software checks passed.
 
 ### Limitations and blocked checks
 
-- The additional probes used inspected synthetic records. Sweeps implementation, independent transfer and appointment evaluation remain NOT_RUN.
+- The full historical, stress and live-source studies retain their original score records. The new replay uses inspected fixtures. Sweeps implementation and independent transfer remain NOT_RUN here.
 
 ### Next steps
 
-- Betty freezes one visitor-entry packet for Sweeps-01. Record the broader relations and close contrasts in a separate phrase-map comparison. Keep the original Outside result at its own pin.
+- Use the existing admission frame for Sweeps-01. Keep a separate pinned-link Eye comparison for reviewer navigation after first returns are stable. Preserve Billy’s 7/8 and all prior synonym results.
 
 ## Use this ZIP in your repository
 
