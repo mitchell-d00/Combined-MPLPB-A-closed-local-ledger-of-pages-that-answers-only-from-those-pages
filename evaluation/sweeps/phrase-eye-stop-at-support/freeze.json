@@ -1,0 +1,26 @@
+{
+  "run_id": "phrase-eye-stop-at-support-01",
+  "cases": [
+    "SS-01",
+    "SS-02",
+    "SS-03",
+    "SS-04"
+  ],
+  "case_count": 4,
+  "sessions": 4,
+  "read_budget_per_case": 3,
+  "pairs": 2,
+  "second_pair_order": "reverse",
+  "commitments": {
+    "deck.json": "ad16c0f2498608ce73c70912f977fb9dfbb772d63cc73287725ed2f1e97a968c",
+    "key.json": "ffdf52893144bbf80726d97f6b8996e33b3b93a7c3b4724a0d693c85586d29c6",
+    "rubric.json": "c0cb82d108c7a69ab48e4c660229ccb81931ef54e52316bd30c426b437f42ab0"
+  },
+  "assignment_sha256": "81c919ecf41ceeafa66ab8609f083a4364e6333b6fd4e33aea38fab551e2490d",
+  "gate": {
+    "judgments_per_arm": 8,
+    "exact_citation_sets_per_arm": 8,
+    "eye_full_decisive_no_later_in_every_pair_case": true,
+    "eye_strictly_fewer_total_trace_reads": true
+  }
+}
