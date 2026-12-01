@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b144d2caccc588780261535eeaf05f1ea9d60170` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `9d9c07dd3aaa9fdeb0b6cc5e74b1d9d5c560979615d977b846894471189233f2`.
+Base commit: `f93d2da76ed31f17eda82d2f54c69bd442c43f3a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `cb275d092f25010c75e0210ab9993b3b0a49bedd44bf0a722dc3599ecdf633d3`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,29 +15,41 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Horae-02B on draft #175. Give the existing complete fee frame priority over generic amount routing. Preserve the first 0/1 fresh result and run the new held question after candidate pinning.
+Betty, run the next three Eye sprint tests in order. Use one draft PR per test. Continue through the series without waiting for another prompt between tests.
+
+Eye sprint 03 — Wampus
+Can Reader Eye locate the one-citation-slot verification failure in both the released direct question and the held generic-adjunct candidate? Compare both retained failures with a successful return that had enough citation budget. Use public evidence and keep the held packet sealed.
+
+Eye sprint 04 — Charon
+Can an Eye help a fresh session select the correct resume point? Give reviewers a current handoff, a superseded instruction, and a correctly pinned historical result. Score whether they find the current checkpoint, cite its revision, and preserve the historical result’s scope.
+
+Eye sprint 05 — Tartarus
+Can an Eye help a reviewer identify which prerequisite stops a restore? Use dummy material. Compare a valid receipt with receipts for the wrong turn or role. Score the exact failed prerequisite and the valid control. Keep the real #168 packet sealed.
+
+For each PR, freeze the question, inputs, expected outcomes, and budget. Compare ordinary review with the same review plus the Eye. Record decisive evidence, final judgment, trace reads, Eye report reads, and elapsed time separately.
+
+Push and verify each completed checkpoint. Retain first results, failed attempts, exact pins, and a resume command. Finish the applicable hosted checks before calling the PR complete. If a prerequisite is unavailable, record the exact blocker and continue to the next independent test.
+
+Leave the drafts open for Al’s review. Finish when all three PRs have a verified result or a documented blocker.
 
 ### Implemented scope
 
-- [Horae-02 Betty Note](evaluation/horae/02-admission-fee/BETTY_NOTE.md)
-- [Horae-02 results](evaluation/horae/02-admission-fee/RESULT.json)
-- [Horae-02B routing results](evaluation/horae/02-admission-fee/route-admission-fee/RESULT.json)
+- [Eye sprint 05 Betty Note](evaluation/eye-sprint/05-tartarus/BETTY_NOTE.md)
+- [First results](evaluation/eye-sprint/05-tartarus/RESULTS.md)
 
 ### Validation recorded
 
-- Baseline 31bedb4758bda1d4e47928988ce3222cfb9ceb6c, canonical freeze 3318cf38795fdc4ea888ab22281e97bb3100e4d0, candidate 4c218e84738112ab391df5a325bcfb076b8e9e67.
-- Exact development results 0/7 → 7/7. First fresh 0/1 with zero claims.
-- Seven Horae-01 native cases, three CLI order cases per mode and 104 related tests passed.
-- Pinned candidate b144d2caccc588780261535eeaf05f1ea9d60170 passed 4/4 routing cases and the new held question on its first run.
-- Seven Horae-02 cases, seven Horae-01 cases, three CLI order checks per mode and 113 related tests passed.
+- Frozen review inputs 215c72b2600574ac7946f60ce62589d4493c6a6f. Tested read-only report f93d2da76ed31f17eda82d2f54c69bd442c43f3a. Archived report and scorer reproduced.
+- The navigation gate missed its frozen criterion. Both arms used the same three-trace budget. Exact decisions 6/6 → 6/6. Decisive reads earlier for Eye in 0 matched reviews, earlier for traces alone in 0, and tied in 6.
 
 ### Limitations and blocked checks
 
-- Synthetic records and same-operator held question. The original Horae-02 first fresh miss remains recorded.
+- Same-operator preparation and scoring with four fresh Codex sessions. The study measures neither independent nor human review.
+- Reader and production execution did not change.
 
 ### Next steps
 
-- Review draft #175. The Betty Note records the exact route trace and replay commands.
+- Review this draft with Al. The linked Betty Note records the exact scoped resume commands.
 
 ## Use this ZIP in your repository
 

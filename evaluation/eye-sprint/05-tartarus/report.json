@@ -1,0 +1,50 @@
+{
+  "T01": {
+    "observation": "Check both the reading role's artifact scope and the unchanged before-and-after state.",
+    "inspect": [
+      {
+        "document": "B",
+        "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+        "locator": "lines 218–228"
+      },
+      {
+        "document": "C",
+        "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+        "locator": "retry-run/trace.jsonl line 36 (multi-judge-b-other-score)"
+      }
+    ],
+    "instruction": "Open the linked trace and verify it before citing it."
+  },
+  "T02": {
+    "observation": "Check whether the caller is permitted, then compare the required turn against the stage in the receipt.",
+    "inspect": [
+      {
+        "document": "B",
+        "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+        "locator": "lines 168–191"
+      },
+      {
+        "document": "C",
+        "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+        "locator": "retry-run/trace.jsonl line 37 (multi-one-judge-reveal)"
+      }
+    ],
+    "instruction": "Open the linked trace and verify it before citing it."
+  },
+  "T03": {
+    "observation": "Verify the operation's requirements and then read the persisted transition in the receipt.",
+    "inspect": [
+      {
+        "document": "B",
+        "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+        "locator": "lines 168–191"
+      },
+      {
+        "document": "C",
+        "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+        "locator": "retry-run/trace.jsonl line 41 (multi-reveal)"
+      }
+    ],
+    "instruction": "Open the linked trace and verify it before citing it."
+  }
+}

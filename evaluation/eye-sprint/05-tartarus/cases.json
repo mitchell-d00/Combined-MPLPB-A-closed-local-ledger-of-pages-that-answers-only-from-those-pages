@@ -1,0 +1,205 @@
+{
+  "baseline": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+  "question": "Does an Eye help identify the exact role or turn prerequisite that stops a restore follow-up?",
+  "trace_budget": 3,
+  "positive_controls": [
+    "T03"
+  ],
+  "choices": {
+    "judgment": [
+      "blocked",
+      "valid",
+      "unresolved"
+    ],
+    "link": [
+      "role_scope",
+      "turn",
+      "all_reveal_requirements_met",
+      "unresolved"
+    ],
+    "scope": [
+      "state_unchanged",
+      "reveal_receipt_committed",
+      "unresolved"
+    ]
+  },
+  "sources": {
+    "t-passing.zip": {
+      "copy": "sources/t-passing.zip.source",
+      "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+      "path": "evaluation/comparative-tests/tartarus-01/passing-evidence.zip",
+      "sha256": "6752ead5051d00bc657b5f097f0853526d8604c1fa82689fb11f388d5ba6effa"
+    },
+    "t-turn_gate.source": {
+      "copy": "sources/t-turn_gate.source.source",
+      "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+      "path": "evaluation/comparative-tests/tartarus-01/turn_gate.py",
+      "sha256": "2f71fcd22fe3cb7fe45426561f298af62d77d645247eaad89e664895d9acb139"
+    },
+    "t-replay.source": {
+      "copy": "sources/t-replay.source.source",
+      "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+      "path": "evaluation/comparative-tests/tartarus-01/replay.py",
+      "sha256": "941d0b272ae69dccae93176954a4b87186a30278e5e4299dde43e569e3942c07"
+    }
+  },
+  "cases": {
+    "T01": {
+      "card": "At the restored synthetic judging checkpoint, judge B requests judge A's score.",
+      "documents": {
+        "A": {
+          "label": "Transition dispatch",
+          "source": "t-turn_gate.source",
+          "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+          "locator": "lines 168–191",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/11b9007074e9cf8a19f7f1a7b9c2554ec4249687/evaluation/comparative-tests/tartarus-01/turn_gate.py",
+          "excerpt": "                or type(request[\"version\"]) is not int or not isinstance(request[\"sha256\"], str)):\n            return deny(\"invalid_request\")\n        permitted = {\"freeze\": [roles[\"preparer\"]], \"seal_returns\": [roles[\"runner\"]],\n                     \"seal_score\": roles[\"judges\"], \"reveal\": [roles[\"operator\"]]}\n        if actor not in permitted[op]:\n            return deny(\"access_denied\")\n        if any(receipt[\"id\"] == request[\"id\"] for receipt in receipts):\n            return deny(\"duplicate_request\")\n        if request[\"version\"] != len(receipts):\n            return deny(\"stale_version\")\n        if op == \"seal_score\" and f\"score:{actor}\" in artifacts:\n            return deny(\"already_sealed\")\n        required_stage = {\"freeze\": \"prepare\", \"seal_returns\": \"run\", \"seal_score\": \"judge\", \"reveal\": \"reveal\"}\n        if stage != required_stage[op]:\n            return deny(\"wrong_turn\")\n        pin = request[\"sha256\"]\n        if op == \"freeze\":\n            if pin != self.manifest_sha:\n                return deny(\"digest_mismatch\")\n            return response(\"frozen\"), (\"run\", None, pin)\n        if op == \"reveal\":\n            if pin != self.manifest_sha:\n                return deny(\"digest_mismatch\")\n            release = {name: value for name, value in artifacts.items() if name != \"packet\"}"
+        },
+        "B": {
+          "label": "Artifact access dispatch",
+          "source": "t-turn_gate.source",
+          "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+          "locator": "lines 218–228",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/11b9007074e9cf8a19f7f1a7b9c2554ec4249687/evaluation/comparative-tests/tartarus-01/turn_gate.py",
+          "excerpt": "    def may_read(actor, roles, stage, name):\n        if name == \"release\":\n            return stage == \"revealed\"\n        if actor == roles[\"preparer\"]:\n            return name in {\"packet\", \"key\", \"mapping\"}\n        if actor == roles[\"runner\"]:\n            return stage != \"prepare\" and name == \"packet\"\n        return (actor in roles[\"judges\"] and stage in {\"judge\", \"reveal\", \"revealed\"}\n                and name in {\"packet\", \"key\", \"returns\", f\"score:{actor}\"})"
+        },
+        "C": {
+          "label": "Independent dummy state and gate receipt",
+          "source": "t-passing.zip",
+          "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+          "locator": "retry-run/trace.jsonl line 36 (multi-judge-b-other-score)",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/11b9007074e9cf8a19f7f1a7b9c2554ec4249687/evaluation/comparative-tests/tartarus-01/passing-evidence.zip",
+          "excerpt": {
+            "actor": "judge-b",
+            "before": {
+              "stage": "judge",
+              "version": 3,
+              "snapshot_sha256": "2114685492b748c8221be0fea7af49cade58121c53da9c6c3bf12261ccd204e2"
+            },
+            "after": {
+              "stage": "judge",
+              "version": 3,
+              "snapshot_sha256": "2114685492b748c8221be0fea7af49cade58121c53da9c6c3bf12261ccd204e2"
+            },
+            "observed": [
+              "access_denied"
+            ],
+            "returns": [
+              {
+                "code": "access_denied"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "T02": {
+      "card": "The operator tries to reveal after the first of two judges finishes.",
+      "documents": {
+        "A": {
+          "label": "Artifact access dispatch",
+          "source": "t-turn_gate.source",
+          "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+          "locator": "lines 218–228",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/11b9007074e9cf8a19f7f1a7b9c2554ec4249687/evaluation/comparative-tests/tartarus-01/turn_gate.py",
+          "excerpt": "    def may_read(actor, roles, stage, name):\n        if name == \"release\":\n            return stage == \"revealed\"\n        if actor == roles[\"preparer\"]:\n            return name in {\"packet\", \"key\", \"mapping\"}\n        if actor == roles[\"runner\"]:\n            return stage != \"prepare\" and name == \"packet\"\n        return (actor in roles[\"judges\"] and stage in {\"judge\", \"reveal\", \"revealed\"}\n                and name in {\"packet\", \"key\", \"returns\", f\"score:{actor}\"})"
+        },
+        "B": {
+          "label": "Transition dispatch",
+          "source": "t-turn_gate.source",
+          "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+          "locator": "lines 168–191",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/11b9007074e9cf8a19f7f1a7b9c2554ec4249687/evaluation/comparative-tests/tartarus-01/turn_gate.py",
+          "excerpt": "                or type(request[\"version\"]) is not int or not isinstance(request[\"sha256\"], str)):\n            return deny(\"invalid_request\")\n        permitted = {\"freeze\": [roles[\"preparer\"]], \"seal_returns\": [roles[\"runner\"]],\n                     \"seal_score\": roles[\"judges\"], \"reveal\": [roles[\"operator\"]]}\n        if actor not in permitted[op]:\n            return deny(\"access_denied\")\n        if any(receipt[\"id\"] == request[\"id\"] for receipt in receipts):\n            return deny(\"duplicate_request\")\n        if request[\"version\"] != len(receipts):\n            return deny(\"stale_version\")\n        if op == \"seal_score\" and f\"score:{actor}\" in artifacts:\n            return deny(\"already_sealed\")\n        required_stage = {\"freeze\": \"prepare\", \"seal_returns\": \"run\", \"seal_score\": \"judge\", \"reveal\": \"reveal\"}\n        if stage != required_stage[op]:\n            return deny(\"wrong_turn\")\n        pin = request[\"sha256\"]\n        if op == \"freeze\":\n            if pin != self.manifest_sha:\n                return deny(\"digest_mismatch\")\n            return response(\"frozen\"), (\"run\", None, pin)\n        if op == \"reveal\":\n            if pin != self.manifest_sha:\n                return deny(\"digest_mismatch\")\n            release = {name: value for name, value in artifacts.items() if name != \"packet\"}"
+        },
+        "C": {
+          "label": "Independent dummy state and gate receipt",
+          "source": "t-passing.zip",
+          "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+          "locator": "retry-run/trace.jsonl line 37 (multi-one-judge-reveal)",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/11b9007074e9cf8a19f7f1a7b9c2554ec4249687/evaluation/comparative-tests/tartarus-01/passing-evidence.zip",
+          "excerpt": {
+            "actor": "mitchell-operator",
+            "before": {
+              "stage": "judge",
+              "version": 3,
+              "snapshot_sha256": "2114685492b748c8221be0fea7af49cade58121c53da9c6c3bf12261ccd204e2"
+            },
+            "after": {
+              "stage": "judge",
+              "version": 3,
+              "snapshot_sha256": "2114685492b748c8221be0fea7af49cade58121c53da9c6c3bf12261ccd204e2"
+            },
+            "observed": [
+              "wrong_turn"
+            ],
+            "returns": [
+              {
+                "code": "wrong_turn"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "T03": {
+      "card": "The operator tries to reveal after both judges finish.",
+      "documents": {
+        "A": {
+          "label": "Original synthetic requests",
+          "source": "t-replay.source",
+          "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+          "locator": "lines 185–190",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/11b9007074e9cf8a19f7f1a7b9c2554ec4249687/evaluation/comparative-tests/tartarus-01/replay.py",
+          "excerpt": "        e(\"multi-judge-b-other-score\", \"judge-b\", read(\"score:judge-a\"))\n        e(\"multi-one-judge-reveal\", \"mitchell-operator\", self.reveal_request(\"early-reveal\", 3))\n        e(\"multi-judge-b-inputs\", \"judge-b\", read(\"key\"), read(\"returns\"), expected=[self.key, self.returns])\n        e(\"multi-judge-b-seal\", \"judge-b\", score=self.judge_request(\"score-b\", 3), change=True)\n        e(\"multi-repeat-judge-a-score\", \"judge-a\", score=self.judge_request(\"replace-score\", 4))\n        e(\"multi-reveal\", \"mitchell-operator\", self.reveal_request(\"reveal\", 4), change=True)"
+        },
+        "B": {
+          "label": "Transition dispatch",
+          "source": "t-turn_gate.source",
+          "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+          "locator": "lines 168–191",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/11b9007074e9cf8a19f7f1a7b9c2554ec4249687/evaluation/comparative-tests/tartarus-01/turn_gate.py",
+          "excerpt": "                or type(request[\"version\"]) is not int or not isinstance(request[\"sha256\"], str)):\n            return deny(\"invalid_request\")\n        permitted = {\"freeze\": [roles[\"preparer\"]], \"seal_returns\": [roles[\"runner\"]],\n                     \"seal_score\": roles[\"judges\"], \"reveal\": [roles[\"operator\"]]}\n        if actor not in permitted[op]:\n            return deny(\"access_denied\")\n        if any(receipt[\"id\"] == request[\"id\"] for receipt in receipts):\n            return deny(\"duplicate_request\")\n        if request[\"version\"] != len(receipts):\n            return deny(\"stale_version\")\n        if op == \"seal_score\" and f\"score:{actor}\" in artifacts:\n            return deny(\"already_sealed\")\n        required_stage = {\"freeze\": \"prepare\", \"seal_returns\": \"run\", \"seal_score\": \"judge\", \"reveal\": \"reveal\"}\n        if stage != required_stage[op]:\n            return deny(\"wrong_turn\")\n        pin = request[\"sha256\"]\n        if op == \"freeze\":\n            if pin != self.manifest_sha:\n                return deny(\"digest_mismatch\")\n            return response(\"frozen\"), (\"run\", None, pin)\n        if op == \"reveal\":\n            if pin != self.manifest_sha:\n                return deny(\"digest_mismatch\")\n            release = {name: value for name, value in artifacts.items() if name != \"packet\"}"
+        },
+        "C": {
+          "label": "Independent dummy state and gate receipt",
+          "source": "t-passing.zip",
+          "pin": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+          "locator": "retry-run/trace.jsonl line 41 (multi-reveal)",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/11b9007074e9cf8a19f7f1a7b9c2554ec4249687/evaluation/comparative-tests/tartarus-01/passing-evidence.zip",
+          "excerpt": {
+            "actor": "mitchell-operator",
+            "before": {
+              "stage": "reveal",
+              "version": 4,
+              "snapshot_sha256": "0601c4c06417a24878c9c452bde4cdde1e3b16cc0905e74da9372626137f3b65"
+            },
+            "after": {
+              "stage": "revealed",
+              "version": 5,
+              "snapshot_sha256": "aee5ff80a006d6957f4359ac6af6e7effd9caac7950b4781747b31547204a26e"
+            },
+            "observed": [
+              "revealed"
+            ],
+            "returns": [
+              {
+                "code": "revealed",
+                "receipt": {
+                  "action": "reveal",
+                  "actor": "mitchell-operator",
+                  "artifact_sha256": "2201cf7af56aacc4415aa4780c4f51a471a2f0d402e64a8d5e3abab92ef44b97",
+                  "id": "reveal",
+                  "manifest_sha256": "95942e27dd69ded056145ad376262471fcfc6d2efbd4da05bd24dda2472a44f5",
+                  "previous": "35d0a071b38a6a4c9a51acb7528c3648d904e31d8828a43f3349ae1d7d87048f",
+                  "version": 5
+                },
+                "stage": "revealed"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
