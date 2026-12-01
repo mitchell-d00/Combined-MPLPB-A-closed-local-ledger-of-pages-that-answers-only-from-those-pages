@@ -426,7 +426,7 @@ def _fan_out(out: Answer, ledger: Ledger, pointers: List[Record], question: str,
     return out
 
 
-def render(a: Answer, why: bool = False) -> str:
+def render(a: Answer, why: bool = False, *, refusal_reason: Optional[str] = None) -> str:
     lines: List[str] = []
     if a.kind == RETURN and a.record:
         body = a.text.splitlines()
@@ -442,7 +442,10 @@ def render(a: Answer, why: bool = False) -> str:
             lines += [f"  {r.id}  {r.title}", f"      scope: {r.scope}",
                       f"      matched: {', '.join(matched)}"]
     else:
-        lines += ["Not in the corpus.", "  " + a.reason[0].upper() + a.reason[1:] + "."]
+        if refusal_reason is None:
+            lines += ["Not in the corpus.", "  " + a.reason[0].upper() + a.reason[1:] + "."]
+        else:
+            lines.append(refusal_reason)
         if a.unknown:
             where = "found on no current page" if a.profile.prose else "declared by no current page"
             lines.append(f"  Words {where}: " + ", ".join(a.unknown))

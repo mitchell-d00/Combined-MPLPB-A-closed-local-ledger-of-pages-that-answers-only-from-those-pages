@@ -59,26 +59,30 @@ def cmd_ask(args):
                 print('[{source_id} {hash}] {quote}'.format(**cite))
     elif args.answer_mode == 'strict':
         label = {'return':'SUPPORTED ANSWER', 'ambiguous':'AMBIGUOUS', 'not_in_corpus':'NO SUPPORTED ANSWER'}[data['kind']]
-        print(label+'\n'+(R.render(result.strict, why=args.why) if data['kind'] == result.strict.kind else result.contract['text'] or data['reason']))
-        if result.contract['diagnostic']['code'] == 'partial_procedure_evidence':
+        diagnostic = result.contract['diagnostic']
+        code = diagnostic['code']
+        refusal_reason = None
+        if data['kind'] == result.strict.kind == R.NOT_IN_CORPUS:
+            frame = result.strict.support.get('frame') or {}
+            if code == 'interpretation_unsupported' and not diagnostic.get('evidence_gap'):
+                refusal_reason = 'The strict reader couldn’t interpret this wording.'
+            elif code == 'evidence_not_established' and frame.get('relation') == 'admission_hours':
+                if frame.get('requested_value') == 'without a ticket':
+                    refusal_reason = 'The eligible sources don’t establish whether visitors can enter without a ticket.'
+                else:
+                    refusal_reason = 'The eligible sources don’t establish visitor admission hours.'
+        rendered = (R.render(result.strict, why=args.why, refusal_reason=refusal_reason)
+                    if data['kind'] == result.strict.kind else result.contract['text'] or data['reason'])
+        print(label + '\n' + rendered)
+        if code == 'partial_procedure_evidence':
             print(result.contract['text'])
         if result.contract['kind'] == 'conflict' and result.contract['claims']:
             for claim in result.contract['claims']:
                 for citation in claim['citations']:
                     print('[{source_id} {hash}] {quote}'.format(**citation))
         if result.strict.kind != 'return':
-            diagnostic = result.contract['diagnostic']
-            code = diagnostic['code']
-            message = diagnostic['message']
-            frame = result.strict.support.get('frame') or {}
-            if code == 'interpretation_unsupported' and not diagnostic.get('evidence_gap'):
-                message = 'The strict reader couldn’t interpret this wording.'
-            elif code == 'evidence_not_established' and frame.get('relation') == 'admission_hours':
-                if frame.get('requested_value') == 'without a ticket':
-                    message = 'The eligible sources don’t establish whether visitors can enter without a ticket.'
-                else:
-                    message = 'The eligible sources don’t establish visitor admission hours.'
-            print(f'Diagnostic: {code} — {message}')
+            detail = code if refusal_reason is not None else f"{code} — {diagnostic['message']}"
+            print(f'Diagnostic: {detail}')
         if result.contract['diagnostic'].get('evidence_gap'):
             for step in result.contract['diagnostic']['next_steps']:
                 print('Next: ' + step)
