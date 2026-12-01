@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `515d9fa0fae706d1e0939d74c6a0053e6af3e10a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `462fe7a38aa95f54de19d9f4930fe469c330935416fcee25e1c5d8baaa49d825`.
+Base commit: `5f8f2bd8256c89c3aa898a5b99085ebf67610c32` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `c9aed98b5919888780d478ad4f78bc8305a354a8ec230d144eebbf3348c54800`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Make that explicit survival evolution information
+Goal note and direction of iterating on explicit, verifiable rules against a frozen ledger.
 
 ### Implemented scope
 
-- [Survival and evolution of information](handoff/al-notes/README.md#subnote--survival-and-evolution-of-information) in the Al goals.
+- [Al Note 0051](handoff/al-notes/0051-auditable-symbolic-learning.md) and the matching Al goal.
 
 ### Validation recorded
 
-- Checked the three route descriptions against the pinned released README and the statement of goals against the current Al Notes.
+- Checked the documented Horae routing miss, bounded repair, held result, and release PR used in the example.
 
 ### Limitations and blocked checks
 
-- The subnote states the research goal and its evidence boundaries.
+- The note records a research direction. The example retains its pinned bounded scope.
 
 ### Next steps
 
-- Use the subnote when explaining how released behavior, bounded experiments, and the public evidence record support continued review.
+- Use Note 0051 to record the trigger, exact proof witnesses, preservation cases, and release receipt for each accepted reader-rule change.
 
 ## Use this ZIP in your repository
 

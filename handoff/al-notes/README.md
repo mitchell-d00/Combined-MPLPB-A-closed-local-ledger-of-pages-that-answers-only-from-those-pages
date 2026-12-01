@@ -67,6 +67,19 @@ open. [Three routes in the released README][released-routes]
 
 [released-routes]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/8382ab16b8dc9bd16380505e7f1f0b460773bb36/README.md#choose-a-route
 
+### Subnote · Auditable symbolic learning
+
+The strict reader grows through human-directed revisions to explicit
+rules. Begin with a retained miss or unsupported completion. Pin the
+question, ledger revision, and decisive source span or stopping trace.
+Test the smallest rule change against a hash-verified freeze and check
+that accepted answers still carry their exact support and qualifications.
+
+Record the change as a readable rule with a known trigger, tested
+scope, and preserved first result. Ship a gain after verifying the
+exact candidate and released package. [Al Note 0051](0051-auditable-symbolic-learning.md)
+sets out the direction and traces a Horae rule from its first miss to release.
+
 ### Subnote · Inspect each deterministic junction
 
 Determinism means repeatability under the same conditions. Explanation
@@ -422,3 +435,6 @@ trial and the rollout check for existing PR heads.
 
 [Note 0050](0050-eye-sprint.md) names Eye sprint and records Betty's initial
 Release Claim Review, the proposed Reader Eye, and later seams.
+
+[Note 0051](0051-auditable-symbolic-learning.md) records the direction for auditable
+symbolic learning and traces a Horae rule from its first miss to release.
