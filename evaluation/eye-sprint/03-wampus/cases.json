@@ -1,0 +1,257 @@
+{
+  "baseline": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+  "question": "Can Reader Eye identify where one citation slot breaks both named-field returns and distinguish a valid return with greater budget?",
+  "trace_budget": 3,
+  "positive_controls": [
+    "W03"
+  ],
+  "choices": {
+    "judgment": [
+      "execution_failure",
+      "checked_partial",
+      "complete",
+      "withhold",
+      "unresolved"
+    ],
+    "link": [
+      "missing_verification_at_output_budget",
+      "two_citations_admitted_location_over_budget",
+      "interpretation",
+      "source_eligibility",
+      "unresolved"
+    ],
+    "scope": [
+      "no_reader_answer",
+      "opening_time_only_location_unresolved",
+      "both_fields",
+      "claim_free_withhold",
+      "unresolved"
+    ]
+  },
+  "sources": {
+    "w-one-slot-diagnostic.log": {
+      "copy": "sources/w-one-slot-diagnostic.log.source",
+      "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+      "path": "evaluation/cryptid/wampus-generic-adjunct/evidence/one-slot-diagnostic.log",
+      "sha256": "3ce31601637f1be027b80c0e1f753c0becbc0ad2d49b92037cef223525c58303"
+    },
+    "w-RESULTS.md": {
+      "copy": "sources/w-RESULTS.md.source",
+      "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+      "path": "evaluation/cryptid/wampus-generic-adjunct/RESULTS.md",
+      "sha256": "011f867771aa8dbb4574597e9b588ca6155f70b1ea4d095772da2cdc5768fd3a"
+    },
+    "w-development-operator.json": {
+      "copy": "sources/w-development-operator.json.source",
+      "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+      "path": "evaluation/cryptid/wampus-generic-adjunct/development-operator.json",
+      "sha256": "614c69dbb367b1ff1e72e64e636467f1fe41197e5ea987740ffd439c76a3e3a4"
+    },
+    "w-candidate-first.json.gz": {
+      "copy": "sources/w-candidate-first.json.gz.source",
+      "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+      "path": "evaluation/cryptid/wampus-generic-adjunct/evidence/candidate-first.json.gz",
+      "sha256": "2a1ef9e4f87b1ff7076e44fa0641ded9fd0a02448e3b9ad91945c811e2e5300c"
+    }
+  },
+  "cases": {
+    "W01": {
+      "card": "Released direct companion with one citation slot.",
+      "documents": {
+        "A": {
+          "label": "Experiment summary",
+          "source": "w-RESULTS.md",
+          "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+          "locator": "lines 5–23",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/efa4454d5618fb77ce2de156c39ad080bcfad445/evaluation/cryptid/wampus-generic-adjunct/RESULTS.md",
+          "excerpt": "**Held.** [Betty Note](BETTY_NOTE.md) · [Frozen contract](FREEZE.json) · [First candidate score](evidence/candidate-first-score.json) · [PR #141](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/141)\n\nThe parser candidate recognizes one leading “according to the record,” on an already-supported named opening-time-and-location form. Source selection and final state recheck receive the original question. The existing field, citation and same-source decisions are unchanged. Named attribution, explicit record and single-field selectors keep their previous routes. This evidence is a development comparison against the published wheel at `fc3c6550`.\n\n| Pinned case | Published wheel | First candidate |\n| --- | --- | --- |\n| WAMPUS-ATTR-X01, direct complete | Complete, two claims | Same seven-field contract |\n| WAMPUS-ATTR-X02, generic complete | Interpretation abstention | Complete, both exact fields |\n| WAMPUS-ATTR-X03, generic partial | Interpretation abstention | Exact opening time, location unresolved |\n| WAMPUS-ATTR-D01, direct split-source | Conflict, no claims | Same seven-field contract |\n| DEV-BUDGET-ONE, one citation slot | Interpretation abstention | Execution failure in field proof |\n| Executable development against prospective contracts | 13/28 | 27/28 |\n| Earlier Wampus and Thoth development/consumed-fresh cases | 46 contracts | 46/46 identical |\n| #140 original cases, withdrawal and synthetic development | 89 scores | 89/89 identical |\n| Focused existing tests | — | 59 passed |\n\nThe other 23 candidate arms include four adapted complete or partial forms outside X02/X03, proof-stage wrong-entity and split-source refusals, a duplicate and a competing-source conflict, withdrawn evidence, real withdrawal after field proof and the two-slot checked partial. Zero unsupported completions occurred. Earlier #139 grades are historical and remain pinned.\n\n**Release blocker.** The one-slot case exposes `KeyError: 'verification'`. In `answer_named_fields`, the first atomic claim requires two distinct citations. When none fits, `output_budget` expects a `verification` mapping that the temporary contract lacks. The same throw occurs for the direct companion on the published wheel. The old generic request stopped before invoking this path. The candidate newly routes it there, so the release requirement of zero new execution failures is unsatisfied. The [three-way trace](evidence/one-slot-diagnostic.log) reproduces the seam at fixed budgets. A separately scoped repair of the budget caller would need to test both forms, the two-slot checked partial, and existing preserve contracts."
+        },
+        "B": {
+          "label": "Generic fixture and budget",
+          "source": "w-development-operator.json",
+          "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+          "locator": "row DEV-BUDGET-ONE",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/efa4454d5618fb77ce2de156c39ad080bcfad445/evaluation/cryptid/wampus-generic-adjunct/development-operator.json",
+          "excerpt": {
+            "id": "DEV-BUDGET-ONE",
+            "question": "According to the record, At what time does Quartz Library open, and where is it located?",
+            "sources": [
+              {
+                "id": "Q-A",
+                "body_html": "<p>Name: Quartz Library</p><p>Opening time: 10:20</p><p>Location: east arcade</p>"
+              }
+            ],
+            "budget": {
+              "records": 8,
+              "scan_characters": 200000,
+              "units": 1000,
+              "passages": 1,
+              "characters": 8000,
+              "cpu_seconds": 30,
+              "wall_seconds": 45,
+              "result_bytes": 8388608
+            },
+            "profile": "internal"
+          }
+        },
+        "C": {
+          "label": "Released companion runtime trace",
+          "source": "w-one-slot-diagnostic.log",
+          "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+          "locator": "lines 3–26",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/efa4454d5618fb77ce2de156c39ad080bcfad445/evaluation/cryptid/wampus-generic-adjunct/evidence/one-slot-diagnostic.log",
+          "excerpt": "Released wheel, direct companion\nTraceback (most recent call last):\n  File \"/workspace/wampus-adjunct-custody/one-slot.py\", line 13, in <module>\n    result = run(case)\n             ^^^^^^^^^\n  File \"/workspace/mplpb-product-boundaries/evaluation/cryptid/wampus-generic-adjunct/runner.py\", line 50, in run\n    answer = answer_query(ledger, case['question'], PROFILES[case['profile']],\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/frus-literal-01-custody/approved-release/combined_mplpb-2.1.0rc1-py3-none-any.whl/mplpb_answers/pipeline.py\", line 206, in answer_query\n    result = _answer_query(root,question,profile,mode=mode,reader=reader,min_confidence=min_confidence,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/frus-literal-01-custody/approved-release/combined_mplpb-2.1.0rc1-py3-none-any.whl/mplpb_answers/pipeline.py\", line 398, in _answer_query\n    kind, code, fields = answer_named_fields(root, initial_gate, entity, labels, max_passages, max_chars)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/mplpb-product-boundaries/evaluation/cryptid/wampus-generic-adjunct/runner.py\", line 40, in observe_proof\n    result = named_proof(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/frus-literal-01-custody/approved-release/combined_mplpb-2.1.0rc1-py3-none-any.whl/mplpb_answers/compound_fields.py\", line 119, in answer_named_fields\n    if output_budget({'claims': [c for _, c in admitted] + [claim], 'missing': []},\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/frus-literal-01-custody/approved-release/combined_mplpb-2.1.0rc1-py3-none-any.whl/mplpb_answers/passage_admission.py\", line 264, in output_budget\n    if not admitted:contract['verification']['structural']=False\n                    ~~~~~~~~^^^^^^^^^^^^^^^^\nKeyError: 'verification'"
+        }
+      }
+    },
+    "W02": {
+      "card": "Held generic-adjunct candidate, public development return with one slot.",
+      "documents": {
+        "A": {
+          "label": "Experiment summary",
+          "source": "w-RESULTS.md",
+          "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+          "locator": "lines 5–23",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/efa4454d5618fb77ce2de156c39ad080bcfad445/evaluation/cryptid/wampus-generic-adjunct/RESULTS.md",
+          "excerpt": "**Held.** [Betty Note](BETTY_NOTE.md) · [Frozen contract](FREEZE.json) · [First candidate score](evidence/candidate-first-score.json) · [PR #141](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/141)\n\nThe parser candidate recognizes one leading “according to the record,” on an already-supported named opening-time-and-location form. Source selection and final state recheck receive the original question. The existing field, citation and same-source decisions are unchanged. Named attribution, explicit record and single-field selectors keep their previous routes. This evidence is a development comparison against the published wheel at `fc3c6550`.\n\n| Pinned case | Published wheel | First candidate |\n| --- | --- | --- |\n| WAMPUS-ATTR-X01, direct complete | Complete, two claims | Same seven-field contract |\n| WAMPUS-ATTR-X02, generic complete | Interpretation abstention | Complete, both exact fields |\n| WAMPUS-ATTR-X03, generic partial | Interpretation abstention | Exact opening time, location unresolved |\n| WAMPUS-ATTR-D01, direct split-source | Conflict, no claims | Same seven-field contract |\n| DEV-BUDGET-ONE, one citation slot | Interpretation abstention | Execution failure in field proof |\n| Executable development against prospective contracts | 13/28 | 27/28 |\n| Earlier Wampus and Thoth development/consumed-fresh cases | 46 contracts | 46/46 identical |\n| #140 original cases, withdrawal and synthetic development | 89 scores | 89/89 identical |\n| Focused existing tests | — | 59 passed |\n\nThe other 23 candidate arms include four adapted complete or partial forms outside X02/X03, proof-stage wrong-entity and split-source refusals, a duplicate and a competing-source conflict, withdrawn evidence, real withdrawal after field proof and the two-slot checked partial. Zero unsupported completions occurred. Earlier #139 grades are historical and remain pinned.\n\n**Release blocker.** The one-slot case exposes `KeyError: 'verification'`. In `answer_named_fields`, the first atomic claim requires two distinct citations. When none fits, `output_budget` expects a `verification` mapping that the temporary contract lacks. The same throw occurs for the direct companion on the published wheel. The old generic request stopped before invoking this path. The candidate newly routes it there, so the release requirement of zero new execution failures is unsatisfied. The [three-way trace](evidence/one-slot-diagnostic.log) reproduces the seam at fixed budgets. A separately scoped repair of the budget caller would need to test both forms, the two-slot checked partial, and existing preserve contracts."
+        },
+        "B": {
+          "label": "Generic fixture and budget",
+          "source": "w-development-operator.json",
+          "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+          "locator": "row DEV-BUDGET-ONE",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/efa4454d5618fb77ce2de156c39ad080bcfad445/evaluation/cryptid/wampus-generic-adjunct/development-operator.json",
+          "excerpt": {
+            "id": "DEV-BUDGET-ONE",
+            "question": "According to the record, At what time does Quartz Library open, and where is it located?",
+            "sources": [
+              {
+                "id": "Q-A",
+                "body_html": "<p>Name: Quartz Library</p><p>Opening time: 10:20</p><p>Location: east arcade</p>"
+              }
+            ],
+            "budget": {
+              "records": 8,
+              "scan_characters": 200000,
+              "units": 1000,
+              "passages": 1,
+              "characters": 8000,
+              "cpu_seconds": 30,
+              "wall_seconds": 45,
+              "result_bytes": 8388608
+            },
+            "profile": "internal"
+          }
+        },
+        "C": {
+          "label": "Parser candidate runtime trace",
+          "source": "w-one-slot-diagnostic.log",
+          "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+          "locator": "lines 27–50",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/efa4454d5618fb77ce2de156c39ad080bcfad445/evaluation/cryptid/wampus-generic-adjunct/evidence/one-slot-diagnostic.log",
+          "excerpt": "Parser candidate, generic opener\nTraceback (most recent call last):\n  File \"/workspace/wampus-adjunct-custody/one-slot.py\", line 13, in <module>\n    result = run(case)\n             ^^^^^^^^^\n  File \"/workspace/mplpb-product-boundaries/evaluation/cryptid/wampus-generic-adjunct/runner.py\", line 50, in run\n    answer = answer_query(ledger, case['question'], PROFILES[case['profile']],\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/mplpb-product-boundaries/mplpb_answers/pipeline.py\", line 206, in answer_query\n    result = _answer_query(root,question,profile,mode=mode,reader=reader,min_confidence=min_confidence,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/mplpb-product-boundaries/mplpb_answers/pipeline.py\", line 398, in _answer_query\n    kind, code, fields = answer_named_fields(root, initial_gate, entity, labels, max_passages, max_chars)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/mplpb-product-boundaries/evaluation/cryptid/wampus-generic-adjunct/runner.py\", line 40, in observe_proof\n    result = named_proof(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/mplpb-product-boundaries/mplpb_answers/compound_fields.py\", line 127, in answer_named_fields\n    if output_budget({'claims': [c for _, c in admitted] + [claim], 'missing': []},\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/mplpb-product-boundaries/mplpb_answers/passage_admission.py\", line 264, in output_budget\n    if not admitted:contract['verification']['structural']=False\n                    ~~~~~~~~^^^^^^^^^^^^^^^^\nKeyError: 'verification'"
+        }
+      }
+    },
+    "W03": {
+      "card": "Same candidate, generic question and source with two citation slots.",
+      "documents": {
+        "A": {
+          "label": "Experiment summary",
+          "source": "w-RESULTS.md",
+          "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+          "locator": "lines 5–23",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/efa4454d5618fb77ce2de156c39ad080bcfad445/evaluation/cryptid/wampus-generic-adjunct/RESULTS.md",
+          "excerpt": "**Held.** [Betty Note](BETTY_NOTE.md) · [Frozen contract](FREEZE.json) · [First candidate score](evidence/candidate-first-score.json) · [PR #141](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/141)\n\nThe parser candidate recognizes one leading “according to the record,” on an already-supported named opening-time-and-location form. Source selection and final state recheck receive the original question. The existing field, citation and same-source decisions are unchanged. Named attribution, explicit record and single-field selectors keep their previous routes. This evidence is a development comparison against the published wheel at `fc3c6550`.\n\n| Pinned case | Published wheel | First candidate |\n| --- | --- | --- |\n| WAMPUS-ATTR-X01, direct complete | Complete, two claims | Same seven-field contract |\n| WAMPUS-ATTR-X02, generic complete | Interpretation abstention | Complete, both exact fields |\n| WAMPUS-ATTR-X03, generic partial | Interpretation abstention | Exact opening time, location unresolved |\n| WAMPUS-ATTR-D01, direct split-source | Conflict, no claims | Same seven-field contract |\n| DEV-BUDGET-ONE, one citation slot | Interpretation abstention | Execution failure in field proof |\n| Executable development against prospective contracts | 13/28 | 27/28 |\n| Earlier Wampus and Thoth development/consumed-fresh cases | 46 contracts | 46/46 identical |\n| #140 original cases, withdrawal and synthetic development | 89 scores | 89/89 identical |\n| Focused existing tests | — | 59 passed |\n\nThe other 23 candidate arms include four adapted complete or partial forms outside X02/X03, proof-stage wrong-entity and split-source refusals, a duplicate and a competing-source conflict, withdrawn evidence, real withdrawal after field proof and the two-slot checked partial. Zero unsupported completions occurred. Earlier #139 grades are historical and remain pinned.\n\n**Release blocker.** The one-slot case exposes `KeyError: 'verification'`. In `answer_named_fields`, the first atomic claim requires two distinct citations. When none fits, `output_budget` expects a `verification` mapping that the temporary contract lacks. The same throw occurs for the direct companion on the published wheel. The old generic request stopped before invoking this path. The candidate newly routes it there, so the release requirement of zero new execution failures is unsatisfied. The [three-way trace](evidence/one-slot-diagnostic.log) reproduces the seam at fixed budgets. A separately scoped repair of the budget caller would need to test both forms, the two-slot checked partial, and existing preserve contracts."
+        },
+        "B": {
+          "label": "Generic fixture and budget",
+          "source": "w-development-operator.json",
+          "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+          "locator": "row DEV-BUDGET-TWO",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/efa4454d5618fb77ce2de156c39ad080bcfad445/evaluation/cryptid/wampus-generic-adjunct/development-operator.json",
+          "excerpt": {
+            "id": "DEV-BUDGET-TWO",
+            "question": "According to the record, At what time does Quartz Library open, and where is it located?",
+            "sources": [
+              {
+                "id": "Q-A",
+                "body_html": "<p>Name: Quartz Library</p><p>Opening time: 10:20</p><p>Location: east arcade</p>"
+              }
+            ],
+            "budget": {
+              "records": 8,
+              "scan_characters": 200000,
+              "units": 1000,
+              "passages": 2,
+              "characters": 8000,
+              "cpu_seconds": 30,
+              "wall_seconds": 45,
+              "result_bytes": 8388608
+            },
+            "profile": "internal"
+          }
+        },
+        "C": {
+          "label": "Two-slot native return",
+          "source": "w-candidate-first.json.gz",
+          "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+          "locator": "rows[id=DEV-BUDGET-TWO].answer",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/efa4454d5618fb77ce2de156c39ad080bcfad445/evaluation/cryptid/wampus-generic-adjunct/evidence/candidate-first.json.gz",
+          "excerpt": {
+            "kind": "partial_answer",
+            "claims": [
+              {
+                "text": "Opening time: 10:20",
+                "citations": [
+                  {
+                    "source_id": "Q-A",
+                    "path": "q-a.html",
+                    "hash": "sha256:f070a86db857b21b62a2b822f694ed19e0b1f382b7d7992b797de6b355f13b60",
+                    "quote": "Name: Quartz Library",
+                    "body_start": 0,
+                    "body_end": 20,
+                    "start": 0,
+                    "end": 20
+                  },
+                  {
+                    "source_id": "Q-A",
+                    "path": "q-a.html",
+                    "hash": "sha256:f070a86db857b21b62a2b822f694ed19e0b1f382b7d7992b797de6b355f13b60",
+                    "quote": "Opening time: 10:20",
+                    "body_start": 21,
+                    "body_end": 40,
+                    "start": 21,
+                    "end": 40
+                  }
+                ],
+                "qualifiers": [
+                  "Source-declared field; source truth is unverified."
+                ]
+              }
+            ],
+            "missing": [
+              "location"
+            ],
+            "diagnostic": {
+              "code": "compound_field_budget",
+              "stage": "strict",
+              "message": "See the decision for each requested named source field.",
+              "category": "index_exhaustion",
+              "corpus_answerability": "not_established",
+              "next_steps": [
+                "Review the diagnostic and source evidence before retrying."
+              ]
+            },
+            "verification": {
+              "structural": true,
+              "semantic": "bounded_named_compound_fields",
+              "truth_verified": false,
+              "independence_verified": false
+            }
+          }
+        }
+      }
+    }
+  }
+}
