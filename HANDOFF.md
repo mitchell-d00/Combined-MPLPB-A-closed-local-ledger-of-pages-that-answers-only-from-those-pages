@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `89409a687deb1eaedb184bd0c06715fa6309df3a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `679925a4811d828e7bbc17bd6d26e7678d7d0f2cb0f51690353f36e06d117fd9`.
+Base commit: `02b7ab17524f77a7f736ff6b2b01e17d2d7ac74d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `6f481d6181cb20348500e4a6017df167bd93f5b326d8c4d6bf0c1f5d111b57b0`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -42,6 +42,8 @@ values. Lock the score and wait for Mitchell’s reveal instruction.
 Push the freeze and resume instructions before the live run. Preserve
 the first result and stop at the scored outcome or a named blocker.
 
+1fef807e079025d80f2efd94a830dc59ab4c0af18251b011caad7fc23bd7006a
+
 ### Implemented scope
 
 - [Room to Save a Read](evaluation/sweeps/phrase-eye-room-to-save-read/BETTY_NOTE.md) is a separate draft stacked on PR #187 to reuse its committed gateways. The new cases, witnesses, judge key and assignment are frozen before live access.
@@ -52,14 +54,15 @@ the first result and stop at the scored outcome or a named blocker.
 - Four cases, paired orders, identical trace lists and private commitments are frozen. The Blind Tartarus return-ZIP verifier is pinned.
 - The freeze read back from GitHub before access. A fresh file-only dummy judge round-tripped the two ZIPs. The wrong return digest was rejected before extraction, and the correct score seal read back at version 3.
 - Four fresh subjects sealed all 16 first returns directly and reconciled their receipts. The judge ZIP and its member digests verified. The live endpoint is awaiting claim at version 2.
+- Both live ZIP digests and the exact run, judge and 32 Boolean grade bindings verified. The unchanged judge-authored score sealed at Tartarus version 3 and read back from a fresh client.
 
 ### Limitations and blocked checks
 
-- The dummy relay used a fresh file-only judge session on the same Cloud. Live judgment and the returned score ZIP are pending. Mode assignments, key and read logs remain private.
+- The raw judge capsule, score ZIP, grades, mapping and trace logs remain in private custody. Arm results await Mitchell’s separate reveal instruction.
 
 ### Next steps
 
-- Give Mitchell the blind judge ZIP and digest, then wait for the live score ZIP and its separately supplied SHA-256. Verify before lock. Wait for separate reveal authorization before joining any grades to modes.
+- Await explicit authorization to reveal the Room to Save a Read mode mapping for PR #188 before joining its locked grades to modes or read logs.
 
 ## Use this ZIP in your repository
 

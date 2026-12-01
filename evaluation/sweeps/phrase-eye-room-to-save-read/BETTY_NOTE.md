@@ -65,3 +65,17 @@ python "$TARTARUS_CLIENT" "$JUDGE_ENDPOINT" submit "$PRIVATE_SCORE" \
   --sha256 "$VERIFIED_SCORE_SHA256" --archive-sha256 "$JUDGE_SHA256"
 python "$TARTARUS_CLIENT" "$JUDGE_ENDPOINT" resume
 ```
+
+
+## Live score locked
+
+Mitchell supplied the first score ZIP and its SHA-256. The pinned verifier
+checked both archive hashes, exact ZIP membership, the run and judge IDs,
+and all 32 Boolean grade fields against the original neutral template.
+Betty submitted the unchanged score bytes through the original Tartarus
+judge turn. A fresh client returned the identical [version 3 score seal](SCORE-SEAL.json).
+
+The two-ZIP relay has now reached a live locked score. The returned
+archive and raw score remain in private custody. Mode assignments and
+trace logs remain separate from the locked grades. The next checkpoint
+requires Mitchell's explicit reveal direction.

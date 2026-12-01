@@ -10,7 +10,7 @@ Last reviewed: 2026-12-01.
 
 [Horae-02](../evaluation/horae/02-admission-fee/BETTY_NOTE.md). Horae-02 passed 7/7 development contracts. The first fresh wording withheld at a generic amount parser that bypassed the fee verifier. Horae-01 passed all seven native and three CLI preservation cases. Horae-02B recovered the known fee route, passed 4/4 routing checks and 1/1 separately held, and preserved all original contracts. Horae-02’s first fresh result remains 0/1.
 
-[Phrase Eye · Room to Save a Read](../evaluation/sweeps/phrase-eye-room-to-save-read/BETTY_NOTE.md) freezes four new trace reviews and a Blind Tartarus two-ZIP relay. Its live outcome is pending.
+[Phrase Eye · Room to Save a Read](../evaluation/sweeps/phrase-eye-room-to-save-read/BETTY_NOTE.md) sealed 16 first returns. Both live ZIPs verified and the exact score locked at Tartarus version 3. Reveal and arm metrics are pending. [Score seal](../evaluation/sweeps/phrase-eye-room-to-save-read/SCORE-SEAL.json)
 
 [Phrase Eye · Stop at Support](../evaluation/sweeps/phrase-eye-stop-at-support/RESULTS.md) missed the frozen gate after Mitchell authorized reveal. Traces alone earned 7/8 judgments and the inline arm earned 8/8. Both earned 8/8 exact citation sets and tied at 12 reads with all eight decisive positions tied. [Blind Tartarus · Two-ZIP Method](TARTARUS_BLIND_REVIEW.md#two-zip-method) · [Reveal receipt](../evaluation/sweeps/phrase-eye-stop-at-support/REVEAL-RECEIPT.json)
 
