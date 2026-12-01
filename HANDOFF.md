@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `bc3f5437981a794e50f3d301de49fffb0864ba50` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `3b03eaa1cff82eb23b42c2b4ecde89be108d373aa85c43465df2ebf1616d0b02`.
+Base commit: `506de860617986896242b0086dab81d68cdb674f` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3e7c27dd4ff241d8425bb48742592af660dabb7d798ccb40ed3c8756973a22bb`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Also review past synonyms work. A eye could help. Betty is not spinning so give me full prompt when you finish
+I agree note path for our sweeps and the two new gods
 
 ### Implemented scope
 
-- [Al Note 0056](handoff/al-notes/0056-xaman-ek-prior-synonym-work.md) reviews the prior synonym work for Sweeps and scopes one Xaman Ek Eye comparison based on a pinned inline link.
+- [Al Note 0057](handoff/al-notes/0057-sweeps-xaman-ek-wepwawet.md) records the Sweeps sequence and the proposed Xaman Ek and Wepwawet handoffs to native proof.
 
 ### Validation recorded
 
-- Replayed the persona synonym study with matching archived input digests and totals. All 41 focused synonym, graph, field alias, field form, and Dice Bag software checks passed.
+- Checked the new path against Al Notes 0055 and 0056, Billy’s preserved score, and the recorded qualifier controls.
 
 ### Limitations and blocked checks
 
-- The full historical, stress and live-source studies retain their original score records. The new replay uses inspected fixtures. Sweeps implementation and independent transfer remain NOT_RUN here.
+- The note records the proposed path. The Wepwawet and Eye comparisons and fresh transfer remain NOT_RUN at publication.
 
 ### Next steps
 
-- Use the existing admission frame for Sweeps-01. Keep a separate pinned-link Eye comparison for reviewer navigation after first returns are stable. Preserve Billy’s 7/8 and all prior synonym results.
+- Start with Sweeps-01 and the existing admission verifier. Freeze the separate Wepwawet comparison before running it, then test an Eye link after stable traces are available.
 
 ## Use this ZIP in your repository
 
