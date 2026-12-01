@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `938acfc68ce61f6bd13937f87107ff607d3fc33e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `929fa41b1fa9179dd813b5066733617d85929965f3b90c052da33bf1d7095331`.
+Base commit: `34a182b075a767a1612ee4e18c28d716d5f08d42` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `edcb6949572540040df0f0a99da4d233c33b01d483ea59f76c8b10e52ea6089c`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Note he contacted me I thanked him for the data but that’s all I know of him
+Let’s spin Betty to fix those issues Billy noticed and find a broader fix. Call the series Sweeps like in tv. Appointments would be good too. And resedulings replanning. Xaman Ek as a map to it
 
 ### Implemented scope
 
-- [Al Note 0054](handoff/al-notes/0054-billy-outside-shamash-cli.md) records Billy’s Outside use of the released CLI, his initiating DM and Mitchell’s acknowledgment, and the preserved first score.
+- [Al Note 0055](handoff/al-notes/0055-sweeps-relation-phrase-map.md) starts Sweeps with a bounded visitor-entry repair and introduces Xaman Ek, the proposed synonym map covering schedules, dates, addresses, appointments, and changes to plans.
 
 ### Validation recorded
 
-- Reproduced all eight outcomes and 61 reader-module digests from a fresh install of the published native ZIP. The extra admission contrast isolates the unsupported wording with explicit eligible admission evidence present.
+- Read the existing synonym graph, exact-field aliases and ordinary question frames. Probed park, broadcast, presents and TV questions on the published CLI and retained their first diagnostics separately from Billy’s 7/8.
 
 ### Limitations and blocked checks
 
-- The first report covers eight questions on three synthetic documents. The contact and preparation history is reported. The replay recreated the ledger and verified the recorded CLI behavior.
+- The additional probes used inspected synthetic records. Sweeps implementation, independent transfer and appointment evaluation remain NOT_RUN.
 
 ### Next steps
 
-- Use the Outside result and admission contrast as pinned inputs when selecting a follow-up Shamash wording repair. Keep Billy’s first 7/8 under his original rubric.
+- Betty freezes one visitor-entry packet for Sweeps-01. Record the broader relations and close contrasts in a separate phrase-map comparison. Keep the original Outside result at its own pin.
 
 ## Use this ZIP in your repository
 

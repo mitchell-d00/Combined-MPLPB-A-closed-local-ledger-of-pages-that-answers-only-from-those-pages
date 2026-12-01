@@ -473,3 +473,6 @@ matched comparison at the smallest source cap that fits the required witnesses.
 
 [Note 0054](0054-billy-outside-shamash-cli.md) records Billy’s Outside CLI use,
 the original score, and a contrast between opening time and visitor admission.
+
+[Note 0055](0055-sweeps-relation-phrase-map.md) starts Sweeps with visitor-entry
+wording and names its shared phrase map, Xaman Ek.
