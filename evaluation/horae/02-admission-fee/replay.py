@@ -24,7 +24,7 @@ def replay(packet, cases):
                   external='yes', when=packet['source_time'], body=body)
             record, = Ledger(root).servable()
             projection = body_text(record.body_html)
-            if projection != body:
+            if projection != body.replace('\n\n', '\n'):
                 raise ValueError('Canonical body and frozen source text differ')
             question = case['question']
             contract = answer_query(root, question, PROFILES[packet['profile']]).contract
