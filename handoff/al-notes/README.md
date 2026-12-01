@@ -438,3 +438,6 @@ Release Claim Review, the proposed Reader Eye, and later seams.
 
 [Note 0051](0051-auditable-symbolic-learning.md) records the direction for auditable
 symbolic learning and traces a Horae rule from its first miss to release.
+
+[Note 0052](0052-argus-deep.md) names Argus Deep and scopes a common-budget pilot
+for inspecting explicit documentary references.

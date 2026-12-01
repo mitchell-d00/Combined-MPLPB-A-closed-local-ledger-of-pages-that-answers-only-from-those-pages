@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `5f8f2bd8256c89c3aa898a5b99085ebf67610c32` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c9aed98b5919888780d478ad4f78bc8305a354a8ec230d144eebbf3348c54800`.
+Base commit: `b45eac789ea7db7d6f75a7f0f879030443358687` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `10481d0c3df27caa8c5c64d33035824eaf5dacdf678bc4a7d301eff891ea72d7`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Goal note and direction of iterating on explicit, verifiable rules against a frozen ledger.
+We will add that to Betties spin pr set I’ll skip merge for now I’m mor interested in testing Eyes open and the eyes spins
 
 ### Implemented scope
 
-- [Al Note 0051](handoff/al-notes/0051-auditable-symbolic-learning.md) and the matching Al goal.
+- [Al Note 0052](handoff/al-notes/0052-argus-deep.md) records Argus Deep as an opt-in investigation route and proposes a comparison against the existing adaptive documentary investigation.
 
 ### Validation recorded
 
-- Checked the documented Horae routing miss, bounded repair, held result, and release PR used in the example.
+- On the pinned main baseline, the existing expert replay verified four original papers and 31 observations. All 41 focused historical checks passed.
 
 ### Limitations and blocked checks
 
-- The note records a research direction. The example retains its pinned bounded scope.
+- The preflight measured the existing investigation path. Argus Deep implementation, comparison, and transfer are NOT_RUN.
 
 ### Next steps
 
-- Use Note 0051 to record the trigger, exact proof witnesses, preservation cases, and release receipt for each accepted reader-rule change.
+- Betty adds one draft to the Eye sprint series, freezes a public reference-following packet, and runs the pilot in Note 0052. Merging is on hold.
 
 ## Use this ZIP in your repository
 
