@@ -67,6 +67,28 @@ open. [Three routes in the released README][released-routes]
 
 [released-routes]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/8382ab16b8dc9bd16380505e7f1f0b460773bb36/README.md#choose-a-route
 
+### M subnote · Where do we want to get to?
+
+> Alice: "Would you tell me, please, which way I ought to go from here?"
+>
+> The Cheshire Cat: "That depends a good deal on where you want to get to."
+>
+> Alice: "I don't much care where—"
+>
+> The Cheshire Cat: "Then it doesn't matter which way you go."
+>
+> Alice: "—so long as I get somewhere."
+>
+> The Cheshire Cat: "Oh, you're sure to do that, if only you walk long enough."
+
+Passage shared by Mitchell from Lewis Carroll’s *Alice’s Adventures in
+Wonderland*, chapter VI.
+
+The larger research can stay open while each run chooses a destination. Say
+what the run must establish and where it will stop. Keep the result when it
+stops somewhere else, so it can guide the next choice.
+[Argus Deep follow-up](0053-argus-deep-source-cap.md)
+
 ### Subnote · Auditable symbolic learning
 
 The strict reader grows through human-directed revisions to explicit
@@ -441,3 +463,6 @@ symbolic learning and traces a Horae rule from its first miss to release.
 
 [Note 0052](0052-argus-deep.md) names Argus Deep and scopes a common-budget pilot
 for inspecting explicit documentary references.
+
+[Note 0053](0053-argus-deep-source-cap.md) preserves the first miss and scopes a
+matched comparison at the smallest source cap that fits the required witnesses.

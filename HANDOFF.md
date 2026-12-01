@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b45eac789ea7db7d6f75a7f0f879030443358687` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `10481d0c3df27caa8c5c64d33035824eaf5dacdf678bc4a7d301eff891ea72d7`.
+Base commit: `a7e5bfe0ad17a0f0de02b445e03d488ed122454b` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `c98156083f138276913ad7b41555baad3a86346fdcc91e073049a4f57fb7ccac`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-We will add that to Betties spin pr set I’ll skip merge for now I’m mor interested in testing Eyes open and the eyes spins
+Add the quote to a note a M sub note give Betty her next spin
 
 ### Implemented scope
 
-- [Al Note 0052](handoff/al-notes/0052-argus-deep.md) records Argus Deep as an opt-in investigation route and proposes a comparison against the existing adaptive documentary investigation.
+- The M subnote in [Al goals](handoff/al-notes/README.md#m-subnote--where-do-we-want-to-get-to) records Mitchell’s Alice passage. [Al Note 0053](handoff/al-notes/0053-argus-deep-source-cap.md) reviews the first Argus Deep result and scopes the next Betty spin.
 
 ### Validation recorded
 
-- On the pinned main baseline, the existing expert replay verified four original papers and 31 observations. All 41 focused historical checks passed.
+- Read the exact #182 results and counted witness-bearing source identities in the archived baseline audit and added-span score. Both crowded cases require 13 sources to retain their 25 baseline spans and the added requested date.
 
 ### Limitations and blocked checks
 
-- The preflight measured the existing investigation path. Argus Deep implementation, comparison, and transfer are NOT_RUN.
+- The 12-source gate remains missed. The proposed 13-source comparison and fresh transfer are NOT_RUN.
 
 ### Next steps
 
-- Betty adds one draft to the Eye sprint series, freezes a public reference-following packet, and runs the pilot in Note 0052. Merging is on hold.
+- Betty freezes and replays the paired 13-source comparison in Note 0053 on a separate draft. Merging is on hold.
 
 ## Use this ZIP in your repository
 
