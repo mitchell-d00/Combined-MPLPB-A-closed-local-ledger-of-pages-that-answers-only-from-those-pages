@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-11-30.
+Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ebac16f5bd42e36f2ca3becaf6512b148bdbd765` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `fca11eeb25fd8013efe8cbfa81bcf9cdb7b9ceef378486e8fc7e83f0c3707178`.
+Base commit: `b77e83dde4c05eaacc51eb5bd4b2d64d535e02c8` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `a4ae9c32ffff89c2a4231ef0ffffe843291b73eccf926861a1af497c0a13db24`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,13 +15,14 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Horae-01B on draft #174. Freeze and verify the CLI explanations for unsupported wording, missing admission hours, and missing ticketless evidence. Replay all seven original cases and retain the draft for review.
+Run Horae-01C on draft #174. Put the specific refusal reason directly after the heading in normal CLI output and with --why. Freeze, replay the seven original cases and README quickstart, and retain the draft for review.
 
 ### Implemented scope
 
 - [Horae-01 frozen protocol](evaluation/horae/01-admission-hours/PROTOCOL.md)
 - [Betty Note](evaluation/horae/01-admission-hours/BETTY_NOTE.md)
 - [Horae-01B results](evaluation/horae/01-admission-hours/explain-withhold/RESULT.json)
+- [Horae-01C results](evaluation/horae/01-admission-hours/put-reason-first/RESULT.json)
 
 ### Validation recorded
 
@@ -31,6 +32,8 @@ Run Horae-01B on draft #174. Freeze and verify the CLI explanations for unsuppor
 - All 19 ordinary-question tests and 83 related tests passed. Zero unsupported completions or execution failures.
 - Archived CLI candidate ebac16f5bd42e36f2ca3becaf6512b148bdbd765 matches all 3 frozen CLI explanations in normal output and with --why.
 - All 7 original native contracts replayed. Native and JSON comparisons preserve diagnostics and evidence after accounting for the CLI fingerprint and the temporary CLI ledger paths. 41 related tests passed.
+- Archived candidate b77e83dde4c05eaacc51eb5bd4b2d64d535e02c8 matches 3/3 output-order checks in each CLI mode.
+- Three claim-free exit-3 withholds, seven exact native contracts, 13 README quickstart checks and 65 related tests passed.
 
 ### Limitations and blocked checks
 
@@ -38,7 +41,7 @@ Run Horae-01B on draft #174. Freeze and verify the CLI explanations for unsuppor
 
 ### Next steps
 
-- Review the current draft #174. The Betty Note links first outputs, tested revisions, and exact replay commands.
+- Review the current draft #174. The Betty Note links first outputs, tested revisions and exact replay commands.
 
 ## Use this ZIP in your repository
 

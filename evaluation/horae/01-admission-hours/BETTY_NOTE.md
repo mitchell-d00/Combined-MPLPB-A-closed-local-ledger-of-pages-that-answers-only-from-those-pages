@@ -1,6 +1,6 @@
 # Betty Note for Al — Horae-01
 
-Last reviewed: 2026-11-30.
+Last reviewed: 2026-12-01.
 
 **Disposition.** The bounded native rule passes on synthetic records. Review is open on a separate draft PR. Baseline `35ea840cb0a711f4316991b3bc948a333641043c`, freeze `25b9a759356de558f0638763623668f371292454`, tested runtime `b38eca85858a5e4d516152008b7f21dff3baa463`. The scoped runtime ZIP has SHA-256 `5a9621eb52e630b358e274e3481a566f4ef3e458ac576a4ae70e19200271b942` and can be rebuilt from the tested commit. [Frozen protocol](PROTOCOL.md) · [Fixture and expected outcomes](freeze.json) · [Result and hashes](RESULT.json).
 
@@ -56,4 +56,33 @@ git archive --format=zip -o "$work/candidate-runtime.zip" ebac16f5bd42e36f2ca3be
 cp "$study/candidate-runtime.zip.sha256" "$work/"
 (cd "$work" && sha256sum -c candidate-runtime.zip.sha256 && python -m zipfile -e candidate-runtime.zip runtime)
 (cd "$work/runtime" && PYTHONPATH=. python "$study/replay_cli.py" "$study/cli-freeze.json" "$lab/freeze.json" "$work/cli.json" --require-match && PYTHONPATH=. python "$lab/replay.py" "$lab/freeze.json" "$work/native.json" --require-match)
+```
+
+## Horae-01C — Put the reason first
+
+**Draft #174.** Baseline `084dc8b6244acde35d1f44599f31129391289fea`, freeze `f1dc271616ceea5cad54df1732248cf79a757030`, tested candidate `b77e83dde4c05eaacc51eb5bd4b2d64d535e02c8`. The source ZIP SHA-256 is `52ac61b49888e13c200db629eb20c2700e68e10141024bbdfeb4dcb26187eb1f`. [Frozen order](put-reason-first/order-freeze.json) · [Result and hashes](put-reason-first/RESULT.json).
+
+| Case | First line | Second line |
+|---|---|---|
+| `CONTROL-01` | NO SUPPORTED ANSWER | The strict reader couldn’t interpret this wording. |
+| `WHEN-01` | NO SUPPORTED ANSWER | The eligible sources don’t establish visitor admission hours. |
+| `WHEN-04` | NO SUPPORTED ANSWER | The eligible sources don’t establish whether visitors can enter without a ticket. |
+
+**First results.** Output order passed 0/3 → 3/3 in plain mode and with `--why`. The three messages replace the generic refusal preamble. Each appears once, with the diagnostic code below. All three cases kept exit code 3 and zero claims. The machine-readable results matched after verifying the CLI fingerprint and accounting for temporary roots. All seven original native contracts replayed with identical evidence, including exact citations, the ticket condition, and both opening answers. The 65 related tests passed. [Baseline CLI](put-reason-first/baseline-order-first.json) · [Candidate CLI](put-reason-first/candidate-order-first.json) · [Candidate native replay](put-reason-first/candidate-native-first.json) · [Tests](put-reason-first/candidate-tests.log).
+
+**README quickstart.** A clean environment installed the wheel built from the archived candidate ZIP and passed all 13 existing checks. The quickstart's explicit closing-time field still follows its separate refusal path. [Output](put-reason-first/quickstart-first/stdout.txt) · [Verification](put-reason-first/quickstart-first/verification.json).
+
+**Resume from draft #174.**
+
+```sh
+lab=evaluation/horae/01-admission-hours
+cli="$lab/explain-withhold"
+study="$lab/put-reason-first"
+(cd "$study" && sha256sum -c FREEZE-SHA256SUMS)
+work=$(mktemp -d)
+git archive --format=zip -o "$work/candidate-runtime.zip" b77e83dde4c05eaacc51eb5bd4b2d64d535e02c8 'mplpb_*' pyproject.toml README.md LICENSE docs/PRODUCT_DISTRIBUTION.json tools/build_release_packages.py tools/verify_readme_quickstart.py "$lab/replay.py" "$lab/freeze.json" "$cli/replay_cli.py" "$cli/cli-freeze.json" "$study/replay_order.py" "$study/order-freeze.json"
+cp "$study/candidate-runtime.zip.sha256" "$work/"
+(cd "$work" && sha256sum -c candidate-runtime.zip.sha256 && python -m zipfile -e candidate-runtime.zip runtime)
+(cd "$work/runtime" && PYTHONPATH=".:$cli" python "$study/replay_order.py" "$study/order-freeze.json" "$cli/cli-freeze.json" "$lab/freeze.json" "$work/cli.json" --require-match && PYTHONPATH=. python "$lab/replay.py" "$lab/freeze.json" "$work/native.json" --require-match)
+(cd "$work/runtime" && python -m pip wheel --no-build-isolation --no-deps --wheel-dir "$work/wheels" . && python tools/build_release_packages.py --native-wheel-dir "$work/wheels" --output "$work/downloads" && python tools/verify_readme_quickstart.py --native-zip "$work/downloads/mplpb-native.zip" --work "$work/quickstart-work" --output "$work/quickstart-results")
 ```
