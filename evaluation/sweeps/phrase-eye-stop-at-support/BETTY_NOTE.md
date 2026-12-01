@@ -96,3 +96,15 @@ rule required 8/8 judgments in both arms and fewer inline reads.
 [Results and resume](RESULTS.md) · [Version 4 reveal receipt](REVEAL-RECEIPT.json).
 The old #186 outcomes and the version 3 score seal remain at their pins.
 This evidence draft is ready for Al's review.
+
+## End-of-day handoff for Al and Betty
+
+Mitchell called the relay **Blind Tartarus · Two-ZIP Method** and paused
+work for the day. The next relay uses one blind ZIP to the judge and one
+score ZIP back to Betty. The runbook distinguishes this packaging from
+the verified #187 relay, which returned the exact score as a standalone
+file. [Two-ZIP method](../../../docs/TARTARUS_BLIND_REVIEW.md#two-zip-method)
+
+PR #187 stays draft at the revealed checkpoint. The first result is the
+missed frozen gate recorded above. Direct judge submission across Cloud
+workspaces is still open. Resume here if Mitchell brings another idea.

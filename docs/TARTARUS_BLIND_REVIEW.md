@@ -1,4 +1,4 @@
-# Repeat a blind review with Tartarus
+# Blind Tartarus
 
 Last reviewed: 2026-12-01.
 
@@ -11,7 +11,7 @@ Support supplies the worked example. [Draft #187][pr] · [Frozen study][freeze]
 flowchart LR
   F[Freeze cases and gate] --> D[Rehearse with dummy packets]
   D --> S[Seal first subject returns]
-  S --> J[Give judge a neutral capsule]
+  S --> J[Give judge the neutral package]
   J --> K[Seal and read back the score]
   K --> M[Wait for Mitchell to authorize reveal]
   M --> G[Join assignments and report the frozen gate]
@@ -33,6 +33,33 @@ opening cases. Publish the freeze and hashes. Use neutral labels in judge
 materials. Retain exact return bytes, read logs and mode mapping in runner
 custody. Keep held keys and reconstructible generation material out of
 public Git. Record who saw which artifacts and when.
+
+## Two-ZIP method
+
+Mitchell starts the subject chats, and each subject opens only its assigned
+package for its turn and submits directly to Tartarus. When a separate
+judge chat needs a relay, Mitchell forwards one ZIP each way without
+unpacking either.
+
+1. **Betty → judge.** After every first return is sealed, Betty prepares
+   one neutral judge ZIP and prints its SHA-256 separately. Mitchell starts
+   the judge chat with that ZIP and digest. The judge verifies the outer
+   digest before opening, checks the manifest and member digests, and grades
+   the neutral returns against the frozen key and rubric.
+2. **Judge → Betty.** The judge packages the exact score file in one return
+   ZIP with a manifest binding the run ID, judge ID, input judge ZIP
+   SHA-256, and score-file SHA-256. The judge prints the return ZIP's SHA-256
+   separately. Mitchell forwards that ZIP and digest to Betty. The return
+   ZIP carries the score and its manifest. The key stays in judge custody.
+3. **Lock, then wait.** Under Mitchell's relay authorization, Betty verifies
+   the outer digest before opening the return ZIP, checks its bindings and
+   complete grades, and submits the unchanged score file to the original
+   judge turn. Betty reads back the persisted score receipt. The mode
+   mapping opens only after Mitchell separately authorizes reveal.
+
+The #187 worked example used the judge ZIP and a standalone, hash-verified
+score file. The second ZIP documents how to repeat that relay with two
+archives.
 
 ## Provision and rehearse
 
