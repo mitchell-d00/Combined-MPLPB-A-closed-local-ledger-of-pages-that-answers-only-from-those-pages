@@ -1,0 +1,328 @@
+{
+  "study": "SWEEPS-01",
+  "baseline": "bd1a1f96568f5066b9d420b16461389cd59c5e7e",
+  "profile": "internal",
+  "max_passages": 12,
+  "max_context_chars": 8000,
+  "fictional": true,
+  "source_time": "2026-12-01T00:00Z",
+  "withdrawal_time": "2026-12-01T01:00Z",
+  "cases": [
+    {
+      "id": "SW01-D01",
+      "question": "From what time can visitors enter West Quay Museum?",
+      "sources": [
+        {
+          "id": "SWEEPS-INFO",
+          "text": "Name: West Quay Museum\n\nOpening time: 08:40."
+        }
+      ],
+      "browser": true,
+      "expected": {
+        "relation": "admission_hours",
+        "diagnostic": "evidence_not_established",
+        "kind": "abstain",
+        "exit": 3,
+        "claim_count": 0,
+        "citations": [],
+        "answer_contains": [],
+        "cli_first_lines": [
+          "NO SUPPORTED ANSWER",
+          "The eligible sources don’t establish visitor admission hours."
+        ]
+      }
+    },
+    {
+      "id": "SW01-D02",
+      "question": "From what time can visitors enter West Quay Museum?",
+      "sources": [
+        {
+          "id": "SWEEPS-INFO",
+          "text": "Name: West Quay Museum\n\nOpening time: 08:40.\n\nTicketed visitors are admitted from 10:00 to 16:00."
+        }
+      ],
+      "browser": true,
+      "expected": {
+        "relation": "admission_hours",
+        "diagnostic": "supported",
+        "kind": "supported_answer",
+        "exit": 0,
+        "claim_count": 1,
+        "citations": [
+          {
+            "id": "SWEEPS-INFO",
+            "quote": "Name: West Quay Museum",
+            "start": 0,
+            "end": 22,
+            "exact": true
+          },
+          {
+            "id": "SWEEPS-INFO",
+            "quote": "Ticketed visitors are admitted from 10:00 to 16:00.",
+            "start": 44,
+            "end": 95,
+            "exact": true
+          }
+        ],
+        "answer_contains": [
+          "Name: West Quay Museum",
+          "Ticketed visitors are admitted from 10:00 to 16:00."
+        ],
+        "cli_first_lines": []
+      }
+    },
+    {
+      "id": "SW01-D03",
+      "question": "From what time can visitors enter Linden Park?",
+      "sources": [
+        {
+          "id": "SWEEPS-INFO",
+          "text": "Name: Linden Park\n\nThe north gate opens at 07:15."
+        }
+      ],
+      "browser": true,
+      "expected": {
+        "relation": "admission_hours",
+        "diagnostic": "evidence_not_established",
+        "kind": "abstain",
+        "exit": 3,
+        "claim_count": 0,
+        "citations": [],
+        "answer_contains": [],
+        "cli_first_lines": [
+          "NO SUPPORTED ANSWER",
+          "The eligible sources don’t establish visitor admission hours."
+        ]
+      }
+    },
+    {
+      "id": "SW01-D04",
+      "question": "From what time can visitors enter Linden Park?",
+      "sources": [
+        {
+          "id": "SWEEPS-INFO",
+          "text": "Name: Linden Park\n\nThe north gate opens at 07:15.\n\nTicketed visitors are admitted from 09:20 to 18:00."
+        }
+      ],
+      "browser": true,
+      "expected": {
+        "relation": "admission_hours",
+        "diagnostic": "supported",
+        "kind": "supported_answer",
+        "exit": 0,
+        "claim_count": 1,
+        "citations": [
+          {
+            "id": "SWEEPS-INFO",
+            "quote": "Name: Linden Park",
+            "start": 0,
+            "end": 17,
+            "exact": true
+          },
+          {
+            "id": "SWEEPS-INFO",
+            "quote": "Ticketed visitors are admitted from 09:20 to 18:00.",
+            "start": 49,
+            "end": 100,
+            "exact": true
+          }
+        ],
+        "answer_contains": [
+          "Name: Linden Park",
+          "Ticketed visitors are admitted from 09:20 to 18:00."
+        ],
+        "cli_first_lines": []
+      }
+    },
+    {
+      "id": "SW01-D05",
+      "question": "When can I enter West Quay Museum?",
+      "sources": [
+        {
+          "id": "SWEEPS-INFO",
+          "text": "Name: West Quay Museum\n\nOpening time: 08:40.\n\nTicketed visitors are admitted from 10:00 to 16:00."
+        }
+      ],
+      "browser": true,
+      "expected": {
+        "relation": "admission_hours",
+        "diagnostic": "supported",
+        "kind": "supported_answer",
+        "exit": 0,
+        "claim_count": 1,
+        "citations": [
+          {
+            "id": "SWEEPS-INFO",
+            "quote": "Name: West Quay Museum",
+            "start": 0,
+            "end": 22,
+            "exact": true
+          },
+          {
+            "id": "SWEEPS-INFO",
+            "quote": "Ticketed visitors are admitted from 10:00 to 16:00.",
+            "start": 44,
+            "end": 95,
+            "exact": true
+          }
+        ],
+        "answer_contains": [
+          "Name: West Quay Museum",
+          "Ticketed visitors are admitted from 10:00 to 16:00."
+        ],
+        "cli_first_lines": []
+      }
+    },
+    {
+      "id": "SW01-D06",
+      "question": "Can I enter West Quay Museum without a ticket?",
+      "sources": [
+        {
+          "id": "SWEEPS-INFO",
+          "text": "Name: West Quay Museum\n\nOpening time: 08:40.\n\nTicketed visitors are admitted from 10:00 to 16:00."
+        }
+      ],
+      "browser": true,
+      "expected": {
+        "relation": "admission_hours",
+        "diagnostic": "evidence_not_established",
+        "kind": "abstain",
+        "exit": 3,
+        "claim_count": 0,
+        "citations": [],
+        "answer_contains": [],
+        "cli_first_lines": [
+          "NO SUPPORTED ANSWER",
+          "The eligible sources don’t establish whether visitors can enter without a ticket."
+        ]
+      }
+    },
+    {
+      "id": "SW01-D07",
+      "question": "From what time can visitors enter West Quay Museum?",
+      "sources": [
+        {
+          "id": "SWEEPS-INFO",
+          "text": "Name: West Quay Museum\n\nOpening time: 08:40.\n\nTicketed visitors are admitted from 10:00 to 16:00.\n\nTicketed visitors are admitted from 11:00 to 16:00."
+        }
+      ],
+      "browser": false,
+      "expected": {
+        "relation": "admission_hours",
+        "diagnostic": "conflicting_or_multiple_owners",
+        "kind": "conflict",
+        "exit": 2,
+        "claim_count": 0,
+        "citations": [],
+        "answer_contains": [],
+        "cli_first_lines": []
+      }
+    },
+    {
+      "id": "SW01-D08",
+      "question": "From what time can visitors enter West Quay Museum?",
+      "sources": [
+        {
+          "id": "SWEEPS-INFO",
+          "text": "Name: West Quay Museum\n\nOpening time: 08:40."
+        },
+        {
+          "id": "SWEEPS-WITHDRAWN",
+          "text": "Name: West Quay Museum\n\nOpening time: 08:40.\n\nTicketed visitors are admitted from 10:00 to 16:00."
+        }
+      ],
+      "browser": false,
+      "withdraw": "SWEEPS-WITHDRAWN",
+      "expected": {
+        "relation": "admission_hours",
+        "diagnostic": "evidence_not_established",
+        "kind": "abstain",
+        "exit": 3,
+        "claim_count": 0,
+        "citations": [],
+        "answer_contains": [],
+        "cli_first_lines": [
+          "NO SUPPORTED ANSWER",
+          "The eligible sources don’t establish visitor admission hours."
+        ]
+      }
+    },
+    {
+      "id": "SW01-D09",
+      "question": "From what time can visitors enter West Quay Museum on Mondays?",
+      "sources": [
+        {
+          "id": "SWEEPS-INFO",
+          "text": "Name: West Quay Museum\n\nOpening time: 08:40.\n\nTicketed visitors are admitted from 10:00 to 16:00."
+        }
+      ],
+      "browser": false,
+      "expected": {
+        "relation": null,
+        "diagnostic": "interpretation_unsupported",
+        "kind": "abstain",
+        "exit": 3,
+        "claim_count": 0,
+        "citations": [],
+        "answer_contains": [],
+        "cli_first_lines": [
+          "NO SUPPORTED ANSWER",
+          "The strict reader couldn’t interpret this wording."
+        ]
+      }
+    },
+    {
+      "id": "SW01-D10",
+      "question": "From what time can visitors enter West Quay Museum?",
+      "sources": [
+        {
+          "id": "SWEEPS-INFO",
+          "text": "Name: Linden Park\n\nThe north gate opens at 07:15.\n\nTicketed visitors are admitted from 09:20 to 18:00."
+        }
+      ],
+      "browser": false,
+      "expected": {
+        "relation": "admission_hours",
+        "diagnostic": "evidence_not_established",
+        "kind": "abstain",
+        "exit": 3,
+        "claim_count": 0,
+        "citations": [],
+        "answer_contains": [],
+        "cli_first_lines": [
+          "NO SUPPORTED ANSWER",
+          "The eligible sources don’t establish visitor admission hours."
+        ]
+      }
+    },
+    {
+      "id": "SW01-D11",
+      "question": "From what time can visitors enter West Quay Museum?",
+      "sources": [
+        {
+          "id": "SWEEPS-INFO",
+          "text": "Name: West Quay Museum\n\nOpening time: 08:40."
+        },
+        {
+          "id": "SWEEPS-RESTRICTED",
+          "text": "Name: West Quay Museum\n\nOpening time: 08:40.\n\nTicketed visitors are admitted from 10:00 to 16:00.",
+          "not_for": "visitors enter"
+        }
+      ],
+      "browser": false,
+      "expected": {
+        "relation": "admission_hours",
+        "diagnostic": "evidence_not_established",
+        "kind": "abstain",
+        "exit": 3,
+        "claim_count": 0,
+        "citations": [],
+        "answer_contains": [],
+        "cli_first_lines": [
+          "NO SUPPORTED ANSWER",
+          "The eligible sources don’t establish visitor admission hours."
+        ]
+      }
+    }
+  ]
+}
