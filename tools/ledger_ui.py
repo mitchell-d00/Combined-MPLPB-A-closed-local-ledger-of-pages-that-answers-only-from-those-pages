@@ -12,6 +12,7 @@ import uuid
 import asyncio
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -147,6 +148,42 @@ class App:
     def create_collection(self, data):
         with self.chat_lock:
             return self.collections.create(data.get('name'))
+
+    def sort_sources(self, data):
+        from mplpb_work.sorter import DEFAULT_LIMITS, EXTENSIONS, sort_directory
+
+        files = data.get('files')
+        if not isinstance(files, list) or not 1 <= len(files) <= DEFAULT_LIMITS['files']:
+            raise ValueError('Choose 1 to 64 text or Markdown files.')
+        mode = data.get('mode', 'not-compared')
+        if mode not in ('not-compared', 'compare'):
+            raise ValueError('Choose whether to compare possible links.')
+        total = 0
+        names = set()
+        encoded_file_limit = 4 * ((DEFAULT_LIMITS['file_bytes'] + 2) // 3)
+        with TemporaryDirectory(prefix='mplpb-sort-') as directory:
+            folder = Path(directory)
+            for file in files:
+                name, content = file['name'], file['base64']
+                if (not isinstance(name, str) or not 1 <= len(name) <= 160
+                        or name.startswith('.') or re.search(r'[/\\\x00-\x1f\x7f]', name)
+                        or Path(name).suffix.lower() not in EXTENSIONS):
+                    raise ValueError('Choose visible UTF-8 text or Markdown files with simple filenames.')
+                if name.casefold() in names:
+                    raise ValueError('Rename files that have the same name before sorting.')
+                names.add(name.casefold())
+                if not isinstance(content, str) or len(content) > encoded_file_limit:
+                    raise ValueError('Each file can contain up to 1 MiB.')
+                raw = base64.b64decode(content, validate=True)
+                total += len(raw)
+                if len(raw) > DEFAULT_LIMITS['file_bytes'] or total > DEFAULT_LIMITS['total_bytes']:
+                    raise ValueError('Choose up to 1 MiB per file and 8 MiB total.')
+                try:
+                    raw.decode('utf-8')
+                except UnicodeDecodeError as exc:
+                    raise ValueError(f'Save {name} as UTF-8 text and try again.') from exc
+                (folder / name).write_bytes(raw)
+            return sort_directory(folder, mode=mode)
 
     def import_source(self, data):
         with self.chat_lock:
@@ -636,7 +673,7 @@ def handler(app):
             if app.work_store is not None and self.path != '/api/work':
                 return self.send(404, {'error': 'Not found'})
             operations = {'/api/work': lambda data: app.work(data, (self.headers.get('Authorization', '')[7:] if self.headers.get('Authorization', '').startswith('Bearer ') else '')), '/api/retrieve': app.retrieve, '/api/query': app.query, '/api/chat': app.chat,
-                          '/api/collections/reset-many': app.reset_collections,
+                          '/api/collections/reset-many': app.reset_collections, '/api/sorter/preview': app.sort_sources,
                           '/api/collections/create': app.create_collection, '/api/collections/reset': app.reset_collection, '/api/source/import': app.import_source,
                           '/api/chat/resume': app.resume_chat, '/api/chat/export': app.export_chat, '/api/chat/reset': app.reset_chat}
             if self.path not in operations:
@@ -645,7 +682,8 @@ def handler(app):
                 return self.send(415, {'error': 'JSON required'})
             try:
                 length = int(self.headers.get('Content-Length', '0'))
-                if not 0 < length <= 16384:
+                limit = 11_250_000 if self.path == '/api/sorter/preview' else 16_384
+                if not 0 < length <= limit:
                     raise ValueError('Invalid request size')
                 data = json.loads(self.rfile.read(length))
                 if not isinstance(data, dict):

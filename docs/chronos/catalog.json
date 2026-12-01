@@ -210,6 +210,16 @@
       "commit": "820bc5252f89d1d413163e8add4621e4f92c9720",
       "path": "evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md",
       "sha256": "e4c8ff8008640b95a3acef5638bd0ed253108bb64a481ef346d24eb882f5792d"
+    },
+    "shamash-candidate-handoff": {
+      "commit": "428b7dd4b536a74b37f579769774724660894a36",
+      "path": "HANDOFF.md",
+      "sha256": "06e85e37093afbad85365b80dcfc0ff5b6e028da717a4e2635a3db3956fa0f89"
+    },
+    "shamash-candidate-browser-check": {
+      "commit": "428b7dd4b536a74b37f579769774724660894a36",
+      "path": "tools/browser_release_smoke.py",
+      "sha256": "0beec9f90387a66d9a59e8fd223df19f42b63ed0f93ffee2f5261f120acc4840"
     }
   },
   "events": [
@@ -1124,6 +1134,37 @@
         "real_footnote_transfer": "NOT_RUN"
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/169"
+    },
+    {
+      "id": "SHAMASH-SORTER-CANDIDATE",
+      "revision_id": "428b7dd4b536a74b37f579769774724660894a36",
+      "timeline": "project",
+      "event_kind": "milestone",
+      "subjects": [
+        "shamash"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-01T16:51:53Z",
+          "role": "candidate_checkpoint_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "shamash-candidate-handoff",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "shamash-candidate-handoff",
+        "shamash-candidate-browser-check"
+      ],
+      "assessment": {
+        "status": "locally_verified_candidate",
+        "browser_journey": "passed",
+        "focused_native_and_bridge_checks": 65,
+        "pages_deployment": "NOT_RUN",
+        "human_onboarding": "NOT_RUN"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/428b7dd4b536a74b37f579769774724660894a36"
     }
   ],
   "links": [

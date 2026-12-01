@@ -1,6 +1,6 @@
 # MPLPB product — the usable artifact
 
-Last reviewed: 2026-11-30.
+Last reviewed: 2026-12-01.
 
 [Open browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/) · [Installation](INSTALLATION.md)
 · [Components](COMPONENT_MAP.md) · [Test Index](TEST_INDEX.md)
@@ -25,6 +25,13 @@ launcher, examples, research and evaluation tools. Browser and desktop operation
 have different prerequisites: see [installation](INSTALLATION.md).
 
 ## How to add documents
+
+For a batch of rough notes, open **Sort documents** and choose UTF-8 text or
+Markdown files. Select **Preview files** to review exact excerpts. Turn on
+**Suggest possible links between files** to include proposals in the
+downloadable JSON review. Choose **Add a source to my collection** when
+you’re ready to import an original. The files stay on your device, and only
+the explicit import adds a record to the collection. [Sorter guide](PREPROCESSING_SORTER.md)
 
 In the browser, select **Use my documents**, name the collection, and choose
 **Create MPLPB**. Give the source a title, paste plain text or load a UTF-8

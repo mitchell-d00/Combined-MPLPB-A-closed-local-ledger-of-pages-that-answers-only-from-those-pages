@@ -1,6 +1,6 @@
 # Offline candidate preprocessing sorter
 
-Last reviewed: 2026-11-18.
+Last reviewed: 2026-12-01.
 
 Package role: [how this part fits Combined MPLPB](PACKAGE_GUIDE.md#sort-and-import). Raw-text sorting creates reversible candidates or retired snapshots, never automatic answer evidence.
 
@@ -8,6 +8,15 @@ The sorter supplies inspectable textual observations and review proposals. It do
 not complete historical reconstruction, authenticate testimony, determine historical
 truth, or create supported answers. It runs offline with Python's standard library
 and the existing MPLPB date-cue helper. No answer grammar or reader gate is changed.
+
+## Review files in Shamash
+
+Open **Sort documents** in the browser or desktop UI. Select up to 64
+UTF-8 text or Markdown files. The picker accepts up to 1 MiB per file and
+8 MiB total. Choose **Preview files** for excerpts or turn on **Suggest
+possible links between files** to compare the selected sources. Download
+the JSON review for the full observations, proposals and exact source spans.
+Use **Add a source to my collection** to review and import an original file.
 
 ## Run both modes on identical inputs
 

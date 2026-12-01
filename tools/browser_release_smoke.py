@@ -6,6 +6,7 @@ browser profile. Each run uses a fresh, isolated browser context.
 """
 import argparse
 import json
+from hashlib import sha256
 from contextlib import contextmanager
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -16,6 +17,14 @@ from threading import Thread
 from playwright.sync_api import expect, sync_playwright
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+# The sorter and importer must receive precisely the same file bytes.
+DOCUMENT_JOURNEY_FILE = {
+    'name': 'Print room inventory.md',
+    'mimeType': 'text/markdown',
+    'buffer': b'Record-ID: PRINT-201\n\nAccession Date: 1895-04-18\n\n'
+              b'Crawling comes from dust or grease on the bisque, or a coat put on too thick that cracked as it dried.',
+}
 
 
 @contextmanager
@@ -41,11 +50,7 @@ def verify_document_workflow(page):
     page.locator('#collection-name').fill('Browser document smoke')
     page.locator('#collection-form button[type="submit"]').click()
     expect(page.locator('#collection-status')).to_contain_text('Created Browser document smoke', timeout=60000)
-    page.locator('#source-file').set_input_files({
-        'name': 'Print room inventory.md', 'mimeType': 'text/markdown',
-        'buffer': b'Record-ID: PRINT-201\n\nAccession Date: 1895-04-18\n\n'
-                  b'Crawling comes from dust or grease on the bisque, or a coat put on too thick that cracked as it dried.',
-    })
+    page.locator('#source-file').set_input_files(DOCUMENT_JOURNEY_FILE)
     expect(page.locator('#source-title')).to_have_value('Print room inventory')
     expect(page.locator('#source-url')).to_have_value('')
     page.locator('#source-import').click()
@@ -106,6 +111,49 @@ def verify_document_workflow(page):
                         'Print room inspection', 'Inspection Date: 1895-05-02', source_id)
     page.locator('#corpus').select_option(original_corpus)
     print('BROWSER DOCUMENT: pasted source and local file, cited answers, partial, and inspection passed', flush=True)
+
+
+def verify_sorter_workflow(page):
+    from playwright.sync_api import expect
+
+    record_count = page.locator('#record-count').inner_text()
+    corpus = page.locator('#corpus').input_value()
+    samples = {
+        'Studio note.txt': '\ufeffRecord-ID: SORT-201\r\n\r\nThe café opened on 2026-01-05.\r\n'.encode(),
+        'Studio revision.md': b'Record-ID: SORT-201\n\nThe opening date was revised.\n',
+    }
+    samples[DOCUMENT_JOURNEY_FILE['name']] = DOCUMENT_JOURNEY_FILE['buffer']
+    page.locator('#sorter-workshop summary').click()
+    page.locator('#sorter-files').set_input_files({
+        'name': 'Unsupported.pdf', 'mimeType': 'application/pdf', 'buffer': b'%PDF-sample',
+    })
+    page.get_by_role('button', name='Preview files').click()
+    expect(page.locator('#sorter-status')).to_contain_text('Choose visible UTF-8 text or Markdown', timeout=60_000)
+    expect(page.get_by_role('link', name='Download review JSON')).to_be_hidden()
+    page.locator('#sorter-files').set_input_files([
+        {'name': name, 'mimeType': 'text/plain', 'buffer': body}
+        for name, body in samples.items()
+    ])
+    page.get_by_role('button', name='Preview files').click()
+    expect(page.locator('#sorter-status')).to_contain_text('3 files reviewed · 0 possible links', timeout=60_000)
+    expect(page.locator('#sorter-preview')).to_contain_text(DOCUMENT_JOURNEY_FILE['name'])
+    expect(page.locator('#sorter-preview')).to_contain_text('The café opened')
+    page.locator('#sorter-compare').check()
+    expect(page.get_by_role('link', name='Download review JSON')).to_be_hidden()
+    page.get_by_role('button', name='Preview files').click()
+    expect(page.locator('#sorter-links')).to_contain_text('Studio note.txt', timeout=60_000)
+    with page.expect_download() as download:
+        page.get_by_role('link', name='Download review JSON').click()
+    graph = json.loads(download.value.path().read_text())
+    assert {s['path']: s['raw_sha256'] for s in graph['sources']} == {
+        name: 'sha256:' + sha256(body).hexdigest() for name, body in samples.items()
+    }
+    assert graph['comparison_performed'] and graph['assessment']['answer_supported'] is False
+    expect(page.locator('#record-count')).to_have_text(record_count)
+    expect(page.locator('#corpus')).to_have_value(corpus)
+    page.get_by_role('button', name='Add a source to my collection').click()
+    expect(page.locator('#collection-workshop')).to_have_js_property('open', True)
+    print('BROWSER SORTER: excerpts, possible links, exact upload digests, download and explicit import path passed', flush=True)
 
 
 def verify(page, url, updated):
@@ -178,7 +226,10 @@ def verify(page, url, updated):
         npc_report = researcher_journey(page)
         print('NPC_BROWSER '+json.dumps(npc_report), flush=True)
 
+        verify_sorter_workflow(page)
         verify_document_workflow(page)
+        print(f'BROWSER JOURNEY: {page.url} · sorted Print room inventory.md, imported the same file, '
+              'and opened its citation for Accession Date: 1895-04-18', flush=True)
 
         # Persist the toggle immediately, without requiring a chat submission.
         # Exercise both values and a second preference write before reload.
