@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-11-30.
+Last reviewed: 2026-12-01.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -10,6 +10,12 @@ reported successful live relay and the concurrent Bastet integration. The notes
 are coordination records; they are not imported source-ledger facts.
 
 ## Al goals
+
+**Eye sprint · make evidence junctions easier to inspect.**
+Betty's current Release Claim Review opens the sprint. The proposed
+Reader Eye asks whether a reviewer can locate a reader's recorded stop
+and cite the exact trace with fewer lookups. [Al Note 0050](0050-eye-sprint.md)
+records the comparison, goals, and later seams.
 
 **Pantheon · preserve complete FRUS answers as the collection grows.**
 Recover the 44 exact complete answers from the 17-page baseline on the
@@ -380,3 +386,6 @@ Betty’s Argus relationship-watch trial.
 
 [Note 0049](0049-argus-existing-pr-rollout.md) records Betty's verified Argus
 trial and the rollout check for existing PR heads.
+
+[Note 0050](0050-eye-sprint.md) names Eye sprint and records Betty's initial
+Release Claim Review, the proposed Reader Eye, and later seams.

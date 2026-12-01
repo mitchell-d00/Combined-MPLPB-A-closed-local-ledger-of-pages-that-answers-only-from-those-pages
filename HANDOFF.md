@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-11-30.
+Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `55c9970e178e05d146869a295c4a7dd6d103aaea` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `1981a0e030217d8dd8e8d8a7ffb5ac9e06ab69d13a9f5fd620a12d28f333da5a`.
+Base commit: `a5f1b926dbf823ab4f03521eae3078fc27a3d025` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3105cc6a9295a67379a82324eabdff555d8376f408af961aaaeabd19458f20be`.
 
 ## Betty report for Al
 
@@ -13,25 +13,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Replayed Argus at d355fc3c. The PR remains open as a draft for Al’s review at d355fc3c.
+Add it to all notes we will call it Eye sprint
+Al not all
+Her current spin is initial start
 
 ### Implemented scope
 
-- [Al Note 0049](handoff/al-notes/0049-argus-existing-pr-rollout.md) reviews Betty’s trial and the existing-PR rollout gap.
+- [Al Note 0050](handoff/al-notes/0050-eye-sprint.md) names the sprint and records the initial and proposed follow-up experiments.
 
 ### Validation recorded
 
-- Replayed the exact Markdown report and matched Betty’s digest. Five focused tests passed. Verified both posted fixture JSON digests.
-- Reproduced the workflow imports failing on the pinned #168 head. Pinned Argus code separately read the older PR snapshots and produced the recorded report.
+- Reviewed the published Argus watcher, pinned study reports, and open PR records referenced in the note.
 
 ### Limitations and blocked checks
 
-- The published JSON was verified. Betty’s local evidence ZIP was unavailable to Al.
-- The rollout change remains proposed. The #172 draft is unchanged.
+- The note records the initial run as reported in progress. The proposed Reader Eye and later seams are awaiting experiments.
 
 ### Next steps
 
-- Use Note 0049 to compare the pinned watcher on a branch predating Argus before enabling the watcher for general PR use.
+- Review Betty’s first Release Claim Review return. Use the Reader Eye comparison in Note 0050 for a later spin.
 
 ## Use this ZIP in your repository
 
