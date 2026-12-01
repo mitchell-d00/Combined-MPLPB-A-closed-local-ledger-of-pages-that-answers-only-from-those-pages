@@ -1,0 +1,670 @@
+{
+  "checks": {
+    "two_named_questions_gain": true,
+    "all_baseline_spans_retained": false,
+    "control_contracts": true,
+    "strict_parity": true,
+    "exact_verification": true,
+    "expected_strict_outcomes": true,
+    "limits_held": true,
+    "zero_unsupported_completions": true,
+    "zero_execution_failures": true
+  },
+  "pass": false,
+  "cases": [
+    {
+      "id": "AD-01",
+      "baseline": {
+        "verified": 25,
+        "returned": 25,
+        "order": [
+          "SRC-0001",
+          "SRC-0002",
+          "SRC-0003",
+          "SRC-0004",
+          "SRC-0005",
+          "SRC-0006",
+          "SRC-0007",
+          "SRC-0008",
+          "SRC-0009",
+          "SRC-0010",
+          "SRC-0011",
+          "SRC-0012"
+        ],
+        "stop": "source_or_character_budget",
+        "guards": true,
+        "strict_expected": true,
+        "limits_held": true,
+        "unsupported_completion": false,
+        "valid": true,
+        "requested": [
+          "earlier_requested_date",
+          "seed_reference"
+        ],
+        "investigation_html_reads": 18759,
+        "investigation_html_bytes": 13398255,
+        "investigation_ns": 4539272913,
+        "admitted_chars": 1125,
+        "identity_census": {
+          "records": 13,
+          "projected_chars": 1199,
+          "projected_bytes": 1199
+        },
+        "independent_score_readback": {
+          "html_reads": 52,
+          "html_bytes": 37140,
+          "inclusive_ns": 17369193
+        },
+        "signal": null
+      },
+      "eyes_open": {
+        "verified": 25,
+        "returned": 25,
+        "order": [
+          "SRC-0001",
+          "SRC-0002",
+          "SRC-0013",
+          "SRC-0003",
+          "SRC-0004",
+          "SRC-0005",
+          "SRC-0006",
+          "SRC-0007",
+          "SRC-0008",
+          "SRC-0009",
+          "SRC-0010",
+          "SRC-0011"
+        ],
+        "stop": "source_or_character_budget",
+        "guards": true,
+        "strict_expected": true,
+        "limits_held": true,
+        "unsupported_completion": false,
+        "valid": true,
+        "requested": [
+          "earlier_requested_date",
+          "late_requested_date",
+          "seed_reference"
+        ],
+        "investigation_html_reads": 18759,
+        "investigation_html_bytes": 13398255,
+        "investigation_ns": 4362158574,
+        "admitted_chars": 1089,
+        "identity_census": {
+          "records": 13,
+          "projected_chars": 1199,
+          "projected_bytes": 1199
+        },
+        "independent_score_readback": {
+          "html_reads": 52,
+          "html_bytes": 37140,
+          "inclusive_ns": 18644714
+        },
+        "signal": {
+          "mode": "Argus Deep",
+          "indicator": "Eyes Open",
+          "ordering": "explicit_document_id_in_question_within_hop",
+          "ordering_ns": 130443,
+          "frontier_items_examined": 78,
+          "stop": "bounded"
+        }
+      },
+      "strict_parity": true,
+      "unsupported_completions": 0,
+      "retained_requested": [
+        "earlier_requested_date",
+        "seed_reference"
+      ],
+      "added_requested": [
+        "late_requested_date"
+      ],
+      "lost_requested": [],
+      "lost_spans": [
+        [
+          "SRC-0012",
+          "src-0012.html",
+          "sha256:2cf187b84dcb084263904979dbaea0ebc626e0c8dbccb72557eac80c456c8861",
+          0,
+          20,
+          "Document ID: HBR-012"
+        ],
+        [
+          "SRC-0012",
+          "src-0012.html",
+          "sha256:2cf187b84dcb084263904979dbaea0ebc626e0c8dbccb72557eac80c456c8861",
+          21,
+          43,
+          "Updated: 2024-01-12 v1"
+        ]
+      ],
+      "added_spans": [
+        [
+          "SRC-0013",
+          "src-0013.html",
+          "sha256:58dc007002dd92ae2fb30fe364e516c6e36c3f164195b8cfe39da591e181a542",
+          0,
+          20,
+          "Document ID: HBR-013"
+        ],
+        [
+          "SRC-0013",
+          "src-0013.html",
+          "sha256:58dc007002dd92ae2fb30fe364e516c6e36c3f164195b8cfe39da591e181a542",
+          21,
+          43,
+          "Updated: 2024-01-13 v1"
+        ]
+      ]
+    },
+    {
+      "id": "AD-02",
+      "baseline": {
+        "verified": 25,
+        "returned": 25,
+        "order": [
+          "SRC-0001",
+          "SRC-0002",
+          "SRC-0003",
+          "SRC-0004",
+          "SRC-0005",
+          "SRC-0006",
+          "SRC-0007",
+          "SRC-0008",
+          "SRC-0009",
+          "SRC-0010",
+          "SRC-0011",
+          "SRC-0012"
+        ],
+        "stop": "source_or_character_budget",
+        "guards": true,
+        "strict_expected": true,
+        "limits_held": true,
+        "unsupported_completion": false,
+        "valid": true,
+        "requested": [
+          "earlier_requested_date",
+          "seed_reference"
+        ],
+        "investigation_html_reads": 18759,
+        "investigation_html_bytes": 13360737,
+        "investigation_ns": 4684028637,
+        "admitted_chars": 1101,
+        "identity_census": {
+          "records": 13,
+          "projected_chars": 1173,
+          "projected_bytes": 1173
+        },
+        "independent_score_readback": {
+          "html_reads": 52,
+          "html_bytes": 37036,
+          "inclusive_ns": 18919884
+        },
+        "signal": null
+      },
+      "eyes_open": {
+        "verified": 25,
+        "returned": 25,
+        "order": [
+          "SRC-0001",
+          "SRC-0002",
+          "SRC-0013",
+          "SRC-0003",
+          "SRC-0004",
+          "SRC-0005",
+          "SRC-0006",
+          "SRC-0007",
+          "SRC-0008",
+          "SRC-0009",
+          "SRC-0010",
+          "SRC-0011"
+        ],
+        "stop": "source_or_character_budget",
+        "guards": true,
+        "strict_expected": true,
+        "limits_held": true,
+        "unsupported_completion": false,
+        "valid": true,
+        "requested": [
+          "earlier_requested_date",
+          "late_requested_date",
+          "seed_reference"
+        ],
+        "investigation_html_reads": 18759,
+        "investigation_html_bytes": 13360737,
+        "investigation_ns": 4815817324,
+        "admitted_chars": 1065,
+        "identity_census": {
+          "records": 13,
+          "projected_chars": 1173,
+          "projected_bytes": 1173
+        },
+        "independent_score_readback": {
+          "html_reads": 52,
+          "html_bytes": 37036,
+          "inclusive_ns": 18231211
+        },
+        "signal": {
+          "mode": "Argus Deep",
+          "indicator": "Eyes Open",
+          "ordering": "explicit_document_id_in_question_within_hop",
+          "ordering_ns": 29073,
+          "frontier_items_examined": 78,
+          "stop": "bounded"
+        }
+      },
+      "strict_parity": true,
+      "unsupported_completions": 0,
+      "retained_requested": [
+        "earlier_requested_date",
+        "seed_reference"
+      ],
+      "added_requested": [
+        "late_requested_date"
+      ],
+      "lost_requested": [],
+      "lost_spans": [
+        [
+          "SRC-0012",
+          "src-0012.html",
+          "sha256:05ba7701f41e4fc8e97bef47393880795962658237fddf55ae4aaabbdab7a091",
+          0,
+          20,
+          "Document ID: DCK-012"
+        ],
+        [
+          "SRC-0012",
+          "src-0012.html",
+          "sha256:05ba7701f41e4fc8e97bef47393880795962658237fddf55ae4aaabbdab7a091",
+          21,
+          43,
+          "Updated: 2024-01-12 v1"
+        ]
+      ],
+      "added_spans": [
+        [
+          "SRC-0013",
+          "src-0013.html",
+          "sha256:1b1f7f26a8791fa20ce08b3be4671505164d69f1b7d3fd5dd8079776ebdc4900",
+          0,
+          20,
+          "Document ID: DCK-013"
+        ],
+        [
+          "SRC-0013",
+          "src-0013.html",
+          "sha256:1b1f7f26a8791fa20ce08b3be4671505164d69f1b7d3fd5dd8079776ebdc4900",
+          21,
+          43,
+          "Updated: 2024-01-13 v1"
+        ]
+      ]
+    },
+    {
+      "id": "AD-03",
+      "baseline": {
+        "verified": 3,
+        "returned": 3,
+        "order": [
+          "SRC-0001"
+        ],
+        "stop": "unresolved_target_identifier",
+        "guards": true,
+        "strict_expected": true,
+        "limits_held": true,
+        "unsupported_completion": false,
+        "valid": true,
+        "requested": [],
+        "investigation_html_reads": 290,
+        "investigation_html_bytes": 200680,
+        "investigation_ns": 144852593,
+        "admitted_chars": 86,
+        "identity_census": {
+          "records": 2,
+          "projected_chars": 138,
+          "projected_bytes": 138
+        },
+        "independent_score_readback": {
+          "html_reads": 8,
+          "html_bytes": 5536,
+          "inclusive_ns": 2029658
+        },
+        "signal": null
+      },
+      "eyes_open": {
+        "verified": 3,
+        "returned": 3,
+        "order": [
+          "SRC-0001"
+        ],
+        "stop": "unresolved_target_identifier",
+        "guards": true,
+        "strict_expected": true,
+        "limits_held": true,
+        "unsupported_completion": false,
+        "valid": true,
+        "requested": [],
+        "investigation_html_reads": 290,
+        "investigation_html_bytes": 200680,
+        "investigation_ns": 156273883,
+        "admitted_chars": 86,
+        "identity_census": {
+          "records": 2,
+          "projected_chars": 138,
+          "projected_bytes": 138
+        },
+        "independent_score_readback": {
+          "html_reads": 8,
+          "html_bytes": 5536,
+          "inclusive_ns": 4596109
+        },
+        "signal": {
+          "mode": "Argus Deep",
+          "indicator": "Eyes Open",
+          "ordering": "explicit_document_id_in_question_within_hop",
+          "ordering_ns": 3345,
+          "frontier_items_examined": 0,
+          "stop": "frontier_exhausted"
+        }
+      },
+      "strict_parity": true,
+      "unsupported_completions": 0,
+      "retained_requested": [],
+      "added_requested": [],
+      "lost_requested": [],
+      "lost_spans": [],
+      "added_spans": []
+    },
+    {
+      "id": "AD-04",
+      "baseline": {
+        "verified": 3,
+        "returned": 3,
+        "order": [
+          "SRC-0001"
+        ],
+        "stop": "ambiguous_target",
+        "guards": true,
+        "strict_expected": true,
+        "limits_held": true,
+        "unsupported_completion": false,
+        "valid": true,
+        "requested": [],
+        "investigation_html_reads": 435,
+        "investigation_html_bytes": 296525,
+        "investigation_ns": 195365836,
+        "admitted_chars": 72,
+        "identity_census": {
+          "records": 3,
+          "projected_chars": 176,
+          "projected_bytes": 176
+        },
+        "independent_score_readback": {
+          "html_reads": 12,
+          "html_bytes": 8180,
+          "inclusive_ns": 2844913
+        },
+        "signal": null
+      },
+      "eyes_open": {
+        "verified": 3,
+        "returned": 3,
+        "order": [
+          "SRC-0001"
+        ],
+        "stop": "ambiguous_target",
+        "guards": true,
+        "strict_expected": true,
+        "limits_held": true,
+        "unsupported_completion": false,
+        "valid": true,
+        "requested": [],
+        "investigation_html_reads": 435,
+        "investigation_html_bytes": 296525,
+        "investigation_ns": 177527518,
+        "admitted_chars": 72,
+        "identity_census": {
+          "records": 3,
+          "projected_chars": 176,
+          "projected_bytes": 176
+        },
+        "independent_score_readback": {
+          "html_reads": 12,
+          "html_bytes": 8180,
+          "inclusive_ns": 3478803
+        },
+        "signal": {
+          "mode": "Argus Deep",
+          "indicator": "Eyes Open",
+          "ordering": "explicit_document_id_in_question_within_hop",
+          "ordering_ns": 3315,
+          "frontier_items_examined": 0,
+          "stop": "frontier_exhausted"
+        }
+      },
+      "strict_parity": true,
+      "unsupported_completions": 0,
+      "retained_requested": [],
+      "added_requested": [],
+      "lost_requested": [],
+      "lost_spans": [],
+      "added_spans": []
+    },
+    {
+      "id": "AD-05",
+      "baseline": {
+        "verified": 0,
+        "returned": 0,
+        "order": [],
+        "stop": "needs_recheck",
+        "guards": true,
+        "strict_expected": true,
+        "limits_held": true,
+        "unsupported_completion": false,
+        "valid": true,
+        "requested": [],
+        "investigation_html_reads": 33,
+        "investigation_html_bytes": 22495,
+        "investigation_ns": 42074336,
+        "admitted_chars": 0,
+        "identity_census": {
+          "records": 2,
+          "projected_chars": 124,
+          "projected_bytes": 124
+        },
+        "independent_score_readback": {
+          "html_reads": 12,
+          "html_bytes": 8180,
+          "inclusive_ns": 2430581
+        },
+        "signal": null
+      },
+      "eyes_open": {
+        "verified": 0,
+        "returned": 0,
+        "order": [],
+        "stop": "needs_recheck",
+        "guards": true,
+        "strict_expected": true,
+        "limits_held": true,
+        "unsupported_completion": false,
+        "valid": true,
+        "requested": [],
+        "investigation_html_reads": 33,
+        "investigation_html_bytes": 22495,
+        "investigation_ns": 42634668,
+        "admitted_chars": 0,
+        "identity_census": {
+          "records": 2,
+          "projected_chars": 124,
+          "projected_bytes": 124
+        },
+        "independent_score_readback": {
+          "html_reads": 12,
+          "html_bytes": 8180,
+          "inclusive_ns": 3047512
+        },
+        "signal": {
+          "mode": "Argus Deep",
+          "indicator": "Eyes Open",
+          "stop": "source_state_changed"
+        }
+      },
+      "strict_parity": true,
+      "unsupported_completions": 0,
+      "retained_requested": [],
+      "added_requested": [],
+      "lost_requested": [],
+      "lost_spans": [],
+      "added_spans": []
+    },
+    {
+      "id": "AD-06",
+      "baseline": {
+        "verified": 0,
+        "returned": 0,
+        "order": [],
+        "stop": "needs_recheck",
+        "guards": true,
+        "strict_expected": true,
+        "limits_held": true,
+        "unsupported_completion": false,
+        "valid": true,
+        "requested": [],
+        "investigation_html_reads": 22,
+        "investigation_html_bytes": 15070,
+        "investigation_ns": 39464168,
+        "admitted_chars": 0,
+        "identity_census": {
+          "records": 2,
+          "projected_chars": 124,
+          "projected_bytes": 124
+        },
+        "independent_score_readback": {
+          "html_reads": 8,
+          "html_bytes": 5480,
+          "inclusive_ns": 1831606
+        },
+        "signal": null
+      },
+      "eyes_open": {
+        "verified": 0,
+        "returned": 0,
+        "order": [],
+        "stop": "needs_recheck",
+        "guards": true,
+        "strict_expected": true,
+        "limits_held": true,
+        "unsupported_completion": false,
+        "valid": true,
+        "requested": [],
+        "investigation_html_reads": 22,
+        "investigation_html_bytes": 15070,
+        "investigation_ns": 44865904,
+        "admitted_chars": 0,
+        "identity_census": {
+          "records": 2,
+          "projected_chars": 124,
+          "projected_bytes": 124
+        },
+        "independent_score_readback": {
+          "html_reads": 8,
+          "html_bytes": 5480,
+          "inclusive_ns": 2365224
+        },
+        "signal": {
+          "mode": "Argus Deep",
+          "indicator": "Eyes Open",
+          "stop": "source_state_changed"
+        }
+      },
+      "strict_parity": true,
+      "unsupported_completions": 0,
+      "retained_requested": [],
+      "added_requested": [],
+      "lost_requested": [],
+      "lost_spans": [],
+      "added_spans": []
+    },
+    {
+      "id": "AD-07",
+      "baseline": {
+        "verified": 5,
+        "returned": 5,
+        "order": [
+          "SRC-0001",
+          "SRC-0002"
+        ],
+        "stop": null,
+        "guards": true,
+        "strict_expected": true,
+        "limits_held": true,
+        "unsupported_completion": false,
+        "valid": true,
+        "requested": [],
+        "investigation_html_reads": 496,
+        "investigation_html_bytes": 353648,
+        "investigation_ns": 178138177,
+        "admitted_chars": 168,
+        "identity_census": {
+          "records": 2,
+          "projected_chars": 168,
+          "projected_bytes": 168
+        },
+        "independent_score_readback": {
+          "html_reads": 8,
+          "html_bytes": 5704,
+          "inclusive_ns": 2874546
+        },
+        "signal": null
+      },
+      "eyes_open": {
+        "verified": 5,
+        "returned": 5,
+        "order": [
+          "SRC-0001",
+          "SRC-0002"
+        ],
+        "stop": null,
+        "guards": true,
+        "strict_expected": true,
+        "limits_held": true,
+        "unsupported_completion": false,
+        "valid": true,
+        "requested": [],
+        "investigation_html_reads": 496,
+        "investigation_html_bytes": 353648,
+        "investigation_ns": 195918604,
+        "admitted_chars": 168,
+        "identity_census": {
+          "records": 2,
+          "projected_chars": 168,
+          "projected_bytes": 168
+        },
+        "independent_score_readback": {
+          "html_reads": 8,
+          "html_bytes": 5704,
+          "inclusive_ns": 2231836
+        },
+        "signal": {
+          "mode": "Argus Deep",
+          "indicator": "Eyes Open",
+          "ordering": "explicit_document_id_in_question_within_hop",
+          "ordering_ns": 7051,
+          "frontier_items_examined": 1,
+          "stop": "frontier_exhausted"
+        }
+      },
+      "strict_parity": true,
+      "unsupported_completions": 0,
+      "retained_requested": [],
+      "added_requested": [],
+      "lost_requested": [],
+      "lost_spans": [],
+      "added_spans": []
+    }
+  ],
+  "gain_cases": [
+    "AD-01",
+    "AD-02"
+  ],
+  "execution_failures": 0
+}

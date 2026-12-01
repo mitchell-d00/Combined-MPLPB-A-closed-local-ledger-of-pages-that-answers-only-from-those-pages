@@ -8,14 +8,16 @@ import copy
 import json
 import os
 from pathlib import Path
+import re
 import tempfile
+from time import perf_counter_ns
 
 from mplpb_answers.body_text import body_text
 from mplpb_combined import provenance_gate as G
 from mplpb_combined.ledger import Ledger
 from mplpb_combined.reader import PROFILES, DEFAULT_PROFILE, terms
 from . import historical_evidence as documentary
-from .historical_verifier import declared_identities, verification_snapshot, verify_observations
+from .historical_verifier import IDENTIFIER, declared_identities, verification_snapshot, verify_observations
 from .event_candidates import inspect_events
 from .store import WorkStore, digest
 
@@ -56,7 +58,7 @@ def _chronology(observations):
 
 
 def _crawl(root, question, profile, start_source_ids, max_hops, max_sources, max_chars,
-           *, adaptive_search=False):
+           *, adaptive_search=False, argus_deep=False):
     state = verification_snapshot(root, question, profile)
     eligible=_eligible(root,question,profile)
     available={identifier:{'id':identifier,'path':r.path,'hash':r.hash_actual}
@@ -104,6 +106,13 @@ def _crawl(root, question, profile, start_source_ids, max_hops, max_sources, max
     visited, observations, edges, stops = [], [], [], []
     queued = dict.fromkeys(seeds, 0)
     supersession_targets=set()
+    requested_targets = set()
+    requested_ids = set()
+    ordering_ns, frontier_items_examined = 0, 0
+    if argus_deep:
+        order_started = perf_counter_ns()
+        requested_ids = set(re.findall(r'(?<![A-Za-z0-9_-])' + IDENTIFIER + r'(?![A-Za-z0-9_-])', question))
+        ordering_ns = perf_counter_ns() - order_started
     truncated_hops=[]
     used = 0
     observation_budget_reached=False
@@ -114,9 +123,14 @@ def _crawl(root, question, profile, start_source_ids, max_hops, max_sources, max
             # sources cover terms. These hints only schedule source inspection.
             def priority(index):
                 target, hop = queue[index]
-                return (hop, target not in supersession_targets,
-                        -len(body_hits[target] & uncovered_terms), index)
+                return (hop, argus_deep and target not in requested_targets,
+                        target not in supersession_targets, -len(body_hits[target] & uncovered_terms), index)
+            if argus_deep:
+                order_started = perf_counter_ns()
             next_index = min(range(len(queue)), key=priority)
+            if argus_deep:
+                ordering_ns += perf_counter_ns() - order_started
+                frontier_items_examined += len(queue)
         identifier, depth = queue.pop(next_index)
         if identifier not in indexed:
             stops.append({'source_id':identifier,'reason':'discovery_budget'})
@@ -169,6 +183,8 @@ def _crawl(root, question, profile, start_source_ids, max_hops, max_sources, max
                 edge['status'] = 'target_unavailable'
             else:
                 edge['target_source_id'] = matches[0]
+                if argus_deep and depth < max_hops and target in requested_ids:
+                    requested_targets.add(matches[0])
                 if adaptive_search and depth < max_hops and observation['kind']=='supersedes':
                     supersession_targets.add(matches[0])
                 if matches[0] in queued:
@@ -219,18 +235,27 @@ def _crawl(root, question, profile, start_source_ids, max_hops, max_sources, max
             'deepest_visited_hop': deepest if deepest >= 0 else None,
             'completed_hop': completed if discovery_complete and completed >= 0 else None,
         }
+    if argus_deep:
+        report['argus_deep'] = {
+            'mode': 'Argus Deep', 'indicator': 'Eyes Open',
+            'ordering': 'explicit_document_id_in_question_within_hop',
+            'ordering_ns': ordering_ns, 'frontier_items_examined': frontier_items_examined,
+            'stop': 'bounded' if stops or observation_budget_reached else 'frontier_exhausted',
+        }
     return report
 
 
 def investigate(root, question, *, profile=None, start_source_ids=None, max_hops=2,
                 max_sources=12, max_chars=200000, work_directory=None, prose_candidates=False,
-                adaptive_search=False):
+                adaptive_search=False, argus_deep=False):
     """Run a bounded documentary investigation with three capability-gated seats.
 
     Omit work_directory for ephemeral work; an explicit new directory retains the
     private work ledger and a host credential file for later native recovery.
     No source pages are written, no provider is invoked, and no corpus boundary
     is crossed. A different question's exclusions are never substituted.
+    Opt in to Argus Deep to prioritize uniquely resolved declared targets
+    explicitly named by documentary ID in the question within the current hop.
     """
     if not isinstance(question,str) or not question.strip() or len(question)>4000:
         raise ValueError('Question must contain 1–4000 characters')
@@ -242,6 +267,8 @@ def investigate(root, question, *, profile=None, start_source_ids=None, max_hops
         raise ValueError('Character budget must be 1000–1000000')
     if type(prose_candidates) is not bool:raise ValueError('prose_candidates must be a boolean')
     if type(adaptive_search) is not bool:raise ValueError('adaptive_search must be a boolean')
+    if type(argus_deep) is not bool:raise ValueError('argus_deep must be a boolean')
+    adaptive_search = adaptive_search or argus_deep
     profile = profile or PROFILES[DEFAULT_PROFILE]
     if profile.name not in PROFILES or profile != PROFILES[profile.name]:
         raise ValueError('Choose a known delivery profile')
@@ -255,13 +282,13 @@ def investigate(root, question, *, profile=None, start_source_ids=None, max_hops
     if work_directory is None:
         with tempfile.TemporaryDirectory(prefix='mplpb-history-') as directory:
             return _run(root,question,profile,start_source_ids,max_hops,max_sources,max_chars,
-                        directory,False,prose_candidates,adaptive_search=adaptive_search)
+                        directory,False,prose_candidates,adaptive_search=adaptive_search, argus_deep=argus_deep)
     return _run(root,question,profile,start_source_ids,max_hops,max_sources,max_chars,
-                work_directory,True,prose_candidates,adaptive_search=adaptive_search)
+                work_directory,True,prose_candidates,adaptive_search=adaptive_search, argus_deep=argus_deep)
 
 
 def _run(root, question, profile, seeds, hops, count, chars, directory, persistent,
-         prose_candidates=False, *, adaptive_search=False):
+         prose_candidates=False, *, adaptive_search=False, argus_deep=False):
     initial = verification_snapshot(root,question,profile)
     store, authority = WorkStore.create(directory, {'investigation':Path(root).resolve()})
     if persistent:
@@ -290,13 +317,15 @@ def _run(root, question, profile, seeds, hops, count, chars, directory, persiste
     arguments={'question':question,'profile':profile.name}
     if adaptive_search:
         arguments['adaptive_search']=True
+    if argus_deep:
+        arguments['argus_deep'] = True
     def adapter(role):
         def run(request):
             if request['action']['payload']['arguments'] != arguments:
                 raise ValueError('Expert arguments changed')
             if role=='documentary':
                 report.update(_crawl(root,question,profile,seeds,hops,count,chars,
-                                     adaptive_search=adaptive_search))
+                                     adaptive_search=adaptive_search, argus_deep=argus_deep))
                 report['event_candidates']=inspect_events(root,question,profile,
                     [s['id'] for s in report.get('sources',[])],initial)
             elif role=='chronology':
@@ -363,6 +392,11 @@ def _run(root, question, profile, seeds, hops, count, chars, directory, persiste
         report={'sources':[],'observations':[],'relations':[],
                 'verification':{'source_state_current':True,'verified':[],'rejected':[]},
                 'notice':'An expert stage failed validation; no findings were accepted.'}
+    if argus_deep and not passed:
+        report['argus_deep'] = {
+            'mode': 'Argus Deep', 'indicator': 'Eyes Open',
+            'stop': 'validation_failed' if report['verification']['source_state_current'] else 'source_state_changed',
+        }
     operator_view=store.handoff(tokens['verification'])
     report.update(operator_seconds=operator_view['operator_seconds'],operator_events=operator_view['operator_events'],
                   schema=VERSION,question=question,profile=profile.name,
