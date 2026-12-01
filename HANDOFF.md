@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a7e5bfe0ad17a0f0de02b445e03d488ed122454b` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c98156083f138276913ad7b41555baad3a86346fdcc91e073049a4f57fb7ccac`.
+Base commit: `a8d1ff86ddd8a87805fd7a8fd9f2c41668f3dd1d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `0e32e82414eb6913012ac3d7e102fa330b82fd20c37e65b7abca736a58001e96`.
 
 ## Betty report for Al
 
@@ -13,23 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Add the quote to a note a M sub note give Betty her next spin
+Billy also is outside use note that too. Recruitment of Billy was DM I don’t know them
 
 ### Implemented scope
 
-- The M subnote in [Al goals](handoff/al-notes/README.md#m-subnote--where-do-we-want-to-get-to) records Mitchell’s Alice passage. [Al Note 0053](handoff/al-notes/0053-argus-deep-source-cap.md) reviews the first Argus Deep result and scopes the next Betty spin.
+- [Al Note 0054](handoff/al-notes/0054-billy-outside-shamash-cli.md) records Billy’s Outside use of the released CLI, Mitchell’s account of the DM recruitment, and the preserved first score.
 
 ### Validation recorded
 
-- Read the exact #182 results and counted witness-bearing source identities in the archived baseline audit and added-span score. Both crowded cases require 13 sources to retain their 25 baseline spans and the added requested date.
+- Reproduced all eight outcomes and 61 reader-module digests from a fresh install of the published native ZIP. The extra admission contrast isolates the unsupported wording with explicit eligible admission evidence present.
 
 ### Limitations and blocked checks
 
-- The 12-source gate remains missed. The proposed 13-source comparison and fresh transfer are NOT_RUN.
+- The first report covers eight questions on three synthetic documents. The preparation and recruitment context is reported. The replay recreated the ledger and verified the recorded CLI behavior.
 
 ### Next steps
 
-- Betty freezes and replays the paired 13-source comparison in Note 0053 on a separate draft. Merging is on hold.
+- Use the Outside result and admission contrast as pinned inputs when selecting a follow-up Shamash wording repair. Keep Billy’s first 7/8 under his original rubric.
 
 ## Use this ZIP in your repository
 

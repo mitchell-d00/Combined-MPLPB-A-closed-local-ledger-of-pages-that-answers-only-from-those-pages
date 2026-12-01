@@ -221,6 +221,10 @@ Blinded or independent evaluation requires its own documented conditions.
 Treat this external stress review separately from an Al or Betty
 orientation run.
 
+[Billy’s Outside use of Shamash](0054-billy-outside-shamash-cli.md) records
+a released CLI test received through DM, the first score and Al’s separate
+diagnostic replay.
+
 #### Method for a fair stress test
 
 The neutral prompt gives the reviewer room to judge. A check puts the
@@ -466,3 +470,6 @@ for inspecting explicit documentary references.
 
 [Note 0053](0053-argus-deep-source-cap.md) preserves the first miss and scopes a
 matched comparison at the smallest source cap that fits the required witnesses.
+
+[Note 0054](0054-billy-outside-shamash-cli.md) records Billy’s Outside CLI use,
+the original score, and a contrast between opening time and visitor admission.
