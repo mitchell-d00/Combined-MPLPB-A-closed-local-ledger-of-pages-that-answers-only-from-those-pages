@@ -1,0 +1,35 @@
+{
+  "W01": {
+    "observation": "The release control reached named-field output admission. Inspect the final stack frames and whether a return was produced.",
+    "inspect": [
+      {
+        "document": "C",
+        "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+        "locator": "lines 3–26"
+      }
+    ],
+    "instruction": "Open the linked trace and verify it before citing it."
+  },
+  "W02": {
+    "observation": "The generic opener reached named-field output admission. Follow that call to the recorded terminal error.",
+    "inspect": [
+      {
+        "document": "C",
+        "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+        "locator": "lines 27–50"
+      }
+    ],
+    "instruction": "Open the linked trace and verify it before citing it."
+  },
+  "W03": {
+    "observation": "Inspect the native contract's admitted claim, its two exact citations, and the missing location.",
+    "inspect": [
+      {
+        "document": "C",
+        "pin": "efa4454d5618fb77ce2de156c39ad080bcfad445",
+        "locator": "rows[id=DEV-BUDGET-TWO].answer"
+      }
+    ],
+    "instruction": "Open the linked trace and verify it before citing it."
+  }
+}
