@@ -596,7 +596,7 @@ def _answer_query(root, question, profile=None, *, mode, reader, min_confidence,
             stage='documentary_verification'
             frame = strict.support.get('frame') or {}
             # A recognized admission obligation is decided by its exact source rule.
-            documentary = (None if frame.get('relation') == 'admission_hours'
+            documentary = (None if frame.get('relation') in {'admission_hours', 'admission_fee'}
                            else compose(index, max_passages, max_chars))
             if documentary is not None:
                 kind=documentary.pop('kind');code=documentary.pop('code')

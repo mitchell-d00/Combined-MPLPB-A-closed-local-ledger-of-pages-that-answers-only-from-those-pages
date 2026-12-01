@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/dev/shm/horae-01b/evaluation/horae/02-admission-fee/replay.py", line 82, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/dev/shm/horae-01b/evaluation/horae/02-admission-fee/replay.py", line 72, in main
+    result = replay(packet, cases)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/dev/shm/horae-01b/evaluation/horae/02-admission-fee/replay.py", line 28, in replay
+    raise ValueError('Canonical body and frozen source text differ')
+ValueError: Canonical body and frozen source text differ

@@ -48,6 +48,14 @@ def request(question):
     m = re.fullmatch(r'Can I enter (.+) without a ticket', q, re.I)
     if m:
         return result('admission_hours', entity=m[1], ticketless=True)
+    category = r'(adult|child|student|senior)'
+    for pattern in (
+        rf'What does {category} admission cost at (.+)',
+        rf'How much is {category} admission at (.+)',
+    ):
+        m = re.fullmatch(pattern, q, re.I)
+        if m:
+            return result('admission_fee', entity=m[2], category=m[1])
     m=re.fullmatch(r'(?:What (?:kind|type) of place is|How is) (.+?)(?: described)?',q,re.I)
     if m:return result('description',entity=m[1])
     for pattern in [r'How would you classify (.+)',r'(?:What|Which) category does (.+) fall into',r'Under what category is (.+?)(?: described)?',r'What is (.+)']:
