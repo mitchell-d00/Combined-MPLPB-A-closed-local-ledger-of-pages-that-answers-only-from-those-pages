@@ -2,11 +2,12 @@
 
 Last reviewed: 2026-12-01.
 
-Mitchell received the test through a DM from someone he did not previously
-know. The tester gave the name Billy. Mitchell records this as **Outside
-product use**. Billy reports writing three synthetic documents and fixing
-the expected results before testing the released CLI. The name, recruitment
-and pre-run freeze are recorded as reported.
+Billy initiated contact with Mitchell by DM and gave the name Billy.
+Mitchell thanked him for the test data and says that exchange is all he
+knows of Billy. Mitchell records this as **Outside product use**. Billy
+reports writing three synthetic documents and fixing the expected results
+before testing the released CLI. The name, contact history, and pre-run
+freeze are recorded as reported.
 
 ## Billy’s first result
 

@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a8d1ff86ddd8a87805fd7a8fd9f2c41668f3dd1d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `0e32e82414eb6913012ac3d7e102fa330b82fd20c37e65b7abca736a58001e96`.
+Base commit: `51646298abbc482b38b3037c1d2564b24217570d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `6a42127edc72cf668d65c946facb8bd24ff6fc72ba2557959890dc56250b65ef`.
 
 ## Betty report for Al
 
@@ -13,11 +13,11 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Billy also is outside use note that too. Recruitment of Billy was DM I don’t know them
+Note he contacted me I thanked him for the data but that’s all I know of him
 
 ### Implemented scope
 
-- [Al Note 0054](handoff/al-notes/0054-billy-outside-shamash-cli.md) records Billy’s Outside use of the released CLI, Mitchell’s account of the DM recruitment, and the preserved first score.
+- [Al Note 0054](handoff/al-notes/0054-billy-outside-shamash-cli.md) records Billy’s Outside use of the released CLI, his initiating DM and Mitchell’s acknowledgment, and the preserved first score.
 
 ### Validation recorded
 
@@ -25,7 +25,7 @@ Billy also is outside use note that too. Recruitment of Billy was DM I don’t k
 
 ### Limitations and blocked checks
 
-- The first report covers eight questions on three synthetic documents. The preparation and recruitment context is reported. The replay recreated the ledger and verified the recorded CLI behavior.
+- The first report covers eight questions on three synthetic documents. The contact and preparation history is reported. The replay recreated the ledger and verified the recorded CLI behavior.
 
 ### Next steps
 

@@ -222,8 +222,8 @@ Treat this external stress review separately from an Al or Betty
 orientation run.
 
 [Billy’s Outside use of Shamash](0054-billy-outside-shamash-cli.md) records
-a released CLI test received through DM, the first score and Al’s separate
-diagnostic replay.
+the CLI test Billy shared when he contacted Mitchell by DM, the first score,
+and Al’s separate diagnostic replay.
 
 #### Method for a fair stress test
 
