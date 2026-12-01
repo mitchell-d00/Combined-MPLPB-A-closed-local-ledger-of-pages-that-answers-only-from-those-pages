@@ -107,12 +107,18 @@ class OrdinaryQuestionTests(unittest.TestCase):
     def test_ticketed_admission_uses_the_named_source_and_exact_window(self):
         self.source('<p>Name: Juniper Gallery</p>'
                     '<p>Ticketed visitors are admitted from 11:30 to 17:00.</p>')
-        question = 'When can I enter Juniper Gallery?'
-        result = self.answer(question)
-        self.assertTrue(result['answer_supported'], result['diagnostic'])
-        self.assertEqual([cite['quote'] for cite in result['claims'][0]['citations']],
-                         ['Name: Juniper Gallery',
-                          'Ticketed visitors are admitted from 11:30 to 17:00.'])
+        for question in ('When can I enter Juniper Gallery?',
+                         'From what time can visitors enter Juniper Gallery?'):
+            with self.subTest(question=question):
+                result = self.answer(question)
+                self.assertEqual(result['question'], question)
+                self.assertTrue(result['answer_supported'], result['diagnostic'])
+                self.assertEqual([cite['quote'] for cite in result['claims'][0]['citations']],
+                                 ['Name: Juniper Gallery',
+                                  'Ticketed visitors are admitted from 11:30 to 17:00.'])
+        qualified = self.answer('From what time can visitors enter Juniper Gallery on Thursdays?')
+        self.assertEqual(qualified['diagnostic']['code'], 'interpretation_unsupported')
+        self.assertEqual(qualified['claims'], [])
         other = self.answer('When can I enter Linden Studio?')
         self.assertEqual(other['diagnostic']['code'], 'evidence_not_established')
         self.assertEqual(other['claims'], [])

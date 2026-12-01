@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `bd1a1f96568f5066b9d420b16461389cd59c5e7e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `79a1da2150cf553d71a23b03c10574e84b170ffe1e3efda7c9d12277fd30ebc7`.
+Base commit: `b5446775b86aec05d81856351ece35afeeaeeed5` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `0162e4aa371b2112bd95126aaf247e93941cafa6da4e93362b35cfb112187677`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -31,18 +31,21 @@ Push Sweeps-01 as its own draft at the first measured result or exact blocker. R
 
 - [Sweeps-01 protocol and Betty Note](evaluation/sweeps/01-visitor-entry/BETTY_NOTE.md) freeze the visitor-entry wording repair before product changes.
 - Read Al Notes 0055 and 0056 at 506de860617986896242b0086dab81d68cdb674f and retain Billy’s Outside 7/8.
+- Only ordinary whole-question interpretation changes. The existing admission verifier, citation path and eligibility checks are reused.
 
 ### Validation recorded
 
 - Verified origin/main and the successful Pages release at bd1a1f96568f5066b9d420b16461389cd59c5e7e, the published ZIP’s integrity and the live browser HTML’s digest.
+- Sweeps development 3/11 released CLI to 11/11 candidate; released Chromium 2/6 to 6/6. Zero unsupported completions or execution failures on scoreable returns.
+- Seven Horae-01 contracts, three CLI explanations, seven Horae-02 contracts and five Horae-02B contracts match. Initial invocation problems are staged separately from first returns.
 
 ### Limitations and blocked checks
 
-- Development, fresh, Xaman Ek, Wepwawet and Eye comparisons are NOT_RUN at this freeze. The held draw is same-operator.
+- Candidate archive and fresh are NOT_RUN at this checkpoint. The held draw is same-operator. Earliest Xaman Ek, Wepwawet and Eye stages remain separate.
 
 ### Next steps
 
-- Verify the frozen checksums and run the released CLI and browser on the development packet. Keep the exact first returns.
+- Archive the committed candidate, verify the held SHA-256 before starting fresh, and retain the first results.
 
 ## Use this ZIP in your repository
 
