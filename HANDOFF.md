@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `4fec03b95b29b32d7ac9121a9b60c269a40663db` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `2bf15ea32671d803b363abc0b94181141bfb022b195e24ea495ca684870e3dd4`.
+Base commit: `1cb56aef937bc1cbbc9adb83b81a1e9d35508175` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `ba6f63fe3db0c029734cd207de35528ff20846eb6175cf6c3d224e1d50e13d01`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,15 +15,16 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Something like this in Readme too , The reason for this research
+Argus is a good example of it alone it’s useful just failed my pin but from it I made eyes and now we are testing its seams in parts of mplpb with built shipped parts
 
 ### Implemented scope
 
-- README introduces the three routes and explains the research goal of observing how information survives as MPLPB evolves.
+- The README explains how Mitchell’s linked public papers and Continuity Without Memory relate to the earlier MPLPB repositories and the present Combined MPLPB modules. It links the original paper, the book manuscript, and the preserved implementations.
+- The README describes how Gremlin maps the seams and dependencies that let people use, combine, or omit modules while retaining the link to the public research record. Argus’s missed efficiency target, the merged Gremlin watcher, and the separate Eye trials illustrate the design.
 
 ### Validation recorded
 
-- Verified all three route destinations and a successful response from Nabu. All 13 native quickstart checks passed using a fresh install from the published download.
+- Verified the pinned original paper, both local history links, and the linked Argus and Eye pull requests. All 13 native quickstart checks passed using a fresh install from the published download.
 
 ### Limitations and blocked checks
 

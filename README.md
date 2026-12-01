@@ -2,10 +2,32 @@
 
 Last reviewed: 2026-12-01.
 
-MPLPB keeps a local collection of documents and answers supported questions from
-their text. Each supported claim points back to a source passage. It is useful
-for checking a small archive, keeping revisions, and seeing what your documents
-leave unresolved.
+**MPLPB** stands for **Multi-Platform Linked Public Building**. Mitchell D.
+McPhetridge began by linking work across public web platforms. Each paper did
+a job of its own and gave someone a place to pick up the work. The book
+*Continuity Without Memory* brought those papers together, and the early MPLPB
+repositories put parts of the method into runnable form.
+[Original paper](https://github.com/mitchell-d00/Multi-Platform-Linked-Public-Building-as-a-Cognitive-Strategy-/blob/9dcc77d0729e07eb5441db305d8ead305ec05b9f/CORPUS/05-Public-Building/Multi-Platform-Linked-Public-Building.md)
+· [Book manuscript](docs/sources/Continuity_Without_Memory_manuscript.md)
+· [Earlier implementations](parts/README.md)
+
+**Combined MPLPB** carries that pattern into linked modules. The local ledger
+keeps documents and revisions, and the strict reader checks what the text
+supports and cites exact passages. Other parts track events, guide new sessions,
+and make the public research record browsable. Together these parts make up
+Combined MPLPB.
+
+Each module has a job and a boundary so people can use parts on their own,
+combine them, or leave them out where dependencies allow. Gremlin maps the
+seams where parts connect and shows what each depends on. The public record
+links the work back to its evidence, so someone else can inspect what happened
+and pick up the work. [Gremlin relationship map](docs/gremlin/MAP.md)
+
+Argus is one example. Its chunk navigation preserved the tested results and
+missed its speed target. The work led to Argus Eyes, with a merged check that
+flags stale evidence links in Gremlin and separate research trials that test
+how Eyes help people follow evidence in the reader and other parts of MPLPB.
+[Argus results](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/147) · [Gremlin check](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/172) · [Reader Eye trial](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/176)
 
 [Open the browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/)
 · [Installation choices](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md)
