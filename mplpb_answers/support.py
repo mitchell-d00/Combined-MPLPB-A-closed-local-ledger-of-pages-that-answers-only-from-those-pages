@@ -32,7 +32,7 @@ def statement_support(question, record):
                  text_of(body), re.I):
         return {'status': 'unsupported', 'spans': [],
                 'reason': 'Instructional or hypothetical source context is not factual evidence.'}
-    if frame.relation == 'admission_hours':
+    if frame.relation in {'admission_hours', 'admission_fee'}:
         return admission_fields(frame, record)
     canonical_body=body_text(record.body_html);cursor=0
     for sentence in re.split(r'(?<=[.!?])\s+|\n+',canonical_body):

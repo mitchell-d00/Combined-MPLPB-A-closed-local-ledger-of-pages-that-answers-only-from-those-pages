@@ -45,13 +45,33 @@ _ADMISSION_CLOCK = re.compile(r'(?:[01][0-9]|2[0-3]):[0-5][0-9]')
 
 
 def admission_fields(frame, record):
-    """Bind a ticketed admission window to the unique name in the same body."""
-    if not frame.requested_value:
-        fields = named_fields(frame, record, 'admission hours')
-        if fields is not None:
-            return fields
+    """Bind an admission window or category fee to the name in the same body."""
+    if frame.relation == 'admission_fee':
+        fields = named_fields(frame, record, frame.requested_value + ' admission')
+    else:
+        fields = None if frame.requested_value else named_fields(frame, record, 'admission hours')
+    if fields is not None:
+        return fields
     return {'status': 'unsupported', 'spans': [], 'frame': frame.to_dict(),
             'reason': 'No eligible body statement establishes the requested visitor admission.'}
+
+
+_ADMISSION_FEE = re.compile(
+    r'(?P<amount>\$[0-9]+(?:\.[0-9]{2})?)(?: on (?P<days>weekdays|weekends))?\.?', re.I,
+)
+
+
+def _fee_spans(fields, category):
+    """Require a single flat fee or one explicit fee for each day class."""
+    matches = [_ADMISSION_FEE.fullmatch(field['value']) for field in fields]
+    if any(match is None for match in matches):
+        return None
+    days = [match['days'].lower() if match['days'] else '' for match in matches]
+    if days != [''] and (len(days) != 2 or set(days) != {'weekdays', 'weekends'}):
+        return None
+    return [{'quote': field['quote'], 'value': match['amount'],
+             'qualification': f'{category} on {day}' if day else category}
+            for field, match, day in zip(fields, matches, days)]
 
 
 def named_fields(frame, record, label, *, exact_offsets=False):
@@ -97,6 +117,16 @@ def named_fields(frame, record, label, *, exact_offsets=False):
         return unresolved_fields()
     if label == 'admission hours' and any(f['denial'] for f in values_for_field):
         return unresolved_fields()
+    if frame.relation == 'admission_fee':
+        spans = _fee_spans(values_for_field, frame.requested_value)
+        # The strict citation path locates the first exact occurrence. Withhold
+        # if it would point to a different occurrence than the verified line.
+        if (spans is None or len(names) != 1
+                or any(body.find(field['quote']) != field['body_start'] for field in chosen)):
+            return unresolved_fields()
+        return {'status': 'supported', 'spans': spans, 'negative_spans': [],
+                'answer_spans': [*names, *spans], 'frame': frame.to_dict(),
+                'reason': 'Explicit category admission fees and their day conditions checked in the named body.'}
     values = {f['value'] for f in values_for_field}
     if len(values) != 1:
         return {'status': 'conflict', 'spans': [], 'reason': f'Competing explicit {label.replace("opening time", "opening-time")} fields.'}
