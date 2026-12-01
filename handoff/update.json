@@ -6,13 +6,14 @@
     "The first #187 result remains at its pin. Its packet is consumed for the new study."
   ],
   "validation": [
-    "Four cases, paired orders, identical trace lists and private commitments are frozen. The Blind Tartarus return-ZIP verifier is pinned."
+    "Four cases, paired orders, identical trace lists and private commitments are frozen. The Blind Tartarus return-ZIP verifier is pinned.",
+    "The freeze read back from GitHub before access. A fresh file-only dummy judge round-tripped the two ZIPs. The wrong return digest was rejected before extraction, and the correct score seal read back at version 3.",
+    "Four fresh subjects sealed all 16 first returns directly and reconciled their receipts. The judge ZIP and its member digests verified. The live endpoint is awaiting claim at version 2."
   ],
   "limitations": [
-    "Dummy relay, live reviews, judge lock and reveal are pending at this freeze. The real packet and keys stay outside Git."
+    "The dummy relay used a fresh file-only judge session on the same Cloud. Live judgment and the returned score ZIP are pending. Mode assignments, key and read logs remain private."
   ],
   "next_steps": [
-    "Reconcile the dummy score ZIP and its Tartarus seal from a fresh client before first live claims.",
-    "Seal the four direct first returns and hand Mitchell one hash-verified blind judge ZIP."
+    "Give Mitchell the blind judge ZIP and digest, then wait for the live score ZIP and its separately supplied SHA-256. Verify before lock. Wait for separate reveal authorization before joining any grades to modes."
   ]
 }

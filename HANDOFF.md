@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `1c92b97d328ee2b0b720e59e086d3641930f81cd` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `7551b847ed28ed99e7e9bf51098310c790c093795fbe1b2ed3899cc197f43091`.
+Base commit: `89409a687deb1eaedb184bd0c06715fa6309df3a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `679925a4811d828e7bbc17bd6d26e7678d7d0f2cb0f51690353f36e06d117fd9`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -50,15 +50,16 @@ the first result and stop at the scored outcome or a named blocker.
 ### Validation recorded
 
 - Four cases, paired orders, identical trace lists and private commitments are frozen. The Blind Tartarus return-ZIP verifier is pinned.
+- The freeze read back from GitHub before access. A fresh file-only dummy judge round-tripped the two ZIPs. The wrong return digest was rejected before extraction, and the correct score seal read back at version 3.
+- Four fresh subjects sealed all 16 first returns directly and reconciled their receipts. The judge ZIP and its member digests verified. The live endpoint is awaiting claim at version 2.
 
 ### Limitations and blocked checks
 
-- Dummy relay, live reviews, judge lock and reveal are pending at this freeze. The real packet and keys stay outside Git.
+- The dummy relay used a fresh file-only judge session on the same Cloud. Live judgment and the returned score ZIP are pending. Mode assignments, key and read logs remain private.
 
 ### Next steps
 
-- Reconcile the dummy score ZIP and its Tartarus seal from a fresh client before first live claims.
-- Seal the four direct first returns and hand Mitchell one hash-verified blind judge ZIP.
+- Give Mitchell the blind judge ZIP and digest, then wait for the live score ZIP and its separately supplied SHA-256. Verify before lock. Wait for separate reveal authorization before joining any grades to modes.
 
 ## Use this ZIP in your repository
 

@@ -32,3 +32,36 @@ python "$p/score_zip.py" verify --judge-zip "$JUDGE_ZIP" --judge-sha256 "$JUDGE_
   --input "$RETURN_ZIP" --return-sha256 "$RETURN_SHA256" --output "$PRIVATE_SCORE"
 python "$TARTARUS_CLIENT" "$JUDGE_ENDPOINT" resume
 ```
+
+
+## Awaiting the live score ZIP
+
+The frozen draft was readable from GitHub before live subject access.
+A fresh file-only dummy judge used both ZIPs with their separate
+digests. The return verifier rejected a wrong hash before extraction.
+The correct return locked at Tartarus version 3 and read back from a
+fresh client. The dummy stayed on the same Cloud host. The
+[dummy receipt](DUMMY-PREFLIGHT.json) records that rehearsal separately.
+
+Four fresh subjects verified their assigned hashes and sealed all 16
+first returns directly. Betty verified their durable receipts and
+assembled one neutral judge ZIP. The [handoff receipt](JUDGE-HANDOFF.json)
+pins the exact archive and first returns. The mode mapping and opening
+logs remain outside the judge ZIP. The live judge endpoint is awaiting
+claim at version 2.
+
+**Current blocker:** the live judge's score ZIP and its separately
+supplied SHA-256 have yet to arrive through Mitchell. Complete nothing
+from the dummy or from the prior #187 score. Use the verified return
+score bytes unchanged. The completed score lock and Mitchell's later
+reveal instruction are separate checkpoints.
+
+After the return ZIP verifies, retain the exact score digest and
+continue on the original host:
+
+```sh
+python "$TARTARUS_CLIENT" "$JUDGE_ENDPOINT" claim "$PRIVATE_CLAIM" --sha256 "$JUDGE_SHA256"
+python "$TARTARUS_CLIENT" "$JUDGE_ENDPOINT" submit "$PRIVATE_SCORE" \
+  --sha256 "$VERIFIED_SCORE_SHA256" --archive-sha256 "$JUDGE_SHA256"
+python "$TARTARUS_CLIENT" "$JUDGE_ENDPOINT" resume
+```
