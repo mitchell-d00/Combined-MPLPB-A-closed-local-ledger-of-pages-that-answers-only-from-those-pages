@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `4c218e84738112ab391df5a325bcfb076b8e9e67` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `135f578d60fe600f30603d1b9e5397d9ef2e04a70348f0490b6fe9b1d5f77da1`.
+Base commit: `b144d2caccc588780261535eeaf05f1ea9d60170` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `9d9c07dd3aaa9fdeb0b6cc5e74b1d9d5c560979615d977b846894471189233f2`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,26 +15,29 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run the bounded Horae-02 admission price comparison. Freeze exact citation coordinates, run independently worded fresh after pinning, replay Horae-01, and publish a separate draft.
+Run Horae-02B on draft #175. Give the existing complete fee frame priority over generic amount routing. Preserve the first 0/1 fresh result and run the new held question after candidate pinning.
 
 ### Implemented scope
 
 - [Horae-02 Betty Note](evaluation/horae/02-admission-fee/BETTY_NOTE.md)
 - [Horae-02 results](evaluation/horae/02-admission-fee/RESULT.json)
+- [Horae-02B routing results](evaluation/horae/02-admission-fee/route-admission-fee/RESULT.json)
 
 ### Validation recorded
 
 - Baseline 31bedb4758bda1d4e47928988ce3222cfb9ceb6c, canonical freeze 3318cf38795fdc4ea888ab22281e97bb3100e4d0, candidate 4c218e84738112ab391df5a325bcfb076b8e9e67.
 - Exact development results 0/7 → 7/7. First fresh 0/1 with zero claims.
 - Seven Horae-01 native cases, three CLI order cases per mode and 104 related tests passed.
+- Pinned candidate b144d2caccc588780261535eeaf05f1ea9d60170 passed 4/4 routing cases and the new held question on its first run.
+- Seven Horae-02 cases, seven Horae-01 cases, three CLI order checks per mode and 113 related tests passed.
 
 ### Limitations and blocked checks
 
-- Synthetic source fields and same-operator fresh wording. Generic additive-amount routing bypassed the fee verifier.
+- Synthetic records and same-operator held question. The original Horae-02 first fresh miss remains recorded.
 
 ### Next steps
 
-- Review the separate draft at the first fresh miss. The Betty Note records the exact resume command.
+- Review draft #175. The Betty Note records the exact route trace and replay commands.
 
 ## Use this ZIP in your repository
 

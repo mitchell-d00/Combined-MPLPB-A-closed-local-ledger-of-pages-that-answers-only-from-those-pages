@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "id": "HELD-01",
+      "question": "How much is student admission at North Harbor Museum?",
+      "body": "Name: North Harbor Museum\n\nStudent admission: $8.\n\nAdult admission: $14.\n\nParking: $3.",
+      "not_for": "",
+      "expected": {
+        "diagnostic": "supported",
+        "ordinary": "admission_fee",
+        "graph": "additive_amount",
+        "selected": "admission_fee",
+        "citations": [
+          {
+            "quote": "Name: North Harbor Museum",
+            "body_start": 0,
+            "body_end": 25
+          },
+          {
+            "quote": "Student admission: $8.",
+            "body_start": 26,
+            "body_end": 48
+          }
+        ]
+      }
+    }
+  ]
+}

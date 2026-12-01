@@ -4609,16 +4609,19 @@
         "evaluation/horae/01-admission-hours/explain-withhold/cli-freeze.json",
         "evaluation/horae/01-admission-hours/put-reason-first/order-freeze.json",
         "evaluation/horae/02-admission-fee/freeze.json",
-        "evaluation/horae/02-admission-fee/fresh-wording.json"
+        "evaluation/horae/02-admission-fee/fresh-wording.json",
+        "evaluation/horae/02-admission-fee/route-admission-fee/freeze.json",
+        "evaluation/horae/02-admission-fee/route-admission-fee/held.json"
       ],
       "runners": [
         "evaluation/horae/01-admission-hours/replay.py",
         "evaluation/horae/01-admission-hours/explain-withhold/replay_cli.py",
         "evaluation/horae/01-admission-hours/put-reason-first/replay_order.py",
-        "evaluation/horae/02-admission-fee/replay.py"
+        "evaluation/horae/02-admission-fee/replay.py",
+        "evaluation/horae/02-admission-fee/route-admission-fee/replay.py"
       ],
       "scope": "Synthetic, native Strict Ask opening-time and admission-hour question comparisons.",
-      "measurement_status": "Horae-01 matched 3/7 → 7/7 on six synthetic questions. Both opening forms retain identical claims and citations. Recognized admission questions require an exact ticketed window and distinguish missing evidence from unsupported wording. Horae-01B made all three frozen withhold explanations visible in the normal CLI and with `--why`. The seven native outcomes, including citations and the ticket condition, passed again. Horae-01C put each specific reason directly below NO SUPPORTED ANSWER in both CLI modes. All three withholds kept their codes and all seven original contracts passed. The native README quickstart passed. Horae-02 passed 7/7 development contracts. The first fresh wording withheld at a generic amount parser that bypassed the fee verifier. Horae-01 passed all seven native and three CLI preservation cases.",
+      "measurement_status": "Horae-01 matched 3/7 → 7/7 on six synthetic questions. Both opening forms retain identical claims and citations. Recognized admission questions require an exact ticketed window and distinguish missing evidence from unsupported wording. Horae-01B made all three frozen withhold explanations visible in the normal CLI and with `--why`. The seven native outcomes, including citations and the ticket condition, passed again. Horae-01C put each specific reason directly below NO SUPPORTED ANSWER in both CLI modes. All three withholds kept their codes and all seven original contracts passed. The native README quickstart passed. Horae-02 passed 7/7 development contracts. The first fresh wording withheld at a generic amount parser that bypassed the fee verifier. Horae-01 passed all seven native and three CLI preservation cases. Horae-02B recovered the known fee route, passed 4/4 routing checks and 1/1 separately held, and preserved all original contracts. Horae-02’s first fresh result remains 0/1.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "reader"
