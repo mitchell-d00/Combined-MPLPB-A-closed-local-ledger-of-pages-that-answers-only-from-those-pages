@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b144d2caccc588780261535eeaf05f1ea9d60170` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `9d9c07dd3aaa9fdeb0b6cc5e74b1d9d5c560979615d977b846894471189233f2`.
+Base commit: `9d483a91735c3f5423f77d6af6865779ff798186` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `ee6939bae722bf543d83c8487c86f5c0923769f9680ddc8bc400ce6d87824d0d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,29 +15,43 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Horae-02B on draft #175. Give the existing complete fee frame priority over generic amount routing. Preserve the first 0/1 fresh result and run the new held question after candidate pinning.
+Betty, start Eye sprint 02 — Reader Eye.
+
+Build a small read-only report from retained reader traces. For each case, show the last confirmed stage, the first recorded stop if there is one, and the pinned evidence for that finding. Mark any stage the available trace cannot establish as unresolved.
+
+Freeze four cases and their scoring key before building the report:
+1. Editorial footnote #158. The passage was indexed, but import lost the publisher’s footnote identity.
+2. Horae-02’s original fresh miss in #175. The ordinary parser recognized the admission fee, then the generic amount route took over before fee verification.
+3. Pantheon-02, LOC-30 at 58 pages. The verifier hit its 200,000-character proof cap and returned a checked partial.
+4. Pantheon-02, the same LOC-30 question at 57 pages. It completed with its exact citation. Use this as the successful control.
+
+Give fresh review sessions the same case materials and lookup budget. One group gets the retained traces. The other gets those same traces plus the Reader Eye report. Keep the scoring key out of the reviewer prompts. For each case, record the lookup where decisive evidence first appeared, the final diagnosis and its exact citation, and the total lookups. Score finding the evidence and getting the diagnosis right separately.
+
+Success means reviewers find an additional correct diagnosis or reach the decisive evidence earlier, while preserving accuracy and correctly identifying the completed control. Report any total lookup savings separately.
+
+Stop after this comparison. Publish the frozen cases, report, first review returns, scores, and resume command in a draft PR. Link the Betty Note to Al Note 0050 and preserve the original reader results.
+
+Al Note 0050
+https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/515d9fa0fae706d1e0939d74c6a0053e6af3e10a/handoff/al-notes/0050-eye-sprint.md
 
 ### Implemented scope
 
-- [Horae-02 Betty Note](evaluation/horae/02-admission-fee/BETTY_NOTE.md)
-- [Horae-02 results](evaluation/horae/02-admission-fee/RESULT.json)
-- [Horae-02B routing results](evaluation/horae/02-admission-fee/route-admission-fee/RESULT.json)
+- [Reader Eye Betty Note](evaluation/eye-sprint/reader-eye-02/BETTY_NOTE.md)
+- [Frozen study results](evaluation/eye-sprint/reader-eye-02/RESULTS.md)
 
 ### Validation recorded
 
-- Baseline 31bedb4758bda1d4e47928988ce3222cfb9ceb6c, canonical freeze 3318cf38795fdc4ea888ab22281e97bb3100e4d0, candidate 4c218e84738112ab391df5a325bcfb076b8e9e67.
-- Exact development results 0/7 → 7/7. First fresh 0/1 with zero claims.
-- Seven Horae-01 native cases, three CLI order cases per mode and 104 related tests passed.
-- Pinned candidate b144d2caccc588780261535eeaf05f1ea9d60170 passed 4/4 routing cases and the new held question on its first run.
-- Seven Horae-02 cases, seven Horae-01 cases, three CLI order checks per mode and 113 related tests passed.
+- Freeze 9c1a607ad87f256008cbcacfa5fb83616bbd4a7c. Read-only report 9d483a91735c3f5423f77d6af6865779ff798186 reproduced from the scoped ZIP.
+- Both arms cited decisive evidence 8/8 and diagnosed the completed control 2/2. Eye reached the route trace earlier in 2/8 paired reviews, with 15 versus 19 trace reads.
 
 ### Limitations and blocked checks
 
-- Synthetic records and same-operator held question. The original Horae-02 first fresh miss remains recorded.
+- The shared Horae excerpt omitted the literal return kind. The frozen score and audit are retained.
+- Four Codex reviewer sessions used cooperative access. No elapsed-time measurement or reader execution.
 
 ### Next steps
 
-- Review draft #175. The Betty Note records the exact route trace and replay commands.
+- Review the draft. The Betty Note carries commands to reproduce the stage report and first scores.
 
 ## Use this ZIP in your repository
 

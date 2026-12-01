@@ -4626,6 +4626,25 @@
       "implementation_departments": [
         "reader"
       ]
+    },
+    {
+      "family": "eye-sprint",
+      "artifacts": "evaluation/eye-sprint",
+      "tests": [
+        "evaluation/eye-sprint/reader-eye-02/cases.json",
+        "evaluation/eye-sprint/reader-eye-02/scoring-key.json"
+      ],
+      "runners": [
+        "evaluation/eye-sprint/reader-eye-02/report.py",
+        "evaluation/eye-sprint/reader-eye-02/review.py",
+        "evaluation/eye-sprint/reader-eye-02/score.py"
+      ],
+      "scope": "Matched review of retained reader traces, with a read-only report as the treatment.",
+      "measurement_status": "Reader Eye moved decisive Horae evidence from lookup two to one in both matched pairs. Both arms cited decisive evidence 8/8 and identified the completed control 2/2. Reads fell from 19 to 15. Strict field scores and the Horae excerpt limitation are recorded separately.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "testing-evaluation"
+      ]
     }
   ],
   "experimental_track": {
