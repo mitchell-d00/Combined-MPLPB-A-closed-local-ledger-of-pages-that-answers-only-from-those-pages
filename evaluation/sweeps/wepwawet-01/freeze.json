@@ -1,0 +1,65 @@
+{
+  "schema": "wepwawet-01-freeze-v1",
+  "native_pin": "264326c544a9bec6bcc5bb3b2577802039617cc1",
+  "map_sha256": "85738bba6e2a9add3f0aa18edddd9d3b6b0f7359cb90e4984dcbb1ed1fb51c3d",
+  "map_first_sha256": "c04c7e88ecc71bef06d4fa443348d28eb369c934f473dbbe9770d89edf6d70b7",
+  "case_specs": [
+    {
+      "case": "XE-02",
+      "request": "admission_hours",
+      "unresolved": [],
+      "state": "verified_existing_rule",
+      "diagnostic": "supported"
+    },
+    {
+      "case": "XE-15",
+      "request": null,
+      "unresolved": [
+        "before the tour"
+      ],
+      "state": "unresolved_clauses",
+      "diagnostic": "interpretation_unsupported"
+    },
+    {
+      "case": "XE-16",
+      "request": null,
+      "unresolved": [
+        "unique eligible field declaration"
+      ],
+      "state": "competing_labels",
+      "diagnostic": "field_alias_ambiguous"
+    },
+    {
+      "case": "XE-12",
+      "request": null,
+      "unresolved": [
+        "confirmed change",
+        "same appointment"
+      ],
+      "state": "unresolved_rule",
+      "diagnostic": "evidence_not_established"
+    },
+    {
+      "case": "XE-13",
+      "request": null,
+      "unresolved": [
+        "confirmed change",
+        "same appointment"
+      ],
+      "state": "unresolved_rule",
+      "diagnostic": "evidence_not_established"
+    }
+  ],
+  "extra_time": {
+    "case": "XE-PERSONA-EXTRA",
+    "collection": "coelacanth",
+    "question": "Which number does the museum use to catalog the coelacanth teaching specimen before the earlier documented event?",
+    "panel_sha256": "20e9e1f35e3a94c9d355209e3bc512300d63ff5437c896e73956a1438c92c743",
+    "catalog_sha256": "29076a225316947ac37c10924f47bb47246a3403c2f27d708c425d669e7fd50e",
+    "unresolved": [
+      "before the earlier documented event"
+    ],
+    "expected_lookup": "candidate",
+    "expected_request": null
+  }
+}

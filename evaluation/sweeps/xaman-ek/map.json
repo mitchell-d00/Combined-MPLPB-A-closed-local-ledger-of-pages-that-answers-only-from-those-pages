@@ -1,0 +1,239 @@
+{
+  "schema": "xaman-ek-reviewed-map-v1",
+  "native_pin": "264326c544a9bec6bcc5bb3b2577802039617cc1",
+  "profile": "internal",
+  "source_time": "2026-12-01T00:00Z",
+  "max_passages": 12,
+  "max_chars": 8000,
+  "rows": [
+    {
+      "id": "XE-01",
+      "family": "park-hours",
+      "question": "What time does Willow Sand Park open?",
+      "phrase": "What time does … open",
+      "subject": "Willow Sand Park",
+      "relation": "opening_time",
+      "conditions": [],
+      "existing_verifier": "ordinary_evidence.opening_fields",
+      "source": "Name: Willow Sand Park\n\nOpening time: 07:30.\n\nTicketed visitors are admitted from 09:15 to 18:00.",
+      "close_contrast": "Entry requires a ticket and starts at 09:15."
+    },
+    {
+      "id": "XE-02",
+      "family": "park-hours",
+      "question": "From what time can visitors enter Willow Sand Park?",
+      "phrase": "From what time can visitors enter",
+      "subject": "Willow Sand Park",
+      "relation": "admission_hours",
+      "conditions": [],
+      "existing_verifier": "ordinary_evidence.admission_fields",
+      "source": "Name: Willow Sand Park\n\nOpening time: 07:30.\n\nTicketed visitors are admitted from 09:15 to 18:00.",
+      "close_contrast": "The park opens at 07:30, which does not establish visitor admission."
+    },
+    {
+      "id": "XE-03",
+      "family": "park-hours",
+      "question": "What time does the east gate of Willow Sand Park open?",
+      "phrase": "What time does the … gate of",
+      "subject": "east gate of Willow Sand Park",
+      "relation": "gate_opening_time",
+      "conditions": [
+        "east gate"
+      ],
+      "existing_verifier": null,
+      "source": "Name: Willow Sand Park\n\nOpening time: 07:30.\n\nTicketed visitors are admitted from 09:15 to 18:00.\n\nThe east gate of Willow Sand Park opens at 08:45.",
+      "close_contrast": "The park opening or west gate does not establish east gate hours."
+    },
+    {
+      "id": "XE-04",
+      "family": "scheduled-action",
+      "question": "What time do we open presents?",
+      "phrase": "What time do we open presents",
+      "subject": "party guests",
+      "relation": "planned_action_time",
+      "conditions": [
+        "opening presents",
+        "planned"
+      ],
+      "existing_verifier": null,
+      "source": "The party starts at 14:00.\n\nWe plan to open presents at 16:15.",
+      "close_contrast": "Party start 14:00 does not schedule opening presents."
+    },
+    {
+      "id": "XE-05",
+      "family": "address",
+      "question": "What is the street address of Blue Kettle Hall?",
+      "phrase": "street address of",
+      "subject": "Blue Kettle Hall",
+      "relation": "street_address",
+      "conditions": [
+        "municipality",
+        "unit"
+      ],
+      "existing_verifier": null,
+      "source": "Name: Blue Kettle Hall\n\nStreet address: 8 Elm Street, Unit 2, Oakford.\n\nOpening time: 08:00.",
+      "close_contrast": "A street without the number or an earlier address does not identify this address."
+    },
+    {
+      "id": "XE-06",
+      "family": "address",
+      "question": "What street number is Blue Kettle Hall at?",
+      "phrase": "What street number is",
+      "subject": "Blue Kettle Hall",
+      "relation": "street_number",
+      "conditions": [
+        "address role"
+      ],
+      "existing_verifier": null,
+      "source": "Name: Blue Kettle Hall\n\nStreet address: 8 Elm Street, Unit 2, Oakford.\n\nChannel: 8.\n\nOpening time: 08:00.",
+      "close_contrast": "Channel 8 and 08:00 use the same numeral with different roles."
+    },
+    {
+      "id": "XE-07",
+      "family": "broadcast",
+      "question": "When should I tune in for Harbor Ledger on Saturdays?",
+      "phrase": "When should I tune in for",
+      "subject": "Harbor Ledger",
+      "relation": "broadcast_start_time",
+      "conditions": [
+        "Saturdays",
+        "scheduled broadcast",
+        "local time"
+      ],
+      "existing_verifier": null,
+      "source": "Harbor Ledger airs Saturdays at 18:30 local time on channel 8.\n\nThe rerun streams Tuesday.",
+      "close_contrast": "A channel number, streaming availability or rerun does not establish the broadcast time."
+    },
+    {
+      "id": "XE-08",
+      "family": "broadcast",
+      "question": "Which station channel carries Harbor Ledger?",
+      "phrase": "Which station channel carries",
+      "subject": "Harbor Ledger",
+      "relation": "broadcast_channel",
+      "conditions": [
+        "station channel"
+      ],
+      "existing_verifier": null,
+      "source": "Harbor Ledger airs Saturdays at 18:30 on channel 8.\n\nThe studio address is 8 Elm Street.",
+      "close_contrast": "A street number or time cannot identify a channel."
+    },
+    {
+      "id": "XE-09",
+      "family": "television",
+      "question": "How many seasons of Wind over Brass are there?",
+      "phrase": "How many seasons of",
+      "subject": "Wind over Brass",
+      "relation": "series_total_season_count",
+      "conditions": [
+        "total seasons"
+      ],
+      "existing_verifier": null,
+      "source": "Wind over Brass has four released seasons.\n\nEpisode four of season two is streaming.",
+      "close_contrast": "A season number or episode number does not establish the total."
+    },
+    {
+      "id": "XE-10",
+      "family": "television",
+      "question": "When was season two of Wind over Brass released?",
+      "phrase": "When was season two of",
+      "subject": "Wind over Brass season two",
+      "relation": "season_release_date",
+      "conditions": [
+        "season two",
+        "reported release"
+      ],
+      "existing_verifier": null,
+      "source": "Wind over Brass season two was released on 2025-03-06.\n\nSeason three is scheduled to premiere on 2027-02-05.",
+      "close_contrast": "The scheduled premiere of season three is a different season and modality."
+    },
+    {
+      "id": "XE-11",
+      "family": "appointments",
+      "question": "When is Nora Vale’s confirmed optometry appointment?",
+      "phrase": "confirmed optometry appointment",
+      "subject": "Nora Vale’s optometry appointment",
+      "relation": "confirmed_appointment_time",
+      "conditions": [
+        "confirmed",
+        "optometry"
+      ],
+      "existing_verifier": null,
+      "source": "Nora Vale’s optometry appointment is confirmed for 2027-01-14 at 14:10.\n\nCheck-in starts at 13:55.",
+      "close_contrast": "A check-in time or unconfirmed booking request does not establish the appointment."
+    },
+    {
+      "id": "XE-12",
+      "family": "reschedule",
+      "question": "What is the new confirmed time for Nora Vale’s optometry appointment?",
+      "phrase": "new confirmed time",
+      "subject": "Nora Vale’s optometry appointment",
+      "relation": "confirmed_rescheduled_time",
+      "conditions": [
+        "confirmed change",
+        "same appointment"
+      ],
+      "existing_verifier": null,
+      "source": "Please move Nora Vale’s optometry appointment to 2027-01-15 at 15:20.\n\nNo change has been confirmed.",
+      "close_contrast": "A proposed slot does not establish a confirmed change."
+    },
+    {
+      "id": "XE-13",
+      "family": "reschedule",
+      "question": "What is the new confirmed time for Nora Vale’s optometry appointment?",
+      "phrase": "new confirmed time",
+      "subject": "Nora Vale’s optometry appointment",
+      "relation": "confirmed_rescheduled_time",
+      "conditions": [
+        "confirmed change",
+        "same appointment"
+      ],
+      "existing_verifier": null,
+      "source": "The clinic confirmed that Nora Vale’s optometry appointment was moved from 2027-01-14 at 14:10 to 2027-01-15 at 15:20.",
+      "close_contrast": "A cancellation or a request to move the appointment supplies no confirmed new slot."
+    },
+    {
+      "id": "XE-14",
+      "family": "replanning",
+      "question": "When is the Pine Docks rehearsal now planned?",
+      "phrase": "now planned",
+      "subject": "Pine Docks rehearsal",
+      "relation": "revised_planned_time",
+      "conditions": [
+        "revised plan",
+        "execution unresolved"
+      ],
+      "existing_verifier": null,
+      "source": "The Pine Docks crew now plans to rehearse at 17:30 instead of 16:00.\n\nThe rehearsal has not happened.",
+      "close_contrast": "The original plan and successful completion are different claims."
+    },
+    {
+      "id": "XE-15",
+      "family": "whole-question",
+      "question": "From what time can visitors enter Willow Sand Park before the tour?",
+      "phrase": "From what time can visitors enter",
+      "subject": "Willow Sand Park",
+      "relation": "admission_hours",
+      "conditions": [
+        "before the tour"
+      ],
+      "existing_verifier": "ordinary_evidence.admission_fields",
+      "source": "Name: Willow Sand Park\n\nOpening time: 07:30.\n\nTicketed visitors are admitted from 09:15 to 18:00.",
+      "close_contrast": "Ticketed hours do not identify the tour or establish its relation to admission."
+    },
+    {
+      "id": "XE-16",
+      "family": "field-label",
+      "question": "What is the telephone no for record LEAF-77?",
+      "phrase": "telephone no",
+      "subject": "LEAF-77",
+      "relation": "literal_field",
+      "conditions": [
+        "unique eligible field declaration"
+      ],
+      "existing_verifier": "field_aliases.resolve",
+      "source": "Record-ID: LEAF-77\n\nTelephone Number: 123\n\nPhone Number: 123",
+      "close_contrast": "Two eligible labels remain alternatives even when their values agree."
+    }
+  ]
+}
