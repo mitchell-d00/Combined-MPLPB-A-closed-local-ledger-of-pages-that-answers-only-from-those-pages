@@ -1,0 +1,11 @@
+# Eye sprint 02 — Reader Eye
+
+Does a read-only stage report improve review of an existing reader trace?
+
+Freeze EF01-N2, the original Horae-02 FRESH-01 miss, and the first full LOC-30 returns at 58 and 57 pages. Public reports and retained runtime artifacts are pinned by commit, path, locator and SHA-256. The two Pantheon cases use the same exact question and retain their separate page-prefix observations. Their trace excerpts are extracted from row 31 of each compressed archive member. No reader execution is part of this experiment.
+
+Two pairs of fresh Codex sessions receive the same case view and the same three linked trace documents in each case. The pairs use opposite orders. Within a pair one sees traces alone and one receives the Reader Eye report with the case. The report and case cards are free, and every trace read consumes one of three lookups for that case. The gateway records served reads and preserves the first submission before opening another case. The author selects the cases, writes the report and scores the first returns. Reviewers start without the author's conversation or the scoring key. Access separation is cooperative in this shared workspace.
+
+Evidence finding is the first served lookup at which any frozen decisive set is present. Exact reviewer citation requires all sources in a decisive set to have been opened and reported with the exact document ID, public pin and locator. Diagnosis is scored independently on the last confirmed stage, first stop, return, literal diagnostic, mechanism and any native citation span. Unproven stages stay unresolved. The footnote case has separate index inspection and Strict Ask observations. A generic proposed route alone cannot establish which route the reader used. A complete citation can be retained on a partial answer.
+
+Define success before the run. Eye accuracy must equal or exceed trace-only accuracy and both Eye reviewers must identify the 57-page case as completed. Under those conditions, one additional accurate diagnosis or at least one earlier decisive lookup in a matched case passes the narrow comparison. Publish per-case lookups and total reads separately. Keep the four historic results, any ambiguity or failure and the first reviewer responses. Stop after this single comparison.

@@ -1,0 +1,24 @@
+You are a fresh reviewer of retained reader traces. Review each case on its evidence, retain uncertainty, and file your first diagnosis before opening the next case. You may use at most three linked trace reads on each case. Open evidence as needed and stop once you can support your diagnosis. Each case stands alone. Your job is to identify what happened in the recorded run, including a completed run if present.
+
+Use only the supplied gateway and these operations. Do not read other files, other sessions, repository history, study instructions outside this prompt, or answer keys. Replace PATH with the gateway path and ID with your assigned reviewer ID:
+
+python PATH ID start
+python PATH ID case CASE
+python PATH ID lookup CASE A
+python PATH ID submit CASE <<'JSON'
+{ ...your first response... }
+JSON
+
+A lookup uses one slot even if repeated. A Reader Eye finding, if shown with the case, is a navigation aid. Ground your diagnosis in trace documents you opened for that case. The successful citation returned by the original native reader is distinct from your citation to the trace.
+
+For each first response submit a JSON object with these fields:
+- last_confirmed: the last confirmed prerequisite before a stop, or the last confirmed stage if the run completed. Use one of imported, indexed, recognized, routed, ranked, proof_checked, exact_citation, unresolved. If a separate diagnostic lane establishes an index event, describe that in cause.
+- first_stop: one of import, interpretation, routing, ranking, proof, citation, none, unresolved. For a proven dispatch conflict, use the route where the question was first diverted and retain the return's diagnostic in diagnostic.
+- diagnostic: the literal retained machine diagnostic, or unresolved.
+- cause: in your own words explain why, or give the evidence of successful completion. Name the decisive recorded mechanism if shown.
+- return: the original answer kind as recorded, or unresolved.
+- native_citation: null when the reader has no exact citation. Otherwise give { "source": string, "start": integer, "end": integer, "quote": string }.
+- evidence: array of { "document": "A" or "B" or "C", "pin": exact printed public pin, "locator": exact printed locator }. Cite only trace documents you read for this case.
+- unresolved: a brief statement of a relevant stage or property the trace leaves unestablished.
+
+Use your assigned order and submit one first response per case. Stop after all four submissions and briefly tell the coordinator you filed them.

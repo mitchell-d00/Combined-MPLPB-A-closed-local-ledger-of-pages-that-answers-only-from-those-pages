@@ -1,0 +1,71 @@
+{
+  "E01": {
+    "last_confirmed": "indexed",
+    "first_stop": "interpretation",
+    "cause": "publisher_note_identity_missing",
+    "return": "abstain",
+    "native_citation": null,
+    "unresolved": "whether the unexecuted native note proof would succeed",
+    "decisive_sets": [
+      [
+        "B"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "diagnostic": "interpretation_unsupported"
+  },
+  "E02": {
+    "last_confirmed": "recognized",
+    "first_stop": "routing",
+    "cause": "generic_amount_preempted_fee",
+    "return": "abstain",
+    "native_citation": null,
+    "unresolved": "whether the bypassed fee verifier would have succeeded on this return",
+    "decisive_sets": [
+      [
+        "C"
+      ]
+    ],
+    "diagnostic": "evidence_not_established"
+  },
+  "E03": {
+    "last_confirmed": "ranked",
+    "first_stop": "proof",
+    "cause": "source_character_cap_200000",
+    "return": "partial_answer",
+    "native_citation": {
+      "source": "d160",
+      "start": 1591,
+      "end": 1624,
+      "quote": "Editorial note: See Document 159."
+    },
+    "unresolved": "source-byte fidelity outside the cited body span",
+    "decisive_sets": [
+      [
+        "B"
+      ]
+    ],
+    "diagnostic": "partial_documentary_evidence"
+  },
+  "E04": {
+    "last_confirmed": "exact_citation",
+    "first_stop": "none",
+    "cause": "completed_scan",
+    "return": "supported_answer",
+    "native_citation": {
+      "source": "d160",
+      "start": 1591,
+      "end": 1624,
+      "quote": "Editorial note: See Document 159."
+    },
+    "unresolved": "source-byte fidelity outside the cited body span",
+    "decisive_sets": [
+      [
+        "B"
+      ]
+    ],
+    "diagnostic": "supported_documentary_assertion"
+  }
+}

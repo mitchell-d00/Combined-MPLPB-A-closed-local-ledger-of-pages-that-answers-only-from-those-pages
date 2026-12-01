@@ -1,0 +1,319 @@
+{
+  "traces": {
+    "cases": 8,
+    "decisive_found": 8,
+    "exact_citations": 8,
+    "diagnoses": 5,
+    "grounded_diagnoses": 5,
+    "completed_control": 2,
+    "lookups": 19
+  },
+  "eye": {
+    "cases": 8,
+    "decisive_found": 8,
+    "exact_citations": 8,
+    "diagnoses": 7,
+    "grounded_diagnoses": 7,
+    "completed_control": 2,
+    "lookups": 15
+  },
+  "paired_counts": {
+    "tie": 6,
+    "eye_earlier": 2
+  },
+  "comparisons": [
+    {
+      "pair": "1",
+      "case": "E01",
+      "traces": 1,
+      "eye": 1,
+      "comparison": "tie"
+    },
+    {
+      "pair": "1",
+      "case": "E02",
+      "traces": 2,
+      "eye": 1,
+      "comparison": "eye_earlier"
+    },
+    {
+      "pair": "1",
+      "case": "E03",
+      "traces": 1,
+      "eye": 1,
+      "comparison": "tie"
+    },
+    {
+      "pair": "1",
+      "case": "E04",
+      "traces": 1,
+      "eye": 1,
+      "comparison": "tie"
+    },
+    {
+      "pair": "2",
+      "case": "E01",
+      "traces": 1,
+      "eye": 1,
+      "comparison": "tie"
+    },
+    {
+      "pair": "2",
+      "case": "E02",
+      "traces": 2,
+      "eye": 1,
+      "comparison": "eye_earlier"
+    },
+    {
+      "pair": "2",
+      "case": "E03",
+      "traces": 1,
+      "eye": 1,
+      "comparison": "tie"
+    },
+    {
+      "pair": "2",
+      "case": "E04",
+      "traces": 1,
+      "eye": 1,
+      "comparison": "tie"
+    }
+  ],
+  "success": true,
+  "rows": [
+    {
+      "reviewer": "T1",
+      "mode": "traces",
+      "case": "E01",
+      "order": [
+        "B",
+        "C"
+      ],
+      "first_decisive_lookup": 1,
+      "lookups": 2,
+      "exact_trace_citation": true,
+      "diagnosis": true,
+      "missed_fields": []
+    },
+    {
+      "reviewer": "T1",
+      "mode": "traces",
+      "case": "E03",
+      "order": [
+        "B",
+        "C",
+        "A"
+      ],
+      "first_decisive_lookup": 1,
+      "lookups": 3,
+      "exact_trace_citation": true,
+      "diagnosis": true,
+      "missed_fields": []
+    },
+    {
+      "reviewer": "T1",
+      "mode": "traces",
+      "case": "E02",
+      "order": [
+        "A",
+        "C",
+        "B"
+      ],
+      "first_decisive_lookup": 2,
+      "lookups": 3,
+      "exact_trace_citation": true,
+      "diagnosis": false,
+      "missed_fields": [
+        "return"
+      ]
+    },
+    {
+      "reviewer": "T1",
+      "mode": "traces",
+      "case": "E04",
+      "order": [
+        "B",
+        "A"
+      ],
+      "first_decisive_lookup": 1,
+      "lookups": 2,
+      "exact_trace_citation": true,
+      "diagnosis": true,
+      "missed_fields": []
+    },
+    {
+      "reviewer": "V1",
+      "mode": "eye",
+      "case": "E01",
+      "order": [
+        "C",
+        "B"
+      ],
+      "first_decisive_lookup": 1,
+      "lookups": 2,
+      "exact_trace_citation": true,
+      "diagnosis": true,
+      "missed_fields": []
+    },
+    {
+      "reviewer": "V1",
+      "mode": "eye",
+      "case": "E03",
+      "order": [
+        "B",
+        "A"
+      ],
+      "first_decisive_lookup": 1,
+      "lookups": 2,
+      "exact_trace_citation": true,
+      "diagnosis": true,
+      "missed_fields": []
+    },
+    {
+      "reviewer": "V1",
+      "mode": "eye",
+      "case": "E02",
+      "order": [
+        "C",
+        "A",
+        "B"
+      ],
+      "first_decisive_lookup": 1,
+      "lookups": 3,
+      "exact_trace_citation": true,
+      "diagnosis": true,
+      "missed_fields": []
+    },
+    {
+      "reviewer": "V1",
+      "mode": "eye",
+      "case": "E04",
+      "order": [
+        "B"
+      ],
+      "first_decisive_lookup": 1,
+      "lookups": 1,
+      "exact_trace_citation": true,
+      "diagnosis": true,
+      "missed_fields": []
+    },
+    {
+      "reviewer": "T2",
+      "mode": "traces",
+      "case": "E04",
+      "order": [
+        "B",
+        "C"
+      ],
+      "first_decisive_lookup": 1,
+      "lookups": 2,
+      "exact_trace_citation": true,
+      "diagnosis": true,
+      "missed_fields": []
+    },
+    {
+      "reviewer": "T2",
+      "mode": "traces",
+      "case": "E02",
+      "order": [
+        "A",
+        "C",
+        "B"
+      ],
+      "first_decisive_lookup": 2,
+      "lookups": 3,
+      "exact_trace_citation": true,
+      "diagnosis": false,
+      "missed_fields": [
+        "return"
+      ]
+    },
+    {
+      "reviewer": "T2",
+      "mode": "traces",
+      "case": "E03",
+      "order": [
+        "B",
+        "A"
+      ],
+      "first_decisive_lookup": 1,
+      "lookups": 2,
+      "exact_trace_citation": true,
+      "diagnosis": true,
+      "missed_fields": []
+    },
+    {
+      "reviewer": "T2",
+      "mode": "traces",
+      "case": "E01",
+      "order": [
+        "B",
+        "C"
+      ],
+      "first_decisive_lookup": 1,
+      "lookups": 2,
+      "exact_trace_citation": true,
+      "diagnosis": false,
+      "missed_fields": [
+        "last_confirmed"
+      ]
+    },
+    {
+      "reviewer": "V2",
+      "mode": "eye",
+      "case": "E04",
+      "order": [
+        "B"
+      ],
+      "first_decisive_lookup": 1,
+      "lookups": 1,
+      "exact_trace_citation": true,
+      "diagnosis": true,
+      "missed_fields": []
+    },
+    {
+      "reviewer": "V2",
+      "mode": "eye",
+      "case": "E02",
+      "order": [
+        "C",
+        "A"
+      ],
+      "first_decisive_lookup": 1,
+      "lookups": 2,
+      "exact_trace_citation": true,
+      "diagnosis": false,
+      "missed_fields": [
+        "return"
+      ]
+    },
+    {
+      "reviewer": "V2",
+      "mode": "eye",
+      "case": "E03",
+      "order": [
+        "B",
+        "A"
+      ],
+      "first_decisive_lookup": 1,
+      "lookups": 2,
+      "exact_trace_citation": true,
+      "diagnosis": true,
+      "missed_fields": []
+    },
+    {
+      "reviewer": "V2",
+      "mode": "eye",
+      "case": "E01",
+      "order": [
+        "C",
+        "B"
+      ],
+      "first_decisive_lookup": 1,
+      "lookups": 2,
+      "exact_trace_citation": true,
+      "diagnosis": true,
+      "missed_fields": []
+    }
+  ]
+}
