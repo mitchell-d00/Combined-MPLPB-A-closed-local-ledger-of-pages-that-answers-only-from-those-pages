@@ -30,10 +30,16 @@ passed. Two setup invocations of the CLI replay stopped before scoring
 and are recorded in [the setup log](preservation-setup.log).
 
 The candidate changes only whole-question admission proposal generation.
-Fresh, Xaman Ek measurement, Wepwawet and Eye review remain `NOT_RUN`
-as of this checkpoint. The fresh packet remains in local evaluator
-custody, with only its digest published. Candidate archive and verified
-fresh receipt are the next step.
+Candidate `264326c544a9bec6bcc5bb3b2577802039617cc1` was pushed and archived before fresh.
+Its runtime ZIP SHA-256 is `8cb6eac4cd77c92a533d59ba978d6afb236d5df9676e7bce69f5078bd39d6e6e`.
+The extracted candidate matched **3/3** first fresh CLI outcomes, with
+zero unsupported completions and zero execution failures.
+The [fresh receipt](fresh-receipt.json) includes the held and first-return
+digests. The runner and scorer were operated by the same session. The
+held packet and raw return remain outside Git in persistent local
+custody. Off-workspace readback and independent review are `NOT_RUN`.
+All 58 focused Python tests passed. Exact-head hosted checks are the next
+release step. Xaman Ek, Wepwawet and Eye work have separate records.
 
 Reproduce development from this checkout, using an absent output file.
 

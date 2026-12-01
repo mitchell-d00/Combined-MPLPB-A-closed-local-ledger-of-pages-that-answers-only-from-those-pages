@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b5446775b86aec05d81856351ece35afeeaeeed5` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `0162e4aa371b2112bd95126aaf247e93941cafa6da4e93362b35cfb112187677`.
+Base commit: `264326c544a9bec6bcc5bb3b2577802039617cc1` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `9b7255b88c8a111ff527c730e3bb740cd2299ee5aa75e7779abc6c6106114e32`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -38,14 +38,16 @@ Push Sweeps-01 as its own draft at the first measured result or exact blocker. R
 - Verified origin/main and the successful Pages release at bd1a1f96568f5066b9d420b16461389cd59c5e7e, the published ZIP’s integrity and the live browser HTML’s digest.
 - Sweeps development 3/11 released CLI to 11/11 candidate; released Chromium 2/6 to 6/6. Zero unsupported completions or execution failures on scoreable returns.
 - Seven Horae-01 contracts, three CLI explanations, seven Horae-02 contracts and five Horae-02B contracts match. Initial invocation problems are staged separately from first returns.
+- The pushed candidate 264326c544a9bec6bcc5bb3b2577802039617cc1 was archived and checked before first fresh. Its extracted runtime matched 3/3 held CLI outcomes. All 58 focused tests passed.
 
 ### Limitations and blocked checks
 
-- Candidate archive and fresh are NOT_RUN at this checkpoint. The held draw is same-operator. Earliest Xaman Ek, Wepwawet and Eye stages remain separate.
+- Fresh is same-operator in persistent local custody. Independent review and off-workspace custody are NOT_RUN. Xaman Ek, Wepwawet and Eye use separate lab records.
 
 ### Next steps
 
-- Archive the committed candidate, verify the held SHA-256 before starting fresh, and retain the first results.
+- Verify the exact PR #185 head on the full hosted suite and verify deployed Shamash if released.
+- Continue Xaman Ek on a separate lab branch.
 
 ## Use this ZIP in your repository
 

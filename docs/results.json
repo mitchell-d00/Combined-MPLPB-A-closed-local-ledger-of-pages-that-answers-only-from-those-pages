@@ -4647,6 +4647,23 @@
       "implementation_departments": [
         "testing-evaluation"
       ]
+    },
+    {
+      "family": "sweeps",
+      "artifacts": "evaluation/sweeps",
+      "tests": [
+        "tests/test_ordinary_questions.py"
+      ],
+      "runners": [
+        "evaluation/sweeps/01-visitor-entry/replay.py",
+        "evaluation/sweeps/01-visitor-entry/browser_replay.py"
+      ],
+      "reports": [
+        "evaluation/sweeps/01-visitor-entry/BETTY_NOTE.md",
+        "evaluation/sweeps/01-visitor-entry/fresh-receipt.json"
+      ],
+      "scope": "Visitor entry-start wording, exact eligible admission proof and preservation across CLI and browser.",
+      "measurement_status": "Exact CLI development 3/11 to 11/11; Chromium 2/6 to 6/6; same-operator fresh 3/3. Original Billy Outside score 7/8."
     }
   ],
   "experimental_track": {

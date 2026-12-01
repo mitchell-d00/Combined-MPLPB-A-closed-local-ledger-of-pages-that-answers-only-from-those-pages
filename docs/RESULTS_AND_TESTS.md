@@ -416,3 +416,5 @@ reuses D%, Dice Bag and D20; [Bunyip BB](../evaluation/cryptid/bunyip/bb/README.
 retains Ben Gelhaus’s separate external900positive/200negative benchmark.
 Source-checked wording gains, misses and preservation remain separate from tags,
 layout, infrastructure and exact-version contract classifications.
+
+[Sweeps-01](../evaluation/sweeps/01-visitor-entry/BETTY_NOTE.md). Visitor-entry start wording routed through the existing native admission proof. The record keeps the released and candidate development returns, browser comparison, Horae preservation and separately sealed fresh receipt. Billy’s original 7/8 is retained.
