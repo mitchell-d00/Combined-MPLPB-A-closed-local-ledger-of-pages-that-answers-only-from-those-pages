@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `51646298abbc482b38b3037c1d2564b24217570d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `6a42127edc72cf668d65c946facb8bd24ff6fc72ba2557959890dc56250b65ef`.
+Base commit: `938acfc68ce61f6bd13937f87107ff607d3fc33e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `929fa41b1fa9179dd813b5066733617d85929965f3b90c052da33bf1d7095331`.
 
 ## Betty report for Al
 
