@@ -61,3 +61,20 @@ python "$TARTARUS_CLIENT" "$TARTARUS_JUDGE_ENDPOINT" resume
 
 Judge score, premature stops, extra citations and paired navigation
 outcomes are pending. Release decisions remain outside this turn.
+
+
+## Locked score and repeatable handoff
+
+Mitchell authorized relay of the preserved judge-authored score from the
+original Cloud environment. The separate judge workspace could verify and
+grade the capsule. Its client and live socket were unavailable. The
+original store was reachable at version 2. Betty verified the exact score
+digest, run ID, judge ID and all 32 Boolean grade fields, then used the
+original judge endpoint. The [score seal](SCORE-SEAL.json) was recovered
+unchanged from a fresh client at version 3. The judge authored the grades.
+Betty relayed the file under Mitchell's authorization.
+
+The [Tartarus blind-review runbook](../../../docs/TARTARUS_BLIND_REVIEW.md)
+maps the full sequence for Al, Betty, reviewers and judges. The mode mapping
+and read logs remain in runner custody. The first score is locked. Reveal,
+arm metrics, and any release action await Mitchell's separate direction.

@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `d9c13fff28e514bbc86b19e85816c844278cfb5e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `e5bf61e0058991814516c50df08d4781070b99cd615f191e6c633af1186d08b2`.
+Base commit: `b300cd7e8579a3e32d1a81311de728386822e94a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `75e018f47773cc745295e2b040f73e146df5c42b83090c15d8c2d9048caad648`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -61,26 +61,31 @@ Verify the direct claim and return path with a dummy packet first.
 If a separate chat can't reach it, record the blocker before opening
 any real packet.
 
+Map this full technique so we can do it again make al and co aware I do authorize
+
 ### Implemented scope
 
 - [Phrase Eye · Stop at Support](evaluation/sweeps/phrase-eye-stop-at-support/BETTY_NOTE.md) is a separate lab with four new synthetic cases, a metered review gateway and private role-separated commitments.
 - Prior PR #186 fresh review records the maintainer's supplied locked summary as a consumed result. The scripted checkpoint and original grades retain their scope.
 - The Tartarus supplement reuses the existing TurnGate for one local endpoint per reviewer and a separate judge endpoint. It preserves all experiment commitments.
+- [Repeat a blind review with Tartarus](docs/TARTARUS_BLIND_REVIEW.md) maps freeze, dummy preflight, subject seals, neutral judging, recovery, and authorized relay and reveal for Al and the team.
 
 ### Validation recorded
 
 - Verified main c362f5cb3d6385d2008b8abbf38b29a77e1cc7b6 and PR #186 head 03a4e4f3ddb75eafaad16446525bd795bb489527. Frozen deck, key, rubric and assignments were hashed before reviews.
 - Separate fresh Tartarus dummy subject and judge sessions claimed verified archives, submitted directly and recovered their receipts. The default sandbox EPERM was retained; approved local socket access resolved it.
 - All four fresh reviewer sessions sealed all sixteen first returns and read back their receipts. A neutral judge archive was verified by ZIP readback.
+- The judge authored the score in a separate chat. Mitchell authorized Betty to relay the exact preserved score on the original host. Verified the file digest, judge/run ID and all 32 Boolean fields, then confirmed the version 3 seal with a fresh client.
 
 ### Limitations and blocked checks
 
 - The prior private #186 returns were unavailable here. The prior locked summary was recorded without a rerun or reconstruction.
 - Role separation is cooperative within the same Cloud environment. Separate-host access is unverified. Score and mode mapping remain separate and sealed.
+- The separate judge workspace lacked the original transport. Direct cross-workspace submission was blocked. The actual score seal used a maintainer-authorized relay on the original host.
 
 ### Next steps
 
-- Use the private judge capsule and assigned Tartarus endpoint. Wait for a verified locked score and Mitchell’s explicit reveal instruction before joining modes or reporting metrics.
+- Await Mitchell’s explicit reveal direction before joining any mode or reporting arm metrics.
 
 ## Use this ZIP in your repository
 

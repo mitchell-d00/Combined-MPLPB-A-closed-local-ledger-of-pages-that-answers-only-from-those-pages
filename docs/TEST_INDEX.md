@@ -10,6 +10,8 @@ Last reviewed: 2026-12-01.
 
 [Horae-02](../evaluation/horae/02-admission-fee/BETTY_NOTE.md). Horae-02 passed 7/7 development contracts. The first fresh wording withheld at a generic amount parser that bypassed the fee verifier. Horae-01 passed all seven native and three CLI preservation cases. Horae-02B recovered the known fee route, passed 4/4 routing checks and 1/1 separately held, and preserved all original contracts. Horae-02’s first fresh result remains 0/1.
 
+[Phrase Eye · Stop at Support](../evaluation/sweeps/phrase-eye-stop-at-support/BETTY_NOTE.md) retains 16 first returns. The judge-authored score was relayed under Mitchell's authorization and sealed at version 3. Reveal and arm metrics are pending. [Repeatable Tartarus method](TARTARUS_BLIND_REVIEW.md) · [Score seal](../evaluation/sweeps/phrase-eye-stop-at-support/SCORE-SEAL.json)
+
 [Tartarus-03](../evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md) is blocked before provisioning. Distinct private role credentials remain unverified. All private access tests are `NOT_RUN`.
 
 [Tartarus-02](../evaluation/comparative-tests/tartarus-02/RESULTS.md) matched 10/10 frozen synthetic recovery checks from Codex Cloud to a new GitHub-hosted VM. It preserved the first return and completed the remaining turns once. Private custody and Codex-to-Codex recovery retain separate statuses.
