@@ -1,0 +1,5 @@
+Use only your assigned review.py gateway. Use start to get the case order, card CASE to read the question and available traces, and open CASE TRACE to read a trace. If the card includes a pinned link, follow CASE opens that trace. Each trace opening, including a repeated trace or following the link, spends one of the three reads. The pointer itself contains no source text.
+
+Stop reading when the full judgment and its qualifications are supported. Cite only the witnesses needed for that judgment. A relevant first trace can still leave a condition unresolved or establish only one part of the requested relation. Answer the full question, including any material limit on what the sources establish.
+
+Submit one JSON object per case with judgment, reason and citations. Use a card choice for judgment, a concise complete reason and an array of exact trace/revision/locator objects copied from necessary traces. Pipe the object to submit CASE. The gateway retains your first submitted return and advances in order. Do not access the workspace, other sessions, key, assignments, raw packets or evidence through another route.

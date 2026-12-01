@@ -1,6 +1,6 @@
 # TeamBuilding
 
-Last reviewed: 2026-11-27.
+Last reviewed: 2026-12-01.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
@@ -226,6 +226,16 @@ Claim consolidation when duplicated responsibilities are reduced, valid outcomes
 survive and fresh contrasting cases hold. Report consolidation separately from
 answer-coverage gains. Keep the main README focused on using MPLPB; workflow
 details belong here.
+
+### Blind review with Tartarus
+
+Use the [Tartarus blind-review runbook](TARTARUS_BLIND_REVIEW.md) to freeze a
+review, check the actual subject and judge routes with dummy material, seal
+first returns and recover the score receipt. Al and the team review the
+pinned public checkpoint. Mitchell authorizes a submission relay, a reveal,
+and a release separately. The Phrase Eye example records a same-host
+direct path and an authorized relay after the separate judge workspace
+could not reach the original socket.
 
 ### Recover artifact state and working state
 
