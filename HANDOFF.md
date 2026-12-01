@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b144d2caccc588780261535eeaf05f1ea9d60170` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `9d9c07dd3aaa9fdeb0b6cc5e74b1d9d5c560979615d977b846894471189233f2`.
+Base commit: `a7b79be9ea65326b9a42c58af6ef77c1ed5b9e6d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `ee5e96b23d3c02db4b671562a9a18fe0f630a79b79f02e239392bcbe32aae2d1`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,29 +15,42 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Horae-02B on draft #175. Give the existing complete fee frame priority over generic amount routing. Preserve the first 0/1 fresh result and run the new held question after candidate pinning.
+Betty, once you’ve recorded the final checks for #181, start Argus Deep · Eyes Open as the next Eye sprint. Keep #181 at its tested pin and put this run in its own draft PR. The merge hold stays in place.
+
+Follow Al Note 0052:
+https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a7e5bfe0ad17a0f0de02b445e03d488ed122454b/handoff/al-notes/0052-argus-deep.md
+
+Test one question: does Eyes Open help MPLPB find exact source passages that the existing adaptive investigation misses under the same budget?
+
+Before editing, freeze a small public packet of explicit document references, exact witness spans, source revisions, controls, and scoring. Give both arms the same questions, starting records, and limits: two hops, 12 sources, and 200,000 source characters per question.
+
+Pass only if Eyes Open finds at least one additional exact witness on each of two questions and retains every baseline witness. Exercise suggestion-only links, ambiguous targets, a duplicate that becomes eligible after lookup, and a withdrawal or byte change before verification. Require unchanged Strict Ask answers, citations, and withholds, with zero unsupported completions or new execution failures.
+
+Report verified witnesses, reads, bytes, and time separately. Push and verify the checkpoint, then record the first returns, pins, hashes, and exact resume command in the Betty Note. Stop at the first measured result or a named blocker. A pass gives us a reason to run a fresh transfer test.
+
+Argus Deep · Eyes Open now. The next test asks whether the reader can find additional exact witnesses under the same budget. Sprint 07 measured how reviewers reach evidence already found. Keep both results at their own pins and leave merging on hold. Al Note 0052
 
 ### Implemented scope
 
-- [Horae-02 Betty Note](evaluation/horae/02-admission-fee/BETTY_NOTE.md)
-- [Horae-02 results](evaluation/horae/02-admission-fee/RESULT.json)
-- [Horae-02B routing results](evaluation/horae/02-admission-fee/route-admission-fee/RESULT.json)
+- [Argus Deep Betty Note](evaluation/historical-experts/argus-deep/BETTY_NOTE.md)
+- [First results](evaluation/historical-experts/argus-deep/RESULTS.md)
+- [Al Note 0052](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a7e5bfe0ad17a0f0de02b445e03d488ed122454b/handoff/al-notes/0052-argus-deep.md)
+- [Pinned Eye sprint 07 result](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/4d2353a2d0bc85cd71836f07319f5e1c21e182d2/evaluation/eye-sprint/07-one-link/RESULTS.md)
 
 ### Validation recorded
 
-- Baseline 31bedb4758bda1d4e47928988ce3222cfb9ceb6c, canonical freeze 3318cf38795fdc4ea888ab22281e97bb3100e4d0, candidate 4c218e84738112ab391df5a325bcfb076b8e9e67.
-- Exact development results 0/7 → 7/7. First fresh 0/1 with zero claims.
-- Seven Horae-01 native cases, three CLI order cases per mode and 104 related tests passed.
-- Pinned candidate b144d2caccc588780261535eeaf05f1ea9d60170 passed 4/4 routing cases and the new held question on its first run.
-- Seven Horae-02 cases, seven Horae-01 cases, three CLI order checks per mode and 113 related tests passed.
+- Eyes Open found the late requested date on both crowded questions. It retained 57/61 baseline exact native spans and displaced 4, so the frozen gate failed. Strict Ask matched on 7/7 cases. All four controls held in both arms. Unsupported completions and execution failures were both zero.
+- Frozen c415644eb65a0957bb6c5c1656da0631bc2b04c1. Tested candidate a7b79be9ea65326b9a42c58af6ef77c1ed5b9e6d.
+- All 41 existing focused historical tests passed. Explicit CLI selection produced an Eyes Open evidence report.
 
 ### Limitations and blocked checks
 
-- Synthetic records and same-operator held question. The original Horae-02 first fresh miss remains recorded.
+- Public authored packet, 7 cases per arm with actual traversal at hop one. Fresh transfer and product UI remain NOT_RUN.
+- The 200,000-character limit applies to admitted source bodies. Identity discovery and repeated custody checks are reported separately.
 
 ### Next steps
 
-- Review draft #175. The Betty Note records the exact route trace and replay commands.
+- Review the first result in the separate draft. The merge hold remains active.
 
 ## Use this ZIP in your repository
 

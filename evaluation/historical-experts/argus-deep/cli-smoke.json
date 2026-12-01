@@ -1,0 +1,309 @@
+{
+  "sources": [
+    {
+      "id": "SRC-0001",
+      "path": "src-0001.html",
+      "hash": "sha256:ee39c59cbf607532866e171430f3b47fee110811d892c6c37530b72c96d4f7fa",
+      "depth": 0
+    },
+    {
+      "id": "SRC-0002",
+      "path": "src-0002.html",
+      "hash": "sha256:6dc873f77378de96078d3b366c772fc2b9e033a734b61a166e514e9e04e56a09",
+      "depth": 1
+    }
+  ],
+  "observations": [
+    {
+      "kind": "document_identity",
+      "value": "OFF-001",
+      "start": 0,
+      "end": 20,
+      "quote": "Document ID: OFF-001",
+      "target_id": "OFF-001",
+      "target_version": "v1",
+      "source_id": "SRC-0001",
+      "path": "src-0001.html",
+      "hash": "sha256:ee39c59cbf607532866e171430f3b47fee110811d892c6c37530b72c96d4f7fa"
+    },
+    {
+      "kind": "declared_date",
+      "value": "2024-01-01",
+      "start": 21,
+      "end": 43,
+      "quote": "Updated: 2024-01-01 v1",
+      "target_id": "",
+      "target_version": "v1",
+      "source_id": "SRC-0001",
+      "path": "src-0001.html",
+      "hash": "sha256:ee39c59cbf607532866e171430f3b47fee110811d892c6c37530b72c96d4f7fa"
+    },
+    {
+      "kind": "related",
+      "value": "OFF-002",
+      "start": 44,
+      "end": 63,
+      "quote": "Related: OFF-002 v1",
+      "target_id": "OFF-002",
+      "target_version": "v1",
+      "source_id": "SRC-0001",
+      "path": "src-0001.html",
+      "hash": "sha256:ee39c59cbf607532866e171430f3b47fee110811d892c6c37530b72c96d4f7fa"
+    },
+    {
+      "kind": "document_identity",
+      "value": "OFF-002",
+      "start": 0,
+      "end": 20,
+      "quote": "Document ID: OFF-002",
+      "target_id": "OFF-002",
+      "target_version": "v1",
+      "source_id": "SRC-0002",
+      "path": "src-0002.html",
+      "hash": "sha256:6dc873f77378de96078d3b366c772fc2b9e033a734b61a166e514e9e04e56a09"
+    },
+    {
+      "kind": "declared_date",
+      "value": "2024-01-02",
+      "start": 21,
+      "end": 43,
+      "quote": "Updated: 2024-01-02 v1",
+      "target_id": "",
+      "target_version": "v1",
+      "source_id": "SRC-0002",
+      "path": "src-0002.html",
+      "hash": "sha256:6dc873f77378de96078d3b366c772fc2b9e033a734b61a166e514e9e04e56a09"
+    }
+  ],
+  "relations": [
+    {
+      "source_id": "SRC-0001",
+      "relation": "source_declared_related",
+      "target_document_id": "OFF-002",
+      "target_version": "v1",
+      "citation": {
+        "kind": "related",
+        "value": "OFF-002",
+        "start": 44,
+        "end": 63,
+        "quote": "Related: OFF-002 v1",
+        "target_id": "OFF-002",
+        "target_version": "v1",
+        "source_id": "SRC-0001",
+        "path": "src-0001.html",
+        "hash": "sha256:ee39c59cbf607532866e171430f3b47fee110811d892c6c37530b72c96d4f7fa"
+      },
+      "target_source_id": "SRC-0002",
+      "status": "traversed"
+    }
+  ],
+  "verification": {
+    "version": "historical-observation-verifier-v1",
+    "code": "verified",
+    "source_state_current": true,
+    "verified": [
+      {
+        "kind": "document_identity",
+        "value": "OFF-001",
+        "start": 0,
+        "end": 20,
+        "quote": "Document ID: OFF-001",
+        "target_id": "OFF-001",
+        "target_version": "v1",
+        "source_id": "SRC-0001",
+        "path": "src-0001.html",
+        "hash": "sha256:ee39c59cbf607532866e171430f3b47fee110811d892c6c37530b72c96d4f7fa"
+      },
+      {
+        "kind": "declared_date",
+        "value": "2024-01-01",
+        "start": 21,
+        "end": 43,
+        "quote": "Updated: 2024-01-01 v1",
+        "target_id": "",
+        "target_version": "v1",
+        "source_id": "SRC-0001",
+        "path": "src-0001.html",
+        "hash": "sha256:ee39c59cbf607532866e171430f3b47fee110811d892c6c37530b72c96d4f7fa"
+      },
+      {
+        "kind": "related",
+        "value": "OFF-002",
+        "start": 44,
+        "end": 63,
+        "quote": "Related: OFF-002 v1",
+        "target_id": "OFF-002",
+        "target_version": "v1",
+        "source_id": "SRC-0001",
+        "path": "src-0001.html",
+        "hash": "sha256:ee39c59cbf607532866e171430f3b47fee110811d892c6c37530b72c96d4f7fa"
+      },
+      {
+        "kind": "document_identity",
+        "value": "OFF-002",
+        "start": 0,
+        "end": 20,
+        "quote": "Document ID: OFF-002",
+        "target_id": "OFF-002",
+        "target_version": "v1",
+        "source_id": "SRC-0002",
+        "path": "src-0002.html",
+        "hash": "sha256:6dc873f77378de96078d3b366c772fc2b9e033a734b61a166e514e9e04e56a09"
+      },
+      {
+        "kind": "declared_date",
+        "value": "2024-01-02",
+        "start": 21,
+        "end": 43,
+        "quote": "Updated: 2024-01-02 v1",
+        "target_id": "",
+        "target_version": "v1",
+        "source_id": "SRC-0002",
+        "path": "src-0002.html",
+        "hash": "sha256:6dc873f77378de96078d3b366c772fc2b9e033a734b61a166e514e9e04e56a09"
+      }
+    ],
+    "rejected": [],
+    "answer_supported": false,
+    "truth_verified": false,
+    "authority": "verified_bounded_documentary_observations",
+    "notice": "Exact source declarations only; no historical truth, causation, priority or unrestricted synthesis is certified."
+  },
+  "seeds": [
+    "SRC-0001"
+  ],
+  "stops": [],
+  "discovery_complete": true,
+  "discovery_characters_examined": 204,
+  "discovery_limits": {
+    "sources": 4096,
+    "source_html_prefix": 50000,
+    "total_html_characters": 16000000
+  },
+  "source_characters_examined": 168,
+  "observation_budget_reached": false,
+  "adaptive_search": {
+    "deepest_visited_hop": 1,
+    "completed_hop": 1
+  },
+  "argus_deep": {
+    "mode": "Argus Deep",
+    "indicator": "Eyes Open",
+    "ordering": "explicit_document_id_in_question_within_hop",
+    "ordering_ns": 103093,
+    "frontier_items_examined": 1,
+    "stop": "frontier_exhausted"
+  },
+  "event_candidates": {
+    "version": "documentary-event-candidates-v1",
+    "source_state_current": true,
+    "candidates": [],
+    "unassigned_occurrences": [],
+    "communication_candidates": [],
+    "answer_supported": false,
+    "truth_verified": false,
+    "notice": "Explicit source IDs group candidate occurrences; equal subjects do not prove identity and changed bodies require review."
+  },
+  "chronology": {
+    "dates": [
+      {
+        "source_id": "SRC-0001",
+        "value": "2024-01-01",
+        "precision": "day",
+        "basis": "author_declared_document_date",
+        "citation": {
+          "kind": "declared_date",
+          "value": "2024-01-01",
+          "start": 21,
+          "end": 43,
+          "quote": "Updated: 2024-01-01 v1",
+          "target_id": "",
+          "target_version": "v1",
+          "source_id": "SRC-0001",
+          "path": "src-0001.html",
+          "hash": "sha256:ee39c59cbf607532866e171430f3b47fee110811d892c6c37530b72c96d4f7fa"
+        }
+      },
+      {
+        "source_id": "SRC-0002",
+        "value": "2024-01-02",
+        "precision": "day",
+        "basis": "author_declared_document_date",
+        "citation": {
+          "kind": "declared_date",
+          "value": "2024-01-02",
+          "start": 21,
+          "end": 43,
+          "quote": "Updated: 2024-01-02 v1",
+          "target_id": "",
+          "target_version": "v1",
+          "source_id": "SRC-0002",
+          "path": "src-0002.html",
+          "hash": "sha256:6dc873f77378de96078d3b366c772fc2b9e033a734b61a166e514e9e04e56a09"
+        }
+      }
+    ],
+    "historical_event_order_verified": false,
+    "publication_priority_verified": false,
+    "notice": "Declared document dates only. Git timestamps, observation time and event time are separate evidence bases."
+  },
+  "operator_seconds": null,
+  "operator_events": [],
+  "schema": "bounded-relation-investigation-v1",
+  "question": "What time does Elm Reach Office open?",
+  "profile": "internal",
+  "authority": "verified_documentary_observations",
+  "status": "evidence_report",
+  "answer_supported": false,
+  "truth_verified": false,
+  "independence_verified": false,
+  "experts": [
+    {
+      "role": "documentary",
+      "operation": "history.documentary.v1",
+      "implementation": "deterministic local software"
+    },
+    {
+      "role": "chronology",
+      "operation": "history.chronology.v1",
+      "implementation": "deterministic local software"
+    },
+    {
+      "role": "verification",
+      "operation": "history.verification.v1",
+      "implementation": "deterministic local software"
+    }
+  ],
+  "receipts": [
+    {
+      "role": "documentary",
+      "receipt": "53e4c320a0664655aab91c6568332045",
+      "status": "passed"
+    },
+    {
+      "role": "chronology",
+      "receipt": "0e69821c0d984178b4c93848c15a381b",
+      "status": "passed"
+    },
+    {
+      "role": "verification",
+      "receipt": "d388fd3d7fc1470b933e48a288c1ff8a",
+      "status": "passed"
+    }
+  ],
+  "work_retained": false,
+  "boundaries": {
+    "max_hops": 2,
+    "max_sources": 12,
+    "max_source_characters": 200000,
+    "corpus_escape_allowed": false,
+    "title_guessing_allowed": false,
+    "causal_inference_allowed": false,
+    "source_pages_written": false
+  },
+  "unresolved": [
+    "Interpretation of the original question beyond the declared fields remains unproved.",
+    "Related and supersedes declarations do not prove causation, endorsement or historical priority.",
+    "Missing, excluded, retired, ambiguous or over-budget targets were not traversed."
+  ]
+}
