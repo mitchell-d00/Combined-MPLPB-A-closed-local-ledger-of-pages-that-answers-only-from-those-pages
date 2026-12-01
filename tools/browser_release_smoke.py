@@ -6,6 +6,7 @@ browser profile. Each run uses a fresh, isolated browser context.
 """
 import argparse
 import json
+from hashlib import sha256
 from contextlib import contextmanager
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -108,6 +109,48 @@ def verify_document_workflow(page):
     print('BROWSER DOCUMENT: pasted source and local file, cited answers, partial, and inspection passed', flush=True)
 
 
+def verify_sorter_workflow(page):
+    from playwright.sync_api import expect
+
+    record_count = page.locator('#record-count').inner_text()
+    corpus = page.locator('#corpus').input_value()
+    samples = {
+        'Studio note.txt': '\ufeffRecord-ID: SORT-201\r\n\r\nThe café opened on 2026-01-05.\r\n'.encode(),
+        'Studio revision.md': b'Record-ID: SORT-201\n\nThe opening date was revised.\n',
+    }
+    page.locator('#sorter-workshop summary').click()
+    page.locator('#sorter-files').set_input_files([
+        {'name': name, 'mimeType': 'text/plain', 'buffer': body}
+        for name, body in samples.items()
+    ])
+    page.get_by_role('button', name='Preview files').click()
+    expect(page.locator('#sorter-status')).to_contain_text('2 files reviewed · 0 possible links', timeout=60_000)
+    expect(page.locator('#sorter-preview')).to_contain_text('The café opened')
+    page.locator('#sorter-compare').check()
+    expect(page.get_by_role('link', name='Download review JSON')).to_be_hidden()
+    page.get_by_role('button', name='Preview files').click()
+    expect(page.locator('#sorter-links')).to_contain_text('Studio note.txt', timeout=60_000)
+    with page.expect_download() as download:
+        page.get_by_role('link', name='Download review JSON').click()
+    graph = json.loads(download.value.path().read_text())
+    assert {s['path']: s['raw_sha256'] for s in graph['sources']} == {
+        name: 'sha256:' + sha256(body).hexdigest() for name, body in samples.items()
+    }
+    assert graph['comparison_performed'] and graph['assessment']['answer_supported'] is False
+    expect(page.locator('#record-count')).to_have_text(record_count)
+    expect(page.locator('#corpus')).to_have_value(corpus)
+    page.get_by_role('button', name='Add a source to my collection').click()
+    expect(page.locator('#collection-workshop')).to_have_js_property('open', True)
+    page.locator('#sorter-files').set_input_files({
+        'name': 'Unsupported.pdf', 'mimeType': 'application/pdf', 'buffer': b'%PDF-sample',
+    })
+    page.get_by_role('button', name='Preview files').click()
+    expect(page.locator('#sorter-status')).to_contain_text('Choose visible UTF-8 text or Markdown', timeout=60_000)
+    expect(page.get_by_role('link', name='Download review JSON')).to_be_hidden()
+    page.locator('#sorter-workshop summary').click()
+    print('BROWSER SORTER: excerpts, possible links, exact upload digests, download and explicit import path passed', flush=True)
+
+
 def verify(page, url, updated):
     errors = []
     npc_report = None
@@ -178,6 +221,7 @@ def verify(page, url, updated):
         npc_report = researcher_journey(page)
         print('NPC_BROWSER '+json.dumps(npc_report), flush=True)
 
+        verify_sorter_workflow(page)
         verify_document_workflow(page)
 
         # Persist the toggle immediately, without requiring a chat submission.

@@ -27,6 +27,7 @@ def browser_code_pins():
 # Reviewed releases with unchanged capture/transport semantics. These hashes are
 # compatibility declarations, never proof of authorship or source truth.
 COMPATIBLE_CAPTURE_ADAPTERS = {
+    'b101ec88849d8a09e8d554fc97c9b60bd48482062343033227c0304acdf9a8c5': '11b9007074e9cf8a19f7f1a7b9c2554ec4249687',
     '4e37d980e56f1a0681860b7cf2fd5be671e3864d261e8f5d30cbcf1b94be8918': "00b2dcf7acada5526520c517a2ba346d3adbf210",
     "210311922a9bf8e48a891f6cbb5229ff2e233c02bcc53a5ab44263138f5f6d33": "1cfb8ad34cd268683601de9e8798d5b020296e34",
     "ea19f6bc918253da7b78269157a967a6c313cc858ec7a8e3df84c9b1d256a502": "d2375e289674fc02b04e5a2c63a840a5df1bbe5c",
@@ -155,6 +156,7 @@ async def dispatch(url, data=None):
         operations = {'/api/retrieve': app.retrieve, '/api/query': app.query, '/api/chat/resume': app.resume_chat,
                       '/api/collections/reset-many': app.reset_collections,
                       '/api/collections/create': app.create_collection, '/api/collections/reset': app.reset_collection, '/api/source/import': app.import_source,
+                      '/api/sorter/preview': app.sort_sources,
                       '/api/chat/reset': app.reset_chat, '/api/chat/export': app.export_chat}
         if route in operations: return operations[route](data)
         if route == '/api/chat':
