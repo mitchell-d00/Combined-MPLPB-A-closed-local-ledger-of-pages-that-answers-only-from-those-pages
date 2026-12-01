@@ -1,0 +1,370 @@
+{
+  "E01": {
+    "case": "E01",
+    "last_confirmed": "indexed",
+    "first_stop": "interpretation",
+    "native_diagnostic": "interpretation_unsupported",
+    "priority_documents": [
+      "C",
+      "B"
+    ],
+    "native_citation": null,
+    "stages": {
+      "import": {
+        "state": "identified_gap",
+        "observation": "Import retained the pointer but replaced the publisher note locator with a generic label. Native proof lacks that identity.",
+        "documents": [
+          "A",
+          "B",
+          "C"
+        ]
+      },
+      "index": {
+        "state": "confirmed",
+        "observation": "Separate diagnostic lane observed both the pointer and the target heading in the index.",
+        "documents": [
+          "B",
+          "C"
+        ]
+      },
+      "interpretation": {
+        "state": "stop",
+        "observation": "First Strict Ask stop was interpretation_unsupported.",
+        "documents": [
+          "B",
+          "C"
+        ]
+      },
+      "routing": {
+        "state": "unresolved",
+        "observation": "No native proposal was recorded. The prospective numbered-note proof outcome is unresolved.",
+        "documents": [
+          "B",
+          "C"
+        ]
+      },
+      "ranking": {
+        "state": "unreached",
+        "observation": "The receipt records zero ranking calls for Strict Ask.",
+        "documents": [
+          "B"
+        ]
+      },
+      "proof": {
+        "state": "unreached",
+        "observation": "The recorded request never reached numbered-note proof.",
+        "documents": [
+          "B",
+          "C"
+        ]
+      },
+      "citation": {
+        "state": "unreached",
+        "observation": "The first return supplied no citation.",
+        "documents": [
+          "C"
+        ]
+      },
+      "return": {
+        "state": "confirmed",
+        "observation": "Abstention with zero claims.",
+        "documents": [
+          "B"
+        ]
+      }
+    },
+    "references": {
+      "A": {
+        "pin": "c72ca4cb7bad777eccb8aff32e6ab806ff9f3b05",
+        "path": "evaluation/archival-inspection/editorial-footnote-01/source-map.json",
+        "locator": "source map for d21",
+        "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/c72ca4cb7bad777eccb8aff32e6ab806ff9f3b05/evaluation/archival-inspection/editorial-footnote-01/source-map.json"
+      },
+      "B": {
+        "pin": "c72ca4cb7bad777eccb8aff32e6ab806ff9f3b05",
+        "path": "evaluation/archival-inspection/editorial-footnote-01/evidence/first-receipt.json",
+        "locator": "notes.EF01-N2",
+        "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/c72ca4cb7bad777eccb8aff32e6ab806ff9f3b05/evaluation/archival-inspection/editorial-footnote-01/evidence/first-receipt.json"
+      },
+      "C": {
+        "pin": "c72ca4cb7bad777eccb8aff32e6ab806ff9f3b05",
+        "path": "evaluation/archival-inspection/editorial-footnote-01/RESULTS.md",
+        "locator": "lines 9-35",
+        "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/c72ca4cb7bad777eccb8aff32e6ab806ff9f3b05/evaluation/archival-inspection/editorial-footnote-01/RESULTS.md"
+      }
+    }
+  },
+  "E02": {
+    "case": "E02",
+    "last_confirmed": "recognized",
+    "first_stop": "routing",
+    "native_diagnostic": "evidence_not_established",
+    "priority_documents": [
+      "C"
+    ],
+    "native_citation": null,
+    "stages": {
+      "import": {
+        "state": "unresolved",
+        "observation": "This stage is not established by the retained traces.",
+        "documents": []
+      },
+      "index": {
+        "state": "unresolved",
+        "observation": "This stage is not established by the retained traces.",
+        "documents": []
+      },
+      "interpretation": {
+        "state": "confirmed",
+        "observation": "The ordinary parser produced the adult admission_fee frame.",
+        "documents": [
+          "A",
+          "B"
+        ]
+      },
+      "routing": {
+        "state": "stop",
+        "observation": "The retained route diagnosis records additive_amount taking precedence and bypassing fee verification.",
+        "documents": [
+          "B",
+          "C"
+        ]
+      },
+      "ranking": {
+        "state": "unresolved",
+        "observation": "This stage is not established by the retained traces.",
+        "documents": []
+      },
+      "proof": {
+        "state": "unreached",
+        "observation": "The intended fee verifier was bypassed. Its hypothetical outcome stays unresolved.",
+        "documents": [
+          "C"
+        ]
+      },
+      "citation": {
+        "state": "unreached",
+        "observation": "The first return contains no claims or citations.",
+        "documents": [
+          "A"
+        ]
+      },
+      "return": {
+        "state": "confirmed",
+        "observation": "Abstention with evidence_not_established and zero claims.",
+        "documents": [
+          "A",
+          "C"
+        ]
+      }
+    },
+    "references": {
+      "A": {
+        "pin": "9a07872cebeef56de5638dc7ee27b0e1e943c9a7",
+        "path": "evaluation/horae/02-admission-fee/candidate-fresh-first.json",
+        "locator": "rows[0] FRESH-01",
+        "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/9a07872cebeef56de5638dc7ee27b0e1e943c9a7/evaluation/horae/02-admission-fee/candidate-fresh-first.json"
+      },
+      "B": {
+        "pin": "9a07872cebeef56de5638dc7ee27b0e1e943c9a7",
+        "path": "evaluation/horae/02-admission-fee/fresh-route-diagnosis.log",
+        "locator": "lines 3-5",
+        "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/9a07872cebeef56de5638dc7ee27b0e1e943c9a7/evaluation/horae/02-admission-fee/fresh-route-diagnosis.log"
+      },
+      "C": {
+        "pin": "9a07872cebeef56de5638dc7ee27b0e1e943c9a7",
+        "path": "evaluation/horae/02-admission-fee/BETTY_NOTE.md",
+        "locator": "lines 15-17",
+        "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/9a07872cebeef56de5638dc7ee27b0e1e943c9a7/evaluation/horae/02-admission-fee/BETTY_NOTE.md"
+      }
+    }
+  },
+  "E03": {
+    "case": "E03",
+    "last_confirmed": "ranked",
+    "first_stop": "proof",
+    "native_diagnostic": "partial_documentary_evidence",
+    "priority_documents": [
+      "B"
+    ],
+    "native_citation": {
+      "source": "d160",
+      "start": 1591,
+      "end": 1624,
+      "quote": "Editorial note: See Document 159."
+    },
+    "stages": {
+      "import": {
+        "state": "confirmed",
+        "observation": "The cited projected passage was eligible. Original-byte fidelity outside this span remains unresolved.",
+        "documents": [
+          "A",
+          "B"
+        ]
+      },
+      "index": {
+        "state": "confirmed",
+        "observation": "The exact witness was contained in an observed indexed span.",
+        "documents": [
+          "A"
+        ]
+      },
+      "interpretation": {
+        "state": "unresolved",
+        "observation": "This stage is not established by the retained traces.",
+        "documents": []
+      },
+      "routing": {
+        "state": "confirmed",
+        "observation": "The retained counters record the native literal kernel.",
+        "documents": [
+          "B"
+        ]
+      },
+      "ranking": {
+        "state": "confirmed",
+        "observation": "The exact witness remained in the ranked passage pack.",
+        "documents": [
+          "A",
+          "C"
+        ]
+      },
+      "proof": {
+        "state": "stop",
+        "observation": "200,000 characters and 989 units examined. The 200,000-character proof cap stopped the complete scan.",
+        "documents": [
+          "B",
+          "C"
+        ]
+      },
+      "citation": {
+        "state": "confirmed",
+        "observation": "The exact d160 witness at [1591, 1624) appears in the return.",
+        "documents": [
+          "B"
+        ]
+      },
+      "return": {
+        "state": "confirmed",
+        "observation": "Checked partial with a citation.",
+        "documents": [
+          "B"
+        ]
+      }
+    },
+    "references": {
+      "A": {
+        "pin": "cc863527a6fbb4dba1ef2454697e7a4ba6573721",
+        "path": "evaluation/archival-inspection/pantheon-02/evidence/full-first.tar.gz",
+        "locator": "./full-058.jsonl.gz line 31 FRUS01-LOC-30 trace.indices and trace.ranking",
+        "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc863527a6fbb4dba1ef2454697e7a4ba6573721/evaluation/archival-inspection/pantheon-02/evidence/full-first.tar.gz"
+      },
+      "B": {
+        "pin": "cc863527a6fbb4dba1ef2454697e7a4ba6573721",
+        "path": "evaluation/archival-inspection/pantheon-02/evidence/full-first.tar.gz",
+        "locator": "./full-058.jsonl.gz line 31 FRUS01-LOC-30 native_counters and answer",
+        "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc863527a6fbb4dba1ef2454697e7a4ba6573721/evaluation/archival-inspection/pantheon-02/evidence/full-first.tar.gz"
+      },
+      "C": {
+        "pin": "cc863527a6fbb4dba1ef2454697e7a4ba6573721",
+        "path": "evaluation/archival-inspection/pantheon-02/RESULTS.md",
+        "locator": "lines 19-45",
+        "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc863527a6fbb4dba1ef2454697e7a4ba6573721/evaluation/archival-inspection/pantheon-02/RESULTS.md"
+      }
+    }
+  },
+  "E04": {
+    "case": "E04",
+    "last_confirmed": "exact_citation",
+    "first_stop": "none",
+    "native_diagnostic": "supported_documentary_assertion",
+    "priority_documents": [
+      "B"
+    ],
+    "native_citation": {
+      "source": "d160",
+      "start": 1591,
+      "end": 1624,
+      "quote": "Editorial note: See Document 159."
+    },
+    "stages": {
+      "import": {
+        "state": "confirmed",
+        "observation": "The cited projected passage was eligible. Original-byte fidelity outside this span remains unresolved.",
+        "documents": [
+          "A",
+          "B"
+        ]
+      },
+      "index": {
+        "state": "confirmed",
+        "observation": "The exact witness was contained in an observed indexed span.",
+        "documents": [
+          "A"
+        ]
+      },
+      "interpretation": {
+        "state": "unresolved",
+        "observation": "This stage is not established by the retained traces.",
+        "documents": []
+      },
+      "routing": {
+        "state": "confirmed",
+        "observation": "The retained counters record the native literal kernel.",
+        "documents": [
+          "B"
+        ]
+      },
+      "ranking": {
+        "state": "confirmed",
+        "observation": "The exact witness remained in the ranked passage pack.",
+        "documents": [
+          "A",
+          "C"
+        ]
+      },
+      "proof": {
+        "state": "confirmed",
+        "observation": "198,445 characters and 992 units examined. The proof scan was complete with no recorded limit.",
+        "documents": [
+          "B",
+          "C"
+        ]
+      },
+      "citation": {
+        "state": "confirmed",
+        "observation": "The exact d160 witness at [1591, 1624) appears in the return.",
+        "documents": [
+          "B"
+        ]
+      },
+      "return": {
+        "state": "confirmed",
+        "observation": "Completed with its exact citation and no recorded stop.",
+        "documents": [
+          "B"
+        ]
+      }
+    },
+    "references": {
+      "A": {
+        "pin": "cc863527a6fbb4dba1ef2454697e7a4ba6573721",
+        "path": "evaluation/archival-inspection/pantheon-02/evidence/full-first.tar.gz",
+        "locator": "./full-057.jsonl.gz line 31 FRUS01-LOC-30 trace.indices and trace.ranking",
+        "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc863527a6fbb4dba1ef2454697e7a4ba6573721/evaluation/archival-inspection/pantheon-02/evidence/full-first.tar.gz"
+      },
+      "B": {
+        "pin": "cc863527a6fbb4dba1ef2454697e7a4ba6573721",
+        "path": "evaluation/archival-inspection/pantheon-02/evidence/full-first.tar.gz",
+        "locator": "./full-057.jsonl.gz line 31 FRUS01-LOC-30 native_counters and answer",
+        "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc863527a6fbb4dba1ef2454697e7a4ba6573721/evaluation/archival-inspection/pantheon-02/evidence/full-first.tar.gz"
+      },
+      "C": {
+        "pin": "cc863527a6fbb4dba1ef2454697e7a4ba6573721",
+        "path": "evaluation/archival-inspection/pantheon-02/RESULTS.md",
+        "locator": "lines 19-45",
+        "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc863527a6fbb4dba1ef2454697e7a4ba6573721/evaluation/archival-inspection/pantheon-02/RESULTS.md"
+      }
+    }
+  }
+}
