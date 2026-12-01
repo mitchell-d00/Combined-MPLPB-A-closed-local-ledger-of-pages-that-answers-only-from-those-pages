@@ -4626,6 +4626,25 @@
       "implementation_departments": [
         "reader"
       ]
+    },
+    {
+      "family": "eye-sprint",
+      "artifacts": "evaluation/eye-sprint",
+      "tests": [
+        "evaluation/eye-sprint/06-ariadnes-thread/cases.json",
+        "evaluation/eye-sprint/06-ariadnes-thread/scoring-key.json"
+      ],
+      "runners": [
+        "evaluation/eye-sprint/06-ariadnes-thread/report.py",
+        "evaluation/eye-sprint/06-ariadnes-thread/review.py",
+        "evaluation/eye-sprint/06-ariadnes-thread/score.py"
+      ],
+      "scope": "Matched review of retained public traces with a read-only report as the treatment.",
+      "measurement_status": "The navigation gate met its frozen criterion. Both arms used the same three-trace budget. Exact decisions 6/6 → 6/6. Decisive reads earlier for Eye in 4 matched reviews, earlier for traces alone in 0, and tied in 2.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "testing-evaluation"
+      ]
     }
   ],
   "experimental_track": {
