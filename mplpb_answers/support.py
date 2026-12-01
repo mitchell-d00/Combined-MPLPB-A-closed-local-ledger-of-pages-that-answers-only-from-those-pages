@@ -161,7 +161,9 @@ def supported_answer(root, question, profile=None):
         if literal is not None:
             LE = OP
             practical = True  # Full question remains authoritative for exclusions.
-    if literal is None:
+    frame = parse(question) if literal is None else None
+    # A complete category-fee request is more specific than a generic amount.
+    if literal is None and (frame is None or frame.relation != 'admission_fee'):
         from . import relation_graph as RG
         literal = RG.parse(question)
         if literal is not None:
@@ -214,7 +216,6 @@ def supported_answer(root, question, profile=None):
                           'No eligible body statement supports the complete literal question.')
             out.support['reason'] = out.reason
         return out
-    frame = parse(question)
     canonical = frame.canonical if frame else question
     selected = answer(root, canonical, profile)
     out = SupportedAnswer(**selected.__dict__)
