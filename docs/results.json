@@ -4626,6 +4626,25 @@
       "implementation_departments": [
         "reader"
       ]
+    },
+    {
+      "family": "eye-sprint",
+      "artifacts": "evaluation/eye-sprint",
+      "tests": [
+        "evaluation/eye-sprint/07-one-link/cases.json",
+        "evaluation/eye-sprint/07-one-link/scoring-key.json"
+      ],
+      "runners": [
+        "evaluation/eye-sprint/07-one-link/review.py",
+        "evaluation/eye-sprint/07-one-link/score.py",
+        "evaluation/eye-sprint/07-one-link/verify_frozen.py"
+      ],
+      "scope": "Three matched review views of the same retained Ariadne trace material.",
+      "measurement_status": "Inline met the frozen gate and beat traces alone on total reads. Combined reads were 18 for traces, 19 for full Eye, and 12 for inline.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "testing-evaluation"
+      ]
     }
   ],
   "experimental_track": {

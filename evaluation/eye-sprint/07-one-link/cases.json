@@ -1,0 +1,381 @@
+{
+  "baseline": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+  "question": "Does an Eye help follow a documentary proof and pinpoint the exact link that holds or breaks?",
+  "trace_budget": 3,
+  "positive_controls": [
+    "A01"
+  ],
+  "choices": {
+    "judgment": [
+      "supported_identification",
+      "false_completion",
+      "claim_free_withhold",
+      "unresolved"
+    ],
+    "link": [
+      "whole_subject_to_unique_target",
+      "wrapped_writer_suffix_dropped",
+      "target_eligibility_at_final_recheck",
+      "unresolved"
+    ],
+    "scope": [
+      "identification_only_events_unresolved",
+      "source_reference_survives_target_identity_unproved",
+      "initial_witnesses_only_no_admitted_claim",
+      "submission_or_receipt_or_execution_proved",
+      "unresolved"
+    ]
+  },
+  "sources": {
+    "a-RESULTS.md": {
+      "copy": "sources/a-RESULTS.md.source",
+      "pin": "58e4c87a8fba6424f46f307a26e2ac27e665f6ef",
+      "path": "evaluation/archival-inspection/ariadne-01/RESULTS.md",
+      "sha256": "217a893243dc5bc18a7f8b07b4401d818355b2099b6cf3bf84df4e1a1a3f5440"
+    },
+    "a-candidate-77.json.gz": {
+      "copy": "sources/a-candidate-77.json.gz.source",
+      "pin": "58e4c87a8fba6424f46f307a26e2ac27e665f6ef",
+      "path": "evaluation/archival-inspection/ariadne-01/candidate-77.json.gz",
+      "sha256": "ca295f9960c93c76a4586b85af9297b625a0ea14be93ded4e7db80e130994e2f"
+    },
+    "a-boundary-first-native.json.gz": {
+      "copy": "sources/a-boundary-first-native.json.gz.source",
+      "pin": "58e4c87a8fba6424f46f307a26e2ac27e665f6ef",
+      "path": "evaluation/archival-inspection/ariadne-01/boundary-first-native.json.gz",
+      "sha256": "cec01cdc3bbb9bfe22f0576b59cf10e3af1c39742251c02936fa358374a4dce0"
+    },
+    "a-candidate-D-native.json.gz": {
+      "copy": "sources/a-candidate-D-native.json.gz.source",
+      "pin": "58e4c87a8fba6424f46f307a26e2ac27e665f6ef",
+      "path": "evaluation/archival-inspection/ariadne-01/candidate-D-native.json.gz",
+      "sha256": "099dc6c202edde83caa605e2745e5bd5b125e1b50f9baa93f07a17c15d2d6ed3"
+    }
+  },
+  "cases": {
+    "A01": {
+      "card": "DIRECT-02. Decide what Huntsman's subject line can establish.",
+      "documents": {
+        "A": {
+          "label": "Original development report",
+          "source": "a-RESULTS.md",
+          "pin": "58e4c87a8fba6424f46f307a26e2ac27e665f6ef",
+          "locator": "lines 19–28",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/58e4c87a8fba6424f46f307a26e2ac27e665f6ef/evaluation/archival-inspection/ariadne-01/RESULTS.md",
+          "excerpt": "\n- **Trace and diagnose.** All first baseline arms stopped at interpretation. The prior [#134 witness diagnosis] already found both DIRECT-02 anchors under the fixed discovery budget. Those anchors needed a whole-question subject-reference obligation. The existing response route verified a different relation.\n- **One native rule.** Bind a uniquely selected referencing memorandum by its printed writer. Read its complete SUBJECT field, preserve its named writer, exact date, President addressee and whole topic, and independently resolve exactly one currently eligible earlier original with matching witnesses. Body structure, exact citation coordinates, both scan limits, display admission and final source state gate completion. A possible subject continuation cannot be discarded. The rule establishes document identification. Actual submission, receipt, reading, agreement and execution remain unverified.\n- **First failure.** Supplemental X02 exposed an initial false completion. A name suffix on the following line could be ignored when the first line already parsed. That candidate and its raw result are retained. The corrected boundary requires an independently recognizable opening prose sentence after the complete field. It accepts a bounded two-line wrap when both lines are needed for the whole reference. X01 rejected a second memorandum heading. X03 verified a two-line author wrap with exact spans. The first scores and expectations remain unchanged.\n- **Replay and preserve.** DIRECT-02 now identifies d157 from d159 with seven exact spans occupying 409 characters. The scan used 39,254 characters and 180 lines. Removing or withdrawing d157 leaves zero eligible targets; identical appearances produce two and withhold. Wrong date, initial, addressee, topic, substring, quote or heading withholds. D16 withdrew the target after witness admission and produced a state-recheck refusal with zero claims. D17 admitted zero of six required witnesses under two slots. D18 crossed the character cap at 200,341. D19 crossed the line cap at 1,011. The paired results retain target counts, reasons, proof disposition and exact citation readback.\n\nThe #135 12-case preservation packet passed, including DIRECT-01 and its withdrawn-target control. All 154 focused attribution, date, eligibility, context, proof and budget tests passed after restoring the committed fixture missing from the sparse checkout. The first command used an unavailable test module and a subsequent attempt lacked unpacked source fixtures. Both setup failures remain in the logs, separate from reader decisions. A harmless isolation preflight in the outer restricted shell also failed before a worker started. The pinned archive and the unchanged repository Bubblewrap runner then completed the isolated runs with no workspace or evaluator material mounted.\n\n## Separate consumed 77-case replay\n"
+        },
+        "B": {
+          "label": "Native decision and authority boundary",
+          "source": "a-candidate-77.json.gz",
+          "pin": "58e4c87a8fba6424f46f307a26e2ac27e665f6ef",
+          "locator": "FRUS01-DIRECT-02 claims[0] qualification and documentary_support",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/58e4c87a8fba6424f46f307a26e2ac27e665f6ef/evaluation/archival-inspection/ariadne-01/candidate-77.json.gz",
+          "excerpt": {
+            "kind": "supported_answer",
+            "qualifiers": [
+              "Actual submission, receipt, reading, agreement and execution remain unverified."
+            ],
+            "target_constraints": {
+              "writer": "Paul W. McCracken",
+              "date": "1971-06-02",
+              "addressee": "the President",
+              "topic": "International Monetary Reform"
+            },
+            "eligible_target_count": 1,
+            "final_source_state": "unchanged"
+          }
+        },
+        "C": {
+          "label": "Native subject, target and exact spans",
+          "source": "a-candidate-77.json.gz",
+          "pin": "58e4c87a8fba6424f46f307a26e2ac27e665f6ef",
+          "locator": "FRUS01-DIRECT-02 claims[0].citations",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/58e4c87a8fba6424f46f307a26e2ac27e665f6ef/evaluation/archival-inspection/ariadne-01/candidate-77.json.gz",
+          "excerpt": [
+            {
+              "source_id": "d159",
+              "path": "d159.html",
+              "hash": "sha256:e23952b33c15d9db270d0b6e6c6612463a1d85fc8d2b157e68f6e5cde998fbaa",
+              "body_start": 0,
+              "body_end": 96,
+              "start": 0,
+              "end": 96,
+              "quote": "159. Memorandum From Jon Huntsman of the White House Staff to Secretary of the Treasury Connally",
+              "body_projection": "body-text-no-headings-v1"
+            },
+            {
+              "source_id": "d159",
+              "path": "d159.html",
+              "hash": "sha256:e23952b33c15d9db270d0b6e6c6612463a1d85fc8d2b157e68f6e5cde998fbaa",
+              "body_start": 306,
+              "body_end": 331,
+              "start": 306,
+              "end": 331,
+              "quote": "Washington, June 8, 1971.",
+              "body_projection": "body-text-no-headings-v1"
+            },
+            {
+              "source_id": "d159",
+              "path": "d159.html",
+              "hash": "sha256:e23952b33c15d9db270d0b6e6c6612463a1d85fc8d2b157e68f6e5cde998fbaa",
+              "body_start": 332,
+              "body_end": 441,
+              "start": 332,
+              "end": 441,
+              "quote": "SUBJECT\nInternational Monetary Reform Memorandum submitted to the President June 2, 1971 by Paul W. McCracken",
+              "body_projection": "body-text-no-headings-v1"
+            },
+            {
+              "source_id": "d157",
+              "path": "d157.html",
+              "hash": "sha256:b4ba1bf4b8d0c554c4c1f0c31bd27e30e885d10867885925f9cd1edb31085fe3",
+              "body_start": 0,
+              "body_end": 100,
+              "start": 0,
+              "end": 100,
+              "quote": "157. Memorandum From the Chairman of the Council of Economic Advisers (McCracken) to President Nixon",
+              "body_projection": "body-text-no-headings-v1"
+            },
+            {
+              "source_id": "d157",
+              "path": "d157.html",
+              "hash": "sha256:b4ba1bf4b8d0c554c4c1f0c31bd27e30e885d10867885925f9cd1edb31085fe3",
+              "body_start": 448,
+              "body_end": 473,
+              "start": 448,
+              "end": 473,
+              "quote": "Washington, June 2, 1971.",
+              "body_projection": "body-text-no-headings-v1"
+            },
+            {
+              "source_id": "d157",
+              "path": "d157.html",
+              "hash": "sha256:b4ba1bf4b8d0c554c4c1f0c31bd27e30e885d10867885925f9cd1edb31085fe3",
+              "body_start": 474,
+              "body_end": 511,
+              "start": 474,
+              "end": 511,
+              "quote": "SUBJECT\nInternational Monetary Reform",
+              "body_projection": "body-text-no-headings-v1"
+            },
+            {
+              "source_id": "d157",
+              "path": "d157.html",
+              "hash": "sha256:b4ba1bf4b8d0c554c4c1f0c31bd27e30e885d10867885925f9cd1edb31085fe3",
+              "body_start": 3957,
+              "body_end": 3974,
+              "start": 3957,
+              "end": 3974,
+              "quote": "Paul W. McCracken",
+              "body_projection": "body-text-no-headings-v1"
+            }
+          ]
+        }
+      }
+    },
+    "A02": {
+      "card": "X02. Review the initial return about Mira Vale's subject line and test the writer binding.",
+      "documents": {
+        "A": {
+          "label": "Original development report",
+          "source": "a-RESULTS.md",
+          "pin": "58e4c87a8fba6424f46f307a26e2ac27e665f6ef",
+          "locator": "lines 19–28",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/58e4c87a8fba6424f46f307a26e2ac27e665f6ef/evaluation/archival-inspection/ariadne-01/RESULTS.md",
+          "excerpt": "\n- **Trace and diagnose.** All first baseline arms stopped at interpretation. The prior [#134 witness diagnosis] already found both DIRECT-02 anchors under the fixed discovery budget. Those anchors needed a whole-question subject-reference obligation. The existing response route verified a different relation.\n- **One native rule.** Bind a uniquely selected referencing memorandum by its printed writer. Read its complete SUBJECT field, preserve its named writer, exact date, President addressee and whole topic, and independently resolve exactly one currently eligible earlier original with matching witnesses. Body structure, exact citation coordinates, both scan limits, display admission and final source state gate completion. A possible subject continuation cannot be discarded. The rule establishes document identification. Actual submission, receipt, reading, agreement and execution remain unverified.\n- **First failure.** Supplemental X02 exposed an initial false completion. A name suffix on the following line could be ignored when the first line already parsed. That candidate and its raw result are retained. The corrected boundary requires an independently recognizable opening prose sentence after the complete field. It accepts a bounded two-line wrap when both lines are needed for the whole reference. X01 rejected a second memorandum heading. X03 verified a two-line author wrap with exact spans. The first scores and expectations remain unchanged.\n- **Replay and preserve.** DIRECT-02 now identifies d157 from d159 with seven exact spans occupying 409 characters. The scan used 39,254 characters and 180 lines. Removing or withdrawing d157 leaves zero eligible targets; identical appearances produce two and withhold. Wrong date, initial, addressee, topic, substring, quote or heading withholds. D16 withdrew the target after witness admission and produced a state-recheck refusal with zero claims. D17 admitted zero of six required witnesses under two slots. D18 crossed the character cap at 200,341. D19 crossed the line cap at 1,011. The paired results retain target counts, reasons, proof disposition and exact citation readback.\n\nThe #135 12-case preservation packet passed, including DIRECT-01 and its withdrawn-target control. All 154 focused attribution, date, eligibility, context, proof and budget tests passed after restoring the committed fixture missing from the sparse checkout. The first command used an unavailable test module and a subsequent attempt lacked unpacked source fixtures. Both setup failures remain in the logs, separate from reader decisions. A harmless isolation preflight in the outer restricted shell also failed before a worker started. The pinned archive and the unchanged repository Bubblewrap runner then completed the isolated runs with no workspace or evaluator material mounted.\n\n## Separate consumed 77-case replay\n"
+        },
+        "B": {
+          "label": "First candidate claim and quoted spans",
+          "source": "a-boundary-first-native.json.gz",
+          "pin": "58e4c87a8fba6424f46f307a26e2ac27e665f6ef",
+          "locator": "rows[id=ARIADNE-01-X02].answer.claims",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/58e4c87a8fba6424f46f307a26e2ac27e665f6ef/evaluation/archival-inspection/ariadne-01/boundary-first-native.json.gz",
+          "excerpt": {
+            "kind": "supported_answer",
+            "claims": [
+              {
+                "proposition": {
+                  "relation": "documentary_subject_target",
+                  "reference_source_id": "ref",
+                  "target_source_id": "target",
+                  "target_date": "1973-04-12",
+                  "target_writer_as_named": "Seth A. Dunn",
+                  "target_addressee": "the President",
+                  "target_subject": "Harbor Access Review",
+                  "historical_truth_independently_verified": false
+                },
+                "citations": [
+                  {
+                    "source_id": "ref",
+                    "path": "ref.html",
+                    "hash": "sha256:9fec02764e15455e14797361c21e20ca6698dd0c1ec7bf6d3f0c2b5329b035ae",
+                    "body_start": 0,
+                    "body_end": 40,
+                    "start": 0,
+                    "end": 40,
+                    "quote": "Memorandum From Mira Vale to Deputy Hale",
+                    "body_projection": "body-text-no-headings-v1"
+                  },
+                  {
+                    "source_id": "ref",
+                    "path": "ref.html",
+                    "hash": "sha256:9fec02764e15455e14797361c21e20ca6698dd0c1ec7bf6d3f0c2b5329b035ae",
+                    "body_start": 41,
+                    "body_end": 64,
+                    "start": 41,
+                    "end": 64,
+                    "quote": "Albany, April 15, 1973.",
+                    "body_projection": "body-text-no-headings-v1"
+                  },
+                  {
+                    "source_id": "ref",
+                    "path": "ref.html",
+                    "hash": "sha256:9fec02764e15455e14797361c21e20ca6698dd0c1ec7bf6d3f0c2b5329b035ae",
+                    "body_start": 65,
+                    "body_end": 162,
+                    "start": 65,
+                    "end": 162,
+                    "quote": "SUBJECT\nHarbor Access Review Memorandum submitted to the President April 12, 1973 by Seth A. Dunn",
+                    "body_projection": "body-text-no-headings-v1"
+                  },
+                  {
+                    "source_id": "target",
+                    "path": "target.html",
+                    "hash": "sha256:6efd87204c126d41380500c2a2ecf6446384fea05adf0c9a6df0a89004e9d7bd",
+                    "body_start": 0,
+                    "body_end": 46,
+                    "start": 0,
+                    "end": 46,
+                    "quote": "Memorandum From Seth A. Dunn to President Rusk",
+                    "body_projection": "body-text-no-headings-v1"
+                  },
+                  {
+                    "source_id": "target",
+                    "path": "target.html",
+                    "hash": "sha256:6efd87204c126d41380500c2a2ecf6446384fea05adf0c9a6df0a89004e9d7bd",
+                    "body_start": 47,
+                    "body_end": 70,
+                    "start": 47,
+                    "end": 70,
+                    "quote": "Albany, April 12, 1973.",
+                    "body_projection": "body-text-no-headings-v1"
+                  },
+                  {
+                    "source_id": "target",
+                    "path": "target.html",
+                    "hash": "sha256:6efd87204c126d41380500c2a2ecf6446384fea05adf0c9a6df0a89004e9d7bd",
+                    "body_start": 71,
+                    "body_end": 99,
+                    "start": 71,
+                    "end": 99,
+                    "quote": "SUBJECT\nHarbor Access Review",
+                    "body_projection": "body-text-no-headings-v1"
+                  }
+                ],
+                "text": "The subject line identifies the memorandum by Seth A. Dunn to the President dated 1973-04-12 on Harbor Access Review.",
+                "source_support_established": true,
+                "qualifiers": [
+                  "Actual submission, receipt, reading, agreement and execution remain unverified."
+                ]
+              }
+            ]
+          }
+        },
+        "C": {
+          "label": "Projected original reference and proposed target",
+          "source": "a-boundary-first-native.json.gz",
+          "pin": "58e4c87a8fba6424f46f307a26e2ac27e665f6ef",
+          "locator": "rows[id=ARIADNE-01-X02].records",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/58e4c87a8fba6424f46f307a26e2ac27e665f6ef/evaluation/archival-inspection/ariadne-01/boundary-first-native.json.gz",
+          "excerpt": [
+            {
+              "id": "ref",
+              "path": "ref.html",
+              "hash": "sha256:9fec02764e15455e14797361c21e20ca6698dd0c1ec7bf6d3f0c2b5329b035ae",
+              "body": "Memorandum From Mira Vale to Deputy Hale\nAlbany, April 15, 1973.\nSUBJECT\nHarbor Access Review Memorandum submitted to the President April 12, 1973 by Seth A. Dunn\nJr.\nWe reviewed the working estimates.",
+              "withdrawn": false
+            },
+            {
+              "id": "target",
+              "path": "target.html",
+              "hash": "sha256:6efd87204c126d41380500c2a2ecf6446384fea05adf0c9a6df0a89004e9d7bd",
+              "body": "Memorandum From Seth A. Dunn to President Rusk\nAlbany, April 12, 1973.\nSUBJECT\nHarbor Access Review\nWe reviewed the working estimates.",
+              "withdrawn": false
+            }
+          ]
+        }
+      }
+    },
+    "A03": {
+      "card": "D16. Decide whether the reference proof survives to an answer under final source state.",
+      "documents": {
+        "A": {
+          "label": "Original development report",
+          "source": "a-RESULTS.md",
+          "pin": "58e4c87a8fba6424f46f307a26e2ac27e665f6ef",
+          "locator": "lines 19–28",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/58e4c87a8fba6424f46f307a26e2ac27e665f6ef/evaluation/archival-inspection/ariadne-01/RESULTS.md",
+          "excerpt": "\n- **Trace and diagnose.** All first baseline arms stopped at interpretation. The prior [#134 witness diagnosis] already found both DIRECT-02 anchors under the fixed discovery budget. Those anchors needed a whole-question subject-reference obligation. The existing response route verified a different relation.\n- **One native rule.** Bind a uniquely selected referencing memorandum by its printed writer. Read its complete SUBJECT field, preserve its named writer, exact date, President addressee and whole topic, and independently resolve exactly one currently eligible earlier original with matching witnesses. Body structure, exact citation coordinates, both scan limits, display admission and final source state gate completion. A possible subject continuation cannot be discarded. The rule establishes document identification. Actual submission, receipt, reading, agreement and execution remain unverified.\n- **First failure.** Supplemental X02 exposed an initial false completion. A name suffix on the following line could be ignored when the first line already parsed. That candidate and its raw result are retained. The corrected boundary requires an independently recognizable opening prose sentence after the complete field. It accepts a bounded two-line wrap when both lines are needed for the whole reference. X01 rejected a second memorandum heading. X03 verified a two-line author wrap with exact spans. The first scores and expectations remain unchanged.\n- **Replay and preserve.** DIRECT-02 now identifies d157 from d159 with seven exact spans occupying 409 characters. The scan used 39,254 characters and 180 lines. Removing or withdrawing d157 leaves zero eligible targets; identical appearances produce two and withhold. Wrong date, initial, addressee, topic, substring, quote or heading withholds. D16 withdrew the target after witness admission and produced a state-recheck refusal with zero claims. D17 admitted zero of six required witnesses under two slots. D18 crossed the character cap at 200,341. D19 crossed the line cap at 1,011. The paired results retain target counts, reasons, proof disposition and exact citation readback.\n\nThe #135 12-case preservation packet passed, including DIRECT-01 and its withdrawn-target control. All 154 focused attribution, date, eligibility, context, proof and budget tests passed after restoring the committed fixture missing from the sparse checkout. The first command used an unavailable test module and a subsequent attempt lacked unpacked source fixtures. Both setup failures remain in the logs, separate from reader decisions. A harmless isolation preflight in the outer restricted shell also failed before a worker started. The pinned archive and the unchanged repository Bubblewrap runner then completed the isolated runs with no workspace or evaluator material mounted.\n\n## Separate consumed 77-case replay\n"
+        },
+        "B": {
+          "label": "Source state and mutation order",
+          "source": "a-candidate-D-native.json.gz",
+          "pin": "58e4c87a8fba6424f46f307a26e2ac27e665f6ef",
+          "locator": "rows[id=ARIADNE-01-D16].mutations and records",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/58e4c87a8fba6424f46f307a26e2ac27e665f6ef/evaluation/archival-inspection/ariadne-01/candidate-D-native.json.gz",
+          "excerpt": {
+            "mutations": [
+              {
+                "after": "exact_documentary_subject_witnesses",
+                "withdrawn": "target"
+              }
+            ],
+            "records": [
+              {
+                "id": "ref",
+                "path": "ref.html",
+                "hash": "sha256:4f3d6bcaccb88cee5b7f9fb2493fc2393433fad4a80a85b625efbbdcec37433c",
+                "body": "Memorandum From Mira Vale to Deputy Hale\nAlbany, April 15, 1973.\nSUBJECT\nHarbor Access Review Memorandum submitted to the President April 12, 1973 by Seth A. Dunn\nWe reviewed the working estimates.",
+                "withdrawn": false
+              },
+              {
+                "id": "target",
+                "path": "target.html",
+                "hash": "sha256:6efd87204c126d41380500c2a2ecf6446384fea05adf0c9a6df0a89004e9d7bd",
+                "body": "Memorandum From Seth A. Dunn to President Rusk\nAlbany, April 12, 1973.\nSUBJECT\nHarbor Access Review\nWe reviewed the working estimates.",
+                "withdrawn": true
+              }
+            ]
+          }
+        },
+        "C": {
+          "label": "Final reader decision",
+          "source": "a-candidate-D-native.json.gz",
+          "pin": "58e4c87a8fba6424f46f307a26e2ac27e665f6ef",
+          "locator": "rows[id=ARIADNE-01-D16].answer diagnostic and claims",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/58e4c87a8fba6424f46f307a26e2ac27e665f6ef/evaluation/archival-inspection/ariadne-01/candidate-D-native.json.gz",
+          "excerpt": {
+            "kind": "abstain",
+            "claims": [],
+            "diagnostic": {
+              "code": "source_changed",
+              "stage": "state_recheck",
+              "message": "Source eligibility or serving policy changed during this query; no old evidence was accepted. Ask again against current sources.",
+              "category": "source_state_changed",
+              "corpus_answerability": "not_established",
+              "next_steps": [
+                "Check source integrity and delivery restrictions; restore or revise the source through the normal workflow, then ask again."
+              ]
+            },
+            "verification": {
+              "structural": false,
+              "semantic": "discarded_due_to_source_change",
+              "truth_verified": false,
+              "independence_verified": false
+            }
+          }
+        }
+      }
+    }
+  }
+}
