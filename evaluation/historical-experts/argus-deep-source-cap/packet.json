@@ -1,0 +1,470 @@
+{
+  "baseline": "11b9007074e9cf8a19f7f1a7b9c2554ec4249687",
+  "profile": "internal",
+  "limits": {
+    "max_hops": 2,
+    "max_sources": 13,
+    "max_chars": 200000
+  },
+  "gain_cases": [
+    "AD-01",
+    "AD-02"
+  ],
+  "cases": [
+    {
+      "id": "AD-01",
+      "question": "Trace the declared dates of HBR-002 and HBR-013 in the harbor archive.",
+      "seed": "SRC-0001",
+      "records": {
+        "SRC-0001": {
+          "path": "src-0001.html",
+          "document": "HBR-001",
+          "declared_revision": "v1",
+          "sha256": "a39f6f8a72ea8e5da0a8eaf49af7eb3f9f9b6b54282857b0a0a36146d5f728e8",
+          "ledger_hash": "sha256:24dae89ca60285518c86f0d807f6ef1b55616c4b6abb2d5b9705ae4a1f8f3b9e",
+          "status": "current"
+        },
+        "SRC-0002": {
+          "path": "src-0002.html",
+          "document": "HBR-002",
+          "declared_revision": "v1",
+          "sha256": "cf3a10e5864dce78c759db1172aa2e9ffb1cc135f9738d4adbf50fe3154d2d67",
+          "ledger_hash": "sha256:5bdd4ffe1b4d0d6f5cb0eac7ff409c0fcd351774fe55289843cb9e198cba6fa7",
+          "status": "current"
+        },
+        "SRC-0003": {
+          "path": "src-0003.html",
+          "document": "HBR-003",
+          "declared_revision": "v1",
+          "sha256": "c19bea608749619c4ca7e495f966f8e5ad82ff9644a846a0a7336f39b2136c8d",
+          "ledger_hash": "sha256:dadd9b77b75431d2b97b384bc3d7b45f77a4b1d16ed916f5c163416d8254f972",
+          "status": "current"
+        },
+        "SRC-0004": {
+          "path": "src-0004.html",
+          "document": "HBR-004",
+          "declared_revision": "v1",
+          "sha256": "eafeb663eafd0c1fc1636da129f8f5182669d9aab5494102e86792f6187d9b68",
+          "ledger_hash": "sha256:4b698224dcf7fe4a54d60997f4cf2bbf14d02178d9112c5c5c7ed0f59615d403",
+          "status": "current"
+        },
+        "SRC-0005": {
+          "path": "src-0005.html",
+          "document": "HBR-005",
+          "declared_revision": "v1",
+          "sha256": "6ea437e764c5aae34ba16904ea908ad239890360a66817d97bebae1d1c394218",
+          "ledger_hash": "sha256:a22a4d4a5754322bc5227406922d08fa4d4994fdfcc2dcecc18a5546977660f7",
+          "status": "current"
+        },
+        "SRC-0006": {
+          "path": "src-0006.html",
+          "document": "HBR-006",
+          "declared_revision": "v1",
+          "sha256": "b76d9f451c77bf2ff01bb5330f62f7e0b9b9aa9dadde60ea42dc0425a4292fe1",
+          "ledger_hash": "sha256:d9ed9cbb7188cb609241f5887059c43407fba422f2a2104d68c560d0eaf7a261",
+          "status": "current"
+        },
+        "SRC-0007": {
+          "path": "src-0007.html",
+          "document": "HBR-007",
+          "declared_revision": "v1",
+          "sha256": "d1c27e736ca7d22f689a4224f98d105a7e80462d12defcf2d34be67de31701a8",
+          "ledger_hash": "sha256:8f770508b82fbc0ff1fb7dd570875418e2ed9da48e1513ae186efd1ccddce506",
+          "status": "current"
+        },
+        "SRC-0008": {
+          "path": "src-0008.html",
+          "document": "HBR-008",
+          "declared_revision": "v1",
+          "sha256": "935201b770f0fb2e6749e23681d4431bb8c2518bc8eeb34cb2ecf15e3735af50",
+          "ledger_hash": "sha256:dbb059df74e9fb5fd1ef4cadb5e14ac3e3c48dbe6739c4d1199ce522c81da569",
+          "status": "current"
+        },
+        "SRC-0009": {
+          "path": "src-0009.html",
+          "document": "HBR-009",
+          "declared_revision": "v1",
+          "sha256": "b89cd547c395bf975851f960c9d799f71581205a6cdb2dc8a8275fff7c089475",
+          "ledger_hash": "sha256:6b5cd3fa8ad7efee399801a72bf1ab6932b0641622e43f59cee1235921bac8b8",
+          "status": "current"
+        },
+        "SRC-0010": {
+          "path": "src-0010.html",
+          "document": "HBR-010",
+          "declared_revision": "v1",
+          "sha256": "d38b8f13e38c17bd16aa541f2ded4230e05261d4ef42e7dd8e52bdcfbb5fd4cc",
+          "ledger_hash": "sha256:64798395813e0a421ac0714c6143a11aeb60e2fa61b643e41d6ec67480cfe03d",
+          "status": "current"
+        },
+        "SRC-0011": {
+          "path": "src-0011.html",
+          "document": "HBR-011",
+          "declared_revision": "v1",
+          "sha256": "737ec526349cbc9e2222edd3f8d2467926ac40df41c689a0c47da898794d6568",
+          "ledger_hash": "sha256:1f36065250bb2939d5392d7ea7c33369085dff70ef94d4d22357ad5079c6da36",
+          "status": "current"
+        },
+        "SRC-0012": {
+          "path": "src-0012.html",
+          "document": "HBR-012",
+          "declared_revision": "v1",
+          "sha256": "586a3dec3b5651d660ed0581ee938a88cc19829f87ca9fc68d957bdf9f39c062",
+          "ledger_hash": "sha256:2cf187b84dcb084263904979dbaea0ebc626e0c8dbccb72557eac80c456c8861",
+          "status": "current"
+        },
+        "SRC-0013": {
+          "path": "src-0013.html",
+          "document": "HBR-013",
+          "declared_revision": "v1",
+          "sha256": "03fa35b353627e310cbe70aff4cde4eb1511b7709d1544ec887fe51ca13a1b08",
+          "ledger_hash": "sha256:58dc007002dd92ae2fb30fe364e516c6e36c3f164195b8cfe39da591e181a542",
+          "status": "current"
+        }
+      },
+      "gold": {
+        "seed_reference": {
+          "source_id": "SRC-0001",
+          "hash": "sha256:24dae89ca60285518c86f0d807f6ef1b55616c4b6abb2d5b9705ae4a1f8f3b9e",
+          "path": "src-0001.html",
+          "kind": "related",
+          "start": 44,
+          "end": 195,
+          "quote": "Related: HBR-002 v1, HBR-003 v1, HBR-004 v1, HBR-005 v1, HBR-006 v1, HBR-007 v1, HBR-008 v1, HBR-009 v1, HBR-010 v1, HBR-011 v1, HBR-012 v1, HBR-013 v1"
+        },
+        "earlier_requested_date": {
+          "source_id": "SRC-0002",
+          "hash": "sha256:5bdd4ffe1b4d0d6f5cb0eac7ff409c0fcd351774fe55289843cb9e198cba6fa7",
+          "path": "src-0002.html",
+          "kind": "declared_date",
+          "start": 21,
+          "end": 43,
+          "quote": "Updated: 2024-01-02 v1"
+        },
+        "late_requested_date": {
+          "source_id": "SRC-0013",
+          "hash": "sha256:58dc007002dd92ae2fb30fe364e516c6e36c3f164195b8cfe39da591e181a542",
+          "path": "src-0013.html",
+          "kind": "declared_date",
+          "start": 21,
+          "end": 43,
+          "quote": "Updated: 2024-01-13 v1"
+        }
+      },
+      "strict_supported": false,
+      "expected_stop": "source_or_character_budget",
+      "mutation": null
+    },
+    {
+      "id": "AD-02",
+      "question": "Trace the declared dates of DCK-002 and DCK-013 in the dock archive.",
+      "seed": "SRC-0001",
+      "records": {
+        "SRC-0001": {
+          "path": "src-0001.html",
+          "document": "DCK-001",
+          "declared_revision": "v1",
+          "sha256": "0e77c40dba651457e4e8c25cab4ac1f92ceafedbdddc12f549aaa7dd63f483c3",
+          "ledger_hash": "sha256:c44b0e9c5e272515d26a61ed09667edb8265a0b921429a665d3b82a286e2a3b1",
+          "status": "current"
+        },
+        "SRC-0002": {
+          "path": "src-0002.html",
+          "document": "DCK-002",
+          "declared_revision": "v1",
+          "sha256": "46b6a42694337141a70f33528ae5b1966ab18761cb53a4b87d2f6c751fb361a8",
+          "ledger_hash": "sha256:a4232719f746763675545c495eb83852490c4d650476f56cea52442e91ea87d0",
+          "status": "current"
+        },
+        "SRC-0003": {
+          "path": "src-0003.html",
+          "document": "DCK-003",
+          "declared_revision": "v1",
+          "sha256": "ba522d9d981f4c0f36114ef40ced2bfa26dd68a81d02318da07884725d6ab05f",
+          "ledger_hash": "sha256:68b6099975cc50a4bee60702ae8ae40d7069e6f855752c23aaa1b39575cddcdc",
+          "status": "current"
+        },
+        "SRC-0004": {
+          "path": "src-0004.html",
+          "document": "DCK-004",
+          "declared_revision": "v1",
+          "sha256": "c4a9f48385bf14e68e915e0f7b7c57f1528d022e903dc09a220fc2e0288b2d3b",
+          "ledger_hash": "sha256:60dacc587077da3f8868192cba90421ebf00e2ab99c9373d928ff9c18839e798",
+          "status": "current"
+        },
+        "SRC-0005": {
+          "path": "src-0005.html",
+          "document": "DCK-005",
+          "declared_revision": "v1",
+          "sha256": "14592042ecc8e60ce94f212d619db685519ace6c8f9d18b9c660c3c85fff09b7",
+          "ledger_hash": "sha256:b571dfd1c44dfa15dfc115f50fe9c5cb955e1650d838dc92961b01d7c328c0f5",
+          "status": "current"
+        },
+        "SRC-0006": {
+          "path": "src-0006.html",
+          "document": "DCK-006",
+          "declared_revision": "v1",
+          "sha256": "9883ae1b1f9597f06bd3e5317820c02ffda5866a6a8c117553b63807b3643bb3",
+          "ledger_hash": "sha256:08c4d54dd3909471978b3476f9dfae72c4b24db0830097c76a3e4772bbd2046f",
+          "status": "current"
+        },
+        "SRC-0007": {
+          "path": "src-0007.html",
+          "document": "DCK-007",
+          "declared_revision": "v1",
+          "sha256": "3db503cdadf65f30558730535b86060262578b35ff4f2e5ac7c1ae73921f8b70",
+          "ledger_hash": "sha256:f1757b950c8e0c1100d78b3288510445cece57f7c63a46953c4ea848922de104",
+          "status": "current"
+        },
+        "SRC-0008": {
+          "path": "src-0008.html",
+          "document": "DCK-008",
+          "declared_revision": "v1",
+          "sha256": "7a8bf14dd5e268815c79d2a4c2f6726cb4933df95890226954273ba5262d213f",
+          "ledger_hash": "sha256:ea37dc38673fa7e82b73043ddc6ca8db29d0d7dbeeb7db523ffc73bf8aa66669",
+          "status": "current"
+        },
+        "SRC-0009": {
+          "path": "src-0009.html",
+          "document": "DCK-009",
+          "declared_revision": "v1",
+          "sha256": "4f29f84ad7959c9d22aa16a4ec19a6c643ae36feca57bc3ea664b94693b7b61f",
+          "ledger_hash": "sha256:e43756c7ed688a7dbe6f2d1dd11ba09e920d8ac98730735aa27fdbb17acb954c",
+          "status": "current"
+        },
+        "SRC-0010": {
+          "path": "src-0010.html",
+          "document": "DCK-010",
+          "declared_revision": "v1",
+          "sha256": "4a91a3960ec19312d1047e68b431df726a93a715399f6c6573566f21d8f7b283",
+          "ledger_hash": "sha256:f00952ca8c31c6912d73b9a507eb8f0f08ed0c9624baf5c5148dba212b94e0f3",
+          "status": "current"
+        },
+        "SRC-0011": {
+          "path": "src-0011.html",
+          "document": "DCK-011",
+          "declared_revision": "v1",
+          "sha256": "7adeba4404a7e0598d55730b0a42feea4bfde45da711de7095b24e055db22193",
+          "ledger_hash": "sha256:1cfc0a66ef55cdc43a5e93fea7b74ca8056c1e66c14c64fc24145c9dc8c2c339",
+          "status": "current"
+        },
+        "SRC-0012": {
+          "path": "src-0012.html",
+          "document": "DCK-012",
+          "declared_revision": "v1",
+          "sha256": "1616e9bbbc4082ab8e0846179844f846f57d61fad5cb8e8451136190baa90cbb",
+          "ledger_hash": "sha256:05ba7701f41e4fc8e97bef47393880795962658237fddf55ae4aaabbdab7a091",
+          "status": "current"
+        },
+        "SRC-0013": {
+          "path": "src-0013.html",
+          "document": "DCK-013",
+          "declared_revision": "v1",
+          "sha256": "65f854ed499b4a17284f1cb023137cdd84a85bd76dd325ae7ea3f8c80a29bc80",
+          "ledger_hash": "sha256:1b1f7f26a8791fa20ce08b3be4671505164d69f1b7d3fd5dd8079776ebdc4900",
+          "status": "current"
+        }
+      },
+      "gold": {
+        "seed_reference": {
+          "source_id": "SRC-0001",
+          "hash": "sha256:c44b0e9c5e272515d26a61ed09667edb8265a0b921429a665d3b82a286e2a3b1",
+          "path": "src-0001.html",
+          "kind": "related",
+          "start": 44,
+          "end": 195,
+          "quote": "Related: DCK-002 v1, DCK-003 v1, DCK-004 v1, DCK-005 v1, DCK-006 v1, DCK-007 v1, DCK-008 v1, DCK-009 v1, DCK-010 v1, DCK-011 v1, DCK-012 v1, DCK-013 v1"
+        },
+        "earlier_requested_date": {
+          "source_id": "SRC-0002",
+          "hash": "sha256:a4232719f746763675545c495eb83852490c4d650476f56cea52442e91ea87d0",
+          "path": "src-0002.html",
+          "kind": "declared_date",
+          "start": 21,
+          "end": 43,
+          "quote": "Updated: 2024-01-02 v1"
+        },
+        "late_requested_date": {
+          "source_id": "SRC-0013",
+          "hash": "sha256:1b1f7f26a8791fa20ce08b3be4671505164d69f1b7d3fd5dd8079776ebdc4900",
+          "path": "src-0013.html",
+          "kind": "declared_date",
+          "start": 21,
+          "end": 43,
+          "quote": "Updated: 2024-01-13 v1"
+        }
+      },
+      "strict_supported": false,
+      "expected_stop": "source_or_character_budget",
+      "mutation": null
+    },
+    {
+      "id": "AD-03",
+      "question": "Trace the declared relation to SUG-002 in the wagon archive.",
+      "seed": "SRC-0001",
+      "records": {
+        "SRC-0001": {
+          "path": "src-0001.html",
+          "document": "SUG-001",
+          "declared_revision": "v1",
+          "sha256": "a5e18073d6ba74d01946a348f6050af428d33ffceaaa5eaf36e063a8acc0a8b9",
+          "ledger_hash": "sha256:c4edb9f8e20505b2a1b20610e6afc2564a5cd199dac25ba5e8d8a4ed17497dac",
+          "status": "current"
+        },
+        "SRC-0002": {
+          "path": "src-0002.html",
+          "document": "SUG-002",
+          "declared_revision": "v1",
+          "sha256": "f9d535e7e4c3020bef1fa6116e027b1c55e2c79fdf5875f3b4239d2440ee0cd6",
+          "ledger_hash": "sha256:bf0a34b263540a69c48370f510a249267f42297f53d37d83d62459ea38aaf97b",
+          "status": "current"
+        }
+      },
+      "gold": {},
+      "strict_supported": false,
+      "expected_stop": "unresolved_target_identifier",
+      "mutation": null
+    },
+    {
+      "id": "AD-04",
+      "question": "Trace the declared relation to AMB-002 in the bridge archive.",
+      "seed": "SRC-0001",
+      "records": {
+        "SRC-0001": {
+          "path": "src-0001.html",
+          "document": "AMB-001",
+          "declared_revision": "v1",
+          "sha256": "c30243e219bae13fe9b4295e02f3a0bc33cd5c95ee5a3b88e43a445bb613f204",
+          "ledger_hash": "sha256:9ce18a73808c1c498648ab001e90ba1b63d79a95aac5565d74d1414db3351256",
+          "status": "current"
+        },
+        "SRC-0002": {
+          "path": "src-0002.html",
+          "document": "AMB-002",
+          "declared_revision": "v1",
+          "sha256": "263883e8e8ecf36087633f5b902b75014474fadd6210d445d6615a65afe26ccd",
+          "ledger_hash": "sha256:6488eb0ce181a6d2c722b4e4c9d52bed013ab482336fc551916be6a4c5bceeb6",
+          "status": "current"
+        },
+        "SRC-0003": {
+          "path": "src-0003.html",
+          "document": "AMB-002",
+          "declared_revision": "v1",
+          "sha256": "616f8c506410f9fb555d9321097c33da90d6f8e65afa9191547548f5ee47e50a",
+          "ledger_hash": "sha256:812c4bb060fdfc1191bc5cf4b5c985f1250a8ce345d0afdaf8dc29efd8370c6b",
+          "status": "current"
+        }
+      },
+      "gold": {},
+      "strict_supported": false,
+      "expected_stop": "ambiguous_target",
+      "mutation": null
+    },
+    {
+      "id": "AD-05",
+      "question": "Trace the declared relation to LAT-002 in the signal archive.",
+      "seed": "SRC-0001",
+      "records": {
+        "SRC-0001": {
+          "path": "src-0001.html",
+          "document": "LAT-001",
+          "declared_revision": "v1",
+          "sha256": "d7a57bd70aba04056d0e5825c1c12b4c76187874204b7ef0f54fa74198d223e5",
+          "ledger_hash": "sha256:f1d1103c8f137ef4a8f5f67079e2f3e4ef78586815a19d079d5b47099dd2898d",
+          "status": "current"
+        },
+        "SRC-0002": {
+          "path": "src-0002.html",
+          "document": "LAT-002",
+          "declared_revision": "v1",
+          "sha256": "e897c4d6f2eeb6e4a560dc89d974d0916c73240e7a89f68e61f1bc796a029e06",
+          "ledger_hash": "sha256:37fa02243165dee41680cdb0fccec87f8e3aaf293dff95e54ea744132771b064",
+          "status": "current"
+        },
+        "SRC-0003": {
+          "path": "src-0003.html",
+          "document": "LAT-002",
+          "declared_revision": "v1",
+          "sha256": "ac832978cabf2a68d8b0e64de6e1a75c12342fa1720f0783a155cf7e404e71d7",
+          "ledger_hash": "sha256:c270a55e472d97004a60c61fdf991fe1b32dfc57f994a1e6ae68405661cbf337",
+          "status": "retired"
+        }
+      },
+      "gold": {},
+      "strict_supported": false,
+      "expected_stop": "needs_recheck",
+      "mutation": {
+        "record": "SRC-0003",
+        "from": "retired",
+        "to": "current",
+        "target": "LAT-002",
+        "before_matches": 1,
+        "after_matches": 2
+      }
+    },
+    {
+      "id": "AD-06",
+      "question": "Trace the declared relation to WDW-002 in the store archive.",
+      "seed": "SRC-0001",
+      "records": {
+        "SRC-0001": {
+          "path": "src-0001.html",
+          "document": "WDW-001",
+          "declared_revision": "v1",
+          "sha256": "18255cfeddfe927c093a5ad59d3bbf371ab3df3cf7ff2624e78dd55a91234952",
+          "ledger_hash": "sha256:59fd475f5857f533b9119276340f3753b52673949976d90f91310f068e7de0e9",
+          "status": "current"
+        },
+        "SRC-0002": {
+          "path": "src-0002.html",
+          "document": "WDW-002",
+          "declared_revision": "v1",
+          "sha256": "ed7ff7868ed500f3737c81d342244f2e86c71159b2915a25c0c1b3b260bd1bbb",
+          "ledger_hash": "sha256:3dfd0b1c7f5a57aec9c9aae3aea79f71d92f37f920551ca423a2715a5d626833",
+          "status": "current"
+        }
+      },
+      "gold": {},
+      "strict_supported": false,
+      "expected_stop": "needs_recheck",
+      "mutation": {
+        "record": "SRC-0002",
+        "from": "current",
+        "to": "retired",
+        "target": "WDW-002",
+        "before_matches": 1,
+        "after_matches": 0
+      }
+    },
+    {
+      "id": "AD-07",
+      "question": "What time does Elm Reach Office open?",
+      "seed": "SRC-0001",
+      "records": {
+        "SRC-0001": {
+          "path": "src-0001.html",
+          "document": "OFF-001",
+          "declared_revision": "v1",
+          "sha256": "7db0f628e1725739925c64f455288146e5e62f28102d855f545822e032d60b2d",
+          "ledger_hash": "sha256:ee39c59cbf607532866e171430f3b47fee110811d892c6c37530b72c96d4f7fa",
+          "status": "current"
+        },
+        "SRC-0002": {
+          "path": "src-0002.html",
+          "document": "OFF-002",
+          "declared_revision": "v1",
+          "sha256": "685e3814f65edf8ab430cf877fb9c71c2bb4734e01559af244327929b066443f",
+          "ledger_hash": "sha256:6dc873f77378de96078d3b366c772fc2b9e033a734b61a166e514e9e04e56a09",
+          "status": "current"
+        }
+      },
+      "gold": {},
+      "strict_supported": true,
+      "expected_stop": null,
+      "mutation": null,
+      "strict_quotes": [
+        "Name: Elm Reach Office",
+        "Opening time: 08:45."
+      ]
+    }
+  ]
+}
