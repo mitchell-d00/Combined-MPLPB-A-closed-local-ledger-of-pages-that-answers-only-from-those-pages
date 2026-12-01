@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-01.
 
+[Eye sprint 04 — Charon](../evaluation/eye-sprint/04-charon/RESULTS.md). The navigation gate met its frozen criterion. Both arms used the same three-trace budget. Exact decisions 2/2 → 2/2. Decisive reads earlier for Eye in 2 matched reviews, earlier for traces alone in 0, and tied in 0.
+
 [Horae-01](../evaluation/horae/01-admission-hours/BETTY_NOTE.md). Horae-01 matched 3/7 → 7/7 on six synthetic questions. Both opening forms retain identical claims and citations. Recognized admission questions require an exact ticketed window and distinguish missing evidence from unsupported wording. Horae-01B made all three frozen withhold explanations visible in the normal CLI and with `--why`. The seven native outcomes, including citations and the ticket condition, passed again. Horae-01C put each specific reason directly below NO SUPPORTED ANSWER in both CLI modes. All three withholds kept their codes and all seven original contracts passed. The native README quickstart passed.
 
 [Horae-02](../evaluation/horae/02-admission-fee/BETTY_NOTE.md). Horae-02 passed 7/7 development contracts. The first fresh wording withheld at a generic amount parser that bypassed the fee verifier. Horae-01 passed all seven native and three CLI preservation cases. Horae-02B recovered the known fee route, passed 4/4 routing checks and 1/1 separately held, and preserved all original contracts. Horae-02’s first fresh result remains 0/1.
