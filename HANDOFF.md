@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `8f70f5f2aa0e220d9829173b1f3b4a6aad6cd29e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `2714754779568f9d79573ae9f12c72ca91856ddd3175737dda85a51268936042`.
+Base commit: `4dda3edc8c7c31b1570316e5ecec6103eff2c397` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `139faf9dff5817dcf1c73c92e2afb64f5be67f798cdb18b9bfd98912c790eb66`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -85,7 +85,7 @@ I authorize revealing the Phrase Eye · Stop at Support mode mapping for PR #187
 ### Limitations and blocked checks
 
 - The prior private #186 returns were unavailable here. The prior locked summary was recorded without a rerun or reconstruction.
-- Role separation is cooperative within the same Cloud environment. Separate-host access is unverified. Score and mode mapping remain separate and sealed.
+- Role separation is cooperative within the same Cloud environment. Direct cross-workspace access remains unverified. The authorized reveal publishes the neutral mode mapping and aggregate. Raw returns, the score file, judge key and read logs stay in private custody.
 - The separate judge workspace lacked the original transport. Direct cross-workspace submission was blocked. The actual score seal used a maintainer-authorized relay on the original host.
 
 ### Next steps
