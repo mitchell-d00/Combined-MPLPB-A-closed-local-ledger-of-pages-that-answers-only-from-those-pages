@@ -487,6 +487,26 @@
       "note": "A separately scoped approved destination remains unverified. The Betty Note distinguishes the blocker from private execution and lists the resume condition."
     },
     {
+      "id": "blind-tartarus",
+      "label": "Blind Tartarus two-ZIP review",
+      "scopes": [
+        "project",
+        "experiment"
+      ],
+      "status": "documented in draft",
+      "paths": [
+        "docs/TARTARUS_BLIND_REVIEW.md",
+        "evaluation/sweeps/phrase-eye-stop-at-support"
+      ],
+      "evidence": [
+        "docs/TARTARUS_BLIND_REVIEW.md",
+        "evaluation/sweeps/phrase-eye-stop-at-support/RESULTS.md",
+        "evaluation/sweeps/phrase-eye-stop-at-support/SCORE-SEAL.json",
+        "evaluation/sweeps/phrase-eye-stop-at-support/REVEAL-RECEIPT.json"
+      ],
+      "note": "Four subjects returned directly in #187. The separate judge authored the sealed score and Betty relayed the exact file. The runbook records the two-ZIP format for the next relay."
+    },
+    {
       "id": "argus-pr-watch",
       "label": "Argus relationship watch",
       "scopes": [
@@ -1129,6 +1149,17 @@
       "note": "The verified synthetic restore is a transport precedent. Private authorization, retrieval and denial still need their own run."
     },
     {
+      "from": "blind-tartarus",
+      "to": "tartarus-01",
+      "kind": "depends_on",
+      "basis": "source",
+      "evidence": [
+        "evaluation/sweeps/phrase-eye-stop-at-support/tartarus.py",
+        "evaluation/comparative-tests/tartarus-01/turn_gate.py"
+      ],
+      "note": "The subject and judge transport in #187 imports and uses the Tartarus-01 TurnGate."
+    },
+    {
       "from": "argus-pr-watch",
       "to": "gremlin",
       "kind": "depends_on",
@@ -1360,6 +1391,17 @@
         "evaluation/comparative-tests/tartarus-03/OUTCOME.json",
         "evaluation/comparative-tests/tartarus-03/PROTOCOL.md",
         "evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md"
+      ]
+    },
+    {
+      "id": "BLIND-TARTARUS-DIRECT-JUDGE",
+      "component": "blind-tartarus",
+      "question": "Can a separate judge workspace submit its own score and recover the receipt directly?",
+      "revisit_when": "Mitchell resumes work and a dummy run can exercise the judge endpoint from the intended workspace.",
+      "evidence": [
+        "docs/TARTARUS_BLIND_REVIEW.md",
+        "evaluation/sweeps/phrase-eye-stop-at-support/BETTY_NOTE.md",
+        "evaluation/sweeps/phrase-eye-stop-at-support/SCORE-SEAL.json"
       ]
     },
     {

@@ -220,6 +220,26 @@
       "commit": "428b7dd4b536a74b37f579769774724660894a36",
       "path": "tools/browser_release_smoke.py",
       "sha256": "0beec9f90387a66d9a59e8fd223df19f42b63ed0f93ffee2f5261f120acc4840"
+    },
+    "blind-tartarus-result": {
+      "commit": "ed80ba86004a986608e8df1c72bcc29aecb48357",
+      "path": "evaluation/sweeps/phrase-eye-stop-at-support/RESULTS.md",
+      "sha256": "3795aa9bae13f6e77d44d37993b87081cfe24d74595a763fd0b8a7111036054b"
+    },
+    "blind-tartarus-reveal": {
+      "commit": "ed80ba86004a986608e8df1c72bcc29aecb48357",
+      "path": "evaluation/sweeps/phrase-eye-stop-at-support/REVEAL-RECEIPT.json",
+      "sha256": "8bbdc2f9ee4dcfc4a870ec7ee5817b523824c472f2af368fc6320268eec7f411"
+    },
+    "blind-tartarus-runbook": {
+      "commit": "bb1146d308b1438dd6c778ade1dd2e8255e01f65",
+      "path": "docs/TARTARUS_BLIND_REVIEW.md",
+      "sha256": "6978a5249e8ac29d29f635f9658b437ea442daf3af54fa4fb8b94a268a63f4d6"
+    },
+    "blind-tartarus-closeout": {
+      "commit": "bb1146d308b1438dd6c778ade1dd2e8255e01f65",
+      "path": "evaluation/sweeps/phrase-eye-stop-at-support/BETTY_NOTE.md",
+      "sha256": "2d1b116f5a05ff64f27987d24e1df0829b22d3f7efcaacbde98f109972174124"
     }
   },
   "events": [
@@ -1165,6 +1185,64 @@
         "human_onboarding": "NOT_RUN"
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/428b7dd4b536a74b37f579769774724660894a36"
+    },
+    {
+      "id": "BLIND-TARTARUS-187-REVEAL",
+      "revision_id": "ed80ba86004a986608e8df1c72bcc29aecb48357",
+      "timeline": "project",
+      "event_kind": "evaluation",
+      "subjects": [
+        "blind-tartarus"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-01",
+          "role": "study_report",
+          "precision": "day",
+          "timezone": null,
+          "basis_ref": "blind-tartarus-result",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "blind-tartarus-result",
+        "blind-tartarus-reveal"
+      ],
+      "assessment": {
+        "status": "gate_missed",
+        "reveal_version": 4,
+        "trace_reads_per_arm": 12
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/187"
+    },
+    {
+      "id": "BLIND-TARTARUS-TWO-ZIP-CLOSEOUT",
+      "revision_id": "bb1146d308b1438dd6c778ade1dd2e8255e01f65",
+      "timeline": "project",
+      "event_kind": "milestone",
+      "subjects": [
+        "blind-tartarus"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-01",
+          "role": "documentation_checkpoint",
+          "precision": "day",
+          "timezone": null,
+          "basis_ref": "blind-tartarus-closeout",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "blind-tartarus-runbook",
+        "blind-tartarus-closeout"
+      ],
+      "assessment": {
+        "status": "documented_for_next_run",
+        "work": "paused_for_day",
+        "direct_cross_workspace_judge": "open"
+      },
+      "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/187"
     }
   ],
   "links": [
@@ -1398,6 +1476,17 @@
         "tartarus-02-outcome",
         "tartarus-03-blocker"
       ]
+    },
+    {
+      "from": "BLIND-TARTARUS-187-REVEAL",
+      "to": "BLIND-TARTARUS-TWO-ZIP-CLOSEOUT",
+      "kind": "prerequisite",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "blind-tartarus-result",
+        "blind-tartarus-closeout"
+      ],
+      "basis": "The revealed result and exact-score relay supply the precedent for the end-of-day method."
     }
   ]
 }

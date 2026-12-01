@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ed80ba86004a986608e8df1c72bcc29aecb48357` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `f37860c637c18069245ffa505bdd5977d3024cbca2a7b9216934b5013c57dc55`.
+Base commit: `bb1146d308b1438dd6c778ade1dd2e8255e01f65` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `119993549d88377c29ac6fba25bacbb2aefd1970cabcd8e345610e55addb3e67`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,7 +15,7 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Add that to the method of Tartarus and note we are ending for the day unless I think of something lol call this two zip method Blind Tartarus
+Update nabu and co as last thing for the day
 
 ### Implemented scope
 
@@ -25,6 +25,7 @@ Add that to the method of Tartarus and note we are ending for the day unless I t
 - [Blind Tartarus](docs/TARTARUS_BLIND_REVIEW.md) maps freeze, dummy preflight, subject seals, neutral judging, recovery, and authorized relay and reveal for Al and the team.
 - [First revealed results](evaluation/sweeps/phrase-eye-stop-at-support/RESULTS.md) preserve the original grades and freeze while publishing the neutral mode mapping and aggregate for Al.
 - [Two-ZIP method](docs/TARTARUS_BLIND_REVIEW.md#two-zip-method) documents one blind judge ZIP to the judge and one score ZIP to Betty, with separate digests and the existing score lock and reveal steps.
+- [Nabu’s Tartarus entry](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/tartarus/) is the public observation route. [Gremlin](docs/gremlin/MAP.md) maps the TurnGate dependency and the open direct judge submission check. [Chronos](docs/chronos/catalog.json) pins the reveal and the two-ZIP closeout separately.
 
 ### Validation recorded
 
@@ -35,6 +36,8 @@ Add that to the method of Tartarus and note we are ending for the day unless I t
 - Explicitly authorized reveal recorded at Tartarus version 4. Exact score, assignment, neutral returns and read logs verify. The private-custody scorer reproduced the public-safe result byte for byte.
 - Frozen gate missed. Traces alone 7/8 judgments, one link 8/8. Both arms 8/8 exact citation sets, zero premature stops and extra citations, 12 total reads, and eight decisive-read ties.
 - The documentation inventory check passed. All ten entries in the original freeze, transport and reveal checksum lists verified at this documentation checkpoint.
+- Gremlin and Chronos checks passed. The closeout resolves to the revealed result and its version 4 receipt. The documentation inventory audit passed.
+- Nabu’s public Site v4 deployed source 5b410bd5ee2454ca26554df67ef8c4739b664c41. The packaged project page, archive, AI index and JSON and JavaScript API carry the Blind Tartarus update.
 
 ### Limitations and blocked checks
 
