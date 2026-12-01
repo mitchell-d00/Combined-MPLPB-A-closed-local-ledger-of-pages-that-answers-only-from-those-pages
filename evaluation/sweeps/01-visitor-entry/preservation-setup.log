@@ -1,0 +1,4 @@
+Initial preservation runner invocation lacked replay_cli.py on PYTHONPATH.
+The next invocation omitted the replay order scorer’s two required fixture arguments.
+Both stopped before scoring any CLI explanation. The corrected invocation passed all three recorded explanations.
+The first result-documentation audit stopped because the new Sweeps registry entry omitted its scope and measurement status. Adding those fields passed the unchanged documentation audit.

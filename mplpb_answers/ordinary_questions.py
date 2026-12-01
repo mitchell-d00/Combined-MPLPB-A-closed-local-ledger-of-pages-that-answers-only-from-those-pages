@@ -45,6 +45,14 @@ def request(question):
         m = re.fullmatch(pattern, q, re.I)
         if m:
             return result('admission_hours', entity=m[1])
+    m = re.fullmatch(r'(?:From|Starting at) what time (?:can|may) visitors enter (.+)', q, re.I)
+    if m:
+        place = m[1]
+        # This route has no qualifier slot. Do not bind an extra circumstance as
+        # part of the named place or drop it from the requested admission rule.
+        if re.search(r'[,()]|\b(?:on|at|in|with|except|until|when|while|from|for)\b', place, re.I):
+            return None
+        return result('admission_hours', entity=place)
     m = re.fullmatch(r'Can I enter (.+) without a ticket', q, re.I)
     if m:
         return result('admission_hours', entity=m[1], ticketless=True)

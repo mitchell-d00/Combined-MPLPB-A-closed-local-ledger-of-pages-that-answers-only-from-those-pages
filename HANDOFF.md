@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `615fa536c89579060f037cbc172fc6b9d08c68be` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `330b0b2ccbb472b185b642ee1e5b8819ebaa2d5640094d2833d4795a65bc89af`.
+Base commit: `30b1d14f1ac42b1422f52386befc7c335ff3da3e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5d04a5444e9d4b0bcf2d15f566324f79d82468e4d9e77db8c608cf30a6dfbc9c`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,35 +15,40 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Sorry had to check, Betty, the old merge hold is lifted. Merge completed work once the required checks pass on the exact revision. Preserve Argus’s missed gates in the lab record. Shamash can ship after its product checks pass, then verify the Sorter → import → citation path on the live site.
+Betty, start Sweeps for Shamash. Read Al Notes 0055 and 0056 in PR #128 at 506de860617986896242b0086dab81d68cdb674f. Verify the current released CLI and browser revision first. Preserve Billy’s original Outside score of 7/8.
+
+1. Run Sweeps-01 on Billy’s “From what time can visitors enter?” wording. Freeze a packet before editing. An opening-time-only record must produce a claim-free evidence withhold. A record with explicit visitor admission hours must answer with the exact cited start time and preserve conditions such as ticketed entry. Route the new wording to the existing admission verifier. Include park or gate hours, a different named place, ticketless entry, and conflicting or withdrawn evidence. Replay the existing Horae opening, admission, and fee cases. Check the CLI and browser.
+
+2. Start Xaman Ek as the reviewed question phrase map. Read the prior SQLite synonym graph, field-alias, and whole-question work before adding a new mechanism. For each phrase record the subject, requested relation, conditions, existing verifier, and a close contrast. Cover park hours, opening presents, street numbers and addresses, tune-in times, TV seasons and release dates, appointments, rescheduling, and replanning. Record where each case stops. A house number, a channel number, and a time need different evidence. Keep a proposed new appointment distinct from a confirmed change.
+
+3. After Sweeps-01, scope Wepwawet as a separate lab test. Give it the original question and a reviewed Xaman Ek suggestion. Have it produce an inspectable request for an existing rule, with every subject and condition accounted for. If a clause cannot be bound, show it as unresolved. Retain the original question for eligibility and let the native verifier decide support. Include the old trap where a unique phrase match leaves an extra time condition unresolved.
+
+4. Once the traces are stable, test one Eye link in a separate matched review. Compare traces alone with one pinned link to the decisive phrase-to-proof trace. Include a supported entry, the extra-time condition, competing labels, and a proposed reschedule. Require the same correct judgments and exact citations. Count total reads and when the reviewer reaches the decisive trace.
+
+Push Sweeps-01 as its own draft at the first measured result or exact blocker. Retain the first returns, hashes, revision pins, and verified resume command in the Betty Note. Freeze the candidate before opening fresh questions. Keep the reader, Wepwawet, and Eye results on their own records. Use the regular release checks and verify the deployed Shamash path for any qualifying product merge.
 
 ### Implemented scope
 
-- The Shamash browser and desktop entry adds a Sort documents panel with excerpts, optional proposed links, a downloadable review and a direct route to the existing explicit source import.
-- The UI reuses the native sorter on temporary copies of the selected source bytes. The review carries candidate context and precise source hashes and coordinates. Source admission and cited answers use the existing gates.
-- Gremlin maps Shamash’s dependencies and live follow-up. Chronos records SHAMASH-SORTER-CANDIDATE with source commit 428b7dd4b536a74b37f579769774724660894a36. The evidence guide and this handoff point to the same verified product candidate.
-- [Eye sprint 07 first results](evaluation/eye-sprint/07-one-link/RESULTS.md)
-- [Argus Deep 13-source first results](evaluation/historical-experts/argus-deep-source-cap/RESULTS.md)
-- [Argus Deep 12-source retention miss](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a6438c4ef65d3f6bab75313a0634d557f902c752/evaluation/historical-experts/argus-deep/RESULTS.md)
+- [Sweeps-01 protocol and Betty Note](evaluation/sweeps/01-visitor-entry/BETTY_NOTE.md) freeze the visitor-entry wording repair before product changes.
+- Read Al Notes 0055 and 0056 at 506de860617986896242b0086dab81d68cdb674f and retain Billy’s Outside 7/8.
+- Only ordinary whole-question interpretation changes. The existing admission verifier, citation path and eligibility checks are reused.
 
 ### Validation recorded
 
-- The currently published browser bytes loaded in a fresh Chromium context and passed the existing import, citation, partial and inspection journey. The published app had no Sort documents entry.
-- Candidate Chromium with actual Pyodide verified excerpts, proposed links, exact input-byte hashes including BOM and CRLF, JSON download, explicit import, unsupported-file handling and the existing cited-answer journey.
-- 65 focused native sorter and browser bridge tests passed. Desktop HTTP preserved input bytes and rejected unsafe names and invalid UTF-8. Static UI, transport, infrastructure and documentation checks passed.
-- Combined the two completed evidence records with Shamash. The integration preserves each frozen study tree and the tested Shamash product files byte for byte.
-- The original 12-source Argus trial recovered both requested dates and lost four verified spans. The separate 13-source study recovered both dates and retained 61 of 61 in both modes.
-- The full Chromium preview passed with a shared synthetic file used for sorting and explicit import. The smoke checked that its cited accession date opens the imported source. The hosted Pages smoke will run the same journey on the deployed revision.
+- Verified origin/main and the successful Pages release at bd1a1f96568f5066b9d420b16461389cd59c5e7e, the published ZIP’s integrity and the live browser HTML’s digest.
+- Sweeps development 3/11 released CLI to 11/11 candidate; released Chromium 2/6 to 6/6. Zero unsupported completions or execution failures on scoreable returns.
+- Seven Horae-01 contracts, three CLI explanations, seven Horae-02 contracts and five Horae-02B contracts match. Initial invocation problems are staged separately from first returns.
+- The pushed candidate 264326c544a9bec6bcc5bb3b2577802039617cc1 was archived and checked before first fresh. Its extracted runtime matched 3/3 held CLI outcomes. All 58 focused tests passed.
+- The first hosted evidence head reported missing department ownership and an out-of-date Gremlin map. Added the responsible department and refreshed the generated map without reader changes.
 
 ### Limitations and blocked checks
 
-- The product candidate supports UTF-8 text and Markdown. Browser acceptance used synthetic records on a tablet-sized Chromium viewport. Human onboarding, iPad Safari and the on-main deployment are unmeasured at this checkpoint.
-- The 12-source Argus experiment and runtime remain on #182. The release integration preserves the measured history and adds no Argus runtime option.
+- Fresh is same-operator in persistent local custody. Independent review and off-workspace custody are NOT_RUN. Xaman Ek, Wepwawet and Eye use separate lab records.
 
 ### Next steps
 
-- Check the exact Shamash head and prove its tree matches the prospective merged tree after #183 is on main.
-- After the Shamash merge, match the successful Pages workflow to its merge SHA and verify sorting, explicitly importing the same file, and opening its cited answer in a fresh live browser context.
+- Verify the exact PR #185 head on the full hosted suite and verify deployed Shamash if released.
+- Continue Xaman Ek on a separate lab branch.
 
 ## Use this ZIP in your repository
 
