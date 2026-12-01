@@ -1,34 +1,26 @@
 {
-  "instruction": "next spin is to pin the watcher separately from the snapshots it checks, then replay both the current draft and the older PR. I published the exact pins and acceptance checks in Al Note 0049.",
-  "reviewed_on": "2026-11-30",
+  "instruction": "Run Horae-01C on draft #174. Put the specific refusal reason directly after the heading in normal CLI output and with --why. Freeze, replay the seven original cases and README quickstart, and retain the draft for review.",
+  "reviewed_on": "2026-12-01",
   "scope": [
-    "[Argus relationship watch](docs/argus/README.md)",
-    "[Gremlin relationship map](docs/gremlin/MAP.md)",
-    "[PR watcher checks](tests/test_argus.py)",
-    "[Separate watcher and data pins](docs/argus/README.md#runtime-and-snapshot-pins)",
-    "[Frozen rollout acceptance](docs/argus/rollout-acceptance.json)",
-    "[Pinned replay receipt](docs/argus/rollout-outcome.json)",
-    "[Recoverable replay archive](docs/argus/rollout-replay.zip)"
+    "[Horae-01 frozen protocol](evaluation/horae/01-admission-hours/PROTOCOL.md)",
+    "[Betty Note](evaluation/horae/01-admission-hours/BETTY_NOTE.md)",
+    "[Horae-01B results](evaluation/horae/01-admission-hours/explain-withhold/RESULT.json)",
+    "[Horae-01C results](evaluation/horae/01-admission-hours/put-reason-first/RESULT.json)"
   ],
   "validation": [
-    "Five focused Git fixtures and nine existing Gremlin checks passed.",
-    "The pinned baseline self-comparison found 156 unchanged relationship groups. The earlier Nabu candidate e7c3f8b1 produced seven review findings.",
-    "The first real-map smoke exposed parallel indexed and curated declarations. The watcher now keeps both sets of witnesses and reports stale evidence from either.",
-    "The first hosted Argus report at 2e62a032 had 14 relationship groups for review and 143 unchanged. Al reproduced those counts from the pinned revisions.",
-    "The draft incorporates released main 8382ab16 for Betty’s follow-up comparison. The first hosted head and report are preserved.",
-    "Verified Al Note 0049 at a5f1b926dbf823ab4f03521eae3078fc27a3d025 and froze both exact comparisons and the retained witness fixture before changing the workflow.",
-    "Archived workflow candidate efc6be2cf98c34434ae3e7dc8c5233ace9325db6 replayed both pairs with watcher d355fc3c67ed3ee81327f46c6d7f7934af02d325 loaded outside the inspected Git stores.",
-    "#172 reproduced 14 review and 143 unchanged across 77 paths with identical Markdown and JSON bytes. #168 reproduced 126 review and 27 unchanged across 72 paths using the same watcher as the selected target runtime.",
-    "The five focused tests passed in both runtime modes. The original stale and refreshed fixture returns matched byte-for-byte, and a missing map on either side identified the exact unavailable revision.",
-    "The first replay harness failed before reporting because its bare object store lacked shallow metadata. Preserved the failure and corrected the harness. The workflow candidate bytes did not change."
+    "Verified and froze main 35ea840cb0a711f4316991b3bc948a333641043c.",
+    "Baseline matched 3/7 conditions. Two opening answers preserved. Admission requests were unresolved or unsupported before the proposed rule.",
+    "Archived candidate b38eca85858a5e4d516152008b7f21dff3baa463 matched 7/7 frozen checks with both opening claims and citations identical.",
+    "All 19 ordinary-question tests and 83 related tests passed. Zero unsupported completions or execution failures.",
+    "Archived CLI candidate ebac16f5bd42e36f2ca3becaf6512b148bdbd765 matches all 3 frozen CLI explanations in normal output and with --why.",
+    "All 7 original native contracts replayed. Native and JSON comparisons preserve diagnostics and evidence after accounting for the CLI fingerprint and the temporary CLI ledger paths. 41 related tests passed.",
+    "Archived candidate b77e83dde4c05eaacc51eb5bd4b2d64d535e02c8 matches 3/3 output-order checks in each CLI mode.",
+    "Three claim-free exit-3 withholds, seven exact native contracts, 13 README quickstart checks and 65 related tests passed."
   ],
   "limitations": [
-    "A digest match checks stored bytes. Al and Betty assess whether the relationship still holds.",
-    "The watcher covers declared Gremlin relationships. External destinations and relationships absent from Gremlin are outside this run.",
-    "The original Argus efficiency result remains in PR #147. This trial measures relationship freshness.",
-    "The reviewed workflow reads snapshot blobs separately from its watcher code. The draft uses the audited bootstrap while main lacks the watcher. The older comparison exercises the target-runtime path with a stand-in target pin."
+    "Fictional cases, finite admission wording and explicit proof."
   ],
   "next_steps": [
-    "Verify the hosted Argus workflow at the updated draft head. Leave draft #172 open for Al’s rollout review."
+    "Review the current draft #174. The Betty Note links first outputs, tested revisions and exact replay commands."
   ]
 }

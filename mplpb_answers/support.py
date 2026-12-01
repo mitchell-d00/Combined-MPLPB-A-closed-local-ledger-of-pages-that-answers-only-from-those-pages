@@ -16,7 +16,7 @@ def statement_support(question, record):
     frame = parse(question)
     if frame is None:
         return {'status':'unsupported','reason':'Question is outside the supported statement grammar.','spans':[]}
-    from .ordinary_evidence import patterns as source_patterns, opening_fields, unscoped
+    from .ordinary_evidence import patterns as source_patterns, admission_fields, opening_fields, unscoped
     from .body_text import body_text
     fields=opening_fields(frame,record)
     if fields is not None:return fields
@@ -32,6 +32,8 @@ def statement_support(question, record):
                  text_of(body), re.I):
         return {'status': 'unsupported', 'spans': [],
                 'reason': 'Instructional or hypothetical source context is not factual evidence.'}
+    if frame.relation == 'admission_hours':
+        return admission_fields(frame, record)
     canonical_body=body_text(record.body_html);cursor=0
     for sentence in re.split(r'(?<=[.!?])\s+|\n+',canonical_body):
         raw=sentence.strip();line=normalize(raw)

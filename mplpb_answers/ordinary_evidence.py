@@ -37,6 +37,23 @@ def opening_fields(frame, record):
     return named_fields(frame, record, 'opening time')
 
 
+_ADMISSION_STATEMENT = re.compile(
+    r'^Ticketed visitors are (?P<denial>not )?admitted from '
+    r'(?P<value>[0-9]{2}:[0-9]{2} to [0-9]{2}:[0-9]{2})\.?$', re.I | re.M,
+)
+_ADMISSION_CLOCK = re.compile(r'(?:[01][0-9]|2[0-3]):[0-5][0-9]')
+
+
+def admission_fields(frame, record):
+    """Bind a ticketed admission window to the unique name in the same body."""
+    if not frame.requested_value:
+        fields = named_fields(frame, record, 'admission hours')
+        if fields is not None:
+            return fields
+    return {'status': 'unsupported', 'spans': [], 'frame': frame.to_dict(),
+            'reason': 'No eligible body statement establishes the requested visitor admission.'}
+
+
 def named_fields(frame, record, label, *, exact_offsets=False):
     """Check one named entity and one explicit, unqualified source field."""
 
@@ -53,7 +70,14 @@ def named_fields(frame, record, label, *, exact_offsets=False):
              'stacked_field_suspected':bool(STACKED_LABEL.search(m[2]))}
             for m in FIELD_LINE.finditer(body)]
     names = [f for f in fields if f['field'] == 'name']
-    values_for_field = [f for f in fields if f['field'] == label]
+    if label == 'admission hours':
+        values_for_field = [
+            {'value': match['value'].casefold(), 'quote': match[0],
+             'body_start': match.start(), 'body_end': match.end(), 'denial': bool(match['denial'])}
+            for match in _ADMISSION_STATEMENT.finditer(body)
+        ]
+    else:
+        values_for_field = [f for f in fields if f['field'] == label]
     matching=[f for f in names if normalize(f['value'])==frame.entity]
     # Relevance requires the exact named entity, requested time role and an
     # unqualified source layer. Other entities/roles and purely quoted or
@@ -71,6 +95,8 @@ def named_fields(frame, record, label, *, exact_offsets=False):
         or any(f.get('stacked_field_suspected') for f in chosen)
         or any(not unscoped(record,body,f['body_start'],f['body_end']) for f in chosen)):
         return unresolved_fields()
+    if label == 'admission hours' and any(f['denial'] for f in values_for_field):
+        return unresolved_fields()
     values = {f['value'] for f in values_for_field}
     if len(values) != 1:
         return {'status': 'conflict', 'spans': [], 'reason': f'Competing explicit {label.replace("opening time", "opening-time")} fields.'}
@@ -79,6 +105,11 @@ def named_fields(frame, record, label, *, exact_offsets=False):
         if not re.fullmatch(r'(?:[01]?\d|2[0-3]):[0-5]\d(?: ?(?:am|pm))?\.?', value, re.I):
             return unresolved_fields()
         reason = 'Explicit body name and opening-time fields checked together; no closing time or timezone inferred.'
+    elif label == 'admission hours':
+        start, end = value.split(' to ')
+        if not (_ADMISSION_CLOCK.fullmatch(start) and _ADMISSION_CLOCK.fullmatch(end) and start < end):
+            return unresolved_fields()
+        reason = 'Explicit ticketed admission window and body name checked together.'
     else:
         if not re.fullmatch(r"[\w][\w ,.'’/-]{0,119}", value) or re.search(
                 r'\b(?:if|unless|not|unknown|unspecified|unrecorded|formerly|either|or|maybe|reportedly)\b',
@@ -87,5 +118,8 @@ def named_fields(frame, record, label, *, exact_offsets=False):
         reason = 'Explicit body name and location checked together.'
     spans = [dict(f, value=value) if exact_offsets else {'quote': f['quote'], 'value': value}
              for f in chosen]
+    if label == 'admission hours':
+        for span in spans:
+            span['qualification'] = 'ticketed visitors'
     return {'status': 'supported', 'spans': spans, 'negative_spans': [],
             'frame': frame.to_dict(), 'reason': reason}
