@@ -34,6 +34,39 @@ diagnostic to the first loss between 17 and 100 pages. Ben Gelhaus's
 those retrieval results and Pantheon's complete-answer counts at their
 own scopes. [Pantheon-01 results](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b48bae0313d76e83cc9cf8aa946cc7eca6453cb5/evaluation/archival-inspection/pantheon-01/RESULTS.md)
 
+### Subnote · Survival and evolution of information
+
+The research asks whether information can survive as MPLPB evolves.
+Information survives when a later release, reader, or fork can still
+recover its source, revision, and evidence status. The system evolves
+when it can absorb a repair, adopt a stronger rule, or retire a failed
+approach while keeping the receipts that explain what changed and why.
+
+The three routes make that evolution observable:
+
+- **Use · Shamash.** Run the released ledger and inspect what its answers
+  and citations establish at that revision.
+- **Experiment · Enki.** Change one rule or boundary, test it, and record
+  which earlier contracts survive and which cases require new work.
+- **Look · Nabu.** Follow the public record from a claim to its evidence,
+  including first failures and superseded attempts.
+
+Keep the boundaries visible across releases. One eligible owner returns
+its page, competing eligible owners stop for ambiguity, and no eligible
+owner leads to a refusal. A strict answer also requires source support.
+Exact citations let a reader check what the source says. Historical truth
+requires its own evidence.
+
+Each experiment has a stopping point. Preserve frozen inputs, the
+tested revision, first results, failures, and release receipts so the
+next experiment can start from evidence. Label synthetic and
+same-operator results by scope. Keep human onboarding and other
+unrun checks marked `NOT_RUN` until they execute. Shipping marks a
+checked revision in a research programme whose next question remains
+open. [Three routes in the released README][released-routes]
+
+[released-routes]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/8382ab16b8dc9bd16380505e7f1f0b460773bb36/README.md#choose-a-route
+
 ### Subnote · Inspect each deterministic junction
 
 Determinism means repeatability under the same conditions. Explanation

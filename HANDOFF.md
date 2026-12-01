@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a5f1b926dbf823ab4f03521eae3078fc27a3d025` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `3105cc6a9295a67379a82324eabdff555d8376f408af961aaaeabd19458f20be`.
+Base commit: `515d9fa0fae706d1e0939d74c6a0053e6af3e10a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `462fe7a38aa95f54de19d9f4930fe469c330935416fcee25e1c5d8baaa49d825`.
 
 ## Betty report for Al
 
@@ -13,25 +13,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Add it to all notes we will call it Eye sprint
-Al not all
-Her current spin is initial start
+Make that explicit survival evolution information
 
 ### Implemented scope
 
-- [Al Note 0050](handoff/al-notes/0050-eye-sprint.md) names the sprint and records the initial and proposed follow-up experiments.
+- [Survival and evolution of information](handoff/al-notes/README.md#subnote--survival-and-evolution-of-information) in the Al goals.
 
 ### Validation recorded
 
-- Reviewed the published Argus watcher, pinned study reports, and open PR records referenced in the note.
+- Checked the three route descriptions against the pinned released README and the statement of goals against the current Al Notes.
 
 ### Limitations and blocked checks
 
-- The note records the initial run as reported in progress. The proposed Reader Eye and later seams are awaiting experiments.
+- The subnote states the research goal and its evidence boundaries.
 
 ### Next steps
 
-- Review Betty’s first Release Claim Review return. Use the Reader Eye comparison in Note 0050 for a later spin.
+- Use the subnote when explaining how released behavior, bounded experiments, and the public evidence record support continued review.
 
 ## Use this ZIP in your repository
 
