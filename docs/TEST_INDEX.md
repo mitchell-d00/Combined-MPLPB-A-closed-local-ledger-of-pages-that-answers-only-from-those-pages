@@ -10,6 +10,8 @@ Last reviewed: 2026-12-01.
 
 [Horae-02](../evaluation/horae/02-admission-fee/BETTY_NOTE.md). Horae-02 passed 7/7 development contracts. The first fresh wording withheld at a generic amount parser that bypassed the fee verifier. Horae-01 passed all seven native and three CLI preservation cases. Horae-02B recovered the known fee route, passed 4/4 routing checks and 1/1 separately held, and preserved all original contracts. Horae-02’s first fresh result remains 0/1.
 
+[Phrase Eye · Room to Save a Read](../evaluation/sweeps/phrase-eye-room-to-save-read/RESULTS.md) missed the read-savings gate. Both arms had 8/8 judgments and exact citation sets, zero premature stops and extra citations, and ten reads. All eight full decisive positions tied. [Reveal receipt](../evaluation/sweeps/phrase-eye-room-to-save-read/REVEAL-RECEIPT.json)
+
 [Phrase Eye · Stop at Support](../evaluation/sweeps/phrase-eye-stop-at-support/RESULTS.md) missed the frozen gate after Mitchell authorized reveal. Traces alone earned 7/8 judgments and the inline arm earned 8/8. Both earned 8/8 exact citation sets and tied at 12 reads with all eight decisive positions tied. [Blind Tartarus · Two-ZIP Method](TARTARUS_BLIND_REVIEW.md#two-zip-method) · [Reveal receipt](../evaluation/sweeps/phrase-eye-stop-at-support/REVEAL-RECEIPT.json)
 
 [Tartarus-03](../evaluation/comparative-tests/tartarus-03/BETTY_NOTE.md) is blocked before provisioning. Distinct private role credentials remain unverified. All private access tests are `NOT_RUN`.
