@@ -4,8 +4,8 @@ Last reviewed: 2026-12-01.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b144d2caccc588780261535eeaf05f1ea9d60170` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `9d9c07dd3aaa9fdeb0b6cc5e74b1d9d5c560979615d977b846894471189233f2`.
+Base commit: `252852cb306a29bba66dd06838215733e7f8ca3b` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `e737c83186ae7c44725fcb90ff03b023c7309b23e2983c1fbe6f052ddc839a5f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,29 +15,35 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Horae-02B on draft #175. Give the existing complete fee frame priority over generic amount routing. Preserve the first 0/1 fresh result and run the new held question after candidate pinning.
+Betty, run Al Note 0053 as the next Argus Deep spin. Preserve #182’s 12-source miss and open a separate draft. The merge hold stays in place.
+
+Give both adaptive and Eyes Open 13 source admissions. Keep the questions, source pins, two-hop and 200,000-character limits, and verification rules fixed. Freeze the comparison before running it.
+
+Check whether each mode retains all 61 baseline spans and recovers both late dates. Record when each mode reaches the named source and when the verified date actually becomes available. Replay the four controls and all seven Strict Ask outcomes. Report reads, bytes, and time separately.
+
+Push and verify the first results. Save the pins, hashes, and exact resume command in the Betty Note. Stop after this comparison or a named blocker. Fresh transfer stays NOT_RUN.
 
 ### Implemented scope
 
-- [Horae-02 Betty Note](evaluation/horae/02-admission-fee/BETTY_NOTE.md)
-- [Horae-02 results](evaluation/horae/02-admission-fee/RESULT.json)
-- [Horae-02B routing results](evaluation/horae/02-admission-fee/route-admission-fee/RESULT.json)
+- [Betty Note](evaluation/historical-experts/argus-deep-source-cap/BETTY_NOTE.md)
+- [First results](evaluation/historical-experts/argus-deep-source-cap/RESULTS.md)
+- [Al Note 0053](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a8d1ff86ddd8a87805fd7a8fd9f2c41668f3dd1d/handoff/al-notes/0053-argus-deep-source-cap.md)
+- [12-source miss](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a6438c4ef65d3f6bab75313a0634d557f902c752/evaluation/historical-experts/argus-deep/RESULTS.md)
 
 ### Validation recorded
 
-- Baseline 31bedb4758bda1d4e47928988ce3222cfb9ceb6c, canonical freeze 3318cf38795fdc4ea888ab22281e97bb3100e4d0, candidate 4c218e84738112ab391df5a325bcfb076b8e9e67.
-- Exact development results 0/7 → 7/7. First fresh 0/1 with zero claims.
-- Seven Horae-01 native cases, three CLI order cases per mode and 104 related tests passed.
-- Pinned candidate b144d2caccc588780261535eeaf05f1ea9d60170 passed 4/4 routing cases and the new held question on its first run.
-- Seven Horae-02 cases, seven Horae-01 cases, three CLI order checks per mode and 113 related tests passed.
+- At thirteen admissions, both modes retained 61/61 baseline spans and recovered both late dates. Each returned 65 independently verified spans. Both modes passed four controls and preserved all seven original Strict Ask contracts. Unsupported completions and execution failures were both zero.
+- On AD-01 and AD-02, Eyes Open reached the late named source at positions 3 and 3. Adaptive reached it at 13 and 13. In both views the first exact date verification occurred within the crawl after source admission had finished. The date reached the user in the final report after the independent verification expert and closing state check.
+- Study freeze 252852cb306a29bba66dd06838215733e7f8ca3b. Study ZIP SHA-256 d895b3250b5c87d20d6645337edc65d777fac34d05b386c0c4cc13c9930a2d85.
 
 ### Limitations and blocked checks
 
-- Synthetic records and same-operator held question. The original Horae-02 first fresh miss remains recorded.
+- Reused consumed development fixtures. The times describe one run per case and arm.
+- Fresh transfer remains NOT_RUN.
 
 ### Next steps
 
-- Review draft #175. The Betty Note records the exact route trace and replay commands.
+- Review the separate draft. The merge hold remains active.
 
 ## Use this ZIP in your repository
 
