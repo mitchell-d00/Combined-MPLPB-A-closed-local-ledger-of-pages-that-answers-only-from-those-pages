@@ -1,26 +1,60 @@
 # MPLPB
 
-Last reviewed: 2026-11-30.
+Last reviewed: 2026-12-01.
 
-MPLPB keeps a local collection of documents and answers supported questions from
-their text. Each supported claim points back to a source passage. It is useful
-for checking a small archive, keeping revisions, and seeing what your documents
-leave unresolved.
+**MPLPB** stands for **Multi-Platform Linked Public Building**. Mitchell D.
+McPhetridge began by linking work across public web platforms. Each paper did
+a job of its own and gave someone a place to pick up the work. The book
+*Continuity Without Memory* brought those papers together, and the early MPLPB
+repositories put parts of the method into runnable form.
+[Original paper](https://github.com/mitchell-d00/Multi-Platform-Linked-Public-Building-as-a-Cognitive-Strategy-/blob/9dcc77d0729e07eb5441db305d8ead305ec05b9f/CORPUS/05-Public-Building/Multi-Platform-Linked-Public-Building.md)
+· [Book manuscript](docs/sources/Continuity_Without_Memory_manuscript.md)
+· [Earlier implementations](parts/README.md)
+
+**Combined MPLPB** carries that pattern into linked modules. The local ledger
+keeps documents and revisions, and the strict reader checks what the text
+supports and cites exact passages. Other parts track events, guide new sessions,
+and make the public research record browsable. Together these parts make up
+Combined MPLPB.
+
+Each module has a job and a boundary so people can use parts on their own,
+combine them, or leave them out where dependencies allow. Gremlin maps the
+seams where parts connect and shows what each depends on. The public record
+links the work back to its evidence, so someone else can inspect what happened
+and pick up the work. [Gremlin relationship map](docs/gremlin/MAP.md)
+
+Argus is one example. Its chunk navigation preserved the tested results and
+missed its speed target. The work led to Argus Eyes, with a merged check that
+flags stale evidence links in Gremlin and separate research trials that test
+how Eyes help people follow evidence in the reader and other parts of MPLPB.
+[Argus results](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/147) · [Gremlin check](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/172) · [Reader Eye trial](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/176)
 
 [Open the browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/)
 · [Installation choices](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md)
 
 ## Choose a route
 
-- [Shamash — Read the Ledger](docs/MPLPB.md) for installation, importing documents and checking citations.
-- [Enki — Build the Ledger](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling.
-- [Nabu — Explore the Record](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, see what happened, and follow its evidence.
+**Use, Experiment, Look** makes a sprawling lab approachable. You can try the
+tool, dig into how it works, or just follow the evidence. Each route starts
+with what the reader came to do.
+
+- **Use** · [Shamash — Read the Ledger](docs/MPLPB.md) to install MPLPB, import documents, and check citations.
+- **Experiment** · [Enki — Build the Ledger](docs/EXPERIMENTAL_LAB.md) to implement changes, run experiments, and extend the tooling.
+- **Look** · [Nabu — Explore the Record](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to follow what happened and inspect the evidence.
 
 <a href="https://nabu-observation-index.games-inc-5395.chatgpt.site/"><img src="docs/assets/nabu-tablet.webp" alt="Cuneiform tablet illustration for Nabu" width="440"></a>
 
 [Inspect the evidence](docs/TESTING_APPARATUS.md) for frozen tests, results and custody. [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
 [Responsibility and distribution map](docs/RESPONSIBILITY_BOUNDARIES.md) · [Component map](docs/COMPONENT_MAP.md)
+
+## The reason for this research
+
+Walking the three paths lets you see whether information survives as MPLPB
+evolves under its own rules. The ledger keeps working, repairs change what
+it can do, and receipts preserve the source, revision, and limits of each
+result. Every experiment has a stopping point. Its results and failures
+give the next one a place to start. That is why the research continues.
 
 ## What can I do today?
 
