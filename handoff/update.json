@@ -5,12 +5,13 @@
     "Keep verified literal-location ownership ambiguity in the documentary trace instead of creating answer claims."
   ],
   "validation": [
-    "Extended the existing duplicate-owner regression. It exposed two surviving claims on the pre-repair checkout. The original CLI and Chromium control returns remain pinned."
+    "The Eshu-02 composer repair passed the unchanged frozen control in CLI and Chromium. The one-owner exact citation survived, and the two-owner ambiguity carried zero claims and citations with its diagnostic proof retained. Both Eshu recoveries and existing checked partials passed preservation.",
+    "145 focused tests passed. Original failed returns and frozen inputs still match their digests. See evaluation/archival-inspection/eshu-02/release-control/COMPOSER_REPAIR.md."
   ],
   "limitations": [
-    "The source candidate is pinned before replay. Exact-head Actions and release review are pending."
+    "Public synthetic replay. The earlier held transfer was unused in this repair. Release reconsideration requires the full hosted suite at the exact draft head."
   ],
   "next_steps": [
-    "Replay the unchanged frozen pair and Eshu recoveries from the candidate. Run the existing checked-partial preservation tests and full exact-head checks."
+    "Watch the full hosted #191 checks against main. Return the release disposition to Al and retain the original failed returns."
   ]
 }

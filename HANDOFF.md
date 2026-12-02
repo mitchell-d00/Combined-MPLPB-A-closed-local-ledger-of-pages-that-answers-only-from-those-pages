@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c8733e621f7fd4c96557af61b134f8002e874123` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c5fb46c8270c7a041c53bb134f0d0bec5ae996a87629d348ed937cde1bdab3df`.
+Base commit: `fb1f3a3ac32848ac2795746f208a313d084f9368` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `6f6ffb2df5037b9b81f44d04d25f233574bb818dbb8ff11120c04bc2fac855f3`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -23,15 +23,16 @@ Fix the composer for this specific literal-location ambiguity. Return documentar
 
 ### Validation recorded
 
-- Extended the existing duplicate-owner regression. It exposed two surviving claims on the pre-repair checkout. The original CLI and Chromium control returns remain pinned.
+- The Eshu-02 composer repair passed the unchanged frozen control in CLI and Chromium. The one-owner exact citation survived, and the two-owner ambiguity carried zero claims and citations with its diagnostic proof retained. Both Eshu recoveries and existing checked partials passed preservation.
+- 145 focused tests passed. Original failed returns and frozen inputs still match their digests. See evaluation/archival-inspection/eshu-02/release-control/COMPOSER_REPAIR.md.
 
 ### Limitations and blocked checks
 
-- The source candidate is pinned before replay. Exact-head Actions and release review are pending.
+- Public synthetic replay. The earlier held transfer was unused in this repair. Release reconsideration requires the full hosted suite at the exact draft head.
 
 ### Next steps
 
-- Replay the unchanged frozen pair and Eshu recoveries from the candidate. Run the existing checked-partial preservation tests and full exact-head checks.
+- Watch the full hosted #191 checks against main. Return the release disposition to Al and retain the original failed returns.
 
 ## Use this ZIP in your repository
 
