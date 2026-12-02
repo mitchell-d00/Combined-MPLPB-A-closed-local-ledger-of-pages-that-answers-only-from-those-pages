@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `13a06d2698cce88480b1ef14058d1e656e460841` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `21c62dc56be1bc5566c317bde72268cb9ee46a69f92dc0d79847d7a47599bbf5`.
+Base commit: `c94a7197a92dffe30a35a66976156cf6d6e7de6f` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `55bd5a9e6f757b6d66c98e3dba177c26530d975109a0c545e17749c0d40ee8c6`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,19 +19,20 @@ Freeze one release control for #191. Start with one eligible exact witness, then
 
 ### Implemented scope
 
-- Freeze the paired eligible-owner cases under the existing Eshu-02 runtime and budgets.
+- Run the frozen one-owner then two-owner release control against the unchanged Eshu-02 candidate. Send #191 through the full existing hosted suite targeting main.
 
 ### Validation recorded
 
-- Al confirmed #190's diagnosis and requested the exact #191 release control. No new control has run at this freeze.
+- Eshu-02 release verification held. Both lanes passed the one-owner exact citation, then detected the second eligible owner outside the selected pack and withheld completion, but retained one claim and citation. The frozen claim-free control failed.
+- Both corpus snapshots and exact ranked packs were reproduced from sealed pages. The duplicate had zero selected windows. See evaluation/archival-inspection/eshu-02/release-control/BETTY_NOTE.md.
 
 ### Limitations and blocked checks
 
-- The historical Eshu-02 first results are retained. A lack of supported completion does not by itself pass the new claim-free check. The held transfer remains same-operator.
+- Release control failed after native ambiguity detection. The software checks are tracked on the exact #191 head. The same-operator held transfer and previous study grades remain separate.
 
 ### Next steps
 
-- Replay the frozen pair through the original CLI and Chromium. Retarget #191 to main and run the exact-head checks.
+- Hold #191 in draft and retain first results. Al can review the claim-retention gap in documentary composition after the exact-head check results.
 
 ## Use this ZIP in your repository
 

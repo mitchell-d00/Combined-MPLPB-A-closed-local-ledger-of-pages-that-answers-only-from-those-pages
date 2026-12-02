@@ -611,3 +611,5 @@ Required exact-head gates rerun before merge; original strict-key failure retain
 [ESHU-01](../evaluation/archival-inspection/eshu-01/BETTY_NOTE.md). Two unsplit literal witnesses missed in normal Strict Ask and CLI. Exact supplied-span verification proved both. Three controls withheld.
 
 [ESHU-02](../evaluation/archival-inspection/eshu-02/BETTY_NOTE.md). Eshu-02 recovered both long positives in CLI and Chromium, kept all protected cases and completed one separately frozen transfer positive in both candidate lanes.
+
+[ES2-R-ONE and ES2-R-TWO](../evaluation/archival-inspection/eshu-02/release-control/BETTY_NOTE.md). Eshu-02 release verification held. Both lanes passed the one-owner exact citation, then detected the second eligible owner outside the selected pack and withheld completion, but retained one claim and citation. The frozen claim-free control failed.
