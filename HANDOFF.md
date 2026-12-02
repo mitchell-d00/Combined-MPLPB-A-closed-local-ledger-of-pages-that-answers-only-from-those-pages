@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a4c7708b2c4b89d8c35571d6705cdf7ec113cd91` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `3233dcb2510759957e0e8121e1ca4cf15f394ec62d25a3f8d268e1c6e911ac2e`.
+Base commit: `0b7915baaadf1833b255959de3490d258fe3ec1b` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `7b4ef8ae1ebbcdefa99920e9e702cbd4aff63f3638e9e5170467a793389de0b6`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,24 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-How can we fix this before I rebuttal For the sorter, you demonstrated a reproducible repair on a public fixture. The released sorter still skips the unsplit paragraph
-
-Do it
+Run Betty. Start Eshu under Al Note 0058 from released Shamash #189.
 
 ### Implemented scope
 
-- Shamash preview and JSON export show exact UTF-8 excerpts when a physical paragraph exceeds the Sorter V1 statement length limit.
-- The supplemental review records the native graph digest and each exact source byte range. It grants no answer authority.
-- The base sorter graph and its existing API and CLI behavior are preserved. The hosted Chromium smoke covers the normal preview and download path.
+- Eshu-01 · Find where the question stops. Separate draft evidence checkpoint from Shamash.
 
 ### Validation recorded
 
-- 131 focused tests passed for excerpts, sorter contracts, desktop API and browser bridge.
-- The UI script and browser transport checks passed. Local Chromium recovered all 24,054 UTF-8 bytes from the unsplit fixture in the preview and download, and the normal import and citation flow passed.
-- The initial hosted infrastructure checks caught the handoff inventory date mismatch. The catalog now matches the generated handoff review date.
-- Focused controls checked byte continuity across Unicode and CRLF input, graph parity in both modes, the excerpt cap, the statement length boundary and changed source rejection.
+- Two unsplit literal witnesses missed in normal Strict Ask and CLI. Exact supplied-span verification proved both. Three controls withheld.
+- First result source pin 2469c04d174757575cb6d935c8f7b5487142309e. See evaluation/archival-inspection/eshu-01/BETTY_NOTE.md for replay and hashes.
 
 ### Limitations and blocked checks
 
-- The legacy sorter still reports its statement budget limit. The excerpts support manual review.
-- The reported 40.17% historical explicit coverage on Gelhaus’s private 64-record corpus has no verified post-repair measurement.
+- Frozen raw-offset scorer disagreements and browser harness failures remain on record. Fresh transfer and independent evaluation are NOT_RUN.
 
 ### Next steps
 
-- Verify all hosted checks on the exact candidate before release, then confirm the live Shamash preview and downloaded source bytes.
+- Run Eshu-02 on a separate draft with a frozen canonical citation rubric.
 
 ## Use this ZIP in your repository
 

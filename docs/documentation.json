@@ -7094,8 +7094,8 @@
     },
     "docs/gremlin/MAP.md": {
       "classification": "current",
-      "reviewed_on": "2026-12-01",
-      "reason": "Reviewed Shamash’s product relationships, candidate status and post-deployment follow-up."
+      "reviewed_on": "2026-12-02",
+      "reason": "Reviewed Eshu relationships and pinned diagnostic evidence."
     },
     "handoff/al-notes/README.md": {
       "classification": "current",
@@ -7441,11 +7441,65 @@
       "classification": "current",
       "reviewed_on": "2026-12-01",
       "reason": "Sweeps-01 release verification and recoverable checkpoint."
+    },
+    "evaluation/archival-inspection/eshu-01/BETTY_NOTE.md": {
+      "classification": "current",
+      "reviewed_on": "2026-12-02",
+      "reason": "Verified Eshu checkpoint and replay instructions."
+    },
+    "evaluation/archival-inspection/eshu-01/fixtures/B-long.md": {
+      "classification": "historical",
+      "reviewed_on": "2026-12-02",
+      "reason": "Synthetic original source bytes from the frozen input manifest.",
+      "sha256": "e0eba8c1b1f1349400deb3da62abb4406b55b44bd21225be36743b9f71a42474"
+    },
+    "evaluation/archival-inspection/eshu-01/fixtures/B-short.md": {
+      "classification": "historical",
+      "reviewed_on": "2026-12-02",
+      "reason": "Synthetic original source bytes from the frozen input manifest.",
+      "sha256": "ca1beecb3cfa60fe451f3d757c1265c04d525355cf9a92dc192d96c130bb7fa7"
+    },
+    "evaluation/archival-inspection/eshu-01/fixtures/C-replaced-new.md": {
+      "classification": "historical",
+      "reviewed_on": "2026-12-02",
+      "reason": "Synthetic original source bytes from the frozen input manifest.",
+      "sha256": "bc091b98b2b635d1d3a56f8d022ce4e4bd294d5084241ec794b88e51e97240cc"
+    },
+    "evaluation/archival-inspection/eshu-01/fixtures/C-replaced.md": {
+      "classification": "historical",
+      "reviewed_on": "2026-12-02",
+      "reason": "Synthetic original source bytes from the frozen input manifest.",
+      "sha256": "e0eba8c1b1f1349400deb3da62abb4406b55b44bd21225be36743b9f71a42474"
+    },
+    "evaluation/archival-inspection/eshu-01/fixtures/A-long.txt": {
+      "classification": "historical",
+      "reason": "Frozen public synthetic original.",
+      "sha256": "609c0a6377027663cab671763efbf17b2ef496b27ff32c0a801d4473727b1fdf"
+    },
+    "evaluation/archival-inspection/eshu-01/fixtures/A-short.txt": {
+      "classification": "historical",
+      "reason": "Frozen public synthetic original.",
+      "sha256": "18adf9ac0bfe118146d56b11486150484148d35e7bc80f0eae2ad15fe44a3f5f"
+    },
+    "evaluation/archival-inspection/eshu-01/fixtures/C-boundary.txt": {
+      "classification": "historical",
+      "reason": "Frozen public synthetic original.",
+      "sha256": "84952b7768b28559b21c844df2224e574f05b8c2d1b316a90493c0d1d6e88aca"
+    },
+    "evaluation/archival-inspection/eshu-01/fixtures/C-lookalike.txt": {
+      "classification": "historical",
+      "reason": "Frozen public synthetic original.",
+      "sha256": "6054cc3bb1fae27a9e43f32a20e097c4beb2e4fdb93a1f9afa479f0fb3f353f9"
+    },
+    "evaluation/archival-inspection/eshu-01/fixtures/C-wrong-condition.txt": {
+      "classification": "historical",
+      "reason": "Frozen public synthetic original.",
+      "sha256": "84952b7768b28559b21c844df2224e574f05b8c2d1b316a90493c0d1d6e88aca"
     }
   },
-  "inspected_revision": "2622813aba9ee1f1880693eeb71ae015cb3da999",
+  "inspected_revision": "2469c04d174757575cb6d935c8f7b5487142309e",
   "meaning": "Review dates describe documentation review, not a new test run, new source publication or human validation.",
   "review_scope": "Targeted review of report-pin and signed-letter instruction verification, exact frozen comparisons, inherited PR #97 evidence and maintainer direction. Historical source bytes and measurements retain their own scope.",
-  "reviewed_on": "2026-11-27",
+  "reviewed_on": "2026-12-02",
   "schema": "documentation-review-v1"
 }
