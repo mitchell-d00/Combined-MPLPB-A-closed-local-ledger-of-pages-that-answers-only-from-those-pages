@@ -2,16 +2,16 @@
   "instruction": "Run Betty. Read and acknowledge Al Note 0062 at bde0221e75423f16ddcf426c5b80e079ade58bd1. Execute its four authorized tests in order: gate admission, model/progress integration, restart recovery, and fresh transfer. Freeze each test and publish its first results or blocker in a separate draft PR before continuing. Preserve prior failures. Stop after four dispositions; no merge or deployment.",
   "reviewed_on": "2026-12-02",
   "scope": [
-    "Acknowledged Al Note 0062 at bde0221e75423f16ddcf426c5b80e079ade58bd1. [Test 2 first result](evaluation/mnemosyne/02-progress/RESULTS.md) at evidence commit bc0364ec48b4135bc3642a645a9036dfd92ea04c."
+    "Acknowledged Al Note 0062 at bde0221e75423f16ddcf426c5b80e079ade58bd1. [Test 3 first result](evaluation/mnemosyne/03-restart/RESULTS.md) at evidence commit 90100e16fc8f2b47c6a039dc53db1a8d2aa15497."
   ],
   "validation": [
-    "Full criterion failed in both lanes. Each ready run wrote one checked audit; neither missing control wrote or completed.",
+    "3/3 expected process exits and recovery transitions. Zero false completions or duplicate writes.",
     "Gremlin regenerated from exact changed bytes and unchanged tracked inventory hashes. The scoped extracted lab source and score-only replay are recorded with the study."
   ],
   "limitations": [
     "Lab only. The original #194–#196 grades and local ridge and continuation archives retain their original pins. The full repository archive suite is left for hosted checks."
   ],
   "next_steps": [
-    "Freeze the independently authorized restart recovery test."
+    "Pin this recovery candidate and the unchanged progress lane before preparing a separate fresh packet."
   ]
 }
