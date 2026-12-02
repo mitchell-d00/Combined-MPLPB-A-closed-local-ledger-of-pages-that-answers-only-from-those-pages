@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a13da6d14cfa996d16e8625f649b335af4211f5a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `ba06916a0e60085d953280bbc2dd674c2f39073ad0a4062986b12810ed25aea7`.
+Base commit: `a87aa5af450d4bdbddc8cc64ccf4b3900e282026` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `d49d1fce8b8c557c5cdfb54206df31ca7f5846d08c63c354eefcd7d1f064b637`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -23,15 +23,16 @@ Run Betty. Read Al Note 0059 at 48e9f682. Outside owns the README and Nabu edits
 
 ### Validation recorded
 
-- Read Argus-01 and the JANUS-001 proposal at their exact pins. Verified the archive gateway and the separately held evidence key before exposing reviewer cues.
+- AL59-01 scored 6/6 exact record and revision hits, 4/6 verified positive dispositions, 0 false matches and 2/4 justified control withholds over 45 lookups.
+- First returns, costs, archive pin and exact resume command are retained in evaluation/archival-inspection/al59-discovery/BETTY_NOTE.md.
 
 ### Limitations and blocked checks
 
-- Model reviewers only. The known-link calibration is outside the score. Original dispositions and release evidence retain their pins.
+- Fresh model reviewers shared a read-only gateway by instruction. Human review is NOT_RUN. Live README and Nabu navigation were outside the measured archive.
 
 ### Next steps
 
-- Run the two fresh assigned reviewer sessions using the frozen packet and preserve their first returns before scoring.
+- Freeze and run the different archival recovery packet in its own draft.
 
 ## Use this ZIP in your repository
 

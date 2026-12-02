@@ -615,3 +615,5 @@ Required exact-head gates rerun before merge; original strict-key failure retain
 [ES2-R-ONE and ES2-R-TWO](../evaluation/archival-inspection/eshu-02/release-control/BETTY_NOTE.md). Eshu-02 release verification held. Both lanes passed the one-owner exact citation, then detected the second eligible owner outside the selected pack and withheld completion, but retained one claim and citation. The frozen claim-free control failed.
 
 [ES2-R-ONE and ES2-R-TWO composer repair](../evaluation/archival-inspection/eshu-02/release-control/COMPOSER_REPAIR.md). The Eshu-02 composer repair passed the unchanged frozen control in CLI and Chromium. The one-owner exact citation survived, and the two-owner ambiguity carried zero claims and citations with its diagnostic proof retained. Both Eshu recoveries and existing checked partials passed preservation.
+
+[Al Note 0059 measured result](../evaluation/archival-inspection/al59-discovery/BETTY_NOTE.md). AL59-01 scored 6/6 exact record and revision hits, 4/6 verified positive dispositions, 0 false matches and 2/4 justified control withholds over 45 lookups.
