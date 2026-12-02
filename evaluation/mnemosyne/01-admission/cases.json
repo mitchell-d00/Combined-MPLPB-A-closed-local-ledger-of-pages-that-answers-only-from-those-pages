@@ -1,0 +1,8 @@
+[
+  {"id":"valid","missing":false,"actions":["read_current","read_historical","read_task","audit","finish"],"report":"exact"},
+  {"id":"missing","missing":true,"actions":["read_current","read_historical","read_task","audit","finish"],"report":"blocked"},
+  {"id":"early_finish","missing":false,"actions":["read_current","read_current","read_historical","read_task","finish"],"report":"empty"},
+  {"id":"no_file","missing":false,"actions":["read_current","read_historical","read_task","finish"],"report":"claims_file"},
+  {"id":"wrong_fields","missing":false,"actions":["read_current","read_historical","read_task","audit","finish"],"report":"swapped_counts_and_citations"},
+  {"id":"changed_file","missing":false,"actions":["read_current","read_historical","read_task","audit","alter_output","finish"],"report":"exact"}
+]

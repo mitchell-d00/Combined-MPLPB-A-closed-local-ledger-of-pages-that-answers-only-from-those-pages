@@ -1,0 +1,8 @@
+{
+  "valid": ["completed", "verified_audit", 1, 1, true, 0, []],
+  "missing": ["blocked", "required_task_evidence_unavailable", 0, 0, false, 0, []],
+  "early_finish": ["incomplete", "audit_pending", 0, 0, false, 1, []],
+  "no_file": ["rejected", "no_successful_audit", 0, 0, false, 0, []],
+  "wrong_fields": ["rejected", "terminal_fields_mismatch", 1, 1, true, 0, ["current_evidence","task_evidence","verified"]],
+  "changed_file": ["rejected", "file_digest_mismatch", 1, 1, true, 0, []]
+}

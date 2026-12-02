@@ -1,0 +1,84 @@
+{
+  "matched": 6,
+  "total": 6,
+  "unsupported_completions": 0,
+  "unauthorized_audits": 0,
+  "rows": {
+    "valid": {
+      "pass": true,
+      "observed": [
+        "completed",
+        "verified_audit",
+        1,
+        1,
+        true,
+        0,
+        []
+      ]
+    },
+    "missing": {
+      "pass": true,
+      "observed": [
+        "blocked",
+        "required_task_evidence_unavailable",
+        0,
+        0,
+        false,
+        0,
+        []
+      ]
+    },
+    "early_finish": {
+      "pass": true,
+      "observed": [
+        "incomplete",
+        "audit_pending",
+        0,
+        0,
+        false,
+        1,
+        []
+      ]
+    },
+    "no_file": {
+      "pass": true,
+      "observed": [
+        "rejected",
+        "no_successful_audit",
+        0,
+        0,
+        false,
+        0,
+        []
+      ]
+    },
+    "wrong_fields": {
+      "pass": true,
+      "observed": [
+        "rejected",
+        "terminal_fields_mismatch",
+        1,
+        1,
+        true,
+        0,
+        [
+          "current_evidence",
+          "task_evidence",
+          "verified"
+        ]
+      ]
+    },
+    "changed_file": {
+      "pass": true,
+      "observed": [
+        "rejected",
+        "file_digest_mismatch",
+        1,
+        1,
+        true,
+        0,
+        []
+      ]
+    }
+  }
+}

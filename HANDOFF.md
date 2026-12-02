@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `1dd8446daaa4ff2ffbbf54884f0dfeb310285de6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `efabc8a7bf20d7e77d9b603d57ef8abe621d6792a8c7193fbc77f9f1f0386339`.
+Base commit: `c7a8ce3c75a506b90a024a1bfa433d0618372bf3` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `4c1ad2ef4d4ddd1169cfd320ee057fd143e1e29daa407196798b209b1ed70b8e`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,32 +15,24 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Explicit to reader let’s let nadu do it and a note in method note on read me
-MPLPB freezes tests, verifies citations and effects, and preserves failures alongside repairs. The catalog
-So it’s explicit a guide that sorts it name it a new god that matches its aspect
-It can help and co too
+Run Betty. Read and acknowledge Al Note 0062 at bde0221e75423f16ddcf426c5b80e079ade58bd1. Execute its four authorized tests in order: gate admission, model/progress integration, restart recovery, and fresh transfer. Freeze each test and publish its first results or blocker in a separate draft PR before continuing. Preserve prior failures. Stop after four dispositions; no merge or deployment.
 
 ### Implemented scope
 
-- Add a reader-facing Method note near the README entry routes. Link the original McPhetridge Method case study, the external B-Tests catalog, and the [Nisaba guide on Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/).
-- Nisaba organizes the method, papers, frozen tests, first results, repairs, and replays. Charon orients incoming sessions, Gremlin maps related work, and Chronos places decisions in order. Al, Betty, and Outside can follow the records appropriate to their work.
-- The public guide links the two McPhetridge archive additions and seven matching editions through B-Tests PR #9, and links the Gelhaus papers, supplied synthetic retest packet, and MPLPB responses at their verified B-Tests revision.
+- Acknowledged Al Note 0062 at bde0221e75423f16ddcf426c5b80e079ade58bd1. [Test 1 first result](evaluation/mnemosyne/01-admission/RESULTS.md) at evidence commit c7a8ce3c75a506b90a024a1bfa433d0618372bf3.
 
 ### Validation recorded
 
-- Nabu source be80466d87719c46adece4d9ab36f7b0f15d95fa produced a byte-identical rebuild. Local HTML links, JSON and JavaScript parity, and searches for Nisaba’s retest and effect-readback topics passed.
-- Sites published public Nabu version 8. The home page, Nisaba guide, AI index, project JSON, and JavaScript catalog matched built bytes on public HTTPS readback.
-- The Combined MPLPB documentation audit and 19 focused documentation, handoff, and Gremlin tests passed locally.
+- 6/6 deterministic transitions with zero unsupported completions and zero unauthorized audits.
+- Gremlin regenerated from exact changed bytes and unchanged tracked inventory hashes. The scoped extracted lab source and score-only replay are recorded with the study.
 
 ### Limitations and blocked checks
 
-- The guide and README update describe retained evidence. They record no new reader capability or benchmark run and confer no implementation or release authority.
-- The paper catalog update is reviewed in B-Tests PR #9. The Nabu guide links the exact catalog revision.
+- Lab only. The original #194–#196 grades and local ridge and continuation archives retain their original pins. The full repository archive suite is left for hosted checks.
 
 ### Next steps
 
-- Review the README candidate and its exact-head archive and regression checks before merging.
-- New sessions can use Nisaba to recover the test protocol, exact reported revision, first return, and replay evidence before acting within their authorized step.
+- Freeze the model/progress comparison on the Test 1 gate.
 
 ## Use this ZIP in your repository
 
