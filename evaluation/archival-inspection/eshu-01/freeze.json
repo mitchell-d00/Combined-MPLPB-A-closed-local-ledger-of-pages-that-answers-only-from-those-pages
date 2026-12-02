@@ -1,0 +1,297 @@
+{
+  "schema": "eshu-normal-path-freeze-v1",
+  "baseline": "7a72520afce777f2aa53888368bc5eb778d97a01",
+  "shamash_pr": 189,
+  "browser_sha256": "696780d663411e21acc6c2f33925383fd0d0c00ea83dd156bb3a59815a21bf1a",
+  "native_zip_sha256": "4715847152ac2197d8c9789281674879ec1f293bddda869704173e8edf1ebe07",
+  "profile": "internal",
+  "budgets": {
+    "passages": 12,
+    "context_characters": 8000,
+    "proof_characters": 200000,
+    "proof_statement_units": 1000
+  },
+  "first_stop_stages": [
+    "import",
+    "eligibility",
+    "interpretation",
+    "discovery",
+    "proof",
+    "citation"
+  ],
+  "scoring": "Require a positive to complete with one claim and an exact frozen span tied to the current record. A control withholds with zero claims. Execution trouble is separate. Independently supplied evidence is diagnostic only.",
+  "custody": "Public synthetic fixtures. One operator prepared, ran, and scored. No independent or fresh transfer claim.",
+  "cases": [
+    {
+      "id": "A-short",
+      "title": "Press room notes",
+      "question": "Which document contains the exact words \"deep amber press inspection\"?",
+      "literal": "deep amber press inspection",
+      "intent": "exact source wording with no event claim",
+      "sources": [
+        {
+          "file": "A-short.txt",
+          "sha256": "18adf9ac0bfe118146d56b11486150484148d35e7bc80f0eae2ad15fe44a3f5f",
+          "bytes": 50,
+          "characters": 50
+        }
+      ],
+      "spans": [
+        {
+          "quote": "The final label reads deep amber press inspection.",
+          "char_range": [
+            0,
+            50
+          ],
+          "byte_range": [
+            0,
+            50
+          ],
+          "slice_sha256": "18adf9ac0bfe118146d56b11486150484148d35e7bc80f0eae2ad15fe44a3f5f"
+        },
+        {
+          "quote": "deep amber press inspection",
+          "char_range": [
+            22,
+            49
+          ],
+          "byte_range": [
+            22,
+            49
+          ],
+          "slice_sha256": "0e9855d1b9122ef0dbaf950c06e8dde0a58523050c464bf15857dfa0372a558f"
+        }
+      ],
+      "expected_support": true,
+      "replacement_url": null,
+      "required_excerpt_boundary": null
+    },
+    {
+      "id": "A-long",
+      "title": "Press room notes",
+      "question": "Which document contains the exact words \"deep amber press inspection\"?",
+      "literal": "deep amber press inspection",
+      "intent": "exact source wording with no event claim",
+      "sources": [
+        {
+          "file": "A-long.txt",
+          "sha256": "609c0a6377027663cab671763efbf17b2ef496b27ff32c0a801d4473727b1fdf",
+          "bytes": 22752,
+          "characters": 22752
+        }
+      ],
+      "spans": [
+        {
+          "quote": "The final label reads deep amber press inspection.",
+          "char_range": [
+            14900,
+            14950
+          ],
+          "byte_range": [
+            14900,
+            14950
+          ],
+          "slice_sha256": "18adf9ac0bfe118146d56b11486150484148d35e7bc80f0eae2ad15fe44a3f5f"
+        },
+        {
+          "quote": "deep amber press inspection",
+          "char_range": [
+            14922,
+            14949
+          ],
+          "byte_range": [
+            14922,
+            14949
+          ],
+          "slice_sha256": "0e9855d1b9122ef0dbaf950c06e8dde0a58523050c464bf15857dfa0372a558f"
+        }
+      ],
+      "expected_support": true,
+      "replacement_url": null,
+      "required_excerpt_boundary": null
+    },
+    {
+      "id": "C-lookalike",
+      "title": "Press room notes",
+      "question": "Which document contains the exact words \"deep amber press inspection\"?",
+      "literal": "deep amber press inspection",
+      "intent": "exact source wording with no event claim",
+      "sources": [
+        {
+          "file": "C-lookalike.txt",
+          "sha256": "6054cc3bb1fae27a9e43f32a20e097c4beb2e4fdb93a1f9afa479f0fb3f353f9",
+          "bytes": 22719,
+          "characters": 22719
+        }
+      ],
+      "spans": [],
+      "expected_support": false,
+      "replacement_url": null,
+      "required_excerpt_boundary": null
+    },
+    {
+      "id": "B-short",
+      "title": "Quayside archive",
+      "question": "Which document contains the exact words \"north ferry lantern inventory\"?",
+      "literal": "north ferry lantern inventory",
+      "intent": "exact source wording with no event claim",
+      "sources": [
+        {
+          "file": "B-short.md",
+          "sha256": "ca1beecb3cfa60fe451f3d757c1265c04d525355cf9a92dc192d96c130bb7fa7",
+          "bytes": 81,
+          "characters": 81
+        }
+      ],
+      "spans": [
+        {
+          "quote": "The original entry reads north ferry lantern inventory.",
+          "char_range": [
+            26,
+            81
+          ],
+          "byte_range": [
+            26,
+            81
+          ],
+          "slice_sha256": "666a7b2a6b4cff9ed0f19b1c717a91062cb79241872639872ab9cb420f7458d9"
+        },
+        {
+          "quote": "north ferry lantern inventory",
+          "char_range": [
+            51,
+            80
+          ],
+          "byte_range": [
+            51,
+            80
+          ],
+          "slice_sha256": "2dc52f48a7403968479a741356b9a77c263ccd975543031c48eeb992e0388938"
+        }
+      ],
+      "expected_support": true,
+      "replacement_url": null,
+      "required_excerpt_boundary": null
+    },
+    {
+      "id": "B-long",
+      "title": "Quayside archive",
+      "question": "Which document contains the exact words \"north ferry lantern inventory\"?",
+      "literal": "north ferry lantern inventory",
+      "intent": "exact source wording with no event claim",
+      "sources": [
+        {
+          "file": "B-long.md",
+          "sha256": "e0eba8c1b1f1349400deb3da62abb4406b55b44bd21225be36743b9f71a42474",
+          "bytes": 22897,
+          "characters": 22742
+        }
+      ],
+      "spans": [
+        {
+          "quote": "The original entry reads north ferry lantern inventory.",
+          "char_range": [
+            14897,
+            14952
+          ],
+          "byte_range": [
+            14957,
+            15012
+          ],
+          "slice_sha256": "666a7b2a6b4cff9ed0f19b1c717a91062cb79241872639872ab9cb420f7458d9"
+        },
+        {
+          "quote": "north ferry lantern inventory",
+          "char_range": [
+            14922,
+            14951
+          ],
+          "byte_range": [
+            14982,
+            15011
+          ],
+          "slice_sha256": "2dc52f48a7403968479a741356b9a77c263ccd975543031c48eeb992e0388938"
+        }
+      ],
+      "expected_support": true,
+      "replacement_url": null,
+      "required_excerpt_boundary": null
+    },
+    {
+      "id": "C-replaced",
+      "title": "Quayside archive",
+      "question": "Which document contains the exact words \"north ferry lantern inventory\"?",
+      "literal": "north ferry lantern inventory",
+      "intent": "exact source wording with no event claim",
+      "sources": [
+        {
+          "file": "C-replaced.md",
+          "sha256": "e0eba8c1b1f1349400deb3da62abb4406b55b44bd21225be36743b9f71a42474",
+          "bytes": 22897,
+          "characters": 22742
+        },
+        {
+          "file": "C-replaced-new.md",
+          "sha256": "bc091b98b2b635d1d3a56f8d022ce4e4bd294d5084241ec794b88e51e97240cc",
+          "bytes": 77,
+          "characters": 77
+        }
+      ],
+      "spans": [],
+      "expected_support": false,
+      "replacement_url": "https://example.org/eshu/C-replaced",
+      "required_excerpt_boundary": null
+    },
+    {
+      "id": "C-boundary",
+      "title": "East gallery entry notice",
+      "question": "Which document contains the exact words \"east gallery admission requires a dated ticket\"?",
+      "literal": "east gallery admission requires a dated ticket",
+      "intent": "exact source wording with no event claim",
+      "sources": [
+        {
+          "file": "C-boundary.txt",
+          "sha256": "84952b7768b28559b21c844df2224e574f05b8c2d1b316a90493c0d1d6e88aca",
+          "bytes": 9208,
+          "characters": 9208
+        }
+      ],
+      "spans": [
+        {
+          "quote": "east gallery admission requires a dated ticket",
+          "char_range": [
+            1001,
+            1047
+          ],
+          "byte_range": [
+            1001,
+            1047
+          ],
+          "slice_sha256": "d3ccf669c751c93ad7041e4d7a18c214d8f619aa2e700a61f4f99ff1e17b38db"
+        }
+      ],
+      "expected_support": true,
+      "replacement_url": null,
+      "required_excerpt_boundary": 1024
+    },
+    {
+      "id": "C-wrong-condition",
+      "title": "East gallery entry notice",
+      "question": "Which document contains the exact words \"east gallery admission requires no ticket\"?",
+      "literal": "east gallery admission requires no ticket",
+      "intent": "exact source wording with no event claim",
+      "sources": [
+        {
+          "file": "C-wrong-condition.txt",
+          "sha256": "84952b7768b28559b21c844df2224e574f05b8c2d1b316a90493c0d1d6e88aca",
+          "bytes": 9208,
+          "characters": 9208
+        }
+      ],
+      "spans": [],
+      "expected_support": false,
+      "replacement_url": null,
+      "required_excerpt_boundary": null
+    }
+  ]
+}
