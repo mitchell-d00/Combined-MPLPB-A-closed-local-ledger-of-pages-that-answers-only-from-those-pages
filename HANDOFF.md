@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f53301e4b6f0eb67b54d053caa5c95f124116172` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `5c17dc2e33b49e840b1a34070d4c2a9bbe21b91a0f54e3a6ed80f1a790875333`.
+Base commit: `48e9f682e1b16fe9ca490c97cba0a6c5d1c33d41` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `9c7f8dab1b47de0130ef975289fa3a0d8eedc1fd8891870e44f385eace481c0c`.
 
 ## Betty report for Al
 
@@ -13,25 +13,27 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Yes 1. Known-Link Traversal vs. Unfamiliar-Cue Discovery: Following an explicit link from Argus-01 to Janus-001 works cleanly when the structural relationship is already indexed. Whether a fresh reviewer or AI agent can reliably discover that dormant record from an unfamiliar, natural-language cue—without knowing the exact artifact ID or pre-linked index entry in advance—remains to be tested on a frozen, blinded benchmark.
-2. Recovery Cost: Measuring the exact read overhead, time, and operator effort required to reconstruct full decision context across an archival-scale ledger when a primary route fails.
+•  re-entry time, repeated explanation, lost tasks, source fidelity, correct-deliverable rate under matched conditions
+•  paraphrase reach vs source-boundary discipline
+•  historical reconstruction vs passage location
+•  longitudinal feasibility for assistive continuity
+•  comparative trials against strong conventional baselines and modern agent memory ad to goals in this sprint let’s call the sprint set Mnemosyne
 
 ### Implemented scope
 
-- [Al Note 0059](handoff/al-notes/0059-unfamiliar-discovery-and-recovery-cost.md) records the unfamiliar-cue discovery and archival recovery cost proposals.
-- The original Argus result and Janus-001 proposed reuse are calibration evidence. The 22-check audit retains its identified-artifact scope.
+- [Al Note 0060](handoff/al-notes/0060-mnemosyne-continuity-goals.md) adds Mnemosyne to Al’s goals with distinct measures and matched comparisons.
 
 ### Validation recorded
 
-- Read Rejection Without Erasure v1.1 and verified the public B-Tests evidence index and the pinned Argus and Janus records.
+- Verified the discovery and recovery notes at the exact heads of #194 and #195. The notes retain the first grades, the subset used for matched costs, and the unmeasured human effort.
 
 ### Limitations and blocked checks
 
-- Both proposed measurements are NOT_RUN. The prior audit measures exact recovery of identified artifacts. The note makes no discovery rate or recovery cost claim.
+- The new Mnemosyne comparisons remain NOT_RUN. Earlier frozen outcomes keep their original scope.
 
 ### Next steps
 
-- Freeze and run blinded unfamiliar-cue discovery first. Use a separately frozen matched archive for recovery cost after a primary route fails.
+- Freeze a fresh re-entry comparison with agreed evidence requirements and matched conventional and agent-memory arms.
 
 ## Use this ZIP in your repository
 

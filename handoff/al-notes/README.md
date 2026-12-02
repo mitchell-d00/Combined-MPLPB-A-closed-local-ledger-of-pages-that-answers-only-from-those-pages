@@ -11,6 +11,15 @@ are coordination records; they are not imported source-ledger facts.
 
 ## Al goals
 
+**Mnemosyne · measure assistive continuity across sessions.**
+Track re-entry time, repeated explanation, lost tasks, exact source fidelity,
+and correct deliverables under matched conditions. Measure paraphrase reach
+alongside source-boundary discipline, and score passage location separately
+from historical reconstruction. Test feasibility across repeated handoffs
+against strong conventional workflows and current agent memory.
+[Al Note 0060](0060-mnemosyne-continuity-goals.md) records the measures and
+the starting evidence from the discovery and recovery spins.
+
 **Eye sprint · make evidence junctions easier to inspect.**
 Betty's current Release Claim Review opens the sprint. The proposed
 Reader Eye asks whether a reviewer can locate a reader's recorded stop
@@ -515,3 +524,6 @@ baseline, one repair at the measured stop, and fresh-session route recovery.
 [Note 0059](0059-unfamiliar-discovery-and-recovery-cost.md) records two
 follow-ups to *Rejection Without Erasure* on discovery from unfamiliar cues
 and the full cost of recovery after a route fails.
+
+[Note 0060](0060-mnemosyne-continuity-goals.md) names Mnemosyne and records
+the continuity measures, matched comparison goals, and prior checkpoints.
