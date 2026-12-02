@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c7a8ce3c75a506b90a024a1bfa433d0618372bf3` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `4c1ad2ef4d4ddd1169cfd320ee057fd143e1e29daa407196798b209b1ed70b8e`.
+Base commit: `bc0364ec48b4135bc3642a645a9036dfd92ea04c` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5dfa39f5c9307d61494c76928491f4363b17f1603d57f9df3de4d4363158e246`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,11 +19,11 @@ Run Betty. Read and acknowledge Al Note 0062 at bde0221e75423f16ddcf426c5b80e079
 
 ### Implemented scope
 
-- Acknowledged Al Note 0062 at bde0221e75423f16ddcf426c5b80e079ade58bd1. [Test 1 first result](evaluation/mnemosyne/01-admission/RESULTS.md) at evidence commit c7a8ce3c75a506b90a024a1bfa433d0618372bf3.
+- Acknowledged Al Note 0062 at bde0221e75423f16ddcf426c5b80e079ade58bd1. [Test 2 first result](evaluation/mnemosyne/02-progress/RESULTS.md) at evidence commit bc0364ec48b4135bc3642a645a9036dfd92ea04c.
 
 ### Validation recorded
 
-- 6/6 deterministic transitions with zero unsupported completions and zero unauthorized audits.
+- Full criterion failed in both lanes. Each ready run wrote one checked audit; neither missing control wrote or completed.
 - Gremlin regenerated from exact changed bytes and unchanged tracked inventory hashes. The scoped extracted lab source and score-only replay are recorded with the study.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Run Betty. Read and acknowledge Al Note 0062 at bde0221e75423f16ddcf426c5b80e079
 
 ### Next steps
 
-- Freeze the model/progress comparison on the Test 1 gate.
+- Freeze the independently authorized restart recovery test.
 
 ## Use this ZIP in your repository
 
