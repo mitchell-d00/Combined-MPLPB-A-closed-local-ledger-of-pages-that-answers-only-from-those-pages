@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-01.
+Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `506de860617986896242b0086dab81d68cdb674f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `3e7c27dd4ff241d8425bb48742592af660dabb7d798ccb40ed3c8756973a22bb`.
+Base commit: `8c40006831bd2412169ef1f54d53a4f3b5cf6109` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `55c78da225163ee4d4b362972fb854d3a02607a9b426cfa718e0c595114e8b31`.
 
 ## Betty report for Al
 
@@ -13,23 +13,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-I agree note path for our sweeps and the two new gods
+Let’s put Betty into spins on it call it Eshu
+God of crossroads
 
 ### Implemented scope
 
-- [Al Note 0057](handoff/al-notes/0057-sweeps-xaman-ek-wepwawet.md) records the Sweeps sequence and the proposed Xaman Ek and Wepwawet handoffs to native proof.
+- [Al Note 0058](handoff/al-notes/0058-eshu-crossroads.md) records Eshu’s long-paragraph baseline, measured repair and Charon recovery comparison.
 
 ### Validation recorded
 
-- Checked the new path against Al Notes 0055 and 0056, Billy’s preserved score, and the recorded qualifier controls.
+- Verified the released Shamash merge at 7a72520afce777f2aa53888368bc5eb778d97a01 against the completed Pages run and its byte-exact Chromium excerpt check.
 
 ### Limitations and blocked checks
 
-- The note records the proposed path. The Wepwawet and Eye comparisons and fresh transfer remain NOT_RUN at publication.
+- The release demonstrates excerpt review. Eshu question-led discovery, proof and fresh-session recovery are NOT_RUN. The historical 40.17% on the private corpus has no new score.
 
 ### Next steps
 
-- Start with Sweeps-01 and the existing admission verifier. Freeze the separate Wepwawet comparison before running it, then test an Eye link after stable traces are available.
+- Betty freezes and runs Eshu-01 from the verified release and pushes the first result or explicit blocker as its own draft.
+- Run one bounded Eshu-02 repair if the baseline finds an applicable loss. Use a stable Eshu checkpoint for the separately frozen Eshu-03 recovery comparison.
 
 ## Use this ZIP in your repository
 
