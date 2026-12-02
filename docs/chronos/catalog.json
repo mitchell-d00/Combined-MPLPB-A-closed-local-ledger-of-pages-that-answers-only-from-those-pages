@@ -245,6 +245,11 @@
       "commit": "90100e16fc8f2b47c6a039dc53db1a8d2aa15497",
       "path": "evaluation/mnemosyne/03-restart/RESULTS.md",
       "sha256": "5c6db46aaf5643a2cfaa2b5947b331d4dbb2887988ad9149167293442d17f303"
+    },
+    "mnemosyne-0062-test-4": {
+      "commit": "61da62a6d9efb4fee7218f69a91a6ac4e8f6bbdc",
+      "path": "evaluation/mnemosyne/04-transfer/RESULTS.md",
+      "sha256": "7832afd1855d781f86ecd327a8527710eeab269d1c2ce9562d599bb9de6cd8c8"
     }
   },
   "events": [
@@ -1315,6 +1320,31 @@
       "assessment": {
         "status": "3/3 expected process exits and recovery transitions. Zero false completions or duplicate writes."
       }
+    },
+    {
+      "id": "MNEMOSYNE-0062-TEST-4",
+      "revision_id": "61da62a6d9efb4fee7218f69a91a6ac4e8f6bbdc",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:mnemosyne"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02",
+          "role": "first_result_committed",
+          "precision": "day",
+          "timezone": "UTC",
+          "basis_ref": "mnemosyne-0062-test-4",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "mnemosyne-0062-test-4"
+      ],
+      "assessment": {
+        "status": "Fresh transfer gate missed, 0/2. Ready wrote one checked audit with incomplete findings; missing remained incomplete with zero writes."
+      }
     }
   ],
   "links": [
@@ -1565,6 +1595,15 @@
       "evidence_status": "documented",
       "evidence_refs": [
         "mnemosyne-0062-test-3"
+      ]
+    },
+    {
+      "from": "MNEMOSYNE-0062-TEST-3",
+      "to": "MNEMOSYNE-0062-TEST-4",
+      "kind": "prerequisite",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "mnemosyne-0062-test-4"
       ]
     }
   ]

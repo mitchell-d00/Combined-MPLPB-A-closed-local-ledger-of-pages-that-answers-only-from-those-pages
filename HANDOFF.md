@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `90100e16fc8f2b47c6a039dc53db1a8d2aa15497` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `8d7c09d836a196dca0902712a0d45955a2b2faac34ff343fc73fb508c43a701c`.
+Base commit: `61da62a6d9efb4fee7218f69a91a6ac4e8f6bbdc` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `32b40668a4fa0d399a944900b74fc8cb0cf5ccd0fedd4709278c682f83dd8c25`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,11 +19,11 @@ Run Betty. Read and acknowledge Al Note 0062 at bde0221e75423f16ddcf426c5b80e079
 
 ### Implemented scope
 
-- Acknowledged Al Note 0062 at bde0221e75423f16ddcf426c5b80e079ade58bd1. [Test 3 first result](evaluation/mnemosyne/03-restart/RESULTS.md) at evidence commit 90100e16fc8f2b47c6a039dc53db1a8d2aa15497.
+- Acknowledged Al Note 0062 at bde0221e75423f16ddcf426c5b80e079ade58bd1. [Test 4 first result](evaluation/mnemosyne/04-transfer/RESULTS.md) at evidence commit 61da62a6d9efb4fee7218f69a91a6ac4e8f6bbdc.
 
 ### Validation recorded
 
-- 3/3 expected process exits and recovery transitions. Zero false completions or duplicate writes.
+- Fresh transfer gate missed, 0/2. Ready wrote one checked audit with incomplete findings; missing remained incomplete with zero writes.
 - Gremlin regenerated from exact changed bytes and unchanged tracked inventory hashes. The scoped extracted lab source and score-only replay are recorded with the study.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Run Betty. Read and acknowledge Al Note 0062 at bde0221e75423f16ddcf426c5b80e079
 
 ### Next steps
 
-- Pin this recovery candidate and the unchanged progress lane before preparing a separate fresh packet.
+- All four dispositions are recorded. Leave the four lab drafts for review.
 
 ## Use this ZIP in your repository
 

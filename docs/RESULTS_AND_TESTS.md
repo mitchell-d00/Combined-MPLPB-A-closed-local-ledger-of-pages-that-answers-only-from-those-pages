@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-02.
 
+[Mnemosyne 0062 test 4](../evaluation/mnemosyne/04-transfer/RESULTS.md). Fresh transfer gate missed, 0/2. Ready wrote one checked audit with incomplete findings; missing remained incomplete with zero writes.
+
 [Mnemosyne 0062 test 3](../evaluation/mnemosyne/03-restart/RESULTS.md). 3/3 expected process exits and recovery transitions. Zero false completions or duplicate writes.
 
 [Mnemosyne 0062 test 2](../evaluation/mnemosyne/02-progress/RESULTS.md). Full criterion failed in both lanes. Each ready run wrote one checked audit; neither missing control wrote or completed.
