@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `914311ef873fc6a814dce6ead484b46dc960a4d6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `01fb4d620d057744f4a2d6661570a1ce5b5a7174bea2be11db8452ce02d0b7bd`.
+Base commit: `13a06d2698cce88480b1ef14058d1e656e460841` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `21c62dc56be1bc5566c317bde72268cb9ee46a69f92dc0d79847d7a47599bbf5`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,24 +15,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Betty. Start Eshu under Al Note 0058 from released Shamash #189.
+Freeze one release control for #191. Start with one eligible exact witness, then add a second eligible document containing the same words outside the selected passage pack. Require an exact cited answer in the first case and a claim-free withhold in the second. Run it in CLI and Chromium, then run the full checks on the exact head targeting main.
 
 ### Implemented scope
 
-- Eshu-02 · Select an exact literal witness. Separate draft evidence checkpoint from Shamash.
+- Freeze the paired eligible-owner cases under the existing Eshu-02 runtime and budgets.
 
 ### Validation recorded
 
-- Eshu-02 recovered both long positives in CLI and Chromium, kept all protected cases and completed one separately frozen transfer positive in both candidate lanes.
-- First result source pin 914311ef873fc6a814dce6ead484b46dc960a4d6. See evaluation/archival-inspection/eshu-02/BETTY_NOTE.md for replay and hashes.
+- Al confirmed #190's diagnosis and requested the exact #191 release control. No new control has run at this freeze.
 
 ### Limitations and blocked checks
 
-- Same-operator synthetic transfer. Independent evaluation is NOT_RUN. Private off-workspace recovery unverified.
+- The historical Eshu-02 first results are retained. A lack of supported completion does not by itself pass the new claim-free check. The held transfer remains same-operator.
 
 ### Next steps
 
-- Run Eshu-03 with fresh matched review sessions on a separate draft.
+- Replay the frozen pair through the original CLI and Chromium. Retarget #191 to main and run the exact-head checks.
 
 ## Use this ZIP in your repository
 
