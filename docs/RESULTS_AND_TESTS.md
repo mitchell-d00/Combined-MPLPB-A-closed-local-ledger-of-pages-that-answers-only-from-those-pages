@@ -1,6 +1,8 @@
 # Results and their tests
 
-Last reviewed: 2026-12-01.
+Last reviewed: 2026-12-02.
+
+[Matched handoff pilot](../evaluation/archival-inspection/handoff-matched/RESULTS.md). In one frozen trial per arm, the SQLite checkpoint arm verified 3/3 exact references. Neither linked nor conventional verified a reference. All three left the receipt audit unfinished.
 
 [Eye sprint 07 — One link to the evidence](../evaluation/eye-sprint/07-one-link/RESULTS.md). Inline met the frozen gate and beat traces alone on total reads. Combined reads were 18 for traces, 19 for full Eye, and 12 for inline.
 

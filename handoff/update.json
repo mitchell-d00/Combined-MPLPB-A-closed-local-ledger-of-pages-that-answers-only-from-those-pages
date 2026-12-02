@@ -2,15 +2,19 @@
   "reviewed_on": "2026-12-02",
   "instruction": "Freeze a fresh handoff packet with one current decision, one superseded decision, and one unfinished task. Compare MPLPB’s linked handoff, a maintained conventional handoff with Git search, and a current agent-memory setup under matched conditions. Score exact evidence and equivalent wording with a rubric frozen before the run.\n\nMeasure time to the first correct, source-checked step, repeated explanations, dropped tasks, source fidelity, and correct deliverables. Keep #194 and #195’s original grades and publish the new first returns in a separate draft.",
   "scope": [
-    "Freeze the [matched handoff pilot](evaluation/archival-inspection/handoff-matched/PROTOCOL.md) from main 1dd8446daaa4ff2ffbbf54884f0dfeb310285de6. Keep PRs #194 and #195 at their original grades."
+    "Publish the [matched handoff pilot](evaluation/archival-inspection/handoff-matched/RESULTS.md) in draft PR #196. Keep #194 and #195 at their original grades."
   ],
   "validation": [
-    "Harmless local inference succeeded and LangGraph SQLite reopened its checkpoint. All frozen packet hashes matched before exposure."
+    "Frozen protocol and rubric preceded model exposure. The first freeze matched remote readback across all 20 changed files. After correcting the bundle branch selection, all three arms returned.",
+    "Linked and conventional verified 0/3 exact references. Memory verified 3/3 and stopped before the audit. Equivalent findings scored 0/3 in each arm. No arm delivered the checked receipt audit or supplied a time-to-correct-step measurement.",
+    "The published first-return bytes reproduce the first score under the frozen rubric. Setup failures are retained separately."
   ],
   "limitations": [
-    "Codex CLI preflight stopped at HTTP 401 before a case ran. The measured memory arm uses the separately pinned LangGraph SQLite checkpointer. One packet and one model per arm, with same-operator preparation and scoring."
+    "One new synthetic trial per setup, fixed order, same-operator preparation and scoring. Git search was available and unused. Total times measure return, and no completed step had a measurable time.",
+    "Codex CLI preflight stopped at HTTP 401. The memory comparison uses the pinned LangGraph SQLite checkpoint with the same local model as the other arms."
   ],
   "next_steps": [
-    "From evaluation/archival-inspection/handoff-matched, run sha256sum -c FROZEN_SHA256SUMS, then, with the pinned local runtime, python -B run.py --out /tmp/handoff-matched-first."
+    "From evaluation/archival-inspection/handoff-matched, run sha256sum -c FROZEN_SHA256SUMS, sha256sum -c FIRST_SHA256SUMS, and python -B run.py --out evidence --score-only to replay the recorded grades.",
+    "Leave draft #196 for Al. Freeze another packet before any follow-up and keep this first result fixed."
   ]
 }

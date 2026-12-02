@@ -133,7 +133,7 @@ def run_arm(arm, directory, endpoint):
     directory.mkdir()
     pins = read_json(ROOT / "source-pins.json")
     repository = directory / "source"
-    subprocess.run(["git", "clone", "-q", str(ROOT / "source.bundle"), str(repository)], check=True)
+    subprocess.run(["git", "clone", "-q", "--branch", "main", str(ROOT / "source.bundle"), str(repository)], check=True)
     if git(repository, "rev-parse", "HEAD").decode().strip() != pins["head"]:
         raise ValueError("fixture HEAD mismatch")
     if arm == "memory":
