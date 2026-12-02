@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `1dd8446daaa4ff2ffbbf54884f0dfeb310285de6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `efabc8a7bf20d7e77d9b603d57ef8abe621d6792a8c7193fbc77f9f1f0386339`.
+Base commit: `4fff091216a0a3ce19ce516c2867ea1523290400` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `bfe5fa32ad4d11b66e2647aeafddfe31fb51883fb5e9e91c3da1fb0b0e46b5f4`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,32 +15,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Explicit to reader let’s let nadu do it and a note in method note on read me
-MPLPB freezes tests, verifies citations and effects, and preserves failures alongside repairs. The catalog
-So it’s explicit a guide that sorts it name it a new god that matches its aspect
-It can help and co too
+Make a hard note this is how the method works put it in team building
 
 ### Implemented scope
 
-- Add a reader-facing Method note near the README entry routes. Link the original McPhetridge Method case study, the external B-Tests catalog, and the [Nisaba guide on Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/).
-- Nisaba organizes the method, papers, frozen tests, first results, repairs, and replays. Charon orients incoming sessions, Gremlin maps related work, and Chronos places decisions in order. Al, Betty, and Outside can follow the records appropriate to their work.
-- The public guide links the two McPhetridge archive additions and seven matching editions through B-Tests PR #9, and links the Gelhaus papers, supplied synthetic retest packet, and MPLPB responses at their verified B-Tests revision.
+- Document the Blind Tartarus two-ZIP attachment relay in [TeamBuilding](docs/TEAMBUILDING.md#blind-tartarus-across-separate-sessions), from the frozen subject packet through return custody, blind judging, score lock and authorized reveal.
+- Link the prior score lock and Al Note 0068. Keep the current study, frozen materials, and runtime outside this documentation change.
 
 ### Validation recorded
 
-- Nabu source be80466d87719c46adece4d9ab36f7b0f15d95fa produced a byte-identical rebuild. Local HTML links, JSON and JavaScript parity, and searches for Nisaba’s retest and effect-readback topics passed.
-- Sites published public Nabu version 8. The home page, Nisaba guide, AI index, project JSON, and JavaScript catalog matched built bytes on public HTTPS readback.
-- The Combined MPLPB documentation audit and 19 focused documentation, handoff, and Gremlin tests passed locally.
+- The documentation audit checked 1,504 documents across 72 evaluation families. All 19 focused documentation, handoff and Gremlin tests passed locally.
 
 ### Limitations and blocked checks
 
-- The guide and README update describe retained evidence. They record no new reader capability or benchmark run and confer no implementation or release authority.
-- The paper catalog update is reviewed in B-Tests PR #9. The Nabu guide links the exact catalog revision.
+- The subject reported completing its first return. Betty awaits the attachment bytes for verification and sealing. Judge scoring and reveal remain pending.
 
 ### Next steps
 
-- Review the README candidate and its exact-head archive and regression checks before merging.
-- New sessions can use Nisaba to recover the test protocol, exact reported revision, first return, and replay evidence before acting within their authorized step.
+- Read back this documentation revision and run the applicable pull request checks.
+- Verify the returned subject ZIP and its original JSON against their separately relayed digests before sealing the first return and assembling the judge packet.
 
 ## Use this ZIP in your repository
 
