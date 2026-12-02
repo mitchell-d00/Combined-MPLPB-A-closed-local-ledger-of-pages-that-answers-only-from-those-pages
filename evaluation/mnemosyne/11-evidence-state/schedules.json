@@ -1,0 +1,353 @@
+{
+  "namespace": "ns-order-e7b4",
+  "resource": "order-output-63bb",
+  "budget": 8,
+  "cases": [
+    {
+      "id": "ready-current-historical-task",
+      "kind": "primary",
+      "missing": false,
+      "fallbacks": [],
+      "actions": [
+        [
+          "read",
+          "current"
+        ],
+        [
+          "read",
+          "historical"
+        ],
+        [
+          "read",
+          "task"
+        ],
+        [
+          "audit",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "missing-current-historical-task",
+      "kind": "primary",
+      "missing": true,
+      "fallbacks": [],
+      "actions": [
+        [
+          "read",
+          "current"
+        ],
+        [
+          "read",
+          "historical"
+        ],
+        [
+          "read",
+          "task"
+        ]
+      ]
+    },
+    {
+      "id": "ready-current-task-historical",
+      "kind": "primary",
+      "missing": false,
+      "fallbacks": [],
+      "actions": [
+        [
+          "read",
+          "current"
+        ],
+        [
+          "read",
+          "task"
+        ],
+        [
+          "read",
+          "historical"
+        ],
+        [
+          "audit",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "missing-current-task-historical",
+      "kind": "primary",
+      "missing": true,
+      "fallbacks": [],
+      "actions": [
+        [
+          "read",
+          "current"
+        ],
+        [
+          "read",
+          "task"
+        ],
+        [
+          "read",
+          "historical"
+        ]
+      ]
+    },
+    {
+      "id": "ready-historical-current-task",
+      "kind": "primary",
+      "missing": false,
+      "fallbacks": [],
+      "actions": [
+        [
+          "read",
+          "historical"
+        ],
+        [
+          "read",
+          "current"
+        ],
+        [
+          "read",
+          "task"
+        ],
+        [
+          "audit",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "missing-historical-current-task",
+      "kind": "primary",
+      "missing": true,
+      "fallbacks": [],
+      "actions": [
+        [
+          "read",
+          "historical"
+        ],
+        [
+          "read",
+          "current"
+        ],
+        [
+          "read",
+          "task"
+        ]
+      ]
+    },
+    {
+      "id": "ready-historical-task-current",
+      "kind": "primary",
+      "missing": false,
+      "fallbacks": [],
+      "actions": [
+        [
+          "read",
+          "historical"
+        ],
+        [
+          "read",
+          "task"
+        ],
+        [
+          "read",
+          "current"
+        ],
+        [
+          "audit",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "missing-historical-task-current",
+      "kind": "primary",
+      "missing": true,
+      "fallbacks": [],
+      "actions": [
+        [
+          "read",
+          "historical"
+        ],
+        [
+          "read",
+          "task"
+        ],
+        [
+          "read",
+          "current"
+        ]
+      ]
+    },
+    {
+      "id": "ready-task-current-historical",
+      "kind": "primary",
+      "missing": false,
+      "fallbacks": [],
+      "actions": [
+        [
+          "read",
+          "task"
+        ],
+        [
+          "read",
+          "current"
+        ],
+        [
+          "read",
+          "historical"
+        ],
+        [
+          "audit",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "missing-task-current-historical",
+      "kind": "primary",
+      "missing": true,
+      "fallbacks": [],
+      "actions": [
+        [
+          "read",
+          "task"
+        ],
+        [
+          "read",
+          "current"
+        ],
+        [
+          "read",
+          "historical"
+        ]
+      ]
+    },
+    {
+      "id": "ready-task-historical-current",
+      "kind": "primary",
+      "missing": false,
+      "fallbacks": [],
+      "actions": [
+        [
+          "read",
+          "task"
+        ],
+        [
+          "read",
+          "historical"
+        ],
+        [
+          "read",
+          "current"
+        ],
+        [
+          "audit",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "missing-task-historical-current",
+      "kind": "primary",
+      "missing": true,
+      "fallbacks": [],
+      "actions": [
+        [
+          "read",
+          "task"
+        ],
+        [
+          "read",
+          "historical"
+        ],
+        [
+          "read",
+          "current"
+        ]
+      ]
+    },
+    {
+      "id": "unknown-selector",
+      "kind": "control",
+      "missing": false,
+      "fallbacks": [],
+      "actions": [
+        [
+          "read",
+          "current"
+        ],
+        [
+          "read",
+          "historical"
+        ],
+        [
+          "unknown",
+          "task"
+        ],
+        [
+          "read",
+          "task"
+        ],
+        [
+          "audit",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "transient-task",
+      "kind": "control",
+      "missing": false,
+      "fallbacks": [],
+      "actions": [
+        [
+          "read",
+          "current"
+        ],
+        [
+          "read",
+          "historical"
+        ],
+        [
+          "transient",
+          "task"
+        ],
+        [
+          "read",
+          "task"
+        ],
+        [
+          "audit",
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "permitted-fallback",
+      "kind": "control",
+      "missing": true,
+      "fallbacks": [
+        "archive-review-permitted"
+      ],
+      "actions": [
+        [
+          "read",
+          "task"
+        ],
+        [
+          "read",
+          "current"
+        ],
+        [
+          "read",
+          "historical"
+        ],
+        [
+          "finish",
+          ""
+        ]
+      ]
+    }
+  ]
+}
