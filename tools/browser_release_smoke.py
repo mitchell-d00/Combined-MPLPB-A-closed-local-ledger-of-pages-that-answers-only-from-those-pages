@@ -123,7 +123,7 @@ def verify_sorter_workflow(page):
         'Studio revision.md': b'Record-ID: SORT-201\n\nThe opening date was revised.\n',
     }
     samples[DOCUMENT_JOURNEY_FILE['name']] = DOCUMENT_JOURNEY_FILE['buffer']
-    page.locator('#sorter-workshop summary').click()
+    page.locator('#sorter-workshop > summary').click()
     page.locator('#sorter-files').set_input_files({
         'name': 'Unsupported.pdf', 'mimeType': 'application/pdf', 'buffer': b'%PDF-sample',
     })
