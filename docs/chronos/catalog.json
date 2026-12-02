@@ -220,6 +220,11 @@
       "commit": "428b7dd4b536a74b37f579769774724660894a36",
       "path": "tools/browser_release_smoke.py",
       "sha256": "0beec9f90387a66d9a59e8fd223df19f42b63ed0f93ffee2f5261f120acc4840"
+    },
+    "eshu-01-first-result": {
+      "commit": "2469c04d174757575cb6d935c8f7b5487142309e",
+      "path": "evaluation/archival-inspection/eshu-01/BETTY_NOTE.md",
+      "sha256": "987cfa1010ed13e328814f111f7d3d0bb09e08ec33c2741a888010b2a8171a22"
     }
   },
   "events": [
@@ -1165,6 +1170,31 @@
         "human_onboarding": "NOT_RUN"
       },
       "receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/commit/428b7dd4b536a74b37f579769774724660894a36"
+    },
+    {
+      "id": "ESHU-01",
+      "revision_id": "2469c04d174757575cb6d935c8f7b5487142309e",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:archival-inspection"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02T04:08:26Z",
+          "role": "first_result_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "eshu-01-first-result",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "eshu-01-first-result"
+      ],
+      "assessment": {
+        "status": "Two unsplit literal witnesses missed in normal Strict Ask and CLI. Exact supplied-span verification proved both. Three controls withheld."
+      }
     }
   ],
   "links": [
