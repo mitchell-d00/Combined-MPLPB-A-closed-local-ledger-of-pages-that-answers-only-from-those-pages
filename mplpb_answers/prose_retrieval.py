@@ -46,6 +46,14 @@ def metadata(record):
     return {'heading_terms':terms(' '.join(p.headings)[:6000]),'transcript_start':p.transcript}
 
 
+def contains_literal_window(passage, body, pattern):
+    start = passage['body_start']
+    end = start + len(passage['text'])
+    # Neighboring original characters prevent a cut word from becoming a hit.
+    return any(start <= match.start() and match.end() <= end
+               for match in pattern.finditer(body, max(0, start - 1), end + 1))
+
+
 def retrieve(index,max_passages=12,max_chars=12000,seed=None):
     if index.exact_status:return index.retrieve([index.question],max_passages,max_chars)
     if not 1<=max_passages<=64 or not 1000<=max_chars<=64000:raise ValueError('Invalid retrieval budget')
@@ -65,7 +73,8 @@ def retrieve(index,max_passages=12,max_chars=12000,seed=None):
     n=len(rows);df=Counter(t for row in rows for t in row);lengths=[sum(c.values()) for c in rows];avg=sum(lengths)/max(1,n)
     idf={t:math.log(1+(n-df[t]+.5)/(df[t]+.5)) for t in expanded|entities}
     info={r.path:metadata(r) for r in index.records}
-    doc_terms={r.path:terms(body_text(r.body_html)) for r in index.records}
+    bodies={r.path:body_text(r.body_html) for r in index.records}
+    doc_terms={path:terms(body) for path,body in bodies.items()}
     doc_df=Counter(t for row in doc_terms.values() for t in row)
     doc_entity={p:sum(math.log(1+len(info)/doc_df[t]) for t in entities if t in ts) for p,ts in doc_terms.items()}
     heading_scores={p:sum(1 for t in query if t in m['heading_terms']) for p,m in info.items()}
@@ -124,6 +133,24 @@ def retrieve(index,max_passages=12,max_chars=12000,seed=None):
         obligation_diagnostics.append({'question':goal['question'],'kind':goal['kind'],
             'status':'bounded_search_only','source_support_established':False})
     for _,i in ordered:add(i,'query-facet-rank-fusion')
+    # Only a recognized literal request can reserve a single discovery window.
+    # Keep an already present witness and reuse the ordinary passage budget.
+    from .documentary_verify import literal_pattern, literal_request
+    anchor = literal_request(question)
+    if anchor:
+        pattern = literal_pattern(anchor)
+        if not any(contains_literal_window(p, bodies[p['path']], pattern) for p in selected):
+            lead = next((i for _, i in ordered if len(index.passages[i]['text']) <= max_chars
+                         and contains_literal_window(index.passages[i], bodies[index.passages[i]['path']], pattern)), None)
+            if lead is not None:
+                previously_selected = selected.copy()
+                positions = {p['id']: i for i, p in enumerate(index.passages)}
+                selected.clear()
+                seen.clear()
+                used = 0
+                add(lead, 'complete-literal-window-discovery-only')
+                for passage in previously_selected:
+                    add(positions[passage['id']], passage['retrieval_reason'])
     paths={p['path'] for p in selected}
     return {'passages':selected,'sources':[s for s in index.sources if s['path'] in paths],
         'eligible_pages':len(index.sources),'total_passages':len(index.passages),'search_complete':False,
