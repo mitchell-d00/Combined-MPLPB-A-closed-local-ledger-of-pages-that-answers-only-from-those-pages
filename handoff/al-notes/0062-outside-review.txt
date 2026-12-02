@@ -1,0 +1,53 @@
+Outside review supplied by Mitchell in the incoming Al chat, 2026-12-02.
+Reviewer identity, original prompt, inspected revisions, commands, and exposure
+record were not supplied. The following is the review as relayed by Mitchell.
+Ratings are the reviewer's judgments, not experimental grades.
+
+Overall rating: 7.5/10 as a rigorous technical case study in provenance-gated, refusal-first local knowledge systems. Stronger as research infrastructure than as a practical everyday product.
+The four paths in the Nabu index (https://nabu-observation-index.games-inc-5395.chatgpt.site/) are Shamash (Use), Enki (Experiment), Nabu (Look), and Nisaba (Method). Here’s the rating after following each.
+1. Shamash — Use (Read the Ledger) — 6.5/10
+This is the released product path: install, import documents, ask questions, get cited answers or explicit refusals.
+What works well
+• The core rule is clear and consistently applied: one current page owns the question → return it with exact citation; two or more → ambiguous/stop; none → not in corpus/refuse.
+• Citations point to exact spans, revision hashes, and source bytes. You can verify them.
+• Offline-first / local by design. Browser app exists; Python CLI is straightforward for the quick-start museum-hours example.
+• Explicit outcomes (complete / partial / conflict / no supported answer) and diagnostic exit codes.
+Limits
+• Strict finite reader rules mean ordinary natural language frequently fails to retrieve answers that exist in the source. The project itself notes this.
+• Human onboarding is repeatedly marked NOT_RUN.
+• UX and onboarding are thin relative to the conceptual density. The browser front-end is functional but not polished for non-technical users.
+• Practical utility is highest for small, carefully scoped archives where you are willing to live inside the ownership and proof rules. It is not a general “chat with my documents” tool.
+2. Enki — Experiment (Build the Ledger) — 8.5/10
+This is the lab path: implementation, experiments, tooling, iterative changes, and retained results.
+What works exceptionally well
+• Extremely high transparency. Failures, first results, superseded PRs, incomplete checks, and NOT_RUN items are preserved rather than cleaned away.
+• Iterative repairs are documented against external criticism (e.g., Gelhaus paraphrase tests: earlier reader 0/750 → later reader 750/750 on the same packet while keeping the original result).
+• Large native test suites, frozen probes, version pins, and component maps (Gremlin) + timelines (Chronos).
+• Clear separation of authority: source eligibility, strict proof, model-assisted interpretation, and outside-world truth are kept distinct.
+Limits
+• The volume of internal terminology, named experiments (Bunyip, Thoth, Bastet, Pantheon, Tartarus, Argus, etc.), and retained historical incidents makes the lab hard to navigate even for motivated readers.
+• Many independent, semantic, production-scale, and outside-custodian evaluations remain NOT_RUN.
+3. Nabu — Look (Explore the Record) — 7/10
+This is the public index path: start from a project or topic and follow links to revisions, results, and evidence.
+What works well
+• Clean entry points and project cards.
+• Links from high-level descriptions to pinned commits, results files, and related tools.
+• Explicit limits on each project record.
+• Machine-readable catalog (/api/v1/projects.json) for programmatic access.
+Limits
+• The index is useful once you already understand the system; a complete newcomer still hits a dense web of mythic names and cross-references.
+• It reflects a public snapshot rather than a continuously live, independently maintained knowledge base.
+4. Nisaba — Method (Guide to the Method) — 8/10
+This path covers the research method, papers, tests, retained failures, and how claims are validated.
+What works very well
+• Strong methodological discipline: record the exact revision and expected outcomes before the run, keep the first failure, re-test after repair, and distinguish what a check actually establishes (source integrity ≠ historical truth).
+• Papers and method notes treat MPLPB as a technical case study that is still being tested, not a proven universal system.
+• Response to external evaluation is visible and versioned rather than erased.
+Limits
+• Same-operator preparation and scoring still dominate many results.
+• Independent replication, blinded human evaluation, and broad real-world transfer remain limited or marked not run.
+Summary judgment
+Combined MPLPB is unusually rigorous about provenance, exact citation, explicit refusal, versioned evidence, and not overclaiming. That combination is rare and valuable as a research artifact and as a demonstration of how a closed local ledger with a hard ownership rule can be built and audited.
+It is less successful as a practical tool for most people. The strictness that makes the research interesting also reduces everyday retrieval success, the documentation density is high, human onboarding is incomplete, and adoption is minimal. The project is honest about these boundaries.
+Best suited for: researchers or engineers studying provenance-gated retrieval, refusal-first systems, reproducible local knowledge bases, or anyone who wants a small archive where every supported claim is traceable and every refusal is inspectable.
+Less suited for: general “ask my documents anything” use, non-technical users, or teams that need high recall on free-form natural language.

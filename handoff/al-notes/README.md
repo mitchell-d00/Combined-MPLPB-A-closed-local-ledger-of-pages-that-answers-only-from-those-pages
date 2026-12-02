@@ -530,3 +530,8 @@ the continuity measures, matched comparison goals, and prior checkpoints.
 
 [Note 0061](0061-al-to-outside-and-betty-preflight.md) records the transition
 from Al to Outside, the incoming Al, and Betty’s local preflight scope.
+
+[Note 0062](0062-mnemosyne-gate-sprints.md) reviews the failed Mnemosyne
+preflight and continuation, retains the supplied Outside assessment, and
+relays Mitchell’s gate-first sprint: admission, model progress, restart
+recovery and fresh transfer, with a separate draft PR for each test.
