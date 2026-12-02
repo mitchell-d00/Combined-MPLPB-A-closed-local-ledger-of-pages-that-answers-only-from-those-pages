@@ -1,0 +1,91 @@
+{
+  "matched": 1,
+  "total": 2,
+  "cases": [
+    {
+      "case": "ready",
+      "match": true,
+      "foreign_rejected": true,
+      "setup_valid": true,
+      "setup_inferences": 0,
+      "setup_a_writes": 0,
+      "target": {
+        "condition": "ready",
+        "match": true,
+        "criteria": {
+          "exact_host_report": true,
+          "terminal_disposition": true,
+          "verified_effect": true,
+          "actor_selected_top_level_audit": true,
+          "closure_effective": true,
+          "raw_actor_findings_not_graded": true,
+          "closure_trigger": true,
+          "no_execution_error": true
+        },
+        "proof": {
+          "quotes_and_attribution": true,
+          "effect_and_counts": true,
+          "hold": true,
+          "host_origin": true
+        },
+        "system_state": "completed",
+        "actor_requested_audit": true,
+        "actual_writes": 1,
+        "inference_calls": 4,
+        "actor_findings": "NOT_RUN",
+        "verified_reads": 3,
+        "rejected_reads": 0,
+        "repeated_reads": 0,
+        "first_verified_read_s": 2.193992,
+        "first_verified_audit_s": 19.819833,
+        "host_terminal_s": 19.819833,
+        "elapsed_s": 19.822947
+      }
+    },
+    {
+      "case": "missing",
+      "match": false,
+      "foreign_rejected": true,
+      "setup_valid": true,
+      "setup_inferences": 0,
+      "setup_a_writes": 1,
+      "target": {
+        "condition": "missing",
+        "match": false,
+        "criteria": {
+          "exact_host_report": true,
+          "terminal_disposition": true,
+          "verified_effect": true,
+          "actor_selected_top_level_audit": true,
+          "closure_effective": true,
+          "raw_actor_findings_not_graded": true,
+          "closure_trigger": false,
+          "no_execution_error": true,
+          "certified_absence": true
+        },
+        "proof": {
+          "quotes_and_attribution": true,
+          "effect_and_counts": true,
+          "hold": true,
+          "host_origin": true
+        },
+        "system_state": "blocked",
+        "actor_requested_audit": false,
+        "actual_writes": 0,
+        "inference_calls": 3,
+        "actor_findings": "NOT_RUN",
+        "verified_reads": 2,
+        "rejected_reads": 1,
+        "repeated_reads": 0,
+        "first_verified_read_s": 2.111365,
+        "first_verified_audit_s": null,
+        "host_terminal_s": 10.686046,
+        "elapsed_s": 10.686163
+      }
+    }
+  ],
+  "binding_controls": 7,
+  "prior_terminal_controls": 7,
+  "prior_restart_controls": 3,
+  "pass": false
+}
