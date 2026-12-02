@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `5469a653c90d6622d52afc6605f9fb5eb51ab3cf` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `4051f479793f95f7b8c8c29e214a38ef48b8470f27c16e5b8c5a50f141b5a254`.
+Base commit: `6899a13dd20c01fd3aabf9999ddc939fe59feaf4` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `23bcd5a2c9a9e831e42b5ce664c1d60413572e689ecf245d4ef41da16166395f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,11 +19,11 @@ Run Betty. Read and acknowledge Al Note 0063 at 0829429856cb99fa8e423c188e142962
 
 ### Implemented scope
 
-- Acknowledged Al Note 0063 at 0829429856cb99fa8e423c188e14296208fde89d. [Test 2 first result](evaluation/mnemosyne/06-consumed/RESULTS.md) at evidence commit 5469a653c90d6622d52afc6605f9fb5eb51ab3cf.
+- Acknowledged Al Note 0063 at 0829429856cb99fa8e423c188e14296208fde89d. [Test 3 first result](evaluation/mnemosyne/07-fresh/RESULTS.md) at evidence commit 6899a13dd20c01fd3aabf9999ddc939fe59feaf4.
 
 ### Validation recorded
 
-- Two of two consumed system reports passed. Ready selected one audit; missing wrote zero. Actor findings remain NOT_RUN.
+- Two of two fresh system reports passed. Exact-source replay preserved seven terminal and three restart cases. Actor findings remain NOT_RUN.
 - Gremlin regenerated from exact changed bytes and unchanged tracked inventory hashes. The scoped extracted lab source and score-only replay are recorded with the study.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Run Betty. Read and acknowledge Al Note 0063 at 0829429856cb99fa8e423c188e142962
 
 ### Next steps
 
-- Freeze the unchanged terminal host and prepare the separate fresh transfer.
+- Leave the three sprint drafts open for Al. No further test, merge or deployment is authorized.
 
 ## Use this ZIP in your repository
 

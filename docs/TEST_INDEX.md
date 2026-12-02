@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-02.
 
+[Mnemosyne 0063 test 3](../evaluation/mnemosyne/07-fresh/RESULTS.md). Two of two fresh system reports passed. Exact-source replay preserved seven terminal and three restart cases. Actor findings remain NOT_RUN.
+
 [Mnemosyne 0063 test 2](../evaluation/mnemosyne/06-consumed/RESULTS.md). Two of two consumed system reports passed. Ready selected one audit; missing wrote zero. Actor findings remain NOT_RUN.
 
 [Mnemosyne 0063 test 1](../evaluation/mnemosyne/05-terminal/RESULTS.md). Seven of seven host closure controls and three of three unchanged restart controls passed.
