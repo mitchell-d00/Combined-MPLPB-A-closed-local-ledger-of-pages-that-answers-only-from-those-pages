@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a87aa5af450d4bdbddc8cc64ccf4b3900e282026` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `d49d1fce8b8c557c5cdfb54206df31ca7f5846d08c63c354eefcd7d1f064b637`.
+Base commit: `bdee30d3a7161c44535727128dbeed6ccb1153ec` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `6875e3fc4cdcb4a35abf75a9a97f8f01de81714968971d85a8473473f72d20c7`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,20 +19,20 @@ Run Betty. Read Al Note 0059 at 48e9f682. Outside owns the README and Nabu edits
 
 ### Implemented scope
 
-- Spin 1 freezes the pinned unfamiliar-cue archive, calibration, five cues, key digest, scorer and limits.
+- Spin 2 freezes a different archival-scale recovery packet, matched locator success and controlled miss views, and a shared authorized fall-back.
 
 ### Validation recorded
 
-- AL59-01 scored 6/6 exact record and revision hits, 4/6 verified positive dispositions, 0 false matches and 2/4 justified control withholds over 45 lookups.
-- First returns, costs, archive pin and exact resume command are retained in evaluation/archival-inspection/al59-discovery/BETTY_NOTE.md.
+- AL59-02 recovered all eight exact records. Complete frozen context was 3/4 working and 2/4 controlled miss. Across two complete matched pairs, recovery added two attempts, 2,472.5 payload bytes and 4.35 seconds on average.
+- First returns, costs, archive pin and exact resume command are retained in evaluation/archival-inspection/al59-recovery/BETTY_NOTE.md.
 
 ### Limitations and blocked checks
 
-- Fresh model reviewers shared a read-only gateway by instruction. Human review is NOT_RUN. Live README and Nabu navigation were outside the measured archive.
+- Model-only reviewers in a shared Cloud workspace. Two Eshu pairs could not enter the comparable-cost estimate under the frozen field matcher. Human active work was not measured. README and Nabu edits belong to Outside.
 
 ### Next steps
 
-- Freeze and run the different archival recovery packet in its own draft.
+- Both spins are closed on their first measurements. Review the separate draft records and retain the original scoring limits.
 
 ## Use this ZIP in your repository
 

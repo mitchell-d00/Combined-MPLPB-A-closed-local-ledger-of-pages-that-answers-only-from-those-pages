@@ -1,0 +1,76 @@
+{
+  "study": "AL59-02",
+  "note_revision": "48e9f682e1b16fe9ca490c97cba0a6c5d1c33d41",
+  "budget": 10,
+  "revision_range": [
+    "a13da6d14cfa996d16e8625f649b335af4211f5a",
+    "a13da6d14cfa996d16e8625f649b335af4211f5a"
+  ],
+  "cases": [
+    {
+      "id": "R01",
+      "cue": "Recover the original Bunyip Round 2 recovery-closure checkpoint for the private preservation arm. Report the decision and the full SHA of the PR #106 head it checked. Give the counts for unavailable private checks, the startup failure and NOT_RUN cases, why recovery stopped, and how the later clean Thoth release used public preservation or replacement evidence while retaining the original incomplete status. Cite both the original checkpoint and the later decision record."
+    },
+    {
+      "id": "R02",
+      "cue": "Recover the first Eshu-02 release hold from the frozen duplicate-owner literal-location control. Give the full SHA of the original first-return record as cited by the composer follow-up. Report the decision, surviving claims and citations, why the gate stopped after detecting ambiguity, and what happened when both CLI and Chromium reused the same frozen pair. Cite both the original hold and the follow-up."
+    }
+  ],
+  "primary": {
+    "R01": {
+      "path": "evaluation/cryptid/bunyip/round2/recovery-checkpoint.md",
+      "start": 1
+    },
+    "R02": {
+      "path": "evaluation/archival-inspection/eshu-02/release-control/BETTY_NOTE.md",
+      "start": 1
+    }
+  },
+  "key_sha256": "58d71de878347af416fdd5814a04bee57057516e66c1f0ccb08ef247a19a6264",
+  "routes": "In the working view, the locator overlay opens the case's real pinned report. In the miss view, the same lookup returns a simulated index miss. Ordinary pinned search, entry points, record bytes, permissions and read budget are identical. The miss does not modify the archive.",
+  "scoring": "Exact recovery is an opened target record at the frozen revision. Complete context additionally requires all frozen witness citations from opened line ranges, original decision, first-result revision, measured outcome, reason and later reuse. Assess the paired overhead only when both matched attempts complete the context.",
+  "accounting": "Start with the primary lookup, end at the sealed return or explicit stop. Count all gateway attempts, including index misses, failed searches and repeated reads. Payload bytes include returned search, read and error data. Elapsed time includes reviewer tool coordination and model deliberation. Gateway dispatch time is separately logged. No production storage I/O or human active time is inferred.",
+  "custody": "Different evidence and broader archive than discovery. Four fresh AI sessions share the frozen gateway and have no prior packet/key access. Scorer key is separately held in the shared-workspace custody directory.",
+  "assignments": {
+    "s1": {
+      "order": [
+        "R01",
+        "R02"
+      ],
+      "routes": {
+        "R01": "working",
+        "R02": "miss"
+      }
+    },
+    "s2": {
+      "order": [
+        "R01",
+        "R02"
+      ],
+      "routes": {
+        "R01": "miss",
+        "R02": "working"
+      }
+    },
+    "s3": {
+      "order": [
+        "R02",
+        "R01"
+      ],
+      "routes": {
+        "R01": "working",
+        "R02": "miss"
+      }
+    },
+    "s4": {
+      "order": [
+        "R02",
+        "R01"
+      ],
+      "routes": {
+        "R01": "miss",
+        "R02": "working"
+      }
+    }
+  }
+}

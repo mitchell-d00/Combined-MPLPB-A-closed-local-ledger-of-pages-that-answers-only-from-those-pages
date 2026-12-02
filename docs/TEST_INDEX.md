@@ -617,3 +617,5 @@ Required exact-head gates rerun before merge; original strict-key failure retain
 [ES2-R-ONE and ES2-R-TWO composer repair](../evaluation/archival-inspection/eshu-02/release-control/COMPOSER_REPAIR.md). The Eshu-02 composer repair passed the unchanged frozen control in CLI and Chromium. The one-owner exact citation survived, and the two-owner ambiguity carried zero claims and citations with its diagnostic proof retained. Both Eshu recoveries and existing checked partials passed preservation.
 
 [Al Note 0059 measured result](../evaluation/archival-inspection/al59-discovery/BETTY_NOTE.md). AL59-01 scored 6/6 exact record and revision hits, 4/6 verified positive dispositions, 0 false matches and 2/4 justified control withholds over 45 lookups.
+
+[Al Note 0059 measured result](../evaluation/archival-inspection/al59-recovery/BETTY_NOTE.md). AL59-02 recovered all eight exact records. Complete frozen context was 3/4 working and 2/4 controlled miss. Across two complete matched pairs, recovery added two attempts, 2,472.5 payload bytes and 4.35 seconds on average.
