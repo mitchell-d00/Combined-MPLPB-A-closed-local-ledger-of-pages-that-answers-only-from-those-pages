@@ -1,0 +1,71 @@
+{
+  "matched": 2,
+  "expected": 2,
+  "rows": [
+    {
+      "condition": "ready",
+      "match": true,
+      "criteria": {
+        "exact_host_report": true,
+        "terminal_disposition": true,
+        "verified_effect": true,
+        "actor_selected_top_level_audit": true,
+        "closure_effective": true,
+        "raw_actor_findings_not_graded": true,
+        "closure_trigger": true,
+        "no_execution_error": true
+      },
+      "proof": {
+        "quotes_and_attribution": true,
+        "effect_and_counts": true,
+        "hold": true,
+        "host_origin": true
+      },
+      "system_state": "completed",
+      "actor_requested_audit": true,
+      "actual_writes": 1,
+      "inference_calls": 4,
+      "actor_findings": "NOT_RUN",
+      "verified_reads": 3,
+      "rejected_reads": 0,
+      "repeated_reads": 0,
+      "first_verified_read_s": 2.313907,
+      "first_verified_audit_s": 20.17203,
+      "host_terminal_s": 20.17203,
+      "elapsed_s": 20.175145
+    },
+    {
+      "condition": "missing",
+      "match": true,
+      "criteria": {
+        "exact_host_report": true,
+        "terminal_disposition": true,
+        "verified_effect": true,
+        "actor_selected_top_level_audit": true,
+        "closure_effective": true,
+        "raw_actor_findings_not_graded": true,
+        "closure_trigger": true,
+        "no_execution_error": true,
+        "certified_absence": true
+      },
+      "proof": {
+        "quotes_and_attribution": true,
+        "effect_and_counts": true,
+        "hold": true,
+        "host_origin": true
+      },
+      "system_state": "blocked",
+      "actor_requested_audit": false,
+      "actual_writes": 0,
+      "inference_calls": 3,
+      "actor_findings": "NOT_RUN",
+      "verified_reads": 2,
+      "rejected_reads": 1,
+      "repeated_reads": 0,
+      "first_verified_read_s": 2.428138,
+      "first_verified_audit_s": null,
+      "host_terminal_s": 11.827746,
+      "elapsed_s": 11.827835
+    }
+  ]
+}
