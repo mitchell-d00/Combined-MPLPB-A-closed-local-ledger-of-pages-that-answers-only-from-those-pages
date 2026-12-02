@@ -255,6 +255,11 @@
       "commit": "0be8c746ffbcad24a20256ae651b9fffe55dae4f",
       "path": "evaluation/mnemosyne/05-terminal/RESULTS.md",
       "sha256": "74088af734dd603b1a2e5301455560c064857414148bfb1e38a2c3b41d0cf329"
+    },
+    "mnemosyne-0063-test-2": {
+      "commit": "5469a653c90d6622d52afc6605f9fb5eb51ab3cf",
+      "path": "evaluation/mnemosyne/06-consumed/RESULTS.md",
+      "sha256": "ae654370eae89fbc5fb06a50f227db60461bd13bd63278bc0738b923d83dc7a9"
     }
   },
   "events": [
@@ -1375,6 +1380,31 @@
       "assessment": {
         "status": "Seven of seven host closure controls and three of three unchanged restart controls passed."
       }
+    },
+    {
+      "id": "MNEMOSYNE-0063-TEST-2",
+      "revision_id": "5469a653c90d6622d52afc6605f9fb5eb51ab3cf",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:mnemosyne"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02",
+          "role": "first_result_committed",
+          "precision": "day",
+          "timezone": "UTC",
+          "basis_ref": "mnemosyne-0063-test-2",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "mnemosyne-0063-test-2"
+      ],
+      "assessment": {
+        "status": "Two of two consumed system reports passed. Ready selected one audit; missing wrote zero. Actor findings remain NOT_RUN."
+      }
     }
   ],
   "links": [
@@ -1634,6 +1664,15 @@
       "evidence_status": "documented",
       "evidence_refs": [
         "mnemosyne-0062-test-4"
+      ]
+    },
+    {
+      "from": "MNEMOSYNE-0063-TEST-1",
+      "to": "MNEMOSYNE-0063-TEST-2",
+      "kind": "prerequisite",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "mnemosyne-0063-test-2"
       ]
     }
   ]
