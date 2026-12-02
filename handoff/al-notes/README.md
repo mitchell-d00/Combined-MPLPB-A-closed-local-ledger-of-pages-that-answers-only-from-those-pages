@@ -564,3 +564,7 @@ It records the checked #210 return; Betty is stopped pending Mitchell’s next d
 [Note 0067](0067-mnemosyne-fresh-state-integration.md) assigns one fresh ready/missing
 model pair on the unchanged bound host, with a new prospectively frozen state
 criterion. Two first attempts, one draft disposition, no repair or retry.
+
+[Note 0068](0068-tartarus-semantic-packet-setup.md) prepares one six-case Tartarus
+semantic-review packet and downloadable subject ZIP for Mitchell’s fresh session.
+The judge ZIP follows sealed first returns; setup stops before real execution.
