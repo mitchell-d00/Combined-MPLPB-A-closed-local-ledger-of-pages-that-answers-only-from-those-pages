@@ -540,3 +540,7 @@ recovery and fresh transfer, with a separate draft PR for each test.
 studies and assigns three bounded follow-ups for evidence-bound system reports,
 explicit terminal closure, model integration and fresh transfer. Raw actor
 correctness remains separate from host-generated reporting and stopping.
+
+[Note 0064](0064-mnemosyne-request-binding.md) assigns three bounded tests of
+request, contract and namespace binding: unchanged-host probes, one conditional
+class repair with recovery preservation, then fresh two-request integration.
