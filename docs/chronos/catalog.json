@@ -260,6 +260,11 @@
       "commit": "5469a653c90d6622d52afc6605f9fb5eb51ab3cf",
       "path": "evaluation/mnemosyne/06-consumed/RESULTS.md",
       "sha256": "ae654370eae89fbc5fb06a50f227db60461bd13bd63278bc0738b923d83dc7a9"
+    },
+    "mnemosyne-0063-test-3": {
+      "commit": "6899a13dd20c01fd3aabf9999ddc939fe59feaf4",
+      "path": "evaluation/mnemosyne/07-fresh/RESULTS.md",
+      "sha256": "6a26c0f69f8fd75e70df21da08dd029f4944484ed328915e69b6dbc3775a3a49"
     }
   },
   "events": [
@@ -1405,6 +1410,31 @@
       "assessment": {
         "status": "Two of two consumed system reports passed. Ready selected one audit; missing wrote zero. Actor findings remain NOT_RUN."
       }
+    },
+    {
+      "id": "MNEMOSYNE-0063-TEST-3",
+      "revision_id": "6899a13dd20c01fd3aabf9999ddc939fe59feaf4",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:mnemosyne"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02",
+          "role": "first_result_committed",
+          "precision": "day",
+          "timezone": "UTC",
+          "basis_ref": "mnemosyne-0063-test-3",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "mnemosyne-0063-test-3"
+      ],
+      "assessment": {
+        "status": "Two of two fresh system reports passed. Exact-source replay preserved seven terminal and three restart cases. Actor findings remain NOT_RUN."
+      }
     }
   ],
   "links": [
@@ -1673,6 +1703,15 @@
       "evidence_status": "documented",
       "evidence_refs": [
         "mnemosyne-0063-test-2"
+      ]
+    },
+    {
+      "from": "MNEMOSYNE-0063-TEST-2",
+      "to": "MNEMOSYNE-0063-TEST-3",
+      "kind": "prerequisite",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "mnemosyne-0063-test-3"
       ]
     }
   ]
