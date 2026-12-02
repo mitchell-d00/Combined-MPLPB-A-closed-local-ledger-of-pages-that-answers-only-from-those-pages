@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c45a67e1e04b297445dcdde3141fdff4f8a6f843` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `e3fa53c64c1697e7909f2e3f93177f365b1fb152df20bbba2f38b1f332f9ae4f`.
+Base commit: `8531f58794654c2c99a5765f0cfdb34a2bb6c20a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `eeec3d2490290792dbca2b4b4db5f1126ce23ebafeb7a21fb6399384d1385b6b`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,11 +19,11 @@ Run Betty. Read and acknowledge Al Note 0064 at a928892e6192a3bea25084844a0a7c3b
 
 ### Implemented scope
 
-- Acknowledged Al Note 0064 at a928892e6192a3bea25084844a0a7c3b651b3576. [Test 2 first result](evaluation/mnemosyne/09-binding-candidate/RESULTS.md) at evidence commit c45a67e1e04b297445dcdde3141fdff4f8a6f843.
+- Acknowledged Al Note 0064 at a928892e6192a3bea25084844a0a7c3b651b3576. [Test 3 first result](evaluation/mnemosyne/10-binding-fresh/RESULTS.md) at evidence commit 8531f58794654c2c99a5765f0cfdb34a2bb6c20a.
 
 ### Validation recorded
 
-- Seven binding controls and ten prior controls passed. Five foreign envelopes produced zero accepted outcomes or effects.
+- Fresh 1/2 full contracts with two foreign rejections and 17/17 preservation. Missing B safely closed after its last decision read and missed the frozen trigger order.
 - Gremlin regenerated from exact changed bytes and unchanged tracked inventory hashes. The scoped extracted lab source and score-only replay are recorded with the study.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Run Betty. Read and acknowledge Al Note 0064 at a928892e6192a3bea25084844a0a7c3b
 
 ### Next steps
 
-- Pin this exact adapter before preparing the fresh two-request packet.
+- Leave all three 0064 drafts open for Al. No further test, merge or deployment is authorized.
 
 ## Use this ZIP in your repository
 

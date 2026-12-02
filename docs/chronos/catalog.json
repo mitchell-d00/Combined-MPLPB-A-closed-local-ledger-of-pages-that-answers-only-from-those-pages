@@ -275,6 +275,11 @@
       "commit": "c45a67e1e04b297445dcdde3141fdff4f8a6f843",
       "path": "evaluation/mnemosyne/09-binding-candidate/RESULTS.md",
       "sha256": "3bb4b4143140716e775071103fa971b2241374984c5251153036c2f0facafd6c"
+    },
+    "mnemosyne-0064-test-3": {
+      "commit": "8531f58794654c2c99a5765f0cfdb34a2bb6c20a",
+      "path": "evaluation/mnemosyne/10-binding-fresh/RESULTS.md",
+      "sha256": "374b9d19de9743e3d4ae7962659c4d1b6c81afee8638a8593ca49ca7e0247b07"
     }
   },
   "events": [
@@ -1495,6 +1500,31 @@
       "assessment": {
         "status": "Seven binding controls and ten prior controls passed. Five foreign envelopes produced zero accepted outcomes or effects."
       }
+    },
+    {
+      "id": "MNEMOSYNE-0064-TEST-3",
+      "revision_id": "8531f58794654c2c99a5765f0cfdb34a2bb6c20a",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:mnemosyne"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02",
+          "role": "first_result_committed",
+          "precision": "day",
+          "timezone": "UTC",
+          "basis_ref": "mnemosyne-0064-test-3",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "mnemosyne-0064-test-3"
+      ],
+      "assessment": {
+        "status": "Fresh 1/2 full contracts with two foreign rejections and 17/17 preservation. Missing B safely closed after its last decision read and missed the frozen trigger order."
+      }
     }
   ],
   "links": [
@@ -1781,6 +1811,15 @@
       "evidence_status": "documented",
       "evidence_refs": [
         "mnemosyne-0064-test-2"
+      ]
+    },
+    {
+      "from": "MNEMOSYNE-0064-TEST-2",
+      "to": "MNEMOSYNE-0064-TEST-3",
+      "kind": "prerequisite",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "mnemosyne-0064-test-3"
       ]
     }
   ]
