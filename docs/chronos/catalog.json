@@ -290,6 +290,11 @@
       "commit": "1a27b479a297071c7f743c44fb73c0942dcd74c4",
       "path": "evaluation/mnemosyne/12-fresh-state/RESULTS.md",
       "sha256": "051ce120f86c34677e33cf255e9e00ffd7fad9538c5b5505aca76e2abe14c5f2"
+    },
+    "mnemosyne-0068-test-1": {
+      "commit": "ebf946505cbff5a269910d3765f0c1c485d84c50",
+      "path": "evaluation/mnemosyne/13-tartarus-setup/RESULTS.md",
+      "sha256": "894b5accd2662dd08108d8358c525b9b7d90f3688846566a99bfadb9ace00df8"
     }
   },
   "events": [
@@ -1584,6 +1589,31 @@
       ],
       "assessment": {
         "status": "Both fresh system contracts passed. Ready chose one verified audit; missing closed with zero B writes. Both foreign receipts rejected and 17/17 prior preservation remains byte-checked."
+      }
+    },
+    {
+      "id": "MNEMOSYNE-0068-TEST-1",
+      "revision_id": "ebf946505cbff5a269910d3765f0c1c485d84c50",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:mnemosyne"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02",
+          "role": "first_result_committed",
+          "precision": "day",
+          "timezone": "UTC",
+          "basis_ref": "mnemosyne-0068-test-1",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "mnemosyne-0068-test-1"
+      ],
+      "assessment": {
+        "status": "Six cases frozen and exported privately. Same-host dummy subject and judge passed. Fresh workspace route remains unverified. Real execution and scores are NOT_RUN."
       }
     }
   ],
