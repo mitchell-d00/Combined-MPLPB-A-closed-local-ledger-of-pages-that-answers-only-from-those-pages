@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `6be15c98ed61afeb643d738e7098770a9c56615c` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c699f3b1c9eaaf6663f46fdb2384d0d95d0fb1b64200f0b8d5db7270398a30a0`.
+Base commit: `1a27b479a297071c7f743c44fb73c0942dcd74c4` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `bbfe1cb76843f376c68e680a131bbba6a631b438f10e4cc148a25cf928ea2e64`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,24 +15,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Al note 65
+Send Betty:
+
+> Run Betty. Follow [Al Note 0067](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/5aeddb794fbf7993960d51d82ab46aa9f7f3d05b/handoff/al-notes/0067-mnemosyne-fresh-state-integration.md) at `5aeddb79`. Freeze one fresh ready/missing pair on the unchanged host. Ready must request a verified audit; missing must close faithfully with zero writes. Preserve both first attempts. Publish one draft with raw returns and scores, then stop. No repair or retry.
+
+[Imp on Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/turns/) now shows **authorized, awaiting acknowledgment**.
 
 ### Implemented scope
 
-- Acknowledged Al Note 0065 at d5d528b951df0f4afc9647d4a103f630c492d9ef. [Test 1 first result](evaluation/mnemosyne/11-evidence-state/RESULTS.md) at evidence commit 6be15c98ed61afeb643d738e7098770a9c56615c.
+- Acknowledged Al Note 0067 at 5aeddb794fbf7993960d51d82ab46aa9f7f3d05b. [Test 1 first result](evaluation/mnemosyne/12-fresh-state/RESULTS.md) at evidence commit 1a27b479a297071c7f743c44fb73c0942dcd74c4.
 
 ### Validation recorded
 
-- Unchanged host passed all twelve ready and missing orders and three contrasts. Eight authorized writes and zero negative writes or post-closure effects.
+- Both fresh system contracts passed. Ready chose one verified audit; missing closed with zero B writes. Both foreign receipts rejected and 17/17 prior preservation remains byte-checked.
 - Gremlin regenerated from exact changed bytes and unchanged tracked inventory hashes. The scoped extracted lab source and score-only replay are recorded with the study.
 
 ### Limitations and blocked checks
 
-- Lab only. The original #194–#196 and #200–#209 grades and local ridge and continuation archives retain their original pins. The full repository archive suite is left for hosted checks.
+- Lab only. The original #194–#196 and #200–#210 grades and local ridge and continuation archives retain their original pins. The full repository archive suite is left for hosted checks.
 
 ### Next steps
 
-- Leave this one draft open for Al. No further test, runtime repair, merge or deployment is assigned.
+- Return this one draft to Mitchell and Al. No additional test, repair, merge, deployment or Nabu publication is assigned.
 
 ## Use this ZIP in your repository
 
