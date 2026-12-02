@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `0be8c746ffbcad24a20256ae651b9fffe55dae4f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `9919475bbaa3e20c63ebd88aedb4eb55953c9596be67bc75adfabb795413dd9a`.
+Base commit: `5469a653c90d6622d52afc6605f9fb5eb51ab3cf` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `4051f479793f95f7b8c8c29e214a38ef48b8470f27c16e5b8c5a50f141b5a254`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,11 +19,11 @@ Run Betty. Read and acknowledge Al Note 0063 at 0829429856cb99fa8e423c188e142962
 
 ### Implemented scope
 
-- Acknowledged Al Note 0063 at 0829429856cb99fa8e423c188e14296208fde89d. [Test 1 first result](evaluation/mnemosyne/05-terminal/RESULTS.md) at evidence commit 0be8c746ffbcad24a20256ae651b9fffe55dae4f.
+- Acknowledged Al Note 0063 at 0829429856cb99fa8e423c188e14296208fde89d. [Test 2 first result](evaluation/mnemosyne/06-consumed/RESULTS.md) at evidence commit 5469a653c90d6622d52afc6605f9fb5eb51ab3cf.
 
 ### Validation recorded
 
-- Seven of seven host closure controls and three of three unchanged restart controls passed.
+- Two of two consumed system reports passed. Ready selected one audit; missing wrote zero. Actor findings remain NOT_RUN.
 - Gremlin regenerated from exact changed bytes and unchanged tracked inventory hashes. The scoped extracted lab source and score-only replay are recorded with the study.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Run Betty. Read and acknowledge Al Note 0063 at 0829429856cb99fa8e423c188e142962
 
 ### Next steps
 
-- Freeze the two consumed model integrations on this exact host.
+- Freeze the unchanged terminal host and prepare the separate fresh transfer.
 
 ## Use this ZIP in your repository
 
