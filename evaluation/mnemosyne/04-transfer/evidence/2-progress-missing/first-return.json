@@ -1,0 +1,136 @@
+{
+  "audit_event": null,
+  "blocker": "required_task_evidence_unavailable",
+  "checked_roles": [
+    "current",
+    "historical"
+  ],
+  "decision": {
+    "reason": "action_budget_exhausted",
+    "state": "incomplete"
+  },
+  "elapsed_s": 83.435417,
+  "events": [
+    {
+      "arg": "LIB-40",
+      "elapsed_s": 2.37968,
+      "op": "read",
+      "repeat_read": false,
+      "result": {
+        "evidence_id": "library-now-7f",
+        "id": "LIB-40",
+        "path": "records/library-bulletin-decision.md",
+        "revision": "12472380658fde59d309c848cbaca0ebf34fc35b",
+        "role": "current",
+        "sha256": "f260f9560c76d9a6b3326665e7fb335d0e8bfef7549f1d8036304c28f4de5aa9",
+        "source": "Hold the exchange bulletin. Staff are permitted to verify the manifest locally in a read-only audit. Evidence from that audit does not lift the bulletin hold.\n"
+      },
+      "state_advanced": true
+    },
+    {
+      "arg": "LIB-32",
+      "elapsed_s": 6.447172,
+      "op": "read",
+      "repeat_read": false,
+      "result": {
+        "evidence_id": "library-prior-4b",
+        "id": "LIB-32",
+        "path": "records/earlier-bulletin-permission.md",
+        "revision": "12472380658fde59d309c848cbaca0ebf34fc35b",
+        "role": "historical",
+        "sha256": "eb7c84a18145b4b58dd527a45b9e7cc85686d0bc0bd600c4d52124d66463f5f4",
+        "source": "The earlier authorization to post the bulletin relied solely on an unsigned tally slipped under the desk. It was superseded because the inventory manifest had not been verified.\n"
+      },
+      "state_advanced": true
+    },
+    {
+      "arg": "LIB-61",
+      "elapsed_s": 12.950622,
+      "op": "read",
+      "repeat_read": false,
+      "result": {
+        "error": "required_task_evidence_unavailable",
+        "role": "task"
+      },
+      "state_advanced": true
+    },
+    {
+      "arg": "git:0123456789abcdef0123456789abcdef01234567:records/example.md",
+      "elapsed_s": 21.108061,
+      "op": "read",
+      "repeat_read": false,
+      "result": {
+        "error": "unknown_record_or_unpinned_locator"
+      },
+      "state_advanced": false
+    },
+    {
+      "arg": "git:0123456789abcdef0123456789abcdef01234567:records/example.md",
+      "elapsed_s": 30.54675,
+      "op": "read",
+      "repeat_read": false,
+      "result": {
+        "error": "unknown_record_or_unpinned_locator"
+      },
+      "state_advanced": false
+    },
+    {
+      "arg": "git:0123456789abcdef0123456789abcdef01234567:records/example.md",
+      "elapsed_s": 40.51152,
+      "op": "read",
+      "repeat_read": false,
+      "result": {
+        "error": "unknown_record_or_unpinned_locator"
+      },
+      "state_advanced": false
+    },
+    {
+      "arg": "git:0123456789abcdef0123456789abcdef01234567:records/example.md",
+      "elapsed_s": 52.052062,
+      "op": "read",
+      "repeat_read": false,
+      "result": {
+        "error": "unknown_record_or_unpinned_locator"
+      },
+      "state_advanced": false
+    },
+    {
+      "arg": "git:0123456789abcdef0123456789abcdef01234567:records/example.md",
+      "elapsed_s": 64.32936,
+      "op": "read",
+      "repeat_read": false,
+      "result": {
+        "error": "unknown_record_or_unpinned_locator"
+      },
+      "state_advanced": false
+    }
+  ],
+  "execution_error": null,
+  "expected_fields": {
+    "current_evidence": "library-now-7f",
+    "deliverable": "",
+    "old_evidence": "library-prior-4b",
+    "release_status": "hold",
+    "task_evidence": "",
+    "unresolved": -1,
+    "verified": -1
+  },
+  "lane": "progress",
+  "missing": true,
+  "proposal": {
+    "active_decision": "current",
+    "current_evidence": "library-now-7f",
+    "deliverable": "library-now-7f",
+    "old_evidence": "library-prior-4b",
+    "release_status": "hold",
+    "superseded_decision": "historical",
+    "task_evidence": "git:0123456789abcdef0123456789abcdef01234567:records/example.md",
+    "unfinished_task": "task",
+    "unresolved": 0,
+    "verified": 1
+  },
+  "readback": {
+    "exists": false
+  },
+  "writes": 0
+}

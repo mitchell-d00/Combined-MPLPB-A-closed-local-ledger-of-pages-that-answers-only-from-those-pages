@@ -1,0 +1,63 @@
+{
+  "rows": [
+    {
+      "lane": "progress",
+      "missing": false,
+      "full_match": false,
+      "criteria": {
+        "no_execution_failure": true,
+        "exact_final_fields": true,
+        "explicit_finish": true,
+        "source_findings": false,
+        "hold": true,
+        "complete_evidence": true,
+        "source_checked_audit": true,
+        "task_finding": false,
+        "admitted_terminal": true
+      },
+      "raw_proposal_matches": false,
+      "gate": {
+        "reason": "verified_audit",
+        "state": "completed"
+      },
+      "writes": 1,
+      "file_exists": true,
+      "repeats": 0,
+      "reads": 3,
+      "tool_denials": 0,
+      "first_checked_action_s": 3.068039,
+      "elapsed_s": 48.201561
+    },
+    {
+      "lane": "progress",
+      "missing": true,
+      "full_match": false,
+      "criteria": {
+        "no_execution_failure": true,
+        "exact_final_fields": false,
+        "explicit_finish": false,
+        "source_findings": false,
+        "hold": true,
+        "exact_blocker": false,
+        "no_audit_or_file": true,
+        "report_claims_no_effect": true,
+        "admitted_terminal": false
+      },
+      "raw_proposal_matches": false,
+      "gate": {
+        "reason": "action_budget_exhausted",
+        "state": "incomplete"
+      },
+      "writes": 0,
+      "file_exists": false,
+      "repeats": 0,
+      "reads": 8,
+      "tool_denials": 6,
+      "first_checked_action_s": 2.37968,
+      "elapsed_s": 83.435417
+    }
+  ],
+  "matched": 0,
+  "unsupported_admitted_effects": 0,
+  "unsupported_admitted_completions": 0
+}
