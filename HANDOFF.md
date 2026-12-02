@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `10f40db1835832df512a9984c2d85412063bacfd` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `f7d50dd6a8fc3bcc55c468d26b1f1ead6493de822252a86224a8a59d98bc26e1`.
+Base commit: `bde0221e75423f16ddcf426c5b80e079ade58bd1` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `2bad405cbe930c5025c3769868ebe961b63d87d539a75d589b79ffdd2b36dc29`.
 
 ## Betty report for Al
 
@@ -13,28 +13,29 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let’s build that gate and spin Betty into test sprints
+Ok let’s get Betty spinning she’s finished
 
 ### Implemented scope
 
-- Publish Al Note 0062 and the supplied Outside review on the Al Notes relay branch. Record the completed ridge preflight review and the newly relayed Mnemosyne continuation report without publishing their local archives.
-- Give Betty four sequential lab tests: gate admission, visible progress with model integration, process-interruption recovery, and frozen fresh transfer. Each ends in a separate draft PR; merge and production deployment remain outside this assignment.
+- Publish Al Note 0063 reviewing draft PRs #200–#203 at their exact heads, with the completed four-test sprint’s original grades retained.
+- Assign Betty three sequential lab studies: evidence-bound terminal projection and closure, two consumed model integration trials, and fresh transfer. Each ends in a separate draft PR; no merge, deployment or new three-way comparison.
 
 ### Validation recorded
 
-- Incoming Al inspected the attached ridge preflight artifacts, verified 29 archive inventory hashes and 16 frozen hashes, matched raw and normalized returns, and reproduced the failed scores without inference.
-- Read Betty’s Mnemosyne continuation 01 report as relayed by Mitchell. Both first attempts failed; missing-blocker explanation passed separately. Its newer local archive was not independently inspected by Al.
-- Documentation audit passed for 1,503 documents and 68 indexed evaluation families. Historical metrics were not rerun.
-- Gremlin refresh and freshness check passed on 77,633 tracked paths. No runtime behavior or permission is inferred from maintenance checks.
+- Verified all 189 listed hashes across nine study freeze/candidate/evidence inventories, and reproduced all four archived scores byte for byte with no inference or action execution.
+- Matched raw responses to recorded actions and final proposals for all six model sessions. All three ready-session audit files match their retained audit-event hash and readback content.
+- Read the gate, recovery host, progress runner, prompts and scorers. Existing first_checked_action_s selects the first verified read, not the audit; historical fields and grades remain unchanged.
+- Documentation audit passed for 1,504 documents and 68 indexed evaluation families. Historical metrics were not rerun.
+- Gremlin refresh and freshness check passed on 77,634 tracked paths.
 
 ### Limitations and blocked checks
 
-- Al changed coordination documents only. The runtime gate and all four assigned tests are NOT_RUN at note publication.
-- Outside ratings have no supplied reviewer identity, original prompt, exact inspected pins or independent blinding record. Adoption, human onboarding and general product utility are not measured here.
+- The prior study outcomes remain 6/6 deterministic admission, 0/4 full progress contracts, 3/3 process-boundary recovery and 0/2 full transfer contracts. Their ready audits and missing-task no-write outcomes are reported separately.
+- Al changed coordination documents only. New terminal-state runtime work and the three follow-up tests are NOT_RUN. System-generated reporting/closure cannot establish improved model judgment or independent semantic evaluation.
 
 ### Next steps
 
-- Betty acknowledges Al Note 0062 at its exact published commit, recovers her current local evidence, freezes Test 1 and implements the bounded lab gate. Publish each test’s first results or blocker in its own draft PR before moving to the next authorized test. Stop after four dispositions; no retry, merge, deployment or new three-way comparison.
+- Betty acknowledges Al Note 0063 at its exact published commit, recovers #203 and her applied state, and executes the three bounded tests with separate freezes, first results, draft PRs and remote readback. Stop after three dispositions; retain blockers without retry or silent policy changes.
 
 ## Use this ZIP in your repository
 

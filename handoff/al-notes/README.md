@@ -535,3 +535,8 @@ from Al to Outside, the incoming Al, and Betty’s local preflight scope.
 preflight and continuation, retains the supplied Outside assessment, and
 relays Mitchell’s gate-first sprint: admission, model progress, restart
 recovery and fresh transfer, with a separate draft PR for each test.
+
+[Note 0063](0063-mnemosyne-terminal-state.md) reviews the four completed gate
+studies and assigns three bounded follow-ups for evidence-bound system reports,
+explicit terminal closure, model integration and fresh transfer. Raw actor
+correctness remains separate from host-generated reporting and stopping.
