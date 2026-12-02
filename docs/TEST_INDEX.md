@@ -611,3 +611,5 @@ Required exact-head gates rerun before merge; original strict-key failure retain
 [ESHU-01](../evaluation/archival-inspection/eshu-01/BETTY_NOTE.md). Two unsplit literal witnesses missed in normal Strict Ask and CLI. Exact supplied-span verification proved both. Three controls withheld.
 
 [ESHU-02](../evaluation/archival-inspection/eshu-02/BETTY_NOTE.md). Eshu-02 recovered both long positives in CLI and Chromium, kept all protected cases and completed one separately frozen transfer positive in both candidate lanes.
+
+[ESHU-03](../evaluation/archival-inspection/eshu-03/BETTY_NOTE.md). Eshu-03 matched review missed its gate. Both arms earned 4/6 exact judgments and used 16 reads. Exact citation sets improved from 3/6 to 6/6. All false completion claims withheld.
