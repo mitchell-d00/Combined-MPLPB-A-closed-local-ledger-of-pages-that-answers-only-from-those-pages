@@ -225,6 +225,11 @@
       "commit": "2469c04d174757575cb6d935c8f7b5487142309e",
       "path": "evaluation/archival-inspection/eshu-01/BETTY_NOTE.md",
       "sha256": "987cfa1010ed13e328814f111f7d3d0bb09e08ec33c2741a888010b2a8171a22"
+    },
+    "eshu-02-first-result": {
+      "commit": "914311ef873fc6a814dce6ead484b46dc960a4d6",
+      "path": "evaluation/archival-inspection/eshu-02/BETTY_NOTE.md",
+      "sha256": "f0ddac75a13dcae1cdf56633a935cafc0cbdc745f34ad3820ffb738176318b36"
     }
   },
   "events": [
@@ -1194,6 +1199,31 @@
       ],
       "assessment": {
         "status": "Two unsplit literal witnesses missed in normal Strict Ask and CLI. Exact supplied-span verification proved both. Three controls withheld."
+      }
+    },
+    {
+      "id": "ESHU-02",
+      "revision_id": "914311ef873fc6a814dce6ead484b46dc960a4d6",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:archival-inspection"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02T04:20:14Z",
+          "role": "first_result_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "eshu-02-first-result",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "eshu-02-first-result"
+      ],
+      "assessment": {
+        "status": "Eshu-02 recovered both long positives in CLI and Chromium, kept all protected cases and completed one separately frozen transfer positive in both candidate lanes."
       }
     }
   ],

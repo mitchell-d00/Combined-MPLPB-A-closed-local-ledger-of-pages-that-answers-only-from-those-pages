@@ -609,3 +609,5 @@ Required exact-head gates rerun before merge; original strict-key failure retain
 [SW01-D01–D11 and SW01-F01–F03](../evaluation/sweeps/01-visitor-entry/BETTY_NOTE.md). Sweeps visitor-entry wording, proof, eligibility and CLI/Chromium parity. The fresh packet has same-operator custody. Exact-head release checks are tracked on PR #185.
 
 [ESHU-01](../evaluation/archival-inspection/eshu-01/BETTY_NOTE.md). Two unsplit literal witnesses missed in normal Strict Ask and CLI. Exact supplied-span verification proved both. Three controls withheld.
+
+[ESHU-02](../evaluation/archival-inspection/eshu-02/BETTY_NOTE.md). Eshu-02 recovered both long positives in CLI and Chromium, kept all protected cases and completed one separately frozen transfer positive in both candidate lanes.
