@@ -43,6 +43,9 @@ def audit(root=ROOT):
     html = (root / "index.html").read_text()
     js_doc = (root / "JAVASCRIPT-API.md").read_text()
     readme = (root / "README.md").read_text()
+    from tools.verify_readme_quickstart import README_LINE_LIMIT
+    if len(readme.splitlines()) >= README_LINE_LIMIT:
+        problems.append(f"README.md must have fewer than {README_LINE_LIMIT} lines for the release quickstart")
     docs = (root / "docs/README.md").read_text()
     infra = (root / "docs/REPOSITORY_INFRASTRUCTURE.md").read_text()
     builder = (root / "tools/build_browser_runtime.py").read_text()

@@ -24,15 +24,9 @@ leave unresolved.
 
 ## Method note
 
-MPLPB freezes the test inputs, expected outcomes, and code revision before a
-comparison. It checks citations against the exact passage and source revision
-and verifies effects through separate readback of what changed. The original
-failure stays visible alongside the repair and rerun.
+MPLPB freezes the test inputs, expected outcomes, and code revision. It verifies exact citations and reads back effects separately. First failures stay visible alongside repairs and reruns.
 
-[Nisaba — Guide to the Method](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/)
-is Nabu’s reader guide to the method, papers, runnable tests, and retained
-results. [McPhetridge Method case study](docs/research/mcphetridge-method/README.md) ·
-[B-Tests harness and paper catalog](https://github.com/mitchell-d00/B-Tests)
+[Nisaba’s reader guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/) · [McPhetridge Method](docs/research/mcphetridge-method/README.md) · [B-Tests harness and papers](https://github.com/mitchell-d00/B-Tests)
 
 ## What can I do today?
 

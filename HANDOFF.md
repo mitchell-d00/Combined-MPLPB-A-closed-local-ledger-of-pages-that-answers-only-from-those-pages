@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `1dd8446daaa4ff2ffbbf54884f0dfeb310285de6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `efabc8a7bf20d7e77d9b603d57ef8abe621d6792a8c7193fbc77f9f1f0386339`.
+Base commit: `4fff091216a0a3ce19ce516c2867ea1523290400` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f57a634eec53850d01d73911ebe7045b3c6f96f90faec32e6a6a549fa869f666`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,32 +15,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Explicit to reader let’s let nadu do it and a note in method note on read me
-MPLPB freezes tests, verifies citations and effects, and preserves failures alongside repairs. The catalog
-So it’s explicit a guide that sorts it name it a new god that matches its aspect
-It can help and co too
+It links to this check and make sure the repo is healthy
 
 ### Implemented scope
 
-- Add a reader-facing Method note near the README entry routes. Link the original McPhetridge Method case study, the external B-Tests catalog, and the [Nisaba guide on Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/).
-- Nisaba organizes the method, papers, frozen tests, first results, repairs, and replays. Charon orients incoming sessions, Gremlin maps related work, and Chronos places decisions in order. Al, Betty, and Outside can follow the records appropriate to their work.
-- The public guide links the two McPhetridge archive additions and seven matching editions through B-Tests PR #9, and links the Gelhaus papers, supplied synthetic retest packet, and MPLPB responses at their verified B-Tests revision.
+- Restore the README length budget by compacting its Method note, with the Nisaba, McPhetridge Method and B-Tests links and the exact quickstart block preserved.
+- Use the existing release line limit in the PR infrastructure audit so the same violation is caught before merge.
 
 ### Validation recorded
 
-- Nabu source be80466d87719c46adece4d9ab36f7b0f15d95fa produced a byte-identical rebuild. Local HTML links, JSON and JavaScript parity, and searches for Nisaba’s retest and effect-readback topics passed.
-- Sites published public Nabu version 8. The home page, Nisaba guide, AI index, project JSON, and JavaScript catalog matched built bytes on public HTTPS readback.
-- The Combined MPLPB documentation audit and 19 focused documentation, handoff, and Gremlin tests passed locally.
+- The pinned Al Note 0061 resolved through GitHub’s file API and raw endpoint. The rendered link first returned HTTP 503 and later returned the correct page.
+- The main Pages run 46922564811 rejected the 185-line README. Its other twelve quickstart checks passed, and deployment was skipped.
+- The corrected README has 179 lines. Its command block matches main byte for byte. All thirteen existing clean-install checks passed using a locally built native ZIP.
+- The infrastructure audit passes on the candidate and rejects the earlier 185-line README when exercised against the preserved main text.
 
 ### Limitations and blocked checks
 
-- The guide and README update describe retained evidence. They record no new reader capability or benchmark run and confer no implementation or release authority.
-- The paper catalog update is reviewed in B-Tests PR #9. The Nabu guide links the exact catalog revision.
+- GitHub reported a separate active Actions and Webhooks incident during diagnosis. The Pages quickstart failure was measured separately.
+- Local quickstart and infrastructure checks certify the candidate inputs. Hosted exact-head checks and deployment readback remain separate.
 
 ### Next steps
 
-- Review the README candidate and its exact-head archive and regression checks before merging.
-- New sessions can use Nisaba to recover the test protocol, exact reported revision, first return, and replay evidence before acting within their authorized step.
+- Verify this corrective PR under the exact-head archive and regression gates, then check the deployed URL and release report after merge.
 
 ## Use this ZIP in your repository
 
