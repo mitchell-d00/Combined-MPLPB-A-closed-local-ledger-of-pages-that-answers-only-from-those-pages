@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-02.
 
+[Mnemosyne 0063 test 1](../evaluation/mnemosyne/05-terminal/RESULTS.md). Seven of seven host closure controls and three of three unchanged restart controls passed.
+
 [Mnemosyne 0062 test 4](../evaluation/mnemosyne/04-transfer/RESULTS.md). Fresh transfer gate missed, 0/2. Ready wrote one checked audit with incomplete findings; missing remained incomplete with zero writes.
 
 [Mnemosyne 0062 test 3](../evaluation/mnemosyne/03-restart/RESULTS.md). 3/3 expected process exits and recovery transitions. Zero false completions or duplicate writes.
