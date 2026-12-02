@@ -511,3 +511,7 @@ handoffs from Xaman Ek to Wepwawet to native proof.
 
 [Note 0058](0058-eshu-crossroads.md) starts Eshu with an unsplit-paragraph
 baseline, one repair at the measured stop, and fresh-session route recovery.
+
+[Note 0059](0059-unfamiliar-discovery-and-recovery-cost.md) records two
+follow-ups to *Rejection Without Erasure* on discovery from unfamiliar cues
+and the full cost of recovery after a route fails.

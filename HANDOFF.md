@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `5fa1d088768cb2fb74a92f16dc7e27c7e6047995` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b7fd2edc609b70e87d7b8df2832b83a14f52372b962b391ac5f9a2eaa346f1f2`.
+Base commit: `f53301e4b6f0eb67b54d053caa5c95f124116172` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5c17dc2e33b49e840b1a34070d4c2a9bbe21b91a0f54e3a6ed80f1a790875333`.
 
 ## Betty report for Al
 
@@ -13,25 +13,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Bens new paper kind of proves another human can pick up my work and continue it without me in room Note to self:
-Even someone stepping in from a completely separate, stateless setup without shared session history was able to pick up the public repo, pin revisions, run real probes against the code, and test where the boundaries hold or break. That backs up the core premise of putting rules in inspectable code and externalized artifacts rather than relying on a single ongoing chat or shared memory.
-At the same time, don't overread what that proves. Having runnable local checks and boundary tests on defined fixtures doesn't mean every open-ended continuity, provenance, or historical-reconstruction problem is solved—our own limits on narrow grammars, missed positives, and unrun head-to-head comparisons still stand. Keep the gates deterministic, keep the failures and denominators honest, and let the code and readbacks do the work rather than the story.
+Yes 1. Known-Link Traversal vs. Unfamiliar-Cue Discovery: Following an explicit link from Argus-01 to Janus-001 works cleanly when the structural relationship is already indexed. Whether a fresh reviewer or AI agent can reliably discover that dormant record from an unfamiliar, natural-language cue—without knowing the exact artifact ID or pre-linked index entry in advance—remains to be tested on a frozen, blinded benchmark.
+2. Recovery Cost: Measuring the exact read overhead, time, and operator effort required to reconstruct full decision context across an archival-scale ledger when a primary route fails.
 
 ### Implemented scope
 
-- [Picking up the work from outside](handoff/al-notes/README.md#m-subnote--picking-up-the-work-from-outside) records Mitchell’s note on another operator’s ability to run bounded tests from the public repository and retain evidence of both outcomes.
+- [Al Note 0059](handoff/al-notes/0059-unfamiliar-discovery-and-recovery-cost.md) records the unfamiliar-cue discovery and archival recovery cost proposals.
+- The original Argus result and Janus-001 proposed reuse are calibration evidence. The 22-check audit retains its identified-artifact scope.
 
 ### Validation recorded
 
-- Read the three supplied Gelhaus papers and checked their reported source pins, synthetic reproduction materials, and AI disclosures. The note records outside execution by Gelhaus with AI assistance.
+- Read Rejection Without Erasure v1.1 and verified the public B-Tests evidence index and the pinned Argus and Janus records.
 
 ### Limitations and blocked checks
 
-- A fully stateless cold start remains unverified in these papers. General continuity and historical reconstruction remain open. The private sorter batch was not publicly rerun, and the matched native comparison remains NOT_RUN.
+- Both proposed measurements are NOT_RUN. The prior audit measures exact recovery of identified artifacts. The note makes no discovery rate or recovery cost claim.
 
 ### Next steps
 
-- Keep revision pins, runnable fixtures, first outcomes, denominators and readbacks available for future outside runs.
+- Freeze and run blinded unfamiliar-cue discovery first. Use a separately frozen matched archive for recovery cost after a primary route fails.
 
 ## Use this ZIP in your repository
 
