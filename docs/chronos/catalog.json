@@ -230,6 +230,11 @@
       "commit": "914311ef873fc6a814dce6ead484b46dc960a4d6",
       "path": "evaluation/archival-inspection/eshu-02/BETTY_NOTE.md",
       "sha256": "f0ddac75a13dcae1cdf56633a935cafc0cbdc745f34ad3820ffb738176318b36"
+    },
+    "mnemosyne-0062-test-1": {
+      "commit": "c7a8ce3c75a506b90a024a1bfa433d0618372bf3",
+      "path": "evaluation/mnemosyne/01-admission/RESULTS.md",
+      "sha256": "7031d1cba26997183a783fc055a894f35963385a00ee6a47bb14a34569d2a6fd"
     }
   },
   "events": [
@@ -1224,6 +1229,31 @@
       ],
       "assessment": {
         "status": "Eshu-02 recovered both long positives in CLI and Chromium, kept all protected cases and completed one separately frozen transfer positive in both candidate lanes."
+      }
+    },
+    {
+      "id": "MNEMOSYNE-0062-TEST-1",
+      "revision_id": "c7a8ce3c75a506b90a024a1bfa433d0618372bf3",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:mnemosyne"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02",
+          "role": "first_result_committed",
+          "precision": "day",
+          "timezone": "UTC",
+          "basis_ref": "mnemosyne-0062-test-1",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "mnemosyne-0062-test-1"
+      ],
+      "assessment": {
+        "status": "6/6 deterministic transitions with zero unsupported completions and zero unauthorized audits."
       }
     }
   ],
