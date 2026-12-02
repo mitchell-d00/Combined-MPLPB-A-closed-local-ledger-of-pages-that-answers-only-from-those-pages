@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a87aa5af450d4bdbddc8cc64ccf4b3900e282026` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `d49d1fce8b8c557c5cdfb54206df31ca7f5846d08c63c354eefcd7d1f064b637`.
+Base commit: `e83578e0edef5d74ec610c84201e8ae9d08948d0` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `59ac32a64c14ed18c9ea4ed90e31d0ab057304935ee8795ab7312a90f9977e41`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,20 +19,19 @@ Run Betty. Read Al Note 0059 at 48e9f682. Outside owns the README and Nabu edits
 
 ### Implemented scope
 
-- Spin 1 freezes the pinned unfamiliar-cue archive, calibration, five cues, key digest, scorer and limits.
+- Spin 2 freezes a different archival-scale recovery packet, matched locator success and controlled miss views, and a shared authorized fall-back.
 
 ### Validation recorded
 
-- AL59-01 scored 6/6 exact record and revision hits, 4/6 verified positive dispositions, 0 false matches and 2/4 justified control withholds over 45 lookups.
-- First returns, costs, archive pin and exact resume command are retained in evaluation/archival-inspection/al59-discovery/BETTY_NOTE.md.
+- Spin 1 first returns were scored and preserved before this freeze. Two recovery cases and their evaluator key were checked from the frozen source revision. Working, miss, fallback and repeat accounting preflight passed.
 
 ### Limitations and blocked checks
 
-- Fresh model reviewers shared a read-only gateway by instruction. Human review is NOT_RUN. Live README and Nabu navigation were outside the measured archive.
+- The primary miss is controlled. Reviewers use the one pinned 471-record archive, with historical decisions cited at their own recorded revisions. Model reviewers only. Public README and Nabu work are managed separately.
 
 ### Next steps
 
-- Freeze and run the different archival recovery packet in its own draft.
+- Run four fresh counterbalanced reviewers. Retain primary failures, first answers and operation costs. Compare overhead only for matched complete contexts.
 
 ## Use this ZIP in your repository
 
