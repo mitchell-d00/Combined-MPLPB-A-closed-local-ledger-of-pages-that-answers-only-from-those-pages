@@ -544,3 +544,7 @@ correctness remains separate from host-generated reporting and stopping.
 [Note 0064](0064-mnemosyne-request-binding.md) assigns three bounded tests of
 request, contract and namespace binding: unchanged-host probes, one conditional
 class repair with recovery preservation, then fresh two-request integration.
+
+[Note 0065](0065-mnemosyne-read-order.md) assigns one frozen unchanged-host
+study of all six read orders in ready and missing cases, with uncertainty
+controls and a prospective state-based criterion. The #209 1/2 grade stands.

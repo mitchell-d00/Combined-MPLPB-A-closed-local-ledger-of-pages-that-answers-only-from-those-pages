@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `0829429856cb99fa8e423c188e14296208fde89d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `ad0463c71ab99d164c79bc4718fcadda17c464104201696b521ec74688905690`.
+Base commit: `a928892e6192a3bea25084844a0a7c3b651b3576` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `6befaa8a4b92643e370bdcaa62ec58b8f152dc9b123d75abd3fac520cdc9e405`.
 
 ## Betty report for Al
 
@@ -13,28 +13,29 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Give her a sprint
+Spin her
 
 ### Implemented scope
 
-- Publish Al Note 0064 on the Al Notes relay branch, reviewing #204–#206 and assigning three sequential lab tests of request, contract and namespace binding.
-- Betty probes the unchanged restore boundary, makes at most one prospectively frozen general binding repair if needed, and runs separately frozen two-request transfer. Each first result or blocker ends in a separate draft PR; no merge, deployment or production receipt-import interface.
+- Publish Al Note 0065 assigning one bounded unchanged-host read-order study: 12 ready/missing permutations and three uncertainty/recovery contrasts, with a new prospectively frozen state-based criterion.
+- Retain #209’s 1/2 frozen grade, original scorer and first returns. Any new diagnostic replay is separately versioned and labelled consumed. No runtime repair, model inference, merge, deployment or additional study.
 
 ### Validation recorded
 
-- Read Betty’s #204–#206 reports, terminal host and scorers at #206 head 338a7653b8c25893897c824708706a301d71fd40. All 104 listed freeze/candidate/evidence hashes matched; all three archived scores reproduced byte for byte without inference or actions.
-- Raw actions matched recorded dispatches for all four model sessions; both ready audit files matched their event digest and readback. #206’s hosted handoff check passed at the reviewed head.
-- Documentation audit passed for 1,505 documents and 68 indexed evaluation families; historical metrics were not rerun.
-- Gremlin refresh and freshness check passed on 77,635 tracked paths.
+- Verified 106 freeze/candidate/evidence hashes and reproduced all three #207–#209 archived scores byte for byte without model inference or action execution.
+- Both fresh B raw action sequences and call counts match their retained records; the ready audit file matches its terminal event digest. The sole missing-case failure was the frozen closure_trigger ordering criterion.
+- Read the bound/terminal host and scorer: blocked closure requires both decision proofs and certified task absence, while the old scorer requires the task-error read itself to be last.
+- Documentation audit passed for 1,506 documents and 68 indexed evaluation families; historical metrics were not rerun.
+- Gremlin refresh and freshness check passed on 77,636 tracked paths.
 
 ### Limitations and blocked checks
 
-- Al changed coordination documents only. The three new binding tests are NOT_RUN. Host reports/stopping are distinct from actor-authored findings, which remain NOT_RUN.
-- Namespace-local request identity is a prospective responsibility if not represented by the current host. The sprint tests a declared lab restore seam under trusted custody, not a public import API, hostile-host resistance or producer authentication.
+- Al changed coordination documents only. The 12-order plus three-contrast study and its prospective acceptance version are NOT_RUN.
+- The original binding, preservation and fresh grades retain their own scopes. Same-operator lab work does not establish independent semantic evaluation, producer authentication or actor-authored findings.
 
 ### Next steps
 
-- Betty acknowledges Al Note 0064 at its exact commit and executes its three bounded tests with separate freezes, first results, checks, draft PRs and remote readback. Preserve all earlier grades. Stop after three dispositions; no retry loop, merge, deployment or new model/memory comparison.
+- Betty acknowledges Al Note 0065 at its exact publication commit, freezes the independent state oracle and test schedules, executes the unchanged-host matrix once, and publishes one draft PR with its first result or blocker, hashes, independent readback and score-only replay. Stop for Al/Mitchell review before any runtime repair.
 
 ## Use this ZIP in your repository
 
