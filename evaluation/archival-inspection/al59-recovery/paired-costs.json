@@ -1,0 +1,102 @@
+{
+  "arms": {
+    "working": {
+      "cases": 4,
+      "exact_hits": 4,
+      "complete_contexts": 3,
+      "attempts": 16,
+      "record_reads": 12,
+      "searches": 4,
+      "failed_reads": 0,
+      "repeated_reads": 4,
+      "budget_stops": 0,
+      "bytes_delivered": 84216,
+      "elapsed_ns": 132463062641,
+      "gateway_ns": 193719771
+    },
+    "miss": {
+      "cases": 4,
+      "exact_hits": 4,
+      "complete_contexts": 2,
+      "attempts": 22,
+      "record_reads": 12,
+      "searches": 6,
+      "failed_reads": 4,
+      "repeated_reads": 4,
+      "budget_stops": 0,
+      "bytes_delivered": 88741,
+      "elapsed_ns": 155338765948,
+      "gateway_ns": 260371830
+    }
+  },
+  "pairs": [
+    {
+      "case": "R01",
+      "reviewers": [
+        "s1",
+        "s2"
+      ],
+      "comparable_complete_contexts": true,
+      "miss_minus_working": {
+        "attempts": 2,
+        "record_reads": 0,
+        "searches": 1,
+        "failed_reads": 1,
+        "repeated_reads": 0,
+        "budget_stops": 0,
+        "bytes_delivered": 2416,
+        "elapsed_ns": 6603233759,
+        "gateway_ns": 45160625
+      }
+    },
+    {
+      "case": "R02",
+      "reviewers": [
+        "s1",
+        "s2"
+      ],
+      "comparable_complete_contexts": false,
+      "miss_minus_working": null
+    },
+    {
+      "case": "R01",
+      "reviewers": [
+        "s3",
+        "s4"
+      ],
+      "comparable_complete_contexts": true,
+      "miss_minus_working": {
+        "attempts": 2,
+        "record_reads": 0,
+        "searches": 1,
+        "failed_reads": 1,
+        "repeated_reads": 0,
+        "budget_stops": 0,
+        "bytes_delivered": 2529,
+        "elapsed_ns": 2105283789,
+        "gateway_ns": 35389604
+      }
+    },
+    {
+      "case": "R02",
+      "reviewers": [
+        "s3",
+        "s4"
+      ],
+      "comparable_complete_contexts": false,
+      "miss_minus_working": null
+    }
+  ],
+  "matched_complete_pairs": 2,
+  "mean_matched_miss_minus_working": {
+    "attempts": 2.0,
+    "record_reads": 0.0,
+    "searches": 1.0,
+    "failed_reads": 1.0,
+    "repeated_reads": 0.0,
+    "budget_stops": 0.0,
+    "bytes_delivered": 2472.5,
+    "elapsed_ns": 4354258774.0,
+    "gateway_ns": 40275114.5
+  }
+}

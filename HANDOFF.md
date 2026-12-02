@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e83578e0edef5d74ec610c84201e8ae9d08948d0` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `59ac32a64c14ed18c9ea4ed90e31d0ab057304935ee8795ab7312a90f9977e41`.
+Base commit: `bdee30d3a7161c44535727128dbeed6ccb1153ec` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `6875e3fc4cdcb4a35abf75a9a97f8f01de81714968971d85a8473473f72d20c7`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -23,15 +23,16 @@ Run Betty. Read Al Note 0059 at 48e9f682. Outside owns the README and Nabu edits
 
 ### Validation recorded
 
-- Spin 1 first returns were scored and preserved before this freeze. Two recovery cases and their evaluator key were checked from the frozen source revision. Working, miss, fallback and repeat accounting preflight passed.
+- AL59-02 recovered all eight exact records. Complete frozen context was 3/4 working and 2/4 controlled miss. Across two complete matched pairs, recovery added two attempts, 2,472.5 payload bytes and 4.35 seconds on average.
+- First returns, costs, archive pin and exact resume command are retained in evaluation/archival-inspection/al59-recovery/BETTY_NOTE.md.
 
 ### Limitations and blocked checks
 
-- The primary miss is controlled. Reviewers use the one pinned 471-record archive, with historical decisions cited at their own recorded revisions. Model reviewers only. Public README and Nabu work are managed separately.
+- Model-only reviewers in a shared Cloud workspace. Two Eshu pairs could not enter the comparable-cost estimate under the frozen field matcher. Human active work was not measured. README and Nabu edits belong to Outside.
 
 ### Next steps
 
-- Run four fresh counterbalanced reviewers. Retain primary failures, first answers and operation costs. Compare overhead only for matched complete contexts.
+- Both spins are closed on their first measurements. Review the separate draft records and retain the original scoring limits.
 
 ## Use this ZIP in your repository
 
