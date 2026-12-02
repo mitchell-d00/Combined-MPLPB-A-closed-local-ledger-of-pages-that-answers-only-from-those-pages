@@ -1,6 +1,6 @@
 # MPLPB
 
-Last reviewed: 2026-11-30.
+Last reviewed: 2026-12-02.
 
 MPLPB keeps a local collection of documents and answers supported questions from
 their text. Each supported claim points back to a source passage. It is useful
@@ -38,6 +38,37 @@ against eligible source bytes at the cited revision. Native proof checks
 whether the passage supports the claim under the reader’s rules. Outside-world
 truth requires independent evidence.
 [Capabilities and limits](docs/MPLPB.md#answers-and-their-limits)
+
+## Pruning keeps the record
+
+In MPLPB, pruning rejects or withholds a candidate under its stated conditions.
+It does not mean erasing the source, failed experiment, decision reason or
+revision history. A failed result keeps its original grade. If the question,
+resources or prerequisites change, the retained path can be reconsidered under
+a new, explicitly scoped test.
+
+**You do not need an exact database anchor to begin recovering a decision.**
+Start with a project name, topic or purpose in
+[Nabu’s project index](https://nabu-observation-index.games-inc-5395.chatgpt.site/).
+Follow its evidence links to the original result and revision.
+[Gremlin](docs/gremlin/README.md) maps dependencies and revisit conditions;
+[Chronos](docs/chronos/README.md) supplies the timeline; the pinned
+[Janus possible-paths index](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md)
+records proposed reuse and the next experiment. Exact source pins are followed
+and verified along the route, rather than memorized before entry.
+
+Argus is a concrete example: its
+[original efficiency failure](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4613fc445afd3e8cafc79445a6ff59efadb46eb/evaluation/archival-inspection/argus-01/RESULTS.md)
+remains intact, while a separate
+[PR relationship watcher](docs/argus/README.md) was merged for another purpose.
+The [Eyes Open comparison records](evaluation/historical-experts/argus-deep-source-cap/RESULTS.md)
+are retained on main; the native option has its own
+[held draft and release decision](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/182).
+
+This project-navigation workflow is separate from Strict Ask’s finite answer
+rules. Finding or reconsidering an idea grants no source support or execution
+authority. [Pruning and recovery guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/pruning/)
+· [Public recoverability paper and replay package](https://github.com/mitchell-d00/B-Tests/tree/main/evaluation/rejection-without-erasure-2026-12-02)
 
 ## Try it in 30 seconds
 

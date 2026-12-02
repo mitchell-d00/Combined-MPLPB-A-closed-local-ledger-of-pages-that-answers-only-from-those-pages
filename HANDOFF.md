@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `fb1f3a3ac32848ac2795746f208a313d084f9368` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `6f6ffb2df5037b9b81f44d04d25f233574bb818dbb8ff11120c04bc2fac855f3`.
+Base commit: `a13da6d14cfa996d16e8625f649b335af4211f5a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5d5818e0919fe04c1455f1dea9e987223b55f5394f18180f061550555c208ea1`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,24 +15,33 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Fix the composer for this specific literal-location ambiguity. Return documentary_scope_ambiguous with zero answer claims and zero claim citations. Keep the ambiguity evidence in the diagnostic trace. Preserve the one-owner answer and exact citation, both Eshu recoveries, and existing checked partials for other question types. Rerun the unchanged frozen pair in CLI and Chromium. Extend the existing duplicate-owner regression to check claim and citation counts. Keep the original failed returns and require both lanes and the exact-head checks to pass before reconsidering release.
+strict deterministic ledgers struggle with: how to recover why a decision was made or reopen a dormant idea when environmental constraints change, without manually knowing exact database anchors in advance … mplpb don’t struggle with that make it explicit in Nabu and Readme explaining pruning
 
 ### Implemented scope
 
-- Keep verified literal-location ownership ambiguity in the documentary trace instead of creating answer claims.
+- Explain pruning as scoped rejection or withholding with retained sources, failures, decision reasons and revisions.
+- Document project/topic navigation without memorized database anchors, with Nabu, Gremlin, Chronos and the pinned Janus proposal.
+- Distinguish the original Argus efficiency failure, merged PR watcher, merged Eyes Open comparison records and held native Eyes Open option.
 
 ### Validation recorded
 
-- The Eshu-02 composer repair passed the unchanged frozen control in CLI and Chromium. The one-owner exact citation survived, and the two-owner ambiguity carried zero claims and citations with its diagnostic proof retained. Both Eshu recoveries and existing checked partials passed preservation.
-- 145 focused tests passed. Original failed returns and frozen inputs still match their digests. See evaluation/archival-inspection/eshu-02/release-control/COMPOSER_REPAIR.md.
+- Documentation inventory and retained-history audit passed for 1,503 documents and 72 evaluation families.
+- Nabu source build passed with 67 project records; pruning text agrees across HTML, llms.txt and JSON, all local links resolve, and a rebuild is byte-identical.
+- The browser JavaScript catalog finds pruning with ordinary topic phrases and retains the distinct Argus release statuses.
+- 19 focused documentation, handoff and Gremlin regression tests passed.
+- Gremlin refresh and freshness check passed for the 78,040-path snapshot.
+- The first Chronos check was unresolved in the shallow checkout. After fetching its 29 declared public revisions, refresh and check passed with current freshness and zero unresolved references.
 
 ### Limitations and blocked checks
 
-- Public synthetic replay. The earlier held transfer was unused in this repair. Release reconsideration requires the full hosted suite at the exact draft head.
+- Documentation and navigation update; no new reader capability or general historical-accuracy result is claimed.
+- Nabu publication has its own source revision and deployment verification.
+- Automatic approval review blocked pushing the prepared Nabu source update to its public main branch; that source commit is prepared locally and publication awaits explicit approval. Browser QA was unavailable; no preview or browser interaction was claimed.
 
 ### Next steps
 
-- Watch the full hosted #191 checks against main. Return the release disposition to Al and retain the original failed returns.
+- Obtain the required approval for the prepared Nabu public-source push and deployment; preserve its existing public audience.
+- Review and merge this documentation PR after its required checks; no reader runtime change is included.
 
 ## Use this ZIP in your repository
 
