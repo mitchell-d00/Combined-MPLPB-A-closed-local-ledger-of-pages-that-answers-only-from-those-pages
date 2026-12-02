@@ -151,6 +151,7 @@ class App:
 
     def sort_sources(self, data):
         from mplpb_work.sorter import DEFAULT_LIMITS, EXTENSIONS, sort_directory
+        from mplpb_work.sorter_excerpts import add_excerpt_review
 
         files = data.get('files')
         if not isinstance(files, list) or not 1 <= len(files) <= DEFAULT_LIMITS['files']:
@@ -158,6 +159,9 @@ class App:
         mode = data.get('mode', 'not-compared')
         if mode not in ('not-compared', 'compare'):
             raise ValueError('Choose whether to compare possible links.')
+        include_excerpts = data.get('include_long_excerpts', False)
+        if type(include_excerpts) is not bool:
+            raise ValueError('Long paragraph review requires a boolean option.')
         total = 0
         names = set()
         encoded_file_limit = 4 * ((DEFAULT_LIMITS['file_bytes'] + 2) // 3)
@@ -183,7 +187,8 @@ class App:
                 except UnicodeDecodeError as exc:
                     raise ValueError(f'Save {name} as UTF-8 text and try again.') from exc
                 (folder / name).write_bytes(raw)
-            return sort_directory(folder, mode=mode)
+            graph = sort_directory(folder, mode=mode)
+            return add_excerpt_review(folder, graph) if include_excerpts else graph
 
     def import_source(self, data):
         with self.chat_lock:

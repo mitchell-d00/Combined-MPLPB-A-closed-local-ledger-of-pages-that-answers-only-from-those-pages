@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-01.
+Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `30b1d14f1ac42b1422f52386befc7c335ff3da3e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `5d04a5444e9d4b0bcf2d15f566324f79d82468e4d9e77db8c608cf30a6dfbc9c`.
+Base commit: `c362f5cb3d6385d2008b8abbf38b29a77e1cc7b6` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `ce8d8f7d78422a7464431c5af1ac04d7e6910e963fb85d78e41331d131fcd876`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,40 +15,30 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Betty, start Sweeps for Shamash. Read Al Notes 0055 and 0056 in PR #128 at 506de860617986896242b0086dab81d68cdb674f. Verify the current released CLI and browser revision first. Preserve Billy’s original Outside score of 7/8.
+How can we fix this before I rebuttal For the sorter, you demonstrated a reproducible repair on a public fixture. The released sorter still skips the unsplit paragraph
 
-1. Run Sweeps-01 on Billy’s “From what time can visitors enter?” wording. Freeze a packet before editing. An opening-time-only record must produce a claim-free evidence withhold. A record with explicit visitor admission hours must answer with the exact cited start time and preserve conditions such as ticketed entry. Route the new wording to the existing admission verifier. Include park or gate hours, a different named place, ticketless entry, and conflicting or withdrawn evidence. Replay the existing Horae opening, admission, and fee cases. Check the CLI and browser.
-
-2. Start Xaman Ek as the reviewed question phrase map. Read the prior SQLite synonym graph, field-alias, and whole-question work before adding a new mechanism. For each phrase record the subject, requested relation, conditions, existing verifier, and a close contrast. Cover park hours, opening presents, street numbers and addresses, tune-in times, TV seasons and release dates, appointments, rescheduling, and replanning. Record where each case stops. A house number, a channel number, and a time need different evidence. Keep a proposed new appointment distinct from a confirmed change.
-
-3. After Sweeps-01, scope Wepwawet as a separate lab test. Give it the original question and a reviewed Xaman Ek suggestion. Have it produce an inspectable request for an existing rule, with every subject and condition accounted for. If a clause cannot be bound, show it as unresolved. Retain the original question for eligibility and let the native verifier decide support. Include the old trap where a unique phrase match leaves an extra time condition unresolved.
-
-4. Once the traces are stable, test one Eye link in a separate matched review. Compare traces alone with one pinned link to the decisive phrase-to-proof trace. Include a supported entry, the extra-time condition, competing labels, and a proposed reschedule. Require the same correct judgments and exact citations. Count total reads and when the reviewer reaches the decisive trace.
-
-Push Sweeps-01 as its own draft at the first measured result or exact blocker. Retain the first returns, hashes, revision pins, and verified resume command in the Betty Note. Freeze the candidate before opening fresh questions. Keep the reader, Wepwawet, and Eye results on their own records. Use the regular release checks and verify the deployed Shamash path for any qualifying product merge.
+Do it
 
 ### Implemented scope
 
-- [Sweeps-01 protocol and Betty Note](evaluation/sweeps/01-visitor-entry/BETTY_NOTE.md) freeze the visitor-entry wording repair before product changes.
-- Read Al Notes 0055 and 0056 at 506de860617986896242b0086dab81d68cdb674f and retain Billy’s Outside 7/8.
-- Only ordinary whole-question interpretation changes. The existing admission verifier, citation path and eligibility checks are reused.
+- Shamash preview and JSON export show exact UTF-8 excerpts when a physical paragraph exceeds the Sorter V1 statement length limit.
+- The supplemental review records the native graph digest and each exact source byte range. It grants no answer authority.
+- The base sorter graph and its existing API and CLI behavior are preserved. The hosted Chromium smoke covers the normal preview and download path.
 
 ### Validation recorded
 
-- Verified origin/main and the successful Pages release at bd1a1f96568f5066b9d420b16461389cd59c5e7e, the published ZIP’s integrity and the live browser HTML’s digest.
-- Sweeps development 3/11 released CLI to 11/11 candidate; released Chromium 2/6 to 6/6. Zero unsupported completions or execution failures on scoreable returns.
-- Seven Horae-01 contracts, three CLI explanations, seven Horae-02 contracts and five Horae-02B contracts match. Initial invocation problems are staged separately from first returns.
-- The pushed candidate 264326c544a9bec6bcc5bb3b2577802039617cc1 was archived and checked before first fresh. Its extracted runtime matched 3/3 held CLI outcomes. All 58 focused tests passed.
-- The first hosted evidence head reported missing department ownership and an out-of-date Gremlin map. Added the responsible department and refreshed the generated map without reader changes.
+- 131 focused tests passed for excerpts, sorter contracts, desktop API and browser bridge.
+- The UI script and browser transport checks passed.
+- Focused controls checked byte continuity across Unicode and CRLF input, graph parity in both modes, the excerpt cap, the statement length boundary and changed source rejection.
 
 ### Limitations and blocked checks
 
-- Fresh is same-operator in persistent local custody. Independent review and off-workspace custody are NOT_RUN. Xaman Ek, Wepwawet and Eye use separate lab records.
+- The legacy sorter still reports its statement budget limit. The excerpts support manual review.
+- The reported 40.17% historical explicit coverage on Gelhaus’s private 64-record corpus has no verified post-repair measurement.
 
 ### Next steps
 
-- Verify the exact PR #185 head on the full hosted suite and verify deployed Shamash if released.
-- Continue Xaman Ek on a separate lab branch.
+- Verify all hosted checks on the exact candidate before release, then confirm the live Shamash preview and downloaded source bytes.
 
 ## Use this ZIP in your repository
 
