@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `48e9f682e1b16fe9ca490c97cba0a6c5d1c33d41` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `9c7f8dab1b47de0130ef975289fa3a0d8eedc1fd8891870e44f385eace481c0c`.
+Base commit: `2ed49fdff94d7955da78e919dcd92ad0ac08c218` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `54edca8b99b03385c0903cda2c026341bec7578bbb16ee7034198947c6d92e3b`.
 
 ## Betty report for Al
 
@@ -13,27 +13,24 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-•  re-entry time, repeated explanation, lost tasks, source fidelity, correct-deliverable rate under matched conditions
-•  paraphrase reach vs source-boundary discipline
-•  historical reconstruction vs passage location
-•  longitudinal feasibility for assistive continuity
-•  comparative trials against strong conventional baselines and modern agent memory ad to goals in this sprint let’s call the sprint set Mnemosyne
+yiu can note the Al switch in all notes Betty is doing
 
 ### Implemented scope
 
-- [Al Note 0060](handoff/al-notes/0060-mnemosyne-continuity-goals.md) adds Mnemosyne to Al’s goals with distinct measures and matched comparisons.
+- Publish [Al Note 0061](handoff/al-notes/0061-al-to-outside-and-betty-preflight.md) on the Al Notes branch and link it from the notes index. Record the Al-to-Outside switch and Mitchell’s relay to the incoming Al.
+- Record the scope of Betty’s local-only interface preflight while keeping its test materials and outputs in her workspace.
 
 ### Validation recorded
 
-- Verified the discovery and recovery notes at the exact heads of #194 and #195. The notes retain the first grades, the subset used for matched costs, and the unmeasured human effort.
+- GitHub readback confirmed draft #196 at 336272229a3a359d9a0a664eb02bbda204f5e9a0. The review of its runner and first returns confirmed that no arm produced the required audit file.
 
 ### Limitations and blocked checks
 
-- The new Mnemosyne comparisons remain NOT_RUN. Earlier frozen outcomes keep their original scope.
+- This is a coordination note. Betty’s preflight was in progress and its result was unobserved.
 
 ### Next steps
 
-- Freeze a fresh re-entry comparison with agreed evidence requirements and matched conventional and agent-memory arms.
+- Incoming Al checks the pinned result and reviews Betty’s next report when Mitchell relays it.
 
 ## Use this ZIP in your repository
 

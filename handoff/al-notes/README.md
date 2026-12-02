@@ -527,3 +527,6 @@ and the full cost of recovery after a route fails.
 
 [Note 0060](0060-mnemosyne-continuity-goals.md) names Mnemosyne and records
 the continuity measures, matched comparison goals, and prior checkpoints.
+
+[Note 0061](0061-al-to-outside-and-betty-preflight.md) records the transition
+from Al to Outside, the incoming Al, and Betty’s local preflight scope.
