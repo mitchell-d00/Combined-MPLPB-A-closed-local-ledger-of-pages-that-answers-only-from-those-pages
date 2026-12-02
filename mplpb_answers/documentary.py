@@ -340,12 +340,18 @@ def compose(index,max_passages,max_chars):
         and closures[0]['proposition'].get('question_completion_rule')=='explicit_source_date_relations_v1')
     literal_completion=literal_completion or date_completion
     if literal_completion:proofs=closures
+    literal_owner_ambiguity = goals[0]['kind'] == 'literal_location' and any(
+        p['proposition'].get('eligible_source_ambiguity') for p in proofs
+    )
     for goal in goals:
         matches=[p for p in proofs if _relevant(goal,p,index.question)]
         status={'question':goal['question'],'kind':goal['kind'],'status':'unresolved'}
         if goal['kind'] in {'explicit_cause','resource_support','wording_comparison','wording_shared','temporal_statement','literal_location','date_inventory'}:
-            if matches:status['status']='supported_source_assertion' if literal_completion else 'checked_relationship_scope_partial'
-            if goal['kind']=='literal_location' and any(p['proposition'].get('eligible_source_ambiguity') for p in matches):ambiguous=True
+            if literal_owner_ambiguity:
+                ambiguous = True
+                status['eligible_source_ambiguity'] = True
+            elif matches:
+                status['status']='supported_source_assertion' if literal_completion else 'checked_relationship_scope_partial'
             if goal['kind']=='date_inventory':
                 for p in matches:
                     for role in p['proposition']['unresolved_roles']:missing.append(role+': date relationship is missing, competing or calendar-ambiguous in this source.')
@@ -384,8 +390,11 @@ def compose(index,max_passages,max_chars):
                 if re.search(r'\b(?:canceled|cancelled|withdrawn|retracted|corrected|denied)\b',q,re.I) and any(terms(q)&terms(p['proposition']['object_text']) for p in matches):
                     e=kernel.citation(record,body_text(record.body_html),a,b)
                     if e not in alternatives:alternatives.append(e)
-        for proof in matches:
-            if proof not in selected:selected.append(proof)
+        # An ambiguous owner answers no part of a literal-location request.
+        # Keep the checked proofs in the obligation trace below.
+        if not literal_owner_ambiguity:
+            for proof in matches:
+                if proof not in selected:selected.append(proof)
         if status['status'] not in {'supported_source_assertion','supported_documentary_context'}:
             reason=('Exact requested identity/object and actual arrangement, dispatch and receipt are not established by a reported instruction.' if goal['kind']=='reported_instruction'
                     else 'Exact requested argument, reference, qualification, or complete contrary-evidence search is not established.')
@@ -428,7 +437,23 @@ def compose(index,max_passages,max_chars):
         for e in c['citations']:
             s={'id':e['source_id'],'path':e['path'],'hash':e['hash']}
             if s not in sources:sources.append(s)
-    return {'kind':kind,'code':'contradictory_passages_pruned' if admission.counter_did_not_fit and conflict else 'reader_budget_exceeded' if admission.counter_did_not_fit or admission.blocked and not all_supported else 'documentary_statement_conflict' if conflict else 'documentary_scope_ambiguous' if ambiguous else 'supported_documentary_assertion' if all_supported else 'partial_documentary_evidence' if claims else 'documentary_assertion_not_established',
+    if literal_owner_ambiguity:
+        code = 'documentary_scope_ambiguous'
+    elif admission.counter_did_not_fit and conflict:
+        code = 'contradictory_passages_pruned'
+    elif admission.counter_did_not_fit or admission.blocked and not all_supported:
+        code = 'reader_budget_exceeded'
+    elif conflict:
+        code = 'documentary_statement_conflict'
+    elif ambiguous:
+        code = 'documentary_scope_ambiguous'
+    elif all_supported:
+        code = 'supported_documentary_assertion'
+    elif claims:
+        code = 'partial_documentary_evidence'
+    else:
+        code = 'documentary_assertion_not_established'
+    return {'kind':kind,'code':code,
             'text':text,'claims':claims,'sources':sources,'missing':missing,'answer_supported':all_supported,
             'verification':{'structural':bool(claims),'semantic':kernel.VERSION,'truth_verified':False,'independence_verified':False},
             'documentary_support':{'schema':VERSION,'original_question':index.question,'profile':index.profile.name,

@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c94a7197a92dffe30a35a66976156cf6d6e7de6f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `55bd5a9e6f757b6d66c98e3dba177c26530d975109a0c545e17749c0d40ee8c6`.
+Base commit: `c8733e621f7fd4c96557af61b134f8002e874123` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `c5fb46c8270c7a041c53bb134f0d0bec5ae996a87629d348ed937cde1bdab3df`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,24 +15,23 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Freeze one release control for #191. Start with one eligible exact witness, then add a second eligible document containing the same words outside the selected passage pack. Require an exact cited answer in the first case and a claim-free withhold in the second. Run it in CLI and Chromium, then run the full checks on the exact head targeting main.
+Fix the composer for this specific literal-location ambiguity. Return documentary_scope_ambiguous with zero answer claims and zero claim citations. Keep the ambiguity evidence in the diagnostic trace. Preserve the one-owner answer and exact citation, both Eshu recoveries, and existing checked partials for other question types. Rerun the unchanged frozen pair in CLI and Chromium. Extend the existing duplicate-owner regression to check claim and citation counts. Keep the original failed returns and require both lanes and the exact-head checks to pass before reconsidering release.
 
 ### Implemented scope
 
-- Run the frozen one-owner then two-owner release control against the unchanged Eshu-02 candidate. Send #191 through the full existing hosted suite targeting main.
+- Keep verified literal-location ownership ambiguity in the documentary trace instead of creating answer claims.
 
 ### Validation recorded
 
-- Eshu-02 release verification held. Both lanes passed the one-owner exact citation, then detected the second eligible owner outside the selected pack and withheld completion, but retained one claim and citation. The frozen claim-free control failed.
-- Both corpus snapshots and exact ranked packs were reproduced from sealed pages. The duplicate had zero selected windows. See evaluation/archival-inspection/eshu-02/release-control/BETTY_NOTE.md.
+- Extended the existing duplicate-owner regression. It exposed two surviving claims on the pre-repair checkout. The original CLI and Chromium control returns remain pinned.
 
 ### Limitations and blocked checks
 
-- Release control failed after native ambiguity detection. The software checks are tracked on the exact #191 head. The same-operator held transfer and previous study grades remain separate.
+- The source candidate is pinned before replay. Exact-head Actions and release review are pending.
 
 ### Next steps
 
-- Hold #191 in draft and retain first results. Al can review the claim-retention gap in documentary composition after the exact-head check results.
+- Replay the unchanged frozen pair and Eshu recoveries from the candidate. Run the existing checked-partial preservation tests and full exact-head checks.
 
 ## Use this ZIP in your repository
 

@@ -39,7 +39,17 @@ class TextLocationTests(unittest.TestCase):
 
     def test_two_source_owners_and_profile_restriction_stop(self):
         q='Which source contains the exact words "the tide turns"?'
-        self.assertFalse(self.answer(['If the tide turns.','The words the tide turns are copied.'],q)['answer_supported'])
+        result = self.answer(['If the tide turns.', 'The words the tide turns are copied.'], q)
+        self.assertEqual(result['kind'], 'clarify')
+        self.assertEqual(result['diagnostic']['code'], 'documentary_scope_ambiguous')
+        self.assertFalse(result['answer_supported'])
+        self.assertEqual(len(result['claims']), 0)
+        self.assertEqual(sum(len(claim['citations']) for claim in result['claims']), 0)
+        self.assertEqual(result['sources'], [])
+        obligation = result['documentary_support']['obligations'][0]
+        self.assertTrue(obligation['eligible_source_ambiguity'])
+        self.assertTrue(obligation['evidence_proof_sha256'])
+        self.assertEqual(obligation['evidence_claim_indices'], [])
         self.assertFalse(self.answer(['If the tide turns.'],q,profile=PROFILES['external'])['answer_supported'])
 
     def test_literal_presence_cannot_answer_an_execution_question(self):
