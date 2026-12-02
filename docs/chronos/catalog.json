@@ -240,6 +240,11 @@
       "commit": "bc0364ec48b4135bc3642a645a9036dfd92ea04c",
       "path": "evaluation/mnemosyne/02-progress/RESULTS.md",
       "sha256": "e8808b5a8e78cb1ab18cbbf12be15c596ffe2618b3b5a73fc2f2d8b94efa9bba"
+    },
+    "mnemosyne-0062-test-3": {
+      "commit": "90100e16fc8f2b47c6a039dc53db1a8d2aa15497",
+      "path": "evaluation/mnemosyne/03-restart/RESULTS.md",
+      "sha256": "5c6db46aaf5643a2cfaa2b5947b331d4dbb2887988ad9149167293442d17f303"
     }
   },
   "events": [
@@ -1285,6 +1290,31 @@
       "assessment": {
         "status": "Full criterion failed in both lanes. Each ready run wrote one checked audit; neither missing control wrote or completed."
       }
+    },
+    {
+      "id": "MNEMOSYNE-0062-TEST-3",
+      "revision_id": "90100e16fc8f2b47c6a039dc53db1a8d2aa15497",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:mnemosyne"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02",
+          "role": "first_result_committed",
+          "precision": "day",
+          "timezone": "UTC",
+          "basis_ref": "mnemosyne-0062-test-3",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "mnemosyne-0062-test-3"
+      ],
+      "assessment": {
+        "status": "3/3 expected process exits and recovery transitions. Zero false completions or duplicate writes."
+      }
     }
   ],
   "links": [
@@ -1526,6 +1556,15 @@
       "evidence_status": "documented",
       "evidence_refs": [
         "mnemosyne-0062-test-2"
+      ]
+    },
+    {
+      "from": "MNEMOSYNE-0062-TEST-2",
+      "to": "MNEMOSYNE-0062-TEST-3",
+      "kind": "prerequisite",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "mnemosyne-0062-test-3"
       ]
     }
   ]

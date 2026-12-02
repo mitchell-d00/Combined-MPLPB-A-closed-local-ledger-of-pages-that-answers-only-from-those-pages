@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-02.
 
+[Mnemosyne 0062 test 3](../evaluation/mnemosyne/03-restart/RESULTS.md). 3/3 expected process exits and recovery transitions. Zero false completions or duplicate writes.
+
 [Mnemosyne 0062 test 2](../evaluation/mnemosyne/02-progress/RESULTS.md). Full criterion failed in both lanes. Each ready run wrote one checked audit; neither missing control wrote or completed.
 
 [Mnemosyne 0062 test 1](../evaluation/mnemosyne/01-admission/RESULTS.md). 6/6 deterministic transitions with zero unsupported completions and zero unauthorized audits.

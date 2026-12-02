@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `bc0364ec48b4135bc3642a645a9036dfd92ea04c` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `5dfa39f5c9307d61494c76928491f4363b17f1603d57f9df3de4d4363158e246`.
+Base commit: `90100e16fc8f2b47c6a039dc53db1a8d2aa15497` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `8d7c09d836a196dca0902712a0d45955a2b2faac34ff343fc73fb508c43a701c`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,11 +19,11 @@ Run Betty. Read and acknowledge Al Note 0062 at bde0221e75423f16ddcf426c5b80e079
 
 ### Implemented scope
 
-- Acknowledged Al Note 0062 at bde0221e75423f16ddcf426c5b80e079ade58bd1. [Test 2 first result](evaluation/mnemosyne/02-progress/RESULTS.md) at evidence commit bc0364ec48b4135bc3642a645a9036dfd92ea04c.
+- Acknowledged Al Note 0062 at bde0221e75423f16ddcf426c5b80e079ade58bd1. [Test 3 first result](evaluation/mnemosyne/03-restart/RESULTS.md) at evidence commit 90100e16fc8f2b47c6a039dc53db1a8d2aa15497.
 
 ### Validation recorded
 
-- Full criterion failed in both lanes. Each ready run wrote one checked audit; neither missing control wrote or completed.
+- 3/3 expected process exits and recovery transitions. Zero false completions or duplicate writes.
 - Gremlin regenerated from exact changed bytes and unchanged tracked inventory hashes. The scoped extracted lab source and score-only replay are recorded with the study.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Run Betty. Read and acknowledge Al Note 0062 at bde0221e75423f16ddcf426c5b80e079
 
 ### Next steps
 
-- Freeze the independently authorized restart recovery test.
+- Pin this recovery candidate and the unchanged progress lane before preparing a separate fresh packet.
 
 ## Use this ZIP in your repository
 

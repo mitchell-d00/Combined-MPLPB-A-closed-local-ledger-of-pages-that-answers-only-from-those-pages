@@ -1,0 +1,14 @@
+{
+  "before_audit": {
+    "baseline": ["state_not_recovered",0,false],
+    "candidate": ["verified_reads_restored","incomplete","completed",1,1,true,null]
+  },
+  "durable_output": {
+    "baseline": ["unbound_output",0,true],
+    "candidate": ["reconciled_output","incomplete","completed",1,0,true,"audit_already_present"]
+  },
+  "partial_output": {
+    "baseline": ["unbound_output",0,true],
+    "candidate": ["uncertain_output","incomplete","incomplete",0,0,true,"audit_uncertain"]
+  }
+}
