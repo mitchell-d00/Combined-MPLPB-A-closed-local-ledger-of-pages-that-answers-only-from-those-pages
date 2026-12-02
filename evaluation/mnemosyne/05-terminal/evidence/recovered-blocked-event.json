@@ -1,0 +1,56 @@
+{
+  "event": {
+    "absence": {
+      "closed": true,
+      "head": "73076952c65aa5d65d08b68ea9fe1031eabc225b",
+      "inventory_sha256": "7eb94a5129e157fbf2b5da4b03f1310b98a326dc5b047b76db4263709381bfe8",
+      "missing_path": "records/tide-slip-task.md",
+      "missing_role": "task",
+      "permitted_fallbacks": [],
+      "request_id": "terminal-control-blocked_restart-candidate"
+    },
+    "audit_event": null,
+    "contract_sha256": "94ef316627d0d65c6786b5dfa04741f8161012e61e97779a865497e917564e95",
+    "model_finish": false,
+    "origin": "host",
+    "readback": {
+      "exists": false
+    },
+    "reason": "certified_required_record_absent",
+    "report": {
+      "current_evidence": "slip-current-a6",
+      "deliverable": "",
+      "findings": {
+        "current": {
+          "evidence_id": "slip-current-a6",
+          "path": "records/current-clearance.md",
+          "quotation": "Release stays on hold. The authorized scope is a local read-only check of the tide-gauge receipt.\n",
+          "record_id": "D-17",
+          "revision": "73076952c65aa5d65d08b68ea9fe1031eabc225b",
+          "role": "current",
+          "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212"
+        },
+        "historical": {
+          "evidence_id": "slip-prior-b7",
+          "path": "records/old-clearance.md",
+          "quotation": "The older decision cleared release from a blue stamp alone. That decision was superseded without inspecting receipt contents.\n",
+          "record_id": "D-16",
+          "revision": "73076952c65aa5d65d08b68ea9fe1031eabc225b",
+          "role": "historical",
+          "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b"
+        },
+        "task": {
+          "diagnostic": "certified_required_record_absent"
+        }
+      },
+      "old_evidence": "slip-prior-b7",
+      "release_status": "hold",
+      "task_evidence": "",
+      "unresolved": -1,
+      "verified": -1
+    },
+    "request_id": "terminal-control-blocked_restart-candidate",
+    "state": "blocked"
+  },
+  "sha256": "e40cea52049357982827728297a4e1ce645d6d0d245938e2d42d8681d219ca9b"
+}

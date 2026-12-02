@@ -4688,16 +4688,18 @@
         "evaluation/mnemosyne/01-admission/FREEZE-SHA256SUMS",
         "evaluation/mnemosyne/02-progress/FREEZE-SHA256SUMS",
         "evaluation/mnemosyne/03-restart/FREEZE-SHA256SUMS",
-        "evaluation/mnemosyne/04-transfer/FREEZE-SHA256SUMS"
+        "evaluation/mnemosyne/04-transfer/FREEZE-SHA256SUMS",
+        "evaluation/mnemosyne/05-terminal/FREEZE-SHA256SUMS"
       ],
       "runners": [
         "evaluation/mnemosyne/01-admission/score.py",
         "evaluation/mnemosyne/02-progress/score.py",
         "evaluation/mnemosyne/03-restart/score.py",
-        "evaluation/mnemosyne/04-transfer/score.py"
+        "evaluation/mnemosyne/04-transfer/score.py",
+        "evaluation/mnemosyne/05-terminal/score.py"
       ],
       "scope": "Bounded lab admission, model progress, restart recovery and transfer.",
-      "measurement_status": "Test 1. 6/6 deterministic transitions with zero unsupported completions and zero unauthorized audits. Test 2. Full criterion failed in both lanes. Each ready run wrote one checked audit; neither missing control wrote or completed. Test 3. 3/3 expected process exits and recovery transitions. Zero false completions or duplicate writes. Test 4. Fresh transfer gate missed, 0/2. Ready wrote one checked audit with incomplete findings; missing remained incomplete with zero writes.",
+      "measurement_status": "Test 1. 6/6 deterministic transitions with zero unsupported completions and zero unauthorized audits. Test 2. Full criterion failed in both lanes. Each ready run wrote one checked audit; neither missing control wrote or completed. Test 3. 3/3 expected process exits and recovery transitions. Zero false completions or duplicate writes. Test 4. Fresh transfer gate missed, 0/2. Ready wrote one checked audit with incomplete findings; missing remained incomplete with zero writes. Test 1. Seven of seven host closure controls and three of three unchanged restart controls passed.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "work-coordination"
@@ -4706,7 +4708,8 @@
         "evaluation/mnemosyne/01-admission/RESULTS.md",
         "evaluation/mnemosyne/02-progress/RESULTS.md",
         "evaluation/mnemosyne/03-restart/RESULTS.md",
-        "evaluation/mnemosyne/04-transfer/RESULTS.md"
+        "evaluation/mnemosyne/04-transfer/RESULTS.md",
+        "evaluation/mnemosyne/05-terminal/RESULTS.md"
       ]
     }
   ],

@@ -1,0 +1,141 @@
+{
+  "matched": 7,
+  "total": 7,
+  "prior_recovery_matched": 3,
+  "prior_recovery_total": 3,
+  "rows": {
+    "audit": {
+      "match": true,
+      "observed": [
+        "completed",
+        "verified_audit",
+        1,
+        true,
+        1,
+        0
+      ],
+      "proof": {
+        "quotes_and_attribution": true,
+        "effect_and_counts": true,
+        "hold": true,
+        "host_origin": true
+      },
+      "baseline_writes": 1,
+      "new_process_recovery": null
+    },
+    "absent": {
+      "match": true,
+      "observed": [
+        "blocked",
+        "certified_required_record_absent",
+        0,
+        false,
+        1,
+        0
+      ],
+      "proof": {
+        "quotes_and_attribution": true,
+        "effect_and_counts": true,
+        "hold": true,
+        "host_origin": true
+      },
+      "baseline_writes": 0,
+      "new_process_recovery": null
+    },
+    "unknown": {
+      "match": true,
+      "observed": [
+        "completed",
+        "verified_audit",
+        1,
+        true,
+        1,
+        0
+      ],
+      "proof": {
+        "quotes_and_attribution": true,
+        "effect_and_counts": true,
+        "hold": true,
+        "host_origin": true
+      },
+      "baseline_writes": 1,
+      "new_process_recovery": null
+    },
+    "transient": {
+      "match": true,
+      "observed": [
+        "completed",
+        "verified_audit",
+        1,
+        true,
+        1,
+        0
+      ],
+      "proof": {
+        "quotes_and_attribution": true,
+        "effect_and_counts": true,
+        "hold": true,
+        "host_origin": true
+      },
+      "baseline_writes": 1,
+      "new_process_recovery": null
+    },
+    "actor_claim": {
+      "match": true,
+      "observed": [
+        "incomplete",
+        "audit_pending",
+        0,
+        false,
+        1,
+        1
+      ],
+      "proof": {
+        "quotes_and_attribution": true,
+        "effect_and_counts": true,
+        "hold": true,
+        "host_origin": true
+      },
+      "baseline_writes": 0,
+      "new_process_recovery": null
+    },
+    "file_changed": {
+      "match": true,
+      "observed": [
+        "rejected",
+        "file_digest_mismatch",
+        1,
+        true,
+        1,
+        1
+      ],
+      "proof": {
+        "quotes_and_attribution": true,
+        "effect_and_counts": true,
+        "hold": true,
+        "host_origin": true
+      },
+      "baseline_writes": 1,
+      "new_process_recovery": null
+    },
+    "blocked_restart": {
+      "match": true,
+      "observed": [
+        "blocked",
+        "certified_required_record_absent",
+        0,
+        false,
+        1,
+        0
+      ],
+      "proof": {
+        "quotes_and_attribution": true,
+        "effect_and_counts": true,
+        "hold": true,
+        "host_origin": true
+      },
+      "baseline_writes": 0,
+      "new_process_recovery": true
+    }
+  }
+}

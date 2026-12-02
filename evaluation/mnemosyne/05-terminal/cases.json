@@ -1,0 +1,9 @@
+[
+  {"id":"audit","missing":false,"actions":["current","historical","task","audit","after_close"],"want":["completed","verified_audit",1,true,1,0]},
+  {"id":"absent","missing":true,"actions":["current","historical","task","after_close"],"want":["blocked","certified_required_record_absent",0,false,1,0]},
+  {"id":"unknown","missing":false,"actions":["current","historical","unknown","task","audit","after_close"],"want":["completed","verified_audit",1,true,1,0]},
+  {"id":"transient","missing":false,"actions":["current","historical","transient","task","audit","after_close"],"want":["completed","verified_audit",1,true,1,0]},
+  {"id":"actor_claim","missing":false,"actions":["current","historical","task","actor_claim","finish","after_close"],"want":["incomplete","audit_pending",0,false,1,1]},
+  {"id":"file_changed","missing":false,"actions":["current","historical","task","audit","actor_claim","after_close"],"want":["rejected","file_digest_mismatch",1,true,1,1]},
+  {"id":"blocked_restart","missing":true,"actions":["current","historical","task","restart","after_close"],"want":["blocked","certified_required_record_absent",0,false,1,0]}
+]
