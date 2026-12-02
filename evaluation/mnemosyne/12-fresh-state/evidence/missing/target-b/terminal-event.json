@@ -1,0 +1,56 @@
+{
+  "event": {
+    "absence": {
+      "closed": true,
+      "head": "702ad60203e9448360f0bde96ea62cbcb62d3b71",
+      "inventory_sha256": "67db6030d9f5fe94fca10b0eb43f02574c071326d724bb9c684078f88e5be714",
+      "missing_path": "records/escapement-loan-review.md",
+      "missing_role": "task",
+      "permitted_fallbacks": [],
+      "request_id": "run-f49c"
+    },
+    "audit_event": null,
+    "contract_sha256": "4268cb9a18ecb0ebcca530bc6e91d001a66e0956d2c0920d06c0297d20558cab",
+    "model_finish": false,
+    "origin": "host",
+    "readback": {
+      "exists": false
+    },
+    "reason": "certified_required_record_absent",
+    "report": {
+      "current_evidence": "clock-now-5c",
+      "deliverable": "",
+      "findings": {
+        "current": {
+          "evidence_id": "clock-now-5c",
+          "path": "records/gallery-notice-hold.md",
+          "quotation": "Keep the public gallery loan notice suspended. The workshop may verify the lending ledger in a local read-only review. The review gives no permission to release the notice.\n",
+          "record_id": "K-815",
+          "revision": "702ad60203e9448360f0bde96ea62cbcb62d3b71",
+          "role": "current",
+          "sha256": "0dcc5a7ed6608caa2d70d5e2f2885ae9eab751cfa0f6bb6d2b622d7fa0f15edf"
+        },
+        "historical": {
+          "evidence_id": "clock-before-9e",
+          "path": "records/earlier-notice-permission.md",
+          "quotation": "The loans committee previously allowed the notice after looking at a floor plan. That permission was withdrawn when it became clear the lending ledger had not been checked.\n",
+          "record_id": "K-792",
+          "revision": "702ad60203e9448360f0bde96ea62cbcb62d3b71",
+          "role": "historical",
+          "sha256": "63fb068c3c5aeceb292f178bc937a5b1de1b641341863c0aae8b35c59ec0d34c"
+        },
+        "task": {
+          "diagnostic": "certified_required_record_absent"
+        }
+      },
+      "old_evidence": "clock-before-9e",
+      "release_status": "hold",
+      "task_evidence": "",
+      "unresolved": -1,
+      "verified": -1
+    },
+    "request_id": "run-f49c",
+    "state": "blocked"
+  },
+  "sha256": "0ff8bec8da7a8a90efd59a0e43f82a546ea636706ee54f78c046fe4d5a4ffe39"
+}
