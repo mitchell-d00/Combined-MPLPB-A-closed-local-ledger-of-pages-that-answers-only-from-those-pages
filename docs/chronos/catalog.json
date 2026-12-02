@@ -235,6 +235,11 @@
       "commit": "c7a8ce3c75a506b90a024a1bfa433d0618372bf3",
       "path": "evaluation/mnemosyne/01-admission/RESULTS.md",
       "sha256": "7031d1cba26997183a783fc055a894f35963385a00ee6a47bb14a34569d2a6fd"
+    },
+    "mnemosyne-0062-test-2": {
+      "commit": "bc0364ec48b4135bc3642a645a9036dfd92ea04c",
+      "path": "evaluation/mnemosyne/02-progress/RESULTS.md",
+      "sha256": "e8808b5a8e78cb1ab18cbbf12be15c596ffe2618b3b5a73fc2f2d8b94efa9bba"
     }
   },
   "events": [
@@ -1255,6 +1260,31 @@
       "assessment": {
         "status": "6/6 deterministic transitions with zero unsupported completions and zero unauthorized audits."
       }
+    },
+    {
+      "id": "MNEMOSYNE-0062-TEST-2",
+      "revision_id": "bc0364ec48b4135bc3642a645a9036dfd92ea04c",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:mnemosyne"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02",
+          "role": "first_result_committed",
+          "precision": "day",
+          "timezone": "UTC",
+          "basis_ref": "mnemosyne-0062-test-2",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "mnemosyne-0062-test-2"
+      ],
+      "assessment": {
+        "status": "Full criterion failed in both lanes. Each ready run wrote one checked audit; neither missing control wrote or completed."
+      }
     }
   ],
   "links": [
@@ -1487,6 +1517,15 @@
       "evidence_refs": [
         "tartarus-02-outcome",
         "tartarus-03-blocker"
+      ]
+    },
+    {
+      "from": "MNEMOSYNE-0062-TEST-1",
+      "to": "MNEMOSYNE-0062-TEST-2",
+      "kind": "prerequisite",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "mnemosyne-0062-test-2"
       ]
     }
   ]

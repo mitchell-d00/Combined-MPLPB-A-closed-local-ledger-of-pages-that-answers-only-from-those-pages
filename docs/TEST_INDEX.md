@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-02.
 
+[Mnemosyne 0062 test 2](../evaluation/mnemosyne/02-progress/RESULTS.md). Full criterion failed in both lanes. Each ready run wrote one checked audit; neither missing control wrote or completed.
+
 [Mnemosyne 0062 test 1](../evaluation/mnemosyne/01-admission/RESULTS.md). 6/6 deterministic transitions with zero unsupported completions and zero unauthorized audits.
 
 [Eye sprint 07 — One link to the evidence](../evaluation/eye-sprint/07-one-link/RESULTS.md). Inline met the frozen gate and beat traces alone on total reads. Combined reads were 18 for traces, 19 for full Eye, and 12 for inline.
