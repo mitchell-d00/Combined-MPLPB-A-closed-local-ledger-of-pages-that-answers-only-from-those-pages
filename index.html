@@ -41,6 +41,11 @@ html[data-view="chat"] .shell{grid-template-columns:1fr}html[data-view="chat"] .
   </form>
   <p id="sorter-status" role="status"></p>
   <ul id="sorter-preview" aria-label="Source excerpts"></ul>
+  <details id="sorter-long-review" hidden>
+    <summary>Long paragraph excerpts</summary>
+    <p class="small">Exact excerpts for review. Import the original file to use its text as a source.</p>
+    <ul id="sorter-long-excerpts"></ul>
+  </details>
   <ul id="sorter-links" aria-label="Possible links"></ul>
 </details>
 <details id="collection-workshop" class="panel"><summary>Build and search your MPLPB collections</summary><p class="small"><strong>Start with your own material.</strong> Create or choose a collection, then add a source. Paste text or choose a UTF-8 text or Markdown file to import it locally. Review the source before asking about it.</p><p class="small"><strong>Find new sources.</strong> Use the web search controls or send <code>search TOPIC</code> in Chat. General web crawling uses your configured backend. MPLPB checks imported sources for eligibility before using them.</p><form id="collection-form" class="workshop"><input id="collection-name" aria-label="New collection name" placeholder="Dinosaurs, computing history…" maxlength="80" required><button type="submit">Create MPLPB</button><button id="collection-reset" type="button">Reset selected collection</button></form><details id="collection-manager"><summary>Clear saved MPLPBs</summary><p class="small">Select one or more of your collections below. Clearing removes their sources and chats from the active workspace. Local archives are retained, so this does not reclaim all browser storage. Bundled examples are preserved.</p><div id="collection-clear-choices"></div><div class="actions"><button id="collection-clear-selected" type="button">Clear selected MPLPBs</button><button id="collection-clear-all" type="button">Clear all my collections</button></div></details><details><summary>General web crawler settings</summary><p class="small">General web search and crawling run on your configured backend. Topic queries go to that server and its search provider. The access token stays in memory and is not saved to chat.</p><label for="crawler-url">Hosted crawler URL</label><input id="crawler-url" type="url" placeholder="https://your-crawler.workers.dev/crawl"><label for="crawler-token">Crawler access token</label><input id="crawler-token" type="password" autocomplete="off"><button id="crawler-save" type="button">Save crawler URL</button></details><form id="web-search-form" class="workshop"><input id="web-search-query" aria-label="Web search query" placeholder="Search the web for a topic" maxlength="160" required><button type="submit">Search web ↗</button><button id="wiki-search" type="button">Crawl topic and build MPLPB</button></form><form id="source-form" class="source-form"><label for="source-title">Source title and scope</label><input id="source-title" maxlength="200" required placeholder="Exact topic title"><label for="source-url">Public HTTPS URL (optional when supplying text)</label><input id="source-url" type="url" maxlength="2000" placeholder="https://…"><label for="source-file">Choose a local text or Markdown file</label><input id="source-file" type="file" accept=".txt,.md,text/plain,text/markdown"><label for="source-text">Source text (paste or read from a file)</label><textarea id="source-text" maxlength="100000" placeholder="Text you supply is saved in your local collection."></textarea><button id="source-import" type="submit">Import into selected MPLPB</button></form><div id="collection-status" class="status-line" role="status"></div><button id="review-imported" type="button" hidden>Review imported source</button></details>
@@ -444,12 +449,16 @@ function bindSorter(){
  const form=$('sorter-form'),input=$('sorter-files'),compare=$('sorter-compare');
  const run=$('sorter-run'),download=$('sorter-download'),status=$('sorter-status'),preview=$('sorter-preview'),next=$('sorter-import');
  const proposals=$('sorter-links');
+ const longReview=$('sorter-long-review'),longExcerpts=$('sorter-long-excerpts');
  function clear(){
    if(download.hasAttribute('href'))URL.revokeObjectURL(download.href);
    download.removeAttribute('href');
    download.hidden=next.hidden=true;
    status.textContent='';
    preview.replaceChildren();
+   longReview.hidden=true;
+   longReview.open=false;
+   longExcerpts.replaceChildren();
    proposals.replaceChildren();
  }
  input.addEventListener('change',clear);
@@ -465,14 +474,35 @@ function bindSorter(){
        throw Error('Choose 1 to 64 files, up to 1 MiB per file and 8 MiB total.');
      }
      status.textContent='Preparing review…';
-     const graph=await post('/api/sorter/preview',{files:await Promise.all(files.map(sorterBytes)),mode:compare.checked?'compare':'not-compared'});
+     const report=await post('/api/sorter/preview',{
+       files:await Promise.all(files.map(sorterBytes)),
+       mode:compare.checked?'compare':'not-compared',include_long_excerpts:true
+     });
+     const graph=report.graph??report;
      const links=graph.edges.filter(edge=>edge.comparison_only);
      status.textContent=`${graph.sources.length} files reviewed · ${links.length} possible links. No files were added to a collection.`;
-     if(!graph.complete)status.textContent+=` Review incomplete (${graph.limits_or_exclusions.join(', ')}).`;
+     if(!graph.complete)status.textContent+=` Statement review incomplete (${graph.limits_or_exclusions.join(', ')}).`;
      for(const item of graph.nodes.filter(node=>node.kind==='statement').slice(0,8)){
        const row=document.createElement('li');
        row.textContent=item.span.path+' · '+item.span.text;
        preview.append(row);
+     }
+     const excerpts=report.long_paragraph_review;
+     if(excerpts){
+       status.textContent+=` ${excerpts.excerpts.length} long paragraph excerpts available.`;
+       if(excerpts.limits_or_exclusions.length)status.textContent+=' Long paragraph review reached its excerpt limit.';
+       for(const {span} of excerpts.excerpts){
+         const row=document.createElement('li');
+         const location=document.createElement('p'),quote=document.createElement('blockquote');
+         location.className='small';
+         location.textContent=`${span.path} · bytes ${span.byte_start}–${span.byte_end}`;
+         quote.className='text';
+         quote.textContent=span.text;
+         row.append(location,quote);
+         longExcerpts.append(row);
+       }
+       longReview.hidden=excerpts.excerpts.length===0;
+       longReview.open=!longReview.hidden;
      }
      const byId=new Map(graph.nodes.map(node=>[node.id,node.span.path]));
      for(const edge of links.slice(0,4)){
@@ -481,7 +511,7 @@ function bindSorter(){
        row.textContent=files.join(' · ')+' — '+edge.evidence_note;
        proposals.append(row);
      }
-     download.href=URL.createObjectURL(new Blob([JSON.stringify(graph,null,2)+'\n'],{type:'application/json'}));
+     download.href=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)+'\n'],{type:'application/json'}));
      download.hidden=next.hidden=false;
    }catch(error){status.textContent='Could not prepare review. '+error.message;}
    finally{input.disabled=compare.disabled=run.disabled=false;}

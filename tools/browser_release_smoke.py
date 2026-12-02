@@ -123,7 +123,7 @@ def verify_sorter_workflow(page):
         'Studio revision.md': b'Record-ID: SORT-201\n\nThe opening date was revised.\n',
     }
     samples[DOCUMENT_JOURNEY_FILE['name']] = DOCUMENT_JOURNEY_FILE['buffer']
-    page.locator('#sorter-workshop summary').click()
+    page.locator('#sorter-workshop > summary').click()
     page.locator('#sorter-files').set_input_files({
         'name': 'Unsupported.pdf', 'mimeType': 'application/pdf', 'buffer': b'%PDF-sample',
     })
@@ -151,6 +151,37 @@ def verify_sorter_workflow(page):
     assert graph['comparison_performed'] and graph['assessment']['answer_supported'] is False
     expect(page.locator('#record-count')).to_have_text(record_count)
     expect(page.locator('#corpus')).to_have_value(corpus)
+
+    prefix = 'Accession Date: 1895-04-18.\r\n\r\n'
+    oversized = 'Start of long paragraph. ' + 'é𐐀' * 4001 + ' End of long paragraph.'
+    raw = (prefix + oversized).encode('utf-8')
+    page.locator('#sorter-files').set_input_files({
+        'name': 'Long paragraph.txt', 'mimeType': 'text/plain', 'buffer': raw,
+    })
+    page.get_by_role('button', name='Preview files').click()
+    expect(page.locator('#sorter-preview')).to_contain_text('Accession Date: 1895-04-18', timeout=60_000)
+    expect(page.locator('#sorter-long-excerpts')).to_contain_text('Start of long paragraph.')
+    expect(page.locator('#sorter-long-excerpts')).to_contain_text('End of long paragraph.')
+    with page.expect_download() as download:
+        page.get_by_role('link', name='Download review JSON').click()
+    report = json.loads(download.value.path().read_text())
+    graph = report['graph']
+    review = report['long_paragraph_review']
+    assert graph['complete'] is False and 'statement_character_budget' in graph['limits_or_exclusions']
+    assert graph['sources'][0]['raw_sha256'] == 'sha256:' + sha256(raw).hexdigest()
+    assert review['graph_sha256'] == graph['graph_sha256']
+    assert not review['limits_or_exclusions']
+    cursor = len(prefix.encode('utf-8'))
+    for excerpt in review['excerpts']:
+        span = excerpt['span']
+        assert span['byte_start'] == cursor and span['source_sha256'] == graph['sources'][0]['raw_sha256']
+        assert raw[cursor:span['byte_end']].decode('utf-8') == span['text']
+        assert excerpt['kind'] == 'long_paragraph_excerpt' and excerpt['assessment']['answer_supported'] is False
+        cursor = span['byte_end']
+    assert cursor == len(raw), 'Long paragraph excerpts omitted bytes'
+    expect(page.locator('#record-count')).to_have_text(record_count)
+    print(f'BROWSER LONG PARAGRAPH: {len(oversized)} characters and {cursor - len(prefix.encode("utf-8"))} exact UTF-8 bytes', flush=True)
+
     page.get_by_role('button', name='Add a source to my collection').click()
     expect(page.locator('#collection-workshop')).to_have_js_property('open', True)
     print('BROWSER SORTER: excerpts, possible links, exact upload digests, download and explicit import path passed', flush=True)

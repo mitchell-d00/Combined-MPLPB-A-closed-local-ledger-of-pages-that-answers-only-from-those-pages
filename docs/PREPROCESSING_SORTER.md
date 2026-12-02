@@ -1,6 +1,6 @@
 # Offline candidate preprocessing sorter
 
-Last reviewed: 2026-12-01.
+Last reviewed: 2026-12-02.
 
 Package role: [how this part fits Combined MPLPB](PACKAGE_GUIDE.md#sort-and-import). Raw-text sorting creates reversible candidates or retired snapshots, never automatic answer evidence.
 
@@ -17,6 +17,13 @@ UTF-8 text or Markdown files. The picker accepts up to 1 MiB per file and
 possible links between files** to compare the selected sources. Download
 the JSON review for the full observations, proposals and exact source spans.
 Use **Add a source to my collection** to review and import an original file.
+
+If a paragraph exceeds the sorter's statement limit, Shamash shows its original
+text under **Long paragraph excerpts**, with UTF-8 byte ranges. These excerpts
+are for manual review. Each has up to 1,024 characters, and a review includes up
+to 256 excerpts and reports when more were available. The JSON download includes
+the original sorter report under `graph` and a separately hashed
+`long_paragraph_review`. Statement extraction still reports its budget limit.
 
 ## Run both modes on identical inputs
 
