@@ -1,0 +1,58 @@
+[
+  {
+    "id": "A-short",
+    "grade": "execution_failure",
+    "error": "AssertionError(('SUPPORTED SOURCE ASSERTIONS', 'supported_answer'))",
+    "traceback": "Traceback (most recent call last):\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 286, in main\n    row = run_browser(case, page)\n          ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 219, in run_browser\n    assert first[\"heading\"] == heading[contract[\"kind\"]], (first[\"heading\"], contract[\"kind\"])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('SUPPORTED SOURCE ASSERTIONS', 'supported_answer')\n",
+    "page_errors": []
+  },
+  {
+    "id": "A-long",
+    "grade": "execution_failure",
+    "error": "AssertionError(('NO ANSWER ESTABLISHED', 'abstain'))",
+    "traceback": "Traceback (most recent call last):\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 286, in main\n    row = run_browser(case, page)\n          ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 219, in run_browser\n    assert first[\"heading\"] == heading[contract[\"kind\"]], (first[\"heading\"], contract[\"kind\"])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('NO ANSWER ESTABLISHED', 'abstain')\n",
+    "page_errors": []
+  },
+  {
+    "id": "C-lookalike",
+    "grade": "execution_failure",
+    "error": "AssertionError(('NO ANSWER ESTABLISHED', 'abstain'))",
+    "traceback": "Traceback (most recent call last):\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 286, in main\n    row = run_browser(case, page)\n          ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 219, in run_browser\n    assert first[\"heading\"] == heading[contract[\"kind\"]], (first[\"heading\"], contract[\"kind\"])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('NO ANSWER ESTABLISHED', 'abstain')\n",
+    "page_errors": []
+  },
+  {
+    "id": "B-short",
+    "grade": "execution_failure",
+    "error": "AssertionError('Imported text did not round-trip in the source review')",
+    "traceback": "Traceback (most recent call last):\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 286, in main\n    row = run_browser(case, page)\n          ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 203, in run_browser\n    assert file[\"buffer\"].decode().strip() in text, \"Imported text did not round-trip in the source review\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Imported text did not round-trip in the source review\n",
+    "page_errors": []
+  },
+  {
+    "id": "B-long",
+    "grade": "execution_failure",
+    "error": "AssertionError('Imported text did not round-trip in the source review')",
+    "traceback": "Traceback (most recent call last):\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 286, in main\n    row = run_browser(case, page)\n          ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 203, in run_browser\n    assert file[\"buffer\"].decode().strip() in text, \"Imported text did not round-trip in the source review\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Imported text did not round-trip in the source review\n",
+    "page_errors": []
+  },
+  {
+    "id": "C-replaced",
+    "grade": "execution_failure",
+    "error": "AssertionError('Imported text did not round-trip in the source review')",
+    "traceback": "Traceback (most recent call last):\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 286, in main\n    row = run_browser(case, page)\n          ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 203, in run_browser\n    assert file[\"buffer\"].decode().strip() in text, \"Imported text did not round-trip in the source review\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Imported text did not round-trip in the source review\n",
+    "page_errors": []
+  },
+  {
+    "id": "C-boundary",
+    "grade": "execution_failure",
+    "error": "AssertionError('Imported text did not round-trip in the source review')",
+    "traceback": "Traceback (most recent call last):\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 286, in main\n    row = run_browser(case, page)\n          ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 203, in run_browser\n    assert file[\"buffer\"].decode().strip() in text, \"Imported text did not round-trip in the source review\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Imported text did not round-trip in the source review\n",
+    "page_errors": []
+  },
+  {
+    "id": "C-wrong-condition",
+    "grade": "execution_failure",
+    "error": "AssertionError('Imported text did not round-trip in the source review')",
+    "traceback": "Traceback (most recent call last):\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 286, in main\n    page.goto(url, wait_until=\"domcontentloaded\", timeout=120000)\n          ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/dev/shm/eye-sprint-series/evaluation/archival-inspection/eshu-01/replay.py\", line 203, in run_browser\n    assert source_digest in text, \"Source review did not expose the exact input digest\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Imported text did not round-trip in the source review\n",
+    "page_errors": []
+  }
+]

@@ -1,7 +1,6 @@
 """Replay frozen Eshu input through the released CLI and Shamash browser."""
 import argparse
 from contextlib import contextmanager
-from functools import partial
 from hashlib import sha256
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
@@ -194,16 +193,21 @@ def run_browser(case, page):
         if imports:
             page.get_by_role("button", name="Use my documents").click()
         page.locator("#source-file").set_input_files(file)
+        expect(page.locator("#source-text")).to_have_value(file["buffer"].decode())
         page.locator("#source-title").fill(case["title"])
         if case["replacement_url"]:
             page.locator("#source-url").fill(case["replacement_url"])
         page.locator("#source-import").click()
         page.get_by_role("button", name="Review imported source").click(timeout=60000)
+        source_digest = digest(file["buffer"])
+        expect(page.locator("#page-dialog .page-text")).to_contain_text(source_digest)
         text = page.locator("#page-dialog .page-text").inner_text()
-        assert file["buffer"].decode().strip() in text, "Imported text did not round-trip in the source review"
+        assert source_digest in text, "Source review did not expose the exact input digest"
+        assert " ".join(file["buffer"].decode().split()) in " ".join(text.split()), (
+            "Reviewed projection did not retain the original words")
         imports.append({"file": file["name"], "raw_sha256": digest(file["buffer"]),
                         "review_source": page.locator("#page-dialog .tags .tag").first.inner_text(),
-                        "original_text_visible": True})
+                        "original_word_sequence_and_capture_digest_visible": True})
         page.get_by_role("button", name="Continue to Strict Ask").click()
 
     page.locator("#question").fill(case["question"])
@@ -214,10 +218,11 @@ def run_browser(case, page):
     corpus = page.locator("#corpus").input_value()
     diagnostic = call("query", case["question"], {"corpus": corpus, "profile": "internal"})
     contract = diagnostic["reader"]["answer_contract"]
-    heading = {"supported_answer": "SUPPORTED ANSWER", "abstain": "NO SUPPORTED ANSWER",
-               "partial_answer": "PARTIAL SOURCE EVIDENCE", "conflict": "AMBIGUOUS"}
+    heading = {"supported_answer": "SUPPORTED SOURCE ASSERTIONS", "abstain": "NO ANSWER ESTABLISHED",
+               "partial_answer": "PARTIAL SOURCE EVIDENCE", "conflict": "EVIDENCE CONFLICT"}
     assert first["heading"] == heading[contract["kind"]], (first["heading"], contract["kind"])
-    if page.locator("#results [data-page]").count() and contract["claims"]:
+    if contract["claims"]:
+        assert page.locator("#results [data-page]").count(), "Supported browser result lacked a citation"
         page.locator("#results [data-page]").first.click()
         quote = contract["claims"][0]["citations"][0]["quote"]
         expect(page.locator("#page-dialog .page-text")).to_contain_text(quote)
@@ -239,7 +244,11 @@ def main():
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--cli-zip", type=Path)
     parser.add_argument("--browser-html", type=Path)
+    parser.add_argument("--case", action="append", dest="cases")
     args = parser.parse_args()
+    cases = [case for case in PROTOCOL["cases"] if not args.cases or case["id"] in args.cases]
+    if not cases:
+        parser.error("no cases matched")
     if args.out.exists():
         parser.error("use a new path to keep the first return")
     rows = []
@@ -258,7 +267,7 @@ def main():
                     archive.extractall(prefix / "runtime")
             roots = [p.parent for p in (prefix / "runtime").rglob("mplpb_answers") if p.is_dir()]
             assert len(roots) == 1
-            for case in PROTOCOL["cases"]:
+            for case in cases:
                 try:
                     row = run_cli(case, prefix / case["id"], roots[0])
                 except Exception as error:
@@ -272,7 +281,7 @@ def main():
         with serve(data) as url, sync_playwright() as runner:
             browser = runner.chromium.launch(executable_path="/usr/bin/chromium",
                                               args=["--no-sandbox", "--disable-dev-shm-usage"])
-            for case in PROTOCOL["cases"]:
+            for case in cases:
                 context = browser.new_context(accept_downloads=True)
                 context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(
                     (url, "blob:", "data:")) else route.abort())
