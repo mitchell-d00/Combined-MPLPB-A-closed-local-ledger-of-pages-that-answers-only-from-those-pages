@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `d5d528b951df0f4afc9647d4a103f630c492d9ef` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `dc4cc39aa5ad8da64d2a56b40cdc6f2890223e04140a9c7eb0e5a60688c1c6cf`.
+Base commit: `0a3630115409dd4832eef5b80babdd1ac1ebc605` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `57ae048360eb8c4244b6396b191a969d04a522ec1e93b68e265d55cad35616c2`.
 
 ## Betty report for Al
 
@@ -13,34 +13,30 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Tie it to Nabu and the paths too a turn tracker on Nabu would be cool
+Give Betty her next spin
 
 ### Implemented scope
 
-- Publish Imp — Incremental Mapping Process as a current turn card and retained handoff record in the Al Notes relay; connect players, collaborators and the built-in cast to exact evidence pins.
-- Build the public Nabu turn tracker with a home card, four path links, path-filtered history, cast list and independently dated JSON snapshot. This repository retains the method/card; Nabu Sites retains website source. No live session monitor or automatic dispatch.
-- Record Mitchell’s further direction: “And I’ll let you finish before we spin her again Al”. Check Betty’s returned #210; mark Mitchell as holding the decision turn and leave Betty stopped. No new Betty assignment.
-- Document blind observer boundaries: Imp receives only approved neutral receipts; private content stays outside its inputs and the public site. Actual role isolation and blind enforcement remain unimplemented.
+- Publish Al Note 0067: one fresh ready/missing model pair on #210’s unchanged bound host, using a prospectively frozen evidence-state criterion. Two first attempts and one draft disposition; no runtime repair or retry.
+- Update the Imp repository card to authorized/awaiting acknowledgment. Refresh Nabu’s separately published public snapshot to that state; do not infer that Betty is working or that a result exists. Sites source/deployment records retain that publication separately.
 
 ### Validation recorded
 
-- Fetched #210 at de2aa7524a577db0c8da0791f54eed63729b8100; read protocol, oracle, runner, schedules and first returns. Verified all 28 new freeze/evidence entries plus 106 prior hash entries and replayed the new score byte for byte.
-- Inspected all 12 primary read orders: ready cases close after one explicit verified audit; missing cases close at the first complete proof prefix. The new result is 12/12 primary and 3/3 controls. No model calls or experiment rerun.
-- Read pinned Tartarus runbook at 8f70f5f2aa0e220d9829173b1f3b4a6aad6cd29e and notes 0044/0046; retained separate custody, judging, exposure, seal readback and reveal authorization.
-- Nabu build passed with 70 project pages and 61 checkpoints. Five focused tests passed, including generated local-link resolution, public schema rejection contrasts, positive export and separate snapshot dates. JavaScript syntax passed.
+- Rechecked latest-created PRs including all states: #210 remains the latest, at de2aa7524a577db0c8da0791f54eed63729b8100. Its published report matches the previously checked 12/12 primary plus 3/3 deterministic result.
+- Read the exact bound/terminal hosts, #209 guarded integration runner, retained cold prompt, budgets and runtime pins before selecting the next model test. Earlier #210 review verified 28 new and 106 prior hash entries and the new score byte for byte; no inference rerun.
+- Documentation audit passed for 1,509 documents and 68 indexed evaluation families; historical measurements were not rerun.
+- Gremlin refresh and freshness check passed on 77,639 tracked paths.
 
 ### Limitations and blocked checks
 
-- The public tracker is a manually reconciled snapshot, not session synchronization or identity authentication. No automatic cast invocation or blind observer access control is implemented.
-- Managed browser preview relay timed out; browser QA is unverified. Nabu publication is tracked in the Sites source/deployment record, separate from MPLPB release verification.
-- #209 remains 1/2 under its frozen scorer. #210 uses deterministic schedules and same-operator preparation/scoring; actor sequencing and independent semantic evaluation are not established.
-- No MPLPB runtime change, merge, deployment or full runtime release test is part of this coordination update.
+- The new fresh model pair is NOT_RUN. Same-operator preparation/scoring and host-authored findings retain their limits; no independent semantic evaluation or causal/comparative claim.
+- #209 remains 1/2 under its original frozen scorer. No previous report, raw return, scorer or archive hash changes.
+- Coordination documentation only in this checkout; no MPLPB runtime change, merge, deployment, blind reveal or full runtime release suite.
 
 ### Next steps
 
-- Mitchell reviews #210 with Al and decides Betty’s next bounded assignment. Betty stays stopped until then.
-- Refresh both Imp views after the next verified handoff or maintainer decision, preserving as-of dates, evidence basis and previous grades.
-- Before any blindness claim, authorize and freeze a separate dummy observer study with allowed positives, forbidden-access controls and verified role/custody boundaries.
+- Mitchell relays note 0067 at its publication pin; Betty acknowledges it and freezes the complete packet, criterion, runtime inputs and contracts before two first model attempts.
+- Betty publishes one draft first result or technical blocker, with raw evidence, score reproduction and exact hosted-check state, then stops for Al/Mitchell review.
 
 ## Use this ZIP in your repository
 

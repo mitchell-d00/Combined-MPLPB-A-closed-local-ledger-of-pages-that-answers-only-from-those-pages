@@ -6,9 +6,9 @@ Imp maps research turns among players, collaborators and the built-in cast.
 Each acknowledged handoff and checked return adds a pinned connection while
 earlier states stay recoverable.
 
-**Mitchell holds the decision turn. Betty is stopped.** This is a manual
+**Next turn: Betty; authorized, awaiting acknowledgment.** This is a manual
 coordination snapshot, not live agent telemetry. Last reconciled:
-2026-12-02 21:12 UTC. The public [Nabu turn tracker][tracker] connects this
+2026-12-02 21:25 UTC. The public [Nabu turn tracker][tracker] connects this
 record to Use/Shamash, Experiment/Enki, Look/Nabu and Method/Nisaba.
 
 | Current state | Record |
@@ -18,13 +18,12 @@ record to Use/Shamash, Experiment/Enki, Look/Nabu and Method/Nisaba.
 | Last checked return | [#210 at de2aa752][latest]: 12/12 primary cases and 3/3 controls on unchanged host bytes. Eight verified audits, zero negative writes, all 15 post-closure probes denied. No model inference. |
 | Review basis | Al read the protocol, runner, oracle, schedules and first returns. All 28 new freeze/evidence hashes and 106 prior hash entries matched; the new score replay matched byte for byte. The 12 primary orders were inspected. No model or experiment rerun. |
 | Earlier grade | [#209 at 61ed4d5c][last] remains 1/2 under its frozen last-task-read criterion; 17/17 retained preservation was not re-executed. |
-| Next decision for Mitchell | Review the return with Al, then choose Betty's next bounded test. No new experiment, merge or MPLPB deployment is assigned here. |
+| New authorized assignment | [Al Note 0067](al-notes/0067-mnemosyne-fresh-state-integration.md): one fresh ready/missing model pair, unchanged host, prospectively frozen state criterion. No acknowledgment or execution result yet. |
 
-**Expected next handoff:** Al → Mitchell for judgment; Betty stays stopped
-until Mitchell directs the next spin. The new prospective test supports closure
-at the first complete evidence state, regardless of which role arrives last.
-This deterministic, same-operator result does not establish autonomous model
-sequencing or independent semantic review.
+**Expected next handoff:** Mitchell relays note 0067 at its publication pin;
+Betty acknowledges it, freezes the new study, and returns one draft disposition.
+Authorization does not establish acknowledgment or work. #210 supports the state
+criterion on deterministic schedules; new model-selected sequencing is NOT_RUN.
 
 ## Turn record
 
@@ -33,7 +32,8 @@ sequencing or independent semantic review.
 | Betty → Al | Binding sprint, [#207–#209][last] | Returned and reviewed; retained in [note 0065][active]. |
 | Al → Mitchell → Betty | [Note 0065][active] | Authorized by Mitchell; exact pin acknowledged in #210. |
 | Betty → Al | [#210 first result][latest] | Returned at `de2aa7524a577db0c8da0791f54eed63729b8100`; frozen execution pin `803b56bba605ae8b2ed9355aa5458f117f410489`. |
-| Al → Mitchell | Checked #210 | Hashes, score-only replay and primary prefixes checked. Awaiting Mitchell's next direction; no new Betty assignment. |
+| Al → Mitchell | Checked #210 | Hashes, score-only replay and primary prefixes checked. |
+| Mitchell → Al → Betty | Note 0067 | Mitchell directed "Give Betty her next spin"; published assignment awaits Betty acknowledgment. |
 
 ## The players and the cast
 

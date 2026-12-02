@@ -560,3 +560,7 @@ controls and a prospective state-based criterion. The #209 1/2 grade stands.
 Mapping Process, and records its current card, turn/cast mapping and blind
 observer requirements, tied to Nabu’s four paths and public turn tracker.
 It records the checked #210 return; Betty is stopped pending Mitchell’s next direction.
+
+[Note 0067](0067-mnemosyne-fresh-state-integration.md) assigns one fresh ready/missing
+model pair on the unchanged bound host, with a new prospectively frozen state
+criterion. Two first attempts, one draft disposition, no repair or retry.
