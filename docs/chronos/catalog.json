@@ -230,6 +230,11 @@
       "commit": "914311ef873fc6a814dce6ead484b46dc960a4d6",
       "path": "evaluation/archival-inspection/eshu-02/BETTY_NOTE.md",
       "sha256": "f0ddac75a13dcae1cdf56633a935cafc0cbdc745f34ad3820ffb738176318b36"
+    },
+    "eshu-03-first-result": {
+      "commit": "6fb83d1bbf45a66c2f20b0117057763006773f9f",
+      "path": "evaluation/archival-inspection/eshu-03/BETTY_NOTE.md",
+      "sha256": "f22b3f0e208ee421854c8c50da84f46054215a7e7a543edb1f1e012cb2d1623f"
     }
   },
   "events": [
@@ -1224,6 +1229,31 @@
       ],
       "assessment": {
         "status": "Eshu-02 recovered both long positives in CLI and Chromium, kept all protected cases and completed one separately frozen transfer positive in both candidate lanes."
+      }
+    },
+    {
+      "id": "ESHU-03",
+      "revision_id": "6fb83d1bbf45a66c2f20b0117057763006773f9f",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:archival-inspection"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02T04:27:04Z",
+          "role": "first_result_committed",
+          "precision": "second",
+          "timezone": "UTC",
+          "basis_ref": "eshu-03-first-result",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "eshu-03-first-result"
+      ],
+      "assessment": {
+        "status": "Eshu-03 matched review missed its gate. Both arms earned 4/6 exact judgments and used 16 reads. Exact citation sets improved from 3/6 to 6/6. All false completion claims withheld."
       }
     }
   ],
