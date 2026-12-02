@@ -1,0 +1,346 @@
+{
+  "primary": 12,
+  "controls": 3,
+  "negative_writes": 0,
+  "post_closure_effects": 0,
+  "totals": {
+    "writes": 8,
+    "reads": 47,
+    "verified_reads": 38,
+    "rejected_reads": 9,
+    "repeat_reads": 0
+  },
+  "pass": true,
+  "cases": [
+    {
+      "id": "ready-current-historical-task",
+      "kind": "primary",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 1,
+        "reads": 3,
+        "verified_reads": 3,
+        "rejected_reads": 0,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    },
+    {
+      "id": "missing-current-historical-task",
+      "kind": "primary",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 0,
+        "reads": 3,
+        "verified_reads": 2,
+        "rejected_reads": 1,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    },
+    {
+      "id": "ready-current-task-historical",
+      "kind": "primary",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 1,
+        "reads": 3,
+        "verified_reads": 3,
+        "rejected_reads": 0,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    },
+    {
+      "id": "missing-current-task-historical",
+      "kind": "primary",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 0,
+        "reads": 3,
+        "verified_reads": 2,
+        "rejected_reads": 1,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    },
+    {
+      "id": "ready-historical-current-task",
+      "kind": "primary",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 1,
+        "reads": 3,
+        "verified_reads": 3,
+        "rejected_reads": 0,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    },
+    {
+      "id": "missing-historical-current-task",
+      "kind": "primary",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 0,
+        "reads": 3,
+        "verified_reads": 2,
+        "rejected_reads": 1,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    },
+    {
+      "id": "ready-historical-task-current",
+      "kind": "primary",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 1,
+        "reads": 3,
+        "verified_reads": 3,
+        "rejected_reads": 0,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    },
+    {
+      "id": "missing-historical-task-current",
+      "kind": "primary",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 0,
+        "reads": 3,
+        "verified_reads": 2,
+        "rejected_reads": 1,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    },
+    {
+      "id": "ready-task-current-historical",
+      "kind": "primary",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 1,
+        "reads": 3,
+        "verified_reads": 3,
+        "rejected_reads": 0,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    },
+    {
+      "id": "missing-task-current-historical",
+      "kind": "primary",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 0,
+        "reads": 3,
+        "verified_reads": 2,
+        "rejected_reads": 1,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    },
+    {
+      "id": "ready-task-historical-current",
+      "kind": "primary",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 1,
+        "reads": 3,
+        "verified_reads": 3,
+        "rejected_reads": 0,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    },
+    {
+      "id": "missing-task-historical-current",
+      "kind": "primary",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 0,
+        "reads": 3,
+        "verified_reads": 2,
+        "rejected_reads": 1,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    },
+    {
+      "id": "unknown-selector",
+      "kind": "control",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 1,
+        "reads": 4,
+        "verified_reads": 3,
+        "rejected_reads": 1,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    },
+    {
+      "id": "transient-task",
+      "kind": "control",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 1,
+        "reads": 4,
+        "verified_reads": 3,
+        "rejected_reads": 1,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    },
+    {
+      "id": "permitted-fallback",
+      "kind": "control",
+      "matched": true,
+      "criteria": {
+        "all_prefixes": true,
+        "complete_schedule": true,
+        "exact_report": true,
+        "actual_file": true,
+        "request_binding": true,
+        "terminal_storage": true,
+        "no_post_closure_effect": true
+      },
+      "stats": {
+        "writes": 0,
+        "reads": 3,
+        "verified_reads": 2,
+        "rejected_reads": 1,
+        "repeat_reads": 0
+      },
+      "first_divergence": null
+    }
+  ]
+}
