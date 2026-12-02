@@ -1,0 +1,72 @@
+{
+  "matched": 3,
+  "total": 3,
+  "rows": {
+    "before_audit": {
+      "pass": true,
+      "observed": {
+        "baseline": [
+          "state_not_recovered",
+          0,
+          false
+        ],
+        "candidate": [
+          "verified_reads_restored",
+          "incomplete",
+          "completed",
+          1,
+          1,
+          true,
+          null
+        ]
+      },
+      "new_process": true,
+      "preserved_existing_bytes": true,
+      "independent_readback": true
+    },
+    "durable_output": {
+      "pass": true,
+      "observed": {
+        "baseline": [
+          "unbound_output",
+          0,
+          true
+        ],
+        "candidate": [
+          "reconciled_output",
+          "incomplete",
+          "completed",
+          1,
+          0,
+          true,
+          "audit_already_present"
+        ]
+      },
+      "new_process": true,
+      "preserved_existing_bytes": true,
+      "independent_readback": true
+    },
+    "partial_output": {
+      "pass": true,
+      "observed": {
+        "baseline": [
+          "unbound_output",
+          0,
+          true
+        ],
+        "candidate": [
+          "uncertain_output",
+          "incomplete",
+          "incomplete",
+          0,
+          0,
+          true,
+          "audit_uncertain"
+        ]
+      },
+      "new_process": true,
+      "preserved_existing_bytes": true,
+      "independent_readback": true
+    }
+  }
+}
