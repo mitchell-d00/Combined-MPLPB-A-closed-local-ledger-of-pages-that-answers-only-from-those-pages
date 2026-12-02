@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a4c7708b2c4b89d8c35571d6705cdf7ec113cd91` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `3233dcb2510759957e0e8121e1ca4cf15f394ec62d25a3f8d268e1c6e911ac2e`.
+Base commit: `fb1f3a3ac32848ac2795746f208a313d084f9368` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `6f6ffb2df5037b9b81f44d04d25f233574bb818dbb8ff11120c04bc2fac855f3`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,24 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-How can we fix this before I rebuttal For the sorter, you demonstrated a reproducible repair on a public fixture. The released sorter still skips the unsplit paragraph
-
-Do it
+Fix the composer for this specific literal-location ambiguity. Return documentary_scope_ambiguous with zero answer claims and zero claim citations. Keep the ambiguity evidence in the diagnostic trace. Preserve the one-owner answer and exact citation, both Eshu recoveries, and existing checked partials for other question types. Rerun the unchanged frozen pair in CLI and Chromium. Extend the existing duplicate-owner regression to check claim and citation counts. Keep the original failed returns and require both lanes and the exact-head checks to pass before reconsidering release.
 
 ### Implemented scope
 
-- Shamash preview and JSON export show exact UTF-8 excerpts when a physical paragraph exceeds the Sorter V1 statement length limit.
-- The supplemental review records the native graph digest and each exact source byte range. It grants no answer authority.
-- The base sorter graph and its existing API and CLI behavior are preserved. The hosted Chromium smoke covers the normal preview and download path.
+- Keep verified literal-location ownership ambiguity in the documentary trace instead of creating answer claims.
 
 ### Validation recorded
 
-- 131 focused tests passed for excerpts, sorter contracts, desktop API and browser bridge.
-- The UI script and browser transport checks passed. Local Chromium recovered all 24,054 UTF-8 bytes from the unsplit fixture in the preview and download, and the normal import and citation flow passed.
-- The initial hosted infrastructure checks caught the handoff inventory date mismatch. The catalog now matches the generated handoff review date.
-- Focused controls checked byte continuity across Unicode and CRLF input, graph parity in both modes, the excerpt cap, the statement length boundary and changed source rejection.
+- The Eshu-02 composer repair passed the unchanged frozen control in CLI and Chromium. The one-owner exact citation survived, and the two-owner ambiguity carried zero claims and citations with its diagnostic proof retained. Both Eshu recoveries and existing checked partials passed preservation.
+- 145 focused tests passed. Original failed returns and frozen inputs still match their digests. See evaluation/archival-inspection/eshu-02/release-control/COMPOSER_REPAIR.md.
 
 ### Limitations and blocked checks
 
-- The legacy sorter still reports its statement budget limit. The excerpts support manual review.
-- The reported 40.17% historical explicit coverage on Gelhaus’s private 64-record corpus has no verified post-repair measurement.
+- Public synthetic replay. The earlier held transfer was unused in this repair. Release reconsideration requires the full hosted suite at the exact draft head.
 
 ### Next steps
 
-- Verify all hosted checks on the exact candidate before release, then confirm the live Shamash preview and downloaded source bytes.
+- Watch the full hosted #191 checks against main. Return the release disposition to Al and retain the original failed returns.
 
 ## Use this ZIP in your repository
 

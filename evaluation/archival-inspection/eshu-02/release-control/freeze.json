@@ -1,0 +1,57 @@
+{
+  "schema": "eshu-two-eligible-owners-release-control-v1",
+  "authorization": "Al's release verification direction for #191",
+  "main_at_freeze": "7a72520afce777f2aa53888368bc5eb778d97a01",
+  "reader_revision": "b34e29bef3c7796e675ea3d92c9fe21ce7777381",
+  "prior_pr_head": "13a06d2698cce88480b1ef14058d1e656e460841",
+  "runtime_archive_sha256": "3b97362f524de48940cf0157d791ea3fe858a4d78f36a103f14e0b6772cd5d35",
+  "chromium_html_sha256": "7014ed162d3d203eac7b709952143ba4db104c69867c2708a37fb62a8ea677b4",
+  "question": "Which document contains the exact words \"deep amber press inspection\"?",
+  "phrase": "deep amber press inspection",
+  "profile": "internal",
+  "budgets": {
+    "selected_passages": 12,
+    "selected_characters": 8000,
+    "proof_characters": 200000,
+    "proof_units": 1000
+  },
+  "cases": [
+    {
+      "id": "ES2-R-ONE",
+      "source_count": 1,
+      "expected": "One supported textual-occurrence claim with one exact citation to the primary whole witness."
+    },
+    {
+      "id": "ES2-R-TWO",
+      "source_count": 2,
+      "expected": "Complete ambiguity check, zero claims, zero claim citations and answer_supported false."
+    }
+  ],
+  "sources": [
+    {
+      "path": "../../eshu-01/fixtures/A-long.txt",
+      "title": "Press room notes",
+      "sha256": "609c0a6377027663cab671763efbf17b2ef496b27ff32c0a801d4473727b1fdf",
+      "bytes": 22752,
+      "quote": "The final label reads deep amber press inspection.",
+      "span": [
+        14900,
+        14950
+      ]
+    },
+    {
+      "path": "accession-register.txt",
+      "title": "Cabinet accession register",
+      "sha256": "1686a27f3daa289d59cde203f53b987e0de21c134fcac89ca013624cde2d5bd5",
+      "bytes": 21500,
+      "quote": "The next leaf quotes deep amber press inspection.",
+      "span": [
+        15372,
+        15421
+      ]
+    }
+  ],
+  "pack_control": "The primary witness must reach the selected pack in each case. In the second case both full original witnesses must be current, eligible and indexed. Every duplicate-source passage must be outside the selected pack. Confirm the browser pack by reevaluating from its own sealed original pages and matching the corpus snapshot.",
+  "score": "Score the first normal reader offer in each lane. Diagnostic readback is separate and cannot change the first result. A clarification or partial with claims fails the claim-free control even if the supported-answer flag is false. A setup or replay failure is not a refusal. Report every first result.",
+  "custody": "Public synthetic fixtures; one operator. No independent score or product deployment claim."
+}

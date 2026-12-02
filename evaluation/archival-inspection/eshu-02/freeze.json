@@ -1,0 +1,29 @@
+{
+  "schema": "eshu-02-freeze-v1",
+  "release": "7a72520afce777f2aa53888368bc5eb778d97a01",
+  "development": "All 8 consumed Eshu-01 at 2469c04d174757575cb6d935c8f7b5487142309e plus clipped-word control.",
+  "approved_change": "Only literal-location passage selection. Leave an existing complete anchor selected. If the selection lacks it, choose one eligible indexed window containing the entire bounded-word anchor and refit the same budget. Native proof and final recheck own support.",
+  "gate": "Recover both long positives in browser and CLI, preserve the 3 supported answers and 3 withholds, add a correct clipped-word withhold, zero unsupported claims and zero new execution failures. Cite exact projection bound to current source; original frozen scores remain unchanged.",
+  "scoring": "Single supported claim with exact projected source citation for each positive. Zero claims for a control. Existing 12 passages, 8000 selected characters, 200000 scan characters and 1000 proof units.",
+  "fresh_sha256": "5862f31127bdf1349ad87fe5a3d70bd1518f34d6b0a2d2756c9b1dd583103e9e",
+  "fresh_materials": "Separately retained synthetic packet. Same operator authored before change and sees content. Run after exact candidate pin and archive.",
+  "extra_cases": [
+    {
+      "id": "ES2-D-CLIPPED",
+      "title": "Public synthetic ES2-D-CLIPPED",
+      "question": "Which document contains the exact words \"deep amber press inspection\"?",
+      "literal": "deep amber press inspection",
+      "sources": [
+        {
+          "file": "clipped-origin.txt",
+          "sha256": "24c15004c6e7759a25b9b7553248ab0184a2bd93bdd82e1ed6a360a708c544e7",
+          "bytes": 10200,
+          "characters": 10200
+        }
+      ],
+      "expected_support": false,
+      "replacement_url": null,
+      "required_excerpt_boundary": null
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema": "gremlin-registry-v1",
-  "reviewed_on": "2026-12-01",
-  "inspected_revision": "fc3c6550c3accc7ba1391295c180a33d5182abe4",
+  "reviewed_on": "2026-12-02",
+  "inspected_revision": "914311ef873fc6a814dce6ead484b46dc960a4d6",
   "departments": {
     "reader": {
       "label": "Deterministic reader",
@@ -776,9 +776,15 @@
         "mplpb_answers/documentary_subject.py",
         "test_tools/historical_seams.py",
         "evaluation/archival-inspection/pantheon-03/RESULTS.md",
-        "mplpb_answers/documentary_reference_index.py"
+        "mplpb_answers/documentary_reference_index.py",
+        "evaluation/archival-inspection/eshu-01/BETTY_NOTE.md",
+        "evaluation/archival-inspection/eshu-01/SHA256SUMS",
+        "evaluation/archival-inspection/eshu-02/BETTY_NOTE.md",
+        "evaluation/archival-inspection/eshu-02/SHA256SUMS",
+        "evaluation/archival-inspection/eshu-02/release-control/BETTY_NOTE.md",
+        "evaluation/archival-inspection/eshu-02/release-control/COMPOSER_REPAIR.md"
       ],
-      "note": "Pantheon-03 applied the native eligible snapshot and exact witness admission to both reference verifiers. The report pins actual tests and results."
+      "note": "Pantheon-03 applied the native eligible snapshot and exact witness admission to both reference verifiers. The report pins actual tests and results. Eshu-01 traced eligible exact literal witnesses that were indexed and fell outside the ranking pack. Eshu-02 recovered both long positives in CLI and Chromium, kept all protected cases and completed one separately frozen transfer positive in both candidate lanes."
     },
     {
       "from": "study:archival-inspection",
