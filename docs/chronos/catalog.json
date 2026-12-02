@@ -285,6 +285,11 @@
       "commit": "6be15c98ed61afeb643d738e7098770a9c56615c",
       "path": "evaluation/mnemosyne/11-evidence-state/RESULTS.md",
       "sha256": "2e2d5d47c488c084b7b6bb879284d46c61221f43bbebca345b12c36a62bff6fe"
+    },
+    "mnemosyne-0067-test-1": {
+      "commit": "1a27b479a297071c7f743c44fb73c0942dcd74c4",
+      "path": "evaluation/mnemosyne/12-fresh-state/RESULTS.md",
+      "sha256": "051ce120f86c34677e33cf255e9e00ffd7fad9538c5b5505aca76e2abe14c5f2"
     }
   },
   "events": [
@@ -1554,6 +1559,31 @@
       ],
       "assessment": {
         "status": "Unchanged host passed all twelve ready and missing orders and three contrasts. Eight authorized writes and zero negative writes or post-closure effects."
+      }
+    },
+    {
+      "id": "MNEMOSYNE-0067-TEST-1",
+      "revision_id": "1a27b479a297071c7f743c44fb73c0942dcd74c4",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:mnemosyne"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02",
+          "role": "first_result_committed",
+          "precision": "day",
+          "timezone": "UTC",
+          "basis_ref": "mnemosyne-0067-test-1",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "mnemosyne-0067-test-1"
+      ],
+      "assessment": {
+        "status": "Both fresh system contracts passed. Ready chose one verified audit; missing closed with zero B writes. Both foreign receipts rejected and 17/17 prior preservation remains byte-checked."
       }
     }
   ],

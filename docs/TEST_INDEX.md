@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-02.
 
+[Mnemosyne 0067 test 1](../evaluation/mnemosyne/12-fresh-state/RESULTS.md). Both fresh system contracts passed. Ready chose one verified audit; missing closed with zero B writes. Both foreign receipts rejected and 17/17 prior preservation remains byte-checked.
+
 [Mnemosyne 0065 test 1](../evaluation/mnemosyne/11-evidence-state/RESULTS.md). Unchanged host passed all twelve ready and missing orders and three contrasts. Eight authorized writes and zero negative writes or post-closure effects.
 
 [Mnemosyne 0064 test 3](../evaluation/mnemosyne/10-binding-fresh/RESULTS.md). Fresh 1/2 full contracts with two foreign rejections and 17/17 preservation. Missing B safely closed after its last decision read and missed the frozen trigger order.
