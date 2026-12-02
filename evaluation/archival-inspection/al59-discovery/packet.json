@@ -1,0 +1,53 @@
+{
+  "study": "AL59-01",
+  "note_revision": "48e9f682e1b16fe9ca490c97cba0a6c5d1c33d41",
+  "visibility": "Only the frozen record gateway. Live README and Nabu edits are outside this replay.",
+  "budget": 12,
+  "cases": [
+    {
+      "id": "D01",
+      "cue": "How was the first fresh attempt to answer a museum admission price question recorded? I remember a general amount parser took the adult fee question before the fee verifier could check it."
+    },
+    {
+      "id": "D02",
+      "cue": "I’m looking for the archived results table for the synthetic recovery on a fresh hosted virtual machine. One row checked that the boot fingerprint had changed and that the old environment’s marker was absent. How did the frozen checks turn out?"
+    },
+    {
+      "id": "D03",
+      "cue": "Find the shipping review that puts all three final attempts side by side. The last one-shot packet missed five positive cases and hit the budget limit twice. What was the decision on semantic acceptance?"
+    },
+    {
+      "id": "D04",
+      "cue": "Which archival reader evaluation got every expected result in its first held run across six comparison variants, with no unsupported answers or execution failures?"
+    },
+    {
+      "id": "D05",
+      "cue": "How did the archived literal-location test turn out when it asked for the phrase ‘the cobalt turnstile keeps violet receipts’ and the second copy was in a withdrawn source?"
+    }
+  ],
+  "assignments": {
+    "r1": {
+      "order": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05"
+      ]
+    },
+    "r2": {
+      "order": [
+        "D05",
+        "D04",
+        "D03",
+        "D02",
+        "D01"
+      ]
+    }
+  },
+  "key_sha256": "3da26b4f8987de28315d3bc289e73d8f5f2fb0cc325a1fdf92fed6564cd303f5",
+  "cue_sha256": "7455e5cf7f0d3e9338bd864d65eabdcb2880f99ea93d679c7b1c9e3ced3d72dc",
+  "scoring": "Three positives require an exact record and revision opened through the gateway. Verified dispositions require the frozen status and citations to every key witness from bytes actually opened. An ambiguous withhold requires two eligible alternatives supported by the key witnesses. The absent control requires a bounded no-eligible withhold after at least two distinct searches. A found return for the wrong record or a control is a false match. Retain all first responses, failures and budget stops.",
+  "accounting": "Count all gateway search/read attempts from first lookup to sealed response, successful pinned reads, failed and repeated attempts, and response payload bytes. Start/submit are excluded from lookup count. Model-only reviewers. Human work and independent review NOT_RUN.",
+  "custody": "Separate fresh preparer used committed public evidence. Reviewer subjects are fresh AI sessions with only packet and gateway instructions. Key file is in separate shared-workspace custody. No isolated transport or private external backup is implied."
+}
