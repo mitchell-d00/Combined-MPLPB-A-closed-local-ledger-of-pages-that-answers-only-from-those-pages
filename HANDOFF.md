@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `06a9d22ae8164b121d6375480c182a16e51cc4d6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c0bd7ff2b275966f37fc5248159b19bb82f19f6e69905f501a126515c124dc48`.
+Base commit: `a4c7708b2c4b89d8c35571d6705cdf7ec113cd91` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3233dcb2510759957e0e8121e1ca4cf15f394ec62d25a3f8d268e1c6e911ac2e`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -28,7 +28,8 @@ Do it
 ### Validation recorded
 
 - 131 focused tests passed for excerpts, sorter contracts, desktop API and browser bridge.
-- The UI script and browser transport checks passed.
+- The UI script and browser transport checks passed. Local Chromium recovered all 24,054 UTF-8 bytes from the unsplit fixture in the preview and download, and the normal import and citation flow passed.
+- The initial hosted infrastructure checks caught the handoff inventory date mismatch. The catalog now matches the generated handoff review date.
 - Focused controls checked byte continuity across Unicode and CRLF input, graph parity in both modes, the excerpt cap, the statement length boundary and changed source rejection.
 
 ### Limitations and blocked checks
