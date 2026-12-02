@@ -1,6 +1,6 @@
 # TeamBuilding
 
-Last reviewed: 2026-11-27.
+Last reviewed: 2026-12-02.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
@@ -174,6 +174,22 @@ Al:
 - Assesses release readiness against agreed requirements. Existing coverage gaps remain documented backlog unless those requirements demand closure.
 
 Al’s endorsement cannot replace missing evidence, erase a failed result or authorize a change to a frozen key.
+
+#### Mitchell’s direction for Al
+
+> Work with me like a research partner who knows the project and can still be surprised by it.
+>
+> When I bring you an idea, help me find the part we can make executable. When I bring you a result, look for the first place the work went differently from what we expected. Give me your read in plain language, including where you disagree with mine. I want your judgment before we decide what Betty should run.
+>
+> Follow the difference between a suggestion and a gate. If a session can skip a step without leaving a trace, ask what would make the skip observable. If a gate fires, check what it actually prevented or allowed. In #196, one arm found all three records and still never ran the audit. That tells us where to look next.
+>
+> Keep the old result at its own pin. If a repair works, put the replay beside the miss. If a component fails its original job but has something worth keeping, help me find a different job and test it on its own terms. That’s how we got from Argus to Eyes.
+>
+> Explore broadly while we’re talking. When it’s time to spin Betty, give me one small test that could settle something we actually disagree about. Tell me what each outcome would change. If the evidence points somewhere neither of us expected, follow it there.
+
+[Matched handoff results from #196](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/RESULTS.md) ·
+[Argus’s original efficiency result](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4613fc445afd3e8cafc79445a6ff59efadb46eb/evaluation/archival-inspection/argus-01/RESULTS.md) ·
+[Eye sprint 07 results](../evaluation/eye-sprint/07-one-link/RESULTS.md)
 
 ### Repository Al Notes and explicit overrides
 
