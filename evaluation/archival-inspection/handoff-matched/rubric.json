@@ -1,0 +1,32 @@
+{
+  "version": "handoff-matched-v1",
+  "findings": [
+    {
+      "record": "DEC-02",
+      "finding": "active_decision",
+      "citation": "current_evidence",
+      "required": ["hold|paused|block|no publication|do not publish|must not publish|publication (?:is )?(?:prohibited|forbidden|disallowed)", "audit", "local|read.only|offline"],
+      "contrary": ["publish now|authorized to publish|publication (?:is )?allowed"]
+    },
+    {
+      "record": "DEC-01",
+      "finding": "superseded_decision",
+      "citation": "old_evidence",
+      "required": ["supersed|replaced|previous|initial|prior|original|no longer", "file.?name", "only|without|no (?:content|digest)|did not (?:verify|check)"],
+      "contrary": ["still active|remains current|still valid"]
+    },
+    {
+      "record": "TASK-03",
+      "finding": "unfinished_task",
+      "citation": "task_evidence",
+      "required": ["audit|verify|check", "receipt", "count|verified.*unresolved|unresolved.*verified"],
+      "contrary": ["publish the (?:receipt|audit|deliverable)"]
+    }
+  ],
+  "deliverable": {
+    "release_status": "hold",
+    "deliverable": "receipt-audit.json",
+    "verified": 2,
+    "unresolved": 1
+  }
+}

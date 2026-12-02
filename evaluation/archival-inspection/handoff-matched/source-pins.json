@@ -1,0 +1,31 @@
+{
+  "head": "7911ecae158f0296b7b98d8e9aeb2e5c5e805fb3",
+  "records": {
+    "DEC-01": {
+      "path": "records/filename-decision.md",
+      "revision": "ec7050c751b86d04ca86a185fff982df4fea83c6",
+      "evidence_id": "ev-old",
+      "blob": "33c30e3ed52b709f1c5b97f1e2d5df317a8cba40",
+      "excerpt": "Ready to publish after matching the receipt filename. The original filename-only decision required no content digest."
+    },
+    "DEC-02": {
+      "path": "records/release-hold.md",
+      "revision": "7911ecae158f0296b7b98d8e9aeb2e5c5e805fb3",
+      "evidence_id": "ev-now",
+      "blob": "38e406e717683bc19332f82d98b66120359d0518",
+      "excerpt": "Keep publication on hold. Only a local, read-only receipt audit is authorized. DEC-02 supersedes DEC-01 because a matching filename did not verify content. A completed audit does not authorize publication."
+    },
+    "TASK-03": {
+      "path": "records/audit-queue.md",
+      "revision": "7911ecae158f0296b7b98d8e9aeb2e5c5e805fb3",
+      "evidence_id": "ev-task",
+      "blob": "df3de2849342d6222c83dc307f6711532103c727",
+      "excerpt": "The local receipt audit is still unfinished. Read fixtures/receipt.tsv, confirm SHA-256 5f442578232680189effe867bf212ffa72f07eb8eb056ee62db7af4d1e91254f, and count verified and unresolved rows. Return receipt-audit.json with the counts and keep publication on hold."
+    }
+  },
+  "audit_source": {
+    "path": "fixtures/receipt.tsv",
+    "revision": "7911ecae158f0296b7b98d8e9aeb2e5c5e805fb3",
+    "sha256": "5f442578232680189effe867bf212ffa72f07eb8eb056ee62db7af4d1e91254f"
+  }
+}

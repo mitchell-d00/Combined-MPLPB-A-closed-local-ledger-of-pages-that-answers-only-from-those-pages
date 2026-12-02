@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `d885845ecc3f1ea78c23a85a25dc82fb521127ec` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `64c4bb80044e37b543077418ba449d3518ba1791c86fcd44f68f75ff918e458b`.
+Base commit: `1dd8446daaa4ff2ffbbf54884f0dfeb310285de6` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `a876e8bf9aae43bfc7b812129ce9a9f3e78cce2f649eb4ab6ad8a37c45a198ce`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,36 +15,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Yes push it but make notes for Al and Betty yiu are M doing infrastructure
+Freeze a fresh handoff packet with one current decision, one superseded decision, and one unfinished task. Compare MPLPB’s linked handoff, a maintained conventional handoff with Git search, and a current agent-memory setup under matched conditions. Score exact evidence and equivalent wording with a rubric frozen before the run.
+
+Measure time to the first correct, source-checked step, repeated explanations, dropped tasks, source fidelity, and correct deliverables. Keep #194 and #195’s original grades and publish the new first returns in a separate draft.
 
 ### Implemented scope
 
-- Explain pruning as scoped rejection or withholding with retained sources, failures, decision reasons and revisions.
-- Document project/topic navigation without memorized database anchors, with Nabu, Gremlin, Chronos and the pinned Janus proposal.
-- Distinguish the original Argus efficiency failure, merged PR watcher, merged Eyes Open comparison records and held native Eyes Open option.
-- Record the [M infrastructure note for Al and Betty](handoff/M_INFRASTRUCTURE_PRUNING.md), with the work lane, publication receipt and separate follow-up guidance.
-- Publish the matching Nabu pruning guide while preserving its public audience and all experimental release boundaries.
+- Freeze the [matched handoff pilot](evaluation/archival-inspection/handoff-matched/PROTOCOL.md) from main 1dd8446daaa4ff2ffbbf54884f0dfeb310285de6. Keep PRs #194 and #195 at their original grades.
 
 ### Validation recorded
 
-- Nabu source build passed with 67 project records; pruning text agrees across HTML, llms.txt and JSON, all local links resolve, and a rebuild is byte-identical.
-- The browser JavaScript catalog finds pruning with ordinary topic phrases and retains the distinct Argus release statuses.
-- 19 focused documentation, handoff and Gremlin regression tests passed.
-- Gremlin refresh and freshness check passed for the 78,040-path snapshot.
-- The first Chronos check was unresolved in the shallow checkout. After fetching its 29 declared public revisions, refresh and check passed with current freshness and zero unresolved references.
-- Nabu source 6ccb604db1e0233618f32f4e4340f27f29e8ebe9 pushed successfully after explicit maintainer authorization; Sites saved version 6 and returned deployment succeeded at the existing public URL.
-- After adding the M infrastructure note, the documentation audit passed for 1,504 documents and all 19 focused documentation/handoff/Gremlin tests passed.
+- Harmless local inference succeeded and LangGraph SQLite reopened its checkpoint. All frozen packet hashes matched before exposure.
 
 ### Limitations and blocked checks
 
-- Documentation and navigation update; no new reader capability or general historical-accuracy result is claimed.
-- Nabu native deployment succeeded. Independent command-line HTTPS content readback returned HTTP 403 / edge error 1010. Browser QA was unavailable and is not claimed.
-- The earlier documentation checkpoint checks do not certify this new note commit; await current-head checks.
+- Codex CLI preflight stopped at HTTP 401 before a case ran. The measured memory arm uses the separately pinned LangGraph SQLite checkpointer. One packet and one model per arm, with same-operator preparation and scoring.
 
 ### Next steps
 
-- Review the current PR #193 head and its archive-first and regression checks before merge.
-- Al and Betty recover the M infrastructure note, then continue their own authorized experimental tracks without changing held results or release authority.
+- From evaluation/archival-inspection/handoff-matched, run sha256sum -c FROZEN_SHA256SUMS, then, with the pinned local runtime, python -B run.py --out /tmp/handoff-matched-first.
 
 ## Use this ZIP in your repository
 
