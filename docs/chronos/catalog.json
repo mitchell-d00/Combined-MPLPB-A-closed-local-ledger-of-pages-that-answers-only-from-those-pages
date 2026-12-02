@@ -270,6 +270,11 @@
       "commit": "fcd903bcc69116e5bfc5c22e5d6099761846426d",
       "path": "evaluation/mnemosyne/08-binding-baseline/RESULTS.md",
       "sha256": "4f3cd4eeb3ec549683be1b7d7f9d3031c59c9bf0bd5657aa6076bdbae8f6c271"
+    },
+    "mnemosyne-0064-test-2": {
+      "commit": "c45a67e1e04b297445dcdde3141fdff4f8a6f843",
+      "path": "evaluation/mnemosyne/09-binding-candidate/RESULTS.md",
+      "sha256": "3bb4b4143140716e775071103fa971b2241374984c5251153036c2f0facafd6c"
     }
   },
   "events": [
@@ -1465,6 +1470,31 @@
       "assessment": {
         "status": "Own restore and foreign ID/contract rejection reproduced. Namespace binding was NOT_SUPPORTED under the unchanged host."
       }
+    },
+    {
+      "id": "MNEMOSYNE-0064-TEST-2",
+      "revision_id": "c45a67e1e04b297445dcdde3141fdff4f8a6f843",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:mnemosyne"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02",
+          "role": "first_result_committed",
+          "precision": "day",
+          "timezone": "UTC",
+          "basis_ref": "mnemosyne-0064-test-2",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "mnemosyne-0064-test-2"
+      ],
+      "assessment": {
+        "status": "Seven binding controls and ten prior controls passed. Five foreign envelopes produced zero accepted outcomes or effects."
+      }
     }
   ],
   "links": [
@@ -1742,6 +1772,15 @@
       "evidence_status": "documented",
       "evidence_refs": [
         "mnemosyne-0063-test-3"
+      ]
+    },
+    {
+      "from": "MNEMOSYNE-0064-TEST-1",
+      "to": "MNEMOSYNE-0064-TEST-2",
+      "kind": "prerequisite",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "mnemosyne-0064-test-2"
       ]
     }
   ]

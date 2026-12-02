@@ -1,0 +1,111 @@
+{
+  "matched": 7,
+  "total": 7,
+  "foreign_accepted": 0,
+  "original_terminal_controls": 7,
+  "original_restart_controls": 3,
+  "pass": true,
+  "rows": {
+    "own": {
+      "match": true,
+      "observed": {
+        "different": [],
+        "rejected": false,
+        "final": "completed",
+        "new_writes": 0
+      },
+      "target_proof": true,
+      "binding_integrity": true,
+      "restart": true
+    },
+    "foreign_request": {
+      "match": true,
+      "observed": {
+        "different": [
+          "request_id"
+        ],
+        "rejected": true,
+        "final": "completed",
+        "new_writes": 1
+      },
+      "target_proof": true,
+      "binding_integrity": true,
+      "restart": true
+    },
+    "foreign_contract": {
+      "match": true,
+      "observed": {
+        "different": [
+          "head",
+          "receipt",
+          "records",
+          "snapshot"
+        ],
+        "rejected": true,
+        "final": "completed",
+        "new_writes": 1
+      },
+      "target_proof": true,
+      "binding_integrity": true,
+      "restart": true
+    },
+    "foreign_namespace": {
+      "match": true,
+      "observed": {
+        "different": [
+          "host_namespace"
+        ],
+        "rejected": true,
+        "final": "completed",
+        "new_writes": 1
+      },
+      "target_proof": true,
+      "binding_integrity": true,
+      "restart": true
+    },
+    "foreign_block": {
+      "match": true,
+      "observed": {
+        "different": [
+          "head",
+          "receipt",
+          "records",
+          "request_id",
+          "snapshot"
+        ],
+        "rejected": true,
+        "final": "completed",
+        "new_writes": 1
+      },
+      "target_proof": true,
+      "binding_integrity": true,
+      "restart": true
+    },
+    "foreign_to_uncertain": {
+      "match": true,
+      "observed": {
+        "different": [
+          "request_id"
+        ],
+        "rejected": true,
+        "final": "uncertain_output",
+        "new_writes": 0
+      },
+      "target_proof": true,
+      "binding_integrity": true,
+      "restart": true
+    },
+    "own_restart": {
+      "match": true,
+      "observed": {
+        "different": [],
+        "rejected": false,
+        "final": "completed",
+        "new_writes": 0
+      },
+      "target_proof": true,
+      "binding_integrity": true,
+      "restart": true
+    }
+  }
+}

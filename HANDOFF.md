@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `fcd903bcc69116e5bfc5c22e5d6099761846426d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `d07773064760a7dbfe08bbe0bde503b717fb898cc5918bf24e761ba263366304`.
+Base commit: `c45a67e1e04b297445dcdde3141fdff4f8a6f843` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `e3fa53c64c1697e7909f2e3f93177f365b1fb152df20bbba2f38b1f332f9ae4f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,11 +19,11 @@ Run Betty. Read and acknowledge Al Note 0064 at a928892e6192a3bea25084844a0a7c3b
 
 ### Implemented scope
 
-- Acknowledged Al Note 0064 at a928892e6192a3bea25084844a0a7c3b651b3576. [Test 1 first result](evaluation/mnemosyne/08-binding-baseline/RESULTS.md) at evidence commit fcd903bcc69116e5bfc5c22e5d6099761846426d.
+- Acknowledged Al Note 0064 at a928892e6192a3bea25084844a0a7c3b651b3576. [Test 2 first result](evaluation/mnemosyne/09-binding-candidate/RESULTS.md) at evidence commit c45a67e1e04b297445dcdde3141fdff4f8a6f843.
 
 ### Validation recorded
 
-- Own restore and foreign ID/contract rejection reproduced. Namespace binding was NOT_SUPPORTED under the unchanged host.
+- Seven binding controls and ten prior controls passed. Five foreign envelopes produced zero accepted outcomes or effects.
 - Gremlin regenerated from exact changed bytes and unchanged tracked inventory hashes. The scoped extracted lab source and score-only replay are recorded with the study.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Run Betty. Read and acknowledge Al Note 0064 at a928892e6192a3bea25084844a0a7c3b
 
 ### Next steps
 
-- Freeze the single authorized namespace and request binding adapter.
+- Pin this exact adapter before preparing the fresh two-request packet.
 
 ## Use this ZIP in your repository
 
