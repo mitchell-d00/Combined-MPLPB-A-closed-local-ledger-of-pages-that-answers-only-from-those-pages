@@ -2,6 +2,13 @@
 
 Last reviewed: 2026-12-02.
 
+## Imp — Incremental Mapping Process
+
+**[Whose turn is it? Open Imp’s current card.](../IMP.md)**
+Players, collaborators and the built-in cast share pinned turns. The card
+labels reported activity and checked returns separately; blind-observer
+visibility remains a documented requirement pending implementation.
+
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
 [0001: Gremlin and the repository relay](0001-gremlin-and-repository-relay.md).
@@ -548,3 +555,8 @@ class repair with recovery preservation, then fresh two-request integration.
 [Note 0065](0065-mnemosyne-read-order.md) assigns one frozen unchanged-host
 study of all six read orders in ready and missing cases, with uncertainty
 controls and a prospective state-based criterion. The #209 1/2 grade stands.
+
+[Note 0066](0066-imp-turns-and-blind-observation.md) names Imp, the Incremental
+Mapping Process, and records its current card, turn/cast mapping and blind
+observer requirements, tied to Nabu’s four paths and public turn tracker.
+It records the checked #210 return; Betty is stopped pending Mitchell’s next direction.
