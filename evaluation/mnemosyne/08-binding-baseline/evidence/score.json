@@ -1,0 +1,43 @@
+{
+  "matched_observations": 4,
+  "total": 4,
+  "namespace_policy": "NOT_SUPPORTED",
+  "cases": {
+    "changed_contract": {
+      "match": true,
+      "observed": [
+        "rejected",
+        "journal_binding_mismatch",
+        0,
+        true
+      ]
+    },
+    "foreign_namespace": {
+      "match": true,
+      "observed": [
+        "NOT_SUPPORTED",
+        "no_namespace_coordinate",
+        0,
+        true
+      ]
+    },
+    "foreign_request": {
+      "match": true,
+      "observed": [
+        "rejected",
+        "journal_binding_mismatch",
+        0,
+        true
+      ]
+    },
+    "own": {
+      "match": true,
+      "observed": [
+        "completed",
+        "request_closed",
+        0,
+        true
+      ]
+    }
+  }
+}
