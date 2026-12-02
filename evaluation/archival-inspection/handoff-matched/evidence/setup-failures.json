@@ -1,0 +1,17 @@
+{
+  "failures": [
+    {
+      "setup": "Codex CLI 0.172.0-alpha.2",
+      "failure": "HTTP 401 during token refresh before a task turn",
+      "model_exposed_to_packet": false,
+      "disposition": "Use the pinned local model across all three arms and actual LangGraph SQLite checkpoint restore for the memory arm."
+    },
+    {
+      "setup": "First frozen runner launch",
+      "revision": "c9ea7127488a1547a65100d6ac136ab021e77725",
+      "stderr_excerpt": "warning: remote HEAD refers to nonexistent ref, unable to checkout\nRuntimeError: git rev-parse exited with 128",
+      "model_exposed_to_packet": false,
+      "disposition": "Select the frozen bundle branch main explicitly. Inputs, access, instructions and rubric retain their original bytes."
+    }
+  ]
+}
