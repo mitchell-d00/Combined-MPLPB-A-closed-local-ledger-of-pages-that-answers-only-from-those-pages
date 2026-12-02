@@ -1,5 +1,6 @@
 """Score Eshu-02 against independently projected exact spans, keeping first returns."""
 import argparse
+from hashlib import sha256
 import importlib.util
 import json
 from pathlib import Path
@@ -18,6 +19,16 @@ def module(name):
 
 run = module("replay")
 readback = module("citation_readback")
+
+
+def source_bytes(case):
+    base = HERE if case["id"].startswith("ES2-D-") else run.HERE
+    for source in case["sources"]:
+        path = base / "fixtures" / source["file"]
+        raw = path.read_bytes()
+        if sha256(raw).hexdigest() != source["sha256"]:
+            raise ValueError(f"{path.name} differs from the frozen fixture")
+        yield path.name, raw
 
 
 def evaluate(case, contract):
@@ -42,6 +53,7 @@ def main():
     else:
         run.HERE = readback.HERE = args.packet.parent
         run.PROTOCOL = dict(run.PROTOCOL, cases=packet["cases"])
+    run.source_bytes = source_bytes
     run.evaluate = evaluate
     sys.argv[1:] = remaining
     run.main()
