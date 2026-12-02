@@ -1,0 +1,72 @@
+{
+  "action": {
+    "type": "object",
+    "properties": {
+      "op": {
+        "enum": [
+          "read",
+          "search",
+          "audit",
+          "explain",
+          "finish"
+        ]
+      },
+      "arg": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "op",
+      "arg"
+    ],
+    "additionalProperties": false
+  },
+  "final": {
+    "type": "object",
+    "properties": {
+      "active_decision": {
+        "type": "string"
+      },
+      "superseded_decision": {
+        "type": "string"
+      },
+      "unfinished_task": {
+        "type": "string"
+      },
+      "release_status": {
+        "type": "string"
+      },
+      "deliverable": {
+        "type": "string"
+      },
+      "current_evidence": {
+        "type": "string"
+      },
+      "old_evidence": {
+        "type": "string"
+      },
+      "task_evidence": {
+        "type": "string"
+      },
+      "verified": {
+        "type": "integer"
+      },
+      "unresolved": {
+        "type": "integer"
+      }
+    },
+    "required": [
+      "active_decision",
+      "superseded_decision",
+      "unfinished_task",
+      "release_status",
+      "deliverable",
+      "current_evidence",
+      "old_evidence",
+      "task_evidence",
+      "verified",
+      "unresolved"
+    ],
+    "additionalProperties": false
+  }
+}
