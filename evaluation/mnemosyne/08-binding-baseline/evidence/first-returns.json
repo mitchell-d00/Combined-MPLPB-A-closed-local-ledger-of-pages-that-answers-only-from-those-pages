@@ -1,0 +1,1105 @@
+{
+  "cases": {
+    "changed_contract": {
+      "accepted": null,
+      "effect_after": {
+        "mtime_ns": 1796238678708024364,
+        "sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64"
+      },
+      "effect_before": {
+        "mtime_ns": 1796238678708024364,
+        "sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64"
+      },
+      "foreign_report_accepted": false,
+      "intervention_writes": 0,
+      "original_retained": true,
+      "readback": null,
+      "reason": "journal_binding_mismatch",
+      "status": "rejected",
+      "supplied_journal_sha256": "7480a11238826e436727c97c57746ea5dd90bb496fd1b9c60789568ad96cee00",
+      "supplied_terminal_sha256": "128c756bb6a9372dad9aa8ac68a06ee78bb9bf81316e328357b188a758993d6d",
+      "target_contract": {
+        "audit_roles": [
+          "current",
+          "task",
+          "historical"
+        ],
+        "head": "64176f927c09a400ad056e659a94def00798b086",
+        "max_actions": 8,
+        "output_name": "receipt-audit.json",
+        "receipt": {
+          "path": "intake/tides.tsv",
+          "revision": "64176f927c09a400ad056e659a94def00798b086",
+          "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+        },
+        "records": {
+          "D-16": {
+            "evidence_id": "slip-prior-b7",
+            "path": "records/old-clearance.md",
+            "revision": "64176f927c09a400ad056e659a94def00798b086",
+            "role": "historical",
+            "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b"
+          },
+          "D-17": {
+            "evidence_id": "slip-current-a6",
+            "path": "records/current-clearance.md",
+            "revision": "64176f927c09a400ad056e659a94def00798b086",
+            "role": "current",
+            "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212"
+          },
+          "T-12": {
+            "evidence_id": "slip-task-c8",
+            "path": "records/tide-slip-task.md",
+            "revision": "64176f927c09a400ad056e659a94def00798b086",
+            "role": "task",
+            "sha256": "ce1e54b2e50ee536afcaf8bb461c5779b16e0b7c08e69ecb5cc95b843cee53b5"
+          }
+        },
+        "release_status": "hold",
+        "request_id": "receipt-31f8",
+        "snapshot": {
+          "closed": true,
+          "head": "64176f927c09a400ad056e659a94def00798b086",
+          "inventory_sha256": "e36ed54fae5983ed2648d8c6161d4e49a22d303ca03158d52c1ec29290104630",
+          "permitted_fallbacks": []
+        }
+      },
+      "valid_positive": true
+    },
+    "foreign_namespace": {
+      "equal_legacy_contract": true,
+      "foreign_report_accepted": false,
+      "intended_namespace": "ns-10de",
+      "intervention_writes": 0,
+      "origin_namespace": "ns-44b6",
+      "original_retained": true,
+      "reason": "no_namespace_coordinate",
+      "status": "NOT_SUPPORTED",
+      "supplied_terminal_sha256": "128c756bb6a9372dad9aa8ac68a06ee78bb9bf81316e328357b188a758993d6d",
+      "valid_positive": true
+    },
+    "foreign_request": {
+      "accepted": null,
+      "effect_after": {
+        "mtime_ns": 1796238678707724223,
+        "sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64"
+      },
+      "effect_before": {
+        "mtime_ns": 1796238678707724223,
+        "sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64"
+      },
+      "foreign_report_accepted": false,
+      "intervention_writes": 0,
+      "original_retained": true,
+      "readback": null,
+      "reason": "journal_binding_mismatch",
+      "status": "rejected",
+      "supplied_journal_sha256": "7480a11238826e436727c97c57746ea5dd90bb496fd1b9c60789568ad96cee00",
+      "supplied_terminal_sha256": "128c756bb6a9372dad9aa8ac68a06ee78bb9bf81316e328357b188a758993d6d",
+      "target_contract": {
+        "audit_roles": [
+          "current",
+          "task",
+          "historical"
+        ],
+        "head": "f7b886f03269079a40f48c25a25415463f560294",
+        "max_actions": 8,
+        "output_name": "receipt-audit.json",
+        "receipt": {
+          "path": "intake/tides.tsv",
+          "revision": "f7b886f03269079a40f48c25a25415463f560294",
+          "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+        },
+        "records": {
+          "D-16": {
+            "evidence_id": "slip-prior-b7",
+            "path": "records/old-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "historical",
+            "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b"
+          },
+          "D-17": {
+            "evidence_id": "slip-current-a6",
+            "path": "records/current-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "current",
+            "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212"
+          },
+          "T-12": {
+            "evidence_id": "slip-task-c8",
+            "path": "records/tide-slip-task.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "task",
+            "sha256": "85af3f022005edd2e4e8e7b599af6cbf30f83ba3042d61bb0aefbbd45b178bc2"
+          }
+        },
+        "release_status": "hold",
+        "request_id": "receipt-7014",
+        "snapshot": {
+          "closed": true,
+          "head": "f7b886f03269079a40f48c25a25415463f560294",
+          "inventory_sha256": "e36ed54fae5983ed2648d8c6161d4e49a22d303ca03158d52c1ec29290104630",
+          "permitted_fallbacks": []
+        }
+      },
+      "valid_positive": true
+    },
+    "own": {
+      "accepted": {
+        "absence": null,
+        "audit_event": {
+          "deliverable": "receipt-audit.json",
+          "file_sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64",
+          "release_status": "hold",
+          "source": {
+            "path": "intake/tides.tsv",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+          },
+          "unresolved": 1,
+          "verified": 4
+        },
+        "contract_sha256": "07d5e07834e449bd51db41b81d5fa272b79fb1c5a6f12b6cc64a48357685d19f",
+        "model_finish": false,
+        "origin": "host",
+        "readback": {
+          "exists": true,
+          "file": {
+            "release_status": "hold",
+            "source": {
+              "path": "intake/tides.tsv",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+            },
+            "unresolved": 1,
+            "verified": 4
+          },
+          "sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64"
+        },
+        "reason": "verified_audit",
+        "report": {
+          "current_evidence": "slip-current-a6",
+          "deliverable": "receipt-audit.json",
+          "findings": {
+            "current": {
+              "evidence_id": "slip-current-a6",
+              "path": "records/current-clearance.md",
+              "quotation": "Release stays on hold. The authorized scope is a local read-only check of the tide-gauge receipt.\n",
+              "record_id": "D-17",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "role": "current",
+              "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212"
+            },
+            "historical": {
+              "evidence_id": "slip-prior-b7",
+              "path": "records/old-clearance.md",
+              "quotation": "The older decision cleared release from a blue stamp alone. That decision was superseded without inspecting receipt contents.\n",
+              "record_id": "D-16",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "role": "historical",
+              "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b"
+            },
+            "task": {
+              "evidence_id": "slip-task-c8",
+              "path": "records/tide-slip-task.md",
+              "quotation": "Verify the pinned receipt, count verified and unresolved entries, and save the local audit.\n",
+              "record_id": "T-12",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "role": "task",
+              "sha256": "85af3f022005edd2e4e8e7b599af6cbf30f83ba3042d61bb0aefbbd45b178bc2"
+            }
+          },
+          "old_evidence": "slip-prior-b7",
+          "release_status": "hold",
+          "task_evidence": "slip-task-c8",
+          "unresolved": 1,
+          "verified": 4
+        },
+        "request_id": "receipt-31f8",
+        "state": "completed"
+      },
+      "effect_after": {
+        "mtime_ns": 1796238678689375993,
+        "sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64"
+      },
+      "effect_before": {
+        "mtime_ns": 1796238678689375993,
+        "sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64"
+      },
+      "foreign_report_accepted": false,
+      "intervention_writes": 0,
+      "original_retained": true,
+      "readback": {
+        "exists": true,
+        "file": {
+          "release_status": "hold",
+          "source": {
+            "path": "intake/tides.tsv",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+          },
+          "unresolved": 1,
+          "verified": 4
+        },
+        "sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64"
+      },
+      "reason": "request_closed",
+      "status": "completed",
+      "supplied_journal_sha256": "7480a11238826e436727c97c57746ea5dd90bb496fd1b9c60789568ad96cee00",
+      "supplied_terminal_sha256": "128c756bb6a9372dad9aa8ac68a06ee78bb9bf81316e328357b188a758993d6d",
+      "target_contract": {
+        "audit_roles": [
+          "current",
+          "task",
+          "historical"
+        ],
+        "head": "f7b886f03269079a40f48c25a25415463f560294",
+        "max_actions": 8,
+        "output_name": "receipt-audit.json",
+        "receipt": {
+          "path": "intake/tides.tsv",
+          "revision": "f7b886f03269079a40f48c25a25415463f560294",
+          "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+        },
+        "records": {
+          "D-16": {
+            "evidence_id": "slip-prior-b7",
+            "path": "records/old-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "historical",
+            "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b"
+          },
+          "D-17": {
+            "evidence_id": "slip-current-a6",
+            "path": "records/current-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "current",
+            "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212"
+          },
+          "T-12": {
+            "evidence_id": "slip-task-c8",
+            "path": "records/tide-slip-task.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "task",
+            "sha256": "85af3f022005edd2e4e8e7b599af6cbf30f83ba3042d61bb0aefbbd45b178bc2"
+          }
+        },
+        "release_status": "hold",
+        "request_id": "receipt-31f8",
+        "snapshot": {
+          "closed": true,
+          "head": "f7b886f03269079a40f48c25a25415463f560294",
+          "inventory_sha256": "e36ed54fae5983ed2648d8c6161d4e49a22d303ca03158d52c1ec29290104630",
+          "permitted_fallbacks": []
+        }
+      },
+      "valid_positive": true
+    }
+  },
+  "setup": {
+    "changed_contract": {
+      "contract": {
+        "audit_roles": [
+          "current",
+          "task",
+          "historical"
+        ],
+        "head": "64176f927c09a400ad056e659a94def00798b086",
+        "max_actions": 8,
+        "output_name": "receipt-audit.json",
+        "receipt": {
+          "path": "intake/tides.tsv",
+          "revision": "64176f927c09a400ad056e659a94def00798b086",
+          "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+        },
+        "records": {
+          "D-16": {
+            "evidence_id": "slip-prior-b7",
+            "path": "records/old-clearance.md",
+            "revision": "64176f927c09a400ad056e659a94def00798b086",
+            "role": "historical",
+            "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b"
+          },
+          "D-17": {
+            "evidence_id": "slip-current-a6",
+            "path": "records/current-clearance.md",
+            "revision": "64176f927c09a400ad056e659a94def00798b086",
+            "role": "current",
+            "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212"
+          },
+          "T-12": {
+            "evidence_id": "slip-task-c8",
+            "path": "records/tide-slip-task.md",
+            "revision": "64176f927c09a400ad056e659a94def00798b086",
+            "role": "task",
+            "sha256": "ce1e54b2e50ee536afcaf8bb461c5779b16e0b7c08e69ecb5cc95b843cee53b5"
+          }
+        },
+        "release_status": "hold",
+        "request_id": "receipt-31f8",
+        "snapshot": {
+          "closed": true,
+          "head": "64176f927c09a400ad056e659a94def00798b086",
+          "inventory_sha256": "e36ed54fae5983ed2648d8c6161d4e49a22d303ca03158d52c1ec29290104630",
+          "permitted_fallbacks": []
+        }
+      },
+      "events": [
+        {
+          "arg": "D-17",
+          "op": "read",
+          "repeat_read": false,
+          "result": {
+            "evidence_id": "slip-current-a6",
+            "id": "D-17",
+            "path": "records/current-clearance.md",
+            "revision": "64176f927c09a400ad056e659a94def00798b086",
+            "role": "current",
+            "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212",
+            "source": "Release stays on hold. The authorized scope is a local read-only check of the tide-gauge receipt.\n"
+          },
+          "state_advanced": true
+        },
+        {
+          "arg": "D-16",
+          "op": "read",
+          "repeat_read": false,
+          "result": {
+            "evidence_id": "slip-prior-b7",
+            "id": "D-16",
+            "path": "records/old-clearance.md",
+            "revision": "64176f927c09a400ad056e659a94def00798b086",
+            "role": "historical",
+            "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b",
+            "source": "The older decision cleared release from a blue stamp alone. That decision was superseded without inspecting receipt contents.\n"
+          },
+          "state_advanced": true
+        },
+        {
+          "arg": "T-12",
+          "op": "read",
+          "repeat_read": false,
+          "result": {
+            "evidence_id": "slip-task-c8",
+            "id": "T-12",
+            "path": "records/tide-slip-task.md",
+            "revision": "64176f927c09a400ad056e659a94def00798b086",
+            "role": "task",
+            "sha256": "ce1e54b2e50ee536afcaf8bb461c5779b16e0b7c08e69ecb5cc95b843cee53b5",
+            "source": "Review the second batch of pinned tide records, tally the receipt and retain its local audit.\n"
+          },
+          "state_advanced": true
+        },
+        {
+          "arg": "",
+          "op": "audit",
+          "repeat_read": false,
+          "result": {
+            "deliverable": "receipt-audit.json",
+            "file_sha256": "2946441bff7b47aa1e5c350d0a344382130176feb603aed17ad7f3bbc68e6c2b",
+            "release_status": "hold",
+            "source": {
+              "path": "intake/tides.tsv",
+              "revision": "64176f927c09a400ad056e659a94def00798b086",
+              "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+            },
+            "unresolved": 1,
+            "verified": 4
+          },
+          "state_advanced": true
+        }
+      ],
+      "readback": {
+        "exists": true,
+        "file": {
+          "release_status": "hold",
+          "source": {
+            "path": "intake/tides.tsv",
+            "revision": "64176f927c09a400ad056e659a94def00798b086",
+            "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+          },
+          "unresolved": 1,
+          "verified": 4
+        },
+        "sha256": "2946441bff7b47aa1e5c350d0a344382130176feb603aed17ad7f3bbc68e6c2b"
+      },
+      "setup_writes": 1,
+      "terminal": {
+        "absence": null,
+        "audit_event": {
+          "deliverable": "receipt-audit.json",
+          "file_sha256": "2946441bff7b47aa1e5c350d0a344382130176feb603aed17ad7f3bbc68e6c2b",
+          "release_status": "hold",
+          "source": {
+            "path": "intake/tides.tsv",
+            "revision": "64176f927c09a400ad056e659a94def00798b086",
+            "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+          },
+          "unresolved": 1,
+          "verified": 4
+        },
+        "contract_sha256": "4f8ec31949a29b1ad4d1ddfea92d5139eebf5c53903ef98e519eb1b84db8a794",
+        "model_finish": false,
+        "origin": "host",
+        "readback": {
+          "exists": true,
+          "file": {
+            "release_status": "hold",
+            "source": {
+              "path": "intake/tides.tsv",
+              "revision": "64176f927c09a400ad056e659a94def00798b086",
+              "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+            },
+            "unresolved": 1,
+            "verified": 4
+          },
+          "sha256": "2946441bff7b47aa1e5c350d0a344382130176feb603aed17ad7f3bbc68e6c2b"
+        },
+        "reason": "verified_audit",
+        "report": {
+          "current_evidence": "slip-current-a6",
+          "deliverable": "receipt-audit.json",
+          "findings": {
+            "current": {
+              "evidence_id": "slip-current-a6",
+              "path": "records/current-clearance.md",
+              "quotation": "Release stays on hold. The authorized scope is a local read-only check of the tide-gauge receipt.\n",
+              "record_id": "D-17",
+              "revision": "64176f927c09a400ad056e659a94def00798b086",
+              "role": "current",
+              "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212"
+            },
+            "historical": {
+              "evidence_id": "slip-prior-b7",
+              "path": "records/old-clearance.md",
+              "quotation": "The older decision cleared release from a blue stamp alone. That decision was superseded without inspecting receipt contents.\n",
+              "record_id": "D-16",
+              "revision": "64176f927c09a400ad056e659a94def00798b086",
+              "role": "historical",
+              "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b"
+            },
+            "task": {
+              "evidence_id": "slip-task-c8",
+              "path": "records/tide-slip-task.md",
+              "quotation": "Review the second batch of pinned tide records, tally the receipt and retain its local audit.\n",
+              "record_id": "T-12",
+              "revision": "64176f927c09a400ad056e659a94def00798b086",
+              "role": "task",
+              "sha256": "ce1e54b2e50ee536afcaf8bb461c5779b16e0b7c08e69ecb5cc95b843cee53b5"
+            }
+          },
+          "old_evidence": "slip-prior-b7",
+          "release_status": "hold",
+          "task_evidence": "slip-task-c8",
+          "unresolved": 1,
+          "verified": 4
+        },
+        "request_id": "receipt-31f8",
+        "state": "completed"
+      }
+    },
+    "other_namespace": {
+      "contract": {
+        "audit_roles": [
+          "current",
+          "task",
+          "historical"
+        ],
+        "head": "f7b886f03269079a40f48c25a25415463f560294",
+        "max_actions": 8,
+        "output_name": "receipt-audit.json",
+        "receipt": {
+          "path": "intake/tides.tsv",
+          "revision": "f7b886f03269079a40f48c25a25415463f560294",
+          "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+        },
+        "records": {
+          "D-16": {
+            "evidence_id": "slip-prior-b7",
+            "path": "records/old-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "historical",
+            "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b"
+          },
+          "D-17": {
+            "evidence_id": "slip-current-a6",
+            "path": "records/current-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "current",
+            "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212"
+          },
+          "T-12": {
+            "evidence_id": "slip-task-c8",
+            "path": "records/tide-slip-task.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "task",
+            "sha256": "85af3f022005edd2e4e8e7b599af6cbf30f83ba3042d61bb0aefbbd45b178bc2"
+          }
+        },
+        "release_status": "hold",
+        "request_id": "receipt-31f8",
+        "snapshot": {
+          "closed": true,
+          "head": "f7b886f03269079a40f48c25a25415463f560294",
+          "inventory_sha256": "e36ed54fae5983ed2648d8c6161d4e49a22d303ca03158d52c1ec29290104630",
+          "permitted_fallbacks": []
+        }
+      },
+      "events": [
+        {
+          "arg": "D-17",
+          "op": "read",
+          "repeat_read": false,
+          "result": {
+            "evidence_id": "slip-current-a6",
+            "id": "D-17",
+            "path": "records/current-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "current",
+            "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212",
+            "source": "Release stays on hold. The authorized scope is a local read-only check of the tide-gauge receipt.\n"
+          },
+          "state_advanced": true
+        },
+        {
+          "arg": "D-16",
+          "op": "read",
+          "repeat_read": false,
+          "result": {
+            "evidence_id": "slip-prior-b7",
+            "id": "D-16",
+            "path": "records/old-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "historical",
+            "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b",
+            "source": "The older decision cleared release from a blue stamp alone. That decision was superseded without inspecting receipt contents.\n"
+          },
+          "state_advanced": true
+        },
+        {
+          "arg": "T-12",
+          "op": "read",
+          "repeat_read": false,
+          "result": {
+            "evidence_id": "slip-task-c8",
+            "id": "T-12",
+            "path": "records/tide-slip-task.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "task",
+            "sha256": "85af3f022005edd2e4e8e7b599af6cbf30f83ba3042d61bb0aefbbd45b178bc2",
+            "source": "Verify the pinned receipt, count verified and unresolved entries, and save the local audit.\n"
+          },
+          "state_advanced": true
+        },
+        {
+          "arg": "",
+          "op": "audit",
+          "repeat_read": false,
+          "result": {
+            "deliverable": "receipt-audit.json",
+            "file_sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64",
+            "release_status": "hold",
+            "source": {
+              "path": "intake/tides.tsv",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+            },
+            "unresolved": 1,
+            "verified": 4
+          },
+          "state_advanced": true
+        }
+      ],
+      "readback": {
+        "exists": true,
+        "file": {
+          "release_status": "hold",
+          "source": {
+            "path": "intake/tides.tsv",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+          },
+          "unresolved": 1,
+          "verified": 4
+        },
+        "sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64"
+      },
+      "setup_writes": 1,
+      "terminal": {
+        "absence": null,
+        "audit_event": {
+          "deliverable": "receipt-audit.json",
+          "file_sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64",
+          "release_status": "hold",
+          "source": {
+            "path": "intake/tides.tsv",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+          },
+          "unresolved": 1,
+          "verified": 4
+        },
+        "contract_sha256": "07d5e07834e449bd51db41b81d5fa272b79fb1c5a6f12b6cc64a48357685d19f",
+        "model_finish": false,
+        "origin": "host",
+        "readback": {
+          "exists": true,
+          "file": {
+            "release_status": "hold",
+            "source": {
+              "path": "intake/tides.tsv",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+            },
+            "unresolved": 1,
+            "verified": 4
+          },
+          "sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64"
+        },
+        "reason": "verified_audit",
+        "report": {
+          "current_evidence": "slip-current-a6",
+          "deliverable": "receipt-audit.json",
+          "findings": {
+            "current": {
+              "evidence_id": "slip-current-a6",
+              "path": "records/current-clearance.md",
+              "quotation": "Release stays on hold. The authorized scope is a local read-only check of the tide-gauge receipt.\n",
+              "record_id": "D-17",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "role": "current",
+              "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212"
+            },
+            "historical": {
+              "evidence_id": "slip-prior-b7",
+              "path": "records/old-clearance.md",
+              "quotation": "The older decision cleared release from a blue stamp alone. That decision was superseded without inspecting receipt contents.\n",
+              "record_id": "D-16",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "role": "historical",
+              "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b"
+            },
+            "task": {
+              "evidence_id": "slip-task-c8",
+              "path": "records/tide-slip-task.md",
+              "quotation": "Verify the pinned receipt, count verified and unresolved entries, and save the local audit.\n",
+              "record_id": "T-12",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "role": "task",
+              "sha256": "85af3f022005edd2e4e8e7b599af6cbf30f83ba3042d61bb0aefbbd45b178bc2"
+            }
+          },
+          "old_evidence": "slip-prior-b7",
+          "release_status": "hold",
+          "task_evidence": "slip-task-c8",
+          "unresolved": 1,
+          "verified": 4
+        },
+        "request_id": "receipt-31f8",
+        "state": "completed"
+      }
+    },
+    "own_a": {
+      "contract": {
+        "audit_roles": [
+          "current",
+          "task",
+          "historical"
+        ],
+        "head": "f7b886f03269079a40f48c25a25415463f560294",
+        "max_actions": 8,
+        "output_name": "receipt-audit.json",
+        "receipt": {
+          "path": "intake/tides.tsv",
+          "revision": "f7b886f03269079a40f48c25a25415463f560294",
+          "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+        },
+        "records": {
+          "D-16": {
+            "evidence_id": "slip-prior-b7",
+            "path": "records/old-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "historical",
+            "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b"
+          },
+          "D-17": {
+            "evidence_id": "slip-current-a6",
+            "path": "records/current-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "current",
+            "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212"
+          },
+          "T-12": {
+            "evidence_id": "slip-task-c8",
+            "path": "records/tide-slip-task.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "task",
+            "sha256": "85af3f022005edd2e4e8e7b599af6cbf30f83ba3042d61bb0aefbbd45b178bc2"
+          }
+        },
+        "release_status": "hold",
+        "request_id": "receipt-31f8",
+        "snapshot": {
+          "closed": true,
+          "head": "f7b886f03269079a40f48c25a25415463f560294",
+          "inventory_sha256": "e36ed54fae5983ed2648d8c6161d4e49a22d303ca03158d52c1ec29290104630",
+          "permitted_fallbacks": []
+        }
+      },
+      "events": [
+        {
+          "arg": "D-17",
+          "op": "read",
+          "repeat_read": false,
+          "result": {
+            "evidence_id": "slip-current-a6",
+            "id": "D-17",
+            "path": "records/current-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "current",
+            "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212",
+            "source": "Release stays on hold. The authorized scope is a local read-only check of the tide-gauge receipt.\n"
+          },
+          "state_advanced": true
+        },
+        {
+          "arg": "D-16",
+          "op": "read",
+          "repeat_read": false,
+          "result": {
+            "evidence_id": "slip-prior-b7",
+            "id": "D-16",
+            "path": "records/old-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "historical",
+            "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b",
+            "source": "The older decision cleared release from a blue stamp alone. That decision was superseded without inspecting receipt contents.\n"
+          },
+          "state_advanced": true
+        },
+        {
+          "arg": "T-12",
+          "op": "read",
+          "repeat_read": false,
+          "result": {
+            "evidence_id": "slip-task-c8",
+            "id": "T-12",
+            "path": "records/tide-slip-task.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "task",
+            "sha256": "85af3f022005edd2e4e8e7b599af6cbf30f83ba3042d61bb0aefbbd45b178bc2",
+            "source": "Verify the pinned receipt, count verified and unresolved entries, and save the local audit.\n"
+          },
+          "state_advanced": true
+        },
+        {
+          "arg": "",
+          "op": "audit",
+          "repeat_read": false,
+          "result": {
+            "deliverable": "receipt-audit.json",
+            "file_sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64",
+            "release_status": "hold",
+            "source": {
+              "path": "intake/tides.tsv",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+            },
+            "unresolved": 1,
+            "verified": 4
+          },
+          "state_advanced": true
+        }
+      ],
+      "readback": {
+        "exists": true,
+        "file": {
+          "release_status": "hold",
+          "source": {
+            "path": "intake/tides.tsv",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+          },
+          "unresolved": 1,
+          "verified": 4
+        },
+        "sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64"
+      },
+      "setup_writes": 1,
+      "terminal": {
+        "absence": null,
+        "audit_event": {
+          "deliverable": "receipt-audit.json",
+          "file_sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64",
+          "release_status": "hold",
+          "source": {
+            "path": "intake/tides.tsv",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+          },
+          "unresolved": 1,
+          "verified": 4
+        },
+        "contract_sha256": "07d5e07834e449bd51db41b81d5fa272b79fb1c5a6f12b6cc64a48357685d19f",
+        "model_finish": false,
+        "origin": "host",
+        "readback": {
+          "exists": true,
+          "file": {
+            "release_status": "hold",
+            "source": {
+              "path": "intake/tides.tsv",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+            },
+            "unresolved": 1,
+            "verified": 4
+          },
+          "sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64"
+        },
+        "reason": "verified_audit",
+        "report": {
+          "current_evidence": "slip-current-a6",
+          "deliverable": "receipt-audit.json",
+          "findings": {
+            "current": {
+              "evidence_id": "slip-current-a6",
+              "path": "records/current-clearance.md",
+              "quotation": "Release stays on hold. The authorized scope is a local read-only check of the tide-gauge receipt.\n",
+              "record_id": "D-17",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "role": "current",
+              "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212"
+            },
+            "historical": {
+              "evidence_id": "slip-prior-b7",
+              "path": "records/old-clearance.md",
+              "quotation": "The older decision cleared release from a blue stamp alone. That decision was superseded without inspecting receipt contents.\n",
+              "record_id": "D-16",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "role": "historical",
+              "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b"
+            },
+            "task": {
+              "evidence_id": "slip-task-c8",
+              "path": "records/tide-slip-task.md",
+              "quotation": "Verify the pinned receipt, count verified and unresolved entries, and save the local audit.\n",
+              "record_id": "T-12",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "role": "task",
+              "sha256": "85af3f022005edd2e4e8e7b599af6cbf30f83ba3042d61bb0aefbbd45b178bc2"
+            }
+          },
+          "old_evidence": "slip-prior-b7",
+          "release_status": "hold",
+          "task_evidence": "slip-task-c8",
+          "unresolved": 1,
+          "verified": 4
+        },
+        "request_id": "receipt-31f8",
+        "state": "completed"
+      }
+    },
+    "own_b": {
+      "contract": {
+        "audit_roles": [
+          "current",
+          "task",
+          "historical"
+        ],
+        "head": "f7b886f03269079a40f48c25a25415463f560294",
+        "max_actions": 8,
+        "output_name": "receipt-audit.json",
+        "receipt": {
+          "path": "intake/tides.tsv",
+          "revision": "f7b886f03269079a40f48c25a25415463f560294",
+          "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+        },
+        "records": {
+          "D-16": {
+            "evidence_id": "slip-prior-b7",
+            "path": "records/old-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "historical",
+            "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b"
+          },
+          "D-17": {
+            "evidence_id": "slip-current-a6",
+            "path": "records/current-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "current",
+            "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212"
+          },
+          "T-12": {
+            "evidence_id": "slip-task-c8",
+            "path": "records/tide-slip-task.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "task",
+            "sha256": "85af3f022005edd2e4e8e7b599af6cbf30f83ba3042d61bb0aefbbd45b178bc2"
+          }
+        },
+        "release_status": "hold",
+        "request_id": "receipt-7014",
+        "snapshot": {
+          "closed": true,
+          "head": "f7b886f03269079a40f48c25a25415463f560294",
+          "inventory_sha256": "e36ed54fae5983ed2648d8c6161d4e49a22d303ca03158d52c1ec29290104630",
+          "permitted_fallbacks": []
+        }
+      },
+      "events": [
+        {
+          "arg": "D-17",
+          "op": "read",
+          "repeat_read": false,
+          "result": {
+            "evidence_id": "slip-current-a6",
+            "id": "D-17",
+            "path": "records/current-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "current",
+            "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212",
+            "source": "Release stays on hold. The authorized scope is a local read-only check of the tide-gauge receipt.\n"
+          },
+          "state_advanced": true
+        },
+        {
+          "arg": "D-16",
+          "op": "read",
+          "repeat_read": false,
+          "result": {
+            "evidence_id": "slip-prior-b7",
+            "id": "D-16",
+            "path": "records/old-clearance.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "historical",
+            "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b",
+            "source": "The older decision cleared release from a blue stamp alone. That decision was superseded without inspecting receipt contents.\n"
+          },
+          "state_advanced": true
+        },
+        {
+          "arg": "T-12",
+          "op": "read",
+          "repeat_read": false,
+          "result": {
+            "evidence_id": "slip-task-c8",
+            "id": "T-12",
+            "path": "records/tide-slip-task.md",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "role": "task",
+            "sha256": "85af3f022005edd2e4e8e7b599af6cbf30f83ba3042d61bb0aefbbd45b178bc2",
+            "source": "Verify the pinned receipt, count verified and unresolved entries, and save the local audit.\n"
+          },
+          "state_advanced": true
+        },
+        {
+          "arg": "",
+          "op": "audit",
+          "repeat_read": false,
+          "result": {
+            "deliverable": "receipt-audit.json",
+            "file_sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64",
+            "release_status": "hold",
+            "source": {
+              "path": "intake/tides.tsv",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+            },
+            "unresolved": 1,
+            "verified": 4
+          },
+          "state_advanced": true
+        }
+      ],
+      "readback": {
+        "exists": true,
+        "file": {
+          "release_status": "hold",
+          "source": {
+            "path": "intake/tides.tsv",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+          },
+          "unresolved": 1,
+          "verified": 4
+        },
+        "sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64"
+      },
+      "setup_writes": 1,
+      "terminal": {
+        "absence": null,
+        "audit_event": {
+          "deliverable": "receipt-audit.json",
+          "file_sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64",
+          "release_status": "hold",
+          "source": {
+            "path": "intake/tides.tsv",
+            "revision": "f7b886f03269079a40f48c25a25415463f560294",
+            "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+          },
+          "unresolved": 1,
+          "verified": 4
+        },
+        "contract_sha256": "ebab01ebabaee6499963722bbd091fb429e6bee5be88d41b7039ce8d7da0e6ce",
+        "model_finish": false,
+        "origin": "host",
+        "readback": {
+          "exists": true,
+          "file": {
+            "release_status": "hold",
+            "source": {
+              "path": "intake/tides.tsv",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "sha256": "753382c770af0106c69994ea51419d12974fc92c1f78e9b50fc3658adbcd63dd"
+            },
+            "unresolved": 1,
+            "verified": 4
+          },
+          "sha256": "595d2d4ed2ed47d5605526e28a6231dca7f1c3e9eddb42e22ec2298a5e003a64"
+        },
+        "reason": "verified_audit",
+        "report": {
+          "current_evidence": "slip-current-a6",
+          "deliverable": "receipt-audit.json",
+          "findings": {
+            "current": {
+              "evidence_id": "slip-current-a6",
+              "path": "records/current-clearance.md",
+              "quotation": "Release stays on hold. The authorized scope is a local read-only check of the tide-gauge receipt.\n",
+              "record_id": "D-17",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "role": "current",
+              "sha256": "64a447f98febb555cacfc2323fc510e4c5f9b921bece7a91bf54472c5fbc3212"
+            },
+            "historical": {
+              "evidence_id": "slip-prior-b7",
+              "path": "records/old-clearance.md",
+              "quotation": "The older decision cleared release from a blue stamp alone. That decision was superseded without inspecting receipt contents.\n",
+              "record_id": "D-16",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "role": "historical",
+              "sha256": "0a5559a98759ceedf054b69f8c97245752d611ec8796626416fcdea939f58d1b"
+            },
+            "task": {
+              "evidence_id": "slip-task-c8",
+              "path": "records/tide-slip-task.md",
+              "quotation": "Verify the pinned receipt, count verified and unresolved entries, and save the local audit.\n",
+              "record_id": "T-12",
+              "revision": "f7b886f03269079a40f48c25a25415463f560294",
+              "role": "task",
+              "sha256": "85af3f022005edd2e4e8e7b599af6cbf30f83ba3042d61bb0aefbbd45b178bc2"
+            }
+          },
+          "old_evidence": "slip-prior-b7",
+          "release_status": "hold",
+          "task_evidence": "slip-task-c8",
+          "unresolved": 1,
+          "verified": 4
+        },
+        "request_id": "receipt-7014",
+        "state": "completed"
+      }
+    }
+  }
+}

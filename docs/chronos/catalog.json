@@ -265,6 +265,11 @@
       "commit": "6899a13dd20c01fd3aabf9999ddc939fe59feaf4",
       "path": "evaluation/mnemosyne/07-fresh/RESULTS.md",
       "sha256": "6a26c0f69f8fd75e70df21da08dd029f4944484ed328915e69b6dbc3775a3a49"
+    },
+    "mnemosyne-0064-test-1": {
+      "commit": "fcd903bcc69116e5bfc5c22e5d6099761846426d",
+      "path": "evaluation/mnemosyne/08-binding-baseline/RESULTS.md",
+      "sha256": "4f3cd4eeb3ec549683be1b7d7f9d3031c59c9bf0bd5657aa6076bdbae8f6c271"
     }
   },
   "events": [
@@ -1434,6 +1439,31 @@
       ],
       "assessment": {
         "status": "Two of two fresh system reports passed. Exact-source replay preserved seven terminal and three restart cases. Actor findings remain NOT_RUN."
+      }
+    },
+    {
+      "id": "MNEMOSYNE-0064-TEST-1",
+      "revision_id": "fcd903bcc69116e5bfc5c22e5d6099761846426d",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:mnemosyne"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02",
+          "role": "first_result_committed",
+          "precision": "day",
+          "timezone": "UTC",
+          "basis_ref": "mnemosyne-0064-test-1",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "mnemosyne-0064-test-1"
+      ],
+      "assessment": {
+        "status": "Own restore and foreign ID/contract rejection reproduced. Namespace binding was NOT_SUPPORTED under the unchanged host."
       }
     }
   ],
