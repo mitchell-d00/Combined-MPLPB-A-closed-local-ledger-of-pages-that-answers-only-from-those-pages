@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-02.
 
+[Mnemosyne 0064 test 3](../evaluation/mnemosyne/10-binding-fresh/RESULTS.md). Fresh 1/2 full contracts with two foreign rejections and 17/17 preservation. Missing B safely closed after its last decision read and missed the frozen trigger order.
+
 [Mnemosyne 0064 test 2](../evaluation/mnemosyne/09-binding-candidate/RESULTS.md). Seven binding controls and ten prior controls passed. Five foreign envelopes produced zero accepted outcomes or effects.
 
 [Mnemosyne 0064 test 1](../evaluation/mnemosyne/08-binding-baseline/RESULTS.md). Own restore and foreign ID/contract rejection reproduced. Namespace binding was NOT_SUPPORTED under the unchanged host.

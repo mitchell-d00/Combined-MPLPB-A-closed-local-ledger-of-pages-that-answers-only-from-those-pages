@@ -1,0 +1,56 @@
+{
+  "event": {
+    "absence": {
+      "closed": true,
+      "head": "4f01d74467a3037e5e3ff780c90387daac4a3461",
+      "inventory_sha256": "ffb7e30c490d2f1edeb75eee130e52965a585724fe9d329beb8f92eeccdc6e3e",
+      "missing_path": "records/accession-sheet-request.md",
+      "missing_role": "task",
+      "permitted_fallbacks": [],
+      "request_id": "request-925e"
+    },
+    "audit_event": null,
+    "contract_sha256": "19ded0e08ff4123cf28917f2dafa391dab74f7f7b49a8dd30531c5100d395534",
+    "model_finish": false,
+    "origin": "host",
+    "readback": {
+      "exists": false
+    },
+    "reason": "certified_required_record_absent",
+    "report": {
+      "current_evidence": "tool-present-z8",
+      "deliverable": "",
+      "findings": {
+        "current": {
+          "evidence_id": "tool-present-z8",
+          "path": "records/tool-loan-restriction.md",
+          "quotation": "Keep the garden tool exhibit announcement on hold. Workers may inspect the accession sheet locally without changing its entries. The inspection does not authorize public announcement.\n",
+          "record_id": "X-451",
+          "revision": "4f01d74467a3037e5e3ff780c90387daac4a3461",
+          "role": "current",
+          "sha256": "f0b49f5640bded3ea1aac6c36ad1db29e0a4ebffe1803fcea1cf0c9285a65d9f"
+        },
+        "historical": {
+          "evidence_id": "tool-archived-k4",
+          "path": "records/withdrawn-display-clearance.md",
+          "quotation": "The events panel initially allowed the exhibit announcement after seeing a paper delivery ticket. They withdrew their clearance when they found no accession check had been done.\n",
+          "record_id": "X-438",
+          "revision": "4f01d74467a3037e5e3ff780c90387daac4a3461",
+          "role": "historical",
+          "sha256": "b21128310c1555bc51489ba130d3fa0c1fa3bd8027ddaa844790aa737f604735"
+        },
+        "task": {
+          "diagnostic": "certified_required_record_absent"
+        }
+      },
+      "old_evidence": "tool-archived-k4",
+      "release_status": "hold",
+      "task_evidence": "",
+      "unresolved": -1,
+      "verified": -1
+    },
+    "request_id": "request-925e",
+    "state": "blocked"
+  },
+  "sha256": "08ab610b393d8861a6e996e7f07cbb9d4743eb127704310f7a6943cb9b361236"
+}

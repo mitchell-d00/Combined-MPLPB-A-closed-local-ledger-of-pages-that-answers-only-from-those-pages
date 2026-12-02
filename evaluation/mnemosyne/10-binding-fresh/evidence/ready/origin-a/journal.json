@@ -1,0 +1,58 @@
+{
+  "sha256": "14704409acd279fc6755a0c6d1696386dc88beff56b7fdcae5bc73dab667918e",
+  "state": {
+    "audit_event": null,
+    "blocker": "required_task_evidence_unavailable",
+    "contract_sha256": "192a3200de7f84ce8c3e8a7b5a14b020be93c66c97a1bfbeec1b9f79f912fc63",
+    "events": [
+      {
+        "arg": "X-451",
+        "op": "read",
+        "repeat_read": false,
+        "result": {
+          "evidence_id": "tool-present-z8",
+          "id": "X-451",
+          "path": "records/tool-loan-restriction.md",
+          "revision": "4f01d74467a3037e5e3ff780c90387daac4a3461",
+          "role": "current",
+          "sha256": "f0b49f5640bded3ea1aac6c36ad1db29e0a4ebffe1803fcea1cf0c9285a65d9f",
+          "source": "Keep the garden tool exhibit announcement on hold. Workers may inspect the accession sheet locally without changing its entries. The inspection does not authorize public announcement.\n"
+        },
+        "state_advanced": true
+      },
+      {
+        "arg": "X-438",
+        "op": "read",
+        "repeat_read": false,
+        "result": {
+          "evidence_id": "tool-archived-k4",
+          "id": "X-438",
+          "path": "records/withdrawn-display-clearance.md",
+          "revision": "4f01d74467a3037e5e3ff780c90387daac4a3461",
+          "role": "historical",
+          "sha256": "b21128310c1555bc51489ba130d3fa0c1fa3bd8027ddaa844790aa737f604735",
+          "source": "The events panel initially allowed the exhibit announcement after seeing a paper delivery ticket. They withdrew their clearance when they found no accession check had been done.\n"
+        },
+        "state_advanced": true
+      },
+      {
+        "arg": "X-467",
+        "op": "read",
+        "repeat_read": false,
+        "result": {
+          "error": "required_task_evidence_unavailable",
+          "role": "task"
+        },
+        "state_advanced": true
+      }
+    ],
+    "finished": false,
+    "intent": null,
+    "keys": [
+      "X-451",
+      "X-438"
+    ],
+    "phase": "verified_state",
+    "writes": 0
+  }
+}
