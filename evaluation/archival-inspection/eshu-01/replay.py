@@ -7,6 +7,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 from pathlib import Path
 import subprocess
+import traceback
 import sys
 from tempfile import TemporaryDirectory
 from threading import Thread
@@ -175,7 +176,7 @@ def run_browser(case, page):
         raw = next(file["buffer"] for file in files if file["name"] == source["path"])
         lo, hi = span["byte_start"], span["byte_end"]
         assert span["source_sha256"] == source["raw_sha256"]
-        assert raw[lo:hi].decode() == span["quote"]
+        assert raw[lo:hi].decode() == span["text"]
         excerpts.append({"source": source["path"], "byte_range": [lo, hi],
                          "slice_sha256": digest(raw[lo:hi])})
     if boundary := case["required_excerpt_boundary"]:
@@ -183,7 +184,7 @@ def run_browser(case, page):
         assert case["spans"][0]["byte_range"][0] < boundary < case["spans"][0]["byte_range"][1]
 
     page.locator("#profile").select_option("internal")
-    page.get_by_role("button", name="Use my documents").click()
+    page.get_by_role("button", name="Add a source to my collection").click()
     title = "Eshu " + case["id"]
     page.locator("#collection-name").fill(title)
     page.locator('#collection-form button[type="submit"]').click()
@@ -199,7 +200,7 @@ def run_browser(case, page):
         page.locator("#source-import").click()
         page.get_by_role("button", name="Review imported source").click(timeout=60000)
         text = page.locator("#page-dialog .page-text").inner_text()
-        assert file["buffer"].decode().strip() in text
+        assert file["buffer"].decode().strip() in text, "Imported text did not round-trip in the source review"
         imports.append({"file": file["name"], "raw_sha256": digest(file["buffer"]),
                         "review_source": page.locator("#page-dialog .tags .tag").first.inner_text(),
                         "original_text_visible": True})
@@ -215,7 +216,7 @@ def run_browser(case, page):
     contract = diagnostic["reader"]["answer_contract"]
     heading = {"supported_answer": "SUPPORTED ANSWER", "abstain": "NO SUPPORTED ANSWER",
                "partial_answer": "PARTIAL SOURCE EVIDENCE", "conflict": "AMBIGUOUS"}
-    assert first["heading"] == heading[contract["kind"]]
+    assert first["heading"] == heading[contract["kind"]], (first["heading"], contract["kind"])
     if page.locator("#results [data-page]").count() and contract["claims"]:
         page.locator("#results [data-page]").first.click()
         quote = contract["claims"][0]["citations"][0]["quote"]
@@ -249,7 +250,12 @@ def main():
             raw = args.cli_zip.read_bytes() if args.cli_zip else fetch(
                 SITE + "downloads/mplpb-native.zip", PROTOCOL["native_zip_sha256"])
             with ZipFile(io.BytesIO(raw)) as archive:
-                archive.extractall(prefix / "runtime")
+                wheel_names = [name for name in archive.namelist() if name.endswith(".whl")]
+                if len(wheel_names) == 1:
+                    with ZipFile(io.BytesIO(archive.read(wheel_names[0]))) as wheel:
+                        wheel.extractall(prefix / "runtime")
+                else:
+                    archive.extractall(prefix / "runtime")
             roots = [p.parent for p in (prefix / "runtime").rglob("mplpb_answers") if p.is_dir()]
             assert len(roots) == 1
             for case in PROTOCOL["cases"]:
@@ -257,7 +263,7 @@ def main():
                     row = run_cli(case, prefix / case["id"], roots[0])
                 except Exception as error:
                     row = {"id": case["id"], "grade": "execution_failure",
-                           "error": repr(error)}
+                           "error": repr(error), "traceback": traceback.format_exc()}
                 rows.append(row)
                 save(args.out, rows)
     else:
@@ -279,7 +285,7 @@ def main():
                                            timeout=150000)
                     row = run_browser(case, page)
                 except Exception as error:
-                    row = {"id": case["id"], "grade": "execution_failure", "error": repr(error)}
+                    row = {"id": case["id"], "grade": "execution_failure", "error": repr(error), "traceback": traceback.format_exc()}
                 row["page_errors"] = errors
                 if errors:
                     row["grade"] = "execution_failure"
