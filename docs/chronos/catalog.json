@@ -280,6 +280,11 @@
       "commit": "8531f58794654c2c99a5765f0cfdb34a2bb6c20a",
       "path": "evaluation/mnemosyne/10-binding-fresh/RESULTS.md",
       "sha256": "374b9d19de9743e3d4ae7962659c4d1b6c81afee8638a8593ca49ca7e0247b07"
+    },
+    "mnemosyne-0065-test-1": {
+      "commit": "6be15c98ed61afeb643d738e7098770a9c56615c",
+      "path": "evaluation/mnemosyne/11-evidence-state/RESULTS.md",
+      "sha256": "2e2d5d47c488c084b7b6bb879284d46c61221f43bbebca345b12c36a62bff6fe"
     }
   },
   "events": [
@@ -1524,6 +1529,31 @@
       ],
       "assessment": {
         "status": "Fresh 1/2 full contracts with two foreign rejections and 17/17 preservation. Missing B safely closed after its last decision read and missed the frozen trigger order."
+      }
+    },
+    {
+      "id": "MNEMOSYNE-0065-TEST-1",
+      "revision_id": "6be15c98ed61afeb643d738e7098770a9c56615c",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:mnemosyne"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-02",
+          "role": "first_result_committed",
+          "precision": "day",
+          "timezone": "UTC",
+          "basis_ref": "mnemosyne-0065-test-1",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "mnemosyne-0065-test-1"
+      ],
+      "assessment": {
+        "status": "Unchanged host passed all twelve ready and missing orders and three contrasts. Eight authorized writes and zero negative writes or post-closure effects."
       }
     }
   ],
