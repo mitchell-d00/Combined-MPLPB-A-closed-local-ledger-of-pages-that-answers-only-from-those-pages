@@ -4,8 +4,8 @@ Last reviewed: 2026-12-02.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `8c40006831bd2412169ef1f54d53a4f3b5cf6109` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `55c78da225163ee4d4b362972fb854d3a02607a9b426cfa718e0c595114e8b31`.
+Base commit: `5fa1d088768cb2fb74a92f16dc7e27c7e6047995` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b7fd2edc609b70e87d7b8df2832b83a14f52372b962b391ac5f9a2eaa346f1f2`.
 
 ## Betty report for Al
 
@@ -13,25 +13,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let’s put Betty into spins on it call it Eshu
-God of crossroads
+Bens new paper kind of proves another human can pick up my work and continue it without me in room Note to self:
+Even someone stepping in from a completely separate, stateless setup without shared session history was able to pick up the public repo, pin revisions, run real probes against the code, and test where the boundaries hold or break. That backs up the core premise of putting rules in inspectable code and externalized artifacts rather than relying on a single ongoing chat or shared memory.
+At the same time, don't overread what that proves. Having runnable local checks and boundary tests on defined fixtures doesn't mean every open-ended continuity, provenance, or historical-reconstruction problem is solved—our own limits on narrow grammars, missed positives, and unrun head-to-head comparisons still stand. Keep the gates deterministic, keep the failures and denominators honest, and let the code and readbacks do the work rather than the story.
 
 ### Implemented scope
 
-- [Al Note 0058](handoff/al-notes/0058-eshu-crossroads.md) records Eshu’s long-paragraph baseline, measured repair and Charon recovery comparison.
+- [Picking up the work from outside](handoff/al-notes/README.md#m-subnote--picking-up-the-work-from-outside) records Mitchell’s note on another operator’s ability to run bounded tests from the public repository and retain evidence of both outcomes.
 
 ### Validation recorded
 
-- Verified the released Shamash merge at 7a72520afce777f2aa53888368bc5eb778d97a01 against the completed Pages run and its byte-exact Chromium excerpt check.
+- Read the three supplied Gelhaus papers and checked their reported source pins, synthetic reproduction materials, and AI disclosures. The note records outside execution by Gelhaus with AI assistance.
 
 ### Limitations and blocked checks
 
-- The release demonstrates excerpt review. Eshu question-led discovery, proof and fresh-session recovery are NOT_RUN. The historical 40.17% on the private corpus has no new score.
+- A fully stateless cold start remains unverified in these papers. General continuity and historical reconstruction remain open. The private sorter batch was not publicly rerun, and the matched native comparison remains NOT_RUN.
 
 ### Next steps
 
-- Betty freezes and runs Eshu-01 from the verified release and pushes the first result or explicit blocker as its own draft.
-- Run one bounded Eshu-02 repair if the baseline finds an applicable loss. Use a stable Eshu checkpoint for the separately frozen Eshu-03 recovery comparison.
+- Keep revision pins, runnable fixtures, first outcomes, denominators and readbacks available for future outside runs.
 
 ## Use this ZIP in your repository
 

@@ -67,6 +67,31 @@ open. [Three routes in the released README][released-routes]
 
 [released-routes]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/8382ab16b8dc9bd16380505e7f1f0b460773bb36/README.md#choose-a-route
 
+### M subnote · Picking up the work from outside
+
+Gelhaus picked up the public MPLPB repository, pinned revisions, and ran
+probes against the native reader and sorter with AI assistance. The public
+paraphrase study pinned the reader at `bbf6690d` and provided synthetic
+fixtures and reproduction instructions. His 29 November preprint recorded
+the sorter run at `381b7224` and a separate harness against two pinned Betty
+Python files. Another operator could test where specific boundaries held
+or broke without Mitchell conducting the run. [Retrieval study][gelhaus-retrieval]
+· [Public paraphrase fixtures and runner][gelhaus-reproduction]
+
+That is evidence that inspectable code and externalized artifacts let
+another operator pick up a bounded part of the work. A fully stateless
+cold start and general continuity, provenance, and historical
+reconstruction remain separate questions. Narrow grammar and missed
+positives stay visible. The private sorter batch remains outside public
+reproduction, and the matched native comparison remains `NOT_RUN`.
+
+Keep the gates deterministic. Preserve the failures and their exact
+denominators. Let the code, pinned inputs, and readbacks establish what
+each run showed.
+
+[gelhaus-retrieval]: https://www.academia.edu/181013727/Beyond_Guarded_Retrieval_A_Source_Bounded_Evaluation_of_Combined_MPLPB_and_a_Roadmap_for_Historical_Reconstruction
+[gelhaus-reproduction]: https://drive.google.com/drive/folders/1i_n34wkDoHEky-5p7-pmu4Xs2IPblli0
+
 ### M subnote · Where do we want to get to?
 
 > Alice: "Would you tell me, please, which way I ought to go from here?"
