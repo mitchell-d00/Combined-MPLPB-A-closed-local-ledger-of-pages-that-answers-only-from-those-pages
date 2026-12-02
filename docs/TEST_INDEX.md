@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-02.
 
+[Tartarus 0068 setup 1](../evaluation/mnemosyne/13-tartarus-setup/RESULTS.md). Six cases frozen and exported privately. Same-host dummy subject and judge passed. Fresh workspace route remains unverified. Real execution and scores are NOT_RUN.
+
 [Mnemosyne 0067 test 1](../evaluation/mnemosyne/12-fresh-state/RESULTS.md). Both fresh system contracts passed. Ready chose one verified audit; missing closed with zero B writes. Both foreign receipts rejected and 17/17 prior preservation remains byte-checked.
 
 [Mnemosyne 0065 test 1](../evaluation/mnemosyne/11-evidence-state/RESULTS.md). Unchanged host passed all twelve ready and missing orders and three contrasts. Eight authorized writes and zero negative writes or post-closure effects.
