@@ -561,6 +561,26 @@
         "AGENTS.md"
       ],
       "note": "Reactivation board with visibility checks before input, sourced status and append-only corrections; no account-isolation or autonomous-agent claim."
+    },
+    {
+      "id": "imp-public-ticker",
+      "label": "Imp public receipt ticker",
+      "scopes": [
+        "project",
+        "data"
+      ],
+      "status": "public receipt publisher; no session monitoring or authority",
+      "paths": [
+        "tools/imp_ticker.py",
+        "tests/test_imp_ticker.py",
+        "docs/imp",
+        "handoff/IMP_TICKER.json"
+      ],
+      "evidence": [
+        "docs/imp/README.md",
+        "handoff/IMP_TICKER.json"
+      ],
+      "note": "Separate append-only public feed publishes explicit turn receipts. Browser refresh lag and unreported sessions remain distinct. Blind input is excluded before preparation."
     }
   ],
   "relations": [

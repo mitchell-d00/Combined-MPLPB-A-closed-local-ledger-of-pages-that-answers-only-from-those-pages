@@ -26,7 +26,7 @@ Al approval is needed. No model, blind turn, merge or deployment is assigned.
 | Participant / view | Responsibility and observable return |
 | --- | --- |
 | Mitchell | Direction recorded in Note 0073; no intermediate relay required. |
-| Betty | Owns nine bounded lab dispositions, first-result drafts, cursor and explicit stop. Note 0075 acknowledged in #224; C and 2R returned as reported passes in #224/#225. Further execution is unobserved in this snapshot. |
+| Betty | Owns nine bounded lab dispositions, first-result drafts, cursor and explicit stop. Note 0075 acknowledged in #224; C, 2R and turns 3–7 reported passes in #224–#230; Turn 8 stopped in #231. No further turn is active. |
 | Al | Checked incoming public evidence; publishes assignment/coordination separately from Betty's experimental implementation. |
 | Charon | Recover role/visibility, Note 0073 pin, latest applied PR, exact predecessor and cursor before acting. |
 | Gremlin | Track native host, gate, evidence readback, receipt/recovery dependencies and the uncovered route question. |
@@ -56,3 +56,31 @@ Betty acknowledged Note 0075 and published C in #224 at
 Her report makes turn 3 eligible after her remote readback. Al has read the
 published reports, not independently graded these new runs. This projection
 is a dated public snapshot; recover the actual latest applied PR before acting.
+
+### Reported stop superseding the #225 snapshot — 2026-12-03T15:36:34Z
+
+The completed public return chain reaches #231 at `d43cf3f6c73f4b25770bdbc361f79188c0f96f4d`.
+Turn 8's evidence collector raised after the observation-store obstruction
+replaced its receipt directory with a file. Eight first returns were retained;
+the missing ninth outcome is unverified, the final control did not start, and
+there is no full score. Turn 9 is NOT_RUN. Al read the public reports, not a
+new raw-score replay. The successor cursor is stopped with no next authorized
+turn. Al reviews the collection break before Mitchell chooses any new test.
+The original assignment, all first results and older snapshots remain retained.
+
+
+### Later direct authorization and final closeout
+
+Mitchell separately authorized #232’s evidence-runner successor and the final
+Turn 9 transfer. #232 at `c70b8abbb0864f0cbeb395cc310e7e9af6fcef5e`
+reports 10/10; #233 at `362476e7a3c33ccc924ce3b7c89366f1984e0fb3`
+reports 12/12 and closes the authorized sprint. The source for those direct
+instructions is [the M note](M_OUTSIDE_BETTY_TURNS.md), originally published in
+#234 at `a4c3716df01c79c63a3f9bb09d3019c6d6902f42`. The original #231
+retention stop and Note 0075 cursor remain unchanged. Their earlier NOT_RUN
+status was true at that observation, not the current successor result.
+
+Imp now owns [open receipt publication](../docs/imp/README.md) at turn changes.
+Read-only roles return a neutral receipt for manual relay. Authorized writers
+publish it to the separate feed; Nabu refreshes that feed without a site rebuild.
+No process liveness, hidden turn, execution authority or private access is inferred.

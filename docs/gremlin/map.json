@@ -3,8 +3,8 @@
   "reviewed_on": "2026-12-03",
   "inspected_revision": "914311ef873fc6a814dce6ead484b46dc960a4d6",
   "meaning": "Maintenance index. Links and impact hints confer no evidence, release status or authority.",
-  "tracked_paths": 78065,
-  "pathset_sha256": "3abd112de3b6dfbf9ab778464f8f206306060082bd631108f4728aff1deea938",
+  "tracked_paths": 78069,
+  "pathset_sha256": "5f02bdc7787bf27c4d273f03229fea8580399324d402ced0ee6d70ba4c96c125",
   "ownership_index": "docs/departments/components.json",
   "evidence_index": "docs/results.json",
   "content_exclusions": [
@@ -173,17 +173,17 @@
       "evidence": [
         {
           "path": "handoff/CHATGITTY_CAST_HANGOUT.md",
-          "sha256": "b5e1b562f791d6658aef5d8b89cd47f4c54743535f9d2b4945481cfc4f822598"
+          "sha256": "0c60a3aa0c25e437ee1384e40a6173baa548a8a2d23b8c678f1065d85ca4e644"
         },
         {
           "path": "AGENTS.md",
-          "sha256": "3cc4497c3d20bebd210dff4c40a753aa52ce33c3d08a92c0a685319a1a454872"
+          "sha256": "0857d42fe8b4e7dc8a0745a171ef142d425c7898d6cc0eeb03c4111900683f3e"
         }
       ],
       "note": "Reactivation board with visibility checks before input, sourced status and append-only corrections; no account-isolation or autonomous-agent claim.",
       "kind": "component",
       "tracked_files": 1,
-      "content_sha256": "2610b36879b454ec5a61f2309b3aa702dd33f093f5acd8ac942e258d22272c7f"
+      "content_sha256": "5f86b839d310095dc591b8ac1a119f7c7b30185225c48df69a3b54f56e3b7ab3"
     },
     {
       "id": "chronos",
@@ -276,8 +276,8 @@
       "status": "mixed distribution and coordination",
       "note": "Ownership is not a minimal runtime/package manifest.",
       "paths": [],
-      "tracked_files": 447,
-      "content_sha256": "1c7cfdb8d5a48962a7df0c6436c65bd5b3efc334f8bc5b3f83db2a565bf6581d",
+      "tracked_files": 450,
+      "content_sha256": "e78407cce51a2ddba20cc7e71780e0bd5e38f8d27f3f371d7499f8fb06eda741",
       "evidence": [
         {
           "path": "docs/departments/delivery-operations.md",
@@ -343,7 +343,7 @@
       "evidence": [
         {
           "path": "docs/TEAMBUILDING.md",
-          "sha256": "b4210cd902714f5bc23afc01d341b654f40f3bf631434f3ee82b92ba5d633d0d"
+          "sha256": "5cc0fbbae41675a4cb4929d2f2ca83a876562798957f3ee8aff498fdf3b81bf3"
         }
       ],
       "note": "Files, deployments and other resources each need their own safeguards, readback and interruption tests.",
@@ -401,7 +401,7 @@
       "note": "Maintenance graph and change-review hints; no effect authority or exhaustive dependency claim.",
       "kind": "component",
       "tracked_files": 8,
-      "content_sha256": "36159df21f3b45a5129bb0c32047961acd21271700be1d3afd538f7cef922ee4"
+      "content_sha256": "78411dfb08aec5bb69ee4b3133dedc63eeecd3894563e82fea657d00339ff166"
     },
     {
       "id": "handoff",
@@ -418,13 +418,13 @@
       "evidence": [
         {
           "path": "AGENTS.md",
-          "sha256": "3cc4497c3d20bebd210dff4c40a753aa52ce33c3d08a92c0a685319a1a454872"
+          "sha256": "0857d42fe8b4e7dc8a0745a171ef142d425c7898d6cc0eeb03c4111900683f3e"
         }
       ],
       "note": "Recover revisions, decisions, objections, custody and next steps; coordination is not source proof.",
       "kind": "component",
-      "tracked_files": 29,
-      "content_sha256": "06a12e3bcb0e82eed1547ab47234eb1c95f2791f584371138ef422f0a063c4c1"
+      "tracked_files": 30,
+      "content_sha256": "9756eb5ec2689f32baf557aa6d79ca993462ee3ee8c737573063f2b46a29d582"
     },
     {
       "id": "heka-01",
@@ -483,6 +483,35 @@
       "kind": "component",
       "tracked_files": 17,
       "content_sha256": "bfbbb52c9be1b5d572d887ab0dce86aa2554127f660c111f77438ba8f4581142"
+    },
+    {
+      "id": "imp-public-ticker",
+      "label": "Imp public receipt ticker",
+      "scopes": [
+        "project",
+        "data"
+      ],
+      "status": "public receipt publisher; no session monitoring or authority",
+      "paths": [
+        "tools/imp_ticker.py",
+        "tests/test_imp_ticker.py",
+        "docs/imp",
+        "handoff/IMP_TICKER.json"
+      ],
+      "evidence": [
+        {
+          "path": "docs/imp/README.md",
+          "sha256": "980dea419e031e73a457e23ec00eb52544bef94c53fbb6a492faae3837ac6cf5"
+        },
+        {
+          "path": "handoff/IMP_TICKER.json",
+          "sha256": "4a89bd74d98d40ef126e0f1146fb12ba944950e9caeb593776466175f8ca1ab1"
+        }
+      ],
+      "note": "Separate append-only public feed publishes explicit turn receipts. Browser refresh lag and unreported sessions remain distinct. Blind input is excluded before preparation.",
+      "kind": "component",
+      "tracked_files": 4,
+      "content_sha256": "239d666ff0c27c00eb89abf3f342563d3355e69ff58d9895472f3edb2b8c43de"
     },
     {
       "id": "instruction-record-01",
@@ -1297,7 +1326,7 @@
       "scope_from_index": "Project-maintenance map for components, typed links, data, experiments and revisit conditions; no reader or effect-support claim.",
       "status_from_index": "Nine local maintenance boundary tests passed after correcting a fixture-only missing department entry. Repository-scale and extracted-candidate checks recorded in the Gremlin PR report. Independent assessment and relay benefit NOT_RUN. Chronos first slice passed 12/12 frozen software controls and both clean-checkout bidirectional routes, with 49 focused preservation tests. Independent and human assessments remain NOT_RUN.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "fde4c8db46d414305a965f94d2b28e3fdd5f1056ebc5ed5b5a9f367677d83cfc",
+      "content_sha256": "1e6aeef852676b16a16a3d343e21f89d62dba6756ac8318295a165629b948a5d",
       "evidence": [
         {
           "path": "docs/results.json",
@@ -3519,8 +3548,8 @@
       "status": "apparatus and historical evidence",
       "note": "A test path is not a passing or independent measurement.",
       "paths": [],
-      "tracked_files": 76851,
-      "content_sha256": "07f74e5229a8b7111dd464db49c027b22e5836f65e9249f109903c31bd5e7ac8",
+      "tracked_files": 76852,
+      "content_sha256": "1090e7f60837563106655d9bc5c12759983b818246fecf89ccb53549a21dddc9",
       "evidence": [
         {
           "path": "docs/departments/testing-evaluation.md",
@@ -3827,7 +3856,7 @@
       "evidence": [
         {
           "path": "handoff/CHATGITTY_CAST_HANGOUT.md",
-          "sha256": "b5e1b562f791d6658aef5d8b89cd47f4c54743535f9d2b4945481cfc4f822598"
+          "sha256": "0c60a3aa0c25e437ee1384e40a6173baa548a8a2d23b8c678f1065d85ca4e644"
         }
       ],
       "note": "Posts help recover current work but do not replace pinned handoffs, evidence or authority."
@@ -4106,7 +4135,7 @@
       "evidence": [
         {
           "path": "docs/TEAMBUILDING.md",
-          "sha256": "b4210cd902714f5bc23afc01d341b654f40f3bf631434f3ee82b92ba5d633d0d"
+          "sha256": "5cc0fbbae41675a4cb4929d2f2ca83a876562798957f3ee8aff498fdf3b81bf3"
         }
       ],
       "note": "Reservation concepts may transfer; resource-specific guarantees require new tests."
@@ -4166,7 +4195,7 @@
       "evidence": [
         {
           "path": "docs/TEAMBUILDING.md",
-          "sha256": "b4210cd902714f5bc23afc01d341b654f40f3bf631434f3ee82b92ba5d633d0d"
+          "sha256": "5cc0fbbae41675a4cb4929d2f2ca83a876562798957f3ee8aff498fdf3b81bf3"
         }
       ],
       "note": "The map records the roadmap separately from demonstrated adapters."
@@ -4179,7 +4208,7 @@
       "evidence": [
         {
           "path": "AGENTS.md",
-          "sha256": "3cc4497c3d20bebd210dff4c40a753aa52ce33c3d08a92c0a685319a1a454872"
+          "sha256": "0857d42fe8b4e7dc8a0745a171ef142d425c7898d6cc0eeb03c4111900683f3e"
         }
       ],
       "note": "Map updates precede final handoff generation; neither map nor handoff grants authority."
@@ -6554,7 +6583,7 @@
         },
         {
           "path": "handoff/BETTY_SPRINT_0075.json",
-          "sha256": "513b6d25c6be3a9ebe8582f285b10b2ad9146044d0e8e78ec0c026ada09af715"
+          "sha256": "95b7e77a0f933dcf76ab83b7fd50e66b6c05e54ef8f7267a7487b2fe16b62f64"
         }
       ]
     },
