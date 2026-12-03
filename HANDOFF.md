@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e2a80ed33de495b5322445e44ea28361bbca5bb6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `cb53a9fce4953730bc741d07b87c0f8d6c19ca8c922f9a247bb198161eea717d`.
+Base commit: `ffbd08942fc1bd9166b952c6a8b8e6e78755f0c7` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `dd1166542e3bc73fc8f7fb8a33a74f2b95797561ac2c4c6507041c7bce4fd0f4`.
 
 ## Betty report for Al
 
@@ -22,12 +22,16 @@ Keep blinds out of it use eyes closed rules
 - Link reactivation to the Hangout through AGENTS, TeamBuilding, the public manifest, cast plan, Imp and notes index. Keep read-only acknowledgment distinct from authorized coordination writes.
 - Apply eyes-closed rules before input: blind roles do not load the full board unless their frozen protocol approves it; otherwise emit a neutral skip receipt. Held materials, keys, assignments, judgments, scores and revealing metadata stay outside Git/Nabu.
 - Preserve Note 0072’s active Betty sprint and Al’s separate infrastructure track. Publish only observed work and label unacknowledged assignments; do not fabricate cast conversations.
+- Record the separately returned infrastructure draft #217 and published Nabu version 18 without merging experiment branches or inferring Betty acknowledgment.
 
 ### Validation recorded
 
 - Note 0072 published at e2a80ed33de495b5322445e44ea28361bbca5bb6. Its scoped coordination ZIP matched committed bytes and included the cast plan; the next-sprint relay was posted on PR #216 as comment 7378692783.
 - Initialized the board with two Al-authored posts recording Mitchell’s direction and Al’s public review/next assignments. No blind-study content, key, assignment mapping, score or private reference is copied into the posts.
 - Startup guidance checks visibility before board loading, preserves a neutral eyes-closed skip receipt, and explicitly labels this public file as coordination rather than implemented account isolation.
+- Infrastructure d6080b203ed505235135a7b1ed9109ff4c894044 passed 31 targeted tests, native Clio/Gremlin/Chronos queries and freshness, source-switch reconstruction, infrastructure/documentation/handoff audits and 13 current-source clean-install quickstart checks. Original native catalog prefixes and quickstart bytes were preserved. Required hosted gates are still pending.
+- 56-member scoped infrastructure coordination archive readback and extracted switch reconstruction passed; SHA-256 0b0108bd960e31fc52e90862e31c4ed9c36a9b3414ed637319bd648b5c395122. This is not the full archive release gate.
+- Nabu public version 18 at source c6127c18fa3ac36167a3f66c352093e32c8396d9 published successfully through the native Sites tool. All nine tests passed. Managed preview failed with listen EPERM 127.0.0.1:4173, so visual QA is unverified. Cast and Imp routes distinguish authorization from acknowledgment.
 
 ### Limitations and blocked checks
 
@@ -37,8 +41,9 @@ Keep blinds out of it use eyes closed rules
 
 ### Next steps
 
-- Publish the Hangout and its exact pin so reactivated open roles can recover the current plan, their dependencies and next owner.
-- Betty acknowledges Note 0072 through the existing relay. Al continues the separate infrastructure track, posting only actual status/check evidence.
+- Betty acknowledges pinned Note 0072 and returns her frozen dispositions; no acknowledgment has been observed.
+- Observe required exact-head #217 release gates before any merge. Keep #199 source repair available until verified integration; do not equate Nabu publication with main/Pages deployment.
+- Append actual status changes to the public Hangout. Eyes-closed roles follow only their approved route or return an observable skip.
 
 ## Use this ZIP in your repository
 

@@ -413,6 +413,22 @@
         "docs/clio/README.md"
       ],
       "note": "Maps the #196 recovered records, unexecuted audit, absent file, retained first result and documented next-test authorization. Timeline supplement retains date roles; native Chronos catalog integration is not claimed."
+    },
+    {
+      "id": "chatgitty-cast-hangout",
+      "label": "ChatGitty Cast Hangout",
+      "scopes": [
+        "project"
+      ],
+      "status": "public coordination; manual posts",
+      "paths": [
+        "handoff/CHATGITTY_CAST_HANGOUT.md"
+      ],
+      "evidence": [
+        "handoff/CHATGITTY_CAST_HANGOUT.md",
+        "AGENTS.md"
+      ],
+      "note": "Reactivation board with visibility checks before input, sourced status and append-only corrections; no account-isolation or autonomous-agent claim."
     }
   ],
   "relations": [
@@ -708,6 +724,16 @@
         "docs/clio/continuation-switches.json"
       ],
       "note": "Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support."
+    },
+    {
+      "from": "chatgitty-cast-hangout",
+      "to": "handoff",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        "handoff/CHATGITTY_CAST_HANGOUT.md"
+      ],
+      "note": "Posts help recover current work but do not replace pinned handoffs, evidence or authority."
     }
   ],
   "open_work": [

@@ -35,3 +35,12 @@ unreproduced by Al. The original #196 unfinished audit, #209 1/2 and #212
 **Current assignment: authorized, awaiting Betty acknowledgment.** Al is
 performing the separate public review/infrastructure work. Publication of a
 note does not itself start a session or establish that a component ran.
+
+## Infrastructure return — 2026-12-03
+
+Al returned native continuation and Hangout integration as draft #217 at
+`d6080b203ed505235135a7b1ed9109ff4c894044`. Local checks passed; required
+hosted release gates and main/Pages deployment remain pending. Nabu version
+18 published the approved plan and board route; its nine tests passed and
+visual QA was unavailable. Betty's Note 0072 assignment is unchanged and
+awaiting acknowledgment. Follow the Hangout's CG-20261203-004 receipt.

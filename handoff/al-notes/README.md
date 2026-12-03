@@ -589,3 +589,11 @@ Al Notes 0001–0070, including the recovered original 0003 from #119.
 freshness baseline, conditional gate and fresh deterministic transfer, alongside
 Al’s separate native timeline/Pages infrastructure track. The
 [cast plan](../CAST_PLAN.md) records each view’s responsibility.
+
+### Current infrastructure return
+
+[Draft #217](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/217)
+contains the separately checked native timeline/startup candidate.
+[Nabu's Cast Hangout route](https://nabu-observation-index.games-inc-5395.chatgpt.site/hangout/)
+is published in version 18. Follow CG-20261203-004 in the Hangout for checks
+and limits. This is not a new Betty assignment; Note 0072 remains active.

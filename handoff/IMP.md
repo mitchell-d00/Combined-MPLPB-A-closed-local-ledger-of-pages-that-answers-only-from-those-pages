@@ -7,7 +7,7 @@ Each acknowledged handoff and checked return adds a pinned connection while
 earlier states stay recoverable.
 
 **Next turns: Betty’s freshness sprint is authorized, awaiting acknowledgment;
-Al’s separate infrastructure track is active.** This is a manual coordination
+Al’s separate infrastructure candidate has returned as draft #217.** This is a manual coordination
 snapshot. Last reconciled: 2026-12-03. Follow the
 [cast plan](CAST_PLAN.md) and [Al Note 0072](al-notes/0072-report-time-freshness-and-cast-plan.md).
 
@@ -18,7 +18,7 @@ snapshot. Last reconciled: 2026-12-03. Follow the
 | Last checked model integration | [#211 at cc67fcec][checked]: 2/2 fresh first attempts. Ready selected one verified audit (4 verified, 2 unresolved); missing closed blocked with hold and zero writes. Both foreign receipts rejected. |
 | Review basis | 63 current and 134 retained manifest entries checked; both new score outputs reproduced byte for byte; all seven raw model actions matched dispatch. Ready file digest and 4/2 receipt counts independently checked; hosted handoff passed at cc67fcec. No model rerun. |
 | Earlier grade | [#209 at 61ed4d5c][last] remains 1/2 under its frozen last-task-read criterion; 17/17 retained preservation was not re-executed. |
-| Latest reported return | Note 0069: [#216](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/216) at `1073947d7fcf5ec4f9bd9c8f19420e65a8770519` reports #214–#216 completed and Betty stopped. The public report is received; independent grade/replay by this Al remains pending. |
+| Latest reported return | Note 0069: [#216](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/216) at `1073947d7fcf5ec4f9bd9c8f19420e65a8770519` reports #214–#216 completed and Betty stopped. The public report is checked: public matrix/transfer scores replay byte for byte; private retained-return replay remains NOT_RUN by this Al. |
 
 **Expected next handoff:** Betty acknowledges note 0072 and returns the first
 unchanged report-time baseline before a conditional repair. Al publishes native
@@ -50,9 +50,11 @@ separate from the last independently checked model integration in #211.
 | Mitchell → Al → Betty | Note 0068 | Acknowledged and subsequently closed out through the reported attachment relay and authorized reveal in #212 comments. |
 | Betty → Al | #212 citation diagnosis | Public read-only diagnosis received; original grade unchanged. |
 | Mitchell → Al → Betty | Note 0069 | Exact note acknowledged in #214–#216; completed return reported in #216. |
-| Betty → Al | #216 morning report | Received at its exact source pin; evidence review pending. |
-
+| Betty → Al | #216 morning report | Public matrix/transfer review completed in Note 0072; private replay not performed by Al. |
 | Mitchell → Betty and Al | Note 0072 | Separate lab and infrastructure tracks authorized; Betty acknowledgment pending. |
+
+| Al → repository gates | [#217 infrastructure candidate](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/217) | Returned at d6080b20; local checks passed, hosted release gates pending. |
+| Al → public routes | [Nabu version 18](https://nabu-observation-index.games-inc-5395.chatgpt.site/hangout/) | Native publisher success; nine tests passed; visual QA unavailable. |
 
 ## The players and the cast
 

@@ -28,13 +28,13 @@
       "evidence": [
         {
           "path": "handoff/al-notes/README.md",
-          "sha256": "80055eea7600f8a530d03de6f794044b6074b78b53cd97ca04b303caf9048b4c"
+          "sha256": "725bd374e17461911d86337c103f00b89a5a1684b0cbce0023d753628225ddee"
         }
       ],
       "note": "Advice, authorization and applied results are distinct; role labels do not authenticate.",
       "kind": "component",
       "tracked_files": 77,
-      "content_sha256": "0cc307352ab7ae2043e70fc3520b91049f784c88d1f83c282b8b49eb7a60869d"
+      "content_sha256": "30148b33fce3cf7c041e71c2224dee4b84a1378aaf322b148ef49b01d631ae97"
     },
     {
       "id": "apollo-01",
@@ -135,6 +135,31 @@
       "content_sha256": "cd3a1114717290ecff1945c7c809a1a1e7a09912b20855411a1a2e2f5a980c65"
     },
     {
+      "id": "chatgitty-cast-hangout",
+      "label": "ChatGitty Cast Hangout",
+      "scopes": [
+        "project"
+      ],
+      "status": "public coordination; manual posts",
+      "paths": [
+        "handoff/CHATGITTY_CAST_HANGOUT.md"
+      ],
+      "evidence": [
+        {
+          "path": "handoff/CHATGITTY_CAST_HANGOUT.md",
+          "sha256": "46e0408c3dac4255ab1bbc10ec96b8078a74eea5aae2c97bd03e7e1296d6e0de"
+        },
+        {
+          "path": "AGENTS.md",
+          "sha256": "3cc4497c3d20bebd210dff4c40a753aa52ce33c3d08a92c0a685319a1a454872"
+        }
+      ],
+      "note": "Reactivation board with visibility checks before input, sourced status and append-only corrections; no account-isolation or autonomous-agent claim.",
+      "kind": "component",
+      "tracked_files": 1,
+      "content_sha256": "f0f2889f2dffe5ceb7efde4645415e8d88f2054c06c7645a06af513cbdf5d39f"
+    },
+    {
       "id": "clio-continuation",
       "label": "Clio inspectable continuation switches",
       "scopes": [
@@ -199,7 +224,7 @@
       "note": "Ownership is not a minimal runtime/package manifest.",
       "paths": [],
       "tracked_files": 474,
-      "content_sha256": "fc77d0b4faef77190855561806c81c4d8c4aad0d6e8915b95cb5bf76a0db344d",
+      "content_sha256": "8e412e5ec4f48c187b6c74f3b5c27cce8e149d1f866100c2207ba601007979ab",
       "evidence": [
         {
           "path": "docs/departments/delivery-operations.md",
@@ -323,7 +348,7 @@
       "note": "Maintenance graph and change-review hints; no effect authority or exhaustive dependency claim.",
       "kind": "component",
       "tracked_files": 8,
-      "content_sha256": "f6dbcd637a085f6dc8ae496fa2d14bc9893faa54f84f9556853040ed3036b710"
+      "content_sha256": "050b8791a513bb85884796df3e66563414c78cbd8950a62f84ef137ab1ed95ff"
     },
     {
       "id": "handoff",
@@ -346,7 +371,7 @@
       "note": "Recover revisions, decisions, objections, custody and next steps; coordination is not source proof.",
       "kind": "component",
       "tracked_files": 87,
-      "content_sha256": "99e0d02dd4980148d9c2dfa9e979419e3279ac938230df9b376bcc964fc0c3f1"
+      "content_sha256": "7bf5b5ad89809f991799686a06975e12c95a2ef464d5e18fe671a0f8b12e4410"
     },
     {
       "id": "heka-01",
@@ -1128,7 +1153,7 @@
       "scope_from_index": "Project-maintenance map for components, typed links, data, experiments and revisit conditions; no reader or effect-support claim.",
       "status_from_index": "Nine local maintenance boundary tests passed after correcting a fixture-only missing department entry. Repository-scale and extracted-candidate checks recorded in the Gremlin PR report. Independent assessment and relay benefit NOT_RUN.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "353b7db37fe83a98424cf047d9b90a73e98843c744de50ca20fbef5571ff7d4f",
+      "content_sha256": "482119fc069e2d8a5feb9c2edd673e005228053be6588a33e7ddb551fd56389f",
       "evidence": [
         {
           "path": "docs/results.json",
@@ -3402,6 +3427,19 @@
       "note": "Some configured resources participate; this is not an all-files packaging assertion."
     },
     {
+      "from": "chatgitty-cast-hangout",
+      "to": "handoff",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "handoff/CHATGITTY_CAST_HANGOUT.md",
+          "sha256": "46e0408c3dac4255ab1bbc10ec96b8078a74eea5aae2c97bd03e7e1296d6e0de"
+        }
+      ],
+      "note": "Posts help recover current work but do not replace pinned handoffs, evidence or authority."
+    },
+    {
       "from": "clio-continuation",
       "to": "al-notes",
       "kind": "records",
@@ -3604,7 +3642,7 @@
       "evidence": [
         {
           "path": "handoff/al-notes/README.md",
-          "sha256": "80055eea7600f8a530d03de6f794044b6074b78b53cd97ca04b303caf9048b4c"
+          "sha256": "725bd374e17461911d86337c103f00b89a5a1684b0cbce0023d753628225ddee"
         }
       ],
       "note": "Note 0001 records Gremlin scope, the explicit M override and Betty continuation."

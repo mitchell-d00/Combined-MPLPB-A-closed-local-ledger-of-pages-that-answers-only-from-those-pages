@@ -19,6 +19,7 @@ Tracks 77658 paths; components can overlap. File counts are not test counts.
 | `applications` | product, project | released interfaces | 561 |
 | `ares-01` | project, data, experiment | lab-only | 19 |
 | `browser-runtime` | product, project | released shared build | 11 |
+| `chatgitty-cast-hangout` | project | public coordination; manual posts | 1 |
 | `clio-continuation` | project, data | historical evidence map; no runtime grant | 7 |
 | `cryptid-programme` | project, data, experiment | retained studies | 49771 |
 | `delivery-operations` | product, project | mixed distribution and coordination | 474 |
@@ -51,6 +52,7 @@ Source and documentation references require human interpretation; existence and 
 - `browser-runtime` → **depends_on** → `reader` (documentation): Browser embeds the deterministic runtime; changes require distribution and browser review. [RESPONSIBILITY_BOUNDARIES.md](../../docs/RESPONSIBILITY_BOUNDARIES.md)
 - `browser-runtime` → **uses_data** → `example-data` (documentation): Configured demos participate in the browser delivery; the exact bundle manifest governs inclusion. [RESPONSIBILITY_BOUNDARIES.md](../../docs/RESPONSIBILITY_BOUNDARIES.md)
 - `browser-runtime` → **uses_data** → `reference-data` (documentation): Some configured resources participate; this is not an all-files packaging assertion. [RESPONSIBILITY_BOUNDARIES.md](../../docs/RESPONSIBILITY_BOUNDARIES.md)
+- `chatgitty-cast-hangout` → **records** → `handoff` (documentation): Posts help recover current work but do not replace pinned handoffs, evidence or authority. [CHATGITTY_CAST_HANGOUT.md](../../handoff/CHATGITTY_CAST_HANGOUT.md)
 - `clio-continuation` → **records** → `al-notes` (documentation): Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support. [continuation-switches.json](../../docs/clio/continuation-switches.json)
 - `clio-continuation` → **records** → `handoff` (documentation): Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support. [continuation-switches.json](../../docs/clio/continuation-switches.json)
 - `clio-continuation` → **records** → `ledger` (documentation): Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support. [continuation-switches.json](../../docs/clio/continuation-switches.json)
