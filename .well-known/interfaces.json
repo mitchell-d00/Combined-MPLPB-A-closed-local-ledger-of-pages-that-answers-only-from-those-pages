@@ -1,0 +1,196 @@
+{
+  "schema": "mplpb-interface-directory-v1",
+  "reviewed_on": "2026-12-03",
+  "repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+  "interfaces": [
+    {
+      "id": "public-discovery",
+      "transport": "static HTTPS GET",
+      "executable": false,
+      "entry": ".well-known/mplpb.json",
+      "operations": [
+        "read manifest",
+        "read public eligible-page snapshot"
+      ],
+      "limits": "Public metadata and bundled external-profile pages only; no live engine call or private visitor data."
+    },
+    {
+      "id": "browser-javascript",
+      "transport": "window.MPLPB in the opened application page",
+      "executable": true,
+      "entry": "JAVASCRIPT-API.md",
+      "operations": [
+        "ready",
+        "handshake",
+        "betty",
+        "al",
+        "relay",
+        "getState",
+        "retrieve",
+        "listCorpora",
+        "query",
+        "listPages",
+        "readPage",
+        "getHistory",
+        "chat",
+        "resumeChat",
+        "exportChat",
+        "resetChat",
+        "createCollection",
+        "importSource"
+      ],
+      "helpers": [
+        "help",
+        "functions"
+      ],
+      "mutating_operations": [
+        "chat",
+        "resetChat",
+        "createCollection",
+        "importSource"
+      ],
+      "limits": "Standalone browser build uses Python/WebAssembly and local IndexedDB; native desktop uses its loopback Python server. Network acquisition is explicit and separately configured."
+    },
+    {
+      "id": "terminal-bridge",
+      "transport": "Node CLI plus optional browser page context",
+      "executable": true,
+      "entry": "tools/mplpb_agent_bridge.mjs",
+      "operations": [
+        "--handshake",
+        "--betty",
+        "--al",
+        "browser-backed query/chat/pages/read"
+      ],
+      "limits": "Metadata is readable over HTTP. Live engine operations need an opened browser context. There is no --eleos flag."
+    },
+    {
+      "id": "native-http",
+      "transport": "native App loopback HTTP",
+      "executable": true,
+      "entry": "tools/ledger_ui.py",
+      "operations": [
+        "state",
+        "query",
+        "chat",
+        "page inspection",
+        "session operations",
+        "collection creation",
+        "supplied-text import",
+        "Al/Betty coordination metadata"
+      ],
+      "limits": "Local application API, not a hosted GitHub Pages query service. Existing validation and origin/host restrictions apply."
+    },
+    {
+      "id": "local-mcp",
+      "transport": "local stdio MCP",
+      "executable": true,
+      "entry": "tools/mplpb_mcp.py",
+      "operations": [
+        "mplpb_status",
+        "mplpb_collections",
+        "mplpb_pages",
+        "mplpb_read_page",
+        "mplpb_ask",
+        "mplpb_chat",
+        "mplpb_session"
+      ],
+      "limits": "Host-authorized collections, fixed delivery profile and bounded sessions. No acquisition or source-management tool; no remote HTTP MCP endpoint."
+    },
+    {
+      "id": "specialist-work",
+      "transport": "opt-in POST /api/work",
+      "executable": true,
+      "entry": "docs/SPECIALIST_CONTINUITY_API.md",
+      "operations": [
+        "snapshot",
+        "handoff",
+        "put",
+        "transfer",
+        "end",
+        "execute"
+      ],
+      "limits": "Requires scoped bearer seat capability and explicitly configured work/executor state. The ordinary CLI does not configure an executor."
+    },
+    {
+      "id": "crawler",
+      "transport": "separately deployed authenticated POST /crawl",
+      "executable": true,
+      "entry": "crawler/README.md",
+      "operations": [
+        "bounded source acquisition"
+      ],
+      "limits": "Requires its own service deployment/access configuration. GitHub Pages does not deploy this worker."
+    },
+    {
+      "id": "legacy-image-studio",
+      "transport": "separate local image studio HTTP",
+      "executable": true,
+      "entry": "parts/image/studio/server.py",
+      "operations": [
+        "GET /api/status",
+        "POST /api/key",
+        "POST /api/generate"
+      ],
+      "limits": "Separate legacy component, not a browser MPLPB method or hosted Nabu endpoint. Its source bytes are preserved."
+    },
+    {
+      "id": "nabu",
+      "transport": "static public HTTPS JSON and catalog JavaScript",
+      "executable": false,
+      "entry": "https://nabu-observation-index.games-inc-5395.chatgpt.site/developers/",
+      "operations": [
+        "browse projects",
+        "discover paths/cast/help/capabilities",
+        "inspect dated evidence",
+        "locate published turn receipts"
+      ],
+      "limits": "Read-only index/FAQ and published records. It does not spawn agents, run experiments, grant authority or expose private sessions."
+    },
+    {
+      "id": "b-tests",
+      "transport": "static repository test indexes",
+      "executable": false,
+      "entry": "https://github.com/mitchell-d00/B-Tests",
+      "operations": [
+        "research/test-index.json",
+        "research/test-inventory.jsonl"
+      ],
+      "limits": "Retained external harness materials and evidence; no hosted test-execution API is advertised."
+    }
+  ],
+  "paths": [
+    {
+      "id": "use",
+      "name": "Shamash",
+      "purpose": "Use the released ledger and inspect citations",
+      "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/shamash/"
+    },
+    {
+      "id": "experiment",
+      "name": "Enki",
+      "purpose": "Build, test and preserve first results",
+      "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/enki/"
+    },
+    {
+      "id": "look",
+      "name": "Nabu",
+      "purpose": "Find public projects and follow evidence",
+      "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/nabu/"
+    },
+    {
+      "id": "method",
+      "name": "Nisaba",
+      "purpose": "Understand the method and scope of results",
+      "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/"
+    }
+  ],
+  "cast": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/cast.json",
+  "help": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/eleos/",
+  "role_scope": "Al and Betty have existing coordination metadata methods. Outside and Eleos are documented assistant roles; role names grant no execution or write authority.",
+  "receipts": {
+    "guide": "docs/imp/README.md",
+    "feed": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/imp/public-turn-feed/events.json",
+    "scope": "Published open receipts only; activity outside this route remains unobserved."
+  }
+}

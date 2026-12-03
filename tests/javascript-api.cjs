@@ -137,6 +137,9 @@ async function tests(){
  const discovered=success(await api.handshake());
  assert.equal(discovered.protocol,'mplpb-agent-handshake');
  assert.equal(discovered.remoteHttpQuery,false);
+ assert.deepEqual([...discovered.operations].sort(), [...api.functions()].sort());
+ for(const name of discovered.operations) assert.equal(typeof api[name], 'function', `Advertised operation missing: ${name}`);
+ assert.equal(api.eleos, undefined, 'A help-role definition must not imply a runtime method');
  assert(discovered.corpora.some(c=>c.key==='logic'));
  assert(api.functions().includes('relay'));
  const betty = success(await api.betty());

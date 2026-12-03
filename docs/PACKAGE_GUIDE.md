@@ -1,6 +1,6 @@
 # Combined MPLPB — how the pieces connect
 
-Last reviewed: 2026-11-22.
+Last reviewed: 2026-12-03.
 
 Combined MPLPB is a local evidence and work system. Its deterministic core checks what eligible source text supports. Other modules preserve originals, propose relationships for review, keep conversation and work history, and authorize covered actions. Optional acquisition and model assistance have their own dependencies.
 
@@ -440,3 +440,5 @@ The sorter technical report by Mitchell D. McPhetridge is available in
 does not revise that paper or its measurement claims.
 
 The optional [candidate review workspace](CANDIDATE_REVIEW_WORKSPACE.md) is a native/CLI module in `mplpb_work/candidate_workspace.py`. Its reversible byte projection lives in the installed `mplpb_answers/source_projection.py`; it does not require checkout-only research tools. Processed exploration retains separate evidence labels and budgets and does not replace the application’s strict reader.
+
+[API and route directory](API_DIRECTORY.md) distinguishes Nabu, cast/help metadata, page-local browser operations, the terminal bridge, native loopback HTTP, local MCP, specialist work and the separately deployed crawler. Role names and published metadata confer no additional access.

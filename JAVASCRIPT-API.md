@@ -1,6 +1,6 @@
 # MPLPB local JavaScript API · v1.0.0
 
-Last reviewed: 2026-11-25. See [current status and result-to-test index](docs/CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
+Last reviewed: 2026-12-03. See [current status and result-to-test index](docs/CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
 
 Package role: [how this part fits Combined MPLPB](docs/PACKAGE_GUIDE.md#connections-and-acquisition). The page-local API preserves strict answers, candidates, gated retrieval and assisted interpretations as distinct outcomes.
 
@@ -333,3 +333,5 @@ A complete source-recorded arrangement does not establish delivery or execution.
 source support succeeds. See [current status](docs/CURRENT_STATUS.md) and the
 [solo workflow](docs/SOLO_RESEARCH_WORKFLOW.md); historical truth, candidate
 interpretation and quotation fidelity remain separate.
+
+[API and route directory](docs/API_DIRECTORY.md) distinguishes Nabu, cast/help metadata, page-local browser operations, the terminal bridge, native loopback HTTP, local MCP, specialist work and the separately deployed crawler. Role names and published metadata confer no additional access.

@@ -1,6 +1,6 @@
 # Results and their tests
 
-Last reviewed: 2026-12-01.
+Last reviewed: 2026-12-03.
 
 [Eye sprint 07 — One link to the evidence](../evaluation/eye-sprint/07-one-link/RESULTS.md). Inline met the frozen gate and beat traces alone on total reads. Combined reads were 18 for traces, 19 for full Eye, and 12 for inline.
 
@@ -408,7 +408,7 @@ The first publication CI [bounded replay](../evaluation/bubble-wrap/2026-11-25/b
 
 [Source-linked proposals](../evaluation/source-tags/2026-11-25/README.md) are the next opt-in experiment:72already-supported raw development questions,zero answer recovery,15additional source-state/budget guards. Committed ZIP and fresh24transfer remain pending at this source snapshot. [Onboarding materials](../evaluation/onboarding/2026-11-25/README.md) are frozen and software-checked; twelve real users have NOT_RUN. [Seven departments](departments/README.md) organize existing paths without implementation moves.
 
-[Newcomer navigation](../evaluation/newcomer-navigation/README.md) retains the exact released-wheel quick start, citation/partial/ownership/ambiguity checks and two host-verifier failures. Human onboarding remains NOT_RUN. The [component map](COMPONENT_MAP.md) links the three entry areas and seven departments to the authoritative Test Index.
+[Newcomer navigation](../evaluation/newcomer-navigation/README.md) retains the exact released-wheel quick start, citation/partial/ownership/ambiguity checks and two host-verifier failures. The twelve-person onboarding pilot remains NOT_RUN. The [component map](COMPONENT_MAP.md) links the three entry areas and seven departments to the authoritative Test Index.
 
 
 [Bunyip original-question extension](../evaluation/cryptid/bunyip/dpercent/README.md)
@@ -418,3 +418,5 @@ Source-checked wording gains, misses and preservation remain separate from tags,
 layout, infrastructure and exact-version contract classifications.
 
 [Sweeps-01](../evaluation/sweeps/01-visitor-entry/BETTY_NOTE.md). Visitor-entry start wording routed through the existing native admission proof. The record keeps the released and candidate development returns, browser comparison, Horae preservation and separately sealed fresh receipt. Billy’s original 7/8 is retained.
+
+[Separate December 3 entry observations](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/10eeee0f394d15818488a714bc1bd95dfdfd272b/evaluation/onboarding/2026-12-03-entry-observations/README.md) retain two human participants and minimal-prompt examples. They do not execute the older twelve-person protocol. Publication integrity is not an onboarding score, semantic review or Google freshness result.

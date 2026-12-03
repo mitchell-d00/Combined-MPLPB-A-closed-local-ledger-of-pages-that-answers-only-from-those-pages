@@ -16,7 +16,12 @@
     "sorter_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/PREPROCESSING_SORTER.md",
     "documentation_index": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/README.md",
     "team_building_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md",
-    "user_help": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/eleos/README.md"
+    "user_help": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/eleos/README.md",
+    "api_directory": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/API_DIRECTORY.md",
+    "interface_manifest": ".well-known/interfaces.json",
+    "nabu_api": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/system.json",
+    "paths": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/paths.json",
+    "cast": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/cast.json"
   },
   "runtime": {
     "engine": "full Python MPLPB via browser WebAssembly",
@@ -26,14 +31,31 @@
     "local_storage": "per-browser IndexedDB"
   },
   "methods": {
-    "handshake": "window.MPLPB.handshake()",
+    "handshake": "window.MPLPB.handshake(...)",
     "strict_query": "window.MPLPB.relay(question,{corpus})",
     "page_retrieval": "window.MPLPB.retrieve(question,{corpus,profile})",
     "session_chat": "window.MPLPB.relay(message,{corpus,mode:'chat',session})",
     "list_pages": "window.MPLPB.listPages({corpus,profile:'external'})",
     "read_page": "window.MPLPB.readPage(path,{corpus,profile:'external'})",
-    "betty": "window.MPLPB.betty()",
-    "al": "window.MPLPB.al()"
+    "betty": "window.MPLPB.betty(...)",
+    "al": "window.MPLPB.al(...)",
+    "ready": "window.MPLPB.ready(...)",
+    "relay": "window.MPLPB.relay(...)",
+    "getState": "window.MPLPB.getState(...)",
+    "retrieve": "window.MPLPB.retrieve(...)",
+    "listCorpora": "window.MPLPB.listCorpora(...)",
+    "query": "window.MPLPB.query(...)",
+    "listPages": "window.MPLPB.listPages(...)",
+    "readPage": "window.MPLPB.readPage(...)",
+    "getHistory": "window.MPLPB.getHistory(...)",
+    "chat": "window.MPLPB.chat(...)",
+    "resumeChat": "window.MPLPB.resumeChat(...)",
+    "exportChat": "window.MPLPB.exportChat(...)",
+    "resetChat": "window.MPLPB.resetChat(...)",
+    "createCollection": "window.MPLPB.createCollection(...)",
+    "importSource": "window.MPLPB.importSource(...)",
+    "help": "window.MPLPB.help(...)",
+    "functions": "window.MPLPB.functions(...)"
   },
   "policy": {
     "authority": "MPLPB reader or chat engine",
@@ -262,5 +284,49 @@
         "evaluation_status": "No fresh-user comfort or short-prompt reliability result claimed."
       }
     }
+  },
+  "interfaces": {
+    "manifest": ".well-known/interfaces.json",
+    "reviewed_on": "2026-12-03",
+    "notice": "Distinct transports and prerequisites; documented help roles are not executable methods."
+  },
+  "browser_api": {
+    "id": "browser-javascript",
+    "transport": "window.MPLPB in the opened application page",
+    "executable": true,
+    "entry": "JAVASCRIPT-API.md",
+    "operations": [
+      "ready",
+      "handshake",
+      "betty",
+      "al",
+      "relay",
+      "getState",
+      "retrieve",
+      "listCorpora",
+      "query",
+      "listPages",
+      "readPage",
+      "getHistory",
+      "chat",
+      "resumeChat",
+      "exportChat",
+      "resetChat",
+      "createCollection",
+      "importSource",
+      "help",
+      "functions"
+    ],
+    "helpers": [
+      "help",
+      "functions"
+    ],
+    "mutating_operations": [
+      "chat",
+      "resetChat",
+      "createCollection",
+      "importSource"
+    ],
+    "limits": "Standalone browser build uses Python/WebAssembly and local IndexedDB; native desktop uses its loopback Python server. Network acquisition is explicit and separately configured."
   }
 }

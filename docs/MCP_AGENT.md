@@ -1,6 +1,6 @@
 # Local MCP connection for AI clients
 
-Last reviewed: 2026-11-17.
+Last reviewed: 2026-12-03.
 
 Package role: [how this part fits Combined MPLPB](PACKAGE_GUIDE.md#connections-and-acquisition). Native stdio tools expose authorized reader/chat operations, not a source-writing or shared-browser service.
 
@@ -166,3 +166,5 @@ acceptance scenarios are in [evaluation/mcp-agent](../evaluation/mcp-agent/READM
 Platform verification for this update is Linux/Python 3.12. Windows/macOS and individual AI application configurations are not verified by these tests.
 
 > Update 2026-11-16: The [public 52-case evidence suite](PUBLIC_EVIDENCE_TESTS.md) and [bounded expert relation path](HISTORICAL_EXPERT_PATH.md) document the current update. Prior dated measurements and preserved historical sources retain their original scope; this note does not rerun or revise them.
+
+[API and route directory](API_DIRECTORY.md) distinguishes Nabu, cast/help metadata, page-local browser operations, the terminal bridge, native loopback HTTP, local MCP, specialist work and the separately deployed crawler. Role names and published metadata confer no additional access.

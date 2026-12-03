@@ -195,3 +195,5 @@ packages and actual deployment evidence. No page title, guide review date or gre
 workflow grants historical truth or independent semantic validation.
 
 [Package documentation review](PACKAGE_AUDIT_2026-11-17.md) records the source inspection, corrected navigation issue, preservation checks and unmeasured claims for this update.
+
+[API and route directory](API_DIRECTORY.md) distinguishes Nabu, cast/help metadata, page-local browser operations, the terminal bridge, native loopback HTTP, local MCP, specialist work and the separately deployed crawler. Role names and published metadata confer no additional access.

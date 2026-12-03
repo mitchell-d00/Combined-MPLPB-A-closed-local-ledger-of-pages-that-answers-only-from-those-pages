@@ -8,7 +8,7 @@ source-bound answers, experiments, failures, decisions and resumable work.
 [Full environment](docs/COMBINED_MPLPB.md) · [Clio history](docs/clio/README.md) · [ChatGitty Cast Hangout](handoff/CHATGITTY_CAST_HANGOUT.md)
 
 [Open the browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/)
-· [Installation choices](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md) · [Eleos — help at your pace](docs/eleos/README.md)
+· [Installation choices](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md) · [Eleos — help at your pace](docs/eleos/README.md) · [APIs](docs/API_DIRECTORY.md)
 
 ## Choose a route
 
@@ -154,8 +154,8 @@ mean missing evidence **or a reader limitation**; inspect the source when it mat
 
 Experimental results apply to their tested cases. Detailed measurements, version
 pins and remaining misses live in the [Test Index](docs/TEST_INDEX.md), the
-authoritative test inventory, and its linked reports. Human onboarding execution
-is still **NOT_RUN**. [Current technical status](docs/CURRENT_STATUS.md)
+authoritative test inventory, and its linked reports. The twelve-person onboarding pilot
+is still **NOT_RUN**; [two separate entry observations](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/10eeee0f394d15818488a714bc1bd95dfdfd272b/evaluation/onboarding/2026-12-03-entry-observations/README.md) are retained. [Current technical status](docs/CURRENT_STATUS.md)
 
 For integration and review: [MCP](docs/MCP_AGENT.md),
 [browser helper](docs/FREE_PUBLIC_HELPER.md), [reference corpus](reference_corpus/README.md),

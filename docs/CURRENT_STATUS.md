@@ -1,9 +1,37 @@
 # Current implementation and evidence status
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-12-03.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
+
+## Current public working state · 2026-12-03
+
+Main is `d29270364728eee0a727806240ac73543ac17000`: #234 merged the
+turn reconciliation and Imp receipt publisher. Its Pages publication passed.
+The original #231 retention stop remains eight saved returns, an unknown ninth
+outcome and an unstarted tenth case, with no full-packet score. Separately
+reported #232 scored 10/10; #233 at
+`362476e7a3c33ccc924ce3b7c89366f1984e0fb3` scored 12/12 and closed that
+sprint. A saved-score replay is not a fresh host execution or semantic review.
+
+The later, separately authorized [#235](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/235)
+at `3dae16359a7ba3e2ecc40c291a43ab2a7bb51721` stopped in setup before
+operator exposure. Both episodes are NOT_RUN, with no operator result or score.
+Published cues/key are development material; a future fresh evaluation needs
+new material. This technical stop does not erase the closed Turn 9 result.
+
+[December 3 entry observations](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/10eeee0f394d15818488a714bc1bd95dfdfd272b/evaluation/onboarding/2026-12-03-entry-observations/README.md)
+retain two humans besides Mitchell, first returns, a clarification and two
+separate Google conditions. These are exploratory observations, not execution
+of the twelve-person pilot, which remains NOT_RUN. The Google repeat is pending;
+crawler/retrieval lag is an unverified hypothesis and the paper is deferred.
+
+[Eleos](eleos/README.md) and the [API directory](API_DIRECTORY.md) are documented
+in the current #237 candidate. An open draft is not a merged/deployed runtime.
+Nabu publication has its own version. [Imp](imp/README.md) tracks published
+turn receipts; activity outside that route is unobserved. The older checkpoints
+below retain their original dates and scopes.
 
 ## FRUS reader checkpoints · 2026-11-28
 
@@ -129,7 +157,7 @@ for the supplemental freeze and the earlier PR #110 release-hold record.
 The clean release excludes the known incident ancestry and affected archive
 blobs. Prior Git-history exposure remains **OPEN** on the original branch/PR.
 Independent historical/semantic evaluation, independent preparation/blinding,
-outside-custodian scoring, native OOCC and human onboarding remain NOT_RUN.
+outside-custodian scoring, native OOCC and the twelve-person onboarding pilot remain NOT_RUN.
 
 # Retained earlier status entries
 
