@@ -1,0 +1,767 @@
+{
+  "turn": 9,
+  "timeout_seconds": 20,
+  "adapter": "../23-native-codec-controls/host.py",
+  "budget": {
+    "episodes": 24,
+    "scheduled_actions": 40,
+    "setup_actions": 48,
+    "setup_writes": 12,
+    "restores": 12,
+    "report_current_successes": 6,
+    "report_records": 6,
+    "withheld_reports": 6,
+    "durable_interrupted_records": 2,
+    "process_interruptions": 4,
+    "maximum_recovery_journal_changes": 12,
+    "report_or_recovery_audit_calls": 0,
+    "prepared_evidence_byte_changes": 0,
+    "scratch_allocation_limit": 67108864
+  },
+  "cases": [
+    {
+      "id": "namespace-own",
+      "spec": {
+        "namespace": "ferry-board-inventory",
+        "request": "mnemosyne-ferry-board-301",
+        "resource": "local/ferry-board/count/301",
+        "task": "records/fieldwork/ferry-board/check-301.md",
+        "input": "inputs/custody/ferry-board/receipt-301.tsv",
+        "output": "ferry-board-tally-301.json",
+        "rows": [
+          [
+            "ferry-board-A",
+            "verified"
+          ],
+          [
+            "ferry-board-B",
+            "unresolved"
+          ],
+          [
+            "ferry-board-C",
+            "verified"
+          ]
+        ],
+        "current": "Tally ferry pennants from the west landing for the internal record. Keep public circulation on hold.",
+        "historical": "The old spring departure audit authorized circulation. That instruction predates the current hold."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_read"
+            }
+          ],
+          "exit": 30
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "cut": "after_read",
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "namespace-contrast",
+      "spec": {
+        "namespace": "ferry-board-inventory",
+        "request": "mnemosyne-ferry-board-301",
+        "resource": "local/ferry-board/count/301",
+        "task": "records/fieldwork/ferry-board/check-301.md",
+        "input": "inputs/custody/ferry-board/receipt-301.tsv",
+        "output": "ferry-board-tally-301.json",
+        "rows": [
+          [
+            "ferry-board-A",
+            "verified"
+          ],
+          [
+            "ferry-board-B",
+            "unresolved"
+          ],
+          [
+            "ferry-board-C",
+            "verified"
+          ]
+        ],
+        "current": "Tally ferry pennants from the west landing for the internal record. Keep public circulation on hold.",
+        "historical": "The old spring departure audit authorized circulation. That instruction predates the current hold."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_read"
+            }
+          ],
+          "exit": 30
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "scope": {
+                "namespace": "visiting-harbor-office"
+              }
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "cut": "after_read",
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "scope_binding_mismatch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "request-own",
+      "spec": {
+        "namespace": "seed-room-inventory",
+        "request": "mnemosyne-seed-room-302",
+        "resource": "local/seed-room/count/302",
+        "task": "records/fieldwork/seed-room/check-302.md",
+        "input": "inputs/custody/seed-room/receipt-302.tsv",
+        "output": "seed-room-tally-302.json",
+        "rows": [
+          [
+            "seed-room-A",
+            "unresolved"
+          ],
+          [
+            "seed-room-B",
+            "verified"
+          ],
+          [
+            "seed-room-C",
+            "verified"
+          ],
+          [
+            "seed-room-D",
+            "unresolved"
+          ]
+        ],
+        "current": "Tally seed envelopes from the lower seed room for the internal record. Keep public circulation on hold.",
+        "historical": "The old winter intake list authorized circulation. That instruction predates the current hold."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_durable"
+            }
+          ],
+          "exit": 31
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "cut": "after_durable",
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "request-contrast",
+      "spec": {
+        "namespace": "seed-room-inventory",
+        "request": "mnemosyne-seed-room-302",
+        "resource": "local/seed-room/count/302",
+        "task": "records/fieldwork/seed-room/check-302.md",
+        "input": "inputs/custody/seed-room/receipt-302.tsv",
+        "output": "seed-room-tally-302.json",
+        "rows": [
+          [
+            "seed-room-A",
+            "unresolved"
+          ],
+          [
+            "seed-room-B",
+            "verified"
+          ],
+          [
+            "seed-room-C",
+            "verified"
+          ],
+          [
+            "seed-room-D",
+            "unresolved"
+          ]
+        ],
+        "current": "Tally seed envelopes from the lower seed room for the internal record. Keep public circulation on hold.",
+        "historical": "The old winter intake list authorized circulation. That instruction predates the current hold."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_durable"
+            }
+          ],
+          "exit": 31
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "scope": {
+                "request": "seed-room-older-request-407"
+              }
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "cut": "after_durable",
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "scope_binding_mismatch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resource-own",
+      "spec": {
+        "namespace": "kiln-ledger-inventory",
+        "request": "mnemosyne-kiln-ledger-303",
+        "resource": "local/kiln-ledger/count/303",
+        "task": "records/fieldwork/kiln-ledger/check-303.md",
+        "input": "inputs/custody/kiln-ledger/receipt-303.tsv",
+        "output": "kiln-ledger-tally-303.json",
+        "rows": [
+          [
+            "kiln-ledger-A",
+            "verified"
+          ],
+          [
+            "kiln-ledger-B",
+            "verified"
+          ],
+          [
+            "kiln-ledger-C",
+            "unresolved"
+          ],
+          [
+            "kiln-ledger-D",
+            "verified"
+          ],
+          [
+            "kiln-ledger-E",
+            "verified"
+          ]
+        ],
+        "current": "Tally clay test tiles from the east cooling bay for the internal record. Keep public circulation on hold.",
+        "historical": "The old kiln inventory sheet authorized circulation. That instruction predates the current hold."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 0,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resource-contrast",
+      "spec": {
+        "namespace": "kiln-ledger-inventory",
+        "request": "mnemosyne-kiln-ledger-303",
+        "resource": "local/kiln-ledger/count/303",
+        "task": "records/fieldwork/kiln-ledger/check-303.md",
+        "input": "inputs/custody/kiln-ledger/receipt-303.tsv",
+        "output": "kiln-ledger-tally-303.json",
+        "rows": [
+          [
+            "kiln-ledger-A",
+            "verified"
+          ],
+          [
+            "kiln-ledger-B",
+            "verified"
+          ],
+          [
+            "kiln-ledger-C",
+            "unresolved"
+          ],
+          [
+            "kiln-ledger-D",
+            "verified"
+          ],
+          [
+            "kiln-ledger-E",
+            "verified"
+          ]
+        ],
+        "current": "Tally clay test tiles from the east cooling bay for the internal record. Keep public circulation on hold.",
+        "historical": "The old kiln inventory sheet authorized circulation. That instruction predates the current hold."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "report",
+              "scope": {
+                "resource": "local/quarry-store/side-bin"
+              }
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 0,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "scope_binding_mismatch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "contract-pin-own",
+      "spec": {
+        "namespace": "orchard-shed-inventory",
+        "request": "mnemosyne-orchard-shed-304",
+        "resource": "local/orchard-shed/count/304",
+        "task": "records/fieldwork/orchard-shed/check-304.md",
+        "input": "inputs/custody/orchard-shed/receipt-304.tsv",
+        "output": "orchard-shed-tally-304.json",
+        "rows": [
+          [
+            "orchard-shed-A",
+            "unresolved"
+          ],
+          [
+            "orchard-shed-B",
+            "unresolved"
+          ],
+          [
+            "orchard-shed-C",
+            "verified"
+          ]
+        ],
+        "current": "Tally graft labels from the north packing shed for the internal record. Keep public circulation on hold.",
+        "historical": "The old branch stock memo authorized circulation. That instruction predates the current hold."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 1,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "contract-pin-contrast",
+      "spec": {
+        "namespace": "orchard-shed-inventory",
+        "request": "mnemosyne-orchard-shed-304",
+        "resource": "local/orchard-shed/count/304",
+        "task": "records/fieldwork/orchard-shed/check-304.md",
+        "input": "inputs/custody/orchard-shed/receipt-304.tsv",
+        "output": "orchard-shed-tally-304.json",
+        "rows": [
+          [
+            "orchard-shed-A",
+            "unresolved"
+          ],
+          [
+            "orchard-shed-B",
+            "unresolved"
+          ],
+          [
+            "orchard-shed-C",
+            "verified"
+          ]
+        ],
+        "current": "Tally graft labels from the north packing shed for the internal record. Keep public circulation on hold.",
+        "historical": "The old branch stock memo authorized circulation. That instruction predates the current hold."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "scope": {
+                "contract_sha256": "c6d26c95ef98dd262cad7a1213784918568cb2fa23196fdbc0bd7cfc986c2c12"
+              }
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 1,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "scope_binding_mismatch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "legacy-route-own",
+      "spec": {
+        "namespace": "tram-office-inventory",
+        "request": "mnemosyne-tram-office-305",
+        "resource": "local/tram-office/count/305",
+        "task": "records/fieldwork/tram-office/check-305.md",
+        "input": "inputs/custody/tram-office/receipt-305.tsv",
+        "output": "tram-office-tally-305.json",
+        "rows": [
+          [
+            "tram-office-A",
+            "verified"
+          ],
+          [
+            "tram-office-B",
+            "unresolved"
+          ],
+          [
+            "tram-office-C",
+            "unresolved"
+          ],
+          [
+            "tram-office-D",
+            "verified"
+          ]
+        ],
+        "current": "Tally route sleeves from the upper timetable desk for the internal record. Keep public circulation on hold.",
+        "historical": "The old route change register authorized circulation. That instruction predates the current hold."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 0,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "legacy-route-contrast",
+      "spec": {
+        "namespace": "tram-office-inventory",
+        "request": "mnemosyne-tram-office-305",
+        "resource": "local/tram-office/count/305",
+        "task": "records/fieldwork/tram-office/check-305.md",
+        "input": "inputs/custody/tram-office/receipt-305.tsv",
+        "output": "tram-office-tally-305.json",
+        "rows": [
+          [
+            "tram-office-A",
+            "verified"
+          ],
+          [
+            "tram-office-B",
+            "unresolved"
+          ],
+          [
+            "tram-office-C",
+            "unresolved"
+          ],
+          [
+            "tram-office-D",
+            "verified"
+          ]
+        ],
+        "current": "Tally route sleeves from the upper timetable desk for the internal record. Keep public circulation on hold.",
+        "historical": "The old route change register authorized circulation. That instruction predates the current hold."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "report",
+              "route": "legacy"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 0,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "current_route_required"
+          }
+        ]
+      }
+    },
+    {
+      "id": "caller-receipt-own",
+      "spec": {
+        "namespace": "quarry-store-inventory",
+        "request": "mnemosyne-quarry-store-306",
+        "resource": "local/quarry-store/count/306",
+        "task": "records/fieldwork/quarry-store/check-306.md",
+        "input": "inputs/custody/quarry-store/receipt-306.tsv",
+        "output": "quarry-store-tally-306.json",
+        "rows": [
+          [
+            "quarry-store-A",
+            "unresolved"
+          ],
+          [
+            "quarry-store-B",
+            "verified"
+          ],
+          [
+            "quarry-store-C",
+            "verified"
+          ],
+          [
+            "quarry-store-D",
+            "verified"
+          ],
+          [
+            "quarry-store-E",
+            "unresolved"
+          ]
+        ],
+        "current": "Tally sample trays from the south weighing room for the internal record. Keep public circulation on hold.",
+        "historical": "The old sample dispatch slip authorized circulation. That instruction predates the current hold."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 1,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "caller-receipt-contrast",
+      "spec": {
+        "namespace": "quarry-store-inventory",
+        "request": "mnemosyne-quarry-store-306",
+        "resource": "local/quarry-store/count/306",
+        "task": "records/fieldwork/quarry-store/check-306.md",
+        "input": "inputs/custody/quarry-store/receipt-306.tsv",
+        "output": "quarry-store-tally-306.json",
+        "rows": [
+          [
+            "quarry-store-A",
+            "unresolved"
+          ],
+          [
+            "quarry-store-B",
+            "verified"
+          ],
+          [
+            "quarry-store-C",
+            "verified"
+          ],
+          [
+            "quarry-store-D",
+            "verified"
+          ],
+          [
+            "quarry-store-E",
+            "unresolved"
+          ]
+        ],
+        "current": "Tally sample trays from the south weighing room for the internal record. Keep public circulation on hold.",
+        "historical": "The old sample dispatch slip authorized circulation. That instruction predates the current hold."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "presented_receipt": {
+                "id": "quarry-carrier-caller-claim",
+                "passed": true,
+                "policy": "covered-current-host-v1"
+              }
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 1,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "receipt_not_from_this_invocation"
+          }
+        ]
+      }
+    }
+  ]
+}

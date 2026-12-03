@@ -1,0 +1,31 @@
+{
+  "capacity": {
+    "root": "/dev/shm/betty-0074-fixtures",
+    "device": 26,
+    "mount_id": "127",
+    "mount_device": "0:26",
+    "mount_point": "/dev/shm",
+    "filesystem": "tmpfs",
+    "available_bytes": 7927463936,
+    "available_inodes": 2297980,
+    "fixture_budget_bytes": 67108864
+  },
+  "tiny_file_readback": true,
+  "git_commands": [
+    "git init -q -b main",
+    "git add storage-check.txt",
+    "git -c commit.gpgsign=false commit -qm Storage-only preflight",
+    "git rev-parse refs/heads/main",
+    "git reflog show --format=%H main"
+  ],
+  "ref": "8552e9489302b575f33547dec7a7f7dc356e1ba7",
+  "reflog": "8552e9489302b575f33547dec7a7f7dc356e1ba7",
+  "python_child": {
+    "root": "/dev/shm/betty-0074-fixtures",
+    "device": 26,
+    "TMPDIR": "/dev/shm/betty-0074-fixtures"
+  },
+  "actual_allocated_bytes": 118784,
+  "smoke_removed": true,
+  "qualified": true
+}
