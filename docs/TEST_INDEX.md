@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-03.
 
+[Mnemosyne 0072 · Report freshness test 2](../evaluation/mnemosyne/18-report-freshness-gate/RESULTS.md). Passed 9/9. Three current reports admitted, all six withholds held, and exact historical receipts and prepared files were preserved.
+
 [Mnemosyne 0072 · Report freshness test 1](../evaluation/mnemosyne/17-report-freshness-baseline/RESULTS.md). Current criterion missed at 2/5. Both controls held and three stale admissions reproduced; prospective repair prerequisite passed.
 
 [Mnemosyne 0069 · Citation proof test 3](../evaluation/mnemosyne/16-citation-proof-transfer/RESULTS.md). Passed 12/12 first cases. Six positives admitted and six denied. Eleven native harness actions produced two setup outputs. Checker and reporter wrote nothing.
