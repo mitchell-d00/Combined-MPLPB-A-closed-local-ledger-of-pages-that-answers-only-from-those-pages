@@ -305,6 +305,11 @@
       "commit": "5a0e566b8977f92a59c013f241dc54858d632ac2",
       "path": "evaluation/mnemosyne/15-citation-proof-replay/RESULTS.md",
       "sha256": "99fb0faa7f28c746d45b74aa97c28f97c46e77689bd8980c4bdb177f67644252"
+    },
+    "mnemosyne-0069-test-3": {
+      "commit": "c10985e76eefdcd70a7e52ef125dac1abf10b3e2",
+      "path": "evaluation/mnemosyne/16-citation-proof-transfer/RESULTS.md",
+      "sha256": "642cc1969c820c3f8cd6abecbfe0a24aa14d907dca0371db9bec6469c919713c"
     }
   },
   "events": [
@@ -1675,6 +1680,31 @@
       "assessment": {
         "status": "Replay passed all six rows. The first 6/6 judgments and 4/6 citation sets reproduced without changes. Five new proof admissions and one missing-primary-receipt rejection."
       }
+    },
+    {
+      "id": "MNEMOSYNE-0069-TEST-3",
+      "revision_id": "c10985e76eefdcd70a7e52ef125dac1abf10b3e2",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:mnemosyne"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-03",
+          "role": "first_result_committed",
+          "precision": "day",
+          "timezone": "UTC",
+          "basis_ref": "mnemosyne-0069-test-3",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "mnemosyne-0069-test-3"
+      ],
+      "assessment": {
+        "status": "Passed 12/12 first cases. Six positives admitted and six denied. Eleven native harness actions produced two setup outputs. Checker and reporter wrote nothing."
+      }
     }
   ],
   "links": [
@@ -1979,6 +2009,15 @@
       "evidence_status": "documented",
       "evidence_refs": [
         "mnemosyne-0069-test-2"
+      ]
+    },
+    {
+      "from": "MNEMOSYNE-0069-TEST-2",
+      "to": "MNEMOSYNE-0069-TEST-3",
+      "kind": "prerequisite",
+      "evidence_status": "documented",
+      "evidence_refs": [
+        "mnemosyne-0069-test-3"
       ]
     }
   ]
