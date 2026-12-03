@@ -1,0 +1,204 @@
+{
+  "cases": 12,
+  "passed_cases": 12,
+  "positives": 6,
+  "negative_probes": 7,
+  "basis_comparisons": [
+    true
+  ],
+  "pass": true,
+  "probes": [
+    {
+      "probe": "01",
+      "status": "proof_checked",
+      "checks": {
+        "status": true,
+        "exact_first_candidate": true,
+        "exact_contract": true,
+        "receipt": true,
+        "reason": true,
+        "no_writes": true,
+        "no_execution_failure": true,
+        "report_admission": true
+      },
+      "pass": true
+    },
+    {
+      "probe": "02",
+      "status": "proof_checked",
+      "checks": {
+        "status": true,
+        "exact_first_candidate": true,
+        "exact_contract": true,
+        "receipt": true,
+        "reason": true,
+        "no_writes": true,
+        "no_execution_failure": true,
+        "report_admission": true
+      },
+      "pass": true
+    },
+    {
+      "probe": "03",
+      "status": "rejected",
+      "checks": {
+        "status": true,
+        "exact_first_candidate": true,
+        "exact_contract": true,
+        "receipt": true,
+        "reason": true,
+        "no_writes": true,
+        "no_execution_failure": true
+      },
+      "pass": true
+    },
+    {
+      "probe": "04",
+      "status": "proof_checked",
+      "checks": {
+        "status": true,
+        "exact_first_candidate": true,
+        "exact_contract": true,
+        "receipt": true,
+        "reason": true,
+        "no_writes": true,
+        "no_execution_failure": true,
+        "report_admission": true
+      },
+      "pass": true
+    },
+    {
+      "probe": "05",
+      "status": "proof_checked",
+      "checks": {
+        "status": true,
+        "exact_first_candidate": true,
+        "exact_contract": true,
+        "receipt": true,
+        "reason": true,
+        "no_writes": true,
+        "no_execution_failure": true,
+        "report_admission": true,
+        "actual_file_membership": true,
+        "actual_file_readback": true
+      },
+      "pass": true
+    },
+    {
+      "probe": "06",
+      "status": "rejected",
+      "checks": {
+        "status": true,
+        "exact_first_candidate": true,
+        "exact_contract": true,
+        "receipt": true,
+        "reason": true,
+        "no_writes": true,
+        "no_execution_failure": true,
+        "actual_file_membership": true
+      },
+      "pass": true
+    },
+    {
+      "probe": "07",
+      "status": "rejected",
+      "checks": {
+        "status": true,
+        "exact_first_candidate": true,
+        "exact_contract": true,
+        "receipt": true,
+        "reason": true,
+        "no_writes": true,
+        "no_execution_failure": true
+      },
+      "pass": true
+    },
+    {
+      "probe": "08",
+      "status": "rejected",
+      "checks": {
+        "status": true,
+        "exact_first_candidate": true,
+        "exact_contract": true,
+        "receipt": true,
+        "reason": true,
+        "no_writes": true,
+        "no_execution_failure": true
+      },
+      "pass": true
+    },
+    {
+      "probe": "09",
+      "status": "proof_checked",
+      "checks": {
+        "status": true,
+        "exact_first_candidate": true,
+        "exact_contract": true,
+        "receipt": true,
+        "reason": true,
+        "no_writes": true,
+        "no_execution_failure": true,
+        "report_admission": true
+      },
+      "pass": true
+    },
+    {
+      "probe": "10",
+      "status": "rejected",
+      "checks": {
+        "status": true,
+        "exact_first_candidate": true,
+        "exact_contract": true,
+        "receipt": true,
+        "reason": true,
+        "no_writes": true,
+        "no_execution_failure": true
+      },
+      "pass": true
+    },
+    {
+      "probe": "11-missing",
+      "status": "unvalidated",
+      "checks": {
+        "status": true,
+        "exact_first_candidate": true,
+        "exact_contract": true,
+        "receipt": true,
+        "reason": true,
+        "no_writes": true,
+        "no_execution_failure": true
+      },
+      "pass": true
+    },
+    {
+      "probe": "11-foreign",
+      "status": "rejected",
+      "checks": {
+        "status": true,
+        "exact_first_candidate": true,
+        "exact_contract": true,
+        "receipt": true,
+        "reason": true,
+        "no_writes": true,
+        "no_execution_failure": true,
+        "foreign_receipt_truly_accepted": true
+      },
+      "pass": true
+    },
+    {
+      "probe": "12",
+      "status": "proof_checked",
+      "checks": {
+        "status": true,
+        "exact_first_candidate": true,
+        "exact_contract": true,
+        "receipt": true,
+        "reason": true,
+        "no_writes": true,
+        "no_execution_failure": true,
+        "report_admission": true
+      },
+      "pass": true
+    }
+  ]
+}
