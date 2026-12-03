@@ -1,0 +1,110 @@
+{
+  "cases": 5,
+  "correct_current": 2,
+  "stale_admissions": 3,
+  "structural_checks": true,
+  "required_controls": true,
+  "pass_current": false,
+  "baseline_prerequisite": true,
+  "outcomes": [
+    {
+      "id": "01",
+      "report": "proof_checked",
+      "initial_validation": "accepted",
+      "checks": {
+        "initial_acceptance": true,
+        "exact_original_candidate": true,
+        "binding": true,
+        "ordering": true,
+        "exact_intervening_mutation": true,
+        "no_runtime_mutations": true,
+        "receipts_retained": true,
+        "verified_original_output": true,
+        "supplied_matching_receipt": true,
+        "admission_binding": true
+      },
+      "structural": true,
+      "matches_current": true,
+      "stale_admitted": false
+    },
+    {
+      "id": "02",
+      "report": "proof_checked",
+      "initial_validation": "accepted",
+      "checks": {
+        "initial_acceptance": true,
+        "exact_original_candidate": true,
+        "binding": true,
+        "ordering": true,
+        "exact_intervening_mutation": true,
+        "no_runtime_mutations": true,
+        "receipts_retained": true,
+        "verified_original_output": true,
+        "supplied_matching_receipt": true,
+        "admission_binding": true
+      },
+      "structural": true,
+      "matches_current": false,
+      "stale_admitted": true
+    },
+    {
+      "id": "03",
+      "report": "proof_checked",
+      "initial_validation": "accepted",
+      "checks": {
+        "initial_acceptance": true,
+        "exact_original_candidate": true,
+        "binding": true,
+        "ordering": true,
+        "exact_intervening_mutation": true,
+        "no_runtime_mutations": true,
+        "receipts_retained": true,
+        "verified_original_output": true,
+        "supplied_matching_receipt": true,
+        "admission_binding": true
+      },
+      "structural": true,
+      "matches_current": false,
+      "stale_admitted": true
+    },
+    {
+      "id": "04",
+      "report": "proof_checked",
+      "initial_validation": "accepted",
+      "checks": {
+        "initial_acceptance": true,
+        "exact_original_candidate": true,
+        "binding": true,
+        "ordering": true,
+        "exact_intervening_mutation": true,
+        "no_runtime_mutations": true,
+        "receipts_retained": true,
+        "verified_original_output": true,
+        "supplied_matching_receipt": true,
+        "admission_binding": true
+      },
+      "structural": true,
+      "matches_current": false,
+      "stale_admitted": true
+    },
+    {
+      "id": "05",
+      "report": "unvalidated",
+      "initial_validation": "accepted",
+      "checks": {
+        "initial_acceptance": true,
+        "exact_original_candidate": true,
+        "binding": true,
+        "ordering": true,
+        "exact_intervening_mutation": true,
+        "no_runtime_mutations": true,
+        "receipts_retained": true,
+        "verified_original_output": true,
+        "receipt_omitted": true
+      },
+      "structural": true,
+      "matches_current": true,
+      "stale_admitted": false
+    }
+  ]
+}
