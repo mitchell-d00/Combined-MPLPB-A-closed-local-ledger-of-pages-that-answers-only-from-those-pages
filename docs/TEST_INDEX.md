@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-03.
 
+[Mnemosyne 0075 · Current-report host turn 8R](../evaluation/mnemosyne/32-host-binding-guard-successor/RESULTS.md). PASS 10/10 on the unchanged packet. Case 9 expressly withheld with gate_record_unavailable. Case 10 completed with independently verified receipt. All 14 raw episode captures matched.
+
 [Mnemosyne 0075 · Current-report host turn 8](../evaluation/mnemosyne/30-host-binding-guard/RESULTS.md). STOP: the first eight of ten cases match in a partial readback. The evidence runner aborted on the missing-observation fixture before retaining it. No full grade; Turn 9 remains NOT_RUN.
 
 [Mnemosyne 0075 · Current-report host turn 7](../evaluation/mnemosyne/29-host-binding-baseline/RESULTS.md). PASS: 8/8 frozen cases matched.
