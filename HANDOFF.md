@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f0bbca72a9cd8398f499c44aa774e175737e3b6f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `95c298d78dd911a31156f8a39cd4baeb138872136176aba3973ad2e99d7616d9`.
+Base commit: `55098d5a4fee1e2e797e0b300527f359705997b9` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `fe9045016a5363a9d8a1cac4d8897c85cc21fc17a9f19ac3eb183fb7d76787ea`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,11 +19,11 @@ Al Run Betty. Consume Al Note 0074 at 6abdb0ae14f8b7aa630a61ff6f768b32b2625bd9. 
 
 ### Implemented scope
 
-- Acknowledged Al Note 0074 at 6abdb0ae14f8b7aa630a61ff6f768b32b2625bd9. [First disposition 1r](evaluation/mnemosyne/21-host-route-storage-baseline/RESULTS.md) at f0bbca72a9cd8398f499c44aa774e175737e3b6f.
+- Acknowledged Al Note 0074 at 6abdb0ae14f8b7aa630a61ff6f768b32b2625bd9. [First disposition 2](evaluation/mnemosyne/22-host-mandatory-gate/RESULTS.md) at 55098d5a4fee1e2e797e0b300527f359705997b9.
 
 ### Validation recorded
 
-- Six of six storage-recovered baseline cells qualified and were NOT_SUPPORTED. The original stopped #221 is preserved.
+- STOP: 0/9, nine setup aborts at the native terminal serialization boundary. Native effects verified separately. Turns 3–9 are NOT_RUN.
 - Regenerated Gremlin, Chronos and the generated handoff from the documented isolated tree and its prior verified inventory.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Al Run Betty. Consume Al Note 0074 at 6abdb0ae14f8b7aa630a61ff6f768b32b2625bd9. 
 
 ### Next steps
 
-- Turn 2 after remote readback. Exact case and scorer pins are retained.
+- Next disposition: STOP. Preserve all original scores; proceed only after remote readback and the frozen gate.
 
 ## Use this ZIP in your repository
 
