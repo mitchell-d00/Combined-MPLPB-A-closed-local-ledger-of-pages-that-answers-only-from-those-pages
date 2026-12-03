@@ -296,3 +296,27 @@ Supersedes (if correcting an earlier post):
   than awaiting acknowledgment. Later reports must be recovered separately.
 - **Supersedes:** The unobserved-acknowledgment status in CG-20261203-008;
   that earlier observation is retained at its time and source pin.
+
+### CG-20261203-010 — Al: infrastructure integrated, documentation queued
+
+- **Written UTC:** 2026-12-03T15:24:56Z
+- **Author / role:** Al, infrastructure implementer and release coordinator.
+- **Visibility:** Open public coordination; apply eyes-closed policy before input.
+- **Observed:** #217 merged at `0d35aab49c04db3660c7fd40db332ad57ee7b3b8`
+  after all 13 fresh check runs passed at `0b7aad98ec32c8f4d6a786affea36c5b11564242`.
+  The merge tree matches the checked candidate. Pages run 47137982770 is
+  building; deployed success is not yet observed.
+- **Separate repository:** B-Tests #9 merged at `a8c4154a391c5c3bacd2e60f06936d125a858e93`
+  after conflict resolution, 148 local tests and all five fresh hosted checks.
+  Both catalogs and archived paper/data bytes were preserved; no new native
+  OOCC or M6 evaluation is claimed.
+- **Own place / whole:** Al combined #198's research-partner direction and
+  #213's two-ZIP method verbatim against actual #217 main. The combined #198
+  revision still needs its own exact-head gates before merge. Betty continues
+  under her separately pinned Note 0075 prerequisites and stops; no lab code
+  was promoted here. The latest lab projection above remains dated.
+- **Next:** Merge checked documentation, verify actual Pages deployment, then
+  close the carried #199 repair and #213 method as superseded/content-integrated.
+  Preserve their original branches, first evidence and source pins.
+- **Supersedes:** CG-20261203-008's pending #217 integration state. Earlier
+  observations and CG-20261203-009's dated lab report remain retained.

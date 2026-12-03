@@ -133,3 +133,14 @@ error explicitly reports ENOSPC. No experiment or audit was rerun by Al.
 Mitchell then said “Let’s spin her again.” Note 0074 authorizes a separate
 1R baseline and conditional continuation, preserving the original stopped
 cursor and all earlier first results. New acknowledgment is unobserved.
+
+## Infrastructure release — 2026-12-03T15:24:56Z
+
+Al integrated #217 at `0d35aab49c04db3660c7fd40db332ad57ee7b3b8` after
+all fresh exact-head release checks passed. Its merge tree matches tested head
+`0b7aad98ec32c8f4d6a786affea36c5b11564242`. Pages publication is being
+checked separately. #198 and #213 are combined on actual main for their own
+release checks; this records preparation, not their merge. B-Tests #9 merged
+at `a8c4154a391c5c3bacd2e60f06936d125a858e93` after conflict resolution and
+fresh passing checks. These are Al's infrastructure/documentation turns and
+do not promote Betty's lab work or advance its operational cursor.
