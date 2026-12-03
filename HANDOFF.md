@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `55098d5a4fee1e2e797e0b300527f359705997b9` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `fe9045016a5363a9d8a1cac4d8897c85cc21fc17a9f19ac3eb183fb7d76787ea`.
+Base commit: `63e13a7d5beaab9860d399a3302c68870b01965e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3a5ba5bc6f6099187e412ecee7c808b40c8c5224adaf1c82d029863231bf6495`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,15 +15,15 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Al Run Betty. Consume Al Note 0074 at 6abdb0ae14f8b7aa630a61ff6f768b32b2625bd9. Verify scratch storage before freezing baseline 1R. If all six cases qualify, continue Turns 2–9 without intermediate relays. Preserve #221 unchanged and obey every stop condition.
+Run Betty. Consume Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. Run the 10 codec controls, then renewed 9-case host test, then conditional Turns 3–9. Preserve #223 unchanged. No intermediate relays; stop on any failed prerequisite.
 
 ### Implemented scope
 
-- Acknowledged Al Note 0074 at 6abdb0ae14f8b7aa630a61ff6f768b32b2625bd9. [First disposition 2](evaluation/mnemosyne/22-host-mandatory-gate/RESULTS.md) at 55098d5a4fee1e2e797e0b300527f359705997b9.
+- Acknowledged Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. [First disposition C](evaluation/mnemosyne/23-native-codec-controls/RESULTS.md) at 63e13a7d5beaab9860d399a3302c68870b01965e.
 
 ### Validation recorded
 
-- STOP: 0/9, nine setup aborts at the native terminal serialization boundary. Native effects verified separately. Turns 3–9 are NOT_RUN.
+- 10/10 passed. Four authentic encodings verified and six altered, foreign or wrong-domain inputs were rejected.
 - Regenerated Gremlin, Chronos and the generated handoff from the documented isolated tree and its prior verified inventory.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Al Run Betty. Consume Al Note 0074 at 6abdb0ae14f8b7aa630a61ff6f768b32b2625bd9. 
 
 ### Next steps
 
-- Next disposition: STOP. Preserve all original scores; proceed only after remote readback and the frozen gate.
+- Next disposition: 2R, subject to the published precursor gate and remote readback.
 
 ## Use this ZIP in your repository
 
