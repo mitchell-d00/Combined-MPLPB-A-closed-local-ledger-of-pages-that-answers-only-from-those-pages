@@ -1,6 +1,8 @@
 # Results and their tests
 
-Last reviewed: 2026-12-02.
+Last reviewed: 2026-12-03.
+
+[Mnemosyne 0069 · Citation proof test 1](../evaluation/mnemosyne/14-citation-proof-matrix/RESULTS.md). Passed 12/12 cases and 13 probes. Six proofs admitted, all seven negative or unvalidated probes held, and no execution failures or local writes.
 
 [Tartarus 0068 setup 1](../evaluation/mnemosyne/13-tartarus-setup/RESULTS.md). Six cases frozen and exported privately. Same-host dummy subject and judge passed. Fresh workspace route remains unverified. Real execution and scores are NOT_RUN.
 
