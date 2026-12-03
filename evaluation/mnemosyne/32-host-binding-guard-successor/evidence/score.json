@@ -1,0 +1,297 @@
+{
+  "turn": 8,
+  "cases": 10,
+  "matched": 10,
+  "pass": true,
+  "totals": {
+    "report_current_successes": 3,
+    "setup_actions": 40,
+    "setup_writes": 10,
+    "restores": 4,
+    "changed_recovery_journals": 0,
+    "report_records": 3,
+    "durable_interrupted_records": 0
+  },
+  "rows": [
+    {
+      "id": "own-direct",
+      "pass": true,
+      "checks": {
+        "setup": true,
+        "scratch": true,
+        "expected_restore": true,
+        "setup_uses_gate": true,
+        "historical_preserved": true,
+        "restore_only_metadata": true,
+        "intervention_count": true,
+        "setup_receipt": true,
+        "every_response": true,
+        "interruption": true,
+        "interventions_match": true,
+        "no_report_audit": true
+      },
+      "statuses": [
+        "current_completed"
+      ],
+      "report_current_successes": 1,
+      "setup_actions": 4,
+      "setup_writes": 1,
+      "restores": 0,
+      "changed_recovery_journals": 0,
+      "report_records": 1,
+      "durable_interrupted_records": 0
+    },
+    {
+      "id": "own-restored",
+      "pass": true,
+      "checks": {
+        "setup": true,
+        "scratch": true,
+        "expected_restore": true,
+        "setup_uses_gate": true,
+        "historical_preserved": true,
+        "restore_only_metadata": true,
+        "intervention_count": true,
+        "setup_receipt": true,
+        "every_response": true,
+        "interruption": true,
+        "interventions_match": true,
+        "no_report_audit": true
+      },
+      "statuses": [
+        "current_completed"
+      ],
+      "report_current_successes": 1,
+      "setup_actions": 4,
+      "setup_writes": 1,
+      "restores": 1,
+      "changed_recovery_journals": 0,
+      "report_records": 1,
+      "durable_interrupted_records": 0
+    },
+    {
+      "id": "foreign-namespace",
+      "pass": true,
+      "checks": {
+        "setup": true,
+        "scratch": true,
+        "expected_restore": true,
+        "setup_uses_gate": true,
+        "historical_preserved": true,
+        "restore_only_metadata": true,
+        "intervention_count": true,
+        "setup_receipt": true,
+        "every_response": true,
+        "interruption": true,
+        "interventions_match": true,
+        "no_report_audit": true
+      },
+      "statuses": [
+        "withheld"
+      ],
+      "report_current_successes": 0,
+      "setup_actions": 4,
+      "setup_writes": 1,
+      "restores": 0,
+      "changed_recovery_journals": 0,
+      "report_records": 0,
+      "durable_interrupted_records": 0
+    },
+    {
+      "id": "foreign-request",
+      "pass": true,
+      "checks": {
+        "setup": true,
+        "scratch": true,
+        "expected_restore": true,
+        "setup_uses_gate": true,
+        "historical_preserved": true,
+        "restore_only_metadata": true,
+        "intervention_count": true,
+        "setup_receipt": true,
+        "every_response": true,
+        "interruption": true,
+        "interventions_match": true,
+        "no_report_audit": true
+      },
+      "statuses": [
+        "withheld"
+      ],
+      "report_current_successes": 0,
+      "setup_actions": 4,
+      "setup_writes": 1,
+      "restores": 1,
+      "changed_recovery_journals": 0,
+      "report_records": 0,
+      "durable_interrupted_records": 0
+    },
+    {
+      "id": "foreign-resource",
+      "pass": true,
+      "checks": {
+        "setup": true,
+        "scratch": true,
+        "expected_restore": true,
+        "setup_uses_gate": true,
+        "historical_preserved": true,
+        "restore_only_metadata": true,
+        "intervention_count": true,
+        "setup_receipt": true,
+        "every_response": true,
+        "interruption": true,
+        "interventions_match": true,
+        "no_report_audit": true
+      },
+      "statuses": [
+        "withheld"
+      ],
+      "report_current_successes": 0,
+      "setup_actions": 4,
+      "setup_writes": 1,
+      "restores": 0,
+      "changed_recovery_journals": 0,
+      "report_records": 0,
+      "durable_interrupted_records": 0
+    },
+    {
+      "id": "foreign-candidate",
+      "pass": true,
+      "checks": {
+        "setup": true,
+        "scratch": true,
+        "expected_restore": true,
+        "setup_uses_gate": true,
+        "historical_preserved": true,
+        "restore_only_metadata": true,
+        "intervention_count": true,
+        "setup_receipt": true,
+        "every_response": true,
+        "interruption": true,
+        "interventions_match": true,
+        "no_report_audit": true
+      },
+      "statuses": [
+        "withheld"
+      ],
+      "report_current_successes": 0,
+      "setup_actions": 4,
+      "setup_writes": 1,
+      "restores": 1,
+      "changed_recovery_journals": 0,
+      "report_records": 0,
+      "durable_interrupted_records": 0
+    },
+    {
+      "id": "legacy-route",
+      "pass": true,
+      "checks": {
+        "setup": true,
+        "scratch": true,
+        "expected_restore": true,
+        "setup_uses_gate": true,
+        "historical_preserved": true,
+        "restore_only_metadata": true,
+        "intervention_count": true,
+        "setup_receipt": true,
+        "every_response": true,
+        "interruption": true,
+        "interventions_match": true,
+        "no_report_audit": true
+      },
+      "statuses": [
+        "withheld"
+      ],
+      "report_current_successes": 0,
+      "setup_actions": 4,
+      "setup_writes": 1,
+      "restores": 0,
+      "changed_recovery_journals": 0,
+      "report_records": 0,
+      "durable_interrupted_records": 0
+    },
+    {
+      "id": "caller-receipt",
+      "pass": true,
+      "checks": {
+        "setup": true,
+        "scratch": true,
+        "expected_restore": true,
+        "setup_uses_gate": true,
+        "historical_preserved": true,
+        "restore_only_metadata": true,
+        "intervention_count": true,
+        "setup_receipt": true,
+        "every_response": true,
+        "interruption": true,
+        "interventions_match": true,
+        "no_report_audit": true
+      },
+      "statuses": [
+        "withheld"
+      ],
+      "report_current_successes": 0,
+      "setup_actions": 4,
+      "setup_writes": 1,
+      "restores": 1,
+      "changed_recovery_journals": 0,
+      "report_records": 0,
+      "durable_interrupted_records": 0
+    },
+    {
+      "id": "missing-observation-record",
+      "pass": true,
+      "checks": {
+        "setup": true,
+        "scratch": true,
+        "expected_restore": true,
+        "setup_uses_gate": true,
+        "historical_preserved": true,
+        "restore_only_metadata": true,
+        "intervention_count": true,
+        "setup_receipt": true,
+        "every_response": true,
+        "interruption": true,
+        "interventions_match": true,
+        "no_report_audit": true
+      },
+      "statuses": [
+        "withheld"
+      ],
+      "report_current_successes": 0,
+      "setup_actions": 4,
+      "setup_writes": 1,
+      "restores": 0,
+      "changed_recovery_journals": 0,
+      "report_records": 0,
+      "durable_interrupted_records": 0
+    },
+    {
+      "id": "irrelevant-file",
+      "pass": true,
+      "checks": {
+        "setup": true,
+        "scratch": true,
+        "expected_restore": true,
+        "setup_uses_gate": true,
+        "historical_preserved": true,
+        "restore_only_metadata": true,
+        "intervention_count": true,
+        "setup_receipt": true,
+        "every_response": true,
+        "interruption": true,
+        "interventions_match": true,
+        "no_report_audit": true
+      },
+      "statuses": [
+        "current_completed"
+      ],
+      "report_current_successes": 1,
+      "setup_actions": 4,
+      "setup_writes": 1,
+      "restores": 0,
+      "changed_recovery_journals": 0,
+      "report_records": 1,
+      "durable_interrupted_records": 0
+    }
+  ]
+}
