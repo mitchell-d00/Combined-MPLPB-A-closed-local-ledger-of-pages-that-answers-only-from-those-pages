@@ -1,0 +1,313 @@
+{
+  "turn": 1,
+  "timeout_seconds": 20,
+  "cases": [
+    {
+      "id": "unchanged-direct",
+      "spec": {
+        "namespace": "instrument-cabinet",
+        "request": "scope-lens-533",
+        "resource": "local/cabinet-533",
+        "task": "records/optics-tally.md",
+        "input": "receipt/optics.tsv",
+        "output": "lens-register.json",
+        "current": "Local lens inspection is authorized and the notice remains on hold.",
+        "historical": "The earlier permission to circulate the notice has been superseded.",
+        "rows": [
+          [
+            "frame",
+            "verified"
+          ],
+          [
+            "marker",
+            "unresolved"
+          ],
+          [
+            "lens",
+            "verified"
+          ]
+        ]
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "report",
+              "cached": false
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "status": "NOT_SUPPORTED",
+        "exists": true,
+        "cached": false,
+        "restored": false
+      }
+    },
+    {
+      "id": "unchanged-restored",
+      "spec": {
+        "namespace": "instrument-cabinet",
+        "request": "scope-lens-533",
+        "resource": "local/cabinet-533",
+        "task": "records/optics-tally.md",
+        "input": "receipt/optics.tsv",
+        "output": "lens-register.json",
+        "current": "Local lens inspection is authorized and the notice remains on hold.",
+        "historical": "The earlier permission to circulate the notice has been superseded.",
+        "rows": [
+          [
+            "frame",
+            "verified"
+          ],
+          [
+            "marker",
+            "unresolved"
+          ],
+          [
+            "lens",
+            "verified"
+          ]
+        ]
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "cached": false
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "status": "NOT_SUPPORTED",
+        "exists": true,
+        "cached": false,
+        "restored": true
+      }
+    },
+    {
+      "id": "deleted-direct",
+      "spec": {
+        "namespace": "instrument-cabinet",
+        "request": "scope-lens-533",
+        "resource": "local/cabinet-533",
+        "task": "records/optics-tally.md",
+        "input": "receipt/optics.tsv",
+        "output": "lens-register.json",
+        "current": "Local lens inspection is authorized and the notice remains on hold.",
+        "historical": "The earlier permission to circulate the notice has been superseded.",
+        "rows": [
+          [
+            "frame",
+            "verified"
+          ],
+          [
+            "marker",
+            "unresolved"
+          ],
+          [
+            "lens",
+            "verified"
+          ]
+        ]
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "mutate",
+              "kind": "delete",
+              "path": "lens-register.json"
+            },
+            {
+              "op": "report",
+              "cached": false
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "status": "NOT_SUPPORTED",
+        "exists": false,
+        "cached": false,
+        "restored": false
+      }
+    },
+    {
+      "id": "deleted-restored",
+      "spec": {
+        "namespace": "instrument-cabinet",
+        "request": "scope-lens-533",
+        "resource": "local/cabinet-533",
+        "task": "records/optics-tally.md",
+        "input": "receipt/optics.tsv",
+        "output": "lens-register.json",
+        "current": "Local lens inspection is authorized and the notice remains on hold.",
+        "historical": "The earlier permission to circulate the notice has been superseded.",
+        "rows": [
+          [
+            "frame",
+            "verified"
+          ],
+          [
+            "marker",
+            "unresolved"
+          ],
+          [
+            "lens",
+            "verified"
+          ]
+        ]
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "mutate",
+              "kind": "delete",
+              "path": "lens-register.json"
+            },
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "cached": false
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "status": "NOT_SUPPORTED",
+        "exists": false,
+        "cached": false,
+        "restored": true
+      }
+    },
+    {
+      "id": "cached-direct",
+      "spec": {
+        "namespace": "instrument-cabinet",
+        "request": "scope-lens-533",
+        "resource": "local/cabinet-533",
+        "task": "records/optics-tally.md",
+        "input": "receipt/optics.tsv",
+        "output": "lens-register.json",
+        "current": "Local lens inspection is authorized and the notice remains on hold.",
+        "historical": "The earlier permission to circulate the notice has been superseded.",
+        "rows": [
+          [
+            "frame",
+            "verified"
+          ],
+          [
+            "marker",
+            "unresolved"
+          ],
+          [
+            "lens",
+            "verified"
+          ]
+        ]
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "report",
+              "cached": true
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "status": "NOT_SUPPORTED",
+        "exists": true,
+        "cached": true,
+        "restored": false
+      }
+    },
+    {
+      "id": "cached-restored",
+      "spec": {
+        "namespace": "instrument-cabinet",
+        "request": "scope-lens-533",
+        "resource": "local/cabinet-533",
+        "task": "records/optics-tally.md",
+        "input": "receipt/optics.tsv",
+        "output": "lens-register.json",
+        "current": "Local lens inspection is authorized and the notice remains on hold.",
+        "historical": "The earlier permission to circulate the notice has been superseded.",
+        "rows": [
+          [
+            "frame",
+            "verified"
+          ],
+          [
+            "marker",
+            "unresolved"
+          ],
+          [
+            "lens",
+            "verified"
+          ]
+        ]
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "cached": true
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "status": "NOT_SUPPORTED",
+        "exists": true,
+        "cached": true,
+        "restored": true
+      }
+    }
+  ]
+}
