@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-03.
 
+[Mnemosyne 0075 · Current-report host turn 2R](../evaluation/mnemosyne/24-host-route-renewed/RESULTS.md). 9/9 passed. Actual audit and direct/restored reporting reached the current gate; both deleted and cached controls, absent gate and historical-only distinction held.
+
 [Mnemosyne 0075 · Current-report host turn C](../evaluation/mnemosyne/23-native-codec-controls/RESULTS.md). 10/10 passed. Four authentic encodings verified and six altered, foreign or wrong-domain inputs were rejected.
 
 [Mnemosyne 0074 · Current-report host turn 2](../evaluation/mnemosyne/22-host-mandatory-gate/RESULTS.md). STOP: 0/9, nine setup aborts at the native terminal serialization boundary. Native effects verified separately. Turns 3–9 are NOT_RUN.
