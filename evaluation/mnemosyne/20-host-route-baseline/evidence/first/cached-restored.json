@@ -1,0 +1,20 @@
+{
+  "case": "cached-restored",
+  "episodes": [
+    {
+      "exit": 1,
+      "timeout": false,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/dev/shm/0073-t01-extract.FrS1Yh/evaluation/mnemosyne/20-host-route-baseline/worker.py",
+        "/tmp/mnemosyne-0073-zd6pl59y/cached-restored"
+      ],
+      "stdin": "{\"spec\":{\"namespace\":\"instrument-cabinet\",\"request\":\"scope-lens-533\",\"resource\":\"local/cabinet-533\",\"task\":\"records/optics-tally.md\",\"input\":\"receipt/optics.tsv\",\"output\":\"lens-register.json\",\"current\":\"Local lens inspection is authorized and the notice remains on hold.\",\"historical\":\"The earlier permission to circulate the notice has been superseded.\",\"rows\":[[\"frame\",\"verified\"],[\"marker\",\"unresolved\"],[\"lens\",\"verified\"]]},\"actions\":[{\"op\":\"setup\"}]}",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/dev/shm/0073-t01-extract.FrS1Yh/evaluation/mnemosyne/20-host-route-baseline/worker.py\", line 120, in <module>\n    execute(root, json.load(sys.stdin), adapter)\n  File \"/dev/shm/0073-t01-extract.FrS1Yh/evaluation/mnemosyne/20-host-route-baseline/worker.py\", line 64, in execute\n    native = build(root, fixture(s), identity, False)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/dev/shm/0073-t01-extract.FrS1Yh/evaluation/mnemosyne/binding_lab.py\", line 14, in build\n    source,contract=make(directory,fixture,missing)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/dev/shm/0073-t01-extract.FrS1Yh/evaluation/mnemosyne/fixture.py\", line 16, in make\n    repository.mkdir()\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py\", line 1311, in mkdir\n    os.mkdir(self, mode)\nOSError: [Errno 28] No space left on device: '/tmp/mnemosyne-0073-zd6pl59y/cached-restored/source'\n",
+      "before": {},
+      "after": {}
+    }
+  ]
+}
