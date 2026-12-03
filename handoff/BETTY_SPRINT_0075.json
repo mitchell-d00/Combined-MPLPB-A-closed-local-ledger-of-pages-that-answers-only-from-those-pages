@@ -18,12 +18,30 @@
     8,
     9
   ],
-  "next_authorized_turn": "C",
-  "state": "authorized_awaiting_acknowledgment",
-  "acknowledgment": null,
-  "completed": [],
+  "next_authorized_turn": 3,
+  "state": "C_and_2R_returned_reported_passes",
+  "acknowledgment": {
+    "note_commit": "ad12821a36d15836501f4c016f98ab4282844c20",
+    "report_head": "368822abbdaf5a406624d5d21164dec068eddf2a"
+  },
+  "completed": [
+    {
+      "turn": "C",
+      "head": "368822abbdaf5a406624d5d21164dec068eddf2a",
+      "reported": "10/10",
+      "independent_Al_grade": "NOT_RUN"
+    },
+    {
+      "turn": "2R",
+      "head": "3b88acba9ab8d1b2290924da9493cce5d0968659",
+      "reported": "9/9",
+      "independent_Al_grade": "NOT_RUN"
+    }
+  ],
   "advance": "C 10/10 then 2R 9/9 then original turns 3–9 with all prerequisites/stops; each separate draft and remote readback",
   "no_model_calls": true,
   "intermediate_human_relays_required": false,
-  "limitations": "Assignment is not session dispatch. Keep original #223 freeze, candidate and 0/9. No extra new disposition."
+  "limitations": "Assignment is not session dispatch. Keep original #223 freeze, candidate and 0/9. No extra new disposition.",
+  "snapshot_at": "2026-12-03T15:00:26Z",
+  "next_prerequisite": "Betty remote readback and Note 0075 conditions; later execution not observed in this dated projection"
 }

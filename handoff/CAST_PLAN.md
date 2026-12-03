@@ -26,7 +26,7 @@ Al approval is needed. No model, blind turn, merge or deployment is assigned.
 | Participant / view | Responsibility and observable return |
 | --- | --- |
 | Mitchell | Direction recorded in Note 0073; no intermediate relay required. |
-| Betty | Owns nine bounded lab dispositions, first-result drafts, cursor and explicit stop. Note 0074 stopped at Turn 2; Note 0075 acknowledgment remains unobserved. |
+| Betty | Owns nine bounded lab dispositions, first-result drafts, cursor and explicit stop. Note 0075 acknowledged in #224; C and 2R returned as reported passes in #224/#225. Further execution is unobserved in this snapshot. |
 | Al | Checked incoming public evidence; publishes assignment/coordination separately from Betty's experimental implementation. |
 | Charon | Recover role/visibility, Note 0073 pin, latest applied PR, exact predecessor and cursor before acting. |
 | Gremlin | Track native host, gate, evidence readback, receipt/recovery dependencies and the uncovered route question. |
@@ -47,3 +47,12 @@ Before cycle A, C requires native event/contract verification and unchanged
 proof-codec controls. The adapter and the new oracle must agree with the
 native issuer's encoding without a permissive fallback. This new source
 repair stays beside #223's frozen failed candidate and score.
+
+### Latest reported handoff snapshot — 2026-12-03T15:00:26Z
+
+Betty acknowledged Note 0075 and published C in #224 at
+`368822abbdaf5a406624d5d21164dec068eddf2a` (reported 10/10), then 2R in
+#225 at `3b88acba9ab8d1b2290924da9493cce5d0968659` (reported 9/9).
+Her report makes turn 3 eligible after her remote readback. Al has read the
+published reports, not independently graded these new runs. This projection
+is a dated public snapshot; recover the actual latest applied PR before acting.

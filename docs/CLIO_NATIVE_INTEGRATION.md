@@ -66,8 +66,9 @@ The original infrastructure head `d6080b203ed505235135a7b1ed9109ff4c894044`
 passed all eleven PR workflows plus its push handoff. This refresh imports
 public coordination through Note 0075 at
 `ad12821a36d15836501f4c016f98ab4282844c20`: #222's storage baseline
-qualified and #223 stopped before current reporting. No acknowledgment of
-Note 0075 has been observed. Its cursor is an assignment, not a live monitor.
+qualified and #223 stopped before current reporting. Before the release freeze, Betty acknowledged Note 0075 and returned #224/#225
+as reported passes at 368822ab/3b88acba. Their new raw scores have not been
+independently graded by Al. The dated cursor is not a live monitor.
 No lab implementation or raw experimental result is promoted by this refresh.
 The historical Clio PR inventory remains its explicitly dated #1–#216 snapshot.
 
