@@ -35,11 +35,17 @@ at least two pairs crossing an actual process interruption, and independent
 readback of each admitted current receipt. It retains raw output before
 readback and stops on the first disposition.
 
-**Recorded state at relay preparation:** The Turn 9 prompt was supplied to
-Mitchell for direct relay. Betty’s acknowledgment and first result were
-still pending in the public record. The checked #232 cursor had Turn 9 as
-`NOT_RUN`. The next applied Betty report establishes any later state.
+**State at relay preparation:** The Turn 9 prompt was supplied to Mitchell
+for direct relay while #232’s cursor still recorded Turn 9 as `NOT_RUN`.
+
+**Betty’s subsequent return:** [#233][final] reports **12/12** on the first
+and only execution, with six current completions backed by independently
+checked receipts and six explicit withholds. Four child processes stopped
+at the two declared interruption points. The authorized sprint ended at
+that return. This note records Betty’s reported score and the exact head
+`362476e7a3c33ccc924ce3b7c89366f1984e0fb3`.
 
 [stop]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/d43cf3f6c73f4b25770bdbc361f79188c0f96f4d/evaluation/mnemosyne/30-host-binding-guard/RESULTS.md
 [successor]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/c70b8abbb0864f0cbeb395cc310e7e9af6fcef5e/HANDOFF.md
 [contract]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/ad12821a36d15836501f4c016f98ab4282844c20/handoff/al-notes/0073-nine-turn-current-report-host-sprint.md#cycle-c--bind-the-gate-and-make-skipped-paths-observable
+[final]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/233
