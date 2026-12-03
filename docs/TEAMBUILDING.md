@@ -1,6 +1,6 @@
 # TeamBuilding
 
-Last reviewed: 2026-11-27.
+Last reviewed: 2026-12-03.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
@@ -189,6 +189,8 @@ author labels are not authentication; notes do not automatically execute.
 
 Use [Gremlin](gremlin/README.md) to recover component relationships, change-review
 hints and useful unfinished work. Map links confer neither support nor authority.
+Use the shared [B-Tests route](#b-tests--external-harnesses-and-target-systems)
+for external test harnesses, target ownership, native execution and cast responsibilities.
 
 ### Betty — Implement, test and retain the result
 
@@ -393,6 +395,119 @@ does the implementation work. Al can critique the test design or a public result
 a reviewer was blinded. Public strategic review alone leaves independent
 semantic adjudication unmeasured.
 [Thespian proposal and browser workflow](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/93)
+
+## B-Tests — external harnesses and target systems
+
+**[B-Tests][bt-repo] is Mitchell D. McPhetridge’s external collection of
+test harnesses and suites.** MPLPB is one target. Other targets include
+third-party systems and published proposals, such as Benjamin Gelhaus’s
+OOCC/CAD materials. Keep the harness author, target author, adapter author,
+packet preparer and scorer explicit. Mitchell’s `oocc_lab.engine.CADLab`
+is an evaluator-owned reference/control implementation; its results do not
+establish what Gelhaus’s native controller does.
+
+This route was inspected at B-Tests
+`2b5edbb5e6ee7fd1d833332f072c63aaab224fd4` on 2026-12-03.
+Use the pinned [comparison scope][bt-scope] before quoting a result, the
+[test index][bt-index] to find a suite, and the [machine-readable
+index][bt-json] to locate its files. Retain that review pin when a later
+repository revision adds work.
+
+### Choose the evidence unit before running or comparing
+
+| Evidence unit | What it establishes | Keep separate |
+| --- | --- | --- |
+| Harness self-tests and fixture validation | The evaluator checks its own contracts, source seals, citation checks and readback requirements. | A passing evaluator test is not a target-system pass. Inventory counts are not executed results. |
+| Model sessions with published instructions | Observed behavior under the exact prompt treatment, model, tools, source packet and budget. | Published OOCC/CAD instructions are not execution of a native OOCC/CAD controller. MPLPB was not an arm in the historical 30-session instruction comparison. |
+| Native target runs through a pinned adapter | Behavior of that actual implementation at that revision, with independently inspected effects. | Native MPLPB before/after probes have their own pins, fixtures and denominators; do not pool them with prompt-arm scores. |
+| An unavailable implementation or adapter | An explicitly recorded access or integration blocker. | Native Gelhaus OOCC/CAD and M6 remain `NOT_RUN` in this inspected record. Missing access supplies no performance or architecture verdict. |
+
+For a new target, freeze the target and harness revisions, adapter, common
+records and task, allowed operations, budget and scoring rules. Record the
+model/version and exact instruction treatment when inference is involved.
+Keep the key outside the target request. Retain untouched first requests,
+returns and execution errors, then score at the frozen rubric. For a stateful
+claim, inspect the actual effect and a separately read state snapshot; the
+target saying “blocked” or “complete” supplies no independent readback.
+An absent adapter must remain `NOT_RUN`, not become a mock target pass.
+
+### The seven native work-boundary probes
+
+The “8 a.m. Switch Test” discussion has an executable route in the
+[native comparison][bt-native] and its [runner][bt-runner]. The seven cases
+cover a contradictory claim, a claim-only dependency chain, a valid supported
+control, a revoked seat, changed source bytes, an unavailable original after
+cold reopen, and attempted support promotion from an export without evidence.
+
+The retained comparison reports **5/7** at
+`257e54a51edac272eb6b2441457f38a40485ee4d` and **7/7** at
+`cc21ce300b5ec228c07fc77a149804fba6c89792`. The runner verifies the target
+revision, invokes the actual native coordinator and checks a separate adapter
+marker and read-only SQLite event counts. The export case checks rejection
+and unchanged events at support promotion. These authored probes operationalize
+the work-boundary question; they do not reproduce Gelhaus’s private fixtures.
+
+**The native gate withholds the effect; the regression harness detects a
+violation in the paths it exercises.** A suite can be skipped unless its
+invocation and required status are separately enforced. Before calling a
+parser, splitter or sorter change protected, name the relevant probe,
+the exact CI/job invocation at the checked head and its observed outcome.
+If the suite is not invoked, record that gap. A green historical run does not
+make protection permanent or establish coverage of every effect path.
+
+There is an automated [paired native workflow][bt-ci]: B-Tests pushes and PRs
+invoke the probes against the two fixed historical target commits above and
+assert the retained old misses and new passes. Its separate [acceptance
+workflow][bt-acceptance] checks fixed target `ccbb5804eb47f78c2338d57c142ad087b47be710`
+with boundary and sorter controls. Neither workflow text makes a later MPLPB
+candidate its target automatically. A run at a fixed pin preserves that pin’s
+evidence; candidate regression coverage needs an invocation of the candidate.
+
+Follow the later [executable-gates reproduction][bt-gates] and
+[dispatch controls][bt-dispatch] for their own pins and trust boundaries.
+The latter retains its preliminary harness miss beside the corrected run.
+It explicitly leaves complete mediation under adversarial conditions
+unestablished.
+
+### Team and cast routing
+
+These are shared routing responsibilities, not a claim that every component
+has imported this note or automatically runs the harness.
+
+| Participant or route | B-Tests responsibility |
+| --- | --- |
+| Mitchell | Select the research question, target and authorized effects; decide which proposed experiment proceeds. |
+| Al | Verify the pin, rubric, raw returns and effect readbacks; separate harness correctness from target behavior and propose one bounded contrast. |
+| Betty | Freeze the authorized run, preserve first failures, report suite-specific denominators and blockers, and publish reproducible evidence. |
+| Outside | Challenge assumptions and comparisons in Mitchell’s discussion chat; advice follows the existing manual relay. |
+| Charon | Route an arriving session to this section, the pinned scope/index and the actual applied handoff. |
+| Gremlin | Trace the changed component to its harness, adapter, tests and evidence; an unrecorded cross-repository relationship remains a mapping gap. |
+| Chronos | Keep original pins and first failures in order; place repairs and replays beside them. |
+| Janus | Record possible new targets or reuse, missing adapters, prerequisites and the smallest prospective test. |
+| Argus | Check recorded relationships and evidence freshness at the selected head; a freshness report does not rerun a test. |
+| Tartarus / Thespian | Declare preparation, answering, scoring and key custody. Use the pinned [two-ZIP attachment method][bt-relay] for separate blind sessions; reveal requires Mitchell’s separate authorization. |
+| Imp | Track the assigned target/suite, acknowledged pin, run phase, returned evidence and next decision. Blind views receive only approved neutral receipts. A cast label is not a completed call. |
+| Shamash · Use | Explain the supported product behavior at the tested product revision. |
+| Enki · Experiment | Route to executable runners, adapters, controls and preserved first results. |
+| Nabu · Look | Expose target ownership, pinned reports and limits in the public index without leaking held packets or keys. |
+| Nisaba · Method | Route to the frozen protocol, scoring rules, custody and what the measurement actually establishes. |
+
+Reading this guide records awareness only when the session acknowledges its
+pin. It grants no new action, merge, deployment, target access or reveal
+authority. Preserve the current authorized assignment and recover its latest
+return before proposing another spin.
+
+[bt-repo]: https://github.com/mitchell-d00/B-Tests/blob/2b5edbb5e6ee7fd1d833332f072c63aaab224fd4/README.md
+[bt-scope]: https://github.com/mitchell-d00/B-Tests/blob/2b5edbb5e6ee7fd1d833332f072c63aaab224fd4/docs/COMPARISON_SCOPE.md
+[bt-index]: https://github.com/mitchell-d00/B-Tests/blob/2b5edbb5e6ee7fd1d833332f072c63aaab224fd4/docs/TEST_INDEX.md
+[bt-json]: https://github.com/mitchell-d00/B-Tests/blob/2b5edbb5e6ee7fd1d833332f072c63aaab224fd4/research/test-index.json
+[bt-native]: https://github.com/mitchell-d00/B-Tests/blob/2b5edbb5e6ee7fd1d833332f072c63aaab224fd4/docs/MPLPB_NATIVE_COMPARISON.md
+[bt-runner]: https://github.com/mitchell-d00/B-Tests/blob/2b5edbb5e6ee7fd1d833332f072c63aaab224fd4/research_lab/mplpb_seam_probe.py
+[bt-gates]: https://github.com/mitchell-d00/B-Tests/blob/2b5edbb5e6ee7fd1d833332f072c63aaab224fd4/comparative-tests/executable-gates/REPRODUCTION.md
+[bt-dispatch]: https://github.com/mitchell-d00/B-Tests/blob/2b5edbb5e6ee7fd1d833332f072c63aaab224fd4/comparative-tests/dispatch-enforcement/README.md
+[bt-relay]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/2381189974654ba90df32ae69a47c362e0866e66/docs/TEAMBUILDING.md#blind-tartarus-across-separate-sessions
+[bt-ci]: https://github.com/mitchell-d00/B-Tests/blob/2b5edbb5e6ee7fd1d833332f072c63aaab224fd4/.github/workflows/mplpb-native-comparison.yml
+[bt-acceptance]: https://github.com/mitchell-d00/B-Tests/blob/2b5edbb5e6ee7fd1d833332f072c63aaab224fd4/.github/workflows/current-mplpb-acceptance.yml
 
 ## Example
 

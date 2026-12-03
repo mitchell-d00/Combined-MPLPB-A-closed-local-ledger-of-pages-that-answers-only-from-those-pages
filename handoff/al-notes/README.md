@@ -572,3 +572,8 @@ The judge ZIP follows sealed first returns; setup stops before real execution.
 [Note 0069](0069-autonomous-citation-proof-sprint.md) assigns three autonomous
 dispositions: a source-bound proof checker, consumed compatibility replay, and
 fresh deterministic transfer. No subject/judge relay or new model call is needed.
+
+[Note 0070](0070-b-tests-team-and-cast.md) adds B-Tests to the shared
+TeamBuilding route for Al, Betty, Outside and the cast. It separates external
+harnesses, prompt treatments, native target execution and unavailable adapters,
+with pinned scope, inventories, runners and effect-readback limits.

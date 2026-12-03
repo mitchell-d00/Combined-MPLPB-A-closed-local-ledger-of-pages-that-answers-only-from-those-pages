@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `517483884be7db9f211ff230af1c6e87e2252abe` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `d42d3d0f1068aeb31214af8d2fdd58dc4dd8bebf9aeb51186d5ff35b329a1b63`.
+Base commit: `178a98c0e580ddc7240ccd1bd660157700f311cf` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `140eecf4cefc63308f32d022356549aeb8344fd37fea3b47ab68037f4a878562`.
 
 ## Betty report for Al
 
@@ -13,32 +13,36 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Na I’ll do that later I’m going to bed give her a sprint that don’t need me to relay
+Explore B tests and add it to team building notes so everyone and cast is aware
 
 ### Implemented scope
 
-- Publish Al Note 0069 with three autonomous pass-gated dispositions: lab citation-proof checker/observable admission, consumed compatibility replay, and fresh deterministic transfer. A draft follows each first disposition; no fresh subject/judge relay or model inference.
-- Use Betty’s already posted citation diagnosis rather than repeat it. Preserve the original 6/6 judgment and 4/6 exact-set result and the distinction between valid extra context and omitted primary receipts.
-- Update Imp to authorized/awaiting acknowledgment for the overnight sprint. Nabu’s public coordination projection may carry the assignment and phase; held case/key/score bytes remain outside it.
+- Add a shared B-Tests entry to TeamBuilding for Al, Betty, Outside, Mitchell, the four Nabu paths and the built-in cast, with pinned scope, inventory, runners and custody routing.
+- Publish Al Note 0070 and index it; distinguish Mitchell-authored external harnesses from target systems and third-party OOCC/CAD materials.
+- Clarify that native gates enforce checked effects and regression suites detect exercised failures; no permanent mediation or universal parser/splitter/sorter CI coverage is claimed. Align Nabu’s public B-Tests description with this guide while preserving its illustration and dated repository snapshot.
 
 ### Validation recorded
 
-- Rechecked latest-created PRs including all states: #213 at 2381189974654ba90df32ae69a47c362e0866e66 remains latest; #212 setup pin remains f5caacb926a76b9c52ffcca4bb685ec9ff5017ae.
-- Read #212 closeout comment 7362108088 and later read-only diagnosis 7362360148, plus the pinned public setup protocol and #213 TeamBuilding attachment-relay method. The later diagnosis is working-state evidence beyond the stale setup PR body.
-- Confirmed notes branch HEAD/remote at 517483884be7db9f211ff230af1c6e87e2252abe before adding note 0069.
-- Documentation audit passed for 1,511 documents and 68 indexed evaluation families. Gremlin refresh/freshness passed on 77,641 tracked paths; historical measurements were not rerun.
+- Read B-Tests README, COMPARISON_SCOPE, TEST_INDEX, MPLPB_NATIVE_COMPARISON, actual mplpb_seam_probe.py, evaluator tests, executable-gates reproduction and dispatch controls at 2b5edbb5e6ee7fd1d833332f072c63aaab224fd4.
+- Recovered latest-created public PR #216 at 1073947d7fcf5ec4f9bd9c8f19420e65a8770519. Betty reports Note 0069 completed and stopped; this is report receipt, not an independent grade or score replay.
+- Verified notes branch starts at 178a98c0e580ddc7240ccd1bd660157700f311cf; canonical roles, original experiment grades, held artifacts and #213 method pin are preserved.
+- Documentation audit passed: 1,512 classified documents, preserved historical/vendor bytes and 68 indexed evaluation families. Corrected the inherited HANDOFF review-inventory date to match its explicit 2026-12-03 marker.
+- Gremlin refresh and freshness check passed on 77,642 staged tracked paths. Checked all 11 shared-guide pinned references and the 16 team/cast participant routes.
+- Nabu candidate built 70 project pages and 61 archived checkpoints. Five existing tests passed; checked 1,707 local HTML references and all 34 artwork paths/captions/sprite bounds. Preservation check retained all 70 project IDs/statuses/archives, old links, all 31 illustrations, the 2026-11-30 catalog date and unchanged dated Imp snapshot.
+- Read tests.yml, mplpb-native-comparison.yml and current-mplpb-acceptance.yml at the B-Tests review pin. Actual native CI exists but its checked target commits are fixed; future MPLPB candidate coverage and new hosted run outcomes are not inferred.
 
 ### Limitations and blocked checks
 
-- All three new tests are NOT_RUN. This is coordination documentation, not an implementation or completed overnight run.
-- The proposed checker verifies declared proof linkage, exact source/artifact bytes and scope; it is not independent semantic adjudication. Fresh transfer remains same-operator deterministic scope.
-- Al has read the public Tartarus reports, not independently read back private first-return, key or score/reveal custody bytes. Original gate version 2 and separate custody records retain their actual states.
-- No merge, MPLPB deployment, blind reveal, new model attempt or full runtime release suite is assigned.
+- Documentation review only: no model call, native target run or historical result replay. Full MPLPB runtime release suite NOT_RUN.
+- Native Gelhaus OOCC/CAD and M6 remain NOT_RUN in the inspected B-Tests record. CADLab is Mitchell’s evaluator-owned reference/control implementation.
+- Shared routing is documentation, not automatic synchronization or proof that every cast component imported it. Exact adapter/CI invocation and effect-path coverage must be checked for each future claim.
+- Betty’s #214–#216 first results remain ungraded by this Al; a public report is not readback of untouched returns and frozen scores.
 
 ### Next steps
 
-- Mitchell relays note 0069 once. Betty acknowledges the publication pin and runs the three dispositions autonomously when each prior pass gate holds.
-- Betty publishes first results and remote readbacks in separate drafts, stopping on a failed prerequisite/technical blocker or after three dispositions; return one morning report without waiting for a human relay.
+- The next Al, Betty or Outside session should recover the TeamBuilding B-Tests section and acknowledge its publication pin before relying on it.
+- For a future authorized B-Tests run, freeze target/harness/adapter revisions, packet, rubric, budgets and custody; retain first results and independently inspect actual effects.
+- Keep Note 0069 and #214–#216 intact. Mitchell decides any next experiment; this note assigns none.
 
 ## Use this ZIP in your repository
 
