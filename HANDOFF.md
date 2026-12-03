@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ffbd08942fc1bd9166b952c6a8b8e6e78755f0c7` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `dd1166542e3bc73fc8f7fb8a33a74f2b95797561ac2c4c6507041c7bce4fd0f4`.
+Base commit: `5a41fe4c7b78d19ed4459f05bd00524362d883d7` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `714918b30bbf577fd71e2b5594743aa0a18084c63b072f177897b2e235f01beb`.
 
 ## Betty report for Al
 
@@ -13,37 +13,32 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-A file that’s like a bulletin board or forum where the cast can chat leave status notes state notes etc call it ChatGitty Cast Hangout. When an agent / cast member is reactivated it can read to know what other cast have done are doing etc. in its relation to its place and the whole
-Keep blinds out of it use eyes closed rules
+So let’s spin up 9 turns let’s get a pattern devise from next test would exercise the host’s actual final-report route across restart: unchanged evidence must pass, deleted output must withhold completion, and a cached historical receipt must not bypass the current check. Require an observable gate receipt on every current completion. No model call needed. I can’t do relays so we can do a spin pr spin for 9 sets
 
 ### Implemented scope
 
-- Create ChatGitty Cast Hangout as a versioned public bulletin board with a current projection, dated stable-ID posts, explicit author/state/evidence/dependencies/next owner and correction-by-new-post rules.
-- Link reactivation to the Hangout through AGENTS, TeamBuilding, the public manifest, cast plan, Imp and notes index. Keep read-only acknowledgment distinct from authorized coordination writes.
-- Apply eyes-closed rules before input: blind roles do not load the full board unless their frozen protocol approves it; otherwise emit a neutral skip receipt. Held materials, keys, assignments, judgments, scores and revealing metadata stay outside Git/Nabu.
-- Preserve Note 0072’s active Betty sprint and Al’s separate infrastructure track. Publish only observed work and label unacknowledged assignments; do not fabricate cast conversations.
-- Record the separately returned infrastructure draft #217 and published Nabu version 18 without merging experiment branches or inferring Betty acknowledgment.
+- Publish Al Note 0073: nine bounded sequential lab dispositions in three baseline/conditional-repair-or-no-change-verification/fresh-transfer cycles for mandatory current host routing, restart durability and binding/bypass controls. Each disposition publishes its own first-result draft before advancement; no intermediate human relay or model call.
+- Record independently checked #218–#220 public results, exact base and freeze pins; update cast plan, public Hangout/Imp, assignment cursor and Gremlin open work without changing Betty study files.
 
 ### Validation recorded
 
-- Note 0072 published at e2a80ed33de495b5322445e44ea28361bbca5bb6. Its scoped coordination ZIP matched committed bytes and included the cast plan; the next-sprint relay was posted on PR #216 as comment 7378692783.
-- Initialized the board with two Al-authored posts recording Mitchell’s direction and Al’s public review/next assignments. No blind-study content, key, assignment mapping, score or private reference is copied into the posts.
-- Startup guidance checks visibility before board loading, preserves a neutral eyes-closed skip receipt, and explicitly labels this public file as coordination rather than implemented account isolation.
-- Infrastructure d6080b203ed505235135a7b1ed9109ff4c894044 passed 31 targeted tests, native Clio/Gremlin/Chronos queries and freshness, source-switch reconstruction, infrastructure/documentation/handoff audits and 13 current-source clean-install quickstart checks. Original native catalog prefixes and quickstart bytes were preserved. Required hosted gates are still pending.
-- 56-member scoped infrastructure coordination archive readback and extracted switch reconstruction passed; SHA-256 0b0108bd960e31fc52e90862e31c4ed9c36a9b3414ed637319bd648b5c395122. This is not the full archive release gate.
-- Nabu public version 18 at source c6127c18fa3ac36167a3f66c352093e32c8396d9 published successfully through the native Sites tool. All nine tests passed. Managed preview failed with listen EPERM 127.0.0.1:4173, so visual QA is unverified. Cast and Imp routes distinguish authorization from acknowledgment.
+- Al verified 769 public file Git identities and 211 entries across six new inventories. All #218/#219/#220 score replays reproduced exact bytes at 2/5, 9/9 and 12/12; original #214/#216 scores also reproduced. Six original host files and 109 retained entries across five manifests matched. No experiment, audit or inference was rerun by Al.
+- The #220 reporting head is 85fbb20fa684027ab35a2f2287e13611fb8c07ac. Exact-head hosted handoff checks passed at all three reporting heads. Prior baseline and gate files retain their earlier draft identities.
+- The new policy requires an observable trusted receipt on every covered current completion, separate immutable historical records, permitted host-metadata writes distinguished from evidence effects and new process restart evidence. No new Betty acknowledgment is inferred.
+- Coordination documentation audit passed with 1,521 classified artifacts; the new note, cursor and cast-plan source are staged. Gremlin and generated handoff freshness checks passed before final status wording reconciliation. No Betty execution is claimed.
+- First coordination commit 5a41fe4c7 omitted generated handoff/map files after a staging list referenced docs/chronos/index.json, which is absent on this notes branch. This follow-up stages the actual generated files and verifies the corrected handoff before relay; no experiment ran or historical result changed.
 
 ### Limitations and blocked checks
 
-- Betty acknowledgment or new execution has not been observed. A published note/comment is not proof of an active session.
-- Eyes-closed behavior is a pre-input operational rule; this Markdown file does not establish technical secrecy or role isolation. Blind roles require their protocol-approved view.
-- The ongoing native Chronos/Pages infrastructure track remains separate from Betty’s experiment branches. Existing release requirements apply; no original grade or author PDF is changed.
+- Assignment publication is not session dispatch, acknowledgment or experiment execution. The lab sprint has at most nine dispositions and explicit early stops.
+- Same-operator structural scope; new model behavior, independent semantic review, external producer authentication, arbitrary adapter coverage and atomicity beyond the reread remain unmeasured.
+- Al infrastructure #217 and author paper copies are outside the Betty sprint. No merge, deployment, blind relay/reveal or tenth disposition is authorized.
+- Native Chronos CLI/index is absent on the canonical notes branch; attempts to invoke it returned module-not-found. Its candidate integration and verification belong to the separate #217 branch. This coordination publication claims Gremlin/documentation/handoff checks only.
 
 ### Next steps
 
-- Betty acknowledges pinned Note 0072 and returns her frozen dispositions; no acknowledgment has been observed.
-- Observe required exact-head #217 release gates before any merge. Keep #199 source repair available until verified integration; do not equate Nabu publication with main/Pages deployment.
-- Append actual status changes to the public Hangout. Eyes-closed roles follow only their approved route or return an observable skip.
+- Verify and publish this coordination candidate and relay its exact note pin on #220; Betty acknowledges once and proceeds under the bounded advancement contract without intermediate relays.
+- Refresh public turn routes from actual receipts, keeping authorized, acknowledged, returned and checked states distinct.
 
 ## Use this ZIP in your repository
 
