@@ -59,3 +59,20 @@ No reader, authority kernel, model, work dispatch or frozen evaluation source
 changes are intended. Default-main integration, release gates and deployed
 Pages verification remain separate states until their actual receipts exist.
 Mitchell’s Empirical Continuation v0.1 PDF/DOCX stay unchanged outside Git.
+
+## Refreshed release projection — 2026-12-03
+
+The original infrastructure head `d6080b203ed505235135a7b1ed9109ff4c894044`
+passed all eleven PR workflows plus its push handoff. This refresh imports
+public coordination through Note 0075 at
+`ad12821a36d15836501f4c016f98ab4282844c20`: #222's storage baseline
+qualified and #223 stopped before current reporting. No acknowledgment of
+Note 0075 has been observed. Its cursor is an assignment, not a live monitor.
+No lab implementation or raw experimental result is promoted by this refresh.
+The historical Clio PR inventory remains its explicitly dated #1–#216 snapshot.
+
+New source requires new exact-head archive/regression gates. Main integration,
+Pages deployment and actual live smoke each retain their separate receipts.
+#198's Al direction and #213's two-ZIP relay are planned for a subsequent
+combined documentation revision with fresh checks. #199 stays open until
+its carried repair is integrated and verified.
