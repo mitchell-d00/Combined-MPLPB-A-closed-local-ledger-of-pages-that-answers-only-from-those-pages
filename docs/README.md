@@ -156,6 +156,7 @@ are not rewritten to fit current package language.
 | [Candidate release evidence and required repository settings](RELEASE_EVIDENCE.md) | Evidence and limits |
 | [Supporting-infrastructure synchronization gate](REPOSITORY_INFRASTRUCTURE.md) | Evidence and limits |
 | [Results and their tests](RESULTS_AND_TESTS.md) | Evidence and limits |
+| [Maiden, Mother, and Crone entry observations](../evaluation/onboarding/2026-12-03-entry-observations/README.md) | Working PDFs, five ZIPs and all 41 original images; final paper follows the Google repeat |
 | [D% structural prose challenge](DPERCENT.md) | Frozen synthetic baseline, detection and false-alarm metrics; not historical accuracy. |
 | [Rollback and recovery](ROLLBACK.md) | Evidence and limits |
 | [ZIP-first release testing for humans and AI agents](ZIP_FIRST_RELEASE_TESTING.md) | Evidence and limits |

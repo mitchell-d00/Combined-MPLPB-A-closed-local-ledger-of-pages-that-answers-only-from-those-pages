@@ -1,0 +1,224 @@
+{
+  "protocol": "mplpb-agent-handshake",
+  "version": "1.0",
+  "name": "Combined MPLPB browser middleware",
+  "repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+  "site": "https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/",
+  "discovery": {
+    "manifest": ".well-known/mplpb.json",
+    "agent_notes": "llms.txt",
+    "public_ledger": "mplpb-public-ledger.json",
+    "instructions": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/AGENT_MIDDLEWARE.md",
+    "browser_testing": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/BROWSER_TESTING_FOR_AGENTS.md",
+    "local_mcp": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/MCP_AGENT.md",
+    "browser_helper": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/FREE_PUBLIC_HELPER.md",
+    "package_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/PACKAGE_GUIDE.md",
+    "sorter_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/PREPROCESSING_SORTER.md",
+    "documentation_index": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/README.md",
+    "team_building_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md"
+  },
+  "runtime": {
+    "engine": "full Python MPLPB via browser WebAssembly",
+    "python_server_required": false,
+    "remote_http_query": false,
+    "transport": "execute window.MPLPB in the running app page",
+    "local_storage": "per-browser IndexedDB"
+  },
+  "methods": {
+    "handshake": "window.MPLPB.handshake()",
+    "strict_query": "window.MPLPB.relay(question,{corpus})",
+    "page_retrieval": "window.MPLPB.retrieve(question,{corpus,profile})",
+    "session_chat": "window.MPLPB.relay(message,{corpus,mode:'chat',session})",
+    "list_pages": "window.MPLPB.listPages({corpus,profile:'external'})",
+    "read_page": "window.MPLPB.readPage(path,{corpus,profile:'external'})",
+    "betty": "window.MPLPB.betty()",
+    "al": "window.MPLPB.al()"
+  },
+  "policy": {
+    "authority": "MPLPB reader or chat engine",
+    "verbatim_reply": true,
+    "unrequested_ai_suggestions": false,
+    "suggestions_opt_in": "includeSuggestions:true",
+    "default_network": false,
+    "allow_network_opt_in": "allowNetwork:true per chat call",
+    "preserve_ambiguity_and_refusal": true
+  },
+  "privacy": {
+    "snapshot": "build-time externally eligible bundled pages only",
+    "visitor_ledger_shared": false,
+    "visitor_sessions_shared": false
+  },
+  "notice": "A URL advertises callable methods, not permission to read another visitor's browser storage. HTTP-only callers can read the published public snapshot, but live MPLPB calls require a running browser context.",
+  "local_mcp": {
+    "transport": "stdio",
+    "launcher": "tools/mplpb_mcp.py",
+    "protocol_version": "2025-06-18",
+    "source_checkout_required": true,
+    "remote_http_endpoint": false,
+    "configuration": "host-authorized collection keys/paths and fixed delivery profile",
+    "shares_browser_indexeddb": false
+  },
+  "browser_helper": {
+    "entry": "same published browser page",
+    "model_loading": "explicit opt-in; compatible visitor WebGPU device required",
+    "source_writes": "human-reviewed create/import through the existing page API",
+    "paid_inference_backend": false,
+    "model_training": false,
+    "visitor_storage_shared": false,
+    "remote_mcp_endpoint": false
+  },
+  "team_building": {
+    "schema": "mplpb-teambuilding-v1",
+    "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md",
+    "repository_handoff": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/HANDOFF.md#betty-report-for-al",
+    "pull_requests": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pulls",
+    "roles": {
+      "betty": {
+        "name": "Betty",
+        "starter": "Run Betty",
+        "responsibility": "Inside repository and archive editor. Verify the public pin and carry out the maintainer’s authorized edits, frozen tests, scoring and publication.",
+        "first_steps": [
+          "Read the repository deeply first. Follow the full-package inspection directions and inspect the relevant implementation, tests and public evidence.",
+          "Read this public agent API manifest. Select the team_building.roles entry named by the maintainer’s Run command.",
+          "Confirm the selected task with “Betty implementation step active.”",
+          "Then open the newest PR by creation time, or the PR the maintainer named. Read its last Betty report, verify its applied state against the current head, and start from that state.",
+          "Carry out the maintainer’s authorized tests. Record the new applied state, checked head, results and next step in the same PR, and leave a current HANDOFF.md with every push."
+        ],
+        "step": "authorized_repo_and_archive_work",
+        "starter_aliases": [
+          "You are Betty.",
+          "Read API Betty.",
+          "Run the Betty implementation step for this repository."
+        ],
+        "confirmation": "Betty implementation step active.",
+        "relationship": "Betty produces the PR report for Al. Al judges the evidence and drafts the next test prompt. Betty receives Al’s advice through Mitchell and acts on Mitchell’s direction."
+      },
+      "al": {
+        "name": "Al",
+        "starter": "Run Al",
+        "responsibility": "Outside read-only strategist. Judge Betty’s reported results against pinned evidence and draft the next falsifiable prompt.",
+        "first_steps": [
+          "Read the repository deeply first. Follow the full-package inspection directions and inspect the relevant implementation, tests and public evidence.",
+          "Read this public agent API manifest. Select the team_building.roles entry named by the maintainer’s Run command.",
+          "Confirm the selected task with “Al review step active.”",
+          "Then open the newest PR by creation time, or the PR the maintainer named. Read its last Betty report, verify its applied state against the current head, and start from that state.",
+          "Judge the reported results against the frozen evidence. Address your review and a ready-to-send next test prompt to Betty. Return it to the maintainer to relay."
+        ],
+        "step": "public_evidence_review",
+        "starter_aliases": [
+          "You are Al.",
+          "Read API Al.",
+          "Run the Al review step for this repository."
+        ],
+        "confirmation": "Al review step active.",
+        "relationship": "Betty applies authorized repository changes, runs tests, and leaves the evidence in the PR. Al independently judges Betty’s reported results and drafts the next test prompt for Betty. Mitchell relays the advice and supplies direction."
+      }
+    },
+    "source_archives": {
+      "exact_release_assets": "unavailable",
+      "snapshot_note": "GitHub snapshot URLs download the source tree. The generated snapshots can have a different ZIP checksum.",
+      "exact_rebuild": {
+        "git_version_verified": "2.56.1",
+        "zlib_version_verified": "1.3.1",
+        "command": "git archive --format=zip -1 -o <filename> <tested_source_commit>",
+        "verification": "Compare sha256sum output with the recorded SHA-256."
+      },
+      "entries": [
+        {
+          "filename": "MPLPB-Pole-Erratum-source.zip",
+          "tested_source_commit": "1ab0e1158e9d730b2ff27c95fbe1540b6a215c65",
+          "sha256": "102492596ddec257f97032a081a748f4e20e21df1b7b41b2201b66876017e5d2",
+          "source_snapshot_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/archive/1ab0e1158e9d730b2ff27c95fbe1540b6a215c65.zip"
+        },
+        {
+          "filename": "MPLPB-Pole-FRUS-Boundary-source.zip",
+          "tested_source_commit": "9754327d7179b0c09a1e027acf44c8d1195de001",
+          "sha256": "5c4663bb7dfbb804b8f288a3f6a39fb71deb4a202cab1c608e59256a9cda88e2",
+          "source_snapshot_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/archive/9754327d7179b0c09a1e027acf44c8d1195de001.zip"
+        },
+        {
+          "filename": "MPLPB-Pole-FRUS-PE01-source.zip",
+          "tested_source_commit": "7b9b49598562f341f5eeca5b686b31e0056de84c",
+          "sha256": "7eca65920642dc6c8276d25a7ba32cf9f2fa50a461dfbe35bc4fcd33699314ae",
+          "source_snapshot_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/archive/7b9b49598562f341f5eeca5b686b31e0056de84c.zip"
+        },
+        {
+          "filename": "MPLPB-Pole-FRUS-Presentation-source.zip",
+          "tested_source_commit": "2b177c7363d9c25d8a55a4043675150f20941806",
+          "sha256": "b80bd3368636f13cff4d379724eda4f35bf4e294aa32e8e544a00b5ab5fdd0c0",
+          "source_snapshot_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/archive/2b177c7363d9c25d8a55a4043675150f20941806.zip"
+        },
+        {
+          "filename": "MPLPB-Pole-FRUS-Proposition-source.zip",
+          "tested_source_commit": "8c5b909389bb61e8a91e56bb7ce692fee24d2439",
+          "sha256": "4c311d467928447f3941274ef5797366bc5b9def61ec33a4cd882b9c4446f2e8",
+          "source_snapshot_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/archive/8c5b909389bb61e8a91e56bb7ce692fee24d2439.zip"
+        },
+        {
+          "filename": "MPLPB-Pole-FRUS-SingleClass-source.zip",
+          "tested_source_commit": "b9051a3eb4d1f70e8fdcc87b24f74b75eb327b64",
+          "sha256": "302788eb692bcd523db0fb0c55d4428f60371bcf8053d7cfb741d409babb876d",
+          "source_snapshot_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/archive/b9051a3eb4d1f70e8fdcc87b24f74b75eb327b64.zip"
+        },
+        {
+          "filename": "MPLPB-Pole-Focus-Extend-source.zip",
+          "tested_source_commit": "e8e874ce8a8ae1d55c821da27b30d1dfe1bf1e45",
+          "sha256": "c08d6d7729dc0f5d7a2d2463075020182248eff0ee7772d584fa34788bcececd",
+          "source_snapshot_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/archive/e8e874ce8a8ae1d55c821da27b30d1dfe1bf1e45.zip"
+        }
+      ]
+    },
+    "repository_review": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/README.md#directions-for-an-ai-to-inspect-the-full-combined-mplpb-package",
+    "relay": {
+      "betty_calls_al": "Start Betty first. Betty leaves a current report for Al on every push and in the relevant PR. Then open a separate Al chat with the repository link and role name.",
+      "al_calls_betty": "Al reads the repository and Betty’s live PR report, judges the results against the evidence, and drafts the next prompt for Betty.",
+      "maintainer_relays": "The maintainer copies Al’s response from the separate Al chat and pastes it with their own direction into Betty’s chat.",
+      "betty_updates_pr": "Betty runs the authorized tests and updates the same live PR report with the current head, last applied change, measured results, shareable advice, maintainer direction and next step. Commit the current handoff with every push.",
+      "start_from_last_report": "Both roles inspect the full repo first, read the public agent API manifest and confirm their selected step, then read the last Betty report on the selected live PR and verify the applied state.",
+      "repeat_or_pause": "Repeat from the last applied state. Pausing stops the loop. A fresh chat resumes by reading the repository and the last Betty report."
+    },
+    "start_order": [
+      "betty",
+      "al"
+    ],
+    "resume": {
+      "report_contract": "The live PR carries Betty’s latest applied state for that track. Update its current report after each push, test run or maintainer decision.",
+      "fields": [
+        "current PR head",
+        "last change applied",
+        "measured checks and outcomes",
+        "pending or open work",
+        "next authorized step",
+        "archive recovery when applicable"
+      ],
+      "verify": "Read the live PR before resuming. Compare the report’s pin with head.sha. If they differ, use HANDOFF.md at the current head to reconcile the report before relying on it.",
+      "terminal": "Both terminal commands read the newest PR from a repository or Pages URL. A GitHub PR URL overrides discovery.",
+      "pole_evaluation_report": {
+        "freeze": "Freeze only the authorized named cases and controls before scoring.",
+        "fields": [
+          "before and after counts",
+          "rule or explicit withhold",
+          "observed false-supported bridges",
+          "new public evidence commit",
+          "tested source commit and archive SHA-256",
+          "remaining NOT_RUN labels"
+        ],
+        "acceptance": "Zero false-supported bridges. Preserve prior measured outcomes and all unexecuted evaluation labels."
+      },
+      "latest_pull_request_api": "https://api.github.com/repos/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pulls?state=all&sort=created&direction=desc&per_page=1",
+      "selection": "Use an explicit PR link if supplied. With only the repo link, fetch the newest PR by creation time across all states. Verify its report against its current head. If the report is missing or stale, inspect HANDOFF.md pinned to that head. If there are no PRs, read the default-branch handoff."
+    },
+    "pipeline": {
+      "kind": "repository_review_and_implementation",
+      "description": "Betty and Al are labels for two pipeline steps. Use your usual assistant capabilities, tools and permissions.",
+      "public_manifest_url": "https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/HEAD/.well-known/mplpb.json",
+      "web_only_review": "Read the public repository and then this manifest. Confirm the Al review step, read the newest PR by creation time or the explicit PR link, judge Betty’s report, and draft the next test for Betty. The JavaScript and terminal commands are optional ways to discover this work.",
+      "maintainer_handoff": "The maintainer relays Al’s review and their direction to Betty. Betty applies authorized work and updates the same PR."
+    },
+    "cast_hangout": {
+      "path": "handoff/CHATGITTY_CAST_HANGOUT.md",
+      "visibility": "open public coordination only",
+      "reactivation": "Check role visibility before reading; blind roles use only an approved neutral view or record an eyes-closed skip."
+    }
+  }
+}
