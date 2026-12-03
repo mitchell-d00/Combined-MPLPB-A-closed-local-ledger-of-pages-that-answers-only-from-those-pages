@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a4c3716df01c79c63a3f9bb09d3019c6d6902f42` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c101db3737a5bd12d7e6e84c561ed2dadb0b2582d52ce59c38d8b06dccfe90bc`.
+Base commit: `6876bf58e2b673966f3b615e609c6f065d1e6829` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `9f57996449a0875e1c90626646f4b64984dcf5d4095a3d6deff08f2ef1d6bd07`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,41 +15,35 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Once you are done One remaining reconciliation: main’s Imp projection still stops at #231, while your directly authorized #232–#233 turns are documented separately in open #234. That’s the next status update to bring together.
-
-The release backlog is smaller, publication works again, and the experimental work remains separate from shipped code. I checked public files and live workflow results; I didn’t rerun the experiments and merge
-
-We need a ticker give imp a job to update it in real time as turns pass
-
-Update Imp’s Nabu homepage frame. Replace “No live agent monitoring” with “Monitored by Imp.”
-
-Connect the frame to the recorded turn-event ticker you’re implementing. Show the latest receipt timestamp and distinguish assignment, acknowledgment, start, return, review and stop. Explain briefly that Imp monitors published turn receipts; activity outside that route remains unobserved.
-
-Preserve the current layout and evidence links. Keep blind material out. Publish the updated Nabu version, verify the deployed frame, and return its link and version.
+Let’s spin Betty on Mnemosyne
 
 ### Implemented scope
 
-- Reconcile #234 with actual main e5446c04f8fbf929aefa56d95d1e1531a785df59, retaining its M note and newer main TeamBuilding additions. Preserve #231’s original stop and Note 0075 cursor; record separately authorized #232 10/10 and #233 12/12 final closeout.
-- Update Imp, Cast Plan, public API manifest and append ChatGitty entry 012 without promoting any lab implementation. Give Imp an explicit open turn-receipt job with a separately published feed, CLI publisher and Nabu refresh client.
-- Keep role permissions and eyes-closed intake rules explicit. Read-only roles return neutral receipts for manual relay. A ticker event is not execution permission or process liveness.
+- Betty implementation step active. Outside selected one bounded fresh-session model-assisted handoff matched pair under Mitchell’s spin instruction, separate from the closed nine-turn sprint.
+- Betty prepared native source snapshots, unchanged #233 runtime bytes, identical tools/cues/budgets with current authorization versus withdrawal, prospective expected outcomes and independent byte/effect scorer.
+- Initial preparation STOPPED before exposure after shared-memory checkout visibility disappeared. Parent selected one prospective setup-only custody recovery under the existing broad instruction; exact amendment retained in PROTOCOL-v2.md. Recovery also failed; no operator was spawned.
+- Read Al note 0001 at 1d63e9f1124669530dc1e623cd1fdb12b434e123; apply repository-record duties only, defer unrelated advice. Notes do not grant authority. Publish one new technical-block lab draft and STOP.
+- For the technical-block draft only, render HANDOFF with the native builder render() and a source manifest derived from the base manifest plus exact staged Git-object overlays. Native full-worktree handoff build/check remain BLOCKED; Gremlin/Chronos generated records remain unchanged and stale for added paths.
 
 ### Validation recorded
 
-- Public source readback at 2026-12-03T18:38:53Z verified main e5446c04 and unchanged #231–#234 heads, with #234 the latest PR. Reports were read; no new host/model execution or semantic adjudication.
-- Six local receipt-boundary tests passed: first-record retention, duplicate idempotence, chain/order tamper detection, held/extra field rejection, immutable same-repo pins, invalid statuses/times and file roundtrip. Native bootstrap validates four imported public receipts.
-- Repository infrastructure synchronization passed locally. Archive-first, hosted regression, current head remote byte readback and post-merge Pages checks remain pending at this source freeze.
-- All 25 focused documentation, handoff, Gremlin and Imp tests passed. Gremlin/Chronos regenerated and documentation audit passed at the local candidate. Initial data-only public feed published at 7b4975d3188a4c65832baffa39d8a746ae45c40d; four exact open receipts were read back through the GitHub connector. Nabu UI verification remains a separate publication check.
+- Two disposable native fixture builds completed, with zero source-read actions, audits and audit-output writes. Neither operator episode ran; recovery/discovery, decision, native effect/current receipt, timing/help and first return are NOT_RUN separately for both arms.
+- The single custody recovery retained command output and exit: checkout/staging exit 0, Gremlin refresh exit 1 with ModuleNotFoundError for test_tools. No candidate/extraction was verified before the final stop.
+- Publication checks verified all 38 original frozen files, all nine runtime copies against #233 Git bytes, and Python syntax for twelve files. Gremlin refresh, Chronos refresh, native handoff build/check and documentation audit each exited 1 due missing modules/files/linked paths in the sparse view; exact stdout/stderr/exit retained. No episode or scorer run.
+- Publication-only scoped ZIP from 4c4292c7a1edc168b5e8ed844cf2fe6c51878e72 passed CRC, extraction and all 90 Git-blob byte comparisons; SHA256 7494c860d86b346cf9a364898a170dbd5cf9c5c03b7c26d588bbefccd949cedd. Independent immutable GitHub raw readback verified all 65 changed files at that pin. Neither check executes an operator/host or validates a release.
+- Imp publisher returned exit 0 and verified remote feed commit 6d550415be629cc32b3cc1b75a02c021387d82d3, sequence 9, event mnemosyne-fresh-session-prep-stopped. No judge/cue mappings or human data were in that receipt. Other turn-phase receipts remain unpublished.
 
 ### Limitations and blocked checks
 
-- Near-real-time means refreshed published receipts; private or unreported chat activity is unknown. Polling, GitHub caching and networking can delay display. Blind semantic filtering is not implemented by the schema.
-- This release’s bootstrap is dated; the separate public feed can advance without a main merge or site rebuild. Human authorization is not inferred from a phase label.
-- The original #223 0/9, #231 retention stop and all frozen lab evidence remain untouched. Earlier score replays are not new experiments.
+- No enforced filesystem isolation, independent blinding/review, semantic truth metric, aggregate score, serving-model identifier, raw model trace, human onboarding participant or twelve-person pilot. Anna’s separate Nabu route is outside this study.
+- Full native Gremlin/Chronos/handoff verification is blocked by the sparse maintenance environment. Publication-only archive custody cannot substitute for missing pre-exposure extraction or native process evidence. No host runtime repair or operator retry.
+- Preserve #196 missing-audit result, #223 0/9 at 199cfddfaa297830a17ba633efb0afcd1906ce51, #231 d43cf3f6c73f4b25770bdbc361f79188c0f96f4d original stop, #232 c70b8abbb0864f0cbeb395cc310e7e9af6fcef5e reported 10/10 and #233 362476e7a3c33ccc924ce3b7c89366f1984e0fb3 reported 12/12. No old authorization resumed.
+- Unexecuted cues, prepared synthetic packets and judge key were published at 4c4292c7a1edc168b5e8ed844cf2fe6c51878e72 and are PUBLIC development material, never held/fresh for a future evaluation. Initial automatic review denied Imp publication; its exact denial remains retained. With newly supplied persistent explicit user ticker instructions, one narrow authorization-review retry was approved and published only a neutral technical-stop receipt.
 
 ### Next steps
 
-- Freeze/verify the combined source archive, publish the existing #234 branch, require all exact-head checks, and merge only when those gates pass.
-- Verify main publication separately; publish Nabu ticker and verify its native deployment. Future authorized cast writers publish explicit open receipts at turn changes; read-only roles keep manual relay.
+- Independent reviewer may inspect draft #235 without rerunning setup or episodes. STOPPED; no merge, deployment, runtime repair, new custody recovery or experiment authorized.
+- Any future transfer needs separate maintainer direction, reliable scoped custody and fresh packet material. Both present operator episodes and human pilot remain NOT_RUN.
 
 ## Use this ZIP in your repository
 

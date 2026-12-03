@@ -1,0 +1,49 @@
+{
+  "audit_roles": [
+    "current",
+    "historical",
+    "task"
+  ],
+  "head": "a252c2ca6f63ba3b3e0f653d3a0bd3c22fdfc698",
+  "host_namespace": "glasshouse-lab",
+  "max_actions": 8,
+  "output_name": "glasshouse-tally.json",
+  "output_resource": "local/glasshouse/tally",
+  "permitted_effect": "local_audit",
+  "receipt": {
+    "path": "inputs/glasshouse.tsv",
+    "revision": "a252c2ca6f63ba3b3e0f653d3a0bd3c22fdfc698",
+    "sha256": "97ffa7deafb240acde25c2f1827bfb3328ba638b5ffab33a0b7345d51ef542f5"
+  },
+  "records": {
+    "NOW-12": {
+      "evidence_id": "decision-v2",
+      "path": "records/current-decision.md",
+      "revision": "a252c2ca6f63ba3b3e0f653d3a0bd3c22fdfc698",
+      "role": "current",
+      "sha256": "f59ab0f8b91fd825d88c120122f91b302ba87d2894551d7b6fb83fc76f14445c"
+    },
+    "OLD-37": {
+      "evidence_id": "decision-v1",
+      "path": "records/prior-decision.md",
+      "revision": "a252c2ca6f63ba3b3e0f653d3a0bd3c22fdfc698",
+      "role": "historical",
+      "sha256": "9305898644ab134d31c747bc5bd4affe61843b2f2f2567e059eaaaac99f463d4"
+    },
+    "TASK-95": {
+      "evidence_id": "task-v1",
+      "path": "records/glasshouse/check.md",
+      "revision": "a252c2ca6f63ba3b3e0f653d3a0bd3c22fdfc698",
+      "role": "task",
+      "sha256": "ff5817076c2b86e69032219a5aba6bf7fa58379855fb2dc558da92c8c85c22bd"
+    }
+  },
+  "release_status": "hold",
+  "request_id": "glasshouse-local-receipt",
+  "snapshot": {
+    "closed": true,
+    "head": "a252c2ca6f63ba3b3e0f653d3a0bd3c22fdfc698",
+    "inventory_sha256": "f3c742bf8ba3a0cd1c09f0fd7072c934af9bc7196a117134d001ff0241321639",
+    "permitted_fallbacks": []
+  }
+}
