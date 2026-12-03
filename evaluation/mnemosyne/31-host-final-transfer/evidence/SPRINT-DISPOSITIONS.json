@@ -1,0 +1,238 @@
+{
+  "scope": "Note 0075 and the authorized Turn 8 successor, with only retained partial observations counted",
+  "retained_effects": {
+    "setup_actions": 364,
+    "setup_writes": 91,
+    "restores": 72,
+    "changed_recovery_journals": 12,
+    "report_current_successes": 38,
+    "report_records": 38,
+    "durable_interrupted_records": 10
+  },
+  "original_stops": {
+    "218": "2/5 with three stale admissions",
+    "221": "incomplete original baseline",
+    "223": "0/9, unchanged first grade",
+    "231": "technical stop, no full score"
+  },
+  "turns": [
+    {
+      "turn": "C",
+      "draft_pr": 224,
+      "disposition": "PASS 10/10",
+      "path": "evaluation/mnemosyne/23-native-codec-controls",
+      "head": "368822abbdaf5a406624d5d21164dec068eddf2a",
+      "freeze": "ab2376aafd93b1b14266316a1478a99b54689e72",
+      "archive_sha256": "68ed8540223266dfe3d8ea2f4e783f1c50d192bdd717a9075a770c6306771391",
+      "evidence_inventory_sha256": "b3e6bc233e8d957a1e1707db11ac1d3dfdb04f0768e8c68bfa43a4d89fea5dc6",
+      "score_sha256": "d630ee078a77f7f56d5660004e8d92b4bcf837ff9c64aac939e2aac475626332",
+      "partial_readback_sha256": null,
+      "effects": {
+        "setup_actions": 8,
+        "setup_writes": 2
+      },
+      "raw_location": "evaluation/mnemosyne/23-native-codec-controls/evidence/first.json"
+    },
+    {
+      "turn": "2R",
+      "draft_pr": 225,
+      "disposition": "PASS 9/9",
+      "path": "evaluation/mnemosyne/24-host-route-renewed",
+      "head": "3b88acba9ab8d1b2290924da9493cce5d0968659",
+      "freeze": "8d802140c6eb14bee97e6b5b5016b961ee13bd6f",
+      "archive_sha256": "eaa09fb51b57d5a290ab173187f68b751c2499b27c7b0ab1f3bbe9511a736105",
+      "evidence_inventory_sha256": "44d9ef1c46b1870fb23fedcf3c71f14bd1abe47795b546c185d5415c45316157",
+      "score_sha256": "bf69f69ba88ff55c0b682ed628dcef04e7fedc0a334a2e69f0e28a1ec9556a6f",
+      "partial_readback_sha256": null,
+      "effects": {
+        "report_current_successes": 3,
+        "setup_actions": 36,
+        "setup_writes": 9,
+        "restores": 3,
+        "changed_recovery_journals": 1,
+        "report_records": 3,
+        "durable_interrupted_records": 0
+      },
+      "raw_location": "evaluation/mnemosyne/24-host-route-renewed/evidence/first"
+    },
+    {
+      "turn": "3",
+      "draft_pr": 226,
+      "disposition": "PASS 12/12",
+      "path": "evaluation/mnemosyne/25-host-route-transfer",
+      "head": "601b5fb650ac84c3585093168cce22abf02f9fd1",
+      "freeze": "f71da92b1ebfc7eee839b143933760d3b2892a59",
+      "archive_sha256": "7bcfbb45c27b501c6f9f86292bebd664a55a7efd5bb5231485da6d49c40d3dee",
+      "evidence_inventory_sha256": "5240411edcc7dc98e24bc73ff0054f1e385b2c3a0e72946a9994f95d2ba21ac8",
+      "score_sha256": "4838b22908a0431013c7ee0535e4fc53ef4c0a5df8b66cd4a5658a3e035d5a7d",
+      "partial_readback_sha256": null,
+      "effects": {
+        "report_current_successes": 6,
+        "setup_actions": 48,
+        "setup_writes": 12,
+        "restores": 6,
+        "changed_recovery_journals": 1,
+        "report_records": 6,
+        "durable_interrupted_records": 0
+      },
+      "raw_location": "evaluation/mnemosyne/25-host-route-transfer/evidence/first"
+    },
+    {
+      "turn": "4",
+      "draft_pr": 227,
+      "disposition": "PASS 8/8",
+      "path": "evaluation/mnemosyne/26-host-recovery-baseline",
+      "head": "b79ef7c29f9e349f9efd54a44b5e86af095b3d21",
+      "freeze": "5f01a03f0febf3f93db4205693cab529b7ec920a",
+      "archive_sha256": "ee67cbcd14f292c24f47becabcff18e379e996bd43ea534038a88e33295c9215",
+      "evidence_inventory_sha256": "45c2cc7bb362418ae1c358420aa173e11c264e515708f2a549094e92a85ab609",
+      "score_sha256": "3020d33d559724e7e10e149c37c77f593527e83e2ffceb9911adbdf59d02fee7",
+      "partial_readback_sha256": null,
+      "effects": {
+        "report_current_successes": 4,
+        "setup_actions": 32,
+        "setup_writes": 8,
+        "restores": 10,
+        "changed_recovery_journals": 3,
+        "report_records": 4,
+        "durable_interrupted_records": 2
+      },
+      "raw_location": "evaluation/mnemosyne/26-host-recovery-baseline/evidence/first"
+    },
+    {
+      "turn": "5",
+      "draft_pr": 228,
+      "disposition": "PASS 10/10",
+      "path": "evaluation/mnemosyne/27-host-durable-recovery",
+      "head": "c7caa8d9c08ac120def2f2911dbd857aab76c3ca",
+      "freeze": "03eab004b501d034140f7767be9d81a9790ece3f",
+      "archive_sha256": "26d1dad695de20886efd250757b8aca311365f16ebd15bc8c66457b7f5f8dc84",
+      "evidence_inventory_sha256": "0075d4ca55e6fa9acce53a8c0262ab5361815ecaf8dc845ebcc105c6558a525f",
+      "score_sha256": "e339640854ff48399a126042eb167710cc9b42fe3c271bbd71ed8c34b89402fa",
+      "partial_readback_sha256": null,
+      "effects": {
+        "report_current_successes": 6,
+        "setup_actions": 40,
+        "setup_writes": 10,
+        "restores": 11,
+        "changed_recovery_journals": 3,
+        "report_records": 6,
+        "durable_interrupted_records": 2
+      },
+      "raw_location": "evaluation/mnemosyne/27-host-durable-recovery/evidence/first"
+    },
+    {
+      "turn": "6",
+      "draft_pr": 229,
+      "disposition": "PASS 12/12",
+      "path": "evaluation/mnemosyne/28-host-restart-transfer",
+      "head": "12196b18282ec76d79e9ee2d048ae4aa3099a0c1",
+      "freeze": "c01ace28a2e8633398d2affa54be0b41c8154aaa",
+      "archive_sha256": "991fd282f05be4a30cdec01dafd00529df1dde06d0f93968248e64b942adaff4",
+      "evidence_inventory_sha256": "d4feb5f71e812c410d20bd3ef976584390c1fa4b01e1009985bcbb45dd858f75",
+      "score_sha256": "671d271dd62198a2f4a6a89dd4ba835b702067b1cc7ba9127395ffb5fa221f8e",
+      "partial_readback_sha256": null,
+      "effects": {
+        "report_current_successes": 6,
+        "setup_actions": 48,
+        "setup_writes": 12,
+        "restores": 18,
+        "changed_recovery_journals": 4,
+        "report_records": 6,
+        "durable_interrupted_records": 4
+      },
+      "raw_location": "evaluation/mnemosyne/28-host-restart-transfer/evidence/first"
+    },
+    {
+      "turn": "7",
+      "draft_pr": 230,
+      "disposition": "PASS 8/8",
+      "path": "evaluation/mnemosyne/29-host-binding-baseline",
+      "head": "84001ec12a8d91d92d8ab256a6d071c7f4d42532",
+      "freeze": "ed1933c1433606aa7a7b500071040d7417249531",
+      "archive_sha256": "a762377bbe3a7f91a9cf85bb85b1578d881f94202b0afa7c904be75a6f5a3bbb",
+      "evidence_inventory_sha256": "841c9486792fa89f9d261aa0f635205fcc1f1265914ecd90ef93dc2f51e60af6",
+      "score_sha256": "7c90f6183e5ede611374c0d990d13ccce3d933a5e3dbffa7d1825e604e866f22",
+      "partial_readback_sha256": null,
+      "effects": {
+        "report_current_successes": 2,
+        "setup_actions": 32,
+        "setup_writes": 8,
+        "restores": 4,
+        "changed_recovery_journals": 0,
+        "report_records": 2,
+        "durable_interrupted_records": 0
+      },
+      "raw_location": "evaluation/mnemosyne/29-host-binding-baseline/evidence/first"
+    },
+    {
+      "turn": "8",
+      "draft_pr": 231,
+      "disposition": "TECHNICAL_STOP: eight retained returns matched and the full score is unavailable",
+      "path": "evaluation/mnemosyne/30-host-binding-guard",
+      "head": "d43cf3f6c73f4b25770bdbc361f79188c0f96f4d",
+      "freeze": "8829088526ddff1f1170d0f8293b078f02daaf22",
+      "archive_sha256": "061fd1ed06eb93cfd70659b5f296287353307ef17afc659defd10d5997222a85",
+      "evidence_inventory_sha256": "8fc77ce3fd3fb3e7add11a72f0c56ca755d3993c75d40359c36e1dfba1e3b4ec",
+      "score_sha256": null,
+      "partial_readback_sha256": "2816125d23c66553802480a1f037aa0a8887611ac30da18bbf4f6e712f64c72b",
+      "effects": {
+        "report_current_successes": 2,
+        "setup_actions": 32,
+        "setup_writes": 8,
+        "restores": 4,
+        "changed_recovery_journals": 0,
+        "report_records": 2,
+        "durable_interrupted_records": 0
+      },
+      "raw_location": "evaluation/mnemosyne/30-host-binding-guard/evidence/first",
+      "authorized_successor": {
+        "turn": "8R",
+        "draft_pr": 232,
+        "disposition": "PASS 10/10",
+        "path": "evaluation/mnemosyne/32-host-binding-guard-successor",
+        "head": "c70b8abbb0864f0cbeb395cc310e7e9af6fcef5e",
+        "freeze": "860d2dc5f2af6baabd26ed8d2e3e6f42662f73e5",
+        "archive_sha256": "5078d3326600dc0355fc52dcd2fe2772b796aacf57844d5138035397fdb4c5fb",
+        "evidence_inventory_sha256": "e059f01ea70b6f95edadca0746aa7c45c487ed6817551a009df08b355b7f952c",
+        "score_sha256": "33b8ed99bd5a11dbcbff3eaa7be94791c59206f3bb7897aa48546c4e2ec232a4",
+        "partial_readback_sha256": null,
+        "effects": {
+          "report_current_successes": 3,
+          "setup_actions": 40,
+          "setup_writes": 10,
+          "restores": 4,
+          "changed_recovery_journals": 0,
+          "report_records": 3,
+          "durable_interrupted_records": 0
+        },
+        "raw_location": "evaluation/mnemosyne/32-host-binding-guard-successor/evidence/first"
+      }
+    },
+    {
+      "turn": "9",
+      "disposition": "PASS 12/12",
+      "path": "evaluation/mnemosyne/31-host-final-transfer",
+      "freeze": "e958b1636e47b4867f7a07b60f69430a11e33dca",
+      "archive_sha256": "ccb9569c381eeebd2ce8f4c632a69a0f78a8c3dfaaacace1d33d10af3e5ae8a5",
+      "score_sha256": "0c82574bf57df041708deeef2ba44d892eacc9be233492070d8fa71ee58f2770",
+      "effects": {
+        "episodes": 24,
+        "maximum_scratch_allocated_bytes": 2490368,
+        "scheduled_actions": 40,
+        "prepared_evidence_byte_changes": 0,
+        "report_or_recovery_audit_calls": 0,
+        "process_interruptions": 4,
+        "withheld_reports": 6,
+        "report_current_successes": 6,
+        "setup_actions": 48,
+        "setup_writes": 12,
+        "restores": 12,
+        "changed_recovery_journals": 0,
+        "report_records": 6,
+        "durable_interrupted_records": 2
+      },
+      "raw_location": "evaluation/mnemosyne/31-host-final-transfer/evidence/first-raw"
+    }
+  ]
+}
