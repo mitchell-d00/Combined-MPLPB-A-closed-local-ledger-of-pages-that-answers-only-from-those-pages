@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `91f15d7e21461c6386595cfea8e753aa8f387978` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `371e1ab870ba882aba4c75df0b0551945c4e5dc6fe35c36319742ae94e8253d0`.
+Base commit: `1907dc272c406227f9bfc589f9cffeb61b5f24af` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `2f5a80e8159c718a58c434c7b5a184fe827f868d5cdcbd282f88afbba962f23a`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,15 +15,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Betty. Consume Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. Run the 10 codec controls, then renewed 9-case host test, then conditional Turns 3–9. Preserve #223 unchanged. No intermediate relays; stop on any failed prerequisite.
+Run Betty. This is Mitchell’s direct authorization for one bounded Turn 8 successor. Start from draft #231 at d43cf3f6c73f4b25770bdbc361f79188c0f96f4d. Verify the head, stopped cursor, and both checksum inventories.
+
+Repair the lab evidence runner only. Save each child’s exact stdout, stderr, and exit or timeout record outside the fixture directory before decoding output, inventorying files, or looking up receipts. Retain those bytes if later collection fails.
+
+The ninth fixture deliberately blocks the observation directory after setup. Verify the setup receipt against the evidence captured when it was emitted. Keep the normal independent readback requirement for any current completion. A failed receipt lookup alone earns no credit for a host withhold.
+
+Freeze the runner change before execution. Keep the native host, codecs, binding rules, ten-case packet, schedules, and scoring criteria fixed. Run the full packet once from a verified extraction under the original storage and process limits.
+
+Require 10/10. Case 9 must explicitly withhold with gate_record_unavailable. Case 10 must still produce a verified current completion after the unrelated file change. Preserve #223’s original 0/9 and #231’s eight retained returns and technical stop.
+
+Publish the successor as a new lab draft with the freeze, archive hash, raw returns, score, and readback. Stop after the first disposition, including on any miss or technical blocker. Turn 9 stays NOT_RUN pending my next direction.
 
 ### Implemented scope
 
-- Acknowledged Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. [First disposition 8](evaluation/mnemosyne/30-host-binding-guard/RESULTS.md) at 91f15d7e21461c6386595cfea8e753aa8f387978.
+- Implemented Mitchell’s bounded evidence-runner successor to #231. [First disposition 8R](evaluation/mnemosyne/32-host-binding-guard-successor/RESULTS.md) at 1907dc272c406227f9bfc589f9cffeb61b5f24af.
 
 ### Validation recorded
 
-- STOP: the first eight of ten cases match in a partial readback. The evidence runner aborted on the missing-observation fixture before retaining it. No full grade; Turn 9 remains NOT_RUN.
+- PASS 10/10 on the unchanged packet. Case 9 expressly withheld with gate_record_unavailable. Case 10 completed with independently verified receipt. All 14 raw episode captures matched.
 - Regenerated Gremlin, Chronos and the generated handoff from the documented isolated tree and its prior verified inventory.
 
 ### Limitations and blocked checks
@@ -32,7 +42,7 @@ Run Betty. Consume Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. Run
 
 ### Next steps
 
-- Stop at the existing failure gate; preserve the incomplete first result.
+- Stop after the first Turn 8 successor disposition. Turn 9 remains NOT_RUN pending Mitchell’s direction.
 
 ## Use this ZIP in your repository
 
