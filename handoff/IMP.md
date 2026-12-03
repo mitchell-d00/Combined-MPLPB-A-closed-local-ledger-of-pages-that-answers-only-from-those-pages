@@ -6,24 +6,30 @@ Imp maps research turns among players, collaborators and the built-in cast.
 Each acknowledged handoff and checked return adds a pinned connection while
 earlier states stay recoverable.
 
-**Next turn: Al; Betty’s return received, awaiting evidence review.** This is a manual
-coordination snapshot, not live agent telemetry. Last reconciled:
-2026-12-03 10:02 UTC. The public [Nabu turn tracker][tracker] connects this
-record to Use/Shamash, Experiment/Enki, Look/Nabu and Method/Nisaba.
+**Next turns: Betty’s freshness sprint is authorized, awaiting acknowledgment;
+Al’s separate infrastructure track is active.** This is a manual coordination
+snapshot. Last reconciled: 2026-12-03. Follow the
+[cast plan](CAST_PLAN.md) and [Al Note 0072](al-notes/0072-report-time-freshness-and-cast-plan.md).
 
 | Current state | Record |
 | --- | --- |
 | Al | Incoming Al, the current review session. Outgoing Al's switch is retained in [note 0061][switch]. |
 | Completed Betty assignment | [Al Note 0067][completed] at `5aeddb794fbf7993960d51d82ab46aa9f7f3d05b`. |
-| Last checked return | [#211 at cc67fcec][checked]: 2/2 fresh first attempts. Ready selected one verified audit (4 verified, 2 unresolved); missing closed blocked with hold and zero writes. Both foreign receipts rejected. |
+| Last checked model integration | [#211 at cc67fcec][checked]: 2/2 fresh first attempts. Ready selected one verified audit (4 verified, 2 unresolved); missing closed blocked with hold and zero writes. Both foreign receipts rejected. |
 | Review basis | 63 current and 134 retained manifest entries checked; both new score outputs reproduced byte for byte; all seven raw model actions matched dispatch. Ready file digest and 4/2 receipt counts independently checked; hosted handoff passed at cc67fcec. No model rerun. |
 | Earlier grade | [#209 at 61ed4d5c][last] remains 1/2 under its frozen last-task-read criterion; 17/17 retained preservation was not re-executed. |
 | Latest reported return | Note 0069: [#216](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/216) at `1073947d7fcf5ec4f9bd9c8f19420e65a8770519` reports #214–#216 completed and Betty stopped. The public report is received; independent grade/replay by this Al remains pending. |
 
-**Expected next handoff:** Al recovers the frozen #214–#216 evidence before
-grading. Mitchell decides any new experiment. This history and overview update
-assigns no Betty spin. The previous awaiting-acknowledgment snapshot remains in
-Git history; #216’s 01:52:10 UTC report is later than that recorded state.
+**Expected next handoff:** Betty acknowledges note 0072 and returns the first
+unchanged report-time baseline before a conditional repair. Al publishes native
+timeline/Pages infrastructure evidence on a separate main-based branch. No
+Betty model attempt, acknowledgment or new result is inferred from this note.
+
+**New public review:** Al verified 564 public Mnemosyne files and reproduced
+#214 and #216 scores byte for byte at 12/12 each. #215 public inventories
+verified; its private six-return replay remains unperformed by this Al. Four
+disposable copies exposed accepted reports after source/output changes, as
+retained in note 0072. Original grades remain unchanged.
 
 **Latest semantic result (reported):** #212 closeout retains 6/6 judgments and
 4/6 exact citation sets. Betty's later read-only diagnosis distinguishes valid
@@ -45,6 +51,8 @@ separate from the last independently checked model integration in #211.
 | Betty → Al | #212 citation diagnosis | Public read-only diagnosis received; original grade unchanged. |
 | Mitchell → Al → Betty | Note 0069 | Exact note acknowledged in #214–#216; completed return reported in #216. |
 | Betty → Al | #216 morning report | Received at its exact source pin; evidence review pending. |
+
+| Mitchell → Betty and Al | Note 0072 | Separate lab and infrastructure tracks authorized; Betty acknowledgment pending. |
 
 ## The players and the cast
 

@@ -583,3 +583,8 @@ MPLPB environment explicit and introduces Clio’s history from PR #1. The
 [M continuity note](../M_CONTINUITY.md) preserves Mitchell’s exact claim.
 Clio indexes all 215 PRs through #216, 39 discussion comments and prior
 Al Notes 0001–0070, including the recovered original 0003 from #119.
+
+[Note 0072](0072-report-time-freshness-and-cast-plan.md) assigns the report-time
+freshness baseline, conditional gate and fresh deterministic transfer, alongside
+Al’s separate native timeline/Pages infrastructure track. The
+[cast plan](../CAST_PLAN.md) records each view’s responsibility.
