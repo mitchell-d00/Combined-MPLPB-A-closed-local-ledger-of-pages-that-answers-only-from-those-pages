@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-03.
 
+[Mnemosyne 0075 · Current-report host turn 8](../evaluation/mnemosyne/30-host-binding-guard/RESULTS.md). STOP: the first eight of ten cases match in a partial readback. The evidence runner aborted on the missing-observation fixture before retaining it. No full grade; Turn 9 remains NOT_RUN.
+
 [Mnemosyne 0075 · Current-report host turn 7](../evaluation/mnemosyne/29-host-binding-baseline/RESULTS.md). PASS: 8/8 frozen cases matched.
 
 [Mnemosyne 0075 · Current-report host turn 6](../evaluation/mnemosyne/28-host-restart-transfer/RESULTS.md). PASS: 12/12 frozen cases matched.

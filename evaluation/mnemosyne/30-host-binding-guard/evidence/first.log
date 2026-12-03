@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/dev/shm/0075-host-extraction.bMMXwT/evaluation/mnemosyne/22-host-mandatory-gate/runner.py", line 82, in <module>
+    run(json.loads(Path(sys.argv[1]).read_bytes()), Path(sys.argv[2]))
+  File "/dev/shm/0075-host-extraction.bMMXwT/evaluation/mnemosyne/22-host-mandatory-gate/runner.py", line 72, in run
+    prior[case['id']] = json.loads(path.read_bytes())
+                                   ^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+NotADirectoryError: [Errno 20] Not a directory: '/dev/shm/betty-0074-fixtures/mnemosyne-0074-_igirpnc/missing-observation-record/current-state/observations/804a34d7f1d74f148c9a49fb294a32d9.json'
