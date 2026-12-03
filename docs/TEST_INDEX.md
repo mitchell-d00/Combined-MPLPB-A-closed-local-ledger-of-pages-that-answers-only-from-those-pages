@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-03.
 
+[Mnemosyne 0075 · Current-report host turn 7](../evaluation/mnemosyne/29-host-binding-baseline/RESULTS.md). PASS: 8/8 frozen cases matched.
+
 [Mnemosyne 0075 · Current-report host turn 6](../evaluation/mnemosyne/28-host-restart-transfer/RESULTS.md). PASS: 12/12 frozen cases matched.
 
 [Mnemosyne 0075 · Current-report host turn 5](../evaluation/mnemosyne/27-host-durable-recovery/RESULTS.md). PASS: 10/10 frozen cases matched.

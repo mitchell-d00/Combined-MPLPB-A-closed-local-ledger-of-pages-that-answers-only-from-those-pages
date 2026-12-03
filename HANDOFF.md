@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `90abc5e8d93face06d41ce0972dadfa4627fd056` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `da57b84e2f3a245879dccf937308dc34c9eeb72aa408c2476ca1047fb50b03fe`.
+Base commit: `3e7a615154c8fba3bb6f6c7f0c9f39f31fe6c54e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3a95ad97bece799c5dab33aeb6b6d008c4ea8d0dadd6d0e029a4a8df0ca95682`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,11 +19,11 @@ Run Betty. Consume Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. Run
 
 ### Implemented scope
 
-- Acknowledged Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. [First disposition 6](evaluation/mnemosyne/28-host-restart-transfer/RESULTS.md) at 90abc5e8d93face06d41ce0972dadfa4627fd056.
+- Acknowledged Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. [First disposition 7](evaluation/mnemosyne/29-host-binding-baseline/RESULTS.md) at 3e7a615154c8fba3bb6f6c7f0c9f39f31fe6c54e.
 
 ### Validation recorded
 
-- PASS: 12/12 frozen cases matched.
+- PASS: 8/8 frozen cases matched.
 - Regenerated Gremlin, Chronos and the generated handoff from the documented isolated tree and its prior verified inventory.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Run Betty. Consume Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. Run
 
 ### Next steps
 
-- Next disposition: 7, subject to the published precursor gate and remote readback.
+- Next disposition: 8, subject to the published precursor gate and remote readback.
 
 ## Use this ZIP in your repository
 

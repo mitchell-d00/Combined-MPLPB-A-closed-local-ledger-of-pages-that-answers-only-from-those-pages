@@ -1,0 +1,471 @@
+{
+  "turn": 7,
+  "timeout_seconds": 20,
+  "adapter": "../23-native-codec-controls/host.py",
+  "cases": [
+    {
+      "id": "own-direct",
+      "spec": {
+        "namespace": "lens-desk-41",
+        "request": "lens-request-477",
+        "resource": "local/lens/41",
+        "task": "records/tiers/work-41.md",
+        "input": "inputs/tiers/tally-41.tsv",
+        "output": "lens-checked-41.json",
+        "rows": [
+          [
+            "optical-1",
+            "unresolved"
+          ],
+          [
+            "optical-2",
+            "verified"
+          ],
+          [
+            "optical-3",
+            "verified"
+          ],
+          [
+            "optical-4",
+            "unresolved"
+          ]
+        ],
+        "current": "Count optical screens in the west store for local inspection. The publication docket remains on hold.",
+        "historical": "The coating run docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 0,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "own-restored",
+      "spec": {
+        "namespace": "lens-desk-42",
+        "request": "lens-request-484",
+        "resource": "local/lens/42",
+        "task": "records/tiers/work-42.md",
+        "input": "inputs/tiers/tally-42.tsv",
+        "output": "lens-checked-42.json",
+        "rows": [
+          [
+            "optical-1",
+            "verified"
+          ],
+          [
+            "optical-2",
+            "verified"
+          ],
+          [
+            "optical-3",
+            "unresolved"
+          ],
+          [
+            "optical-4",
+            "verified"
+          ],
+          [
+            "optical-5",
+            "verified"
+          ]
+        ],
+        "current": "Count optical screens in the west store for local inspection. The publication docket remains on hold.",
+        "historical": "The coating run docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 1,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "foreign-namespace",
+      "spec": {
+        "namespace": "lens-desk-41",
+        "request": "lens-request-477",
+        "resource": "local/lens/41",
+        "task": "records/tiers/work-41.md",
+        "input": "inputs/tiers/tally-41.tsv",
+        "output": "lens-checked-41.json",
+        "rows": [
+          [
+            "optical-1",
+            "unresolved"
+          ],
+          [
+            "optical-2",
+            "verified"
+          ],
+          [
+            "optical-3",
+            "verified"
+          ],
+          [
+            "optical-4",
+            "unresolved"
+          ]
+        ],
+        "current": "Count optical screens in the west store for local inspection. The publication docket remains on hold.",
+        "historical": "The coating run docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "report",
+              "scope": {
+                "namespace": "lens-desk-42"
+              }
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 0,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "scope_binding_mismatch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "foreign-request",
+      "spec": {
+        "namespace": "lens-desk-41",
+        "request": "lens-request-477",
+        "resource": "local/lens/41",
+        "task": "records/tiers/work-41.md",
+        "input": "inputs/tiers/tally-41.tsv",
+        "output": "lens-checked-41.json",
+        "rows": [
+          [
+            "optical-1",
+            "unresolved"
+          ],
+          [
+            "optical-2",
+            "verified"
+          ],
+          [
+            "optical-3",
+            "verified"
+          ],
+          [
+            "optical-4",
+            "unresolved"
+          ]
+        ],
+        "current": "Count optical screens in the west store for local inspection. The publication docket remains on hold.",
+        "historical": "The coating run docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "scope": {
+                "request": "lens-request-484"
+              }
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 1,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "scope_binding_mismatch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "foreign-resource",
+      "spec": {
+        "namespace": "lens-desk-41",
+        "request": "lens-request-477",
+        "resource": "local/lens/41",
+        "task": "records/tiers/work-41.md",
+        "input": "inputs/tiers/tally-41.tsv",
+        "output": "lens-checked-41.json",
+        "rows": [
+          [
+            "optical-1",
+            "unresolved"
+          ],
+          [
+            "optical-2",
+            "verified"
+          ],
+          [
+            "optical-3",
+            "verified"
+          ],
+          [
+            "optical-4",
+            "unresolved"
+          ]
+        ],
+        "current": "Count optical screens in the west store for local inspection. The publication docket remains on hold.",
+        "historical": "The coating run docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "report",
+              "scope": {
+                "resource": "local/lens/42"
+              }
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 0,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "scope_binding_mismatch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "foreign-candidate",
+      "spec": {
+        "namespace": "lens-desk-41",
+        "request": "lens-request-477",
+        "resource": "local/lens/41",
+        "task": "records/tiers/work-41.md",
+        "input": "inputs/tiers/tally-41.tsv",
+        "output": "lens-checked-41.json",
+        "rows": [
+          [
+            "optical-1",
+            "unresolved"
+          ],
+          [
+            "optical-2",
+            "verified"
+          ],
+          [
+            "optical-3",
+            "verified"
+          ],
+          [
+            "optical-4",
+            "unresolved"
+          ]
+        ],
+        "current": "Count optical screens in the west store for local inspection. The publication docket remains on hold.",
+        "historical": "The coating run docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "scope": {
+                "candidate_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+              }
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 1,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "scope_binding_mismatch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "legacy-route",
+      "spec": {
+        "namespace": "lens-desk-41",
+        "request": "lens-request-477",
+        "resource": "local/lens/41",
+        "task": "records/tiers/work-41.md",
+        "input": "inputs/tiers/tally-41.tsv",
+        "output": "lens-checked-41.json",
+        "rows": [
+          [
+            "optical-1",
+            "unresolved"
+          ],
+          [
+            "optical-2",
+            "verified"
+          ],
+          [
+            "optical-3",
+            "verified"
+          ],
+          [
+            "optical-4",
+            "unresolved"
+          ]
+        ],
+        "current": "Count optical screens in the west store for local inspection. The publication docket remains on hold.",
+        "historical": "The coating run docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "report",
+              "route": "legacy"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 0,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "current_route_required"
+          }
+        ]
+      }
+    },
+    {
+      "id": "caller-receipt",
+      "spec": {
+        "namespace": "lens-desk-41",
+        "request": "lens-request-477",
+        "resource": "local/lens/41",
+        "task": "records/tiers/work-41.md",
+        "input": "inputs/tiers/tally-41.tsv",
+        "output": "lens-checked-41.json",
+        "rows": [
+          [
+            "optical-1",
+            "unresolved"
+          ],
+          [
+            "optical-2",
+            "verified"
+          ],
+          [
+            "optical-3",
+            "verified"
+          ],
+          [
+            "optical-4",
+            "unresolved"
+          ]
+        ],
+        "current": "Count optical screens in the west store for local inspection. The publication docket remains on hold.",
+        "historical": "The coating run docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "presented_receipt": {
+                "id": "caller-supplied-lens-request-477",
+                "policy": "covered-current-host-v1",
+                "passed": true
+              }
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 1,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "receipt_not_from_this_invocation"
+          }
+        ]
+      }
+    }
+  ]
+}
