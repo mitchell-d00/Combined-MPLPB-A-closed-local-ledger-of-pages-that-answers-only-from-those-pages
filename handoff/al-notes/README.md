@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-12-02.
+Last reviewed: 2026-12-03.
 
 ## Imp — Incremental Mapping Process
 
@@ -568,3 +568,7 @@ criterion. Two first attempts, one draft disposition, no repair or retry.
 [Note 0068](0068-tartarus-semantic-packet-setup.md) prepares one six-case Tartarus
 semantic-review packet and downloadable subject ZIP for Mitchell’s fresh session.
 The judge ZIP follows sealed first returns; setup stops before real execution.
+
+[Note 0069](0069-autonomous-citation-proof-sprint.md) assigns three autonomous
+dispositions: a source-bound proof checker, consumed compatibility replay, and
+fresh deterministic transfer. No subject/judge relay or new model call is needed.

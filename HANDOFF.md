@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-02.
+Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `5aeddb794fbf7993960d51d82ab46aa9f7f3d05b` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `6757c1051778e044c3b4f97a7d3c316e6fe5a339e1fdf8fbd93669df58a988c4`.
+Base commit: `517483884be7db9f211ff230af1c6e87e2252abe` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `d42d3d0f1068aeb31214af8d2fdd58dc4dd8bebf9aeb51186d5ff35b329a1b63`.
 
 ## Betty report for Al
 
@@ -13,30 +13,32 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Set it up have Betty give me her zip
+Na I’ll do that later I’m going to bed give her a sprint that don’t need me to relay
 
 ### Implemented scope
 
-- Publish Al Note 0068 assigning setup of one six-case Tartarus blind semantic-review study using Mitchell’s two-ZIP method; give Mitchell a downloadable subject ZIP, separate SHA-256, dummy-route capsule and fresh-session instructions, then stop before real execution.
-- Freeze the key/rubric before subject exposure; keep held cases, key, mapping and generation material outside public Git and Imp. Final judge ZIP is assembled only after real first returns are sealed. No real attempt, scoring or reveal is assigned by setup.
-- Record checked #211 and the new authorized/awaiting-acknowledgment setup turn in Imp. Its public Nabu projection uses only approved neutral coordination fields, without new hidden materials.
+- Publish Al Note 0069 with three autonomous pass-gated dispositions: lab citation-proof checker/observable admission, consumed compatibility replay, and fresh deterministic transfer. A draft follows each first disposition; no fresh subject/judge relay or model inference.
+- Use Betty’s already posted citation diagnosis rather than repeat it. Preserve the original 6/6 judgment and 4/6 exact-set result and the distinction between valid extra context and omitted primary receipts.
+- Update Imp to authorized/awaiting acknowledgment for the overnight sprint. Nabu’s public coordination projection may carry the assignment and phase; held case/key/score bytes remain outside it.
 
 ### Validation recorded
 
-- Rechecked latest-created drafts including all states: #211 remains latest at cc67fcec80a16da9dc5c96b40e97d6785d2829d7. Prior Al review verified 63 current plus 134 retained manifest entries, both new score replays, seven raw actions, ready file digest/counts and successful hosted handoff. No model rerun.
-- Reread pinned Tartarus runbook at 8f70f5f2aa0e220d9829173b1f3b4a6aad6cd29e, notes 0044/0046, and the exact turn gate and Unix-socket role transport. Retained archive claim, first-return seal, judge score seal, fresh-client resume, cross-host blocker/relay and separate reveal boundaries.
-- Documentation audit passed for 1,510 documents and 68 indexed evaluation families. Gremlin refresh and freshness check passed on 77,640 tracked paths; historical measurements and real blind cases were not rerun.
+- Rechecked latest-created PRs including all states: #213 at 2381189974654ba90df32ae69a47c362e0866e66 remains latest; #212 setup pin remains f5caacb926a76b9c52ffcca4bb685ec9ff5017ae.
+- Read #212 closeout comment 7362108088 and later read-only diagnosis 7362360148, plus the pinned public setup protocol and #213 TeamBuilding attachment-relay method. The later diagnosis is working-state evidence beyond the stale setup PR body.
+- Confirmed notes branch HEAD/remote at 517483884be7db9f211ff230af1c6e87e2252abe before adding note 0069.
+- Documentation audit passed for 1,511 documents and 68 indexed evaluation families. Gremlin refresh/freshness passed on 77,641 tracked paths; historical measurements were not rerun.
 
 ### Limitations and blocked checks
 
-- The new study is NOT_RUN; Betty has not yet acknowledged or delivered the setup artifact. The subject ZIP must be actually downloadable; a local-only path is not delivery.
-- Imp blind access control remains NOT_IMPLEMENTED. A neutral public projection does not establish private-account isolation or make this already-informed Al a blind judge.
-- No runtime implementation change, real packet execution, judge score, reveal, merge, MPLPB deployment or full runtime release suite. Existing grades and evidence remain pinned.
+- All three new tests are NOT_RUN. This is coordination documentation, not an implementation or completed overnight run.
+- The proposed checker verifies declared proof linkage, exact source/artifact bytes and scope; it is not independent semantic adjudication. Fresh transfer remains same-operator deterministic scope.
+- Al has read the public Tartarus reports, not independently read back private first-return, key or score/reveal custody bytes. Original gate version 2 and separate custody records retain their actual states.
+- No merge, MPLPB deployment, blind reveal, new model attempt or full runtime release suite is assigned.
 
 ### Next steps
 
-- Mitchell relays note 0068; Betty prepares and verifies the study and downloadable subject ZIP plus digest and dummy-route instructions, reports exact remaining route/custody limits, publishes one permitted preparation draft, then stops.
-- Mitchell rehearses the dummy route in the intended fresh context before any real packet is opened. Subsequent subject sealing, judge ZIP, score readback and reveal each retain their protocol turns.
+- Mitchell relays note 0069 once. Betty acknowledges the publication pin and runs the three dispositions autonomously when each prior pass gate holds.
+- Betty publishes first results and remote readbacks in separate drafts, stopping on a failed prerequisite/technical blocker or after three dispositions; return one morning report without waiting for a human relay.
 
 ## Use this ZIP in your repository
 

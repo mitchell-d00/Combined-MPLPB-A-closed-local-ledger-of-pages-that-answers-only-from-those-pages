@@ -1,6 +1,6 @@
 # Imp — Incremental Mapping Process
 
-Last reviewed: 2026-12-02.
+Last reviewed: 2026-12-03.
 
 Imp maps research turns among players, collaborators and the built-in cast.
 Each acknowledged handoff and checked return adds a pinned connection while
@@ -8,7 +8,7 @@ earlier states stay recoverable.
 
 **Next turn: Betty; authorized, awaiting acknowledgment.** This is a manual
 coordination snapshot, not live agent telemetry. Last reconciled:
-2026-12-02 21:48 UTC. The public [Nabu turn tracker][tracker] connects this
+2026-12-03 01:23 UTC. The public [Nabu turn tracker][tracker] connects this
 record to Use/Shamash, Experiment/Enki, Look/Nabu and Method/Nisaba.
 
 | Current state | Record |
@@ -18,12 +18,18 @@ record to Use/Shamash, Experiment/Enki, Look/Nabu and Method/Nisaba.
 | Last checked return | [#211 at cc67fcec][checked]: 2/2 fresh first attempts. Ready selected one verified audit (4 verified, 2 unresolved); missing closed blocked with hold and zero writes. Both foreign receipts rejected. |
 | Review basis | 63 current and 134 retained manifest entries checked; both new score outputs reproduced byte for byte; all seven raw model actions matched dispatch. Ready file digest and 4/2 receipt counts independently checked; hosted handoff passed at cc67fcec. No model rerun. |
 | Earlier grade | [#209 at 61ed4d5c][last] remains 1/2 under its frozen last-task-read criterion; 17/17 retained preservation was not re-executed. |
-| New authorized assignment | [Al Note 0068](al-notes/0068-tartarus-semantic-packet-setup.md): prepare the Tartarus subject-ZIP handoff. Authorized; no Betty acknowledgment or preparation receipt yet. Hidden materials remain outside Imp. |
+| New authorized assignment | [Al Note 0069](al-notes/0069-autonomous-citation-proof-sprint.md): three autonomous citation-proof dispositions. Authorized, awaiting acknowledgment; no human relay or new model call. |
 
-**Expected next handoff:** Mitchell relays note 0068 at its publication pin;
-Betty returns the downloadable setup artifact and separate digest to Mitchell.
-The real subject and judge turns remain NOT_RUN. Imp receives permitted neutral
-phase receipts only; it does not open the study packet or authorize reveal.
+**Expected next handoff:** Mitchell relays the note pin once; Betty acknowledges
+it and completes three pass-gated dispositions without further human relay.
+She publishes each first result and stops at the first failed prerequisite or
+technical blocker, or after all three. No fresh subject/judge task is queued.
+
+**Latest semantic result (reported):** #212 closeout retains 6/6 judgments and
+4/6 exact citation sets. Betty's later read-only diagnosis distinguishes valid
+extra context from omitted original decision receipts. Al read those public
+comments; private artifact and score-seal bytes remain in custody. This is
+separate from the last independently checked model integration in #211.
 
 ## Turn record
 
@@ -35,7 +41,9 @@ phase receipts only; it does not open the study packet or authorize reveal.
 | Al → Mitchell | Checked #210 | Hashes, score-only replay and primary prefixes checked. |
 | Mitchell → Al → Betty | Note 0067 | Acknowledged at its exact pin and returned in #211. |
 | Betty → Al → Mitchell | Checked #211 | Ready audit and missing closure verified; original grades retained. |
-| Mitchell → Al → Betty | Note 0068 | Setup authorized; awaiting acknowledgment. Subject delivery, scoring and reveal remain distinct turns. |
+| Mitchell → Al → Betty | Note 0068 | Acknowledged and subsequently closed out through the reported attachment relay and authorized reveal in #212 comments. |
+| Betty → Al | #212 citation diagnosis | Public read-only diagnosis received; original grade unchanged. |
+| Mitchell → Al → Betty | Note 0069 | Autonomous sprint authorized; awaiting acknowledgment. |
 
 ## The players and the cast
 
