@@ -137,6 +137,12 @@ rules or turn citation correspondence into independent truth verification.
 
 ## Start with the repository link
 
+On reactivation, use [ChatGitty Cast Hangout](../handoff/CHATGITTY_CAST_HANGOUT.md)
+to recover what the cast did, is doing and needs next. Apply visibility first:
+blind roles use only an approved neutral view or leave an eyes-closed skip
+receipt without loading the board. Open roles reconcile posts against exact
+handoff/PR evidence and append a sourced checkpoint when writes are authorized.
+
 Open Betty first. After Betty leaves a report, open a separate chat for Al
 in any AI interface that can open the public repository. Send each session
 the same repository link and its role name. Capitalization is optional.

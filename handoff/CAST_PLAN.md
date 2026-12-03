@@ -6,6 +6,10 @@ Mitchell authorized the work in [Al Note 0072](al-notes/0072-report-time-freshne
 Use its exact publication pin. The note separates Betty’s experiment branches
 from Al’s infrastructure branch and does not turn role names into running agents.
 
+[ChatGitty Cast Hangout](CHATGITTY_CAST_HANGOUT.md) is the shared reactivation
+board. Check visibility before reading. Keep blind work outside it; a blind
+role uses only its approved neutral view or records an eyes-closed skip.
+
 | Participant / view | Assigned responsibility | Observable return |
 | --- | --- | --- |
 | Mitchell | Author direction, scope decisions and Empirical Continuation revision. | A stated decision; author v0.1 stays unchanged until he requests a revision. |

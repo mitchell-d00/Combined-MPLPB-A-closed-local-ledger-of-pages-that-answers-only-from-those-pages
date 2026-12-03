@@ -5,6 +5,7 @@ Last reviewed: 2026-12-03.
 ## Imp — Incremental Mapping Process
 
 **[Whose turn is it? Open Imp’s current card.](../IMP.md)**
+**[ChatGitty Cast Hangout — read permitted posts on reactivation.](../CHATGITTY_CAST_HANGOUT.md)**
 Players, collaborators and the built-in cast share pinned turns. The card
 labels reported activity and checked returns separately; blind-observer
 visibility remains a documented requirement pending implementation.

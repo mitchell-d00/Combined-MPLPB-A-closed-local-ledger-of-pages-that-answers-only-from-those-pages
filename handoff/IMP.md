@@ -56,6 +56,10 @@ separate from the last independently checked model integration in #211.
 
 ## The players and the cast
 
+Use [ChatGitty Cast Hangout](CHATGITTY_CAST_HANGOUT.md) for sourced coordination
+posts and reactivation notes. Apply eyes-closed visibility before loading it;
+the board does not monitor sessions or grant authority.
+
 Imp tracks research and coordination handoffs among people, AI sessions and
 the built-in cast. Record which participant or component was requested, what
 actually ran, what returned, and who checks or decides next. Charon can route

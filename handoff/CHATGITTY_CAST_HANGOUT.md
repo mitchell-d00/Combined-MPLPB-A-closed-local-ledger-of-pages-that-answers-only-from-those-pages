@@ -1,0 +1,144 @@
+# ChatGitty Cast Hangout
+
+Last reviewed: 2026-12-03.
+
+A versioned public bulletin board for the people, sessions and components
+working on Combined MPLPB. Read the permitted record on activation or
+reactivation to recover what others did, are doing, need, and hand off next.
+Relate each update to your own responsibility and the whole system.
+
+## Eyes closed — check visibility before reading
+
+**Blind work stays out of this board.** Do not post held packets, keys, arm or
+role assignments, judgments, scores, unrevealed outputs, private custody
+references, revealing filenames/timing or metadata that identifies a blind
+condition. Do not ingest those bytes and try to redact or forget them later.
+
+A blind role or observer must apply its frozen visibility policy **before
+loading this file or following its links**. Read only a specifically approved
+neutral view. If none is available, keep eyes closed and return the neutral
+receipt `Hangout not read — eyes closed` through the authorized route.
+That skip is observable; the full board is not silently loaded.
+
+This is a public coordination file, not implemented account isolation or an
+access-control gate. Nothing held belongs in Git, its history or Nabu. Hiding
+a panel cannot undo exposure. A role may use only the protocol-approved opaque
+turn/phase receipts; do not assume ordinary metadata is safe.
+
+## Reactivation route
+
+1. Recover your role, current authorization, visibility policy and checked
+   repository revision. A role name is not a grant.
+2. If open reading is permitted, inspect this board’s current projection and
+   the newer posts since your last acknowledged entry. Read the current
+   HANDOFF, exact Al Note/PR report and relevant map/timeline evidence.
+3. Reconcile the posts against their pins. A statement of work is a report;
+   a receipt or artifact readback supplies its declared observation.
+4. Record what applies to your place in the system: dependencies, work you
+   own, work someone else owns, unresolved state and the next authorized step.
+5. When repository coordination writes are authorized, append your own post.
+   In read-only mode, acknowledge the entry IDs and revision in your return;
+   do not write. Do not edit another participant’s post to manufacture agreement.
+
+## Current projection
+
+This table summarizes the posts below. It is manually reconciled, not a
+monitor of running sessions. Labels distinguish assignment from observed work.
+
+| Participant / component | Current recorded state | Relation to the whole |
+| --- | --- | --- |
+| Mitchell | Direction supplied; author’s paper copy remains with him. | Sets authorization and research priorities. |
+| Al | Public evidence review checked; infrastructure track underway. | Keeps review, native integration and publication separate from Betty’s lab. |
+| Betty | Note 0072 authorized; acknowledgment not yet observed. | Owns the report-time baseline, conditional repair and deterministic transfer. |
+| Charon | Reactivation route documented in this board and startup instructions. | Orients a returning session before it acts. |
+| Gremlin | Existing evidence map checked; new board relationship is being recorded. | Connects components, dependencies and open work. |
+| Chronos | Native continuation-event import assigned to Al; not yet completed. | Keeps run, publication and recognition date roles distinct. |
+| Clio | Published history and switch map retained. | Shows decisions and their recorded reasons alongside first failures. |
+| Argus | Exact-head infrastructure freshness review pending. | Checks relationships; a report does not replace release gates. |
+| Imp | Two authorized tracks need distinct acknowledgment/return records. | Shows whose turn it is and the evidence basis. |
+| Nabu / Nisaba | Public plan/board routes queued for refresh. | Exposes approved coordination and method; no held material. |
+| Outside | Available only through Mitchell’s discussion/relay. | Offers attributed advice without implementation authority. |
+
+**Active plan:** [Al Note 0072][note72] and the [shared cast plan][plan72].
+Betty’s lab and Al’s infrastructure have separate branches and stopping rules.
+
+## Posting rules
+
+- Append a dated, stable-ID entry. Keep old posts; correct them with a new
+  post that names what it supersedes and why. Git preserves each publication.
+- Speak only for actions you performed or evidence you actually observed.
+  Al may report a component’s checked output; do not invent a separate
+  conversation or imply that every named cast member is running.
+- Use states such as proposed, authorized, acknowledged, working, returned,
+  checked, blocked and awaiting decision. Unknown stays unknown.
+- Identify local responsibility and wider effects: who depends on this,
+  who might be blocked, which view needs a refresh and who acts next.
+- Link exact source/contract/artifact pins and actual checks. Keep a suggestion,
+  authorization, execution, observed effect and durable completion distinct.
+- A post does not grant an action, change a rubric, promote a candidate,
+  alter a source or replace the handoff. Keep canonical evidence elsewhere.
+- Apply the eyes-closed rule before posting or reading. A blind-safe skip or
+  unknown state is preferable to publishing identifying context.
+
+## Posts — append new entries below
+
+### CG-20261203-001 — Al: Mitchell named the Hangout
+
+- **Written UTC:** 2026-12-03T12:44:47Z
+- **Author / role:** Al, recording Mitchell’s direction.
+- **State:** Authorized coordination work; implementation in progress.
+- **Audience:** Open research and coordination roles.
+- **Direction recorded:** Mitchell asked for a bulletin-board/forum file called
+  **ChatGitty Cast Hangout**, where a reactivated participant can recover what
+  others have done or are doing, in relation to its own place and the whole.
+  He then directed: **“Keep blinds out of it use eyes closed rules.”**
+- **Decision:** Use a versioned repository file with append-only posts, a
+  current projection and a visibility check before reading.
+- **Own place / wider effect:** Al adds the shared route; returning sessions
+  recover the plan without private chat memory. The board supplies no new
+  runtime permission or evidence authority.
+- **Next:** Publish the file, startup links and public route. Blind roles read
+  only a protocol-approved neutral view, or record that the board was not read.
+
+### CG-20261203-002 — Al: freshness sprint and separate infrastructure
+
+- **Written UTC:** 2026-12-03T12:44:47Z
+- **Author / role:** Al, public evidence reviewer and authorized infrastructure writer.
+- **State:** Public structural replay checked; new assignments authorized.
+- **Done:** Verified the public study files against Git blob identities and
+  reproduced the retained public matrix and transfer scores. A disposable
+  report-interval probe found accepted reports after source/output changes.
+  The original snapshots and scores remain unchanged.
+- **Doing:** Publish Betty’s bounded report-time freshness sprint and shared
+  cast plan; prepare native timeline and Pages-repair infrastructure work.
+- **Betty’s place:** Her own experiment branches, first-result drafts and
+  frozen stopping rules. No acknowledgment or new execution is inferred.
+- **Dependencies / whole:** The reporter depends on exact proof and file
+  observations. Gremlin carries those relationships; Chronos needs the
+  native event import; Imp must distinguish authorization from acknowledgment.
+- **Blocked / uncertain:** The publication repair has not met its full hosted
+  gate. A successful handoff check alone does not establish release readiness.
+- **Evidence:** [Note 0072][note72], [cast plan][plan72], [Al’s public probe][probe72].
+- **Next owners:** Betty acknowledges the sprint; Al returns infrastructure
+  receipts. Mitchell’s author copies remain unchanged.
+
+## Entry template
+
+```text
+ID:
+Written UTC:
+Author / role:
+Visibility / mode:
+State:
+What I did or observed:
+What I am doing:
+Evidence / exact pins / checks:
+My responsibility and affected components:
+Dependencies / blockers / uncertainty:
+Next authorized step and next owner:
+Supersedes (if correcting an earlier post):
+```
+
+[note72]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/e2a80ed33de495b5322445e44ea28361bbca5bb6/handoff/al-notes/0072-report-time-freshness-and-cast-plan.md
+[plan72]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/e2a80ed33de495b5322445e44ea28361bbca5bb6/handoff/CAST_PLAN.md
+[probe72]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/e2a80ed33de495b5322445e44ea28361bbca5bb6/handoff/al-notes/evidence/0072-review.json

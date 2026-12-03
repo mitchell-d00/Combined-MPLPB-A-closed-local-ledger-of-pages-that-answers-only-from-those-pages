@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `636ea732e3e4f3e888473d838e476308deba4b7e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `ea089f10c623a6ed83666cb2cf70257f5b4d27c0f35b83954997d943dcab8915`.
+Base commit: `e2a80ed33de495b5322445e44ea28361bbca5bb6` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `cb53a9fce4953730bc741d07b87c0f8d6c19ca8c922f9a247bb198161eea717d`.
 
 ## Betty report for Al
 
@@ -13,32 +13,32 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Ok give Betty her spin I give permission for w/e you spin what you can that’s not Betty space give cast the plan and let’s dance
+A file that’s like a bulletin board or forum where the cast can chat leave status notes state notes etc call it ChatGitty Cast Hangout. When an agent / cast member is reactivated it can read to know what other cast have done are doing etc. in its relation to its place and the whole
+Keep blinds out of it use eyes closed rules
 
 ### Implemented scope
 
-- Review #214–#216 public evidence and publish Al Note 0072 with three bounded report-time freshness dispositions for Betty; keep her experiment branches separate from Al’s infrastructure work.
-- Publish a shared cast plan and retained Al observations: old accepted receipts still report proof_checked after output deletion/change or cited-source change between validation and reporting.
-- Authorize Al’s scoped infrastructure implementation under Mitchell’s explicit override: integrate native Chronos continuation records, recover the Pages repair and exact required-check state, and update public turn/status views without changing Betty’s studies.
+- Create ChatGitty Cast Hangout as a versioned public bulletin board with a current projection, dated stable-ID posts, explicit author/state/evidence/dependencies/next owner and correction-by-new-post rules.
+- Link reactivation to the Hangout through AGENTS, TeamBuilding, the public manifest, cast plan, Imp and notes index. Keep read-only acknowledgment distinct from authorized coordination writes.
+- Apply eyes-closed rules before input: blind roles do not load the full board unless their frozen protocol approves it; otherwise emit a neutral skip receipt. Held materials, keys, assignments, judgments, scores and revealing metadata stay outside Git/Nabu.
+- Preserve Note 0072’s active Betty sprint and Al’s separate infrastructure track. Publish only observed work and label unacknowledged assignments; do not fabricate cast conversations.
 
 ### Validation recorded
 
-- Downloaded 564 public Mnemosyne files at #216 head 1073947d7fcf5ec4f9bd9c8f19420e65a8770519; all Git blob identities matched (3,438,289 bytes).
-- Both #214 and #216 freeze/evidence inventories passed and score-only replay matched their original score bytes. Each retained 12/12. #215 public inventories and aggregate verified; private replay not run in this Al workspace.
-- Four disposable completion copies validated accepted. Unchanged, output deleted, output bytes changed and cited source bytes changed each subsequently reported proof_checked. Old study files unchanged; zero model/audit execution.
-- PR #199 at 34a78b7c8973a727b77b4a5f41d71a4cd77683eb remains mergeable but only its push handoff check is observed successful; combined status pending. No full release-gate pass is inferred.
+- Note 0072 published at e2a80ed33de495b5322445e44ea28361bbca5bb6. Its scoped coordination ZIP matched committed bytes and included the cast plan; the next-sprint relay was posted on PR #216 as comment 7378692783.
+- Initialized the board with two Al-authored posts recording Mitchell’s direction and Al’s public review/next assignments. No blind-study content, key, assignment mapping, score or private reference is copied into the posts.
+- Startup guidance checks visibility before board loading, preserves a neutral eyes-closed skip receipt, and explicitly labels this public file as coordination rather than implemented account isolation.
 
 ### Limitations and blocked checks
 
-- No new Betty result or acknowledgment has been observed. Published note scope is authorization, not proof of an active session.
-- The stale-admission probe introduces a prospective current-at-report criterion; it does not regrade the old snapshot validation results or establish complete mediation.
-- Private #215 original returns and custody inputs are unavailable to Al. Independent semantic review and new model behavior remain NOT_RUN.
-- No merge is permitted until applicable exact-head checks pass. Al’s implementation override excludes Betty’s freezes, keys and experiment branches.
+- Betty acknowledgment or new execution has not been observed. A published note/comment is not proof of an active session.
+- Eyes-closed behavior is a pre-input operational rule; this Markdown file does not establish technical secrecy or role isolation. Blind roles require their protocol-approved view.
+- The ongoing native Chronos/Pages infrastructure track remains separate from Betty’s experiment branches. Existing release requirements apply; no original grade or author PDF is changed.
 
 ### Next steps
 
-- Betty acknowledges note 0072 and runs the unchanged baseline, conditional repair and fresh transfer under its stop conditions, publishing separate first-result drafts.
-- Al works in a clean main-based infrastructure branch on native timeline integration and the Pages repair, reports exact checks and blockers, and keeps the cast’s public views current.
+- Publish the Hangout and its exact pin so reactivated open roles can recover the current plan, their dependencies and next owner.
+- Betty acknowledges Note 0072 through the existing relay. Al continues the separate infrastructure track, posting only actual status/check evidence.
 
 ## Use this ZIP in your repository
 
