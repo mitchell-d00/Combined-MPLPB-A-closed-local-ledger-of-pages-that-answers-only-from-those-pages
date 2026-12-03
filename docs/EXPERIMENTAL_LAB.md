@@ -1,6 +1,6 @@
 # Experimental Lab
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-12-03.
 
 [MPLPB](MPLPB.md) · [Testing apparatus and evidence](TESTING_APPARATUS.md)
 · [Component map](COMPONENT_MAP.md) · [Test Index](TEST_INDEX.md)
@@ -16,7 +16,55 @@ revision and [the current handoff](../HANDOFF.md) to continue work; the
 
 [Project dependencies and packaging boundaries](RESPONSIBILITY_BOUNDARIES.md) maps the tools shared with the released product.
 
+## Concrete continuation example — the unfinished receipt audit
+
+This is a retained continuation example inside the full Combined MPLPB
+research environment. In the [#196 matched-handoff study](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/RESULTS.md),
+the LangGraph SQLite memory arm recovered and verified the current decision,
+superseded decision and open task, then stopped before producing the audit file.
+The first result stays unchanged at
+`336272229a3a359d9a0a664eb02bbda204f5e9a0`.
+
+The [untouched first return](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/evidence/memory/first-return.json)
+records three successful reads, then `finish` with `audit` as its argument.
+That is not an `audit` operation. The final response names
+`receipt-audit.json` and supplies counts, while `audit_readback` is null.
+The [runner’s dispatch and readback](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/run.py#L161-L179)
+invoke the audit separately and read the expected file only if it exists.
+Thus the missing deliverable is observable against the frozen task, rather
+than inferred from a prior conversation.
+
+| What carried forward | What the retained record shows |
+| --- | --- |
+| Decision and evidence | Exact current, historical and task records, with source revisions and verified read receipts. |
+| Open task | Audit the pinned receipt bytes, return `receipt-audit.json`, and keep publication on hold. |
+| Actual work | Three verified record reads; no audit dispatch; no file at readback. |
+| First stopping point | `finish(arg="audit")` ended navigation without invoking the audit. |
+| Next test | The pinned report proposes a separately frozen interface preflight; later host-gate studies keep their own criteria and grades. |
+
+Another session or person can open the handoff, follow it to that revision,
+inspect the recovered records against the original evidence, and determine
+where the process held and where it broke. The [frozen protocol](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/PROTOCOL.md)
+keeps exact evidence, equivalent findings and the actual deliverable separate.
+The [M note](../handoff/M_CONTINUITY.md) states Mitchell’s continuity claim;
+[Clio](clio/README.md#continuity-miss) links the retained miss to subsequent
+tests without replacing it with a retold summary.
+
+This is ordinary use of the full environment: the closed local ledger is
+surrounded by a continuation layer that preserves the first result, trace,
+open task and authorized next step for inspection. Where a step requires
+enforcement, the check belongs in code and the outcome needs separate
+readback. This entry records an actual retained case; it runs no new model
+attempt and leaves every original score at its own pin.
+
 ## Find a proposal or experiment
+
+**Checkable-continuation milestone.** The [five-switch map](clio/README.md#milestone--checkable-continuation-as-discrete-switches)
+records verified recovery, an unexecuted audit, an absent expected file,
+retention of the first result and sourced follow-up authorization. Gremlin
+attaches components and open work; the project timeline supplement preserves
+the flips and date roles. The raw-return hash and read-only reconstruction
+check make this one case inspectable without the prior session.
 
 - [Cryptid programme and current work](../evaluation/cryptid/README.md): frozen
   mechanisms, candidate repairs, retained failures and transfer limits.

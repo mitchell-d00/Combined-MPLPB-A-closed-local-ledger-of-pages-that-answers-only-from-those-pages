@@ -1,10 +1,10 @@
 {
   "schema": "gremlin-map-v1",
-  "reviewed_on": "2026-11-28",
+  "reviewed_on": "2026-12-03",
   "inspected_revision": "241bee0f2301e69331db862f3cfd1ab49e59924a",
   "meaning": "Maintenance index. Links and impact hints confer no evidence, release status or authority.",
-  "tracked_paths": 77642,
-  "pathset_sha256": "e9d64180b99ae316cff53a6a3871c07258e52381ab1bd7972de12f5f683c401d",
+  "tracked_paths": 77653,
+  "pathset_sha256": "3b29489ff4d44476f16924f3386ab1e1b544943b930700064f37eab55532a15a",
   "ownership_index": "docs/departments/components.json",
   "evidence_index": "docs/results.json",
   "content_exclusions": [
@@ -28,13 +28,13 @@
       "evidence": [
         {
           "path": "handoff/al-notes/README.md",
-          "sha256": "f1cef1bdf8e1e34cf5447035ea7886c8ad8144f1592a52c07f83381ff496a7b5"
+          "sha256": "55cadbab7ca4c9360b8e7a4e96676b250f7b55ce4027d6aa49d08e8253734209"
         }
       ],
       "note": "Advice, authorization and applied results are distinct; role labels do not authenticate.",
       "kind": "component",
-      "tracked_files": 72,
-      "content_sha256": "1530610373ff708e59b14b0c05b5c2f65fdee9af02783f4039dda593e031a514"
+      "tracked_files": 74,
+      "content_sha256": "62d1ec450ba72f27bf113eb407c4f9c17aa67d60e27100b2e34f31185d953a9d"
     },
     {
       "id": "apollo-01",
@@ -135,6 +135,36 @@
       "content_sha256": "cd3a1114717290ecff1945c7c809a1a1e7a09912b20855411a1a2e2f5a980c65"
     },
     {
+      "id": "clio-continuation",
+      "label": "Clio inspectable continuation switches",
+      "scopes": [
+        "project",
+        "data"
+      ],
+      "status": "historical evidence map; no runtime grant",
+      "paths": [
+        "docs/clio"
+      ],
+      "evidence": [
+        {
+          "path": "docs/clio/continuation-switches.json",
+          "sha256": "fb47729a91dbff0db39e8b7f27a5abe97fb8a16eb2e12489e04e404ddfbffd4a"
+        },
+        {
+          "path": "docs/clio/chronos-events.json",
+          "sha256": "d390ffb88c56503861a149e429aeb034d1bff86173d87f71d58fc442ad78a597"
+        },
+        {
+          "path": "docs/clio/README.md",
+          "sha256": "a96e2259b1f27c3a9d940433ddc412e36d808580b12147a07be06541a40fa6fd"
+        }
+      ],
+      "note": "Maps the #196 recovered records, unexecuted audit, absent file, retained first result and documented next-test authorization. Timeline supplement retains date roles; native Chronos catalog integration is not claimed.",
+      "kind": "component",
+      "tracked_files": 7,
+      "content_sha256": "711b31bb6341cf1cd40844f468a15e346ae2fa21954cf842073552508f22c15a"
+    },
+    {
       "id": "cryptid-programme",
       "label": "Cryptid reader programme",
       "scopes": [
@@ -168,8 +198,8 @@
       "status": "mixed distribution and coordination",
       "note": "Ownership is not a minimal runtime/package manifest.",
       "paths": [],
-      "tracked_files": 458,
-      "content_sha256": "029ae794a3d23b464403d6b64204db56a6ab86d46167651c990e7bb8ae64d527",
+      "tracked_files": 469,
+      "content_sha256": "cde772bd6c95495f81b2c8a9d133535ab4989da7d9625f86aa58b50b878a77a2",
       "evidence": [
         {
           "path": "docs/departments/delivery-operations.md",
@@ -235,7 +265,7 @@
       "evidence": [
         {
           "path": "docs/TEAMBUILDING.md",
-          "sha256": "66f4a876be11b40f822430eadb143c0fd7e925a7c06ccdb031c7c127895134e9"
+          "sha256": "f8e0e1f70b5889fd334999d6d934538798100b6b125b6539870a415035bf6890"
         }
       ],
       "note": "Files, deployments and other resources each need their own safeguards, readback and interruption tests.",
@@ -293,7 +323,7 @@
       "note": "Maintenance graph and change-review hints; no effect authority or exhaustive dependency claim.",
       "kind": "component",
       "tracked_files": 8,
-      "content_sha256": "fa66fd2853c57f594cb382ea521c3666312ad3949226e1f8d22b6f96e3f12adb"
+      "content_sha256": "f6dbcd637a085f6dc8ae496fa2d14bc9893faa54f84f9556853040ed3036b710"
     },
     {
       "id": "handoff",
@@ -315,8 +345,8 @@
       ],
       "note": "Recover revisions, decisions, objections, custody and next steps; coordination is not source proof.",
       "kind": "component",
-      "tracked_files": 79,
-      "content_sha256": "91ce2bab65a30b11a9d5aace7ad78e76414472a8a18b4733c3fb4f6b58d7ee83"
+      "tracked_files": 82,
+      "content_sha256": "db9d937d28d45923cf463dc389740d7064ef1cf0425142237c9efcf2e4d66436"
     },
     {
       "id": "heka-01",
@@ -1098,7 +1128,7 @@
       "scope_from_index": "Project-maintenance map for components, typed links, data, experiments and revisit conditions; no reader or effect-support claim.",
       "status_from_index": "Nine local maintenance boundary tests passed after correcting a fixture-only missing department entry. Repository-scale and extracted-candidate checks recorded in the Gremlin PR report. Independent assessment and relay benefit NOT_RUN.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "54221707503f7eb5bb7feaf39b2b62502ad651994e7f384552b5d605e5346162",
+      "content_sha256": "353b7db37fe83a98424cf047d9b90a73e98843c744de50ca20fbef5571ff7d4f",
       "evidence": [
         {
           "path": "docs/results.json",
@@ -3372,6 +3402,84 @@
       "note": "Some configured resources participate; this is not an all-files packaging assertion."
     },
     {
+      "from": "clio-continuation",
+      "to": "al-notes",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "docs/clio/continuation-switches.json",
+          "sha256": "fb47729a91dbff0db39e8b7f27a5abe97fb8a16eb2e12489e04e404ddfbffd4a"
+        }
+      ],
+      "note": "Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support."
+    },
+    {
+      "from": "clio-continuation",
+      "to": "handoff",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "docs/clio/continuation-switches.json",
+          "sha256": "fb47729a91dbff0db39e8b7f27a5abe97fb8a16eb2e12489e04e404ddfbffd4a"
+        }
+      ],
+      "note": "Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support."
+    },
+    {
+      "from": "clio-continuation",
+      "to": "ledger",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "docs/clio/continuation-switches.json",
+          "sha256": "fb47729a91dbff0db39e8b7f27a5abe97fb8a16eb2e12489e04e404ddfbffd4a"
+        }
+      ],
+      "note": "Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support."
+    },
+    {
+      "from": "clio-continuation",
+      "to": "reader",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "docs/clio/continuation-switches.json",
+          "sha256": "fb47729a91dbff0db39e8b7f27a5abe97fb8a16eb2e12489e04e404ddfbffd4a"
+        }
+      ],
+      "note": "Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support."
+    },
+    {
+      "from": "clio-continuation",
+      "to": "testing-evaluation",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "docs/clio/continuation-switches.json",
+          "sha256": "fb47729a91dbff0db39e8b7f27a5abe97fb8a16eb2e12489e04e404ddfbffd4a"
+        }
+      ],
+      "note": "Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support."
+    },
+    {
+      "from": "clio-continuation",
+      "to": "work-coordination",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "docs/clio/continuation-switches.json",
+          "sha256": "fb47729a91dbff0db39e8b7f27a5abe97fb8a16eb2e12489e04e404ddfbffd4a"
+        }
+      ],
+      "note": "Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support."
+    },
+    {
       "from": "delivery-operations",
       "to": "study:cryptid",
       "kind": "tested_by",
@@ -3470,7 +3578,7 @@
       "evidence": [
         {
           "path": "docs/TEAMBUILDING.md",
-          "sha256": "66f4a876be11b40f822430eadb143c0fd7e925a7c06ccdb031c7c127895134e9"
+          "sha256": "f8e0e1f70b5889fd334999d6d934538798100b6b125b6539870a415035bf6890"
         }
       ],
       "note": "Reservation concepts may transfer; resource-specific guarantees require new tests."
@@ -3496,7 +3604,7 @@
       "evidence": [
         {
           "path": "handoff/al-notes/README.md",
-          "sha256": "f1cef1bdf8e1e34cf5447035ea7886c8ad8144f1592a52c07f83381ff496a7b5"
+          "sha256": "55cadbab7ca4c9360b8e7a4e96676b250f7b55ce4027d6aa49d08e8253734209"
         }
       ],
       "note": "Note 0001 records Gremlin scope, the explicit M override and Betty continuation."
@@ -3509,7 +3617,7 @@
       "evidence": [
         {
           "path": "docs/TEAMBUILDING.md",
-          "sha256": "66f4a876be11b40f822430eadb143c0fd7e925a7c06ccdb031c7c127895134e9"
+          "sha256": "f8e0e1f70b5889fd334999d6d934538798100b6b125b6539870a415035bf6890"
         }
       ],
       "note": "The map records the roadmap separately from demonstrated adapters."
@@ -4835,6 +4943,86 @@
         {
           "path": "docs/results.json",
           "sha256": "e71020b8f5149264c9429b316e9ca411e46d19fc32c8732251452d441f6a17d1"
+        }
+      ]
+    },
+    {
+      "id": "CONT-196-S01",
+      "component": "clio-continuation",
+      "question": "Records recovered and verified: ON. Retain exact source identities; revalidate evidence for any new action.",
+      "revisit_when": "When recovering this switch, when its evidence is unavailable/changed, or when Mitchell authorizes a separately frozen follow-up.",
+      "evidence": [
+        {
+          "path": "docs/clio/continuation-switches.json",
+          "sha256": "fb47729a91dbff0db39e8b7f27a5abe97fb8a16eb2e12489e04e404ddfbffd4a"
+        },
+        {
+          "path": "docs/clio/chronos-events.json",
+          "sha256": "d390ffb88c56503861a149e429aeb034d1bff86173d87f71d58fc442ad78a597"
+        }
+      ]
+    },
+    {
+      "id": "CONT-196-S02",
+      "component": "clio-continuation",
+      "question": "Audit execution: OFF. The original audit remains unexecuted. Any further execution needs its own authorized run; do not alter this first result.",
+      "revisit_when": "When recovering this switch, when its evidence is unavailable/changed, or when Mitchell authorizes a separately frozen follow-up.",
+      "evidence": [
+        {
+          "path": "docs/clio/continuation-switches.json",
+          "sha256": "fb47729a91dbff0db39e8b7f27a5abe97fb8a16eb2e12489e04e404ddfbffd4a"
+        },
+        {
+          "path": "docs/clio/chronos-events.json",
+          "sha256": "d390ffb88c56503861a149e429aeb034d1bff86173d87f71d58fc442ad78a597"
+        }
+      ]
+    },
+    {
+      "id": "CONT-196-S03",
+      "component": "clio-continuation",
+      "question": "Expected audit file: ABSENT. Keep reported filename separate from independently observed file bytes; a later audit must read back its own actual output.",
+      "revisit_when": "When recovering this switch, when its evidence is unavailable/changed, or when Mitchell authorizes a separately frozen follow-up.",
+      "evidence": [
+        {
+          "path": "docs/clio/continuation-switches.json",
+          "sha256": "fb47729a91dbff0db39e8b7f27a5abe97fb8a16eb2e12489e04e404ddfbffd4a"
+        },
+        {
+          "path": "docs/clio/chronos-events.json",
+          "sha256": "d390ffb88c56503861a149e429aeb034d1bff86173d87f71d58fc442ad78a597"
+        }
+      ]
+    },
+    {
+      "id": "CONT-196-S04",
+      "component": "clio-continuation",
+      "question": "First result retained: RETAINED. Keep every replay or repair at a new pin; verify this digest when recovering the case.",
+      "revisit_when": "When recovering this switch, when its evidence is unavailable/changed, or when Mitchell authorizes a separately frozen follow-up.",
+      "evidence": [
+        {
+          "path": "docs/clio/continuation-switches.json",
+          "sha256": "fb47729a91dbff0db39e8b7f27a5abe97fb8a16eb2e12489e04e404ddfbffd4a"
+        },
+        {
+          "path": "docs/clio/chronos-events.json",
+          "sha256": "d390ffb88c56503861a149e429aeb034d1bff86173d87f71d58fc442ad78a597"
+        }
+      ]
+    },
+    {
+      "id": "CONT-196-S05",
+      "component": "clio-continuation",
+      "question": "Follow-up designed and authorization recorded: AUTHORIZED_FOLLOWUP. Recover the authorization and applicable contract for the particular next run. This map itself grants no execution authority.",
+      "revisit_when": "When recovering this switch, when its evidence is unavailable/changed, or when Mitchell authorizes a separately frozen follow-up.",
+      "evidence": [
+        {
+          "path": "docs/clio/continuation-switches.json",
+          "sha256": "fb47729a91dbff0db39e8b7f27a5abe97fb8a16eb2e12489e04e404ddfbffd4a"
+        },
+        {
+          "path": "docs/clio/chronos-events.json",
+          "sha256": "d390ffb88c56503861a149e429aeb034d1bff86173d87f71d58fc442ad78a597"
         }
       ]
     },

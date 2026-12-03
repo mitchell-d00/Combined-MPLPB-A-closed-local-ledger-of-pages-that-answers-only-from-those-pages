@@ -6,9 +6,9 @@ Imp maps research turns among players, collaborators and the built-in cast.
 Each acknowledged handoff and checked return adds a pinned connection while
 earlier states stay recoverable.
 
-**Next turn: Betty; authorized, awaiting acknowledgment.** This is a manual
+**Next turn: Al; Betty’s return received, awaiting evidence review.** This is a manual
 coordination snapshot, not live agent telemetry. Last reconciled:
-2026-12-03 01:23 UTC. The public [Nabu turn tracker][tracker] connects this
+2026-12-03 10:02 UTC. The public [Nabu turn tracker][tracker] connects this
 record to Use/Shamash, Experiment/Enki, Look/Nabu and Method/Nisaba.
 
 | Current state | Record |
@@ -18,12 +18,12 @@ record to Use/Shamash, Experiment/Enki, Look/Nabu and Method/Nisaba.
 | Last checked return | [#211 at cc67fcec][checked]: 2/2 fresh first attempts. Ready selected one verified audit (4 verified, 2 unresolved); missing closed blocked with hold and zero writes. Both foreign receipts rejected. |
 | Review basis | 63 current and 134 retained manifest entries checked; both new score outputs reproduced byte for byte; all seven raw model actions matched dispatch. Ready file digest and 4/2 receipt counts independently checked; hosted handoff passed at cc67fcec. No model rerun. |
 | Earlier grade | [#209 at 61ed4d5c][last] remains 1/2 under its frozen last-task-read criterion; 17/17 retained preservation was not re-executed. |
-| New authorized assignment | [Al Note 0069](al-notes/0069-autonomous-citation-proof-sprint.md): three autonomous citation-proof dispositions. Authorized, awaiting acknowledgment; no human relay or new model call. |
+| Latest reported return | Note 0069: [#216](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/216) at `1073947d7fcf5ec4f9bd9c8f19420e65a8770519` reports #214–#216 completed and Betty stopped. The public report is received; independent grade/replay by this Al remains pending. |
 
-**Expected next handoff:** Mitchell relays the note pin once; Betty acknowledges
-it and completes three pass-gated dispositions without further human relay.
-She publishes each first result and stops at the first failed prerequisite or
-technical blocker, or after all three. No fresh subject/judge task is queued.
+**Expected next handoff:** Al recovers the frozen #214–#216 evidence before
+grading. Mitchell decides any new experiment. This history and overview update
+assigns no Betty spin. The previous awaiting-acknowledgment snapshot remains in
+Git history; #216’s 01:52:10 UTC report is later than that recorded state.
 
 **Latest semantic result (reported):** #212 closeout retains 6/6 judgments and
 4/6 exact citation sets. Betty's later read-only diagnosis distinguishes valid
@@ -43,7 +43,8 @@ separate from the last independently checked model integration in #211.
 | Betty → Al → Mitchell | Checked #211 | Ready audit and missing closure verified; original grades retained. |
 | Mitchell → Al → Betty | Note 0068 | Acknowledged and subsequently closed out through the reported attachment relay and authorized reveal in #212 comments. |
 | Betty → Al | #212 citation diagnosis | Public read-only diagnosis received; original grade unchanged. |
-| Mitchell → Al → Betty | Note 0069 | Autonomous sprint authorized; awaiting acknowledgment. |
+| Mitchell → Al → Betty | Note 0069 | Exact note acknowledged in #214–#216; completed return reported in #216. |
+| Betty → Al | #216 morning report | Received at its exact source pin; evidence review pending. |
 
 ## The players and the cast
 
@@ -55,6 +56,15 @@ hold a proposed path, Argus can check freshness, and Tartarus can govern a
 blind turn. Shamash, Enki, Nabu and Nisaba provide the Use, Experiment, Look
 and Method routes. A named route or proposal is not evidence of an active
 agent or completed tool call. Follow the [cast guide][cast] and exact receipts.
+
+## Several views check continuation
+
+Imp shows whose turn it is. Chronos shows event order and date roles. Gremlin
+shows dependencies. [Clio](../docs/clio/README.md) explains changes and recorded
+reasons. The earlier Imp card and later #216 report exposed a stale projection
+through their timestamps and pins. Al reconciled them without erasing the
+earlier state. Multiple views offer recovery routes; agreement between views
+still needs to lead back to evidence.
 
 ## Eyes and freshness
 

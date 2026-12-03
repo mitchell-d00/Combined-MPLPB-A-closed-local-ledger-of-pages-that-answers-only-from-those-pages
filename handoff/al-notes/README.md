@@ -577,3 +577,9 @@ fresh deterministic transfer. No subject/judge relay or new model call is needed
 TeamBuilding route for Al, Betty, Outside and the cast. It separates external
 harnesses, prompt treatments, native target execution and unavailable adapters,
 with pinned scope, inventories, runners and effect-readback limits.
+
+[Note 0071](0071-clio-and-checkable-continuity.md) makes the full Combined
+MPLPB environment explicit and introduces Clio’s history from PR #1. The
+[M continuity note](../M_CONTINUITY.md) preserves Mitchell’s exact claim.
+Clio indexes all 215 PRs through #216, 39 discussion comments and prior
+Al Notes 0001–0070, including the recovered original 0003 from #119.

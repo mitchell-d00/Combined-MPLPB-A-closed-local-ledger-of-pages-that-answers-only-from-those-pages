@@ -1,6 +1,6 @@
 # Documentation index
 
-Last reviewed: 2026-11-26.
+Last reviewed: 2026-12-03.
 
 Start with the [browser or terminal example](../README.md#try-it-in-30-seconds).
 Use [MPLPB tools](TOOL_DIRECTORY.md) for application tasks or the [Test Index for humans and AI](TEST_INDEX.md)
@@ -17,6 +17,10 @@ retain separate authority labels. Combined MPLPB is a technical case study, stil
 being tested, not proven world-first.
 
 ## Three entry areas
+
+Start with [the full Combined MPLPB environment](COMBINED_MPLPB.md) and
+[Clio’s evolution map from PR #1](clio/README.md) for the relationship between
+source answering, the laboratory and recoverable continuation.
 
 Start with [MPLPB](MPLPB.md), [Experimental Lab](EXPERIMENTAL_LAB.md), or
 [Testing and Training Apparatus](TESTING_APPARATUS.md). The [component map](COMPONENT_MAP.md)

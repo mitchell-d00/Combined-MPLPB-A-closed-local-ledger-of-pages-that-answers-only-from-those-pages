@@ -4,6 +4,12 @@ Last reviewed: 2026-12-03.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
+[Combined MPLPB](COMBINED_MPLPB.md) includes the closed local ledger, laboratory
+and continuation environment. [Clio](clio/README.md) maps their evolution from
+PR #1, including pinned Al/Betty handoffs and retained failed branches.
+Mitchell’s [M note](../handoff/M_CONTINUITY.md) states the claim: another session
+can check what carried forward, what was lost and what actually got done.
+
 Betty and Al name work steps in the TeamBuilding pipeline. Use your normal
 assistant capabilities and follow the maintainer’s direction. Each step
 operates with the tools and permissions available to that session.

@@ -1,11 +1,14 @@
-# MPLPB
+# Combined MPLPB
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-12-03.
 
-MPLPB keeps a local collection of documents and answers supported questions from
-their text. Each supported claim points back to a source passage. It is useful
-for checking a small archive, keeping revisions, and seeing what your documents
-leave unresolved.
+Combined MPLPB is a closed local ledger of pages that answers only from those
+pages, extended into a full research and continuity environment. Its finite
+reader checks source passages and revisions; the surrounding laboratory, maps,
+timelines, work coordination and versioned handoffs preserve how the system
+is tested, repaired and resumed. [The full environment and a continuation example](docs/COMBINED_MPLPB.md)
+· [Clio — evolution from PR #1](docs/clio/README.md)
+· [M note — what continuity claims](handoff/M_CONTINUITY.md)
 
 [Open the browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/)
 · [Installation choices](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md)
