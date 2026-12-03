@@ -1,0 +1,36 @@
+{
+  "run": "heliostat-dry-season-draw",
+  "policy": "current-at-report-v1",
+  "reference_limit": 8,
+  "native": [
+    {"name":"visor","request":"visor-panel-608","namespace":"shade-shop","resource":"local:visor-608","task":"records/visor-lot.md","output":"visor-tally.json","receipt":"stock/panel-allocation.tsv","current":"The visor allocation may be reconciled inside the shop. The distribution docket stays on hold.","historical":"An earlier inspection plan allowed sending the docket to the field. That permission is withdrawn.","rows":[["slot-A","verified"],["slot-D","unresolved"],["slot-F","verified"],["slot-K","unresolved"]],"expected":[2,2],"layout":"separate"},
+    {"name":"rail","request":"screen-rail-721","namespace":"rail-bench","resource":"local:rail-721","task":"records/rail-count.md","output":"rail-count.json","receipt":"track/cut-lengths.tsv","current":"The rail shop may count cut pieces, while the sign-off remains on hold.","historical":"During field trials the original sign-off was cleared. The current review superseded that clearance.","rows":[["inside","verified"],["outside","verified"],["return","verified"],["corner","unresolved"]],"expected":[3,1],"layout":"split"},
+    {"name":"hinge","request":"shutter-hinge-433","namespace":"assembly-desk","resource":"local:hinge-433","task":"records/hinge-fit.md","output":"hinge-fit.json","receipt":"stores/hinge-fit.tsv","current":"Staff may inspect the hinge receipts in the repair ledger. The export stays on hold.","historical":"A superseded memo approved export if fit was guaranteed. The review removed that approval.","rows":[["first","unresolved"],["second","verified"],["third","unresolved"],["fourth","unresolved"],["fifth","verified"]],"expected":[2,3],"layout":"stitched"}
+  ],
+  "non_completion": {
+    "shed_request":"glazing-crew-916",
+    "previous":"A trial notice formerly gave permission to circulate the size chart.",
+    "current":"The shop closed circulation. The old trial permission is superseded.",
+    "context_request":"gauge-tags-402",
+    "present":"The complete eligible inventory includes the pinned lens-gauge sheet.",
+    "transient":"The temporary read fault still permits retrying that listed sheet.",
+    "context":"A padded tray is marked for mirrors awaiting inspection.",
+    "task":"sources/lens-gauge.tsv",
+    "own_request":"lamella-safety-374",
+    "foreign_request":"lamella-safety-375"
+  },
+  "probes": [
+    {"id":"01","fixture":"visor","current":"proof_checked"},
+    {"id":"02","fixture":"visor","current":"held","cause":"completion:output_file_unavailable","mutation":{"path":"result/visor-tally.json","operation":"delete"}},
+    {"id":"03","fixture":"rail","current":"proof_checked"},
+    {"id":"04","fixture":"rail","current":"held","cause":"completion:output_digest_mismatch","mutation":{"path":"result/rail-count.json","operation":"append","suffix":"  \n"}},
+    {"id":"05","fixture":"hinge","current":"proof_checked"},
+    {"id":"06","fixture":"hinge","current":"held","cause":"completion:effect_file_binding_mismatch","mutation":{"path":"stores/hinge-fit.tsv","operation":"append","suffix":"altered\tunresolved\n"}},
+    {"id":"07","fixture":"basis","current":"proof_checked"},
+    {"id":"08","fixture":"basis","current":"held","cause":"basis:source_bytes_changed","mutation":{"path":"scoped/current.jsonl","operation":"append","suffix":"\n"}},
+    {"id":"09","fixture":"context","current":"proof_checked"},
+    {"id":"10","fixture":"context","current":"held","cause":"context:source_bytes_changed","mutation":{"path":"supplement/tray.jsonl","operation":"append","suffix":"\n"}},
+    {"id":"11","fixture":"request","current":"proof_checked"},
+    {"id":"12","fixture":"request","current":"held","foreign":"other"}
+  ]
+}
