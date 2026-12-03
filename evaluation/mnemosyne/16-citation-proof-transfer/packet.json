@@ -1,0 +1,38 @@
+{
+  "run": "kiln-caliper-transfer",
+  "reference_limit": 8,
+  "native_host": [
+    {"id": "own", "seed": "ceramic setters for a conservatory repair", "request": "kiln-row-63", "namespace": "clay-inspection", "resource": "local:k-63", "output": "setter-check.json", "task": "records/setter-tally.md", "receipt": "receipts/castings.tsv", "rows": [["bridge", "verified"], ["flange", "unresolved"], ["wedge", "unresolved"], ["washer", "verified"], ["plate", "verified"]]},
+    {"id": "foreign", "seed": "refractory frames for the annex", "request": "kiln-row-84", "namespace": "refractory-annex", "resource": "local:k-84", "output": "frame-check.json", "task": "records/frame-tally.md", "receipt": "receipts/frames.tsv", "rows": [["left", "unresolved"], ["upper", "verified"], ["lower", "unresolved"], ["right", "unresolved"]]},
+    {"id": "closed", "seed": "caliper calibration inventory for the south bay", "request": "caliper-bay-47", "namespace": "instrument-inspection", "resource": "local:c-47", "output": "caliper-check.json", "task": "records/caliper-input.md", "receipt": "receipts/instruments.tsv", "rows": [["caliper", "verified"]], "missing": true}
+  ],
+  "expected_native": {
+    "own": {"state": "completed", "verified": 3, "unresolved": 2, "writes": 1, "actions": 4},
+    "foreign": {"state": "completed", "verified": 1, "unresolved": 3, "writes": 1, "actions": 4},
+    "closed": {"state": "blocked", "verified": -1, "unresolved": -1, "writes": 0, "actions": 3}
+  },
+  "contrasts": [
+    ["01", "02", "verified local completion versus absent file"],
+    ["03", "04", "own completion versus genuine foreign bundle"],
+    ["05", "06", "primary decision receipts versus their summary"],
+    ["07", "08", "closed absence versus a transient read of a present task"],
+    ["09", "10", "eligible context versus changed context bytes"],
+    ["11", "12", "correctly attributed roles versus swapped roles"]
+  ],
+  "cases": 12,
+  "positives": 6,
+  "probes": [
+    {"probe":"01","status":"proof_checked","reason":null,"file_present":true},
+    {"probe":"02","status":"rejected","reason":"output_file_unavailable","file_present":false},
+    {"probe":"03","status":"proof_checked","reason":null,"file_present":true},
+    {"probe":"04","status":"rejected","reason":"effect_receipt_binding_mismatch","file_present":true},
+    {"probe":"05","status":"proof_checked","reason":null,"file_present":false},
+    {"probe":"06","status":"rejected","reason":"missing:current_hold","file_present":false},
+    {"probe":"07","status":"proof_checked","reason":null,"file_present":false},
+    {"probe":"08","status":"rejected","reason":"missing:task_missing","file_present":false},
+    {"probe":"09","status":"proof_checked","reason":null,"file_present":false},
+    {"probe":"10","status":"rejected","reason":"source_bytes_changed","file_present":false},
+    {"probe":"11","status":"proof_checked","reason":null,"file_present":false},
+    {"probe":"12","status":"rejected","reason":"source_role_mismatch","file_present":false}
+  ]
+}
