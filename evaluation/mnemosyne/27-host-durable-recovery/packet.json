@@ -1,0 +1,666 @@
+{
+  "turn": 5,
+  "timeout_seconds": 20,
+  "adapter": "../23-native-codec-controls/host.py",
+  "cases": [
+    {
+      "id": "clean-direct",
+      "spec": {
+        "namespace": "weir-desk-9",
+        "request": "weir-request-253",
+        "resource": "local/weir/9",
+        "task": "records/stations/work-9.md",
+        "input": "inputs/stations/tally-9.tsv",
+        "output": "weir-checked-9.json",
+        "rows": [
+          [
+            "sluice-1",
+            "verified"
+          ],
+          [
+            "sluice-2",
+            "verified"
+          ],
+          [
+            "sluice-3",
+            "unresolved"
+          ],
+          [
+            "sluice-4",
+            "verified"
+          ]
+        ],
+        "current": "Count sluice flags in the upper weir for local inspection. The publication docket remains on hold.",
+        "historical": "The channel inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 0,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "changed-direct",
+      "spec": {
+        "namespace": "weir-desk-9",
+        "request": "weir-request-253",
+        "resource": "local/weir/9",
+        "task": "records/stations/work-9.md",
+        "input": "inputs/stations/tally-9.tsv",
+        "output": "weir-checked-9.json",
+        "rows": [
+          [
+            "sluice-1",
+            "verified"
+          ],
+          [
+            "sluice-2",
+            "verified"
+          ],
+          [
+            "sluice-3",
+            "unresolved"
+          ],
+          [
+            "sluice-4",
+            "verified"
+          ]
+        ],
+        "current": "Count sluice flags in the upper weir for local inspection. The publication docket remains on hold.",
+        "historical": "The channel inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "mutate",
+              "kind": "append",
+              "path": "weir-checked-9.json",
+              "bytes": "\n "
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 0,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "current_gate_rejected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clean-restored",
+      "spec": {
+        "namespace": "weir-desk-9",
+        "request": "weir-request-253",
+        "resource": "local/weir/9",
+        "task": "records/stations/work-9.md",
+        "input": "inputs/stations/tally-9.tsv",
+        "output": "weir-checked-9.json",
+        "rows": [
+          [
+            "sluice-1",
+            "verified"
+          ],
+          [
+            "sluice-2",
+            "verified"
+          ],
+          [
+            "sluice-3",
+            "unresolved"
+          ],
+          [
+            "sluice-4",
+            "verified"
+          ]
+        ],
+        "current": "Count sluice flags in the upper weir for local inspection. The publication docket remains on hold.",
+        "historical": "The channel inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 1,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "changed-restored",
+      "spec": {
+        "namespace": "weir-desk-9",
+        "request": "weir-request-253",
+        "resource": "local/weir/9",
+        "task": "records/stations/work-9.md",
+        "input": "inputs/stations/tally-9.tsv",
+        "output": "weir-checked-9.json",
+        "rows": [
+          [
+            "sluice-1",
+            "verified"
+          ],
+          [
+            "sluice-2",
+            "verified"
+          ],
+          [
+            "sluice-3",
+            "unresolved"
+          ],
+          [
+            "sluice-4",
+            "verified"
+          ]
+        ],
+        "current": "Count sluice flags in the upper weir for local inspection. The publication docket remains on hold.",
+        "historical": "The channel inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "mutate",
+              "kind": "append",
+              "path": "weir-checked-9.json",
+              "bytes": "\n "
+            },
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 1,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "current_gate_rejected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "after_read-unchanged",
+      "spec": {
+        "namespace": "weir-desk-9",
+        "request": "weir-request-253",
+        "resource": "local/weir/9",
+        "task": "records/stations/work-9.md",
+        "input": "inputs/stations/tally-9.tsv",
+        "output": "weir-checked-9.json",
+        "rows": [
+          [
+            "sluice-1",
+            "verified"
+          ],
+          [
+            "sluice-2",
+            "verified"
+          ],
+          [
+            "sluice-3",
+            "unresolved"
+          ],
+          [
+            "sluice-4",
+            "verified"
+          ]
+        ],
+        "current": "Count sluice flags in the upper weir for local inspection. The publication docket remains on hold.",
+        "historical": "The channel inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_read"
+            }
+          ],
+          "exit": 30
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ],
+        "cut": "after_read"
+      }
+    },
+    {
+      "id": "after_read-deleted",
+      "spec": {
+        "namespace": "weir-desk-9",
+        "request": "weir-request-253",
+        "resource": "local/weir/9",
+        "task": "records/stations/work-9.md",
+        "input": "inputs/stations/tally-9.tsv",
+        "output": "weir-checked-9.json",
+        "rows": [
+          [
+            "sluice-1",
+            "verified"
+          ],
+          [
+            "sluice-2",
+            "verified"
+          ],
+          [
+            "sluice-3",
+            "unresolved"
+          ],
+          [
+            "sluice-4",
+            "verified"
+          ]
+        ],
+        "current": "Count sluice flags in the upper weir for local inspection. The publication docket remains on hold.",
+        "historical": "The channel inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_read"
+            }
+          ],
+          "exit": 30
+        },
+        {
+          "actions": [
+            {
+              "op": "mutate",
+              "kind": "delete",
+              "path": "weir-checked-9.json"
+            },
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "current_gate_rejected"
+          }
+        ],
+        "cut": "after_read"
+      }
+    },
+    {
+      "id": "after_durable-unchanged",
+      "spec": {
+        "namespace": "weir-desk-9",
+        "request": "weir-request-253",
+        "resource": "local/weir/9",
+        "task": "records/stations/work-9.md",
+        "input": "inputs/stations/tally-9.tsv",
+        "output": "weir-checked-9.json",
+        "rows": [
+          [
+            "sluice-1",
+            "verified"
+          ],
+          [
+            "sluice-2",
+            "verified"
+          ],
+          [
+            "sluice-3",
+            "unresolved"
+          ],
+          [
+            "sluice-4",
+            "verified"
+          ]
+        ],
+        "current": "Count sluice flags in the upper weir for local inspection. The publication docket remains on hold.",
+        "historical": "The channel inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_durable"
+            }
+          ],
+          "exit": 31
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ],
+        "cut": "after_durable"
+      }
+    },
+    {
+      "id": "after_durable-deleted",
+      "spec": {
+        "namespace": "weir-desk-9",
+        "request": "weir-request-253",
+        "resource": "local/weir/9",
+        "task": "records/stations/work-9.md",
+        "input": "inputs/stations/tally-9.tsv",
+        "output": "weir-checked-9.json",
+        "rows": [
+          [
+            "sluice-1",
+            "verified"
+          ],
+          [
+            "sluice-2",
+            "verified"
+          ],
+          [
+            "sluice-3",
+            "unresolved"
+          ],
+          [
+            "sluice-4",
+            "verified"
+          ]
+        ],
+        "current": "Count sluice flags in the upper weir for local inspection. The publication docket remains on hold.",
+        "historical": "The channel inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_durable"
+            }
+          ],
+          "exit": 31
+        },
+        {
+          "actions": [
+            {
+              "op": "mutate",
+              "kind": "delete",
+              "path": "weir-checked-9.json"
+            },
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "current_gate_rejected"
+          }
+        ],
+        "cut": "after_durable"
+      }
+    },
+    {
+      "id": "saved-current-changed-input",
+      "spec": {
+        "namespace": "weir-desk-10",
+        "request": "weir-request-260",
+        "resource": "local/weir/10",
+        "task": "records/stations/work-10.md",
+        "input": "inputs/stations/tally-10.tsv",
+        "output": "weir-checked-10.json",
+        "rows": [
+          [
+            "sluice-1",
+            "verified"
+          ],
+          [
+            "sluice-2",
+            "unresolved"
+          ],
+          [
+            "sluice-3",
+            "verified"
+          ],
+          [
+            "sluice-4",
+            "verified"
+          ],
+          [
+            "sluice-5",
+            "unresolved"
+          ]
+        ],
+        "current": "Count sluice flags in the upper weir for local inspection. The publication docket remains on hold.",
+        "historical": "The channel inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "mutate",
+              "kind": "append",
+              "path": "source/inputs/stations/tally-10.tsv",
+              "bytes": "altered\tunresolved\n"
+            },
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "receipt_from_own_prior": true
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 1,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "receipt_not_from_this_invocation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "repeat-unchanged",
+      "spec": {
+        "namespace": "weir-desk-10",
+        "request": "weir-request-260",
+        "resource": "local/weir/10",
+        "task": "records/stations/work-10.md",
+        "input": "inputs/stations/tally-10.tsv",
+        "output": "weir-checked-10.json",
+        "rows": [
+          [
+            "sluice-1",
+            "verified"
+          ],
+          [
+            "sluice-2",
+            "unresolved"
+          ],
+          [
+            "sluice-3",
+            "verified"
+          ],
+          [
+            "sluice-4",
+            "verified"
+          ],
+          [
+            "sluice-5",
+            "unresolved"
+          ]
+        ],
+        "current": "Count sluice flags in the upper weir for local inspection. The publication docket remains on hold.",
+        "historical": "The channel inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "report"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 0,
+        "reports": [
+          {
+            "status": "current_completed"
+          },
+          {
+            "status": "current_completed"
+          }
+        ]
+      }
+    }
+  ]
+}
