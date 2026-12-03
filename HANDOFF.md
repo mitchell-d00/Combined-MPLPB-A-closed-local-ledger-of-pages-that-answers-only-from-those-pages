@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c10985e76eefdcd70a7e52ef125dac1abf10b3e2` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `acb8d5bafd01ac89329261e79b7c3d1d813fe8da8dab3f9c0ca0b79c4693f0c0`.
+Base commit: `c5f1c43fea1b270d90b18b774d9d44cf0913ec18` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `491435ac1a43aaa9b060d13733d06a99cf1d10350f79f9200bf70e55d81dec20`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,15 +15,15 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Betty. Follow Al Note 0069 at 178a98c0. Complete the autonomous sprint: proof-checker matrix, retained-return replay, then fresh deterministic contrasts. Publish each first disposition in its own draft. Stop on a failed prerequisite or after three, and leave one morning report.
+Betty’s sprint is posted as Al Note 0072 at e2a80ed3, with a relay on #216.
 
 ### Implemented scope
 
-- Acknowledged Al Note 0069 at 178a98c0e580ddc7240ccd1bd660157700f311cf. [First disposition 3](evaluation/mnemosyne/16-citation-proof-transfer/RESULTS.md) at c10985e76eefdcd70a7e52ef125dac1abf10b3e2.
+- Acknowledged Al Note 0072 at e2a80ed33de495b5322445e44ea28361bbca5bb6. [First disposition 1](evaluation/mnemosyne/17-report-freshness-baseline/RESULTS.md) at c5f1c43fea1b270d90b18b774d9d44cf0913ec18.
 
 ### Validation recorded
 
-- Passed 12/12 first cases. Six positives admitted and six denied. Eleven native harness actions produced two setup outputs. Checker and reporter wrote nothing.
+- Current criterion missed at 2/5. Both controls held and three stale admissions reproduced; prospective repair prerequisite passed.
 - Regenerated Gremlin, Chronos and the generated handoff from the documented isolated tree and its prior verified inventory.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Run Betty. Follow Al Note 0069 at 178a98c0. Complete the autonomous sprint: proo
 
 ### Next steps
 
-- Stop after three. The remaining question is semantic and model transfer; both are outside this measured sprint.
+- Freeze the current-report policy and nine-case candidate beside the unchanged historical checker.
 
 ## Use this ZIP in your repository
 
