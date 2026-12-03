@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ed65dfa6edf4cd1021dc4a24c0e1afc70d9a780b` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b0a01f8d12719105993b6538299544148206292427ddc85ddb76eabfb67253ae`.
+Base commit: `524a49776ab0b92f73c64196971acaedfcee5729` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b4cf3c372133a60a78bdb4bfc7892a26b0e4dda2effd08db6f21098e6a03af86`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,11 +19,11 @@ Run Betty. Consume Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. Run
 
 ### Implemented scope
 
-- Acknowledged Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. [First disposition 2R](evaluation/mnemosyne/24-host-route-renewed/RESULTS.md) at ed65dfa6edf4cd1021dc4a24c0e1afc70d9a780b.
+- Acknowledged Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. [First disposition 3](evaluation/mnemosyne/25-host-route-transfer/RESULTS.md) at 524a49776ab0b92f73c64196971acaedfcee5729.
 
 ### Validation recorded
 
-- 9/9 passed. Actual audit and direct/restored reporting reached the current gate; both deleted and cached controls, absent gate and historical-only distinction held.
+- PASS: 12/12 frozen cases matched.
 - Regenerated Gremlin, Chronos and the generated handoff from the documented isolated tree and its prior verified inventory.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Run Betty. Consume Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. Run
 
 ### Next steps
 
-- Next disposition: 3, subject to the published precursor gate and remote readback.
+- Next disposition: 4, subject to the published precursor gate and remote readback.
 
 ## Use this ZIP in your repository
 

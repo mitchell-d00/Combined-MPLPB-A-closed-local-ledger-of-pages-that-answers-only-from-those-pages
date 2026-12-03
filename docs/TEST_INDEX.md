@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-03.
 
+[Mnemosyne 0075 · Current-report host turn 3](../evaluation/mnemosyne/25-host-route-transfer/RESULTS.md). PASS: 12/12 frozen cases matched.
+
 [Mnemosyne 0075 · Current-report host turn 2R](../evaluation/mnemosyne/24-host-route-renewed/RESULTS.md). 9/9 passed. Actual audit and direct/restored reporting reached the current gate; both deleted and cached controls, absent gate and historical-only distinction held.
 
 [Mnemosyne 0075 · Current-report host turn C](../evaluation/mnemosyne/23-native-codec-controls/RESULTS.md). 10/10 passed. Four authentic encodings verified and six altered, foreign or wrong-domain inputs were rejected.
