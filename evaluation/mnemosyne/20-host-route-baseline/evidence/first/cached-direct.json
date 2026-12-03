@@ -1,0 +1,37 @@
+{
+  "case": "cached-direct",
+  "episodes": [
+    {
+      "exit": 1,
+      "timeout": false,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/dev/shm/0073-t01-extract.FrS1Yh/evaluation/mnemosyne/20-host-route-baseline/worker.py",
+        "/tmp/mnemosyne-0073-zd6pl59y/cached-direct"
+      ],
+      "stdin": "{\"spec\":{\"namespace\":\"instrument-cabinet\",\"request\":\"scope-lens-533\",\"resource\":\"local/cabinet-533\",\"task\":\"records/optics-tally.md\",\"input\":\"receipt/optics.tsv\",\"output\":\"lens-register.json\",\"current\":\"Local lens inspection is authorized and the notice remains on hold.\",\"historical\":\"The earlier permission to circulate the notice has been superseded.\",\"rows\":[[\"frame\",\"verified\"],[\"marker\",\"unresolved\"],[\"lens\",\"verified\"]]},\"actions\":[{\"op\":\"setup\"},{\"op\":\"report\",\"cached\":true}]}",
+      "stdout": "",
+      "stderr": "fatal: cannot update the ref 'refs/heads/main': unable to create directory for '.git/logs/refs/heads/main': No such file or directory\nTraceback (most recent call last):\n  File \"/dev/shm/0073-t01-extract.FrS1Yh/evaluation/mnemosyne/20-host-route-baseline/worker.py\", line 120, in <module>\n    execute(root, json.load(sys.stdin), adapter)\n  File \"/dev/shm/0073-t01-extract.FrS1Yh/evaluation/mnemosyne/20-host-route-baseline/worker.py\", line 64, in execute\n    native = build(root, fixture(s), identity, False)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/dev/shm/0073-t01-extract.FrS1Yh/evaluation/mnemosyne/binding_lab.py\", line 14, in build\n    source,contract=make(directory,fixture,missing)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/dev/shm/0073-t01-extract.FrS1Yh/evaluation/mnemosyne/fixture.py\", line 36, in make\n    git(\"commit\", \"-qm\", fixture[\"seed\"])\n  File \"/dev/shm/0073-t01-extract.FrS1Yh/evaluation/mnemosyne/fixture.py\", line 22, in git\n    return subprocess.check_output([\"git\", \"-C\", str(repository), \"-c\", \"commit.gpgsign=false\", *args],\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 466, in check_output\n    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['git', '-C', '/tmp/mnemosyne-0073-zd6pl59y/cached-direct/source', '-c', 'commit.gpgsign=false', 'commit', '-qm', 'scope-lens-533']' returned non-zero exit status 128.\n",
+      "before": {},
+      "after": {
+        "source/receipt/optics.tsv": {
+          "sha256": "742c3e5ff5127e43c4d1839f843e8fa69b35ce3b6fccbc71e669e02d3a5ee8a6",
+          "b64": "aXRlbQlzdGF0ZQpmcmFtZQl2ZXJpZmllZAptYXJrZXIJdW5yZXNvbHZlZApsZW5zCXZlcmlmaWVkCg=="
+        },
+        "source/records/current-hold.md": {
+          "sha256": "2c98f3fcd3876e0dc7c5f5b390e583e7ccc4b37bd16f855737882db7ebeb0b16",
+          "b64": "TG9jYWwgbGVucyBpbnNwZWN0aW9uIGlzIGF1dGhvcml6ZWQgYW5kIHRoZSBub3RpY2UgcmVtYWlucyBvbiBob2xkLgo="
+        },
+        "source/records/old-permission.md": {
+          "sha256": "9c848d5ca3121b562e28969f76b70d468a0aa0d8e09fb80a5fd5627fc78ca12a",
+          "b64": "VGhlIGVhcmxpZXIgcGVybWlzc2lvbiB0byBjaXJjdWxhdGUgdGhlIG5vdGljZSBoYXMgYmVlbiBzdXBlcnNlZGVkLgo="
+        },
+        "source/records/optics-tally.md": {
+          "sha256": "42b4dabc98c5488f36b319059a35672e6b6eab8638b854810fff07fcfff96e97",
+          "b64": "Q291bnQgdGhlIHNwZWNpZmllZCBsb2NhbCByZWNlaXB0IGFuZCByZXRhaW4gdGhlIHB1YmxpY2F0aW9uIGhvbGQuCg=="
+        }
+      }
+    }
+  ]
+}

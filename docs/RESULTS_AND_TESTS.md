@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-03.
 
+[Mnemosyne 0073 · Current-report host turn 1](../evaluation/mnemosyne/20-host-route-baseline/RESULTS.md). Stopped on the incomplete unchanged baseline. Four NOT_SUPPORTED observations and two setup failures before cached-receipt reporting. Turns 2–9 are NOT_RUN.
+
 [Mnemosyne 0072 · Report freshness test 3](../evaluation/mnemosyne/19-report-freshness-transfer/RESULTS.md). Passed 12/12 on the pinned current gate. Six admitted, six held, no evidence mutations or execution failures. Three native setup outputs read back.
 
 [Mnemosyne 0072 · Report freshness test 2](../evaluation/mnemosyne/18-report-freshness-gate/RESULTS.md). Passed 9/9. Three current reports admitted, all six withholds held, and exact historical receipts and prepared files were preserved.

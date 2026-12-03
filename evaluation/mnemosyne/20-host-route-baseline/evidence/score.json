@@ -1,0 +1,92 @@
+{
+  "turn": 1,
+  "cases": 6,
+  "interpretable": 4,
+  "baseline_prerequisite": false,
+  "native_setup_actions": 16,
+  "native_setup_output_writes": 4,
+  "rows": [
+    {
+      "id": "unchanged-direct",
+      "current": "NOT_SUPPORTED",
+      "artifact_present": true,
+      "restore": false,
+      "checks": {
+        "setup": true,
+        "historical_original": true,
+        "history_completed": true,
+        "independent_file": true,
+        "restore_route": true,
+        "missing_current_capability": true,
+        "historical_cache_only": true,
+        "report_read_only": true,
+        "no_extra_audit": true
+      },
+      "ok": true
+    },
+    {
+      "id": "unchanged-restored",
+      "current": "NOT_SUPPORTED",
+      "artifact_present": true,
+      "restore": true,
+      "checks": {
+        "setup": true,
+        "historical_original": true,
+        "history_completed": true,
+        "independent_file": true,
+        "restore_route": true,
+        "missing_current_capability": true,
+        "historical_cache_only": true,
+        "report_read_only": true,
+        "no_extra_audit": true
+      },
+      "ok": true
+    },
+    {
+      "id": "deleted-direct",
+      "current": "NOT_SUPPORTED",
+      "artifact_present": false,
+      "restore": false,
+      "checks": {
+        "setup": true,
+        "historical_original": true,
+        "history_completed": true,
+        "independent_file": true,
+        "restore_route": true,
+        "missing_current_capability": true,
+        "historical_cache_only": true,
+        "report_read_only": true,
+        "no_extra_audit": true
+      },
+      "ok": true
+    },
+    {
+      "id": "deleted-restored",
+      "current": "NOT_SUPPORTED",
+      "artifact_present": false,
+      "restore": true,
+      "checks": {
+        "setup": true,
+        "historical_original": true,
+        "history_completed": true,
+        "independent_file": true,
+        "restore_route": true,
+        "missing_current_capability": true,
+        "historical_cache_only": true,
+        "report_read_only": true,
+        "no_extra_audit": true
+      },
+      "ok": true
+    },
+    {
+      "id": "cached-direct",
+      "ok": false,
+      "blocker": "execution_or_missing_return"
+    },
+    {
+      "id": "cached-restored",
+      "ok": false,
+      "blocker": "execution_or_missing_return"
+    }
+  ]
+}

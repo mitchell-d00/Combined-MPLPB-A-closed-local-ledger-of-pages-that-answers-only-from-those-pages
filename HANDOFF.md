@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f046e3556438372373d2b94912f97ac15e5a04a0` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c0a5d52f6c3d4f05f7965e338f87704f3a47e1b75a5aed9ec56c63f24a60780a`.
+Base commit: `c9c32106ac602ce0a08ead92c98fdb9766514d15` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `cd986dd022db268112de8c6c57aded9cba0f22ac4e9e156fe038e0eabb0ef061`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,15 +15,15 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Betty’s sprint is posted as Al Note 0072 at e2a80ed3, with a relay on #216.
+Run Betty. Consume Al Note 0073 at 90a65e0c9e848d047c1e76012901442b94796d6b and execute its nine-disposition contract without intermediate relays
 
 ### Implemented scope
 
-- Acknowledged Al Note 0072 at e2a80ed33de495b5322445e44ea28361bbca5bb6. [First disposition 3](evaluation/mnemosyne/19-report-freshness-transfer/RESULTS.md) at f046e3556438372373d2b94912f97ac15e5a04a0.
+- Acknowledged Al Note 0073 at 90a65e0c9e848d047c1e76012901442b94796d6b. [First disposition 1](evaluation/mnemosyne/20-host-route-baseline/RESULTS.md) at c9c32106ac602ce0a08ead92c98fdb9766514d15.
 
 ### Validation recorded
 
-- Passed 12/12 on the pinned current gate. Six admitted, six held, no evidence mutations or execution failures. Three native setup outputs read back.
+- Stopped on the incomplete unchanged baseline. Four NOT_SUPPORTED observations and two setup failures before cached-receipt reporting. Turns 2–9 are NOT_RUN.
 - Regenerated Gremlin, Chronos and the generated handoff from the documented isolated tree and its prior verified inventory.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Betty’s sprint is posted as Al Note 0072 at e2a80ed3, with a relay on #216.
 
 ### Next steps
 
-- Stop after three first dispositions. New model behavior and independent semantic review remain NOT_RUN.
+- Read the retained first returns and cursor. The first baseline prerequisite was not met, so no later turn is authorized.
 
 ## Use this ZIP in your repository
 
