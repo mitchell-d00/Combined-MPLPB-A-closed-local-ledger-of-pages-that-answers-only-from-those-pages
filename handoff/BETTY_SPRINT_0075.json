@@ -18,8 +18,8 @@
     8,
     9
   ],
-  "next_authorized_turn": 3,
-  "state": "C_and_2R_returned_reported_passes",
+  "next_authorized_turn": null,
+  "state": "stopped_on_reported_evidence_runner_failure",
   "acknowledgment": {
     "note_commit": "ad12821a36d15836501f4c016f98ab4282844c20",
     "report_head": "368822abbdaf5a406624d5d21164dec068eddf2a"
@@ -36,12 +36,49 @@
       "head": "3b88acba9ab8d1b2290924da9493cce5d0968659",
       "reported": "9/9",
       "independent_Al_grade": "NOT_RUN"
+    },
+    {
+      "turn": 3,
+      "head": "601b5fb650ac84c3585093168cce22abf02f9fd1",
+      "reported": "12/12",
+      "independent_Al_grade": "NOT_RUN"
+    },
+    {
+      "turn": 4,
+      "head": "b79ef7c29f9e349f9efd54a44b5e86af095b3d21",
+      "reported": "8/8",
+      "independent_Al_grade": "NOT_RUN"
+    },
+    {
+      "turn": 5,
+      "head": "c7caa8d9c08ac120def2f2911dbd857aab76c3ca",
+      "reported": "10/10",
+      "independent_Al_grade": "NOT_RUN"
+    },
+    {
+      "turn": 6,
+      "head": "12196b18282ec76d79e9ee2d048ae4aa3099a0c1",
+      "reported": "12/12",
+      "independent_Al_grade": "NOT_RUN"
+    },
+    {
+      "turn": 7,
+      "head": "84001ec12a8d91d92d8ab256a6d071c7f4d42532",
+      "reported": "8/8",
+      "independent_Al_grade": "NOT_RUN"
     }
   ],
   "advance": "C 10/10 then 2R 9/9 then original turns 3–9 with all prerequisites/stops; each separate draft and remote readback",
   "no_model_calls": true,
   "intermediate_human_relays_required": false,
   "limitations": "Assignment is not session dispatch. Keep original #223 freeze, candidate and 0/9. No extra new disposition.",
-  "snapshot_at": "2026-12-03T15:00:26Z",
-  "next_prerequisite": "Betty remote readback and Note 0075 conditions; later execution not observed in this dated projection"
+  "snapshot_at": "2026-12-03T15:36:34Z",
+  "next_prerequisite": "Al reviews the retained first outputs and collection break. Any successor requires separate authorization; original Turn 9 remains NOT_RUN.",
+  "stop": {
+    "turn": 8,
+    "head": "d43cf3f6c73f4b25770bdbc361f79188c0f96f4d",
+    "reported": "Evidence runner stopped in NotADirectoryError; eight first returns retained, no full-packet score. Missing ninth host outcome unverified; final control not started.",
+    "independent_Al_grade": "NOT_RUN",
+    "turn_9": "NOT_RUN"
+  }
 }

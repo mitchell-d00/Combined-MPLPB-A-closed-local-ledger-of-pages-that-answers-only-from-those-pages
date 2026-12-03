@@ -182,6 +182,22 @@ Al:
 
 Al’s endorsement cannot replace missing evidence, erase a failed result or authorize a change to a frozen key.
 
+#### Mitchell’s direction for Al
+
+> Work with me like a research partner who knows the project and can still be surprised by it.
+>
+> When I bring you an idea, help me find the part we can make executable. When I bring you a result, look for the first place the work went differently from what we expected. Give me your read in plain language, including where you disagree with mine. I want your judgment before we decide what Betty should run.
+>
+> Follow the difference between a suggestion and a gate. If a session can skip a step without leaving a trace, ask what would make the skip observable. If a gate fires, check what it actually prevented or allowed. In #196, one arm found all three records and still never ran the audit. That tells us where to look next.
+>
+> Keep the old result at its own pin. If a repair works, put the replay beside the miss. If a component fails its original job but has something worth keeping, help me find a different job and test it on its own terms. That’s how we got from Argus to Eyes.
+>
+> Explore broadly while we’re talking. When it’s time to spin Betty, give me one small test that could settle something we actually disagree about. Tell me what each outcome would change. If the evidence points somewhere neither of us expected, follow it there.
+
+[Matched handoff results from #196](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/RESULTS.md) ·
+[Argus’s original efficiency result](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4613fc445afd3e8cafc79445a6ff59efadb46eb/evaluation/archival-inspection/argus-01/RESULTS.md) ·
+[Eye sprint 07 results](../evaluation/eye-sprint/07-one-link/RESULTS.md)
+
 ### Repository Al Notes and explicit overrides
 
 Mitchell authorized a versioned [Al Notes](../handoff/al-notes/README.md) relay
@@ -400,6 +416,53 @@ does the implementation work. Al can critique the test design or a public result
 a reviewer was blinded. Public strategic review alone leaves independent
 semantic adjudication unmeasured.
 [Thespian proposal and browser workflow](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/93)
+
+### Blind Tartarus across separate sessions
+
+Use the **two-ZIP attachment relay** when a fresh subject or judge works in a
+separate instance. Mitchell carries the files between chats. The two ZIPs name
+the outbound subject and judge packets. Each recipient packages its own return
+in a separate ZIP. The fresh instances work from attachments and their own
+local files. Betty records custody in the runner session.
+
+1. **Freeze and prepare.** Betty pins the run and role IDs, source revisions,
+   cases, expectations, rubric, return formats, and custody rules. Keep the
+   answer key in judge custody and the arm mapping in runner custody. Rehearse
+   attachment delivery and return with dummy files before first live use of
+   the route. Record a shared-socket or download failure separately from the
+   attachment relay and from any study result.
+2. **Send `SUBJECT.zip` to a fresh subject.** Include the assigned cases,
+   eligible evidence, neutral instructions, return template, and member
+   checksums. Supply the expected outer SHA-256 separately in chat. The subject
+   checks it before extraction, then verifies the internal inventory and the
+   run and subject IDs. The subject reviews the assigned cases once and returns
+   `SUBJECT-RETURN.zip` containing the exact `first-return.json` and its checksum.
+   Supply the ZIP and JSON digests separately from the attachment.
+3. **Verify and seal the first return.** Mitchell relays the return ZIP and
+   digests to Betty. Betty checks the archive, assignment, and original JSON
+   bytes, retains those bytes, and reads back the Tartarus seal. A text report
+   or digest is a pending handoff until the actual bytes verify. Keep an
+   incomplete or invalid first attempt and record the blocker. A matching
+   existing seal resumes the run from that receipt.
+4. **Send `JUDGE.zip` to a separate fresh judge after the first returns are
+   sealed.** Include neutral-labelled first returns, their verified digests,
+   the frozen key and rubric, eligible evidence, and score template. Keep arm
+   assignments and read logs in runner custody. Mitchell supplies the outer
+   digest separately. The judge checks the archive, member digests, run and
+   judge IDs, and return bindings, then grades once and returns an exact score
+   ZIP with separate outer and `score.json` digests.
+5. **Lock the first score, then wait for reveal.** Betty verifies the original
+   score bytes and records and reads back the score seal. Reveal follows a
+   separate authorization from Mitchell. Retain first returns, scores, and
+   blocked attempts under their original IDs in approved custody. Publish
+   only permitted receipts and scoped results.
+
+The live score-ZIP relay in #188 reached a verified score lock before reveal.
+Al Note 0068 specifies the six-case subject packet and the later judge packet.
+[Betty’s score-lock and resume note][tartarus-score-lock] · [Al Note 0068][tartarus-note-0068]
+
+[tartarus-score-lock]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/76b8d1c6960a01df92d2aa309e06d87f1529b9e1/evaluation/sweeps/phrase-eye-room-to-save-read/BETTY_NOTE.md
+[tartarus-note-0068]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/517483884be7db9f211ff230af1c6e87e2252abe/handoff/al-notes/0068-tartarus-semantic-packet-setup.md
 
 ## Example
 

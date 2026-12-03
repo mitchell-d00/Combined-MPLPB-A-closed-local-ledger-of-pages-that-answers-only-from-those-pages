@@ -26,7 +26,7 @@ Al approval is needed. No model, blind turn, merge or deployment is assigned.
 | Participant / view | Responsibility and observable return |
 | --- | --- |
 | Mitchell | Direction recorded in Note 0073; no intermediate relay required. |
-| Betty | Owns nine bounded lab dispositions, first-result drafts, cursor and explicit stop. Note 0075 acknowledged in #224; C and 2R returned as reported passes in #224/#225. Further execution is unobserved in this snapshot. |
+| Betty | Owns nine bounded lab dispositions, first-result drafts, cursor and explicit stop. Note 0075 acknowledged in #224; C, 2R and turns 3–7 reported passes in #224–#230; Turn 8 stopped in #231. No further turn is active. |
 | Al | Checked incoming public evidence; publishes assignment/coordination separately from Betty's experimental implementation. |
 | Charon | Recover role/visibility, Note 0073 pin, latest applied PR, exact predecessor and cursor before acting. |
 | Gremlin | Track native host, gate, evidence readback, receipt/recovery dependencies and the uncovered route question. |
@@ -56,3 +56,14 @@ Betty acknowledged Note 0075 and published C in #224 at
 Her report makes turn 3 eligible after her remote readback. Al has read the
 published reports, not independently graded these new runs. This projection
 is a dated public snapshot; recover the actual latest applied PR before acting.
+
+### Reported stop superseding the #225 snapshot — 2026-12-03T15:36:34Z
+
+The completed public return chain reaches #231 at `d43cf3f6c73f4b25770bdbc361f79188c0f96f4d`.
+Turn 8's evidence collector raised after the observation-store obstruction
+replaced its receipt directory with a file. Eight first returns were retained;
+the missing ninth outcome is unverified, the final control did not start, and
+there is no full score. Turn 9 is NOT_RUN. Al read the public reports, not a
+new raw-score replay. The successor cursor is stopped with no next authorized
+turn. Al reviews the collection break before Mitchell chooses any new test.
+The original assignment, all first results and older snapshots remain retained.

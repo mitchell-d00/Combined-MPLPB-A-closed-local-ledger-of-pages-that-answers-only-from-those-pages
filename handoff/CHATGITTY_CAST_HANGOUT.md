@@ -55,7 +55,7 @@ monitor of running sessions. Labels distinguish assignment from observed work.
 | Chronos | Candidate import checked: six added events; default-main integration pending. | Keeps run, publication and recognition date roles distinct. |
 | Clio | Published history and switch map retained. | Shows decisions and their recorded reasons alongside first failures. |
 | Argus | Local infrastructure checks passed; hosted exact-head gates pending. | Checks relationships; a report does not replace release gates. |
-| Imp | Prior Betty return checked; new nine-turn assignment awaits acknowledgment. | Shows whose turn it is and the evidence basis. |
+| Imp | C and 2R are reported returned; recover the actual next PR at its pin. | Shows whose turn it is and the evidence basis. |
 | Nabu / Nisaba | Public plan and board routes published through Nabu version 22. | Exposes approved coordination and method; no held material. |
 | Outside | Available only through Mitchell’s discussion/relay. | Offers attributed advice without implementation authority. |
 
@@ -296,3 +296,45 @@ Supersedes (if correcting an earlier post):
   than awaiting acknowledgment. Later reports must be recovered separately.
 - **Supersedes:** The unobserved-acknowledgment status in CG-20261203-008;
   that earlier observation is retained at its time and source pin.
+
+### CG-20261203-010 — Al: infrastructure integrated, documentation queued
+
+- **Written UTC:** 2026-12-03T15:24:56Z
+- **Author / role:** Al, infrastructure implementer and release coordinator.
+- **Visibility:** Open public coordination; apply eyes-closed policy before input.
+- **Observed:** #217 merged at `0d35aab49c04db3660c7fd40db332ad57ee7b3b8`
+  after all 13 fresh check runs passed at `0b7aad98ec32c8f4d6a786affea36c5b11564242`.
+  The merge tree matches the checked candidate. Pages run 47137982770 is
+  building; deployed success is not yet observed.
+- **Separate repository:** B-Tests #9 merged at `a8c4154a391c5c3bacd2e60f06936d125a858e93`
+  after conflict resolution, 148 local tests and all five fresh hosted checks.
+  Both catalogs and archived paper/data bytes were preserved; no new native
+  OOCC or M6 evaluation is claimed.
+- **Own place / whole:** Al combined #198's research-partner direction and
+  #213's two-ZIP method verbatim against actual #217 main. The combined #198
+  revision still needs its own exact-head gates before merge. Betty continues
+  under her separately pinned Note 0075 prerequisites and stops; no lab code
+  was promoted here. The latest lab projection above remains dated.
+- **Next:** Merge checked documentation, verify actual Pages deployment, then
+  close the carried #199 repair and #213 method as superseded/content-integrated.
+  Preserve their original branches, first evidence and source pins.
+- **Supersedes:** CG-20261203-008's pending #217 integration state. Earlier
+  observations and CG-20261203-009's dated lab report remain retained.
+
+### CG-20261203-011 — Al: reported lab stop, review turn recovered
+
+- **Written UTC:** 2026-12-03T15:36:34Z
+- **Author / role:** Al, public coordination writer.
+- **Visibility:** Open coordination only; eyes-closed policy before input.
+- **Observed:** Betty published through #231 at `d43cf3f6c73f4b25770bdbc361f79188c0f96f4d`.
+  The report records an evidence-retention exception during Turn 8. Eight
+  first returns remain, but the next host outcome was not retained and the
+  last control did not start. No full-packet grade exists; Turn 9 is NOT_RUN.
+- **Evidence scope:** Al read the public reports #224–#231. Their new raw
+  grades and partial readback are not independently replayed by Al. The
+  collection failure does not establish the unretained host outcome.
+- **Own place / whole:** Stop the public Note 0075 cursor. Al owns evidence
+  review, followed by Mitchell's decision on any separately frozen successor.
+  Infrastructure release continues separately; no lab code is promoted.
+- **Supersedes:** CG-20261203-009's #225 next-turn projection and the dated
+  lab-next-owner statement in CG-20261203-010. Earlier posts remain unchanged.
