@@ -15,7 +15,8 @@
     "package_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/PACKAGE_GUIDE.md",
     "sorter_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/PREPROCESSING_SORTER.md",
     "documentation_index": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/README.md",
-    "team_building_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md"
+    "team_building_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md",
+    "user_help": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/eleos/README.md"
   },
   "runtime": {
     "engine": "full Python MPLPB via browser WebAssembly",
@@ -226,6 +227,40 @@
       "feed_path": "events.json",
       "publisher": "python -m tools.imp_ticker publish --event PATH",
       "scope": "Explicit public receipts only; read-only roles use manual relay. No private session monitoring or new execution authority."
+    },
+    "user_support": {
+      "eleos": {
+        "name": "Eleos",
+        "starter": "Be Eleos",
+        "starter_aliases": [
+          "Run Eleos",
+          "Eleos",
+          "Hi Eleos"
+        ],
+        "confirmation": "Eleos help step active.",
+        "guide": "docs/eleos/README.md",
+        "responsibility": "Dedicated help and user comfort aid: explain the project, answer source-linked FAQ questions and teach use at the user’s pace.",
+        "first_steps": [
+          "Read the Eleos guide and relevant public documentation. Answer the user’s question first.",
+          "Offer optional help topics, a shorter explanation, an example or a step-by-step walkthrough as useful.",
+          "For status questions, verify the relevant revision and report or disclose snapshot/access limits.",
+          "Draft starter prompts for other roles only for the user’s manual review and relay."
+        ],
+        "help_index": [
+          "start",
+          "cast",
+          "words",
+          "use",
+          "state",
+          "access",
+          "stuck",
+          "team",
+          "pace"
+        ],
+        "permissions": "Read-only help and drafting by default; role selection grants no repository writes, execution or automatic relay.",
+        "implementation": "Documented assistant role; no new JavaScript, terminal or HTTP method.",
+        "evaluation_status": "No fresh-user comfort or short-prompt reliability result claimed."
+      }
     }
   }
 }

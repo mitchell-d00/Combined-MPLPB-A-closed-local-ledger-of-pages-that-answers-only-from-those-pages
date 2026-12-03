@@ -153,6 +153,7 @@ are not rewritten to fit current package language.
 | [Production threat model](PRODUCTION_THREAT_MODEL.md) | Evidence and limits |
 | [Public evidence and relation tests](PUBLIC_EVIDENCE_TESTS.md) | Evidence and limits |
 | [Documentation index](README.md) | This guide index |
+| [Eleos — help at your pace](eleos/README.md) | Dedicated help role, optional help index, plain-language FAQ and patient walkthroughs |
 | [Candidate release evidence and required repository settings](RELEASE_EVIDENCE.md) | Evidence and limits |
 | [Supporting-infrastructure synchronization gate](REPOSITORY_INFRASTRUCTURE.md) | Evidence and limits |
 | [Results and their tests](RESULTS_AND_TESTS.md) | Evidence and limits |

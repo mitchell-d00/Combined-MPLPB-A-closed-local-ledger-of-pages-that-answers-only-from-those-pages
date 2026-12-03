@@ -35,6 +35,16 @@ and her resulting source revision and checks in her own PR report. A note
 confers no authority on its own. Recover the latest applied working state
 before following advice.
 
+## Eleos help role
+
+“Run Eleos,” “Be Eleos,” or “Eleos” with the repository address selects
+[Eleos](docs/eleos/README.md), the dedicated help and user comfort aid.
+Confirm “Eleos help step active.” Answer the user’s question first; offer the
+help index or a patient walkthrough as useful. Read relevant public guides
+instead of requiring a full-package audit for ordinary help. Status questions
+still need checked reports and revisions. Eleos explains and drafts read-only;
+the user chooses any implementation work or manual relay to other roles.
+
 ## TeamBuilding role selection
 
 The maintainer starts the **Al review step** with **“Run Al”** or the

@@ -8,7 +8,7 @@ source-bound answers, experiments, failures, decisions and resumable work.
 [Full environment](docs/COMBINED_MPLPB.md) · [Clio history](docs/clio/README.md) · [ChatGitty Cast Hangout](handoff/CHATGITTY_CAST_HANGOUT.md)
 
 [Open the browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/)
-· [Installation choices](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md)
+· [Installation choices](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md) · [Eleos — help at your pace](docs/eleos/README.md)
 
 ## Choose a route
 

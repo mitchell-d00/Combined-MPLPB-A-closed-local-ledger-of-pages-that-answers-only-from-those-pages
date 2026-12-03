@@ -3,8 +3,8 @@
   "reviewed_on": "2026-12-03",
   "inspected_revision": "914311ef873fc6a814dce6ead484b46dc960a4d6",
   "meaning": "Maintenance index. Links and impact hints confer no evidence, release status or authority.",
-  "tracked_paths": 78069,
-  "pathset_sha256": "5f02bdc7787bf27c4d273f03229fea8580399324d402ced0ee6d70ba4c96c125",
+  "tracked_paths": 78070,
+  "pathset_sha256": "df99075c55fb4a1324a0bc08895e5c72c38bc5400d1b00e0a2a58c70d51f2eed",
   "ownership_index": "docs/departments/components.json",
   "evidence_index": "docs/results.json",
   "content_exclusions": [
@@ -173,17 +173,17 @@
       "evidence": [
         {
           "path": "handoff/CHATGITTY_CAST_HANGOUT.md",
-          "sha256": "0c60a3aa0c25e437ee1384e40a6173baa548a8a2d23b8c678f1065d85ca4e644"
+          "sha256": "19c8b22f7399413cbb5f7a78b888293940c1374d191495abd5e6391c53894c49"
         },
         {
           "path": "AGENTS.md",
-          "sha256": "0857d42fe8b4e7dc8a0745a171ef142d425c7898d6cc0eeb03c4111900683f3e"
+          "sha256": "81ef53de10b6d03b33dde8d47b8645fa5892004f21c83efdddf32163d7621a3e"
         }
       ],
       "note": "Reactivation board with visibility checks before input, sourced status and append-only corrections; no account-isolation or autonomous-agent claim.",
       "kind": "component",
       "tracked_files": 1,
-      "content_sha256": "5f86b839d310095dc591b8ac1a119f7c7b30185225c48df69a3b54f56e3b7ab3"
+      "content_sha256": "60c9a59c54215287bb16e5c2c9cd4350a4a314668d8a067b7f6b972d66630946"
     },
     {
       "id": "chronos",
@@ -276,8 +276,8 @@
       "status": "mixed distribution and coordination",
       "note": "Ownership is not a minimal runtime/package manifest.",
       "paths": [],
-      "tracked_files": 450,
-      "content_sha256": "e78407cce51a2ddba20cc7e71780e0bd5e38f8d27f3f371d7499f8fb06eda741",
+      "tracked_files": 451,
+      "content_sha256": "1d68d0037fd4f77b58acfccf1ec3953422c9a9c912a48c2f23784dd2faa517b9",
       "evidence": [
         {
           "path": "docs/departments/delivery-operations.md",
@@ -307,6 +307,35 @@
       "kind": "component",
       "tracked_files": 254,
       "content_sha256": "19e20e32df9e118eb76446ecf83bde76f352bb183e604272006612d2028bef76"
+    },
+    {
+      "id": "eleos-help",
+      "label": "Eleos help and user comfort guide",
+      "scopes": [
+        "project"
+      ],
+      "status": "documented help role; user evaluation not run",
+      "paths": [
+        "docs/eleos"
+      ],
+      "evidence": [
+        {
+          "path": "docs/eleos/README.md",
+          "sha256": "1fe9a63e694adc29fae1c682b569e25232508cc52319fcd4d3bff716a601db93"
+        },
+        {
+          "path": "docs/TEAMBUILDING.md",
+          "sha256": "143a16fc36b6661e6e4e5a41aa6f3971660050045fbb3a53dd4ec4f51a0d814e"
+        },
+        {
+          "path": ".well-known/mplpb.json",
+          "sha256": "ffb575068813c6d2043219a511b0177324bb7b39545ee228319077c28383d947"
+        }
+      ],
+      "note": "Plain-language FAQ, optional help index and patient teaching; read-only manual guidance, not a new runtime or autonomous dispatcher.",
+      "kind": "component",
+      "tracked_files": 1,
+      "content_sha256": "ab89029ac2bf82e988192d1fac22e73c9f439aa65437b0c3effc092969d66dea"
     },
     {
       "id": "example-data",
@@ -343,7 +372,7 @@
       "evidence": [
         {
           "path": "docs/TEAMBUILDING.md",
-          "sha256": "5cc0fbbae41675a4cb4929d2f2ca83a876562798957f3ee8aff498fdf3b81bf3"
+          "sha256": "143a16fc36b6661e6e4e5a41aa6f3971660050045fbb3a53dd4ec4f51a0d814e"
         }
       ],
       "note": "Files, deployments and other resources each need their own safeguards, readback and interruption tests.",
@@ -401,7 +430,7 @@
       "note": "Maintenance graph and change-review hints; no effect authority or exhaustive dependency claim.",
       "kind": "component",
       "tracked_files": 8,
-      "content_sha256": "78411dfb08aec5bb69ee4b3133dedc63eeecd3894563e82fea657d00339ff166"
+      "content_sha256": "7878f9f2530654f00ecaf0ac5d47486688b86abcf618c8fc79c1509bac344bde"
     },
     {
       "id": "handoff",
@@ -418,13 +447,13 @@
       "evidence": [
         {
           "path": "AGENTS.md",
-          "sha256": "0857d42fe8b4e7dc8a0745a171ef142d425c7898d6cc0eeb03c4111900683f3e"
+          "sha256": "81ef53de10b6d03b33dde8d47b8645fa5892004f21c83efdddf32163d7621a3e"
         }
       ],
       "note": "Recover revisions, decisions, objections, custody and next steps; coordination is not source proof.",
       "kind": "component",
       "tracked_files": 30,
-      "content_sha256": "9756eb5ec2689f32baf557aa6d79ca993462ee3ee8c737573063f2b46a29d582"
+      "content_sha256": "1af8d30af3f2f512d33785404163b0bd93c8d3ccc48d13bdf7cebdfe486cae55"
     },
     {
       "id": "heka-01",
@@ -511,7 +540,7 @@
       "note": "Separate append-only public feed publishes explicit turn receipts. Browser refresh lag and unreported sessions remain distinct. Blind input is excluded before preparation.",
       "kind": "component",
       "tracked_files": 4,
-      "content_sha256": "239d666ff0c27c00eb89abf3f342563d3355e69ff58d9895472f3edb2b8c43de"
+      "content_sha256": "62d0f0bcc3391fc45194f22250ece9ae0463fa3edfcbf0ce3f8cceeab02fbba5"
     },
     {
       "id": "instruction-record-01",
@@ -1326,7 +1355,7 @@
       "scope_from_index": "Project-maintenance map for components, typed links, data, experiments and revisit conditions; no reader or effect-support claim.",
       "status_from_index": "Nine local maintenance boundary tests passed after correcting a fixture-only missing department entry. Repository-scale and extracted-candidate checks recorded in the Gremlin PR report. Independent assessment and relay benefit NOT_RUN. Chronos first slice passed 12/12 frozen software controls and both clean-checkout bidirectional routes, with 49 focused preservation tests. Independent and human assessments remain NOT_RUN.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "1e6aeef852676b16a16a3d343e21f89d62dba6756ac8318295a165629b948a5d",
+      "content_sha256": "cd9d72e442feca0ff9490410eca8c7e33873336f4d8e889e86d23197dbf91b36",
       "evidence": [
         {
           "path": "docs/results.json",
@@ -3856,7 +3885,7 @@
       "evidence": [
         {
           "path": "handoff/CHATGITTY_CAST_HANGOUT.md",
-          "sha256": "0c60a3aa0c25e437ee1384e40a6173baa548a8a2d23b8c678f1065d85ca4e644"
+          "sha256": "19c8b22f7399413cbb5f7a78b888293940c1374d191495abd5e6391c53894c49"
         }
       ],
       "note": "Posts help recover current work but do not replace pinned handoffs, evidence or authority."
@@ -4135,7 +4164,7 @@
       "evidence": [
         {
           "path": "docs/TEAMBUILDING.md",
-          "sha256": "5cc0fbbae41675a4cb4929d2f2ca83a876562798957f3ee8aff498fdf3b81bf3"
+          "sha256": "143a16fc36b6661e6e4e5a41aa6f3971660050045fbb3a53dd4ec4f51a0d814e"
         }
       ],
       "note": "Reservation concepts may transfer; resource-specific guarantees require new tests."
@@ -4195,7 +4224,7 @@
       "evidence": [
         {
           "path": "docs/TEAMBUILDING.md",
-          "sha256": "5cc0fbbae41675a4cb4929d2f2ca83a876562798957f3ee8aff498fdf3b81bf3"
+          "sha256": "143a16fc36b6661e6e4e5a41aa6f3971660050045fbb3a53dd4ec4f51a0d814e"
         }
       ],
       "note": "The map records the roadmap separately from demonstrated adapters."
@@ -4208,7 +4237,7 @@
       "evidence": [
         {
           "path": "AGENTS.md",
-          "sha256": "0857d42fe8b4e7dc8a0745a171ef142d425c7898d6cc0eeb03c4111900683f3e"
+          "sha256": "81ef53de10b6d03b33dde8d47b8645fa5892004f21c83efdddf32163d7621a3e"
         }
       ],
       "note": "Map updates precede final handoff generation; neither map nor handoff grants authority."

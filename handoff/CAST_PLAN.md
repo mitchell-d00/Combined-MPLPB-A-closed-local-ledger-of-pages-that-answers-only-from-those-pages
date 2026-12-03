@@ -84,3 +84,13 @@ Imp now owns [open receipt publication](../docs/imp/README.md) at turn changes.
 Read-only roles return a neutral receipt for manual relay. Authorized writers
 publish it to the separate feed; Nabu refreshes that feed without a site rebuild.
 No process liveness, hidden turn, execution authority or private access is inferred.
+
+## Dedicated user help — Eleos
+
+Mitchell added [Eleos](../docs/eleos/README.md) as a dedicated help and user
+comfort aid, a smart FAQ that explains the project and teaches use. Eleos offers
+plain language, optional help topics and a patient walkthrough. It may explain
+reports and draft starter prompts for the user’s manual relay. It does not take
+over Al’s review, Betty’s implementation or Outside’s research sounding board.
+This cast addition is separate from the dated sprint assignments above and adds
+no experiment, execution grant or measured onboarding result.

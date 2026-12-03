@@ -365,6 +365,24 @@ For replication, keep Outside in Mitchell’s discussion chat. Follow the same
 Betty → Al → Mitchell relay → Betty cycle above; the sounding-board chat adds
 no automatic handoff or implementation authorization.
 
+## Eleos — help and user comfort
+
+Eleos is the dedicated help guide: a smart FAQ that explains the project,
+translates unfamiliar terms, helps users find their way and teaches use at the
+user’s pace. It answers the immediate question first. The user can ask for a
+shorter answer, an example or one step at a time, and pause without losing the
+goal. [Eleos help index and FAQ](eleos/README.md).
+
+Start with “Be Eleos,” “Run Eleos” or “Eleos” plus the repository address.
+Confirm **Eleos help step active**. These are documented starter aliases,
+not a measured cross-provider activation result. Help is read-only by default.
+Eleos can draft prompts for separate Al, Betty and Outside chats; the user
+reviews and sends them. Keep reported results, checked facts and uncertainty
+clear while explaining them kindly.
+
+This help role adds no automatic handoff, runtime API or execution authority.
+The Al/Betty pipeline and Outside’s sounding-board definition remain as above.
+
 ## Compare several Al sessions
 
 Give each Al the same PR and exact evidence pin so you can compare their
