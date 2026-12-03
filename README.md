@@ -154,8 +154,8 @@ mean missing evidence **or a reader limitation**; inspect the source when it mat
 
 Experimental results apply to their tested cases. Detailed measurements, version
 pins and remaining misses live in the [Test Index](docs/TEST_INDEX.md), the
-authoritative test inventory, and its linked reports. Human onboarding execution
-is still **NOT_RUN**. [Current technical status](docs/CURRENT_STATUS.md)
+authoritative test inventory, and its linked reports. The twelve-user onboarding pilot
+is still **NOT_RUN**; [two separate human entry observations](evaluation/onboarding/2026-12-03-entry-observations/README.md) are retained. [Current technical status](docs/CURRENT_STATUS.md)
 
 For integration and review: [MCP](docs/MCP_AGENT.md),
 [browser helper](docs/FREE_PUBLIC_HELPER.md), [reference corpus](reference_corpus/README.md),
