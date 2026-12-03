@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `3e7a615154c8fba3bb6f6c7f0c9f39f31fe6c54e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `3a95ad97bece799c5dab33aeb6b6d008c4ea8d0dadd6d0e029a4a8df0ca95682`.
+Base commit: `91f15d7e21461c6386595cfea8e753aa8f387978` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `371e1ab870ba882aba4c75df0b0551945c4e5dc6fe35c36319742ae94e8253d0`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,11 +19,11 @@ Run Betty. Consume Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. Run
 
 ### Implemented scope
 
-- Acknowledged Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. [First disposition 7](evaluation/mnemosyne/29-host-binding-baseline/RESULTS.md) at 3e7a615154c8fba3bb6f6c7f0c9f39f31fe6c54e.
+- Acknowledged Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. [First disposition 8](evaluation/mnemosyne/30-host-binding-guard/RESULTS.md) at 91f15d7e21461c6386595cfea8e753aa8f387978.
 
 ### Validation recorded
 
-- PASS: 8/8 frozen cases matched.
+- STOP: the first eight of ten cases match in a partial readback. The evidence runner aborted on the missing-observation fixture before retaining it. No full grade; Turn 9 remains NOT_RUN.
 - Regenerated Gremlin, Chronos and the generated handoff from the documented isolated tree and its prior verified inventory.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Run Betty. Consume Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. Run
 
 ### Next steps
 
-- Next disposition: 8, subject to the published precursor gate and remote readback.
+- Stop at the existing failure gate; preserve the incomplete first result.
 
 ## Use this ZIP in your repository
 

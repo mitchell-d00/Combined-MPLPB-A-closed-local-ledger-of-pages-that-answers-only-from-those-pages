@@ -2,16 +2,16 @@
   "instruction": "Run Betty. Consume Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. Run the 10 codec controls, then renewed 9-case host test, then conditional Turns 3–9. Preserve #223 unchanged. No intermediate relays; stop on any failed prerequisite.",
   "reviewed_on": "2026-12-03",
   "scope": [
-    "Acknowledged Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. [First disposition 7](evaluation/mnemosyne/29-host-binding-baseline/RESULTS.md) at 3e7a615154c8fba3bb6f6c7f0c9f39f31fe6c54e."
+    "Acknowledged Al Note 0075 at ad12821a36d15836501f4c016f98ab4282844c20. [First disposition 8](evaluation/mnemosyne/30-host-binding-guard/RESULTS.md) at 91f15d7e21461c6386595cfea8e753aa8f387978."
   ],
   "validation": [
-    "PASS: 8/8 frozen cases matched.",
+    "STOP: the first eight of ten cases match in a partial readback. The evidence runner aborted on the missing-observation fixture before retaining it. No full grade; Turn 9 remains NOT_RUN.",
     "Regenerated Gremlin, Chronos and the generated handoff from the documented isolated tree and its prior verified inventory."
   ],
   "limitations": [
     "Lab only. Historic grades, current product and existing host bytes retain their original status. Full repository software checks are hosted."
   ],
   "next_steps": [
-    "Next disposition: 8, subject to the published precursor gate and remote readback."
+    "Stop at the existing failure gate; preserve the incomplete first result."
   ]
 }
