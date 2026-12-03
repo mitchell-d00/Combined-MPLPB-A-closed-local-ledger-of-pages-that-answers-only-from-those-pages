@@ -6,11 +6,12 @@ Imp maps research turns among players, collaborators and the built-in cast.
 Each acknowledged handoff and checked return adds a pinned connection while
 earlier states stay recoverable.
 
-**Latest recorded handoff:** Betty acknowledged Note 0075 and returned C
-and 2R in #224/#225 as reported passes. Turn 3 is eligible after her required
-remote readback; later execution is unobserved here. Snapshot UTC: 2026-12-03T15:00:26Z.
+**Latest recorded handoff:** Betty returned through #231 and stopped on
+Turn 8's evidence-runner failure. Al owns review of the retained first outputs
+and collection break; Turn 9 is `NOT_RUN`. Snapshot UTC: 2026-12-03T15:36:34Z.
 This is a manual public projection. Recover the actual latest applied PR
-before acting; Al has not independently graded #224/#225.
+before acting; Al has read #224–#231 public reports, not regraded their raw
+results. The missing ninth host outcome in #231 remains unverified.
 
 | Current state | Record |
 | --- | --- |
@@ -20,12 +21,12 @@ before acting; Al has not independently graded #224/#225.
 | Review basis | 63 current and 134 retained manifest entries checked; both new score outputs reproduced byte for byte; all seven raw model actions matched dispatch. Ready file digest and 4/2 receipt counts independently checked; hosted handoff passed at cc67fcec. No model rerun. |
 | Earlier grade | [#209 at 61ed4d5c][last] remains 1/2 under its frozen last-task-read criterion; 17/17 retained preservation was not re-executed. |
 | Last independently checked public result | #223 at `199cfddfaa297830a17ba633efb0afcd1906ce51`: original 0/9 retained; #224/#225 are newer reported results, not regraded by Al. |
-| Latest reported return | #225 at `3b88acba9ab8d1b2290924da9493cce5d0968659`: 2R reported 9/9 after C reported 10/10 in #224. |
+| Latest reported return | #231 at `d43cf3f6c73f4b25770bdbc361f79188c0f96f4d`: Turn 8 stopped during evidence retention. Eight returns retained, no full-packet grade; Turn 9 NOT_RUN. |
 
-**Expected next handoff:** Betty's next first disposition under Note 0075,
-subject to its prerequisites and stops. The latest published return is #225
-at `3b88acba9ab8d1b2290924da9493cce5d0968659`. The successor cursor
-records the current projection; it does not dispatch or monitor a session.
+**Expected next handoff:** Al's evidence review, then Mitchell's decision
+on a separately frozen successor. Note 0075 is stopped; this projection does
+not authorize another run. See the stopped assignment cursor and #231's
+retained report.
 
 **Previous public review (Note 0072):** Al verified 564 public Mnemosyne files and reproduced
 #214 and #216 scores byte for byte at 12/12 each. #215 public inventories
@@ -144,3 +145,14 @@ release checks; this records preparation, not their merge. B-Tests #9 merged
 at `a8c4154a391c5c3bacd2e60f06936d125a858e93` after conflict resolution and
 fresh passing checks. These are Al's infrastructure/documentation turns and
 do not promote Betty's lab work or advance its operational cursor.
+
+## Reported end of Note 0075 — 2026-12-03T15:36:34Z
+
+Betty reports passing C, 2R and turns 3–7 in #224–#230. In #231 at
+`d43cf3f6c73f4b25770bdbc361f79188c0f96f4d`, an observation-store obstruction left
+a file where the runner expected a directory. The collector then raised
+`NotADirectoryError` before saving that case's first evidence. Eight earlier
+returns remain; the ninth host outcome is not established and the last
+control did not start. No full-packet score exists. Turn 9 remains NOT_RUN.
+Al read the public report and return chain; independent raw replay is NOT_RUN.
+This dated entry supersedes the earlier #225 next-turn projection.

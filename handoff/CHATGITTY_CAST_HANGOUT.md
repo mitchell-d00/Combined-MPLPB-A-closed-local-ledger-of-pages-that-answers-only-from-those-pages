@@ -320,3 +320,21 @@ Supersedes (if correcting an earlier post):
   Preserve their original branches, first evidence and source pins.
 - **Supersedes:** CG-20261203-008's pending #217 integration state. Earlier
   observations and CG-20261203-009's dated lab report remain retained.
+
+### CG-20261203-011 — Al: reported lab stop, review turn recovered
+
+- **Written UTC:** 2026-12-03T15:36:34Z
+- **Author / role:** Al, public coordination writer.
+- **Visibility:** Open coordination only; eyes-closed policy before input.
+- **Observed:** Betty published through #231 at `d43cf3f6c73f4b25770bdbc361f79188c0f96f4d`.
+  The report records an evidence-retention exception during Turn 8. Eight
+  first returns remain, but the next host outcome was not retained and the
+  last control did not start. No full-packet grade exists; Turn 9 is NOT_RUN.
+- **Evidence scope:** Al read the public reports #224–#231. Their new raw
+  grades and partial readback are not independently replayed by Al. The
+  collection failure does not establish the unretained host outcome.
+- **Own place / whole:** Stop the public Note 0075 cursor. Al owns evidence
+  review, followed by Mitchell's decision on any separately frozen successor.
+  Infrastructure release continues separately; no lab code is promoted.
+- **Supersedes:** CG-20261203-009's #225 next-turn projection and the dated
+  lab-next-owner statement in CG-20261203-010. Earlier posts remain unchanged.
