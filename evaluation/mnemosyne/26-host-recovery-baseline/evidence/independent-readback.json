@@ -1,0 +1,30 @@
+{
+  "observations": [
+    {
+      "case": "after_read-unchanged",
+      "cut": "after_read",
+      "exit": 30,
+      "durable_observations": 0
+    },
+    {
+      "case": "after_read-deleted",
+      "cut": "after_read",
+      "exit": 30,
+      "durable_observations": 0
+    },
+    {
+      "case": "after_durable-unchanged",
+      "cut": "after_durable",
+      "exit": 31,
+      "durable_observations": 1,
+      "receipt_sha256": "171e8be1b90976986a4fe01efbf70bb80a9dc0eb22da9cacc59b1d4ae994df42"
+    },
+    {
+      "case": "after_durable-deleted",
+      "cut": "after_durable",
+      "exit": 31,
+      "durable_observations": 1,
+      "receipt_sha256": "4dab3fe1d0d0e1a60d57b72c37206c83d57b71a2e4798964fdc5d87c08cc4ef0"
+    }
+  ]
+}
