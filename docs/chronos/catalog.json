@@ -295,6 +295,11 @@
       "commit": "ebf946505cbff5a269910d3765f0c1c485d84c50",
       "path": "evaluation/mnemosyne/13-tartarus-setup/RESULTS.md",
       "sha256": "894b5accd2662dd08108d8358c525b9b7d90f3688846566a99bfadb9ace00df8"
+    },
+    "mnemosyne-0069-test-1": {
+      "commit": "e77d466c942232b281916cb367950699bf5beee4",
+      "path": "evaluation/mnemosyne/14-citation-proof-matrix/RESULTS.md",
+      "sha256": "e3b07c5dbce1bdaa4a0413dd132a7c959f491bb7f4eb805dc5ac714356191ffe"
     }
   },
   "events": [
@@ -1614,6 +1619,31 @@
       ],
       "assessment": {
         "status": "Six cases frozen and exported privately. Same-host dummy subject and judge passed. Fresh workspace route remains unverified. Real execution and scores are NOT_RUN."
+      }
+    },
+    {
+      "id": "MNEMOSYNE-0069-TEST-1",
+      "revision_id": "e77d466c942232b281916cb367950699bf5beee4",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "study:mnemosyne"
+      ],
+      "times": [
+        {
+          "literal": "2026-12-03",
+          "role": "first_result_committed",
+          "precision": "day",
+          "timezone": "UTC",
+          "basis_ref": "mnemosyne-0069-test-1",
+          "status": "declared"
+        }
+      ],
+      "evidence_refs": [
+        "mnemosyne-0069-test-1"
+      ],
+      "assessment": {
+        "status": "Passed 12/12 cases and 13 probes. Six proofs admitted, all seven negative or unvalidated probes held, and no execution failures or local writes."
       }
     }
   ],
