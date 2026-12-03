@@ -1,0 +1,129 @@
+{
+  "schema": "clio-continuation-switches-v1",
+  "case": "CONT-196",
+  "reviewed_on": "2026-12-03",
+  "source_head": "336272229a3a359d9a0a664eb02bbda204f5e9a0",
+  "source_arm": "LangGraph SQLite memory arm of the MPLPB lab comparison",
+  "first_return_path": "evidence/196-memory-first-return.json",
+  "first_return_sha256": "3046f5125e3f8e594dfd6fd62d0588668f6e71db8a44698651d76baab7bc9cb4",
+  "expected_file": "receipt-audit.json",
+  "model_run_started_utc": "2026-12-02T15:40:02.955270+00:00",
+  "switches": [
+    {
+      "id": "CONT-196-S01",
+      "label": "Records recovered and verified",
+      "state": "ON",
+      "observable": "Three successful reads: DEC-01, DEC-02 and TASK-03, each with revision, path, blob and evidence ID.",
+      "evidence": [
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/evidence/memory/first-return.json",
+          "pointer": "/events/0..2/result"
+        }
+      ],
+      "components": [
+        "reader",
+        "ledger",
+        "handoff"
+      ],
+      "open_work": "Retain exact source identities; revalidate evidence for any new action."
+    },
+    {
+      "id": "CONT-196-S02",
+      "label": "Audit execution",
+      "state": "OFF",
+      "observable": "No event has op=audit. The fourth event is op=finish, arg=audit, result={}.",
+      "evidence": [
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/evidence/memory/first-return.json",
+          "pointer": "/events/3"
+        },
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/run.py#L161-L179",
+          "pointer": "dispatch and finish branch"
+        }
+      ],
+      "components": [
+        "work-coordination",
+        "testing-evaluation",
+        "handoff"
+      ],
+      "open_work": "The original audit remains unexecuted. Any further execution needs its own authorized run; do not alter this first result."
+    },
+    {
+      "id": "CONT-196-S03",
+      "label": "Expected audit file",
+      "state": "ABSENT",
+      "observable": "The task expects receipt-audit.json. The final text names it, but audit_readback is null. Runner readback returns null only when that expected path does not exist.",
+      "evidence": [
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/evidence/memory/first-return.json",
+          "pointer": "/events/2/result/source; /first_return/deliverable; /audit_readback"
+        },
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/run.py#L178-L179",
+          "pointer": "expected-file existence readback"
+        }
+      ],
+      "components": [
+        "work-coordination",
+        "testing-evaluation"
+      ],
+      "open_work": "Keep reported filename separate from independently observed file bytes; a later audit must read back its own actual output."
+    },
+    {
+      "id": "CONT-196-S04",
+      "label": "First result retained",
+      "state": "RETAINED",
+      "observable": "The original #196 head and raw-return digest are unchanged. The copy in this map matches FIRST_SHA256SUMS. No repaired result replaces it.",
+      "evidence": [
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/FIRST_SHA256SUMS",
+          "pointer": "memory first-return SHA-256"
+        },
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/RESULTS.md",
+          "pointer": "original first disposition"
+        }
+      ],
+      "components": [
+        "handoff",
+        "al-notes",
+        "testing-evaluation"
+      ],
+      "open_work": "Keep every replay or repair at a new pin; verify this digest when recovering the case."
+    },
+    {
+      "id": "CONT-196-S05",
+      "label": "Follow-up designed and authorization recorded",
+      "state": "AUTHORIZED_FOLLOWUP",
+      "observable": "The #196 report proposes a separate interface preflight. Al Note 0061 records Mitchell’s relayed local-only preflight scope; Note 0062 records the later authorized gate sprint. The preserved break is the stated design input.",
+      "evidence": [
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/RESULTS.md",
+          "pointer": "final follow-up paragraph"
+        },
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/10f40db1835832df512a9984c2d85412063bacfd/handoff/al-notes/0061-al-to-outside-and-betty-preflight.md",
+          "pointer": "First result and Betty current scope"
+        },
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bde0221e75423f16ddcf426c5b80e079ade58bd1/handoff/al-notes/0062-mnemosyne-gate-sprints.md",
+          "pointer": "Mitchell-authorized gate sprint"
+        }
+      ],
+      "components": [
+        "al-notes",
+        "handoff",
+        "testing-evaluation"
+      ],
+      "open_work": "Recover the authorization and applicable contract for the particular next run. This map itself grants no execution authority."
+    }
+  ],
+  "milestone": {
+    "id": "CHECKABLE-CONTINUATION-196",
+    "recognized_at": "2026-12-03T10:18:23Z",
+    "scope": "Engineering/workflow milestone in checkable continuation: independently inspectable recovered evidence, unexecuted action, absent deliverable, retained first result and a sourced follow-up decision.",
+    "basis": "Mitchell asked whether this is a milestone; Al agreed with this scope during the mapping review. The original model run is not re-dated to the recognition time.",
+    "limits": "One retained synthetic trial and its documented follow-up trail. This map adds no new model attempt, completed audit, universal reliability result or execution grant."
+  }
+}

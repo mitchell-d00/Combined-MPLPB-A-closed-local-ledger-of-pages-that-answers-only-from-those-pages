@@ -1,6 +1,6 @@
 # TeamBuilding
 
-Last reviewed: 2026-12-02.
+Last reviewed: 2026-12-03.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
@@ -130,6 +130,13 @@ the engineering responsibility; it does not change frozen keys or admission
 rules or turn citation correspondence into independent truth verification.
 
 ## Start with the repository link
+
+Before reading [ChatGitty Cast Hangout](../handoff/CHATGITTY_CAST_HANGOUT.md),
+apply the assigned visibility policy. Blind roles read only a protocol-approved
+neutral view or leave an eyes-closed skip receipt without loading the board.
+Open roles use sourced posts to recover their part, dependencies and next owner.
+[Clio](clio/README.md) and the [M continuity note](../handoff/M_CONTINUITY.md)
+explain the inspectable continuation record.
 
 Open Betty first. After Betty leaves a report, open a separate chat for Al
 in any AI interface that can open the public repository. Send each session
@@ -409,6 +416,53 @@ does the implementation work. Al can critique the test design or a public result
 a reviewer was blinded. Public strategic review alone leaves independent
 semantic adjudication unmeasured.
 [Thespian proposal and browser workflow](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/93)
+
+### Blind Tartarus across separate sessions
+
+Use the **two-ZIP attachment relay** when a fresh subject or judge works in a
+separate instance. Mitchell carries the files between chats. The two ZIPs name
+the outbound subject and judge packets. Each recipient packages its own return
+in a separate ZIP. The fresh instances work from attachments and their own
+local files. Betty records custody in the runner session.
+
+1. **Freeze and prepare.** Betty pins the run and role IDs, source revisions,
+   cases, expectations, rubric, return formats, and custody rules. Keep the
+   answer key in judge custody and the arm mapping in runner custody. Rehearse
+   attachment delivery and return with dummy files before first live use of
+   the route. Record a shared-socket or download failure separately from the
+   attachment relay and from any study result.
+2. **Send `SUBJECT.zip` to a fresh subject.** Include the assigned cases,
+   eligible evidence, neutral instructions, return template, and member
+   checksums. Supply the expected outer SHA-256 separately in chat. The subject
+   checks it before extraction, then verifies the internal inventory and the
+   run and subject IDs. The subject reviews the assigned cases once and returns
+   `SUBJECT-RETURN.zip` containing the exact `first-return.json` and its checksum.
+   Supply the ZIP and JSON digests separately from the attachment.
+3. **Verify and seal the first return.** Mitchell relays the return ZIP and
+   digests to Betty. Betty checks the archive, assignment, and original JSON
+   bytes, retains those bytes, and reads back the Tartarus seal. A text report
+   or digest is a pending handoff until the actual bytes verify. Keep an
+   incomplete or invalid first attempt and record the blocker. A matching
+   existing seal resumes the run from that receipt.
+4. **Send `JUDGE.zip` to a separate fresh judge after the first returns are
+   sealed.** Include neutral-labelled first returns, their verified digests,
+   the frozen key and rubric, eligible evidence, and score template. Keep arm
+   assignments and read logs in runner custody. Mitchell supplies the outer
+   digest separately. The judge checks the archive, member digests, run and
+   judge IDs, and return bindings, then grades once and returns an exact score
+   ZIP with separate outer and `score.json` digests.
+5. **Lock the first score, then wait for reveal.** Betty verifies the original
+   score bytes and records and reads back the score seal. Reveal follows a
+   separate authorization from Mitchell. Retain first returns, scores, and
+   blocked attempts under their original IDs in approved custody. Publish
+   only permitted receipts and scoped results.
+
+The live score-ZIP relay in #188 reached a verified score lock before reveal.
+Al Note 0068 specifies the six-case subject packet and the later judge packet.
+[Betty’s score-lock and resume note][tartarus-score-lock] · [Al Note 0068][tartarus-note-0068]
+
+[tartarus-score-lock]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/76b8d1c6960a01df92d2aa309e06d87f1529b9e1/evaluation/sweeps/phrase-eye-room-to-save-read/BETTY_NOTE.md
+[tartarus-note-0068]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/517483884be7db9f211ff230af1c6e87e2252abe/handoff/al-notes/0068-tartarus-semantic-packet-setup.md
 
 ## Example
 

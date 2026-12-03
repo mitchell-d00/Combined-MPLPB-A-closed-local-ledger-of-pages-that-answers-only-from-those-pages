@@ -1,11 +1,11 @@
-# MPLPB
+# Combined MPLPB
 
-Last reviewed: 2026-12-02.
+Last reviewed: 2026-12-03.
 
-MPLPB keeps a local collection of documents and answers supported questions from
-their text. Each supported claim points back to a source passage. It is useful
-for checking a small archive, keeping revisions, and seeing what your documents
-leave unresolved.
+Combined MPLPB is a closed local ledger of pages that answers only from those
+pages, extended into a full research and continuity environment. It preserves
+source-bound answers, experiments, failures, decisions and resumable work.
+[Full environment](docs/COMBINED_MPLPB.md) · [Clio history](docs/clio/README.md) · [ChatGitty Cast Hangout](handoff/CHATGITTY_CAST_HANGOUT.md)
 
 [Open the browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/)
 · [Installation choices](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md)
@@ -24,15 +24,9 @@ leave unresolved.
 
 ## Method note
 
-MPLPB freezes the test inputs, expected outcomes, and code revision before a
-comparison. It checks citations against the exact passage and source revision
-and verifies effects through separate readback of what changed. The original
-failure stays visible alongside the repair and rerun.
+MPLPB freezes the test inputs, expected outcomes, and code revision. It verifies exact citations and reads back effects separately. First failures stay visible alongside repairs and reruns.
 
-[Nisaba — Guide to the Method](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/)
-is Nabu’s reader guide to the method, papers, runnable tests, and retained
-results. [McPhetridge Method case study](docs/research/mcphetridge-method/README.md) ·
-[B-Tests harness and paper catalog](https://github.com/mitchell-d00/B-Tests)
+[Nisaba’s reader guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/) · [McPhetridge Method](docs/research/mcphetridge-method/README.md) · [B-Tests harness and papers](https://github.com/mitchell-d00/B-Tests)
 
 ## What can I do today?
 

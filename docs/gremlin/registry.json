@@ -1,6 +1,6 @@
 {
   "schema": "gremlin-registry-v1",
-  "reviewed_on": "2026-12-02",
+  "reviewed_on": "2026-12-03",
   "inspected_revision": "914311ef873fc6a814dce6ead484b46dc960a4d6",
   "departments": {
     "reader": {
@@ -527,6 +527,40 @@
         "tools/browser_release_smoke.py"
       ],
       "note": "User route for local review, explicit import and cited answers. Shamash links to the released browser and native tools."
+    },
+    {
+      "id": "clio-continuation",
+      "label": "Clio inspectable continuation switches",
+      "scopes": [
+        "project",
+        "data"
+      ],
+      "status": "historical evidence map; no runtime grant",
+      "paths": [
+        "docs/clio"
+      ],
+      "evidence": [
+        "docs/clio/continuation-switches.json",
+        "docs/clio/chronos-events.json",
+        "docs/clio/README.md"
+      ],
+      "note": "Maps the #196 recovered records, unexecuted audit, absent file, retained first result and documented next-test authorization. Timeline supplement retains date roles; native Chronos catalog integration is not claimed."
+    },
+    {
+      "id": "chatgitty-cast-hangout",
+      "label": "ChatGitty Cast Hangout",
+      "scopes": [
+        "project"
+      ],
+      "status": "public coordination; manual posts",
+      "paths": [
+        "handoff/CHATGITTY_CAST_HANGOUT.md"
+      ],
+      "evidence": [
+        "handoff/CHATGITTY_CAST_HANGOUT.md",
+        "AGENTS.md"
+      ],
+      "note": "Reactivation board with visibility checks before input, sourced status and append-only corrections; no account-isolation or autonomous-agent claim."
     }
   ],
   "relations": [
@@ -1177,6 +1211,76 @@
         "tools/browser_release_smoke.py"
       ],
       "note": "After explicit import, the reader checks eligible source text and shows its citation."
+    },
+    {
+      "from": "clio-continuation",
+      "to": "reader",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        "docs/clio/continuation-switches.json"
+      ],
+      "note": "Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support."
+    },
+    {
+      "from": "clio-continuation",
+      "to": "ledger",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        "docs/clio/continuation-switches.json"
+      ],
+      "note": "Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support."
+    },
+    {
+      "from": "clio-continuation",
+      "to": "work-coordination",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        "docs/clio/continuation-switches.json"
+      ],
+      "note": "Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support."
+    },
+    {
+      "from": "clio-continuation",
+      "to": "handoff",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        "docs/clio/continuation-switches.json"
+      ],
+      "note": "Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support."
+    },
+    {
+      "from": "clio-continuation",
+      "to": "al-notes",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        "docs/clio/continuation-switches.json"
+      ],
+      "note": "Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support."
+    },
+    {
+      "from": "clio-continuation",
+      "to": "testing-evaluation",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        "docs/clio/continuation-switches.json"
+      ],
+      "note": "Switch-to-component and open-work attachment; describes retained evidence rather than runtime dependence or source support."
+    },
+    {
+      "from": "chatgitty-cast-hangout",
+      "to": "handoff",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        "handoff/CHATGITTY_CAST_HANGOUT.md"
+      ],
+      "note": "Posts help recover current work but do not replace pinned handoffs, evidence or authority."
     }
   ],
   "open_work": [
@@ -1377,6 +1481,70 @@
         "docs/MPLPB.md",
         "tools/browser_release_smoke.py",
         ".github/workflows/pages.yml"
+      ]
+    },
+    {
+      "id": "CONT-196-S01",
+      "component": "clio-continuation",
+      "question": "Records recovered and verified: ON. Retain exact source identities; revalidate evidence for any new action.",
+      "revisit_when": "When recovering this switch, when its evidence is unavailable/changed, or when Mitchell authorizes a separately frozen follow-up.",
+      "evidence": [
+        "docs/clio/continuation-switches.json",
+        "docs/clio/chronos-events.json"
+      ]
+    },
+    {
+      "id": "CONT-196-S02",
+      "component": "clio-continuation",
+      "question": "Audit execution: OFF. The original audit remains unexecuted. Any further execution needs its own authorized run; do not alter this first result.",
+      "revisit_when": "When recovering this switch, when its evidence is unavailable/changed, or when Mitchell authorizes a separately frozen follow-up.",
+      "evidence": [
+        "docs/clio/continuation-switches.json",
+        "docs/clio/chronos-events.json"
+      ]
+    },
+    {
+      "id": "CONT-196-S03",
+      "component": "clio-continuation",
+      "question": "Expected audit file: ABSENT. Keep reported filename separate from independently observed file bytes; a later audit must read back its own actual output.",
+      "revisit_when": "When recovering this switch, when its evidence is unavailable/changed, or when Mitchell authorizes a separately frozen follow-up.",
+      "evidence": [
+        "docs/clio/continuation-switches.json",
+        "docs/clio/chronos-events.json"
+      ]
+    },
+    {
+      "id": "CONT-196-S04",
+      "component": "clio-continuation",
+      "question": "First result retained: RETAINED. Keep every replay or repair at a new pin; verify this digest when recovering the case.",
+      "revisit_when": "When recovering this switch, when its evidence is unavailable/changed, or when Mitchell authorizes a separately frozen follow-up.",
+      "evidence": [
+        "docs/clio/continuation-switches.json",
+        "docs/clio/chronos-events.json"
+      ]
+    },
+    {
+      "id": "CONT-196-S05",
+      "component": "clio-continuation",
+      "question": "Follow-up designed and authorization recorded: AUTHORIZED_FOLLOWUP. Recover the authorization and applicable contract for the particular next run. This map itself grants no execution authority.",
+      "revisit_when": "When recovering this switch, when its evidence is unavailable/changed, or when Mitchell authorizes a separately frozen follow-up.",
+      "evidence": [
+        "docs/clio/continuation-switches.json",
+        "docs/clio/chronos-events.json"
+      ]
+    },
+    {
+      "id": "mnemosyne-current-host-route-0073",
+      "component": "testing-evaluation",
+      "question": "Storage baseline qualified in #222; #223 failed before current reporting due native/proof codec mismatch. Note 0075 authorizes a codec-boundary matrix and corrected prospective native-contract oracle before renewed host-route test.",
+      "revisit_when": "Betty acknowledges Note 0073 or publishes a first disposition; recover exact predecessor and stop state before advancing.",
+      "evidence": [
+        "handoff/al-notes/0073-nine-turn-current-report-host-sprint.md",
+        "handoff/BETTY_SPRINT_0073.json",
+        "handoff/al-notes/0074-storage-recovered-host-sprint.md",
+        "handoff/BETTY_SPRINT_0074.json",
+        "handoff/al-notes/0075-native-codec-boundary-and-host-continuation.md",
+        "handoff/BETTY_SPRINT_0075.json"
       ]
     }
   ]
