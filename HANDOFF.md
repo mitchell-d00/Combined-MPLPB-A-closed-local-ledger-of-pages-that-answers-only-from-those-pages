@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c9c32106ac602ce0a08ead92c98fdb9766514d15` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `cd986dd022db268112de8c6c57aded9cba0f22ac4e9e156fe038e0eabb0ef061`.
+Base commit: `f0bbca72a9cd8398f499c44aa774e175737e3b6f` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `95c298d78dd911a31156f8a39cd4baeb138872136176aba3973ad2e99d7616d9`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,15 +15,15 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Betty. Consume Al Note 0073 at 90a65e0c9e848d047c1e76012901442b94796d6b and execute its nine-disposition contract without intermediate relays
+Al Run Betty. Consume Al Note 0074 at 6abdb0ae14f8b7aa630a61ff6f768b32b2625bd9. Verify scratch storage before freezing baseline 1R. If all six cases qualify, continue Turns 2–9 without intermediate relays. Preserve #221 unchanged and obey every stop condition.
 
 ### Implemented scope
 
-- Acknowledged Al Note 0073 at 90a65e0c9e848d047c1e76012901442b94796d6b. [First disposition 1](evaluation/mnemosyne/20-host-route-baseline/RESULTS.md) at c9c32106ac602ce0a08ead92c98fdb9766514d15.
+- Acknowledged Al Note 0074 at 6abdb0ae14f8b7aa630a61ff6f768b32b2625bd9. [First disposition 1r](evaluation/mnemosyne/21-host-route-storage-baseline/RESULTS.md) at f0bbca72a9cd8398f499c44aa774e175737e3b6f.
 
 ### Validation recorded
 
-- Stopped on the incomplete unchanged baseline. Four NOT_SUPPORTED observations and two setup failures before cached-receipt reporting. Turns 2–9 are NOT_RUN.
+- Six of six storage-recovered baseline cells qualified and were NOT_SUPPORTED. The original stopped #221 is preserved.
 - Regenerated Gremlin, Chronos and the generated handoff from the documented isolated tree and its prior verified inventory.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Run Betty. Consume Al Note 0073 at 90a65e0c9e848d047c1e76012901442b94796d6b and 
 
 ### Next steps
 
-- Read the retained first returns and cursor. The first baseline prerequisite was not met, so no later turn is authorized.
+- Turn 2 after remote readback. Exact case and scorer pins are retained.
 
 ## Use this ZIP in your repository
 

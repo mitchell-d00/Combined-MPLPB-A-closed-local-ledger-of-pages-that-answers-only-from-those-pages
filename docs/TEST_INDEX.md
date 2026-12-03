@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-03.
 
+[Mnemosyne 0074 · Current-report host turn 1r](../evaluation/mnemosyne/21-host-route-storage-baseline/RESULTS.md). Six of six storage-recovered baseline cells qualified and were NOT_SUPPORTED. The original stopped #221 is preserved.
+
 [Mnemosyne 0073 · Current-report host turn 1](../evaluation/mnemosyne/20-host-route-baseline/RESULTS.md). Stopped on the incomplete unchanged baseline. Four NOT_SUPPORTED observations and two setup failures before cached-receipt reporting. Turns 2–9 are NOT_RUN.
 
 [Mnemosyne 0072 · Report freshness test 3](../evaluation/mnemosyne/19-report-freshness-transfer/RESULTS.md). Passed 12/12 on the pinned current gate. Six admitted, six held, no evidence mutations or execution failures. Three native setup outputs read back.
