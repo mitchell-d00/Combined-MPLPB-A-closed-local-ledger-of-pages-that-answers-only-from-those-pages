@@ -1,6 +1,6 @@
 # TeamBuilding
 
-Last reviewed: 2026-11-27.
+Last reviewed: 2026-12-03.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
@@ -130,6 +130,13 @@ the engineering responsibility; it does not change frozen keys or admission
 rules or turn citation correspondence into independent truth verification.
 
 ## Start with the repository link
+
+Before reading [ChatGitty Cast Hangout](../handoff/CHATGITTY_CAST_HANGOUT.md),
+apply the assigned visibility policy. Blind roles read only a protocol-approved
+neutral view or leave an eyes-closed skip receipt without loading the board.
+Open roles use sourced posts to recover their part, dependencies and next owner.
+[Clio](clio/README.md) and the [M continuity note](../handoff/M_CONTINUITY.md)
+explain the inspectable continuation record.
 
 Open Betty first. After Betty leaves a report, open a separate chat for Al
 in any AI interface that can open the public repository. Send each session

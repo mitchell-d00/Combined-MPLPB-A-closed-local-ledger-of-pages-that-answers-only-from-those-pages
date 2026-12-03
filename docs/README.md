@@ -1,6 +1,6 @@
 # Documentation index
 
-Last reviewed: 2026-11-26.
+Last reviewed: 2026-12-03.
 
 Start with the [browser or terminal example](../README.md#try-it-in-30-seconds).
 Use [MPLPB tools](TOOL_DIRECTORY.md) for application tasks or the [Test Index for humans and AI](TEST_INDEX.md)
@@ -15,6 +15,8 @@ material. Strict source support still requires body evidence under finite proof
 rules. Candidates, gated retrieval, source bundles and model-assisted output
 retain separate authority labels. Combined MPLPB is a technical case study, still
 being tested, not proven world-first.
+
+[Combined MPLPB’s full environment](COMBINED_MPLPB.md) · [Clio evolution and switches](clio/README.md) · [ChatGitty Cast Hangout](../handoff/CHATGITTY_CAST_HANGOUT.md)
 
 ## Three entry areas
 

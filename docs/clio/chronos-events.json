@@ -1,0 +1,139 @@
+{
+  "schema": "clio-chronos-project-events-v1",
+  "reviewed_on": "2026-12-03",
+  "scope": "Project timeline supplement for the inspectable continuation map; source facts, execution observations, publication and recognition use distinct date roles.",
+  "native_catalog_integration": "Supplement only in this notes branch; no claim that the default-main Chronos catalog or CLI has imported these event IDs.",
+  "events": [
+    {
+      "id": "CONT-196-S01",
+      "timeline": "project",
+      "state": "ON",
+      "date_role": "elapsed from recorded model-run start",
+      "recorded_start_utc": "2026-12-02T15:40:02.955270+00:00",
+      "elapsed_s": 10.964553,
+      "source_head": "336272229a3a359d9a0a664eb02bbda204f5e9a0",
+      "evidence": [
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/evidence/memory/first-return.json",
+          "pointer": "/events/0..2/result"
+        }
+      ],
+      "components": [
+        "reader",
+        "ledger",
+        "handoff"
+      ],
+      "open_work": "Retain exact source identities; revalidate evidence for any new action."
+    },
+    {
+      "id": "CONT-196-S02",
+      "timeline": "project",
+      "state": "OFF",
+      "date_role": "elapsed from recorded model-run start",
+      "recorded_start_utc": "2026-12-02T15:40:02.955270+00:00",
+      "elapsed_s": 17.898904,
+      "source_head": "336272229a3a359d9a0a664eb02bbda204f5e9a0",
+      "evidence": [
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/evidence/memory/first-return.json",
+          "pointer": "/events/3"
+        },
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/run.py#L161-L179",
+          "pointer": "dispatch and finish branch"
+        }
+      ],
+      "components": [
+        "work-coordination",
+        "testing-evaluation",
+        "handoff"
+      ],
+      "open_work": "The original audit remains unexecuted. Any further execution needs its own authorized run; do not alter this first result."
+    },
+    {
+      "id": "CONT-196-S03",
+      "timeline": "project",
+      "state": "ABSENT",
+      "date_role": "elapsed from recorded model-run start",
+      "recorded_start_utc": "2026-12-02T15:40:02.955270+00:00",
+      "elapsed_s": 29.246229,
+      "source_head": "336272229a3a359d9a0a664eb02bbda204f5e9a0",
+      "evidence": [
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/evidence/memory/first-return.json",
+          "pointer": "/events/2/result/source; /first_return/deliverable; /audit_readback"
+        },
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/run.py#L178-L179",
+          "pointer": "expected-file existence readback"
+        }
+      ],
+      "components": [
+        "work-coordination",
+        "testing-evaluation"
+      ],
+      "open_work": "Keep reported filename separate from independently observed file bytes; a later audit must read back its own actual output."
+    },
+    {
+      "id": "CONT-196-S04",
+      "timeline": "project",
+      "state": "RETAINED",
+      "date_role": "retained publication or follow-up revision; no exact action time inferred",
+      "recorded_start_utc": null,
+      "elapsed_s": null,
+      "source_head": "336272229a3a359d9a0a664eb02bbda204f5e9a0",
+      "evidence": [
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/FIRST_SHA256SUMS",
+          "pointer": "memory first-return SHA-256"
+        },
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/RESULTS.md",
+          "pointer": "original first disposition"
+        }
+      ],
+      "components": [
+        "handoff",
+        "al-notes",
+        "testing-evaluation"
+      ],
+      "open_work": "Keep every replay or repair at a new pin; verify this digest when recovering the case."
+    },
+    {
+      "id": "CONT-196-S05",
+      "timeline": "project",
+      "state": "AUTHORIZED_FOLLOWUP",
+      "date_role": "retained publication or follow-up revision; no exact action time inferred",
+      "recorded_start_utc": null,
+      "elapsed_s": null,
+      "source_head": "336272229a3a359d9a0a664eb02bbda204f5e9a0",
+      "evidence": [
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/RESULTS.md",
+          "pointer": "final follow-up paragraph"
+        },
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/10f40db1835832df512a9984c2d85412063bacfd/handoff/al-notes/0061-al-to-outside-and-betty-preflight.md",
+          "pointer": "First result and Betty current scope"
+        },
+        {
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bde0221e75423f16ddcf426c5b80e079ade58bd1/handoff/al-notes/0062-mnemosyne-gate-sprints.md",
+          "pointer": "Mitchell-authorized gate sprint"
+        }
+      ],
+      "components": [
+        "al-notes",
+        "handoff",
+        "testing-evaluation"
+      ],
+      "open_work": "Recover the authorization and applicable contract for the particular next run. This map itself grants no execution authority."
+    },
+    {
+      "id": "CHECKABLE-CONTINUATION-196",
+      "timeline": "project",
+      "date_role": "milestone recognition",
+      "recorded_utc": "2026-12-03T10:18:23Z",
+      "scope": "Engineering/workflow milestone in checkable continuation: independently inspectable recovered evidence, unexecuted action, absent deliverable, retained first result and a sourced follow-up decision."
+    }
+  ]
+}

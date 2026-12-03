@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-12-03.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -71,3 +71,15 @@ no namespace-injection outcome is asserted before that experiment runs.
 existing regression sets and extending Greek with Apollo, Ares and Hestia
 provenance/revocation/recovery experiments. These are proposed lab tasks, not
 new measured results.
+
+## Current infrastructure relay
+
+[Note 0072](0072-report-time-freshness-and-cast-plan.md) carries Mitchell's
+three-disposition reporter sprint and Al's separate infrastructure authorization.
+Its exact published pin and the reviewed working state remain in the note;
+this link does not infer Betty's acknowledgment or a new result.
+
+On reactivation, apply the role's visibility policy before opening
+[ChatGitty Cast Hangout](../CHATGITTY_CAST_HANGOUT.md). Open roles recover the
+public posts alongside the handoff. Eyes-closed roles use only an approved
+neutral view or an observable skip, without loading the full board.
