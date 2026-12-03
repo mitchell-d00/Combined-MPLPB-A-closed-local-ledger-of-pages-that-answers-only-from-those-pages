@@ -1,0 +1,65 @@
+{
+  "original_freeze_files_verified": 38,
+  "runtime_files_exactly_verified": 9,
+  "python_syntax_files": 12,
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "test_tools.gremlin",
+        "refresh"
+      ],
+      "exit": 1,
+      "timeout": false,
+      "kind": "publication-only check, not custody/episode recovery"
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "test_tools.chronos",
+        "refresh"
+      ],
+      "exit": 1,
+      "timeout": false,
+      "kind": "publication-only check, not custody/episode recovery"
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "tools/build_handoff.py"
+      ],
+      "exit": 1,
+      "timeout": false,
+      "kind": "publication-only check, not custody/episode recovery"
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "tools/build_handoff.py",
+        "--check"
+      ],
+      "exit": 1,
+      "timeout": false,
+      "kind": "publication-only check, not custody/episode recovery"
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "tools.audit_documentation"
+      ],
+      "exit": 1,
+      "timeout": false,
+      "kind": "publication-only check, not custody/episode recovery"
+    }
+  ],
+  "operator_episodes": "Both NOT_RUN; no host run or scorer validation",
+  "maps": "Gremlin/Chronos native regeneration BLOCKED; original generated files retained unchanged"
+}

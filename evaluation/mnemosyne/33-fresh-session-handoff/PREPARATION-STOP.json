@@ -1,0 +1,40 @@
+{
+  "status": "STOPPED_INFRASTRUCTURE_BEFORE_OPERATOR_EXPOSURE",
+  "observed_at": "2026-12-03T19:30:46.690539+00:00",
+  "native_path": "Static inspection only; no operator native invocation",
+  "setup_effects": {
+    "native_builds": 2,
+    "native_reads": 0,
+    "audits": 0,
+    "audit_output_writes": 0
+  },
+  "operator_episodes": {
+    "amber": "NOT_RUN",
+    "indigo": "NOT_RUN"
+  },
+  "failure": {
+    "successful_checkout_tool_return": {
+      "exec_cell": "e920ee",
+      "exit_code": 0,
+      "reported_head": "d29270364",
+      "reported_files": 78069
+    },
+    "next_visibility_check": {
+      "exec_cell": "7566e6",
+      "exit_code": 0,
+      "ls_stderr": [
+        "ls: cannot access /dev/shm/betty-mnemosyne-followup: No such file or directory",
+        "ls: cannot access /dev/shm/betty-mnemosyne-followup/maintenance: No such file or directory"
+      ],
+      "git_worktree": "/dev/shm/betty-mnemosyne-followup/maintenance d29270364 (detached HEAD) prunable"
+    },
+    "host_readonly_confirmation": {
+      "exec_cell": "e6d5e6",
+      "path_exists": false,
+      "root_available": "106 MiB",
+      "shared_memory_available": "7.9 GiB"
+    }
+  },
+  "observability": "This is a coordinator record of exposed tool results, not a raw native/model transcript. Initial checkout progress was tool-truncated; there is no original local stdout/stderr capture file for that setup command. No operator was launched; no first model return exists.",
+  "stop": "No retry, repair, alternative episode or model call. Maintenance/publication may use a single command-local scratch view without representing it as a successful experimental extraction."
+}

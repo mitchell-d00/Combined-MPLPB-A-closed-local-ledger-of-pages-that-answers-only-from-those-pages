@@ -1,6 +1,6 @@
 # Results and their tests
 
-Last reviewed: 2026-12-01.
+Last reviewed: 2026-12-03.
 
 [Eye sprint 07 — One link to the evidence](../evaluation/eye-sprint/07-one-link/RESULTS.md). Inline met the frozen gate and beat traces alone on total reads. Combined reads were 18 for traces, 19 for full Eye, and 12 for inline.
 
@@ -418,3 +418,7 @@ Source-checked wording gains, misses and preservation remain separate from tags,
 layout, infrastructure and exact-version contract classifications.
 
 [Sweeps-01](../evaluation/sweeps/01-visitor-entry/BETTY_NOTE.md). Visitor-entry start wording routed through the existing native admission proof. The record keeps the released and candidate development returns, browser comparison, Horae preservation and separately sealed fresh receipt. Billy’s original 7/8 is retained.
+
+## Mnemosyne fresh-session handoff
+
+[Prospective pair](../evaluation/mnemosyne/33-fresh-session-handoff/PROTOCOL.md), [one setup-only amendment](../evaluation/mnemosyne/33-fresh-session-handoff/PROTOCOL-v2.md), [final technical block](../evaluation/mnemosyne/33-fresh-session-handoff/FINAL-RESULTS.md), and [prospective byte/effect scorer](../evaluation/mnemosyne/33-fresh-session-handoff/score.py). STOPPED before operator exposure; both episodes NOT_RUN. No human onboarding or semantic truth measurement.

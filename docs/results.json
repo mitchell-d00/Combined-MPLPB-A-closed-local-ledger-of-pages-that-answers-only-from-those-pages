@@ -4680,6 +4680,19 @@
       "implementation_departments": [
         "reader"
       ]
+    },
+    {
+      "family": "mnemosyne",
+      "artifacts": "evaluation/mnemosyne",
+      "tests": [
+        "evaluation/mnemosyne/33-fresh-session-handoff/score.py"
+      ],
+      "runners": [
+        "evaluation/mnemosyne/33-fresh-session-handoff/prepare.py",
+        "evaluation/mnemosyne/33-fresh-session-handoff/invoke.py"
+      ],
+      "scope": "One prospective fresh-session model-assisted handoff pair, stopped during custody preparation before operator exposure. Current authorization, effect and receipt remain separate; no semantic truth or human onboarding metric.",
+      "measurement_status": "STOPPED; both operator episodes NOT_RUN; zero audits/output writes; one prospective setup-only recovery failed."
     }
   ],
   "experimental_track": {
