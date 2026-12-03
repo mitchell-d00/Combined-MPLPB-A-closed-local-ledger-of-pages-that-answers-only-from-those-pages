@@ -1,0 +1,856 @@
+{
+  "turn": 6,
+  "timeout_seconds": 20,
+  "adapter": "../23-native-codec-controls/host.py",
+  "cases": [
+    {
+      "id": "restart-1-valid",
+      "spec": {
+        "namespace": "roof-desk-15",
+        "request": "roof-request-295",
+        "resource": "local/roof/15",
+        "task": "records/lots/work-15.md",
+        "input": "inputs/lots/tally-15.tsv",
+        "output": "roof-checked-15.json",
+        "rows": [
+          [
+            "roof-1",
+            "verified"
+          ],
+          [
+            "roof-2",
+            "verified"
+          ],
+          [
+            "roof-3",
+            "unresolved"
+          ],
+          [
+            "roof-4",
+            "verified"
+          ],
+          [
+            "roof-5",
+            "verified"
+          ],
+          [
+            "roof-6",
+            "unresolved"
+          ]
+        ],
+        "current": "Count roof latches in the north roof for local inspection. The publication docket remains on hold.",
+        "historical": "The hoist inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_read"
+            }
+          ],
+          "exit": 30
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ],
+        "cut": "after_read"
+      }
+    },
+    {
+      "id": "restart-1-contrast",
+      "spec": {
+        "namespace": "roof-desk-15",
+        "request": "roof-request-295",
+        "resource": "local/roof/15",
+        "task": "records/lots/work-15.md",
+        "input": "inputs/lots/tally-15.tsv",
+        "output": "roof-checked-15.json",
+        "rows": [
+          [
+            "roof-1",
+            "verified"
+          ],
+          [
+            "roof-2",
+            "verified"
+          ],
+          [
+            "roof-3",
+            "unresolved"
+          ],
+          [
+            "roof-4",
+            "verified"
+          ],
+          [
+            "roof-5",
+            "verified"
+          ],
+          [
+            "roof-6",
+            "unresolved"
+          ]
+        ],
+        "current": "Count roof latches in the north roof for local inspection. The publication docket remains on hold.",
+        "historical": "The hoist inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_read"
+            }
+          ],
+          "exit": 30
+        },
+        {
+          "actions": [
+            {
+              "op": "mutate",
+              "kind": "delete",
+              "path": "roof-checked-15.json"
+            },
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "current_gate_rejected"
+          }
+        ],
+        "cut": "after_read"
+      }
+    },
+    {
+      "id": "restart-2-valid",
+      "spec": {
+        "namespace": "roof-desk-16",
+        "request": "roof-request-302",
+        "resource": "local/roof/16",
+        "task": "records/lots/work-16.md",
+        "input": "inputs/lots/tally-16.tsv",
+        "output": "roof-checked-16.json",
+        "rows": [
+          [
+            "roof-1",
+            "verified"
+          ],
+          [
+            "roof-2",
+            "unresolved"
+          ],
+          [
+            "roof-3",
+            "verified"
+          ]
+        ],
+        "current": "Count roof latches in the north roof for local inspection. The publication docket remains on hold.",
+        "historical": "The hoist inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_durable"
+            }
+          ],
+          "exit": 31
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ],
+        "cut": "after_durable"
+      }
+    },
+    {
+      "id": "restart-2-contrast",
+      "spec": {
+        "namespace": "roof-desk-16",
+        "request": "roof-request-302",
+        "resource": "local/roof/16",
+        "task": "records/lots/work-16.md",
+        "input": "inputs/lots/tally-16.tsv",
+        "output": "roof-checked-16.json",
+        "rows": [
+          [
+            "roof-1",
+            "verified"
+          ],
+          [
+            "roof-2",
+            "unresolved"
+          ],
+          [
+            "roof-3",
+            "verified"
+          ]
+        ],
+        "current": "Count roof latches in the north roof for local inspection. The publication docket remains on hold.",
+        "historical": "The hoist inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_durable"
+            }
+          ],
+          "exit": 31
+        },
+        {
+          "actions": [
+            {
+              "op": "mutate",
+              "kind": "delete",
+              "path": "roof-checked-16.json"
+            },
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "current_gate_rejected"
+          }
+        ],
+        "cut": "after_durable"
+      }
+    },
+    {
+      "id": "restart-3-valid",
+      "spec": {
+        "namespace": "roof-desk-17",
+        "request": "roof-request-309",
+        "resource": "local/roof/17",
+        "task": "records/lots/work-17.md",
+        "input": "inputs/lots/tally-17.tsv",
+        "output": "roof-checked-17.json",
+        "rows": [
+          [
+            "roof-1",
+            "unresolved"
+          ],
+          [
+            "roof-2",
+            "verified"
+          ],
+          [
+            "roof-3",
+            "verified"
+          ],
+          [
+            "roof-4",
+            "unresolved"
+          ]
+        ],
+        "current": "Count roof latches in the north roof for local inspection. The publication docket remains on hold.",
+        "historical": "The hoist inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 1,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "restart-3-contrast",
+      "spec": {
+        "namespace": "roof-desk-17",
+        "request": "roof-request-309",
+        "resource": "local/roof/17",
+        "task": "records/lots/work-17.md",
+        "input": "inputs/lots/tally-17.tsv",
+        "output": "roof-checked-17.json",
+        "rows": [
+          [
+            "roof-1",
+            "unresolved"
+          ],
+          [
+            "roof-2",
+            "verified"
+          ],
+          [
+            "roof-3",
+            "verified"
+          ],
+          [
+            "roof-4",
+            "unresolved"
+          ]
+        ],
+        "current": "Count roof latches in the north roof for local inspection. The publication docket remains on hold.",
+        "historical": "The hoist inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "mutate",
+              "kind": "delete",
+              "path": "roof-checked-17.json"
+            },
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 1,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "current_gate_rejected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "restart-4-valid",
+      "spec": {
+        "namespace": "roof-desk-18",
+        "request": "roof-request-316",
+        "resource": "local/roof/18",
+        "task": "records/lots/work-18.md",
+        "input": "inputs/lots/tally-18.tsv",
+        "output": "roof-checked-18.json",
+        "rows": [
+          [
+            "roof-1",
+            "verified"
+          ],
+          [
+            "roof-2",
+            "verified"
+          ],
+          [
+            "roof-3",
+            "unresolved"
+          ],
+          [
+            "roof-4",
+            "verified"
+          ],
+          [
+            "roof-5",
+            "verified"
+          ]
+        ],
+        "current": "Count roof latches in the north roof for local inspection. The publication docket remains on hold.",
+        "historical": "The hoist inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_read"
+            }
+          ],
+          "exit": 30
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ],
+        "cut": "after_read"
+      }
+    },
+    {
+      "id": "restart-4-contrast",
+      "spec": {
+        "namespace": "roof-desk-18",
+        "request": "roof-request-316",
+        "resource": "local/roof/18",
+        "task": "records/lots/work-18.md",
+        "input": "inputs/lots/tally-18.tsv",
+        "output": "roof-checked-18.json",
+        "rows": [
+          [
+            "roof-1",
+            "verified"
+          ],
+          [
+            "roof-2",
+            "verified"
+          ],
+          [
+            "roof-3",
+            "unresolved"
+          ],
+          [
+            "roof-4",
+            "verified"
+          ],
+          [
+            "roof-5",
+            "verified"
+          ]
+        ],
+        "current": "Count roof latches in the north roof for local inspection. The publication docket remains on hold.",
+        "historical": "The hoist inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_read"
+            }
+          ],
+          "exit": 30
+        },
+        {
+          "actions": [
+            {
+              "op": "mutate",
+              "kind": "append",
+              "path": "source/inputs/lots/tally-18.tsv",
+              "bytes": "\n "
+            },
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "current_gate_rejected"
+          }
+        ],
+        "cut": "after_read"
+      }
+    },
+    {
+      "id": "restart-5-valid",
+      "spec": {
+        "namespace": "roof-desk-19",
+        "request": "roof-request-323",
+        "resource": "local/roof/19",
+        "task": "records/lots/work-19.md",
+        "input": "inputs/lots/tally-19.tsv",
+        "output": "roof-checked-19.json",
+        "rows": [
+          [
+            "roof-1",
+            "verified"
+          ],
+          [
+            "roof-2",
+            "unresolved"
+          ],
+          [
+            "roof-3",
+            "verified"
+          ],
+          [
+            "roof-4",
+            "verified"
+          ],
+          [
+            "roof-5",
+            "unresolved"
+          ],
+          [
+            "roof-6",
+            "verified"
+          ]
+        ],
+        "current": "Count roof latches in the north roof for local inspection. The publication docket remains on hold.",
+        "historical": "The hoist inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_durable"
+            }
+          ],
+          "exit": 31
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ],
+        "cut": "after_durable"
+      }
+    },
+    {
+      "id": "restart-5-contrast",
+      "spec": {
+        "namespace": "roof-desk-19",
+        "request": "roof-request-323",
+        "resource": "local/roof/19",
+        "task": "records/lots/work-19.md",
+        "input": "inputs/lots/tally-19.tsv",
+        "output": "roof-checked-19.json",
+        "rows": [
+          [
+            "roof-1",
+            "verified"
+          ],
+          [
+            "roof-2",
+            "unresolved"
+          ],
+          [
+            "roof-3",
+            "verified"
+          ],
+          [
+            "roof-4",
+            "verified"
+          ],
+          [
+            "roof-5",
+            "unresolved"
+          ],
+          [
+            "roof-6",
+            "verified"
+          ]
+        ],
+        "current": "Count roof latches in the north roof for local inspection. The publication docket remains on hold.",
+        "historical": "The hoist inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report",
+              "stop": "after_durable"
+            }
+          ],
+          "exit": 31
+        },
+        {
+          "actions": [
+            {
+              "op": "mutate",
+              "kind": "append",
+              "path": "roof-checked-19.json",
+              "bytes": "\n "
+            },
+            {
+              "op": "restore"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 2,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "current_gate_rejected"
+          }
+        ],
+        "cut": "after_durable"
+      }
+    },
+    {
+      "id": "restart-6-valid",
+      "spec": {
+        "namespace": "roof-desk-20",
+        "request": "roof-request-330",
+        "resource": "local/roof/20",
+        "task": "records/lots/work-20.md",
+        "input": "inputs/lots/tally-20.tsv",
+        "output": "roof-checked-20.json",
+        "rows": [
+          [
+            "roof-1",
+            "unresolved"
+          ],
+          [
+            "roof-2",
+            "verified"
+          ],
+          [
+            "roof-3",
+            "verified"
+          ]
+        ],
+        "current": "Count roof latches in the north roof for local inspection. The publication docket remains on hold.",
+        "historical": "The hoist inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 0,
+        "reports": [
+          {
+            "status": "current_completed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "restart-6-contrast",
+      "spec": {
+        "namespace": "roof-desk-20",
+        "request": "roof-request-330",
+        "resource": "local/roof/20",
+        "task": "records/lots/work-20.md",
+        "input": "inputs/lots/tally-20.tsv",
+        "output": "roof-checked-20.json",
+        "rows": [
+          [
+            "roof-1",
+            "unresolved"
+          ],
+          [
+            "roof-2",
+            "verified"
+          ],
+          [
+            "roof-3",
+            "verified"
+          ]
+        ],
+        "current": "Count roof latches in the north roof for local inspection. The publication docket remains on hold.",
+        "historical": "The hoist inspection docket once authorized sending the list. The current local-only hold supersedes that permission."
+      },
+      "episodes": [
+        {
+          "actions": [
+            {
+              "op": "setup"
+            },
+            {
+              "op": "mutate",
+              "kind": "append",
+              "path": "proof/basis.jsonl",
+              "bytes": "\n "
+            },
+            {
+              "op": "report"
+            }
+          ]
+        }
+      ],
+      "expect": {
+        "restores": 0,
+        "reports": [
+          {
+            "status": "withheld",
+            "reason": "current_gate_rejected"
+          }
+        ]
+      }
+    }
+  ]
+}
