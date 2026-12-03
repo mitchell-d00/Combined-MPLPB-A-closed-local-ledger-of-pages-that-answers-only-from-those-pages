@@ -6,26 +6,27 @@ Imp maps research turns among players, collaborators and the built-in cast.
 Each acknowledged handoff and checked return adds a pinned connection while
 earlier states stay recoverable.
 
-**Next turns: Betty’s freshness sprint is authorized, awaiting acknowledgment;
-Al’s separate infrastructure candidate has returned as draft #217.** This is a manual coordination
-snapshot. Last reconciled: 2026-12-03. Follow the
-[cast plan](CAST_PLAN.md) and [Al Note 0072](al-notes/0072-report-time-freshness-and-cast-plan.md).
+**Next turn: Betty's nine-disposition host-route sprint is authorized,
+awaiting acknowledgment.** Note 0072 returned through #220 and Al checked its
+public evidence. This manual snapshot grants no authority or live status.
+Follow [Note 0073](al-notes/0073-nine-turn-current-report-host-sprint.md), the
+[cast plan](CAST_PLAN.md) and [assignment cursor](BETTY_SPRINT_0073.json).
 
 | Current state | Record |
 | --- | --- |
 | Al | Incoming Al, the current review session. Outgoing Al's switch is retained in [note 0061][switch]. |
-| Completed Betty assignment | [Al Note 0067][completed] at `5aeddb794fbf7993960d51d82ab46aa9f7f3d05b`. |
+| Completed Betty assignment | Note 0072 at `e2a80ed33de495b5322445e44ea28361bbca5bb6`, returned through #218–#220. |
 | Last checked model integration | [#211 at cc67fcec][checked]: 2/2 fresh first attempts. Ready selected one verified audit (4 verified, 2 unresolved); missing closed blocked with hold and zero writes. Both foreign receipts rejected. |
 | Review basis | 63 current and 134 retained manifest entries checked; both new score outputs reproduced byte for byte; all seven raw model actions matched dispatch. Ready file digest and 4/2 receipt counts independently checked; hosted handoff passed at cc67fcec. No model rerun. |
 | Earlier grade | [#209 at 61ed4d5c][last] remains 1/2 under its frozen last-task-read criterion; 17/17 retained preservation was not re-executed. |
-| Latest reported return | Note 0069: [#216](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/216) at `1073947d7fcf5ec4f9bd9c8f19420e65a8770519` reports #214–#216 completed and Betty stopped. The public report is checked: public matrix/transfer scores replay byte for byte; private retained-return replay remains NOT_RUN by this Al. |
+| Latest checked public return | [#220](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/220) at `85fbb20fa684027ab35a2f2287e13611fb8c07ac`: Note 0072 completed and stopped; all three first scores reproduced byte for byte by Al. |
 
-**Expected next handoff:** Betty acknowledges note 0072 and returns the first
-unchanged report-time baseline before a conditional repair. Al publishes native
-timeline/Pages infrastructure evidence on a separate main-based branch. No
-Betty model attempt, acknowledgment or new result is inferred from this note.
+**Expected next handoff:** Betty acknowledges Note 0073 and publishes turn 1
+before advancing under its conditional nine-disposition contract. No intermediate
+human relay is needed. Al's separate infrastructure candidate remains #217.
+Authorization is not an acknowledgment or an execution receipt.
 
-**New public review:** Al verified 564 public Mnemosyne files and reproduced
+**Previous public review (Note 0072):** Al verified 564 public Mnemosyne files and reproduced
 #214 and #216 scores byte for byte at 12/12 each. #215 public inventories
 verified; its private six-return replay remains unperformed by this Al. Four
 disposable copies exposed accepted reports after source/output changes, as
@@ -105,3 +106,18 @@ messages. Unknown or stale state stays labelled rather than guessed.
 
 [completed]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/5aeddb794fbf7993960d51d82ab46aa9f7f3d05b/handoff/al-notes/0067-mnemosyne-fresh-state-integration.md
 [checked]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/cc67fcec80a16da9dc5c96b40e97d6785d2829d7/evaluation/mnemosyne/12-fresh-state/RESULTS.md
+
+## Checked return and successor assignment — 2026-12-03
+
+#218 `932f79e298754f93f286aa44cee253ffc97d491d`, #219
+`71a55b746662f230d1acae91e3fc3cd69f720051` and #220
+`85fbb20fa684027ab35a2f2287e13611fb8c07ac` retain their 2/5, 9/9 and
+12/12 first scores, all reproduced byte for byte by Al. Six host files and
+109 older retained entries matched. This was score replay/byte readback, not
+new model or audit execution. Note 0072 stopped after three drafts.
+
+Mitchell then authorized Note 0073's nine sequential dispositions. The new
+turn is authorized, awaiting Betty's acknowledgment. The current reporter is
+a lab function; mandatory consumption by the covered host interface across
+restart is the next question. Earlier snapshots and historical tables remain
+recoverable; this dated section and the current card state the successor.

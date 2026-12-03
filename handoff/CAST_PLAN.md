@@ -1,46 +1,41 @@
-# Cast plan — Report-time freshness and continuation integration
+# Cast plan — Nine-turn current-report host sprint
 
 Last reviewed: 2026-12-03.
 
-Mitchell authorized the work in [Al Note 0072](al-notes/0072-report-time-freshness-and-cast-plan.md).
-Use its exact publication pin. The note separates Betty’s experiment branches
-from Al’s infrastructure branch and does not turn role names into running agents.
+Mitchell authorized the nine sequential dispositions in
+[Al Note 0073](al-notes/0073-nine-turn-current-report-host-sprint.md).
+Betty's start is #220 at `85fbb20fa684027ab35a2f2287e13611fb8c07ac`.
+Note 0072's three first results are retained and checked; that sprint stopped.
 
-[ChatGitty Cast Hangout](CHATGITTY_CAST_HANGOUT.md) is the shared reactivation
-board. Check visibility before reading. Keep blind work outside it; a blind
-role uses only its approved neutral view or records an eyes-closed skip.
-
-| Participant / view | Assigned responsibility | Observable return |
+| Cycle | Three-disposition pattern | Question |
 | --- | --- | --- |
-| Mitchell | Author direction, scope decisions and Empirical Continuation revision. | A stated decision; author v0.1 stays unchanged until he requests a revision. |
-| Betty | Baseline report-time interval; conditional current-report repair; fresh deterministic transfer. | Separate first-result drafts, frozen inputs/criteria, actual file/receipt observations and stop disposition. |
-| Al | Verify public matrix/transfer; publish this plan; integrate native timeline records and work on the Pages repair outside Betty’s space. | Score-byte readbacks, scoped infrastructure PR/checks, actual merge/deployment states. |
-| Outside | Challenge the interpretation and proposed criterion in Mitchell’s chat. | Attributed advice; no implementation authority implied. |
-| Charon | Route arrivals to note 0072, actual base and latest applied reports. | Exact route/pins, unresolved access labelled. |
-| Gremlin | Attach switches, reporting boundary, source/output dependencies and open work. | Current map with evidence references; proposed reuse stays proposed. |
-| Chronos | Record original check, intervening mutation, report, recognition and later repair with distinct time roles. | Native queryable project events at their own pins; no altered original dates. |
-| Clio | Keep the snapshot-report result beside the newly declared current-report policy. | First misses, reasons, repaired/fresh results linked without regrading. |
-| Argus | Check changed relationships and evidence freshness at the exact infrastructure head. | Advisory report, not a model trial or proof of every write path. |
-| Imp | Keep authorized, acknowledged, working, returned and checked separate for the two tracks. | Timestamped manual card and turn receipts. |
-| Nabu | Publish only approved public plan/status and evidence routes. | Public version with its own as-of time; no private packet/key copies. |
-| Nisaba | Explain each frozen contract and what its result establishes. | Snapshot validation, current-state reporting and semantics remain separate. |
-| Tartarus / Thespian | Preserve custody and role boundaries if later blind work is separately authorized. | No new blind turn/reveal is part of this deterministic sprint. |
+| A · Turns 1–3 | Unchanged baseline; conditional host-route adapter; fresh transfer | Does the actual covered host route require a current gate receipt? |
+| B · Turns 4–6 | Recovery baseline; conditional durable recovery repair; fresh restart transfer | Can restart or an interrupted receipt write revive stale completion? |
+| C · Turns 7–9 | Binding/bypass baseline; conditional common guard; fresh end-to-end transfer | Can foreign receipts, caller assertions or a legacy route skip the current check? |
 
-Betty’s source base is #216 at
-`1073947d7fcf5ec4f9bd9c8f19420e65a8770519`. Al’s public review reproduced
-#214 and #216 at 12/12 without inference. The #215 private replay remains
-unreproduced by Al. The original #196 unfinished audit, #209 1/2 and #212
-6/6 judgments / 4/6 exact citation sets retain their own states.
+Each disposition freezes before running, retains its untouched first result,
+publishes a separate draft and verifies remote bytes before advancing. A valid
+diagnostic baseline miss can justify its named repair slot. A failed repair,
+verification or transfer stops the sprint, as does a technical or preservation
+blocker. Nine is the upper bound. No intermediate human/attachment relay or
+Al approval is needed. No model, blind turn, merge or deployment is assigned.
 
-**Current assignment: authorized, awaiting Betty acknowledgment.** Al is
-performing the separate public review/infrastructure work. Publication of a
-note does not itself start a session or establish that a component ran.
+| Participant / view | Responsibility and observable return |
+| --- | --- |
+| Mitchell | Direction recorded in Note 0073; no intermediate relay required. |
+| Betty | Owns nine bounded lab dispositions, first-result drafts, cursor and explicit stop. Acknowledgment remains unobserved. |
+| Al | Checked incoming public evidence; publishes assignment/coordination separately from Betty's experimental implementation. |
+| Charon | Recover role/visibility, Note 0073 pin, latest applied PR, exact predecessor and cursor before acting. |
+| Gremlin | Track native host, gate, evidence readback, receipt/recovery dependencies and the uncovered route question. |
+| Chronos | Keep source observation, receipt durability, response and restart times distinct; sequence is not atomicity. |
+| Clio | Retain the original stale admissions beside the new reporting criterion and any later route/recovery repairs. |
+| Argus | Inspect exact-head relationships; hosted handoff alone is not the full release gate. |
+| Imp | Distinguish prior return checked, new assignment authorized, acknowledgment, actual first results and next owner. |
+| Nabu / Nisaba | Expose approved public assignment/status and the boundary each experiment measures. |
+| Outside | Discuss interpretation with Mitchell; no run or implementation authority is inferred. |
 
-## Infrastructure return — 2026-12-03
-
-Al returned native continuation and Hangout integration as draft #217 at
-`d6080b203ed505235135a7b1ed9109ff4c894044`. Local checks passed; required
-hosted release gates and main/Pages deployment remain pending. Nabu version
-18 published the approved plan and board route; its nine tests passed and
-visual QA was unavailable. Betty's Note 0072 assignment is unchanged and
-awaiting acknowledgment. Follow the Hangout's CG-20261203-004 receipt.
+[ChatGitty Cast Hangout](CHATGITTY_CAST_HANGOUT.md) holds sourced public status.
+Apply eyes-closed policy before reading; held work and identifying metadata stay
+outside it. Components and role names do not imply running agent processes.
+The [assignment cursor](BETTY_SPRINT_0073.json) is not a live monitor.
+Al's #217 infrastructure track and Mitchell's paper copies remain separate.

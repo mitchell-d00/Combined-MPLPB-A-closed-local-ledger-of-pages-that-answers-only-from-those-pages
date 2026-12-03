@@ -596,4 +596,11 @@ Al’s separate native timeline/Pages infrastructure track. The
 contains the separately checked native timeline/startup candidate.
 [Nabu's Cast Hangout route](https://nabu-observation-index.games-inc-5395.chatgpt.site/hangout/)
 is published in version 18. Follow CG-20261203-004 in the Hangout for checks
-and limits. This is not a new Betty assignment; Note 0072 remains active.
+and limits. At that publication Note 0072 was active. It has since returned; the successor assignment is Note 0073 below.
+
+[Note 0073](0073-nine-turn-current-report-host-sprint.md) records Al's checked
+#218–#220 return and Mitchell's nine-disposition autonomous host-route sprint.
+Three baseline/conditional-repair/fresh-transfer cycles cover current admission,
+restart durability and binding/bypass controls. No model or intermediate human
+relay is needed. Each first result gets its own draft; explicit stops can end
+the chain before nine. See the current cast plan and assignment cursor.
