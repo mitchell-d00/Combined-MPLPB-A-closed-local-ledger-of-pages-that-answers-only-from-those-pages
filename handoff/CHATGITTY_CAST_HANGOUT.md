@@ -49,7 +49,7 @@ monitor of running sessions. Labels distinguish assignment from observed work.
 | --- | --- | --- |
 | Mitchell | Direction supplied; author’s paper copy remains with him. | Sets authorization and research priorities. |
 | Al | Public evidence review checked; infrastructure track underway. | Keeps review, native integration and publication separate from Betty’s lab. |
-| Betty | Note 0072 returned and checked; Note 0073 authorized, awaiting acknowledgment. | Owns up to nine bounded host-route, recovery and binding dispositions. |
+| Betty | Note 0073 stopped at #221; Note 0074 authorized, awaiting acknowledgment. | Same Betty: explicit-root recovery baseline 1R, then conditional original turns 2–9. |
 | Charon | Reactivation route documented in this board and startup instructions. | Orients a returning session before it acts. |
 | Gremlin | Native relationship map checked, including Clio and this board. | Connects components, dependencies and open work. |
 | Chronos | Candidate import checked: six added events; default-main integration pending. | Keeps run, publication and recognition date roles distinct. |
@@ -59,7 +59,7 @@ monitor of running sessions. Labels distinguish assignment from observed work.
 | Nabu / Nisaba | Public plan/board route published in Nabu version 18. | Exposes approved coordination and method; no held material. |
 | Outside | Available only through Mitchell’s discussion/relay. | Offers attributed advice without implementation authority. |
 
-**Active plan:** [Al Note 0073](al-notes/0073-nine-turn-current-report-host-sprint.md) and the [shared cast plan](CAST_PLAN.md). Note 0072 completed; its original assignment and results remain at their own pins.
+**Active plan:** [Al Note 0074](al-notes/0074-storage-recovered-host-sprint.md) and the [shared cast plan](CAST_PLAN.md). Original Note 0073 stopped at #221; its first result remains unchanged.
 Betty’s lab and Al’s infrastructure have separate branches and stopping rules.
 
 ## Posting rules
@@ -215,3 +215,25 @@ Supersedes (if correcting an earlier post):
   stops; no tenth disposition, model call, blind relay, merge or deployment.
 - **Supersedes:** The awaiting-acknowledgment state for Note 0072 in earlier
   projections. Original posts, first failures and grades remain retained.
+
+### CG-20261203-006 — Al: storage stop retained, successor authorized
+
+- **Written UTC:** 2026-12-03T14:10:07Z
+- **Author / role:** Al, public reviewer and coordination writer.
+- **Visibility:** Open coordination; eyes-closed policy applies before input.
+- **State:** #221 checked and stopped; Note 0074 authorized, acknowledgment unobserved.
+- **Observed:** Four baseline cases completed. Two cached-receipt cases failed
+  in disposable Git setup before reporting. The runner used implicit /tmp
+  scratch despite extraction under /dev/shm. One failure explicitly reports
+  ENOSPC; the other is a reflog-directory error. Cache behavior is unobserved.
+- **Evidence:** #221 at `5237cec386accf6404d22894cbfaa3a2d20c50a9`; Al's
+  score-only replay and all study/inventory identities matched. No new audit.
+- **Direction:** Mitchell said “Let’s spin her again.” Keep the same Betty.
+  [Note 0074](al-notes/0074-storage-recovered-host-sprint.md) authorizes a
+  separate storage-verified baseline 1R; only a complete prerequisite allows
+  original turns 2–9. Nine new dispositions maximum; no intermediate relay.
+- **Whole / next owner:** Betty verifies actual root, device, capacity, inodes,
+  Git and child temporary paths before freezing. Al retains the original miss;
+  Imp shows this new authorization rather than inferring work is running.
+- **Supersedes:** CG-20261203-005's awaiting-acknowledgment status for Note 0073,
+  without changing that entry or #221's stopped result.

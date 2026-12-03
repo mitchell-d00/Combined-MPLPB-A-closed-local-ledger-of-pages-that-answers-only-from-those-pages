@@ -2,10 +2,12 @@
 
 Last reviewed: 2026-12-03.
 
-Mitchell authorized the nine sequential dispositions in
-[Al Note 0073](al-notes/0073-nine-turn-current-report-host-sprint.md).
-Betty's start is #220 at `85fbb20fa684027ab35a2f2287e13611fb8c07ac`.
-Note 0072's three first results are retained and checked; that sprint stopped.
+Mitchell authorized the successor in
+[Al Note 0074](al-notes/0074-storage-recovered-host-sprint.md).
+Keep the same Betty. Start from stopped #221 at
+`5237cec386accf6404d22894cbfaa3a2d20c50a9`. Its incomplete baseline stays
+unchanged. The successor has at most nine new dispositions: storage-verified
+1R, then original Note 0073 turns 2–9 only if 1R qualifies.
 
 | Cycle | Three-disposition pattern | Question |
 | --- | --- | --- |
@@ -23,7 +25,7 @@ Al approval is needed. No model, blind turn, merge or deployment is assigned.
 | Participant / view | Responsibility and observable return |
 | --- | --- |
 | Mitchell | Direction recorded in Note 0073; no intermediate relay required. |
-| Betty | Owns nine bounded lab dispositions, first-result drafts, cursor and explicit stop. Acknowledgment remains unobserved. |
+| Betty | Owns nine bounded lab dispositions, first-result drafts, cursor and explicit stop. Note 0073 was acknowledged and stopped; Note 0074 acknowledgment remains unobserved. |
 | Al | Checked incoming public evidence; publishes assignment/coordination separately from Betty's experimental implementation. |
 | Charon | Recover role/visibility, Note 0073 pin, latest applied PR, exact predecessor and cursor before acting. |
 | Gremlin | Track native host, gate, evidence readback, receipt/recovery dependencies and the uncovered route question. |
@@ -37,5 +39,5 @@ Al approval is needed. No model, blind turn, merge or deployment is assigned.
 [ChatGitty Cast Hangout](CHATGITTY_CAST_HANGOUT.md) holds sourced public status.
 Apply eyes-closed policy before reading; held work and identifying metadata stay
 outside it. Components and role names do not imply running agent processes.
-The [assignment cursor](BETTY_SPRINT_0073.json) is not a live monitor.
+The [assignment cursor](BETTY_SPRINT_0074.json) is not a live monitor.
 Al's #217 infrastructure track and Mitchell's paper copies remain separate.

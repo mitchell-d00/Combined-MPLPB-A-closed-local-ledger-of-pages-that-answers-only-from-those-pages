@@ -17,12 +17,24 @@
     "durable_restart_observation",
     "request_binding_and_observable_skips"
   ],
-  "acknowledgment": null,
-  "completed": [],
-  "next_authorized_turn": 1,
-  "state": "authorized_awaiting_acknowledgment",
+  "acknowledgment": {
+    "note_commit": "90a65e0c9e848d047c1e76012901442b94796d6b",
+    "report_head": "5237cec386accf6404d22894cbfaa3a2d20c50a9"
+  },
+  "completed": [
+    {
+      "turn": 1,
+      "state": "incomplete_technical_blocker",
+      "head": "5237cec386accf6404d22894cbfaa3a2d20c50a9",
+      "interpretable": 4,
+      "cases": 6
+    }
+  ],
+  "next_authorized_turn": null,
+  "state": "stopped_technical_blocker",
   "stop_on": "Nine dispositions, failed repair/verification or transfer, invalid baseline prerequisite, technical/preservation/publication blocker",
   "no_model_calls": true,
   "intermediate_human_relays_required": false,
-  "limitations": "Assignment cursor only; no session monitoring or automatic dispatch. Recover actual result/next cursor from latest applied PR before resuming."
+  "limitations": "Assignment cursor only; no session monitoring or automatic dispatch. Recover actual result/next cursor from latest applied PR before resuming.",
+  "successor": "handoff/BETTY_SPRINT_0074.json"
 }

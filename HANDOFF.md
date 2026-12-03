@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `5a41fe4c7b78d19ed4459f05bd00524362d883d7` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `714918b30bbf577fd71e2b5594743aa0a18084c63b072f177897b2e235f01beb`.
+Base commit: `90a65e0c9e848d047c1e76012901442b94796d6b` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `acaaa643cbf216eeb81863e4c0d657c05b7f4b700a3258c6a3026afa0a1fdd89`.
 
 ## Betty report for Al
 
@@ -13,32 +13,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-So let’s spin up 9 turns let’s get a pattern devise from next test would exercise the host’s actual final-report route across restart: unchanged evidence must pass, deleted output must withhold completion, and a cached historical receipt must not bypass the current check. Require an observable gate receipt on every current completion. No model call needed. I can’t do relays so we can do a spin pr spin for 9 sets
+Let’s spin her again
 
 ### Implemented scope
 
-- Publish Al Note 0073: nine bounded sequential lab dispositions in three baseline/conditional-repair-or-no-change-verification/fresh-transfer cycles for mandatory current host routing, restart durability and binding/bypass controls. Each disposition publishes its own first-result draft before advancement; no intermediate human relay or model call.
-- Record independently checked #218–#220 public results, exact base and freeze pins; update cast plan, public Hangout/Imp, assignment cursor and Gremlin open work without changing Betty study files.
+- Publish Al Note 0074 for the same Betty: a separately frozen explicit-root storage recovery baseline 1R, followed by original Note 0073 turns 2–9 only if 1R satisfies every prerequisite. Nine new dispositions maximum, no intermediate human relay or model call.
+- Retain stopped #221 unchanged. Correct current coordination state and add a separate successor cursor; do not alter Betty study files or old published notes.
 
 ### Validation recorded
 
-- Al verified 769 public file Git identities and 211 entries across six new inventories. All #218/#219/#220 score replays reproduced exact bytes at 2/5, 9/9 and 12/12; original #214/#216 scores also reproduced. Six original host files and 109 retained entries across five manifests matched. No experiment, audit or inference was rerun by Al.
-- The #220 reporting head is 85fbb20fa684027ab35a2f2287e13611fb8c07ac. Exact-head hosted handoff checks passed at all three reporting heads. Prior baseline and gate files retain their earlier draft identities.
-- The new policy requires an observable trusted receipt on every covered current completion, separate immutable historical records, permitted host-metadata writes distinguished from evidence effects and new process restart evidence. No new Betty acknowledgment is inferred.
-- Coordination documentation audit passed with 1,521 classified artifacts; the new note, cursor and cast-plan source are staged. Gremlin and generated handoff freshness checks passed before final status wording reconciliation. No Betty execution is claimed.
-- First coordination commit 5a41fe4c7 omitted generated handoff/map files after a staging list referenced docs/chronos/index.json, which is absent on this notes branch. This follow-up stages the actual generated files and verifies the corrected handoff before relay; no experiment ran or historical result changed.
+- Al verified #221 head 5237cec386accf6404d22894cbfaa3a2d20c50a9, 19 study Git blob identities, 12 freeze/9 evidence entries and exact score replay: six cases, four interpretable, baseline prerequisite false. Both hosted handoff checks passed. No model, experiment or audit rerun by Al.
+- Read run.py, worker.py, protocol, scorer and both failed first returns. Source extraction was in /dev/shm but runner TemporaryDirectory had no explicit root and worker repositories used /tmp. One error is explicit ENOSPC; the reflog-directory failure does not independently prove the same cause.
+- The new assignment requires independently measured storage/inodes, a tiny unrelated Git/write/child-process smoke before freeze, an explicit no-fallback scratch root, unchanged case/worker/host/scorer semantics and new source/archive/raw/score pins.
 
 ### Limitations and blocked checks
 
-- Assignment publication is not session dispatch, acknowledgment or experiment execution. The lab sprint has at most nine dispositions and explicit early stops.
-- Same-operator structural scope; new model behavior, independent semantic review, external producer authentication, arbitrary adapter coverage and atomicity beyond the reread remain unmeasured.
-- Al infrastructure #217 and author paper copies are outside the Betty sprint. No merge, deployment, blind relay/reveal or tenth disposition is authorized.
-- Native Chronos CLI/index is absent on the canonical notes branch; attempts to invoke it returned module-not-found. Its candidate integration and verification belong to the separate #217 branch. This coordination publication claims Gremlin/documentation/handoff checks only.
+- Assignment publication is not acknowledgment or session dispatch. Only the successor baseline can qualify advancement; #221 stays incomplete and the cache behavior there stays unobserved.
+- Native Chronos integration remains on separate #217; only applicable notes-branch coordination checks are claimed. No production change, merge, deployment, blind relay/reveal or extra new disposition.
 
 ### Next steps
 
-- Verify and publish this coordination candidate and relay its exact note pin on #220; Betty acknowledges once and proceeds under the bounded advancement contract without intermediate relays.
-- Refresh public turn routes from actual receipts, keeping authorized, acknowledged, returned and checked states distinct.
+- Verify, publish and relay this exact note pin on #221. Same Betty acknowledges once, runs preflight before a new freeze and advances only under the recorded criteria.
+- Keep public status tied to actual acknowledgment/returns. No new Betty execution is inferred from the relay.
 
 ## Use this ZIP in your repository
 

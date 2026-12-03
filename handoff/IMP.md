@@ -6,11 +6,11 @@ Imp maps research turns among players, collaborators and the built-in cast.
 Each acknowledged handoff and checked return adds a pinned connection while
 earlier states stay recoverable.
 
-**Next turn: Betty's nine-disposition host-route sprint is authorized,
-awaiting acknowledgment.** Note 0072 returned through #220 and Al checked its
-public evidence. This manual snapshot grants no authority or live status.
-Follow [Note 0073](al-notes/0073-nine-turn-current-report-host-sprint.md), the
-[cast plan](CAST_PLAN.md) and [assignment cursor](BETTY_SPRINT_0073.json).
+**Next turn: the same Betty's storage-recovered successor is authorized,
+awaiting acknowledgment.** Original Note 0073 stopped at #221 with an incomplete
+baseline. Follow [Note 0074](al-notes/0074-storage-recovered-host-sprint.md)
+and its [successor cursor](BETTY_SPRINT_0074.json): fresh 1R first, then turns
+2–9 only if the prerequisite holds. No intermediate relay is needed.
 
 | Current state | Record |
 | --- | --- |
@@ -19,12 +19,12 @@ Follow [Note 0073](al-notes/0073-nine-turn-current-report-host-sprint.md), the
 | Last checked model integration | [#211 at cc67fcec][checked]: 2/2 fresh first attempts. Ready selected one verified audit (4 verified, 2 unresolved); missing closed blocked with hold and zero writes. Both foreign receipts rejected. |
 | Review basis | 63 current and 134 retained manifest entries checked; both new score outputs reproduced byte for byte; all seven raw model actions matched dispatch. Ready file digest and 4/2 receipt counts independently checked; hosted handoff passed at cc67fcec. No model rerun. |
 | Earlier grade | [#209 at 61ed4d5c][last] remains 1/2 under its frozen last-task-read criterion; 17/17 retained preservation was not re-executed. |
-| Latest checked public return | [#220](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/220) at `85fbb20fa684027ab35a2f2287e13611fb8c07ac`: Note 0072 completed and stopped; all three first scores reproduced byte for byte by Al. |
+| Latest checked public return | #221 at `5237cec386accf6404d22894cbfaa3a2d20c50a9`: six planned cells, four interpretable; cache cases failed in setup. Score replay matched; original baseline prerequisite false. |
 
-**Expected next handoff:** Betty acknowledges Note 0073 and publishes turn 1
-before advancing under its conditional nine-disposition contract. No intermediate
-human relay is needed. Al's separate infrastructure candidate remains #217.
-Authorization is not an acknowledgment or an execution receipt.
+**Expected next handoff:** Betty acknowledges Note 0074, verifies the actual
+scratch root/capacity/Git and child-process routing before a new freeze, then
+returns a distinct baseline 1R. Original #221 is not retried or regraded.
+Conditional continuation retains Note 0073's remaining criteria and stops.
 
 **Previous public review (Note 0072):** Al verified 564 public Mnemosyne files and reproduced
 #214 and #216 scores byte for byte at 12/12 each. #215 public inventories
@@ -121,3 +121,14 @@ turn is authorized, awaiting Betty's acknowledgment. The current reporter is
 a lab function; mandatory consumption by the covered host interface across
 restart is the next question. Earlier snapshots and historical tables remain
 recoverable; this dated section and the current card state the successor.
+
+## Storage stop and successor — 2026-12-03
+
+Al checked #221's 19 study file identities, 21 freeze/evidence entries and
+score-only replay. Four cases were NOT_SUPPORTED; neither cached-receipt
+probe reached reporting. The extraction was in /dev/shm, but the runner's
+implicit temporary directory placed Git fixtures in /tmp. Only the second
+error explicitly reports ENOSPC. No experiment or audit was rerun by Al.
+Mitchell then said “Let’s spin her again.” Note 0074 authorizes a separate
+1R baseline and conditional continuation, preserving the original stopped
+cursor and all earlier first results. New acknowledgment is unobserved.

@@ -604,3 +604,9 @@ Three baseline/conditional-repair/fresh-transfer cycles cover current admission,
 restart durability and binding/bypass controls. No model or intermediate human
 relay is needed. Each first result gets its own draft; explicit stops can end
 the chain before nine. See the current cast plan and assignment cursor.
+
+[Note 0074](0074-storage-recovered-host-sprint.md) retains #221's technical
+stop and authorizes the same Betty to run a separately frozen, explicitly
+storage-routed baseline 1R. Only if it qualifies may original turns 2–9
+continue without intermediate relays. This is a new successor chain of at most
+nine dispositions; #221 remains unchanged outside that chain.
