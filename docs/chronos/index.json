@@ -1,14 +1,23 @@
 {
   "schema": "chronos-index-v1",
   "inputs": {
-    "docs/gremlin/map.json": "f00f29fe9dceb7b2bfba3137ca81d936033eaaf771fee26b36c0d0b356b5cb77",
-    "docs/gremlin/registry.json": "83e8345f58a7fb6ccae241d271b24c969e5a2c0ea521acb7139b36f43622d510",
+    "docs/gremlin/map.json": "a209b05c2af9eaa6fab6318b24e23dddd41b8aff7e1f4561a6f5b8df79bb5494",
+    "docs/gremlin/registry.json": "b19385c52a5b6b3b25ccb1507a23cc9e1abc4a0422dd9fdceec331bd5a15610e",
     "docs/results.json": "f49fb37df9953600a8a6f8e6e3a5ba9903a35533357ec58b313459ed16bfd642",
     "docs/OPEN_WORK.md": "d0ed744b49a03c4af829678eb2218318ea5de6993fdf865646a94490c5a312fa",
     "docs/TEST_INDEX.md": "8f2171b4306e6e040b71cedb7bf39767f0c65434ffb8b06d93a8d6831d863f7d",
-    "docs/chronos/catalog.json": "6c4a4eb6ad51f76bd927e42aeaa3b15b8e2c2106390678968528a96150b5ee81"
+    "docs/chronos/catalog.json": "4f882b112f2f667d014534e7441ef095c5e2442a07e810ec94235e44aecaee08"
   },
   "events": [
+    {
+      "id": "CHECKABLE-CONTINUATION-196",
+      "revision_id": "636ea732e3e4f3e888473d838e476308deba4b7e",
+      "timeline": "project",
+      "event_kind": "milestone",
+      "subjects": [
+        "clio-continuation"
+      ]
+    },
     {
       "id": "CONCORDANCE-BYTE-READBACK",
       "revision_id": "5970b75a39234fccdefbcb704fbfb3615c375306",
@@ -51,6 +60,65 @@
         "study:archival-inspection",
         "reader",
         "reference-data"
+      ]
+    },
+    {
+      "id": "CONT-196-S01",
+      "revision_id": "336272229a3a359d9a0a664eb02bbda204f5e9a0",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "clio-continuation",
+        "reader",
+        "ledger",
+        "handoff"
+      ]
+    },
+    {
+      "id": "CONT-196-S02",
+      "revision_id": "336272229a3a359d9a0a664eb02bbda204f5e9a0",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "clio-continuation",
+        "work-coordination",
+        "testing-evaluation",
+        "handoff"
+      ]
+    },
+    {
+      "id": "CONT-196-S03",
+      "revision_id": "336272229a3a359d9a0a664eb02bbda204f5e9a0",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "clio-continuation",
+        "work-coordination",
+        "testing-evaluation"
+      ]
+    },
+    {
+      "id": "CONT-196-S04",
+      "revision_id": "336272229a3a359d9a0a664eb02bbda204f5e9a0",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "clio-continuation",
+        "handoff",
+        "al-notes",
+        "testing-evaluation"
+      ]
+    },
+    {
+      "id": "CONT-196-S05",
+      "revision_id": "10f40db1835832df512a9984c2d85412063bacfd",
+      "timeline": "project",
+      "event_kind": "measurement",
+      "subjects": [
+        "clio-continuation",
+        "al-notes",
+        "handoff",
+        "testing-evaluation"
       ]
     },
     {
@@ -323,9 +391,9 @@
     }
   ],
   "coverage": {
-    "project": 31,
+    "project": 37,
     "source": 2
   },
   "unresolved": [],
-  "snapshot": "9ee75b40e9d3e65886d675f572a0d2c239087d27be6110cbc5a80b03c381ef83"
+  "snapshot": "d2e73fa993d96a7d625c555ad9b777566842628bb3594a4eb07b41ff5ffc8780"
 }

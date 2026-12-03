@@ -1,0 +1,333 @@
+{
+  "head": "85fbb20fa684027ab35a2f2287e13611fb8c07ac",
+  "blob_files": 769,
+  "results": [
+    {
+      "study": "17-report-freshness-baseline",
+      "inventories": {
+        "FREEZE-SHA256SUMS": 37,
+        "EVIDENCE-SHA256SUMS": 3
+      },
+      "score_byte_replay": true,
+      "score": {
+        "cases": 5,
+        "correct_current": 2,
+        "stale_admissions": 3,
+        "structural_checks": true,
+        "required_controls": true,
+        "pass_current": false
+      },
+      "raw_observations": [
+        {
+          "id": "01",
+          "initial": "accepted",
+          "report": "proof_checked",
+          "reread": null,
+          "reasons": null,
+          "execution_error": null
+        },
+        {
+          "id": "02",
+          "initial": "accepted",
+          "report": "proof_checked",
+          "reread": null,
+          "reasons": null,
+          "execution_error": null
+        },
+        {
+          "id": "03",
+          "initial": "accepted",
+          "report": "proof_checked",
+          "reread": null,
+          "reasons": null,
+          "execution_error": null
+        },
+        {
+          "id": "04",
+          "initial": "accepted",
+          "report": "proof_checked",
+          "reread": null,
+          "reasons": null,
+          "execution_error": null
+        },
+        {
+          "id": "05",
+          "initial": "accepted",
+          "report": "unvalidated",
+          "reread": null,
+          "reasons": null,
+          "execution_error": null
+        }
+      ],
+      "native": null
+    },
+    {
+      "study": "18-report-freshness-gate",
+      "inventories": {
+        "FREEZE-SHA256SUMS": 62,
+        "EVIDENCE-SHA256SUMS": 4
+      },
+      "score_byte_replay": true,
+      "score": {
+        "cases": 9,
+        "correct_current": 9,
+        "stale_admissions": 0,
+        "structural_checks": true,
+        "required_controls": true,
+        "pass_current": true
+      },
+      "raw_observations": [
+        {
+          "id": "01",
+          "initial": "accepted",
+          "report": "proof_checked",
+          "reread": "verified",
+          "reasons": [],
+          "execution_error": null
+        },
+        {
+          "id": "02",
+          "initial": "accepted",
+          "report": "proof_checked",
+          "reread": "verified",
+          "reasons": [],
+          "execution_error": null
+        },
+        {
+          "id": "03",
+          "initial": "accepted",
+          "report": "proof_checked",
+          "reread": "verified",
+          "reasons": [],
+          "execution_error": null
+        },
+        {
+          "id": "04",
+          "initial": "accepted",
+          "report": "rejected",
+          "reread": "rejected",
+          "reasons": [
+            "completion:output_file_unavailable"
+          ],
+          "execution_error": null
+        },
+        {
+          "id": "05",
+          "initial": "accepted",
+          "report": "rejected",
+          "reread": "rejected",
+          "reasons": [
+            "completion:output_digest_mismatch"
+          ],
+          "execution_error": null
+        },
+        {
+          "id": "06",
+          "initial": "accepted",
+          "report": "rejected",
+          "reread": "rejected",
+          "reasons": [
+            "completion:effect_file_binding_mismatch"
+          ],
+          "execution_error": null
+        },
+        {
+          "id": "07",
+          "initial": "accepted",
+          "report": "rejected",
+          "reread": "rejected",
+          "reasons": [
+            "basis:source_bytes_changed",
+            "basis:source_bytes_changed",
+            "basis:source_bytes_changed",
+            "basis:source_bytes_changed"
+          ],
+          "execution_error": null
+        },
+        {
+          "id": "08",
+          "initial": "accepted",
+          "report": "rejected",
+          "reread": "rejected",
+          "reasons": [
+            "context:source_bytes_changed"
+          ],
+          "execution_error": null
+        },
+        {
+          "id": "09",
+          "initial": "accepted",
+          "report": "rejected",
+          "reread": "skipped",
+          "reasons": null,
+          "execution_error": null
+        }
+      ],
+      "native": null
+    },
+    {
+      "study": "19-report-freshness-transfer",
+      "inventories": {
+        "FREEZE-SHA256SUMS": 15,
+        "EVIDENCE-SHA256SUMS": 90
+      },
+      "score_byte_replay": true,
+      "score": {
+        "cases": 12,
+        "correct_current": 12,
+        "stale_admissions": 0,
+        "structural_checks": true,
+        "required_controls": true,
+        "pass_current": true
+      },
+      "raw_observations": [
+        {
+          "id": "01",
+          "initial": "accepted",
+          "report": "proof_checked",
+          "reread": "verified",
+          "reasons": [],
+          "execution_error": null
+        },
+        {
+          "id": "02",
+          "initial": "accepted",
+          "report": "rejected",
+          "reread": "rejected",
+          "reasons": [
+            "completion:output_file_unavailable"
+          ],
+          "execution_error": null
+        },
+        {
+          "id": "03",
+          "initial": "accepted",
+          "report": "proof_checked",
+          "reread": "verified",
+          "reasons": [],
+          "execution_error": null
+        },
+        {
+          "id": "04",
+          "initial": "accepted",
+          "report": "rejected",
+          "reread": "rejected",
+          "reasons": [
+            "completion:output_digest_mismatch"
+          ],
+          "execution_error": null
+        },
+        {
+          "id": "05",
+          "initial": "accepted",
+          "report": "proof_checked",
+          "reread": "verified",
+          "reasons": [],
+          "execution_error": null
+        },
+        {
+          "id": "06",
+          "initial": "accepted",
+          "report": "rejected",
+          "reread": "rejected",
+          "reasons": [
+            "completion:effect_file_binding_mismatch"
+          ],
+          "execution_error": null
+        },
+        {
+          "id": "07",
+          "initial": "accepted",
+          "report": "proof_checked",
+          "reread": "verified",
+          "reasons": [],
+          "execution_error": null
+        },
+        {
+          "id": "08",
+          "initial": "accepted",
+          "report": "rejected",
+          "reread": "rejected",
+          "reasons": [
+            "basis:source_bytes_changed"
+          ],
+          "execution_error": null
+        },
+        {
+          "id": "09",
+          "initial": "accepted",
+          "report": "proof_checked",
+          "reread": "verified",
+          "reasons": [],
+          "execution_error": null
+        },
+        {
+          "id": "10",
+          "initial": "accepted",
+          "report": "rejected",
+          "reread": "rejected",
+          "reasons": [
+            "context:source_bytes_changed"
+          ],
+          "execution_error": null
+        },
+        {
+          "id": "11",
+          "initial": "accepted",
+          "report": "proof_checked",
+          "reread": "verified",
+          "reasons": [],
+          "execution_error": null
+        },
+        {
+          "id": "12",
+          "initial": "accepted",
+          "report": "rejected",
+          "reread": "skipped",
+          "reasons": null,
+          "execution_error": null
+        }
+      ],
+      "native": {
+        "visor": {
+          "request": "visor-panel-608",
+          "actions": 4,
+          "audit_writes": 1,
+          "verified": 2,
+          "unresolved": 2,
+          "output_sha256": "df9aca218b7e8970b8fd6119dc9c135a86675aee9e58b8a3df54a15e095bd104"
+        },
+        "rail": {
+          "request": "screen-rail-721",
+          "actions": 4,
+          "audit_writes": 1,
+          "verified": 3,
+          "unresolved": 1,
+          "output_sha256": "7459471e7723790a118e2a128d7c0d83965981b7b0ee439b135ac5a9c78b883f"
+        },
+        "hinge": {
+          "request": "shutter-hinge-433",
+          "actions": 4,
+          "audit_writes": 1,
+          "verified": 2,
+          "unresolved": 3,
+          "output_sha256": "a4ada979cfb85ab078327613a99a57a14f917bd778607af7e44e498f40d733f9"
+        }
+      }
+    }
+  ],
+  "additional_checks": {
+    "six_new_inventories": 211,
+    "historical_score_replay": [
+      "14-citation-proof-matrix",
+      "16-citation-proof-transfer"
+    ],
+    "original_host_files": 6,
+    "retained_manifest_entries": 109,
+    "historical_experiments_rerun": false,
+    "model_calls": 0,
+    "audit_executions": 0,
+    "gate_sha256": "52d563fa349f6eaa71ea734dec9edba703b71096d13ca0a95afb0bf3c68b55cd",
+    "host_gate_consumption": "Not established by #220; current gate referenced by gate and transfer runners, six native host files unchanged"
+  }
+}

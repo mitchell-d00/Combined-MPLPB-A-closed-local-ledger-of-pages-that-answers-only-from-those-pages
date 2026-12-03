@@ -1,0 +1,48 @@
+{
+  "review_head": "1073947d7fcf5ec4f9bd9c8f19420e65a8770519",
+  "retained_replays": {
+    "14-citation-proof-matrix": {
+      "cases": 12,
+      "passed_cases": 12,
+      "positives": 6,
+      "negative_probes": 7,
+      "pass": true,
+      "score_byte_identical": true
+    },
+    "16-citation-proof-transfer": {
+      "cases": 12,
+      "passed_cases": 12,
+      "positives": 6,
+      "negative_probes": 6,
+      "pass": true,
+      "score_byte_identical": true
+    },
+    "15-citation-proof-replay": {
+      "published_hashes_verified": true,
+      "private_replay": "NOT_RUN; required custody bytes unavailable in this Al workspace"
+    }
+  },
+  "disposable_report_freshness_probe": [
+    {
+      "condition": "unchanged",
+      "validation_status": "accepted",
+      "report_status": "proof_checked"
+    },
+    {
+      "condition": "remove_output_after_validation",
+      "validation_status": "accepted",
+      "report_status": "proof_checked"
+    },
+    {
+      "condition": "change_output_after_validation",
+      "validation_status": "accepted",
+      "report_status": "proof_checked"
+    },
+    {
+      "condition": "change_source_after_validation",
+      "validation_status": "accepted",
+      "report_status": "proof_checked"
+    }
+  ],
+  "scope": "No model or audit execution. Mutations only in new disposable copies. Original checker and study files unchanged."
+}

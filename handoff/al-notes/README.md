@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-12-03.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -71,3 +71,32 @@ no namespace-injection outcome is asserted before that experiment runs.
 existing regression sets and extending Greek with Apollo, Ares and Hestia
 provenance/revocation/recovery experiments. These are proposed lab tasks, not
 new measured results.
+
+## Current infrastructure relay
+
+[Note 0072](0072-report-time-freshness-and-cast-plan.md) carries Mitchell's
+three-disposition reporter sprint and Al's separate infrastructure authorization.
+Its exact published pin and the reviewed working state remain in the note;
+this link does not infer Betty's acknowledgment or a new result.
+
+On reactivation, apply the role's visibility policy before opening
+[ChatGitty Cast Hangout](../CHATGITTY_CAST_HANGOUT.md). Open roles recover the
+public posts alongside the handoff. Eyes-closed roles use only an approved
+neutral view or an observable skip, without loading the full board.
+
+## Current recorded coordination — 2026-12-03
+
+[Note 0073](0073-nine-turn-current-report-host-sprint.md) authorized the
+original nine-turn host sprint, which stopped at #221's setup failure.
+[Note 0074](0074-storage-recovered-host-sprint.md) authorized the recovered
+baseline; #222 qualified and #223 then stopped on a native/proof codec
+boundary failure. [Note 0075](0075-native-codec-boundary-and-host-continuation.md)
+is the latest published assignment. Its acknowledgment is unobserved at this
+projection; read the actual latest PR report before resuming.
+
+[Imp](../IMP.md), the [cast plan](../CAST_PLAN.md) and
+[ChatGitty](../CHATGITTY_CAST_HANGOUT.md) distinguish those states. Apply role
+visibility before loading the board; no held material belongs here.
+The canonical notes publication is pinned at
+`ad12821a36d15836501f4c016f98ab4282844c20`. This main-based infrastructure
+copy imports public coordination only, not Betty's lab code or experiments.

@@ -6,6 +6,7 @@ The published URL is the default. Candidate verification may use a local ZIP.
 import argparse,hashlib,json,os,re,subprocess,sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
+README_LINE_LIMIT = 180
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def run(args):
     args.work.mkdir(parents=True,exist_ok=False);args.output.mkdir(parents=True,exist_ok=False)
@@ -19,7 +20,7 @@ def run(args):
     env={**os.environ,'PYTHONDONTWRITEBYTECODE':'1'};env.pop('PYTHONPATH',None)
     p=subprocess.run(['bash','-x','-c',block],cwd=args.work,env=env,text=True,capture_output=True,timeout=120)
     (args.output/'stdout.txt').write_text(p.stdout);(args.output/'stderr.txt').write_text(p.stderr)
-    checks={'readme_under_180_lines':len(text.splitlines())<180,'script_expected_refusal_exit':p.returncode==3,'fresh_write':'wrote DOC-0001' in p.stdout,'supported_output':'SUPPORTED ANSWER\nMuseum hours\n\n  Name: Riverside Museum\n  Opening time: 09:00.\n' in p.stdout,'missing_output':'NO SUPPORTED ANSWER\nNot in the corpus.\n' in p.stdout,'no_traceback':'Traceback' not in p.stderr,'wheel_installed':(args.work/'.venv/bin/mplpb-combined').exists()}
+    checks={'readme_under_180_lines':len(text.splitlines()) < README_LINE_LIMIT,'script_expected_refusal_exit':p.returncode==3,'fresh_write':'wrote DOC-0001' in p.stdout,'supported_output':'SUPPORTED ANSWER\nMuseum hours\n\n  Name: Riverside Museum\n  Opening time: 09:00.\n' in p.stdout,'missing_output':'NO SUPPORTED ANSWER\nNot in the corpus.\n' in p.stdout,'no_traceback':'Traceback' not in p.stderr,'wheel_installed':(args.work/'.venv/bin/mplpb-combined').exists()}
     more=[];executable=str(args.work/'.venv/bin/mplpb-combined')
     def cli(tokens):
         q=subprocess.run([executable,*tokens],cwd=args.work,env=env,text=True,capture_output=True,timeout=30);more.append({'command':['mplpb-combined',*tokens],'exit_code':q.returncode,'stdout':q.stdout,'stderr':q.stderr});return q
