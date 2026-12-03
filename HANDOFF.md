@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e77d466c942232b281916cb367950699bf5beee4` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `e7249860efb9635bbca0a8386012e8b7fdf54db2a152067722d7cadc60f69fc8`.
+Base commit: `5a0e566b8977f92a59c013f241dc54858d632ac2` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `84061a379e43504fc13e09385bd4750c6454b72c30c968f8041aa5d7c543deb2`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,11 +19,11 @@ Run Betty. Follow Al Note 0069 at 178a98c0. Complete the autonomous sprint: proo
 
 ### Implemented scope
 
-- Acknowledged Al Note 0069 at 178a98c0e580ddc7240ccd1bd660157700f311cf. [First disposition 1](evaluation/mnemosyne/14-citation-proof-matrix/RESULTS.md) at e77d466c942232b281916cb367950699bf5beee4.
+- Acknowledged Al Note 0069 at 178a98c0e580ddc7240ccd1bd660157700f311cf. [First disposition 2](evaluation/mnemosyne/15-citation-proof-replay/RESULTS.md) at 5a0e566b8977f92a59c013f241dc54858d632ac2.
 
 ### Validation recorded
 
-- Passed 12/12 cases and 13 probes. Six proofs admitted, all seven negative or unvalidated probes held, and no execution failures or local writes.
+- Replay passed all six rows. The first 6/6 judgments and 4/6 citation sets reproduced without changes. Five new proof admissions and one missing-primary-receipt rejection.
 - Regenerated Gremlin, Chronos and the generated handoff from the documented isolated tree and its prior verified inventory.
 
 ### Limitations and blocked checks
@@ -32,7 +32,7 @@ Run Betty. Follow Al Note 0069 at 178a98c0. Complete the autonomous sprint: proo
 
 ### Next steps
 
-- Run only the separately frozen retained-return replay.
+- Freeze and execute only the fresh deterministic contrast packet.
 
 ## Use this ZIP in your repository
 
