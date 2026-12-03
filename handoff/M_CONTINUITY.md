@@ -43,3 +43,6 @@ Chronos, Gremlin and Clio offer different views for recovering and checking
 continuation. A received report, an independently read artifact and a verified
 completion receipt remain distinguishable. This note records Mitchell’s claim
 and the evidence route; it grants no new experiment, effect or release.
+
+[M’s direct Betty handoffs](M_OUTSIDE_BETTY_TURNS.md) records the Turn 8 successor and Turn 9 prompt prepared with Outside
+while Al was occupied.

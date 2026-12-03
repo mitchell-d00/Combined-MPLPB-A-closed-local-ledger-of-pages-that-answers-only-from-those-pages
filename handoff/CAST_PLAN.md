@@ -67,3 +67,20 @@ there is no full score. Turn 9 is NOT_RUN. Al read the public reports, not a
 new raw-score replay. The successor cursor is stopped with no next authorized
 turn. Al reviews the collection break before Mitchell chooses any new test.
 The original assignment, all first results and older snapshots remain retained.
+
+
+### Later direct authorization and final closeout
+
+Mitchell separately authorized #232’s evidence-runner successor and the final
+Turn 9 transfer. #232 at `c70b8abbb0864f0cbeb395cc310e7e9af6fcef5e`
+reports 10/10; #233 at `362476e7a3c33ccc924ce3b7c89366f1984e0fb3`
+reports 12/12 and closes the authorized sprint. The source for those direct
+instructions is [the M note](M_OUTSIDE_BETTY_TURNS.md), originally published in
+#234 at `a4c3716df01c79c63a3f9bb09d3019c6d6902f42`. The original #231
+retention stop and Note 0075 cursor remain unchanged. Their earlier NOT_RUN
+status was true at that observation, not the current successor result.
+
+Imp now owns [open receipt publication](../docs/imp/README.md) at turn changes.
+Read-only roles return a neutral receipt for manual relay. Authorized writers
+publish it to the separate feed; Nabu refreshes that feed without a site rebuild.
+No process liveness, hidden turn, execution authority or private access is inferred.

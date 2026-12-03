@@ -219,6 +219,13 @@
       "path": "handoff/CHATGITTY_CAST_HANGOUT.md",
       "visibility": "open public coordination only",
       "reactivation": "Check role visibility before reading; blind roles use only an approved neutral view or record an eyes-closed skip."
+    },
+    "imp_ticker": {
+      "guide": "docs/imp/README.md",
+      "feed_branch": "imp/public-turn-feed",
+      "feed_path": "events.json",
+      "publisher": "python -m tools.imp_ticker publish --event PATH",
+      "scope": "Explicit public receipts only; read-only roles use manual relay. No private session monitoring or new execution authority."
     }
   }
 }

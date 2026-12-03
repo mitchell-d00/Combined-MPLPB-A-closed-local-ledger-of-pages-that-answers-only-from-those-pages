@@ -15,6 +15,12 @@ loading the full board. Never ingest held content and redact it afterward.
 When coordination writes are authorized, append your own sourced status post;
 read-only roles acknowledge what they read in their return instead.
 
+At each public turn transition, use [Imp’s ticker](docs/imp/README.md) to prepare
+an open receipt with exact evidence pins. Publish it only when coordination
+writes are authorized; otherwise return it to the human for manual relay.
+Do not infer running sessions from the feed, and apply eyes-closed rules before
+reading or preparing any ticker input. The public feed never grants authority.
+
 Betty, Al and Outside share the [shared-rule criterion](docs/TEAMBUILDING.md#shared-rule-criterion-for-betty-al-and-outside): claim simplification only when duplication is reduced, valid outcomes survive and fresh contrasts hold; report coverage separately. Specialized proof still requires exact eligible evidence.
 Use the canonical [broader-coverage criterion](docs/TEAMBUILDING.md#broader-coverage-with-preserved-constraints), version coverage-with-preserved-constraints-v1, through the checked pin/manual relay; software counts alone are not numerical ΦUP measurements.
 

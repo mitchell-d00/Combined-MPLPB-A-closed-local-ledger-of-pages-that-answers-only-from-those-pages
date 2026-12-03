@@ -6,12 +6,19 @@ Imp maps research turns among players, collaborators and the built-in cast.
 Each acknowledged handoff and checked return adds a pinned connection while
 earlier states stay recoverable.
 
-**Latest recorded handoff:** Betty returned through #231 and stopped on
-Turn 8's evidence-runner failure. Al owns review of the retained first outputs
-and collection break; Turn 9 is `NOT_RUN`. Snapshot UTC: 2026-12-03T15:36:34Z.
-This is a manual public projection. Recover the actual latest applied PR
-before acting; Al has read #224–#231 public reports, not regraded their raw
-results. The missing ninth host outcome in #231 remains unverified.
+**Latest reconciled handoff:** The authorized Mnemosyne sprint ended after
+Turn 9. The directly authorized Turn 8 successor in #232 reports 10/10;
+#233 reports 12/12 at `362476e7a3c33ccc924ce3b7c89366f1984e0fb3`.
+#234 records Mitchell’s authorization, Outside’s preparation and Betty’s
+execution. The original #231 stop remains intact. Public reports and the
+prior read-only replay receipts are distinct from a fresh host execution or
+independent semantic review. Reconciliation basis UTC: 2026-12-03T18:38:53Z.
+
+**Imp’s new job:** Publish sourced open turn receipts through the
+[public ticker](../docs/imp/README.md). Nabu refreshes its separate live feed;
+unreported chat activity stays unknown. [This release’s bootstrap](IMP_TICKER.json)
+is a dated copy, not a continuous monitor. Closed-eye roles read only the exact
+neutral view their frozen protocol permits, or do not read it.
 
 | Current state | Record |
 | --- | --- |
@@ -21,12 +28,13 @@ results. The missing ninth host outcome in #231 remains unverified.
 | Review basis | 63 current and 134 retained manifest entries checked; both new score outputs reproduced byte for byte; all seven raw model actions matched dispatch. Ready file digest and 4/2 receipt counts independently checked; hosted handoff passed at cc67fcec. No model rerun. |
 | Earlier grade | [#209 at 61ed4d5c][last] remains 1/2 under its frozen last-task-read criterion; 17/17 retained preservation was not re-executed. |
 | Last independently checked public result | #223 at `199cfddfaa297830a17ba633efb0afcd1906ce51`: original 0/9 retained; #224/#225 are newer reported results, not regraded by Al. |
-| Latest reported return | #231 at `d43cf3f6c73f4b25770bdbc361f79188c0f96f4d`: Turn 8 stopped during evidence retention. Eight returns retained, no full-packet grade; Turn 9 NOT_RUN. |
+| Latest reported return | #233 at `362476e7a3c33ccc924ce3b7c89366f1984e0fb3`: Turn 9 12/12, sprint closed. #232 is a separate 10/10 successor. #231 retains its original stop. |
 
-**Expected next handoff:** Al's evidence review, then Mitchell's decision
-on a separately frozen successor. Note 0075 is stopped; this projection does
-not authorize another run. See the stopped assignment cursor and #231's
-retained report.
+**Expected next handoff:** Mitchell chooses any next research task separately.
+The original Note 0075 cursor remains stopped at #231; later direct
+authorizations and results in #232–#234 do not rewrite that cursor. The current
+infrastructure task reconciles the projection and adds Imp’s receipt ticker.
+It does not reopen the sprint.
 
 **Previous public review (Note 0072):** Al verified 564 public Mnemosyne files and reproduced
 #214 and #216 scores byte for byte at 12/12 each. #215 public inventories
@@ -156,3 +164,23 @@ returns remain; the ninth host outcome is not established and the last
 control did not start. No full-packet score exists. Turn 9 remains NOT_RUN.
 Al read the public report and return chain; independent raw replay is NOT_RUN.
 This dated entry supersedes the earlier #225 next-turn projection.
+
+
+## Direct successors reconciled — 2026-12-03
+
+The [original #231 stop][turn8stop], [10/10 successor][turn8successor] and
+[12/12 final transfer][turn9final] retain separate immutable reports. The
+[M note][directm] records who authorized, prepared and executed the two direct
+turns. #234’s earlier pending Turn 9 text was the relay-preparation state;
+its later update records the final return. The dated Hangout entry 011 and
+Note 0075 cursor are preserved as historical observations.
+
+Earlier observer checks reproduced the retained #232 and #233 scores; the
+current reconciliation reads their reports and checks source pins without
+rerunning a host or model. Publication of coordination does not promote the
+experimental candidate. The authorized sprint is closed.
+
+[turn8stop]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/d43cf3f6c73f4b25770bdbc361f79188c0f96f4d/evaluation/mnemosyne/30-host-binding-guard/RESULTS.md
+[turn8successor]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/c70b8abbb0864f0cbeb395cc310e7e9af6fcef5e/evaluation/mnemosyne/32-host-binding-guard-successor/RESULTS.md
+[turn9final]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/362476e7a3c33ccc924ce3b7c89366f1984e0fb3/evaluation/mnemosyne/31-host-final-transfer/RESULTS.md
+[directm]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4c3716df01c79c63a3f9bb09d3019c6d6902f42/handoff/M_OUTSIDE_BETTY_TURNS.md

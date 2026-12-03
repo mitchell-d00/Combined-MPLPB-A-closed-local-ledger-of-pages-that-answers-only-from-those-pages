@@ -1,0 +1,66 @@
+{
+  "schema": "imp-public-turns-v1",
+  "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+  "events": [
+    {
+      "id": "turn8-original-retained",
+      "turn": "turn8-original",
+      "actor": "Betty",
+      "phase": "stopped",
+      "observed_at": "2026-12-03T18:38:53Z",
+      "summary": "Imported original Turn 8 stop: eight returns retained; ninth outcome unknown, tenth not started, no full score.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/d43cf3f6c73f4b25770bdbc361f79188c0f96f4d/evaluation/mnemosyne/30-host-binding-guard/RESULTS.md"
+      ],
+      "visibility": "open",
+      "sequence": 1,
+      "previous_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "e6552008a4dc928dc832dc4fc134d5a3cf7356ce2849bead585821448a44c1b7"
+    },
+    {
+      "id": "turn8-successor-return",
+      "turn": "turn8-successor",
+      "actor": "Betty",
+      "phase": "returned",
+      "observed_at": "2026-12-03T18:38:53Z",
+      "summary": "Imported separately authorized successor: reported 10/10. Original Turn 8 stop remains unchanged.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/c70b8abbb0864f0cbeb395cc310e7e9af6fcef5e/evaluation/mnemosyne/32-host-binding-guard-successor/RESULTS.md"
+      ],
+      "visibility": "open",
+      "sequence": 2,
+      "previous_sha256": "e6552008a4dc928dc832dc4fc134d5a3cf7356ce2849bead585821448a44c1b7",
+      "sha256": "0811b4d7f0144549f89ee77a66dc95975bddf7f736187a72a3a7eface030af76"
+    },
+    {
+      "id": "turn9-final-closed",
+      "turn": "mnemosyne-sprint",
+      "actor": "Betty",
+      "phase": "closed",
+      "observed_at": "2026-12-03T18:38:53Z",
+      "summary": "Final Turn 9 reported 12/12: six receipt-backed completions, six withholds. Authorized sprint closed.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/362476e7a3c33ccc924ce3b7c89366f1984e0fb3/evaluation/mnemosyne/31-host-final-transfer/RESULTS.md"
+      ],
+      "visibility": "open",
+      "sequence": 3,
+      "previous_sha256": "0811b4d7f0144549f89ee77a66dc95975bddf7f736187a72a3a7eface030af76",
+      "sha256": "5bca3704b782714f24e9b5313ce155371e1a3b450a634df8f092b998a8210f91"
+    },
+    {
+      "id": "post-sprint-decision",
+      "turn": "next-research",
+      "actor": "Mitchell",
+      "phase": "awaiting_decision",
+      "observed_at": "2026-12-03T18:38:53Z",
+      "summary": "Direct authorizations recorded separately in #234; no new Mnemosyne execution authorized.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4c3716df01c79c63a3f9bb09d3019c6d6902f42/handoff/M_OUTSIDE_BETTY_TURNS.md"
+      ],
+      "visibility": "open",
+      "sequence": 4,
+      "previous_sha256": "5bca3704b782714f24e9b5313ce155371e1a3b450a634df8f092b998a8210f91",
+      "sha256": "47775aa6fc099458362aee92933f558da438a6d88e857e609b9240db53331c98"
+    }
+  ]
+}

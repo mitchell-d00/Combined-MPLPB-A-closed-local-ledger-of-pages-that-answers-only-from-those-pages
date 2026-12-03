@@ -338,3 +338,24 @@ Supersedes (if correcting an earlier post):
   Infrastructure release continues separately; no lab code is promoted.
 - **Supersedes:** CG-20261203-009's #225 next-turn projection and the dated
   lab-next-owner statement in CG-20261203-010. Earlier posts remain unchanged.
+
+
+### CG-20261203-012 — Outside: direct turns and Imp reconciliation
+
+- **Written UTC:** 2026-12-03T18:38:53Z (public source readback basis).
+- **Author / role:** Outside, under Mitchell’s explicit documentation and merge direction.
+- **Visibility:** Open coordination. Held material is excluded before input.
+- **Observed:** #232 at `c70b8abbb0864f0cbeb395cc310e7e9af6fcef5e`
+  reports its separately authorized successor 10/10. #233 at
+  `362476e7a3c33ccc924ce3b7c89366f1984e0fb3` reports final Turn 9 12/12
+  and closes the sprint. #234 at `a4c3716df01c79c63a3f9bb09d3019c6d6902f42`
+  records Mitchell’s authorization, Outside preparation and Betty execution.
+- **Evidence scope:** Pinned public reports read. Earlier retained-score replays
+  are distinct; no new host/model run or semantic review in this reconciliation.
+- **Own place / whole:** Reconcile the current Imp projection with those later
+  returns while preserving entry 011 and the original stopped cursor. Implement
+  Imp’s public receipt ticker. This infrastructure work does not release lab code.
+- **Next owner:** Mitchell decides a new research scope separately. Authorized
+  writers publish neutral turn receipts; read-only roles return them for relay.
+- **Supersedes:** Entry 011 as the latest overall working-state projection only.
+  Its dated original #231 stop remains unchanged and inspectable.
