@@ -1,0 +1,36 @@
+{
+  "schema": "imp-nabu-publication-v1",
+  "recorded_at_utc": "2026-12-03 19:02:11 UTC",
+  "site_url": "https://nabu-observation-index.games-inc-5395.chatgpt.site",
+  "version_number": 26,
+  "site_source_commit": "dac2e31324a86baa45ac34e443d911de12527630",
+  "site_version_id": "appgprj_6b0dd4f043608191a8cf93393e9e6fa2~appgver_8432d112a634819198094bffc114f28f",
+  "deployment_id": "appgdep_6b11bc2cb238819199f04cc4d037c1ef",
+  "deployment_status": "succeeded",
+  "deployed_at": "2026-12-03T19:00:05.520688+00:00",
+  "repository_candidate": "c89d2504751c46a447975944f1bf4316f4fe9c5b",
+  "feed_initial_commit": "7b4975d3188a4c65832baffa39d8a746ae45c40d",
+  "feed_start_event_commit": "d4fa1510ca41cdb0a68ec380ac8fb72a8ac76b47",
+  "observed_browser": {
+    "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/",
+    "text": "Monitored by Imp.",
+    "latest_receipt_observed_at": "2026-12-03T18:56:37Z",
+    "phase": "Start",
+    "feed_checked": "2026-12-03T19:00:26Z",
+    "scope_visible": "Imp monitors published turn receipts; activity outside that route remains unobserved. Blind material stays out."
+  },
+  "checks": {
+    "site_unit_tests": 9,
+    "ticker_node_controls": "PASS",
+    "prior_evidence_links": "Retained",
+    "packaged_members_verified": 183,
+    "source_zip_integrity": "f77328efa78889912b35754b31e9e972924738e620696df2eb1d5c6500ebc1b7",
+    "extracted_ticker_tests": 6
+  },
+  "limitations": [
+    "Published receipts only; not private-session liveness",
+    "Latest receipt time and successful refresh time are distinct",
+    "No new Mnemosyne host/model experiment or semantic review",
+    "Repository PR exact-head release checks still running at this receipt"
+  ]
+}
