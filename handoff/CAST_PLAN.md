@@ -3,11 +3,12 @@
 Last reviewed: 2026-12-03.
 
 Mitchell authorized the successor in
-[Al Note 0074](al-notes/0074-storage-recovered-host-sprint.md).
-Keep the same Betty. Start from stopped #221 at
-`5237cec386accf6404d22894cbfaa3a2d20c50a9`. Its incomplete baseline stays
-unchanged. The successor has at most nine new dispositions: storage-verified
-1R, then original Note 0073 turns 2–9 only if 1R qualifies.
+[Al Note 0075](al-notes/0075-native-codec-boundary-and-host-continuation.md).
+Keep the same Betty. Start from stopped #223 at
+`199cfddfaa297830a17ba633efb0afcd1906ce51`. Qualified 1R in #222 and the
+0/9 pre-gate failure in #223 stay unchanged. The successor has at most nine
+new dispositions: codec matrix C, renewed host-route 2R, then original turns
+3–9 only if all prerequisites hold. No intermediate human relay is needed.
 
 | Cycle | Three-disposition pattern | Question |
 | --- | --- | --- |
@@ -25,7 +26,7 @@ Al approval is needed. No model, blind turn, merge or deployment is assigned.
 | Participant / view | Responsibility and observable return |
 | --- | --- |
 | Mitchell | Direction recorded in Note 0073; no intermediate relay required. |
-| Betty | Owns nine bounded lab dispositions, first-result drafts, cursor and explicit stop. Note 0073 was acknowledged and stopped; Note 0074 acknowledgment remains unobserved. |
+| Betty | Owns nine bounded lab dispositions, first-result drafts, cursor and explicit stop. Note 0074 stopped at Turn 2; Note 0075 acknowledgment remains unobserved. |
 | Al | Checked incoming public evidence; publishes assignment/coordination separately from Betty's experimental implementation. |
 | Charon | Recover role/visibility, Note 0073 pin, latest applied PR, exact predecessor and cursor before acting. |
 | Gremlin | Track native host, gate, evidence readback, receipt/recovery dependencies and the uncovered route question. |
@@ -39,5 +40,10 @@ Al approval is needed. No model, blind turn, merge or deployment is assigned.
 [ChatGitty Cast Hangout](CHATGITTY_CAST_HANGOUT.md) holds sourced public status.
 Apply eyes-closed policy before reading; held work and identifying metadata stay
 outside it. Components and role names do not imply running agent processes.
-The [assignment cursor](BETTY_SPRINT_0074.json) is not a live monitor.
+The [assignment cursor](BETTY_SPRINT_0075.json) is not a live monitor.
 Al's #217 infrastructure track and Mitchell's paper copies remain separate.
+
+Before cycle A, C requires native event/contract verification and unchanged
+proof-codec controls. The adapter and the new oracle must agree with the
+native issuer's encoding without a permissive fallback. This new source
+repair stays beside #223's frozen failed candidate and score.

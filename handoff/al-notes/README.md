@@ -610,3 +610,9 @@ stop and authorizes the same Betty to run a separately frozen, explicitly
 storage-routed baseline 1R. Only if it qualifies may original turns 2–9
 continue without intermediate relays. This is a new successor chain of at most
 nine dispositions; #221 remains unchanged outside that chain.
+
+[Note 0075](0075-native-codec-boundary-and-host-continuation.md) retains
+#222's qualified baseline and #223's pre-gate codec failure. It authorizes
+a ten-case native/proof boundary matrix, then a separately frozen nine-case
+host-route 2R and conditional original turns 3–9. The new oracle must verify
+native contract hashes in their native domain; no old scorer or grade changes.

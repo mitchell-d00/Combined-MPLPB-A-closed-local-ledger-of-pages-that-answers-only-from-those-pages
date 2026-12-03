@@ -18,12 +18,28 @@
     8,
     9
   ],
-  "next_authorized_turn": "1R",
-  "state": "authorized_awaiting_acknowledgment",
-  "acknowledgment": null,
-  "completed": [],
+  "next_authorized_turn": null,
+  "state": "stopped_turn_2_execution_failure",
+  "acknowledgment": {
+    "note_commit": "6abdb0ae14f8b7aa630a61ff6f768b32b2625bd9",
+    "return_head": "199cfddfaa297830a17ba633efb0afcd1906ce51"
+  },
+  "completed": [
+    {
+      "turn": "1R",
+      "head": "07c085abcca890989e2d7762f10ece2476c9cb3d",
+      "qualified": "6/6"
+    },
+    {
+      "turn": 2,
+      "head": "199cfddfaa297830a17ba633efb0afcd1906ce51",
+      "score": "0/9",
+      "current_report_calls": 0
+    }
+  ],
   "advance_from_1R": "Original six-case baseline prerequisite true, all reporting observations complete, remote bytes verified; then Note 0073 turns 2–9 unchanged",
   "no_model_calls": true,
   "intermediate_human_relays_required": false,
-  "limitations": "Assignment, not session dispatch or live telemetry. No retry inside #221 freeze; no tenth new disposition."
+  "limitations": "Assignment, not session dispatch or live telemetry. No retry inside #221 freeze; no tenth new disposition.",
+  "successor": "handoff/BETTY_SPRINT_0075.json"
 }

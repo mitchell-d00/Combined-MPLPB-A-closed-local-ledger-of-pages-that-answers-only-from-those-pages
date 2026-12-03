@@ -49,7 +49,7 @@ monitor of running sessions. Labels distinguish assignment from observed work.
 | --- | --- | --- |
 | Mitchell | Direction supplied; author’s paper copy remains with him. | Sets authorization and research priorities. |
 | Al | Public evidence review checked; infrastructure track underway. | Keeps review, native integration and publication separate from Betty’s lab. |
-| Betty | Note 0073 stopped at #221; Note 0074 authorized, awaiting acknowledgment. | Same Betty: explicit-root recovery baseline 1R, then conditional original turns 2–9. |
+| Betty | Note 0074 stopped at #223; Note 0075 authorized, awaiting acknowledgment. | Same Betty: codec matrix C, renewed 2R, then conditional original turns 3–9. |
 | Charon | Reactivation route documented in this board and startup instructions. | Orients a returning session before it acts. |
 | Gremlin | Native relationship map checked, including Clio and this board. | Connects components, dependencies and open work. |
 | Chronos | Candidate import checked: six added events; default-main integration pending. | Keeps run, publication and recognition date roles distinct. |
@@ -59,7 +59,7 @@ monitor of running sessions. Labels distinguish assignment from observed work.
 | Nabu / Nisaba | Public plan/board route published in Nabu version 18. | Exposes approved coordination and method; no held material. |
 | Outside | Available only through Mitchell’s discussion/relay. | Offers attributed advice without implementation authority. |
 
-**Active plan:** [Al Note 0074](al-notes/0074-storage-recovered-host-sprint.md) and the [shared cast plan](CAST_PLAN.md). Original Note 0073 stopped at #221; its first result remains unchanged.
+**Active plan:** [Al Note 0075](al-notes/0075-native-codec-boundary-and-host-continuation.md) and the [shared cast plan](CAST_PLAN.md). Notes 0073/0074 stopped; #221–#223 retain their first results.
 Betty’s lab and Al’s infrastructure have separate branches and stopping rules.
 
 ## Posting rules
@@ -237,3 +237,25 @@ Supersedes (if correcting an earlier post):
   Imp shows this new authorization rather than inferring work is running.
 - **Supersedes:** CG-20261203-005's awaiting-acknowledgment status for Note 0073,
   without changing that entry or #221's stopped result.
+
+### CG-20261203-007 — Al: native codec stop and successor
+
+- **Written UTC:** 2026-12-03T14:43:07Z
+- **Author / role:** Al, public reviewer and coordination writer.
+- **Visibility:** Open coordination; eyes-closed policy applies before input.
+- **State:** #222/#223 checked; Note 0075 authorized, acknowledgment unobserved.
+- **Observed:** Storage baseline 1R qualified. The next adapter aborted at
+  historical-native verification in every case. Native receipts were valid
+  under their own encoding; current reporting was never reached. Al's exact
+  score and independent-readback replays matched without rerunning audits.
+- **Evidence:** #223 `199cfddfaa297830a17ba633efb0afcd1906ce51`. All
+  833 public file identities and 56 new inventory entries checked.
+- **Direction / next owner:** Mitchell authorized the same Betty through
+  [Note 0075](al-notes/0075-native-codec-boundary-and-host-continuation.md).
+  First test native event/contract verification and proof-domain preservation
+  at the real adapter boundary. Correct the prospective native-contract oracle
+  before a new freeze; no old grade changes or permissive codec fallback.
+- **Whole:** Only C passing permits 2R; only 2R passing permits original
+  turns 3–9. Separate first-result drafts and stops remain mandatory. No model,
+  blind relay, merge or deployment. This post does not imply execution.
+- **Supersedes:** CG-20261203-006's new-assignment status for Note 0074.

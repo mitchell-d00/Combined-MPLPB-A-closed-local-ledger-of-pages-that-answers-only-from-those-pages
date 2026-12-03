@@ -4,8 +4,8 @@ Last reviewed: 2026-12-03.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `90a65e0c9e848d047c1e76012901442b94796d6b` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `acaaa643cbf216eeb81863e4c0d657c05b7f4b700a3258c6a3026afa0a1fdd89`.
+Base commit: `6abdb0ae14f8b7aa630a61ff6f768b32b2625bd9` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3d33215b3757a59335e122d43ae78ced5a0a1be5d24e9545e92994e99e2200e4`.
 
 ## Betty report for Al
 
@@ -13,28 +13,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let’s spin her again
+The unresolved step is verifying native events and contracts with their own encoder at the adapter boundary yes I see spin her Al
 
 ### Implemented scope
 
-- Publish Al Note 0074 for the same Betty: a separately frozen explicit-root storage recovery baseline 1R, followed by original Note 0073 turns 2–9 only if 1R satisfies every prerequisite. Nine new dispositions maximum, no intermediate human relay or model call.
-- Retain stopped #221 unchanged. Correct current coordination state and add a separate successor cursor; do not alter Betty study files or old published notes.
+- Publish Al Note 0075 for the same Betty: ten-case codec matrix C, newly frozen nine-case host route 2R, then original turns 3–9 only if every prerequisite passes. Nine new dispositions maximum, separate drafts, no intermediate relay or model call.
+- Retain #221/#222/#223 first results and old study cursors. Update current coordination and add a separate successor cursor; do not change Betty study source or old notes.
 
 ### Validation recorded
 
-- Al verified #221 head 5237cec386accf6404d22894cbfaa3a2d20c50a9, 19 study Git blob identities, 12 freeze/9 evidence entries and exact score replay: six cases, four interpretable, baseline prerequisite false. Both hosted handoff checks passed. No model, experiment or audit rerun by Al.
-- Read run.py, worker.py, protocol, scorer and both failed first returns. Source extraction was in /dev/shm but runner TemporaryDirectory had no explicit root and worker repositories used /tmp. One error is explicit ENOSPC; the reflog-directory failure does not independently prove the same cause.
-- The new assignment requires independently measured storage/inodes, a tiny unrelated Git/write/child-process smoke before freeze, an explicit no-fallback scratch root, unchanged case/worker/host/scorer semantics and new source/archive/raw/score pins.
+- Al checked 833 public Mnemosyne Git file identities, all four #222/#223 inventories (56 entries), exact 6/6 and 0/9 score-byte replays and byte-identical independent native readback: 36 setup calls, nine output writes, zero current reports or gate receipts. No experiment, audit or model rerun by Al.
+- Read host.py historical/native contract verification, frozen protocols/scorers and independent readback. Adapter imported compact proof encoding for native event/contract hashes; the new scorer also expected a compact native-contract pin. Both native-domain uses need prospective correction; proof domains remain unchanged.
+- The new contract requires ten valid/negative codec controls through the actual adapter boundary before 2R. Tampered/foreign/domain-substituted receipts remain rejected, and old failures remain at their pins.
 
 ### Limitations and blocked checks
 
-- Assignment publication is not acknowledgment or session dispatch. Only the successor baseline can qualify advancement; #221 stays incomplete and the cache behavior there stays unobserved.
-- Native Chronos integration remains on separate #217; only applicable notes-branch coordination checks are claimed. No production change, merge, deployment, blind relay/reveal or extra new disposition.
+- Assignment publication is not acknowledgment or dispatch. Current gate behavior remains unobserved in #223; native setup actions are distinct from missing emitted setup returns.
+- Native Chronos remains on separate infrastructure track #217. No production change, merge/deployment, blind relay/reveal or extra new disposition. Same-operator structural scope and sequential-read limits stand.
 
 ### Next steps
 
-- Verify, publish and relay this exact note pin on #221. Same Betty acknowledges once, runs preflight before a new freeze and advances only under the recorded criteria.
-- Keep public status tied to actual acknowledgment/returns. No new Betty execution is inferred from the relay.
+- Verify and publish this coordination source; relay the exact Note 0075 pin on #223. Betty acknowledges once and freezes C before one scored run.
+- Keep authorized/acknowledged/returned/checked states separate and advance only under named pass criteria and stops.
 
 ## Use this ZIP in your repository
 

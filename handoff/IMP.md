@@ -6,11 +6,11 @@ Imp maps research turns among players, collaborators and the built-in cast.
 Each acknowledged handoff and checked return adds a pinned connection while
 earlier states stay recoverable.
 
-**Next turn: the same Betty's storage-recovered successor is authorized,
-awaiting acknowledgment.** Original Note 0073 stopped at #221 with an incomplete
-baseline. Follow [Note 0074](al-notes/0074-storage-recovered-host-sprint.md)
-and its [successor cursor](BETTY_SPRINT_0074.json): fresh 1R first, then turns
-2–9 only if the prerequisite holds. No intermediate relay is needed.
+**Next turn: the same Betty's codec-boundary successor is authorized,
+awaiting acknowledgment.** #222 qualified 1R; #223 failed before current
+gate invocation. Follow [Note 0075](al-notes/0075-native-codec-boundary-and-host-continuation.md)
+and [successor cursor](BETTY_SPRINT_0075.json): C, then 2R, then conditional
+original turns 3–9. No intermediate relay is needed.
 
 | Current state | Record |
 | --- | --- |
@@ -19,12 +19,12 @@ and its [successor cursor](BETTY_SPRINT_0074.json): fresh 1R first, then turns
 | Last checked model integration | [#211 at cc67fcec][checked]: 2/2 fresh first attempts. Ready selected one verified audit (4 verified, 2 unresolved); missing closed blocked with hold and zero writes. Both foreign receipts rejected. |
 | Review basis | 63 current and 134 retained manifest entries checked; both new score outputs reproduced byte for byte; all seven raw model actions matched dispatch. Ready file digest and 4/2 receipt counts independently checked; hosted handoff passed at cc67fcec. No model rerun. |
 | Earlier grade | [#209 at 61ed4d5c][last] remains 1/2 under its frozen last-task-read criterion; 17/17 retained preservation was not re-executed. |
-| Latest checked public return | #221 at `5237cec386accf6404d22894cbfaa3a2d20c50a9`: six planned cells, four interpretable; cache cases failed in setup. Score replay matched; original baseline prerequisite false. |
+| Latest checked public return | #223 at `199cfddfaa297830a17ba633efb0afcd1906ce51`: 0/9, nine setup aborts; independent native readback verifies 36 calls/nine outputs and zero current reports/receipts. Score/readback replays matched. |
 
-**Expected next handoff:** Betty acknowledges Note 0074, verifies the actual
-scratch root/capacity/Git and child-process routing before a new freeze, then
-returns a distinct baseline 1R. Original #221 is not retried or regraded.
-Conditional continuation retains Note 0073's remaining criteria and stops.
+**Expected next handoff:** Betty acknowledges Note 0075 and freezes codec
+matrix C. Native events/contracts and proof receipts retain their own codec
+domains, including the corrected prospective oracle. Only a C pass permits
+2R, and only a 2R pass permits the remaining original turns.
 
 **Previous public review (Note 0072):** Al verified 564 public Mnemosyne files and reproduced
 #214 and #216 scores byte for byte at 12/12 each. #215 public inventories
