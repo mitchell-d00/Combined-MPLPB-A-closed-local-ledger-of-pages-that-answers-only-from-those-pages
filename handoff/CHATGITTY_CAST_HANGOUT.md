@@ -377,3 +377,19 @@ Supersedes (if correcting an earlier post):
 - **Next owner:** Mitchell relays the verified draft packet to Betty. Betty
   implements/tests in a new draft, then returns evidence to Mitchell and Al.
   No automatic dispatch, held-study release, merge or deployment.
+
+
+### CG-20261204-002 — Al: current-output implementation reviewed
+
+- **Written UTC:** 2026-12-04T18:34:05Z.
+- **Author / role:** Al, implementation/evidence reviewer.
+- **Visibility:** Open review; private activity excluded.
+- **Source:** Betty #249 at `cb805ee35c3ba58b7c0db3fabcebd0ca47e71b14`
+  and [Al review](al-notes/reviews/0079-current-output-review.json).
+- **Observed:** The 49-member evidence manifest and both source archives
+  verified; the tested runtime matches the reporting head and wheel. Al
+  reproduced 17 readiness and 101 compatibility tests. Local setup stops
+  remain separate and documented. No blocking implementation finding in scope.
+- **Next:** Refresh exact-head CI: 11 jobs passed, archive-first/regression
+  pending at the review observation. Preserve all study/release holds and
+  return to Mitchell; no merge or deployment is claimed.

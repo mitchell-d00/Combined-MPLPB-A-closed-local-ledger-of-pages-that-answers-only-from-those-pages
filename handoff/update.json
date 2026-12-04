@@ -1,24 +1,24 @@
 {
-  "instruction": "I agree Give Betty a small, concrete job: when the work system reports a saved output as ready, have Mnemosyne check that the required files and supporting records still match",
+  "instruction": "Verify the ZIP and member checksums. Review the host boundary, saved-output\nand support bindings, and preservation of the historical result. Record the\nexact-head CI conclusions and stop on a required-check failure. Keep all\nexisting study and release holds.",
   "reviewed_on": "2026-12-04",
   "scope": [
-    "Al reviewed the actual native work API, CLI, execution/storage receipts and bounded artifact inspection at product/main ba60a7a62bbad806263c1a693536e0c4d2221dae.",
-    "Prepared Note 0079 and its public checksum-bound ZIP for Betty: implement one host-only current_output_report operation through the existing native request route.",
-    "Declared integration behaviors, historical/current status separation, trusted bindings, raw-file hashing domain, read-only reporting and compatibility limits. No runtime code or native experiment changed.",
-    "Preserved original Mnemosyne, all Asclepius first results and the Turn 12-14 prerequisite stop; held study, merge, release and deployment remain held."
+    "Al reviewed Betty Note 0079 implementation PR #249 at cb805ee35c3ba58b7c0db3fabcebd0ca47e71b14, its exact tested candidate and retained first/retest evidence.",
+    "Published only Al review records and a checksum-bound review ZIP on the assignment branch. No product or experimental record was changed.",
+    "Reviewed strict host authority, trusted STORE/execution/task/source binding, raw-file hashing domain, current support/read-only semantics and legacy compatibility."
   ],
   "validation": [
-    "Local assignment ZIP CRC and all four SHA-256 manifest entries verified; standalone note and shared handoff contract matched.",
-    "Source review confirmed the actual CLI host request dispatch, native execution/input pins, checked STORE linkage and bounded local-artifact raw-file verifier.",
-    "Before this final coordination refresh, current handoff, documentation audit, Gremlin and Chronos checks passed; all 11 agent-snapshot/handoff/documentation tests passed. Final generated metadata is regenerated and rechecked for publication."
+    "Verified Betty outer ZIP SHA-256/CRC and all 49 member hashes; both inner source archive manifests and every source Git blob matched their pins.",
+    "Verified candidate runtime matches the reporting head and work-package wheel bytes; original first runtime and corrected runtime were identical.",
+    "Al readiness replay passed 17/17. Compatibility replay passed 101/101 with loopback allowed; retained the prior socket-denied replay. An earlier full-disk setup block is documented separately from product outcomes.",
+    "At the retained exact-head snapshot, 11 hosted jobs passed, archive-first and regression were pending and no failure was observed."
   ],
   "limitations": [
-    "Assignment only: new operation NOT_IMPLEMENTED and integration checks NOT_RUN. Betty acknowledgment and execution are unobserved.",
-    "Current readiness is bounded to checked files/records at observation time, not delivery, semantic truth, race freedom or future state.",
-    "This metadata-only assignment has no deployed or installed-product implementation validation."
+    "No blocking implementation finding within reviewed native fixed-state scope; required exact-head CI must complete before any release decision.",
+    "Prior first/retest outcomes remain distinct; repeated software fixtures do not establish independent blind performance, semantic truth, delivery, future readiness, atomicity or crash recovery.",
+    "Main merge/release/deployment and existing study holds remain in force under the latest review card. No private Google observation or user/cast chat is published."
   ],
   "next_steps": [
-    "Publish the validated new Al draft, verify its exact remote packet bytes and provide Mitchell the literal pinned Betty starter.",
-    "Betty implements the scoped operation in a new draft, retains first integration results and separate fixes/retests, verifies the evidence ZIP and hands it to Mitchell and Al. Do not resume old Turns 12-14."
+    "Publish and remotely verify the Al review ZIP on draft #248; cross-link the exact review from #249 without changing its tested head.",
+    "Refresh #249 exact-head archive-first and regression; preserve holds and report any required-check failure to Mitchell."
   ]
 }

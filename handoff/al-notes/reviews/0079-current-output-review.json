@@ -1,0 +1,59 @@
+{
+  "schema": "al-note-0079-review-v1",
+  "observed_at": "2026-12-04T18:34:05Z",
+  "role": "Al",
+  "task": "asclepius-current-output-integration-01",
+  "reviewed_pr": 249,
+  "reviewed_head": "cb805ee35c3ba58b7c0db3fabcebd0ca47e71b14",
+  "tested_candidate": "df204eb2cd35d55686058b95be17b2c990071b7d",
+  "betty_evidence_commit": "9a8250e0d73b7a4ccc4afa6559223d819552c090",
+  "betty_evidence_sha256": "5a391aacfd3d84a08c89c5cc0508e02bac592b932b309dee28435235ca25c0de",
+  "disposition": "No blocking implementation finding in reviewed scope; required exact-head CI pending; release holds preserved.",
+  "source_findings": [
+    "The strict native host-operation allowlist exposes current_output_report only with host operations enabled; WorkStore authenticates the host before looking up report IDs. Seat RPC remains excluded.",
+    "A new passing execution captures its profile. A checked STORE binds logical workspace, execution/action/task identity and revisions, execution digest, required input pins, relative output resource and raw SHA-256. Caller-supplied readiness or replacement pins are not accepted.",
+    "Saved action/task contracts and current prerequisite revisions are compared; the declared one-step accepted completion transition is allowed without accepting changed goals, criteria or required inputs. Current source eligibility is delegated to native rules.",
+    "Output bytes are reread through the existing bounded no-follow regular-file inspector. Native artifact-description digests and raw file SHA-256 remain distinct.",
+    "Historical execution is returned separately. The report authenticates and reads a verified projection but adds no work event, audit, output or execution. Repeated checks read again. Legacy missing binding is explicitly unverified.",
+    "The new verifier lives in mplpb_work, not evaluation code. Documentation and machine discovery describe the actual native CLI route."
+  ],
+  "independent_checks": [
+    "Outer ZIP SHA-256 and CRC plus all 49 member hashes matched. Both source archives and their internal manifests matched; every archived file matched its pinned Git blob.",
+    "The runtime/feature tests in the retest candidate match the reporting head; mplpb_work runtime bytes in the wheel match the candidate. First and corrected candidates have identical mplpb_work bytes.",
+    "Al reproduced 17/17 readiness tests from the checked extraction, including actual fresh CLI ready/withheld cases.",
+    "Al reproduced 101/101 compatibility tests after allowing loopback for the local HTTP fixture. The first sandboxed replay retained one socket-permission setup error.",
+    "An earlier Al replay hit 17 fixture setup errors when local disk was full; it is not a product result. Storage was recovered by removing a disposable old extraction copy. Original committed evidence and Betty first outcomes were unchanged."
+  ],
+  "retained_betty_results": {
+    "first_native": "16 completed, 1 credential-file setup error",
+    "first_compatibility": "100 completed, 1 missing scoped resource error",
+    "first_installed": "16 completed, 1 credential-file setup error",
+    "retest_native": "17/17 passed",
+    "retest_compatibility": "101/101 passed",
+    "retest_installed": "17/17 passed",
+    "legacy_installed": "Genuine old STORE explicitly unverified; old passed execution and database/output bytes preserved"
+  },
+  "hosted_checks": {
+    "head": "cb805ee35c3ba58b7c0db3fabcebd0ca47e71b14",
+    "passed": 11,
+    "pending": [
+      "archive-first",
+      "regression"
+    ],
+    "failures_observed": 0,
+    "scope": "last fetched exact-head observation; refresh before release decision"
+  },
+  "limits": [
+    "Development fixtures, not a fresh blind model experiment. Repeated native/installed cases are not independent populations.",
+    "Logical local workspace and host-declared output linkage; no proof that an adapter causally produced a file beyond the authorized host binding.",
+    "Readiness applies to current fixed-state observations, not delivery, human reading, semantic truth, future state, simultaneous file/record atomicity or crash recovery.",
+    "Native bound behavior is reviewed, not exhaustive malformed-state/budget/path coverage. No new private/blind packet, model call or old native study was run."
+  ],
+  "holds": [
+    "Original Mnemosyne closed",
+    "Asclepius Note 0078 Turns 12-14 NOT_RUN",
+    "PR 241 live subject/key/judging/reveal held",
+    "Main merge/release/deployment held per latest review handoff"
+  ],
+  "next_owner": "Mitchell and Al: retain this review and refresh required exact-head CI before any separately authorized release."
+}

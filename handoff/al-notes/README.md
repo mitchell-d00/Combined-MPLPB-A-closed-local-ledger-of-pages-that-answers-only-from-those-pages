@@ -117,3 +117,11 @@ The original Mnemosyne sprint remains closed. The Asclepius r2 closeout at
 11 12/12 and the prerequisite stop before Turn 12; 12–14 remain NOT_RUN.
 This assignment creates a consumer candidate for later review, not a restart
 or regrade. The dated December 3 projection above remains historical.
+
+
+The [Note 0079 Al review](reviews/0079-current-output-review.json) records
+Betty's #249 product implementation at
+`cb805ee35c3ba58b7c0db3fabcebd0ca47e71b14`, checked original/retest
+archives, independent software test replays and the exact-head CI observation.
+The review ZIP is `reviews/0079-current-output-review.zip`. Review is not
+merge, release, deployment or a new blind experiment.
