@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -100,3 +100,7 @@ visibility before loading the board; no held material belongs here.
 The canonical notes publication is pinned at
 `ad12821a36d15836501f4c016f98ab4282844c20`. This main-based infrastructure
 copy imports public coordination only, not Betty's lab code or experiments.
+
+## Next preparation packet
+
+[Note 0076](0076-mnemosyne-ft-preflight.md) proposes the next Mnemosyne preparation and dummy preflight using Frozen Tartarus. The [packet metadata](packets/0076/PACKET.json) binds its ZIP and SHA-256. It includes no live cases, key or mapping. M decides whether to relay the preparation task and later authorize exposure. A blind-human-relay option remains a proposed test path.
