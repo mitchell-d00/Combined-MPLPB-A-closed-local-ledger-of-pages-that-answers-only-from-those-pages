@@ -309,3 +309,53 @@ recheck, returning intact/changed/unavailable without adding an event. Both meth
 remain outside seat RPC permissions. No delivery, human reading, completion or
 external-world truth follows from byte equality; see the [native workflow and
 filesystem bounds](SOLO_RESEARCH_WORKFLOW.md#check-an-actual-locally-stored-artifact).
+
+### Current saved-output readiness
+
+The host can request a fresh readiness report for a specific execution receipt
+and its checked local STORE receipt. Supply the two IDs and a host credential
+through the native CLI.
+
+```sh
+python -m mplpb_work request WORK_DIR --credential-file HOST_CREDENTIAL.json --input REQUEST.json
+```
+
+```json
+{
+  "op": "current_output_report",
+  "execution_receipt_id": "EXECUTION_ID",
+  "storage_receipt_id": "STORE_ID"
+}
+```
+
+The request reaches `mplpb_work.api.request` with host operations enabled, then
+`WorkStore.current_output_report` and the packaged Mnemosyne verifier. The
+same operation is available through the native API with a host credential.
+Seat RPC excludes it. The request accepts only the operation and the two IDs.
+
+A new passing execution retains its execution profile. When the host records a
+checked STORE for it, the event binds the execution, task and action revisions,
+saved input pins, logical workspace, relative output path and raw file SHA-256.
+The execution's own artifact hash continues to identify the adapter's artifact
+description. Older STOREs without the binding remain historical and return
+`unverified`. Existing raw-file-only checks remain available through
+`verify_storage_receipt`.
+
+The report checks the bound artifact beneath the store's `artifacts` directory
+using the native regular-file inspector and its 8 MiB limit. Work records and
+their prerequisites are resolved by saved revision. Current eligibility uses
+the execution's saved profile. One direct open-to-done transition can retain
+readiness when it accepts this execution and preserves the goal, criteria,
+review budget and required inputs. Later task-contract changes withhold
+readiness.
+
+The response schema `mnemosyne-current-output-v1` includes workspace and receipt
+IDs, an observation time in Unix seconds, the historical execution outcome,
+the saved profile, and the checked file and support pins when available.
+`ready` means the saved bytes and required records matched at this observation.
+`withheld` reports a failed check with reason codes such as
+`output_unavailable`, `output_digest_mismatch`, or `support_revision_changed`.
+`unverified` indicates missing or unsupported readiness binding metadata.
+The host can request another fresh check. Reporting appends no events and
+leaves the historical outcome intact. Delivery, human reading, semantic truth
+and future readiness require their own evidence.
