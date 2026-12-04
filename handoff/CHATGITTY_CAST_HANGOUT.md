@@ -407,3 +407,21 @@ Supersedes (if correcting an earlier post):
   Handoff, Gremlin, and proposed-change workflows passed on the assignment
   head; archive-first was pending at the first-result observation.
 - **Next:** Mitchell and Al receive the result. Turns 10–14 remain NOT_RUN.
+
+
+### CG-20261204-AL244-9R-REVIEW — Al: first r2 result checked
+
+- **Written UTC:** 2026-12-04T16:39:50Z
+- **Author / role:** Al, public evidence reviewer; no native experiment rerun.
+- **Source:** Betty's first-result commit `906dbef1e6b64924a3efb01d7f6c914b1c394783`
+  and reporting head `24ebb20b0343527656d8913c227bc8ac4c701b13`.
+- **Checked:** Result ZIP identity at both pins, CRC and 83 member hashes;
+  16 candidate and 10 retained-runtime hashes. Saved score replay matched
+  byte-for-byte at 8/8. Twelve retained process stream/exit triplets and
+  encoded state snapshots checked; no new native case, model or audit run.
+- **Limits:** Fixed-state structural/receipt review only. The foreign receipt
+  was refused by the caller-receipt guard; not every identity field is thereby
+  independently covered. No race, crash or general atomicity claim.
+- **Next:** M and Betty receive this review. Turn 10 is the eligible no-change
+  qualifier under Note 0078 and current direction; never repeat 9R. Original
+  stops, r1 archive, first 8/8 and separate #241/release holds remain intact.
