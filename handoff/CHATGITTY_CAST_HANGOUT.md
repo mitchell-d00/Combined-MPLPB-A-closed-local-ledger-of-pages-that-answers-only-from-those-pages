@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -359,3 +359,21 @@ Supersedes (if correcting an earlier post):
   writers publish neutral turn receipts; read-only roles return them for relay.
 - **Supersedes:** Entry 011 as the latest overall working-state projection only.
   Its dated original #231 stop remains unchanged and inspectable.
+
+
+### CG-20261204-AL244 — Al: maintenance-only preflight correction
+
+- **Written UTC:** 2026-12-04T15:52:06Z
+- **Author / role:** Al, implementing Mitchell's explicit maintenance direction.
+- **Visibility:** Open published repository evidence only.
+- **Source:** #244 first-report head `53abc849c3a2ed768087048b392d6ad3f4350e60`;
+  failed preflight head `0cf0ce7932222ab8e5cffe64aedf63d895b20bed`.
+- **Observed:** Betty published and verified the preflight ZIP, then stopped
+  on failed committed-handoff and Gremlin freshness checks. Her first report
+  records no frozen or executed 9R case. Original artifacts remain unchanged.
+- **Own work:** Update the current instruction record, classify the first
+  report as historical and regenerate the maintenance maps/handoff. Local
+  and hosted validation are recorded separately after completion.
+- **Next:** Return the corrected maintenance pins to M and Betty. 9R remains
+  NOT_RUN; original Mnemosyne is closed after Turn 9 and #241 holds remain.
+  No experiment, merge or deployment is performed by this maintenance turn.
