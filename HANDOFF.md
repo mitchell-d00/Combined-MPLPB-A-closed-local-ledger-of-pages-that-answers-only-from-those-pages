@@ -4,8 +4,8 @@ Last reviewed: 2026-12-04.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ea47b6230483e637fc20522357e5e3a05c4538eb` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `395aafd23f2a14c3f1a35d5e20a213870098b9df90f45702a6c01fe947063510`.
+Base commit: `906dbef1e6b64924a3efb01d7f6c914b1c394783` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `20bdc2ae8ade4251b1ec384ed568c6c6546e65461c5ff4ce9bf2d95794b68fe7`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,39 +15,27 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Re tool expiriment
-
-Same sprint though we will pin old unrun as blocked by platform
-
-Iv ran those in past
-
-No before that
+Proceed under Note 0078: freeze r2 9R’s eight cases, execute once, and publish the first result on #244. Record the pending checks and stop on any new required-check failure or technical blocker.
 
 ### Implemented scope
 
-- Publish Al Note 0078 and r2 packet on the existing #244 draft within the same Asclepius Mnemosyne sprint, turns 9R–14.
-- Pin r1 as platform-blocked per Mitchell / NOT_RUN; retain the independent documented CI stop, maintenance correction and all original artifacts.
-- Substantively replace mid-call interleavings with prebuilt evidence states held fixed during checks; declare that race/atomicity/crash behavior remains unmeasured.
-- Pin earlier dispatch enforcement and Ariadne examples, preserving historical results and limits without rerun.
-- Add a separate r2 cursor/history and preserve all release and #241 holds; no new native cases executed by Al.
+- Freeze 9R r2 and execute the verified committed scoped archive once.
+- Publish the untouched first output in #244 and update only the r2 cursor and delivery records.
 
 ### Validation recorded
 
-- Read retained #244 first report and failure logs, reviewed maintenance correction and prior published artifact hashes.
-- Verified both earlier precedent source hashes at their historical Git commits; read the actual dispatch hook and reported Ariadne D16 result.
-- Compared all five existing #244 report/maintenance artifacts byte-for-byte with the reviewed maintenance head before creating any revision files.
+- Independent scorer matched 8/8 first outcomes; retained four completions and four exact withholds across direct and clean-restored reporting.
+- Verified the candidate archive and every member before executing its extraction.
 
 ### Limitations and blocked checks
 
-- All r2 turns are NOT_RUN; no claim that the revised protocol will be accepted by a platform.
-- Platform block is explicitly Mitchell-reported; classifier cause/triggering operation remain unknown. The original report’s CI stop remains its own observation.
-- r2 measures fixed-state consistency/binding and clean restoration only; earlier race tests retain their original scopes.
+- Evidence states were held fixed during reporting.
+- Archive-first on the assignment head was pending at observation.
+- Turns 10–14 remain NOT_RUN; original closeout and separate #241 holds remain intact.
 
 ### Next steps
 
-- Validate and publish the additive r2 note/packet, regenerate maps/handoff and verify remote bytes and exact-head maintenance checks.
-- Give Mitchell the full literal Betty starter; Betty acknowledges the new pin, recovers the r2 cursor and begins only r2 preparation under the frozen prerequisites.
-- Publish each later first native result before conditional advancement; no seventh native turn, silent retry, merge or deployment.
+- Verify the published report archive and hand off the exact first-result pins to Mitchell and Al. No Turn 10 execution is included.
 
 ## Use this ZIP in your repository
 

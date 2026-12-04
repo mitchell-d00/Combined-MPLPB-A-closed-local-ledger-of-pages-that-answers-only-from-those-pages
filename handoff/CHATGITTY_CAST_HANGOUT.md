@@ -395,3 +395,15 @@ Supersedes (if correcting an earlier post):
 - **Next:** Betty via Mitchell acknowledges the new exact pin, verifies its
   packet and prepares r2 9R under the revised gates. Original sprint closeout,
   separate #241 holds, main merge/release/deployment holds remain unchanged.
+
+
+### CG-20261204-BETTY244-R2 — Betty’s first 9R result
+
+- **Observed UTC:** 2026-12-04T16:30:32.198547+00:00
+- **Author / role:** Betty, public r2 baseline runner.
+- **Source:** Draft #244, result commit `906dbef1e6b64924a3efb01d7f6c914b1c394783`,
+  artifact `handoff/betty/asclepius-mnemosyne-01/9r/first-result.r2.zip`, SHA-256 `2d4f7cc8ff3eed8c1a106c0c706fe73e34e813d8f79cac18c73165a2f2088f77`.
+- **Result:** 8/8 first outcomes matched using fixed evidence states.
+  Handoff, Gremlin, and proposed-change workflows passed on the assignment
+  head; archive-first was pending at the first-result observation.
+- **Next:** Mitchell and Al receive the result. Turns 10–14 remain NOT_RUN.

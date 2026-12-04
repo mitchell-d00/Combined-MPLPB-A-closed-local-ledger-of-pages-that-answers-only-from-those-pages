@@ -4680,6 +4680,63 @@
       "implementation_departments": [
         "reader"
       ]
+    },
+    {
+      "family": "mnemosyne",
+      "artifacts": "evaluation/mnemosyne",
+      "tests": [
+        "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/9r/plan.json",
+        "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/9r/score.py"
+      ],
+      "runners": [
+        "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/9r/run.py"
+      ],
+      "scope": "Asclepius Mnemosyne r2 fixed-state reporting, identity binding, and clean restore through the pinned native adapter.",
+      "measurement_status": "9R r2 matched 8/8 first outcomes. The remaining r2 turns are NOT_RUN.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "ledger"
+      ],
+      "navigation": {
+        "schema": "test-family-navigation-v1",
+        "stable_id": "TEST-FAMILY-MNEMOSYNE",
+        "responsible_area": "testing-training",
+        "entry_page": "docs/TESTING_APPARATUS.md",
+        "implementation_map": "docs/COMPONENT_MAP.md",
+        "capability_or_boundary_field": "scope",
+        "baseline_revision": {
+          "status": "PINNED",
+          "reference": "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/9r/PROTOCOL.md"
+        },
+        "candidate_revision": {
+          "status": "PINNED",
+          "reference": "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/9r/PROTOCOL.md"
+        },
+        "checksums": {
+          "algorithm": "sha256",
+          "manifest": "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/9r/SHA256SUMS",
+          "path_prefix": "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/9r",
+          "original_receipts": "handoff/betty/asclepius-mnemosyne-01/9r/first-result.r2.zip"
+        },
+        "retrievable_evidence": "handoff/betty/asclepius-mnemosyne-01/9r/first-result.r2.zip",
+        "results_and_remaining_misses": {
+          "status_field": "measurement_status",
+          "case_records": "handoff/betty/asclepius-mnemosyne-01/9r/REPORT.r2.md",
+          "no_new_measurement": true
+        },
+        "execution_status": "9R r2 first run retained; 10–14 NOT_RUN",
+        "phase_status": "Fixed-state baseline",
+        "related_fixes": {
+          "status": "NONE_AT_9R",
+          "reports": "handoff/betty/asclepius-mnemosyne-01/9r/REPORT.r2.md",
+          "implementation_departments": [
+            "ledger"
+          ]
+        },
+        "preservation_checks": [
+          "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/9r/score.py"
+        ]
+      }
     }
   ],
   "experimental_track": {
