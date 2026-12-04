@@ -31,6 +31,14 @@ isolation. A blind instance fetches only its approved exact commit/path,
 not the moving PR head or full diff. Keys, mappings, future packets and private
 activity are published only within the specific authorized stage/audience.
 
+## Shared outbound ZIP contract
+
+Every work/handoff instance follows the [shared contract](FROZEN_TARTARUS_HANDOFF.md):
+publish its outbound ZIP to the approved draft, verify the published bytes,
+record its timestamp/full pin/hash, then give the user the next-cast prompt.
+Include the same contract in the packet. Report a real write/access/visibility
+blocker explicitly; do not silently finish with a workspace download link.
+
 ## Every cast’s timestamped PR turn
 
 Every permanent or temporary cast supplies its own turn record and
@@ -132,7 +140,7 @@ Recorded 2026-12-04. Status: terminology adopted; no population result asserted.
 
 ### FT-P08 · Verify the destination transport
 
-Recorded 2026-12-04. Status: delivery failure reported by M; new transport not yet independently demonstrated.
+Recorded 2026-12-04. Status: initial draft interpretation; M clarified a handoff-method misunderstanding, not a failed BT case. See FT-P12.
 
 **Reason:** M relayed a fresh-session report: Input ZIP not found in the conversation or workspace. A local download link had not delivered the archive bytes.
 
@@ -163,6 +171,50 @@ Recorded 2026-12-04. Status: adopted documentation rule.
 **Reason:** Unlogged operational corrections can be mistaken for the original method or first result.
 
 **Patch:** Append a dated patch with reason, change, scope, evidence pin, validation and remaining limit. Keep previous entries and first failures; identify superseding corrections explicitly.
+
+### FT-P12 · Clarify the missing-input interpretation
+
+Recorded 2026-12-04. Status: M clarification adopted.
+
+**Reason:** M clarified that Betty had understood the handoff as a download/attachment task while M intended PR delivery.
+
+**Patch:** Describe the incident as a PR-versus-attachment handoff misunderstanding. Preserve the exact missing-input stop; no questions were answered and no score exists. Do not label it a failed BT or Mnemosyne case.
+
+### FT-P13 · Publish the outbound ZIP before the next-cast prompt
+
+Recorded 2026-12-04. Status: shared handoff contract adopted; actual write access and stage visibility still required.
+
+**Reason:** A timestamped PR paragraph without the outgoing artifact still makes the human move files.
+
+**Patch:** Every work/handoff instance publishes its outbound ZIP into the approved draft, verifies the remote bytes, then records time/full commit/path/hash and gives the user the next-cast prompt. A local path alone is not a completed handoff.
+
+### FT-P14 · Propagate the contract and test the PR route with dummy data
+
+Recorded 2026-12-04. Status: prospective dummy PR transport check; no cross-chat success or live exposure claimed.
+
+**Reason:** Temporary instances need the same outbound rule; the current check is PR publication/access, not live case answering.
+
+**Patch:** Include the handoff contract in each outbound packet and next prompt. Publish the dummy delivery ZIP to the draft so a reader can fetch the exact pinned file and return a verification ZIP/receipt. Keep live packets/key/judging/reveal held until their authorized stage.
+
+### FT-P15 · Literal locators survive the relay
+
+Recorded 2026-12-04. Status: literal card supplied; public receipt verifies the corrected dummy check.
+
+**Reason:** A copied label Pinned dummy ZIP did not carry a usable URL, commit or path. Reader correctly stopped without calculating a hash.
+
+**Patch:** Every next-cast card contains a literal plain-text URL, full commit, exact ZIP path and one complete SHA-256 line inside the copyable prompt. Do not rely on a rich-link label. Preserve the first blocked card separately.
+
+Evidence: [Public record 1](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/241#issuecomment-7412198280)
+
+### FT-P16 · Lock in the observed PR-delivery pattern
+
+Recorded 2026-12-04. Status: one observed nonsecret PR dummy-delivery rehearsal; Betty acknowledgment reported by M.
+
+**Reason:** The corrected literal card produced a public DUMMY_DELIVERY_VERIFIED receipt; Al independently fetched the same public dummy bytes.
+
+**Patch:** Adopt PR ZIP publication → exact literal locator → verified bytes → timestamped receipt → next-cast prompt as the default permitted route. Carry the shared outbound-ZIP contract into future turns. Keep the receipt-only scope of this dummy check distinct from a future return-ZIP test or live study.
+
+Evidence: [Public record 1](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/241#issuecomment-7412229802) · [Public record 2](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/953752ceedd2b2e838d922949f32b7eb7981b281/evaluation/mnemosyne/mnemosyne-ft-0076-tested-1-DUMMY-DELIVERY.zip)
 
 ## Add the next patch
 

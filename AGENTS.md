@@ -81,6 +81,21 @@ Append each BT method change to [the patch log](docs/FROZEN_TARTARUS_PATCHES.md)
 with reason, source pin, actual checks and remaining limit. Preserve active
 frozen attempts and blocked first deliveries; do not silently retry them.
 
+Every work/handoff instance must publish its outbound ZIP into the approved
+draft, verify the published bytes, record its timestamp/full commit/path/hash,
+then give the user the next-cast prompt. Include [the shared contract](docs/FROZEN_TARTARUS_HANDOFF.md)
+in every packet, including temporary Reader/Judge packets. If write/access or
+stage visibility blocks publication, report it explicitly; never silently
+substitute a workspace link. A released stage ZIP can be public when M
+authorizes that audience; unreleased/private content stays held. Ordinary
+read-only help does not gain implementation or write authority from this rule.
+
+Every next-cast prompt must carry literal plain-text PR/ZIP URLs, full commit,
+exact ZIP path and complete SHA-256 inside its copyable text. Do not rely on
+a rich-link label surviving relay. Missing fields mean a recorded input
+blocker, not permission to guess a source. The #241 dummy PR receipt is a
+transport example; it is not a live study answer or score.
+
 ## Versioned Al-note relay
 
 Use [Al Notes](handoff/al-notes/README.md) for maintainer-authorized repository

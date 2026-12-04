@@ -11,7 +11,7 @@ commitments and receipts. It is not a new agent, cast role or execution API.
 ## Versioned turns and patches
 
 The [method patch log](FROZEN_TARTARUS_PATCHES.md) records changes as they occur,
-including the current local-download delivery gap, per-cast timestamped PR
+including the PR-versus-attachment handoff clarification, per-cast timestamped PR
 turns and multi-reader/multi-judge routing. The canonical example is
 **Al → Betty → Reader → Betty releases key → Judge → Al**. Al and Betty form
 the recurring loop under M’s direction; temporary readers/judges branch from
@@ -23,6 +23,19 @@ artifacts and immutable receipts, not only a mutable PR paragraph.
 The [turn protocol and patch JSON](../.well-known/frozen-tartarus-patches.json)
 specifies stage fields, allowed views and aggregation rules. These patches do
 not silently repair, retry or change an already frozen attempt.
+
+Every work/handoff instance follows the [outbound ZIP contract](FROZEN_TARTARUS_HANDOFF.md):
+push the ZIP to the approved draft, verify the published bytes, record the
+timestamp and full commit/path/hash, then give M the prompt for the next cast.
+Include the contract in every packet so temporary instances inherit it.
+The current dummy check tests this PR route, not a live case. A held artifact
+may enter a public draft only at its explicitly authorized public stage.
+
+The #241 dummy PR route now has a retained blocked card and a verified
+Reader receipt, plus Al’s independent public-byte check. Its literal URL,
+commit, path and hash card is the default format. See the
+[scoped review](frozen-tartarus-pr-dummy-delivery-review.json). This is a
+nonsecret delivery/receipt example, with no live case or judging result.
 
 ## Who acts next
 

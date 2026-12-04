@@ -24,7 +24,7 @@ Start with [MPLPB](MPLPB.md), [Experimental Lab](EXPERIMENTAL_LAB.md), or
 [Testing and Training Apparatus](TESTING_APPARATUS.md). The [component map](COMPONENT_MAP.md)
 connects the seven departments without moving their files.
 
-[Frozen Tartarus](FROZEN_TARTARUS.md) — turn-based ordinary draft review and staged blind packet handoffs, with pinned precedents. [BT patch log](FROZEN_TARTARUS_PATCHES.md) records per-cast turns, temporary readers/judges and method changes.
+[Frozen Tartarus](FROZEN_TARTARUS.md) — turn-based ordinary draft review and staged blind packet handoffs, with pinned precedents. [BT patch log](FROZEN_TARTARUS_PATCHES.md) records per-cast turns, temporary readers/judges and method changes. [Every instance’s handoff contract](FROZEN_TARTARUS_HANDOFF.md) specifies ZIP → draft → verified pin → next-cast prompt.
 
 ## Choose a starting point
 

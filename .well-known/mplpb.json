@@ -17,7 +17,8 @@
     "documentation_index": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/README.md",
     "team_building_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md",
     "frozen_tartarus": "docs/FROZEN_TARTARUS.md",
-    "frozen_tartarus_patches": ".well-known/frozen-tartarus-patches.json"
+    "frozen_tartarus_patches": ".well-known/frozen-tartarus-patches.json",
+    "frozen_tartarus_handoff": "docs/FROZEN_TARTARUS_HANDOFF.md"
   },
   "runtime": {
     "engine": "full Python MPLPB via browser WebAssembly",
@@ -337,7 +338,7 @@
         "judge_views": "Neutral sealed returns and approved rubric/key; no held mapping or other judges’ first scores before own score lock.",
         "aggregation": "Freeze agreement/disagreement, tie/missing-score handling and combination rule before judging. Never select a preferred score afterward."
       },
-      "pr_rule": "Every cast supplies a timestamped own-turn record and exact next-recipient prompt. Authorized writers update only their own current PR section and retain the historical receipt/pin. Read-only instances return the exact entry for M/Betty to post with actor and recorded_by distinct.",
+      "pr_rule": "Every work/handoff cast publishes the outbound ZIP into the approved draft, verifies the remote bytes, records its own timestamped turn/full pin/hash and gives the user the next-cast prompt. If actual write/access/visibility blocks it, report that explicitly; never silently substitute a local link.",
       "turn_fields": [
         "run_id",
         "turn_id",
@@ -368,7 +369,76 @@
       "reader_entry_rule": "Blind Reader/Judge fetch only their approved exact commit/path; do not browse the moving PR head, full diff, other returns/scores, general notes or status board unless explicitly permitted.",
       "delivery_rule": "A workspace download path is not a transferred file. Verify destination access with dummy transport first, then supply exact approved URL/commit/path/hash or an actual attachment. Do not substitute the public preparation-evidence ZIP for a live subject ZIP.",
       "active_freeze_rule": "These protocol clarifications are prospective. Changing an already frozen/released attempt requires a recorded M direction; preserve the original block or first result.",
-      "dispatch": "No automatic agent dispatch, new runtime API or extra permissions are created by this record."
+      "dispatch": "No automatic agent dispatch, new runtime API or extra permissions are created by this record.",
+      "outbound_zip_contract": {
+        "applies_to": "Every permanent or temporary work/handoff instance, including Al, Betty, Readers and Judges; ordinary read-only help does not grant implementation/write authority.",
+        "required_order": [
+          "Create the outbound ZIP with original result/task bytes and a member checksum manifest.",
+          "Publish it into the assigned draft within approved stage visibility and actual write permission.",
+          "Read back the published bytes and verify outer/member hashes.",
+          "Record the timestamped own-turn PR entry with full commit, artifact path, hashes, scope and next recipient.",
+          "Give the user a copy-ready prompt for that next cast, carrying the same return/handoff contract."
+        ],
+        "not_complete": "A workspace download link, local path or textual promise is not a completed PR artifact handoff.",
+        "visibility": "Public drafts may carry stage artifacts once M authorizes their public release. Unreleased/held material remains private; key release follows all prerequisite seals. A ZIP is not permanently excluded from PRs merely because it was previously held.",
+        "blocked_publication": "If write permission, destination access or approved visibility is unavailable, report the concrete blocker and an addressed next prompt. Do not silently substitute an attachment/local link or claim publication. An alternative route needs existing or new M direction.",
+        "blind_entry": "Fetch only the approved exact artifact commit/path. Do not browse the full draft/head or others’ answers/scores outside the frozen view.",
+        "freeze": "A new handoff rule does not silently restart/regrade or change an active frozen attempt. Record any M-authorized delivery/protocol correction separately.",
+        "human": "M can relay only links/prompts and remain blind to held contents. Read-only participants return the exact entry/artifact to an authorized recorder; actor and recorded_by stay distinct.",
+        "template": "docs/FROZEN_TARTARUS_HANDOFF.md",
+        "literal_card_fields": [
+          "PR URL as plain text",
+          "ZIP URL as plain text",
+          "full commit",
+          "exact ZIP path",
+          "complete expected SHA-256",
+          "authorized turn and permitted view",
+          "outbound ZIP path/return recipient",
+          "next-cast prompt and stop rule"
+        ],
+        "literal_card_rule": "Put the literal locator fields inside the copyable prompt. A rich-link label alone is not a locator; never guess missing URL/commit/path."
+      },
+      "verified_dummy_pr_delivery": {
+        "source_commit": "953752ceedd2b2e838d922949f32b7eb7981b281",
+        "path": "evaluation/mnemosyne/mnemosyne-ft-0076-tested-1-DUMMY-DELIVERY.zip",
+        "sha256": "7589c6683680effbb944fd1a141f9d1d9e046af94d72daa622c5c74f0ffd3929",
+        "zip_entries": 2,
+        "internal_hash_entries": 1,
+        "first_blocked_receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/241#issuecomment-7412198280",
+        "verified_receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/241#issuecomment-7412229802",
+        "receipt_kind": "PR comment; no Reader return ZIP asserted",
+        "independent_al_fetch": "pass",
+        "betty_acknowledgment": "reported by M",
+        "live_case_execution": "NOT_RUN in this rehearsal"
+      }
+    },
+    "outbound_zip_contract": {
+      "applies_to": "Every permanent or temporary work/handoff instance, including Al, Betty, Readers and Judges; ordinary read-only help does not grant implementation/write authority.",
+      "required_order": [
+        "Create the outbound ZIP with original result/task bytes and a member checksum manifest.",
+        "Publish it into the assigned draft within approved stage visibility and actual write permission.",
+        "Read back the published bytes and verify outer/member hashes.",
+        "Record the timestamped own-turn PR entry with full commit, artifact path, hashes, scope and next recipient.",
+        "Give the user a copy-ready prompt for that next cast, carrying the same return/handoff contract."
+      ],
+      "not_complete": "A workspace download link, local path or textual promise is not a completed PR artifact handoff.",
+      "visibility": "Public drafts may carry stage artifacts once M authorizes their public release. Unreleased/held material remains private; key release follows all prerequisite seals. A ZIP is not permanently excluded from PRs merely because it was previously held.",
+      "blocked_publication": "If write permission, destination access or approved visibility is unavailable, report the concrete blocker and an addressed next prompt. Do not silently substitute an attachment/local link or claim publication. An alternative route needs existing or new M direction.",
+      "blind_entry": "Fetch only the approved exact artifact commit/path. Do not browse the full draft/head or others’ answers/scores outside the frozen view.",
+      "freeze": "A new handoff rule does not silently restart/regrade or change an active frozen attempt. Record any M-authorized delivery/protocol correction separately.",
+      "human": "M can relay only links/prompts and remain blind to held contents. Read-only participants return the exact entry/artifact to an authorized recorder; actor and recorded_by stay distinct.",
+      "template": "docs/FROZEN_TARTARUS_HANDOFF.md",
+      "literal_card_fields": [
+        "PR URL as plain text",
+        "ZIP URL as plain text",
+        "full commit",
+        "exact ZIP path",
+        "complete expected SHA-256",
+        "authorized turn and permitted view",
+        "outbound ZIP path/return recipient",
+        "next-cast prompt and stop rule"
+      ],
+      "literal_card_rule": "Put the literal locator fields inside the copyable prompt. A rich-link label alone is not a locator; never guess missing URL/commit/path."
     }
   }
 }

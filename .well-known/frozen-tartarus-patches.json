@@ -1,7 +1,6 @@
 {
   "schema": "frozen-tartarus-patches-v1",
   "reviewed_on": "2026-12-04",
-  "recorded_at_utc": "2026-12-04T12:43:45Z",
   "reviewed_base": "16ba4966e23d11d32d90194380025a2675b61691",
   "meaning": "Versioned method patches, not experiment counts. Historical patch IDs are assigned now for navigation, not retroactive release version numbers.",
   "source_pin_rule": "Earlier patches cite published commits. Current entries are pinned by this file’s publication commit in the PR report and Nabu source_revision; no self-referential commit is embedded.",
@@ -28,7 +27,7 @@
       "judge_views": "Neutral sealed returns and approved rubric/key; no held mapping or other judges’ first scores before own score lock.",
       "aggregation": "Freeze agreement/disagreement, tie/missing-score handling and combination rule before judging. Never select a preferred score afterward."
     },
-    "pr_rule": "Every cast supplies a timestamped own-turn record and exact next-recipient prompt. Authorized writers update only their own current PR section and retain the historical receipt/pin. Read-only instances return the exact entry for M/Betty to post with actor and recorded_by distinct.",
+    "pr_rule": "Every work/handoff cast publishes the outbound ZIP into the approved draft, verifies the remote bytes, records its own timestamped turn/full pin/hash and gives the user the next-cast prompt. If actual write/access/visibility blocks it, report that explicitly; never silently substitute a local link.",
     "turn_fields": [
       "run_id",
       "turn_id",
@@ -59,7 +58,48 @@
     "reader_entry_rule": "Blind Reader/Judge fetch only their approved exact commit/path; do not browse the moving PR head, full diff, other returns/scores, general notes or status board unless explicitly permitted.",
     "delivery_rule": "A workspace download path is not a transferred file. Verify destination access with dummy transport first, then supply exact approved URL/commit/path/hash or an actual attachment. Do not substitute the public preparation-evidence ZIP for a live subject ZIP.",
     "active_freeze_rule": "These protocol clarifications are prospective. Changing an already frozen/released attempt requires a recorded M direction; preserve the original block or first result.",
-    "dispatch": "No automatic agent dispatch, new runtime API or extra permissions are created by this record."
+    "dispatch": "No automatic agent dispatch, new runtime API or extra permissions are created by this record.",
+    "outbound_zip_contract": {
+      "applies_to": "Every permanent or temporary work/handoff instance, including Al, Betty, Readers and Judges; ordinary read-only help does not grant implementation/write authority.",
+      "required_order": [
+        "Create the outbound ZIP with original result/task bytes and a member checksum manifest.",
+        "Publish it into the assigned draft within approved stage visibility and actual write permission.",
+        "Read back the published bytes and verify outer/member hashes.",
+        "Record the timestamped own-turn PR entry with full commit, artifact path, hashes, scope and next recipient.",
+        "Give the user a copy-ready prompt for that next cast, carrying the same return/handoff contract."
+      ],
+      "not_complete": "A workspace download link, local path or textual promise is not a completed PR artifact handoff.",
+      "visibility": "Public drafts may carry stage artifacts once M authorizes their public release. Unreleased/held material remains private; key release follows all prerequisite seals. A ZIP is not permanently excluded from PRs merely because it was previously held.",
+      "blocked_publication": "If write permission, destination access or approved visibility is unavailable, report the concrete blocker and an addressed next prompt. Do not silently substitute an attachment/local link or claim publication. An alternative route needs existing or new M direction.",
+      "blind_entry": "Fetch only the approved exact artifact commit/path. Do not browse the full draft/head or others’ answers/scores outside the frozen view.",
+      "freeze": "A new handoff rule does not silently restart/regrade or change an active frozen attempt. Record any M-authorized delivery/protocol correction separately.",
+      "human": "M can relay only links/prompts and remain blind to held contents. Read-only participants return the exact entry/artifact to an authorized recorder; actor and recorded_by stay distinct.",
+      "template": "docs/FROZEN_TARTARUS_HANDOFF.md",
+      "literal_card_fields": [
+        "PR URL as plain text",
+        "ZIP URL as plain text",
+        "full commit",
+        "exact ZIP path",
+        "complete expected SHA-256",
+        "authorized turn and permitted view",
+        "outbound ZIP path/return recipient",
+        "next-cast prompt and stop rule"
+      ],
+      "literal_card_rule": "Put the literal locator fields inside the copyable prompt. A rich-link label alone is not a locator; never guess missing URL/commit/path."
+    },
+    "verified_dummy_pr_delivery": {
+      "source_commit": "953752ceedd2b2e838d922949f32b7eb7981b281",
+      "path": "evaluation/mnemosyne/mnemosyne-ft-0076-tested-1-DUMMY-DELIVERY.zip",
+      "sha256": "7589c6683680effbb944fd1a141f9d1d9e046af94d72daa622c5c74f0ffd3929",
+      "zip_entries": 2,
+      "internal_hash_entries": 1,
+      "first_blocked_receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/241#issuecomment-7412198280",
+      "verified_receipt": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/241#issuecomment-7412229802",
+      "receipt_kind": "PR comment; no Reader return ZIP asserted",
+      "independent_al_fetch": "pass",
+      "betty_acknowledgment": "reported by M",
+      "live_case_execution": "NOT_RUN in this rehearsal"
+    }
   },
   "patches": [
     {
@@ -150,8 +190,8 @@
       "title": "Verify the destination transport",
       "problem_or_reason": "M relayed a fresh-session report: Input ZIP not found in the conversation or workspace. A local download link had not delivered the archive bytes.",
       "change": "Retain the blocked delivery as its original first disposition. Prefer an approved pinned draft route with actual reader access; rehearse destination retrieval with dummy bytes. If unavailable, state the blocker and actually attach the fallback ZIP. Do not silently restart or relabel the frozen attempt.",
-      "status": "delivery failure reported by M; new transport not yet independently demonstrated",
-      "source_commit": null,
+      "status": "Initial draft interpretation clarified by FT-P12: handoff-method misunderstanding, not a failed BT case or answer.",
+      "source_commit": "7592e8359ed1190d177ead665ae27f843cb1bcb7",
       "evidence": [
         "M-provided recipient report; private chat, participant identity and live payload excluded"
       ],
@@ -164,7 +204,7 @@
       "problem_or_reason": "The turn must be visible without M narrating the private session.",
       "change": "Within authorized write/visibility scope, each cast edits its own current PR turn and preserves a pinned append-only receipt; a read-only cast returns the exact entry for an authorized recorder.",
       "status": "prospective rule; preserves the current frozen attempt",
-      "source_commit": null,
+      "source_commit": "7592e8359ed1190d177ead665ae27f843cb1bcb7",
       "evidence": [],
       "historical_results": "Preserve original inputs, first dispositions, grades and custody limits; this entry is not a new experiment."
     },
@@ -175,7 +215,7 @@
       "problem_or_reason": "A single fixed subject/judge chain cannot describe multi-reader or multi-judge studies.",
       "change": "Freeze reader/judge aliases, assignments, first-return/score seals and judgment aggregation. Keep other answers/scores outside each participant’s approved first-attempt view.",
       "status": "prospective protocol; no additional participant launched",
-      "source_commit": null,
+      "source_commit": "7592e8359ed1190d177ead665ae27f843cb1bcb7",
       "evidence": [],
       "historical_results": "Preserve original inputs, first dispositions, grades and custody limits; this entry is not a new experiment."
     },
@@ -186,9 +226,80 @@
       "problem_or_reason": "Unlogged operational corrections can be mistaken for the original method or first result.",
       "change": "Append a dated patch with reason, change, scope, evidence pin, validation and remaining limit. Keep previous entries and first failures; identify superseding corrections explicitly.",
       "status": "adopted documentation rule",
-      "source_commit": null,
+      "source_commit": "7592e8359ed1190d177ead665ae27f843cb1bcb7",
       "evidence": [],
       "historical_results": "Preserve original inputs, first dispositions, grades and custody limits; this entry is not a new experiment."
+    },
+    {
+      "id": "FT-P12",
+      "recorded_on": "2026-12-04",
+      "title": "Clarify the missing-input interpretation",
+      "problem_or_reason": "M clarified that Betty had understood the handoff as a download/attachment task while M intended PR delivery.",
+      "change": "Describe the incident as a PR-versus-attachment handoff misunderstanding. Preserve the exact missing-input stop; no questions were answered and no score exists. Do not label it a failed BT or Mnemosyne case.",
+      "status": "M clarification adopted",
+      "source_commit": null,
+      "evidence": [
+        "M-directed method clarification; private chat and live payload excluded."
+      ],
+      "historical_results": "Retain the original missing-input message and NOT_RUN case work; no retry, score or source result is invented.",
+      "corrects": [
+        "FT-P08"
+      ]
+    },
+    {
+      "id": "FT-P13",
+      "recorded_on": "2026-12-04",
+      "title": "Publish the outbound ZIP before the next-cast prompt",
+      "problem_or_reason": "A timestamped PR paragraph without the outgoing artifact still makes the human move files.",
+      "change": "Every work/handoff instance publishes its outbound ZIP into the approved draft, verifies the remote bytes, then records time/full commit/path/hash and gives the user the next-cast prompt. A local path alone is not a completed handoff.",
+      "status": "shared handoff contract adopted; actual write access and stage visibility still required",
+      "source_commit": null,
+      "evidence": [
+        "M-directed method clarification; private chat and live payload excluded."
+      ],
+      "historical_results": "Retain the original missing-input message and NOT_RUN case work; no retry, score or source result is invented."
+    },
+    {
+      "id": "FT-P14",
+      "recorded_on": "2026-12-04",
+      "title": "Propagate the contract and test the PR route with dummy data",
+      "problem_or_reason": "Temporary instances need the same outbound rule; the current check is PR publication/access, not live case answering.",
+      "change": "Include the handoff contract in each outbound packet and next prompt. Publish the dummy delivery ZIP to the draft so a reader can fetch the exact pinned file and return a verification ZIP/receipt. Keep live packets/key/judging/reveal held until their authorized stage.",
+      "status": "prospective dummy PR transport check; no cross-chat success or live exposure claimed",
+      "source_commit": null,
+      "evidence": [
+        "M-directed method clarification; private chat and live payload excluded."
+      ],
+      "historical_results": "Retain the original missing-input message and NOT_RUN case work; no retry, score or source result is invented."
+    },
+    {
+      "id": "FT-P15",
+      "recorded_on": "2026-12-04",
+      "title": "Literal locators survive the relay",
+      "problem_or_reason": "A copied label Pinned dummy ZIP did not carry a usable URL, commit or path. Reader correctly stopped without calculating a hash.",
+      "change": "Every next-cast card contains a literal plain-text URL, full commit, exact ZIP path and one complete SHA-256 line inside the copyable prompt. Do not rely on a rich-link label. Preserve the first blocked card separately.",
+      "status": "literal card supplied; public receipt verifies the corrected dummy check",
+      "source_commit": null,
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/241#issuecomment-7412198280"
+      ],
+      "historical_results": "Keep the original blocked card and first successful dummy receipt. No live question, score or key release is inferred."
+    },
+    {
+      "id": "FT-P16",
+      "recorded_on": "2026-12-04",
+      "title": "Lock in the observed PR-delivery pattern",
+      "problem_or_reason": "The corrected literal card produced a public DUMMY_DELIVERY_VERIFIED receipt; Al independently fetched the same public dummy bytes.",
+      "change": "Adopt PR ZIP publication → exact literal locator → verified bytes → timestamped receipt → next-cast prompt as the default permitted route. Carry the shared outbound-ZIP contract into future turns. Keep the receipt-only scope of this dummy check distinct from a future return-ZIP test or live study.",
+      "status": "one observed nonsecret PR dummy-delivery rehearsal; Betty acknowledgment reported by M",
+      "source_commit": null,
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/241#issuecomment-7412229802",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/953752ceedd2b2e838d922949f32b7eb7981b281/evaluation/mnemosyne/mnemosyne-ft-0076-tested-1-DUMMY-DELIVERY.zip"
+      ],
+      "historical_results": "Keep the original blocked card and first successful dummy receipt. No live question, score or key release is inferred."
     }
-  ]
+  ],
+  "review_started_at_utc": "2026-12-04T12:43:45Z",
+  "time_basis": "Review-start clock observation, not a participant release/read/lock time. Publication pins/times are supplied by the PR and Git records."
 }
