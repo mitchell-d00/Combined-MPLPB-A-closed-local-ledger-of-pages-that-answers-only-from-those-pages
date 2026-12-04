@@ -408,6 +408,28 @@ session with the same repo link and role name. Use the latest relevant PR
 report and check its pin before continuing. If you want to resume a specific
 past cycle, send that PR link with the role name.
 
+## Preferred handoff: one draft PR link
+
+Mitchell’s preferred handoff for completed nonblind implementation, evaluation
+and diagnostics is a draft PR. Betty publishes or updates the relevant draft
+with its report, exact candidate/head pins, original first outputs and a
+SHA-256 manifest. One evidence ZIP plus the report and manifest is sufficient;
+keep the frozen originals and all first failures unchanged.
+
+Betty returns the PR URL, full commit and evidence path. Mitchell relays that
+link and his direction. Al retrieves the committed evidence directly and
+reports what was read, hash-verified, replayed or still unavailable. The normal
+handoff does not require Mitchell to download and upload each file between
+chats. If publication is blocked, retain the local result and report the
+blocker; a single archive is the fallback when needed.
+
+New task prompts should include this draft publication scope by default.
+An explicit local-only task or private/blind custody instruction overrides the
+preference; the preference never authorizes disclosure of held keys,
+unrevealed packets or private material. Publish only approved nonblind
+artifacts or permitted neutral receipts. A draft is a review handoff, not
+authorization to rerun, repair, merge, deploy or release.
+
 ## Betty’s PR report to Al
 
 The live PR report is the last state Betty actually applied. Update the

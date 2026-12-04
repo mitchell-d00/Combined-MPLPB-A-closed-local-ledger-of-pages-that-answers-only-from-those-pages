@@ -336,5 +336,29 @@
       "importSource"
     ],
     "limits": "Standalone browser build uses Python/WebAssembly and local IndexedDB; native desktop uses its loopback Python server. Network acquisition is explicit and separately configured."
+  },
+  "preferred_handoff": {
+    "kind": "draft_pull_request",
+    "scope": "completed nonblind work; explicit task-specific local/private instructions prevail",
+    "artifacts": [
+      "report",
+      "exact source/head pins",
+      "original outputs or one evidence ZIP",
+      "SHA-256 manifest"
+    ],
+    "return": [
+      "PR URL",
+      "full commit SHA",
+      "evidence path"
+    ],
+    "reviewer_action": "Fetch and verify committed evidence directly; keep manual relay for human direction and link.",
+    "excluded": "held keys, unrevealed packets and unapproved private material",
+    "does_not_authorize": [
+      "new experiments",
+      "repair",
+      "merge",
+      "deployment",
+      "release"
+    ]
   }
 }
