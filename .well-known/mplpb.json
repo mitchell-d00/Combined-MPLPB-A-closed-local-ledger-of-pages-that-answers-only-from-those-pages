@@ -61,6 +61,18 @@
     "configuration": "host-authorized collection keys/paths and fixed delivery profile",
     "shares_browser_indexeddb": false
   },
+  "native_work": {
+    "cli": "python -m mplpb_work request",
+    "documentation": "docs/SPECIALIST_CONTINUITY_API.md#current-saved-output-readiness",
+    "current_output_report": {
+      "authority": "local work-store host credential",
+      "seat_api": false,
+      "read_only": true,
+      "request_fields": ["op", "execution_receipt_id", "storage_receipt_id"],
+      "response_schema": "mnemosyne-current-output-v1",
+      "statuses": ["ready", "withheld", "unverified"]
+    }
+  },
   "browser_helper": {
     "entry": "same published browser page",
     "model_loading": "explicit opt-in; compatible visitor WebGPU device required",
