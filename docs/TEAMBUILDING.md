@@ -404,6 +404,31 @@ Existing authorization can cover several conditional turns; ask Mitchell
 explicitly when the proposed action exceeds it. Al’s proposal and a recipient
 label grant no new authority.
 
+### Each cast’s PR turn and recurring loop
+
+Use **Al → Betty → Reader → Betty releases key → Judge → Al** as the canonical
+example. Multiple `reader-N` and `judge-N` instances may branch from one frozen
+plan. Al and Betty are the recurring loop under M’s authority and manual relay.
+Seal all prerequisite reader returns before key release; keep other judges’
+scores out of each judge’s approved first-score view. Freeze how judgments
+will be compared/combined before reading them.
+
+Each work/handoff cast first publishes its outbound ZIP to the approved draft,
+verifies the published bytes, then records its timestamped PR turn and gives M
+the next-recipient prompt. Carry the [same handoff contract](FROZEN_TARTARUS_HANDOFF.md)
+in every packet. Do not silently finish with only a local download link.
+Each cast records its own timestamped PR turn and next-recipient prompt when
+authorized writes and custody allow. A read-only instance returns the exact
+entry for M/Betty to post, distinguishing actor and recorder. Keep original
+ZIPs, immutable commit pins and append-only receipts; a PR body edit alone is
+not a seal. Blind instances fetch only the permitted stage commit/path.
+Next-cast prompts include literal plain-text PR/ZIP URLs, full commit, exact
+ZIP path and complete SHA-256 in the copyable card. Preserve missing-field
+stops; a link label is not the URL. The #241 dummy receipt demonstrates
+public ZIP retrieval and receipt posting, not a live answer or score.
+Record method changes in the [BT patch log](FROZEN_TARTARUS_PATCHES.md) as they
+occur, retaining first failures and current freeze boundaries.
+
 ## Preferred handoff: one draft PR link
 
 Mitchell’s preferred handoff for completed nonblind implementation, evaluation

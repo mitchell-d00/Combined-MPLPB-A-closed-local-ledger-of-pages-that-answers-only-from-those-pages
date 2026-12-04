@@ -4,8 +4,8 @@ Last reviewed: 2026-12-04.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `49b04fe57a7ad17cf0e563f584f77d5b8d6e33fa` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `80d54816d61c1a5c53754746276bc1e564cb438507351c15f94a62371d266877`.
+Base commit: `7592e8359ed1190d177ead665ae27f843cb1bcb7` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b6d4fac92ed2a7f8b62006f692ee43b2f35b6a34da31592def0a1bde64a2a320`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,71 +15,58 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Note the draft method as preferred handoff
+Each cast does a PR edit with Timestamped turn
 
-Drafted Blinds would work too each handoff is handled in draft with note on who to give link to I used Tartarus like that in past as well find that and note it as preferred blind I’d rather it be git timestamped in pr as to release stage time etc
+Note the patches we do as we do them for BT
 
-Make these methods explicit in team building so cast understands in furture
+Example takes questions ansewers them pr, Betty releases key to judge pr and gives m prompt to give judge
 
-Note it in Nabu as a Tartarus teqnique as well internal / memomonic name Frozen Tartarus
+Judge pr and Al reads results
 
-Note all the times it’s been use$ in past as pined examples of both frozen T method branches
+So it’s Al Betty reader Betty key judge Al
 
-Turn based is a good way to picture it
+And readers can be a bunch reader 1 reader 2 and we can do separate judges too Al and Betty are the loop
 
-No Al starts it Betty then next step is other judge or al for next pr packet
+Those checks do not resolve the missing-ZIP delivery failure was not a failure Betty just misunderstood zip vs pr
 
-Yes then each cast even temp tells you who to give prompt to for next or step so it’s not public it’s Al
+Tell her to push her zip to the pr draft for the next instance to access
 
-We use zips that must match sha they can’t see the info until allowed and the next step is not public until releases it
+All instances need to understand they must edit draft with the zip of what they are sending then give user prompt to next cast
 
-Ok push it merge BT to once you finish
+Seems to work now lock it in
 
-And update Nabu api when an ai or machine conect sit offers introduction and numbered choices
-
-Yeah but we did run it we record each turn
-
-Yes do that
-
-Note synthetic test population
-
-Give Betty her next packet too
-
-Note that as path to blind human in loop test
+Very good patch BT push it all merge I’ll keep Betty idle
 
 ### Implemented scope
 
-- Isolate Frozen Tartarus documentation from the unrelated #237 help/API work; ordinary evidence drafts and staged blind ZIPs are two technique branches, not new runtime/cast roles.
-- Record Al → Betty → named next instance/judge/Al routing, exact return prompts from every temporary cast member, M-authorized scope, staged private custody and separate release/ack/seal provenance.
-- Index located public precedents with full pins, blockers, first grades, stage snapshots and later comment snapshots; retain original experiments unchanged.
-- Verify #238 directly from the pinned ZIP, including all 37 manifest entries and exact four-case helper replay; no fresh model/native study replay.
-- Publish the corresponding Nabu technique/history after repository validation and the explicitly authorized focused BT merge.
-- Expose Nabu first-contact introduction and numbered choices through welcome/system/OpenAPI/client/AI discovery, using static public records rather than an embedded agent.
-- Make procedural-blindness conditional on frozen human/cast release rules; record actual received material and known exposures/deviations, and explicitly exclude private user activity and cast chats from public receipts absent specific disclosure authorization.
-- Name the varied synthetic cases/conditions as a synthetic test population and document FT’s empirical limits without creating a population or performance claim.
-- Record the proposed blind human-in-the-loop forwarding path, including neutral cards, held keys/mappings/interim scores and per-turn exposure records; no new participant is exposed.
-- Prepare the next separate Al-to-Betty packet as a draft handoff, bounded to preparation/dummy preflight pending M’s live-release decision.
+- Record the canonical Al → Betty → Reader → Betty key release → Judge → Al route, with M authority/manual relay and temporary reader/judge fan-out.
+- Require a timestamped own-turn PR record and addressed next prompt from each cast within actual write/visibility scope; read-only participants return exact records for an authorized recorder.
+- Add a shared versioned BT patch log, recording changes while preserving original handoff stops and case grades, prior grades, active freezes and private custody.
+- Review #241’s pinned public nonblind evidence: all 75 manifest entries, independent 28-case dummy reproduction and nine exact public runtime source hashes; no live/held packet or model execution.
+- Publish matching Nabu machine-readable turn/patch guidance without adding cast members or an execution service.
+- Adopt M’s clarified interpretation: a PR-versus-attachment method misunderstanding, not a failed BT/Mnemosyne case; preserve the original missing-input stop without an answer or score.
+- Require every authorized work/handoff instance to publish its outgoing ZIP to the approved draft, verify the remote bytes, timestamp/pin its turn and provide the user the next-cast prompt; include the contract in every packet.
+- Demonstrate the contract in this Al documentation turn with a public nonblind method ZIP. The current dummy PR transport check does not release the live study.
+- Pin the first blocked dummy locator card, the corrected literal URL/commit/path/hash and the public verified Reader receipt; distinguish the receipt comment from an untested Reader return-ZIP upload.
+- Lock in the literal-card PR transport pattern and the propagated outbound-ZIP contract, then push and merge the complete BT documentation update under M’s explicit direction.
 
 ### Validation recorded
 
-- PR #238: outer SHA-256, Git blob SHA-1, ZIP CRC, all 37 manifest entries and nested candidate inventory verified; four frozen dummy helper cases reproduced with exact stdout, stderr and exit status.
-- Documentation audit passed after regeneration; all classified historical/vendor bytes were unchanged.
-- Gremlin/Chronos and handoff freshness passed; 11 focused agent-snapshot/handoff/documentation tests passed.
-- History integrity checks verified unique IDs and full 40-character pins for 45 precedent/stage records plus 47 existing turn-context rows.
-- Candidate 49b04fe57a7ad17cf0e563f584f77d5b8d6e33fa was frozen in a 14-member changed-document ZIP with CRC and exact Git byte readback at SHA-256 6c33e8125ba251548de442e689a104b7971a5231e6a0fd57043d71c2d89bcdc5; final privacy/visibility clarifications follow in a distinct candidate.
+- #241 archive CRC, outer SHA-256, Git blob SHA-1, 75 manifest entries and exact helper hash verified.
+- One independent supplied dummy suite execution passed 28/28 in a separate directory with no first error; interruption recovered one return seal and score version 3 remained unrevealed.
+- All nine public runtime file hashes verified at pinned #233 source; no runtime execution.
+- Al fetched the exact public dummy ZIP without an Authorization header: outer hash matched, both ZIP entries passed CRC, and SHA256SUMS verified DUMMY.txt. The two public receipt comments were retrieved and snapshotted with hashes/platform dates.
 
 ### Limitations and blocked checks
 
-- A public PR recipient note is not an access-control boundary. Only stage-approved material is published; held content is not made blind by later Git edits.
-- Git author/committer dates, platform publication times, stage-release observations and actual recipient readbacks are distinct timestamps.
-- Located public examples are bounded by the stated search/catalog/turn scope; private history is not claimed exhaustive. Historical scores are read, not rerun, except the scoped #238 helper diagnostic.
-- Custody controls release; SHA-256 controls byte identity/integrity, not secrecy. Unreleased instructions, ZIPs and revealing metadata stay out of the public PR.
-- Nabu publication and the focused PR hosted checks are reported separately after this source freeze; this handoff does not claim either before completion.
+- M clarified the missing-input report as a PR-versus-attachment handoff misunderstanding, not a failed case; no question or score was produced. A local dummy worker is not a cross-chat attachment transport test.
+- Public PR access must match the approved stage. Read-only roles do not gain writes; private activity and held payloads remain out of public records without specific release authority.
+- Current protocol patches are prospective and do not restart or regrade the frozen active attempt.
 
 ### Next steps
 
-- Run required documentation, index and handoff checks; push the focused BT PR and merge only after required checks pass, under M’s explicit direction.
-- Publish and verify the matching Nabu technique and machine-readable precedent index. No blind study or reveal is assigned.
+- Validate documentation/freshness, push the focused BT patch PR and publish the Nabu update; retain immutable source/review pins.
+- Betty separately records the first delivery block and prepares a verified destination route under M’s direction. This documentation turn starts no additional live subject, judge or reveal.
 
 ## Use this ZIP in your repository
 
