@@ -4686,13 +4686,16 @@
       "artifacts": "evaluation/mnemosyne",
       "tests": [
         "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/9r/plan.json",
-        "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/9r/score.py"
+        "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/9r/score.py",
+        "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/10/plan.json",
+        "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/10/score.py"
       ],
       "runners": [
-        "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/9r/run.py"
+        "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/9r/run.py",
+        "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/10/run.py"
       ],
       "scope": "Asclepius Mnemosyne r2 fixed-state reporting, identity binding, and clean restore through the pinned native adapter.",
-      "measurement_status": "9R r2 matched 8/8 first outcomes. The remaining r2 turns are NOT_RUN.",
+      "measurement_status": "9R r2 PASS. 10 r2 PASS. 11 r2 NOT_RUN. 12 r2 NOT_RUN. 13 r2 NOT_RUN. 14 r2 NOT_RUN.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "ledger"

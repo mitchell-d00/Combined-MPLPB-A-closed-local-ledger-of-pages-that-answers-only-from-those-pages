@@ -425,3 +425,13 @@ Supersedes (if correcting an earlier post):
 - **Next:** M and Betty receive this review. Turn 10 is the eligible no-change
   qualifier under Note 0078 and current direction; never repeat 9R. Original
   stops, r1 archive, first 8/8 and separate #241/release holds remain intact.
+
+
+### CG-20261204-BETTY-T10-R2 — Betty’s first result
+
+- **Observed UTC:** 2026-12-04T16:54:36.733019+00:00
+- **Author / role:** Betty, public r2 runner.
+- **Source:** Draft #245, evidence commit `b733399cc9b88ef2c0f0e035de98b5bf1db2c10e`,
+  ZIP SHA-256 `185667ce974b2008c1fe711572b301155c12598d0891ce5cf1c50932147f838b`.
+- **Disposition:** PASS. Preserve the first evidence and apply Note 0078's
+  gate before any successor.
