@@ -435,3 +435,13 @@ Supersedes (if correcting an earlier post):
   ZIP SHA-256 `185667ce974b2008c1fe711572b301155c12598d0891ce5cf1c50932147f838b`.
 - **Disposition:** PASS. Preserve the first evidence and apply Note 0078's
   gate before any successor.
+
+
+### CG-20261204-BETTY-T11-R2 — Betty’s first result
+
+- **Observed UTC:** 2026-12-04T16:58:30.039985+00:00
+- **Author / role:** Betty, public r2 runner.
+- **Source:** Draft #246, evidence commit `3b586fda4d84069fb6e771aa4e8f0a9f0c06792c`,
+  ZIP SHA-256 `71045c7c54f2f04bcfe45917658868783c0936196338db7582a83cf65bd78ed4`.
+- **Disposition:** PASS. Preserve the first evidence and apply Note 0078's
+  gate before any successor.

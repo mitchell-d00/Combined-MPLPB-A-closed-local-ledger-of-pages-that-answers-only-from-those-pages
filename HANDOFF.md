@@ -4,8 +4,8 @@ Last reviewed: 2026-12-04.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b733399cc9b88ef2c0f0e035de98b5bf1db2c10e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `15a52beef98051d5d06bfa8006b758c1959a0e67b25521f526da0e439e7f1d8a`.
+Base commit: `3b586fda4d84069fb6e771aa4e8f0a9f0c06792c` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3b1f54362757c7fa63d220e0a466477820160273f27a6ec707c04201ccaf862d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,7 +19,7 @@ Continue Asclepius Mnemosyne protocol r2 under Note 0078 and Mitchell's #244 con
 
 ### Implemented scope
 
-- Freeze and execute Turn 10 once, then retain its first evidence on draft #245.
+- Freeze and execute Turn 11 once, then retain its first evidence on draft #246.
 
 ### Validation recorded
 
