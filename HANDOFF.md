@@ -4,8 +4,8 @@ Last reviewed: 2026-12-04.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `4f5d0a85022b692f237b5a2586726684393a9699` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `937aa7a0b799625895477de5099549038188f51e9cb35aba1c28ce803a51b863`.
+Base commit: `34905bdadaa0c70685d14c29e698974821e738f9` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `aa3b10f1f6baea1695665b61670d9f6034fcd77d4009152092e846813dde4ca8`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,25 +15,33 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Continue under Note 0078 and stop on a technical blocker, required-check failure or failed qualification or transfer.
+Let’s spin her
 
 ### Implemented scope
 
-- Publish the Turn 12 pre-freeze stop and scoped readiness dossier, preserving the 9R, 10 and 11 first results.
+- Al reviews the returned continuation under Note 0078: first Turn 10 and 11 results and Turn 12 pre-freeze prerequisite stop.
+- Publish an additive closeout review JSON/ZIP on #247 without altering any experiment source, first artifact, score or cursor.
+- Retain qualified scoped lab-host evidence through 11; keep 12–14 NOT_RUN and original/r1, #241 and release holds. No new implementation or native execution is performed.
 
 ### Validation recorded
 
-- Verified Turn 11's published first-result ZIP.
-- Traced current-report callers and reviewed product reporting contracts at their pinned source revisions.
+- All three result/stop ZIPs matched at artifact and reporting commits; CRC and 97, 113 and 9 member digests verified.
+- Offline score replays reproduced Turn 10 10/10 and Turn 11 12/12 byte-for-byte, including exact first-report and score hashes; no native rerun.
+- Both candidate archives matched 17 Git files at their frozen commits; all 10 retained runtime files in each match 9R.
+- Checked 33 saved process triplets, 11 clean-restores and 1,058 encoded state entries; confirmed fixed prepared evidence and zero additional reporting audits.
+- Reviewed named consumer contracts at the pinned product head; product source paths are unchanged through the stopped reporting head.
 
 ### Limitations and blocked checks
 
-- No distinct consumer qualified for Turn 12. Turns 12–14 remain NOT_RUN.
-- Original and r1 history and #241 and release holds remain intact.
+- Source review supports no compatible consumer identified within the reviewed paths; it is not a universal absence claim.
+- Results are structural fixed-state/clean-restore evidence, not independent semantics, race/crash coverage, arbitrary atomicity or full product readiness.
+- Keep scores separate: the qualifier reuses baseline contrasts, and the fresh namespace/resource contrast changes both fields together.
+- Hosted CI conclusions are recorded separately by exact head and observation time; pending checks are not passes.
 
 ### Next steps
 
-- Return the verified blocker dossier to Mitchell and Al.
+- Validate and publish the additive review packet, verify remote bytes and current metadata gates.
+- Return the retained blocked disposition to M. Select/implement a compatible consumer only under a new scoped decision, then freeze a separate prospective baseline; do not resume 12–14 implicitly.
 
 ## Use this ZIP in your repository
 

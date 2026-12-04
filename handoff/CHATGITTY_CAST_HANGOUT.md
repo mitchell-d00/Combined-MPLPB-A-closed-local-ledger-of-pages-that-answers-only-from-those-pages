@@ -457,3 +457,25 @@ Supersedes (if correcting an earlier post):
   reporting consumer with the required controls. Turns 13 and 14 remain
   NOT_RUN. Turn 11's first 12/12 remains unchanged.
 - **Next:** Mitchell and Al receive the scoped readiness dossier.
+
+
+### CG-20261204-AL247-REVIEW — Al: continuation results and prerequisite stop checked
+
+- **Written UTC:** 2026-12-04T17:13:46Z
+- **Author / role:** Al, public structural evidence reviewer; no native rerun.
+- **Sources:** #245 `bdcc91fa09a955382b9bdc8f45dbfb5b9327c5b3`,
+  #246 `50a8b6b16a0cadda38c80bac7e88821a2e5fdf24`, and
+  #247 `34905bdadaa0c70685d14c29e698974821e738f9`.
+- **Checked:** All three ZIPs matched at result/reporting commits; 97, 113
+  and 9 member digests verified. Saved Turn 10 and 11 scores reproduced
+  byte-for-byte at 10/10 and 12/12. Runtime files match qualified 9R;
+  33 saved process triplets and 11 clean restores checked.
+- **Source review:** Named reconstruction/storage interfaces have different
+  contracts from the required Mnemosyne consumer. No compatible distinct
+  consumer was identified in the reviewed pinned paths. This is a scoped
+  prerequisite finding, not an exhaustive proof about every possible adapter.
+- **Disposition / next:** Qualified lab-host evidence through Turn 11. Keep
+  12–14 NOT_RUN and release held. M decides whether to commission/select an
+  actual consumer under a separate scope before a new baseline. No synthetic
+  wrapper may be relabeled as an already existing integration. All prior
+  first outcomes, r1, original Turn 9 and #241 holds remain unchanged.
