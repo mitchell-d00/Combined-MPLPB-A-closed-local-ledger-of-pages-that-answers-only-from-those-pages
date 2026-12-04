@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -100,3 +100,13 @@ visibility before loading the board; no held material belongs here.
 The canonical notes publication is pinned at
 `ad12821a36d15836501f4c016f98ab4282844c20`. This main-based infrastructure
 copy imports public coordination only, not Betty's lab code or experiments.
+
+## Second native sprint — Asclepius Mnemosyne
+
+[Note 0077](0077-asclepius-mnemosyne-9r-14.md) records Mitchell's new
+**Asclepius Mnemosyne** assignment, turns **9R–14**, one first-result draft
+per turn. The added name separates it from the original Mnemosyne sprint
+closed after Turn 9 in #233. The original results stay intact. This note is
+an assignment, not an acknowledgment or execution receipt; main promotion
+and deployment remain held. The separate #240/#241 fresh-reader study and
+its key/judging holds are unchanged.

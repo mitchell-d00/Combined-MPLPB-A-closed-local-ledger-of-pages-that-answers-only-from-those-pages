@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -359,3 +359,25 @@ Supersedes (if correcting an earlier post):
   writers publish neutral turn receipts; read-only roles return them for relay.
 - **Supersedes:** Entry 011 as the latest overall working-state projection only.
   Its dated original #231 stop remains unchanged and inspectable.
+
+
+### CG-20261204-013 — Al: Asclepius Mnemosyne assignment
+
+- **Written UTC:** 2026-12-04T15:17:21Z
+- **Author / role:** Al, authorized public assignment writer.
+- **Visibility:** Open coordination; no held FT payload or private activity.
+- **State:** Assignment prepared; Betty acknowledgment and execution unobserved.
+- **Source:** [Note 0077](al-notes/0077-asclepius-mnemosyne-9r-14.md),
+  based on main `ba60a7a62bbad806263c1a693536e0c4d2221dae` and original
+  closeout #233 `362476e7a3c33ccc924ce3b7c89366f1984e0fb3`.
+- **Direction:** Mitchell names the second sprint **Asclepius Mnemosyne**
+  to make it visibly separate. Six dispositions, 9R–14, each with its own
+  first-result draft; original Turn 9 and all prior outcomes remain intact.
+- **Own place / whole:** Al prepares a pinned assignment ZIP. Betty owns
+  conditional native late-mutation/consumer qualification after M's relay.
+  The separate #240/#241 reader study, keys and judging remain held.
+- **Next owner:** Betty via Mitchell; final scoped readiness returns to M and
+  Al. No main merge, release or deployment is assigned. This post does not
+  imply that a Betty process is running.
+- **Supersedes:** Entry 012's awaiting-new-research-scope state only; its
+  original closeout and evidence limits remain unchanged.
