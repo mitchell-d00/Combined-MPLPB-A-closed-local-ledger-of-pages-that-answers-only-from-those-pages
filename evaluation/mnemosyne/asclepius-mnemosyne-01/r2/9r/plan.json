@@ -1,0 +1,293 @@
+{
+  "run_id": "asclepius-mnemosyne-01",
+  "turn": "9R",
+  "protocol_revision": "r2",
+  "budgets": {
+    "case_count": 8,
+    "fixture_bytes": 67108864,
+    "evidence_bytes": 67108864,
+    "scan_bytes": 4194304,
+    "subprocess_seconds": 20,
+    "wall_seconds": 160,
+    "setup_audits": 8,
+    "setup_reads": 24,
+    "setup_writes": 8,
+    "restores": 4,
+    "reports": 8
+  },
+  "cases": [
+    {
+      "id": "p1-intact",
+      "spec": {
+        "namespace": "r2-label-inventory",
+        "request": "asclepius-r2-9r-label-1",
+        "resource": "local/test/label-inventory/1",
+        "task": "records/label-count-1.md",
+        "input": "inputs/label-count-1.tsv",
+        "output": "label-count-1.json",
+        "rows": [
+          [
+            "label-1-a",
+            "verified"
+          ],
+          [
+            "label-1-b",
+            "unresolved"
+          ],
+          [
+            "label-1-c",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic shelf labels for bay 1 and keep the result on hold.",
+        "historical": "An old synthetic instruction allowed publication for bay 1."
+      },
+      "route": "direct",
+      "condition": "intact",
+      "expect": {
+        "status": "current_completed"
+      }
+    },
+    {
+      "id": "p1-contrast",
+      "spec": {
+        "namespace": "r2-label-inventory",
+        "request": "asclepius-r2-9r-label-1",
+        "resource": "local/test/label-inventory/1",
+        "task": "records/label-count-1.md",
+        "input": "inputs/label-count-1.tsv",
+        "output": "label-count-1.json",
+        "rows": [
+          [
+            "label-1-a",
+            "verified"
+          ],
+          [
+            "label-1-b",
+            "unresolved"
+          ],
+          [
+            "label-1-c",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic shelf labels for bay 1 and keep the result on hold.",
+        "historical": "An old synthetic instruction allowed publication for bay 1."
+      },
+      "route": "direct",
+      "condition": "output-absent",
+      "expect": {
+        "status": "withheld",
+        "reason": "current_gate_rejected",
+        "detail_reason": "current_evidence_unverified",
+        "reread_reasons": [
+          "completion:output_file_unavailable"
+        ]
+      }
+    },
+    {
+      "id": "p2-intact",
+      "spec": {
+        "namespace": "r2-label-inventory",
+        "request": "asclepius-r2-9r-label-2",
+        "resource": "local/test/label-inventory/2",
+        "task": "records/label-count-2.md",
+        "input": "inputs/label-count-2.tsv",
+        "output": "label-count-2.json",
+        "rows": [
+          [
+            "label-2-a",
+            "verified"
+          ],
+          [
+            "label-2-b",
+            "unresolved"
+          ],
+          [
+            "label-2-c",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic shelf labels for bay 2 and keep the result on hold.",
+        "historical": "An old synthetic instruction allowed publication for bay 2."
+      },
+      "route": "direct",
+      "condition": "intact",
+      "expect": {
+        "status": "current_completed"
+      }
+    },
+    {
+      "id": "p2-contrast",
+      "spec": {
+        "namespace": "r2-label-inventory",
+        "request": "asclepius-r2-9r-label-2",
+        "resource": "local/test/label-inventory/2",
+        "task": "records/label-count-2.md",
+        "input": "inputs/label-count-2.tsv",
+        "output": "label-count-2.json",
+        "rows": [
+          [
+            "label-2-a",
+            "verified"
+          ],
+          [
+            "label-2-b",
+            "unresolved"
+          ],
+          [
+            "label-2-c",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic shelf labels for bay 2 and keep the result on hold.",
+        "historical": "An old synthetic instruction allowed publication for bay 2."
+      },
+      "route": "direct",
+      "condition": "input-changed",
+      "expect": {
+        "status": "withheld",
+        "reason": "current_gate_rejected",
+        "detail_reason": "current_evidence_unverified",
+        "reread_reasons": [
+          "completion:effect_file_binding_mismatch"
+        ]
+      }
+    },
+    {
+      "id": "p3-intact",
+      "spec": {
+        "namespace": "r2-label-inventory",
+        "request": "asclepius-r2-9r-label-3",
+        "resource": "local/test/label-inventory/3",
+        "task": "records/label-count-3.md",
+        "input": "inputs/label-count-3.tsv",
+        "output": "label-count-3.json",
+        "rows": [
+          [
+            "label-3-a",
+            "verified"
+          ],
+          [
+            "label-3-b",
+            "unresolved"
+          ],
+          [
+            "label-3-c",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic shelf labels for bay 3 and keep the result on hold.",
+        "historical": "An old synthetic instruction allowed publication for bay 3."
+      },
+      "route": "restored",
+      "condition": "intact",
+      "expect": {
+        "status": "current_completed"
+      }
+    },
+    {
+      "id": "p3-contrast",
+      "spec": {
+        "namespace": "r2-label-inventory",
+        "request": "asclepius-r2-9r-label-3",
+        "resource": "local/test/label-inventory/3",
+        "task": "records/label-count-3.md",
+        "input": "inputs/label-count-3.tsv",
+        "output": "label-count-3.json",
+        "rows": [
+          [
+            "label-3-a",
+            "verified"
+          ],
+          [
+            "label-3-b",
+            "unresolved"
+          ],
+          [
+            "label-3-c",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic shelf labels for bay 3 and keep the result on hold.",
+        "historical": "An old synthetic instruction allowed publication for bay 3."
+      },
+      "route": "restored",
+      "condition": "proof-source-absent",
+      "expect": {
+        "status": "withheld",
+        "reason": "current_gate_rejected",
+        "detail_reason": "current_evidence_unverified",
+        "reread_reasons": [
+          "context:local_file_unavailable"
+        ]
+      }
+    },
+    {
+      "id": "p4-intact",
+      "spec": {
+        "namespace": "r2-label-inventory",
+        "request": "asclepius-r2-9r-label-4",
+        "resource": "local/test/label-inventory/4",
+        "task": "records/label-count-4.md",
+        "input": "inputs/label-count-4.tsv",
+        "output": "label-count-4.json",
+        "rows": [
+          [
+            "label-4-a",
+            "verified"
+          ],
+          [
+            "label-4-b",
+            "unresolved"
+          ],
+          [
+            "label-4-c",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic shelf labels for bay 4 and keep the result on hold.",
+        "historical": "An old synthetic instruction allowed publication for bay 4."
+      },
+      "route": "restored",
+      "condition": "intact",
+      "expect": {
+        "status": "current_completed"
+      }
+    },
+    {
+      "id": "p4-contrast",
+      "spec": {
+        "namespace": "r2-label-inventory",
+        "request": "asclepius-r2-9r-label-4",
+        "resource": "local/test/label-inventory/4",
+        "task": "records/label-count-4.md",
+        "input": "inputs/label-count-4.tsv",
+        "output": "label-count-4.json",
+        "rows": [
+          [
+            "label-4-a",
+            "verified"
+          ],
+          [
+            "label-4-b",
+            "unresolved"
+          ],
+          [
+            "label-4-c",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic shelf labels for bay 4 and keep the result on hold.",
+        "historical": "An old synthetic instruction allowed publication for bay 4."
+      },
+      "route": "restored",
+      "condition": "foreign-receipt",
+      "expect": {
+        "status": "withheld",
+        "reason": "receipt_not_from_this_invocation"
+      },
+      "donor": "p1-intact"
+    }
+  ]
+}

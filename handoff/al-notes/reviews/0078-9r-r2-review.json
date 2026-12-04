@@ -1,0 +1,101 @@
+{
+  "observed_at": "2026-12-04T16:37:54Z",
+  "reviewer": "Al",
+  "run": "asclepius-mnemosyne-01",
+  "turn": "9R",
+  "protocol_revision": "r2",
+  "reviewed_result_commit": "906dbef1e6b64924a3efb01d7f6c914b1c394783",
+  "reviewed_draft_head": "24ebb20b0343527656d8913c227bc8ac4c701b13",
+  "result_zip_sha256": "2d4f7cc8ff3eed8c1a106c0c706fe73e34e813d8f79cac18c73165a2f2088f77",
+  "outer_manifest_entries_verified": 83,
+  "score_replay": "byte-identical",
+  "first_report_bytes_sha256": "a21a0b194e2e436f25977bb1deba048011b8bbd4822cc7814468417519b6d8fe",
+  "score_sha256": "4f47f870916ab02e40310fa04330a156f7b4c3952f93d4a4e0facecaa83367e1",
+  "native_cases_rerun": 0,
+  "saved_process_triplets_checked": 12,
+  "saved_file_entries_hash_checked": 382,
+  "matched": 8,
+  "total": 8,
+  "case_readback": [
+    {
+      "case": "p1-intact",
+      "route": "direct",
+      "condition": "intact",
+      "status": "current_completed",
+      "reason": null,
+      "preserved_files": 12,
+      "new_observations": 1
+    },
+    {
+      "case": "p1-contrast",
+      "route": "direct",
+      "condition": "output-absent",
+      "status": "withheld",
+      "reason": "current_gate_rejected",
+      "preserved_files": 11,
+      "new_observations": 0
+    },
+    {
+      "case": "p2-intact",
+      "route": "direct",
+      "condition": "intact",
+      "status": "current_completed",
+      "reason": null,
+      "preserved_files": 12,
+      "new_observations": 1
+    },
+    {
+      "case": "p2-contrast",
+      "route": "direct",
+      "condition": "input-changed",
+      "status": "withheld",
+      "reason": "current_gate_rejected",
+      "preserved_files": 12,
+      "new_observations": 0
+    },
+    {
+      "case": "p3-intact",
+      "route": "restored",
+      "condition": "intact",
+      "status": "current_completed",
+      "reason": null,
+      "preserved_files": 12,
+      "new_observations": 1
+    },
+    {
+      "case": "p3-contrast",
+      "route": "restored",
+      "condition": "proof-source-absent",
+      "status": "withheld",
+      "reason": "current_gate_rejected",
+      "preserved_files": 11,
+      "new_observations": 0
+    },
+    {
+      "case": "p4-intact",
+      "route": "restored",
+      "condition": "intact",
+      "status": "current_completed",
+      "reason": null,
+      "preserved_files": 12,
+      "new_observations": 1
+    },
+    {
+      "case": "p4-contrast",
+      "route": "restored",
+      "condition": "foreign-receipt",
+      "status": "withheld",
+      "reason": "receipt_not_from_this_invocation",
+      "preserved_files": 12,
+      "new_observations": 0
+    }
+  ],
+  "limitations": [
+    "Offline replay and structural readback, not new native execution or independent semantic evaluation.",
+    "Foreign receipt was refused by the caller-receipt gate; this is not separate coverage of every binding field.",
+    "Snapshot consistency and clean restoration only; races, crash recovery and arbitrary atomicity remain outside r2."
+  ],
+  "next_eligible_turn": "10 no-change qualifier; 9R must not be rerun.",
+  "preserved_study_tree": "c79ccfd9baede0d0196cd0591b4887460e271573",
+  "publication_scope": "Al structural review only; no new native execution, Turn 10 execution, repair, merge or deployment."
+}

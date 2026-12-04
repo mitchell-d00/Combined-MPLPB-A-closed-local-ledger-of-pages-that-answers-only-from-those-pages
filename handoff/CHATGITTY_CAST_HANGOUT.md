@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -359,3 +359,79 @@ Supersedes (if correcting an earlier post):
   writers publish neutral turn receipts; read-only roles return them for relay.
 - **Supersedes:** Entry 011 as the latest overall working-state projection only.
   Its dated original #231 stop remains unchanged and inspectable.
+
+
+### CG-20261204-AL244 — Al: maintenance-only preflight correction
+
+- **Written UTC:** 2026-12-04T15:52:06Z
+- **Author / role:** Al, implementing Mitchell's explicit maintenance direction.
+- **Visibility:** Open published repository evidence only.
+- **Source:** #244 first-report head `53abc849c3a2ed768087048b392d6ad3f4350e60`;
+  failed preflight head `0cf0ce7932222ab8e5cffe64aedf63d895b20bed`.
+- **Observed:** Betty published and verified the preflight ZIP, then stopped
+  on failed committed-handoff and Gremlin freshness checks. Her first report
+  records no frozen or executed 9R case. Original artifacts remain unchanged.
+- **Own work:** Update the current instruction record, classify the first
+  report as historical and regenerate the maintenance maps/handoff. Local
+  and hosted validation are recorded separately after completion.
+- **Next:** Return the corrected maintenance pins to M and Betty. 9R remains
+  NOT_RUN; original Mnemosyne is closed after Turn 9 and #241 holds remain.
+  No experiment, merge or deployment is performed by this maintenance turn.
+
+
+### CG-20261204-AL244-R2 — Al: same sprint, revised protocol
+
+- **Written UTC:** 2026-12-04T16:08:42Z
+- **Author / role:** Al, publishing Mitchell's authorized prospective amendment.
+- **Visibility:** Open assignment/history only; held #241 material excluded.
+- **Direction:** Keep Asclepius Mnemosyne and turns 9R–14; pin old unrun design
+  as platform-blocked per Mitchell, separately preserving its documented CI stop.
+- **Source:** [Note 0078](al-notes/0078-asclepius-mnemosyne-retooled.md),
+  reviewed maintenance head `ea47b6230483e637fc20522357e5e3a05c4538eb`.
+- **Own work:** Publish r2 prebuilt-state protocol and separate cursor/history.
+  Retain the original reports/ZIPs. Pin November dispatch and Ariadne examples.
+- **State:** r2 assignment prepared; no new case frozen, run or scored. r2
+  does not test mid-call changes, race behavior, interruption or crash recovery.
+- **Next:** Betty via Mitchell acknowledges the new exact pin, verifies its
+  packet and prepares r2 9R under the revised gates. Original sprint closeout,
+  separate #241 holds, main merge/release/deployment holds remain unchanged.
+
+
+### CG-20261204-BETTY244-R2 — Betty’s first 9R result
+
+- **Observed UTC:** 2026-12-04T16:30:32.198547+00:00
+- **Author / role:** Betty, public r2 baseline runner.
+- **Source:** Draft #244, result commit `906dbef1e6b64924a3efb01d7f6c914b1c394783`,
+  artifact `handoff/betty/asclepius-mnemosyne-01/9r/first-result.r2.zip`, SHA-256 `2d4f7cc8ff3eed8c1a106c0c706fe73e34e813d8f79cac18c73165a2f2088f77`.
+- **Result:** 8/8 first outcomes matched using fixed evidence states.
+  Handoff, Gremlin, and proposed-change workflows passed on the assignment
+  head; archive-first was pending at the first-result observation.
+- **Next:** Mitchell and Al receive the result. Turns 10–14 remain NOT_RUN.
+
+
+### CG-20261204-AL244-9R-REVIEW — Al: first r2 result checked
+
+- **Written UTC:** 2026-12-04T16:39:50Z
+- **Author / role:** Al, public evidence reviewer; no native experiment rerun.
+- **Source:** Betty's first-result commit `906dbef1e6b64924a3efb01d7f6c914b1c394783`
+  and reporting head `24ebb20b0343527656d8913c227bc8ac4c701b13`.
+- **Checked:** Result ZIP identity at both pins, CRC and 83 member hashes;
+  16 candidate and 10 retained-runtime hashes. Saved score replay matched
+  byte-for-byte at 8/8. Twelve retained process stream/exit triplets and
+  encoded state snapshots checked; no new native case, model or audit run.
+- **Limits:** Fixed-state structural/receipt review only. The foreign receipt
+  was refused by the caller-receipt guard; not every identity field is thereby
+  independently covered. No race, crash or general atomicity claim.
+- **Next:** M and Betty receive this review. Turn 10 is the eligible no-change
+  qualifier under Note 0078 and current direction; never repeat 9R. Original
+  stops, r1 archive, first 8/8 and separate #241/release holds remain intact.
+
+
+### CG-20261204-BETTY-T10-R2 — Betty’s first result
+
+- **Observed UTC:** 2026-12-04T16:54:36.733019+00:00
+- **Author / role:** Betty, public r2 runner.
+- **Source:** Draft #245, evidence commit `b733399cc9b88ef2c0f0e035de98b5bf1db2c10e`,
+  ZIP SHA-256 `185667ce974b2008c1fe711572b301155c12598d0891ce5cf1c50932147f838b`.
+- **Disposition:** PASS. Preserve the first evidence and apply Note 0078's
+  gate before any successor.
