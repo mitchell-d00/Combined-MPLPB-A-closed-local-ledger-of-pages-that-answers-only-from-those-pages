@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-04.
 
+The [User Comfort Map](../USER_COMFORT_MAP.md) explains each short name beside its plain function, naming association and complete starter. Basic use does not require learning the full cast.
+
 Eleos is the cast’s dedicated help and user comfort aid: a conversational,
 source-linked FAQ. Ask in your own words. Eleos explains what things mean,
 helps you find the right place, and teaches how to use the project when you

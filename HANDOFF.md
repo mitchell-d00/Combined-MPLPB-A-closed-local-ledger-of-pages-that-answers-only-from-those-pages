@@ -4,8 +4,8 @@ Last reviewed: 2026-12-04.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `cbcfd2753af8db4f8b4494da401259b12336438c` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `fcd6c5397be6192863ffe811dc39be113ae52a25f3a88dbd06be2a64e812e522`.
+Base commit: `4b6ef1e219117888f12e9c4b99358f8634f2dec8` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `c4c374c987734e18f96e300acd5e28dde8d9c54e8a039632e620c6eb61b4b98a`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,39 +15,39 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Make these all starters Help me use Janus https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/janus/ do repo link instead of site and give them chat ability to chat about what they do etc when the starter is used
+Make the user comfort map explicit and explain the engineering choices behind the named paths in Combined MPLPB, using the reasoning I gave in the conversation with Grok.
 
-Put starters in the description pages too
+Write or update a User Comfort Map with the short distinctive name, plain functional description, naming memory aid and self-explaining starter for the main paths and rest of the cast. Add Engineering Choices explaining short unique handles, existing dual labeling, prompts, optional/public learning and inspectability. Place it where readers of the paths or method guide will see it. Do not invent names or change mappings.
 
-Set up book club too using tested white rabbit path
+Me and Betty finished white rabbit too
 
-No I mean for a Betty spin but I don’t mind it being in Nabu too
-
-Note white rabbit too in Tartarus give it a little image too I like bunnies
+We will get Betty back on The original Mnemosyne sprint since white rabbit was a test to see if old could be used easy
 
 ### Implemented scope
 
-- Add eighteen repository-address Help me use NAME conversation starters, with source-linked discussion, examples, numbered help and patient teaching. Preserve canonical work-role starters and native runtime permissions.
-- Expose a common cast-help registry and guide through AGENTS, TeamBuilding, Eleos, API discovery and documentation navigation.
-- Document Book Club’s retained local quotation result, White Rabbit’s original checker failure/corrected local rehearsal and a bounded Betty fresh-handoff preparation task, without relabeling either as independent blinding.
-- Add a newly generated White Rabbit clay-tablet bunny illustration to the guide; Nabu cards, project descriptions, art and publication are built separately. Preserve all existing frozen packets, scores and historical evidence.
-- Retain preceding PR #237 Eleos/API/documentation cleanup; this addition changes help/discovery documentation, not reader proof or execution APIs.
+- Add a User Comfort Map for all eighteen existing named entries with their unchanged names, functions and starter strings, plus documented naming associations.
+- Record Mitchell’s engineering reasons from the Grok conversation directly: distinctive handles reduce overlapping-term collisions; dual labels and help prompts explain the functions; basic use does not require learning the cast; a public map makes optional understanding accessible without employment or an NDA.
+- Link the map from the product, lab, combined-environment, cast-help and Eleos guides and the documentation index. Expose it in machine-readable cast discovery. Keep the historical method paper unchanged.
+- Nabu uses the shared map in a public page and JSON endpoint, dual-label cast cards, main-path links and the method guide’s Engineering Choices section. Publication is separate.
+- Record the maintainer’s report that White Rabbit is finished with Betty without importing a new grade or rerunning that work.
+- Retain Mitchell’s clarification that White Rabbit tested ease of reusing older work, and that Mnemosyne is the next Betty workstream. Do not restart execution or overwrite the closed Turn 9 results in this documentation task.
 
 ### Validation recorded
 
-- Nabu source build and fourteen existing site checks passed after starter changes; all eighteen card/description/project-JSON prompts matched on readback. Site deployment is recorded separately.
-- Twelve focused agent-snapshot, handoff, documentation-audit and department-navigation checks passed. The complete inventory audit checked 1,522 classified documents and 72 result families; historical/vendor hashes and current-guide relative links passed. Gremlin and Chronos were refreshed; generated handoff and map freshness passed.
+- Nabu build and all fourteen existing site checks passed. Readback verified all eighteen names, mappings and starters unchanged, all eighteen naming reasons, five path/help links and the method note. The frozen method paper matched HEAD bytes.
+- All eighteen map entries matched the existing names, responsibilities, guide links and exact starter strings. An initial documentation check found the current HANDOFF review marker’s catalog date stale; synchronize that operational entry explicitly to December 4 before the final audit.
+- The corrected complete documentation inventory audit passed for 1,523 documents (299 current, 1,211 historical, 13 vendor) and 72 result families. Twelve focused repository checks passed; Nabu’s fourteen existing checks passed. The catalogue fix concerns the current generated HANDOFF marker only; historical dates and bytes remain unchanged.
 
 ### Limitations and blocked checks
 
-- No new embedded chat model, browser/native/MCP operation, automatic external-session dispatcher or access grant is implemented.
-- Book Club and White Rabbit results are retained local evidence. This update did not rerun them, provision independent chat custody, expose blind keys or begin another live study.
-- Affected operational guides were reviewed individually on December 4; the previous complete documentation inventory review date and all historical report dates retain their scope.
+- This documents the maintainer’s stated design reasoning, not a new usability study or an external adjudication of his Grok conversation.
+- No runtime, agent permissions, blind keys, frozen grades, source evidence or role mappings changed. Later White Rabbit completion was reported by Mitchell; no new execution result was supplied for this documentation update.
 
 ### Next steps
 
-- Audit the affected repository documentation and generated maps/handoff, commit this source update and synchronize PR #237 without merging.
-- Publish and verify the separately built Nabu update, preserving its public audience. Relay the Book Club White Rabbit preparation prompt to Betty manually when the user chooses.
+- Audit the affected operational documentation and regenerate maps/handoff. Commit and synchronize the existing PR without merging.
+- Publish Nabu’s matching comfort map while preserving its public audience, then verify the live path, method, map and JSON routes.
+- After documentation publication, recover Betty’s latest Mnemosyne handoff and identify a bounded continuation without reopening or regrading the original Turn 9 closeout.
 
 ## Use this ZIP in your repository
 

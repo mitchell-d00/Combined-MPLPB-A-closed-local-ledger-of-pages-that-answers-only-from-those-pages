@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-04.
 
+[User Comfort Map](USER_COMFORT_MAP.md) — names, plain functions, naming associations, complete starters and Mitchell’s engineering choices.
+
 Start with the [browser or terminal example](../README.md#try-it-in-30-seconds).
 Use [MPLPB tools](TOOL_DIRECTORY.md) for application tasks or the [Test Index for humans and AI](TEST_INDEX.md)
 for training, evaluation and release checks. This index

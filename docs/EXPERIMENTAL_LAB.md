@@ -1,6 +1,8 @@
 # Experimental Lab
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
+
+The [User Comfort Map](USER_COMFORT_MAP.md) explains Enki — Experiment and the other named paths through their functions, memory aids and starter prompts.
 
 [MPLPB](MPLPB.md) · [Testing apparatus and evidence](TESTING_APPARATUS.md)
 · [Component map](COMPONENT_MAP.md) · [Test Index](TEST_INDEX.md)

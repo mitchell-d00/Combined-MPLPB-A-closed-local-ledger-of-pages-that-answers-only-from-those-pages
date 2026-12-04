@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-04.
 
+The [User Comfort Map](USER_COMFORT_MAP.md) pairs every starter with a short name, plain function and naming association, and explains the engineering choices.
+
 Use the same short starter for any member:
 
 ```text

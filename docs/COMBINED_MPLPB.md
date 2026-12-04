@@ -1,6 +1,8 @@
 # Combined MPLPB — the ledger, laboratory and continuity environment
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
+
+The [User Comfort Map](USER_COMFORT_MAP.md) makes the existing name-plus-function labeling explicit and records Mitchell’s engineering choices behind the short handles. Basic ledger use does not require learning the full cast.
 
 **Combined MPLPB is a closed local ledger of pages that answers only from
 those pages, extended into a full research and continuity environment.**
