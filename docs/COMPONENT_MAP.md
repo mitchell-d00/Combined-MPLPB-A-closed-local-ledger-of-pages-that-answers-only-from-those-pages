@@ -1,6 +1,6 @@
 # Components and their homes
 
-Last reviewed: 2026-11-27.
+Last reviewed: 2026-12-04.
 
 [MPLPB](MPLPB.md) · [Experimental Lab](EXPERIMENTAL_LAB.md)
 · [Testing apparatus and evidence](TESTING_APPARATUS.md)
@@ -30,6 +30,11 @@ old-path/new-path entries and import, command, link and preservation checks.
 There are no proposed or performed implementation moves in this pass.
 
 [Responsibility and packaging map](RESPONSIBILITY_BOUNDARIES.md) records physical, distribution and navigation boundaries.
+
+See the [User Comfort Map](USER_COMFORT_MAP.md) for short names paired with
+literal functions and starter prompts. Nabu is the component hub; Combined
+MPLPB is the integrated demonstration used to build MPLPB. Choose individual
+components with their documented dependencies.
 
 ## Follow a capability to its evidence
 

@@ -1,6 +1,6 @@
 # Combined MPLPB
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 Combined MPLPB is a closed local ledger of pages that answers only from those
 pages, extended into a full research and continuity environment. It preserves
@@ -9,6 +9,16 @@ source-bound answers, experiments, failures, decisions and resumable work.
 
 [Open the browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/)
 · [Installation choices](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md)
+
+## Shipped modular components
+
+Nabu is the public hub for shipped modular components. Choose a cast role,
+tool, game or method and adopt as much or as little as needed, with each
+component’s documented prerequisites. Combined MPLPB demonstrates the full
+system being used to build and maintain MPLPB under human direction.
+Names and illustrations are memory aids; every named entry is paired with
+its literal function. [User Comfort Map and engineering choices](docs/USER_COMFORT_MAP.md).
+
 
 ## Choose a route
 
@@ -162,18 +172,6 @@ For integration and review: [MCP](docs/MCP_AGENT.md),
 [architecture](docs/PACKAGE_GUIDE.md), and [full technical reading guide](README-TECHNICAL.md).
 Implementation files, commands and retained evidence remain at their existing paths.
 
-<a id="combined-mplpb"></a>
-<a id="deterministic-training-loop"></a>
-<a id="train-a-rule-with-the-coordinator"></a>
-<a id="how-it-decides"></a>
-<a id="advanced-mplpb"></a>
-<a id="train-a-deterministic-rule"></a>
-<a id="work-with-your-own-material"></a>
-<a id="directions-for-an-ai-to-inspect-the-full-combined-mplpb-package"></a>
-<a id="read-in-this-order"></a>
-<a id="open-the-actual-modules-and-tests"></a>
-<a id="verify-these-boundaries-in-code"></a>
-<a id="research-and-development"></a>
-<a id="contributor-coordination"></a>
+<a id="combined-mplpb"></a><a id="deterministic-training-loop"></a><a id="train-a-rule-with-the-coordinator"></a><a id="how-it-decides"></a><a id="advanced-mplpb"></a><a id="train-a-deterministic-rule"></a><a id="work-with-your-own-material"></a><a id="directions-for-an-ai-to-inspect-the-full-combined-mplpb-package"></a><a id="read-in-this-order"></a><a id="open-the-actual-modules-and-tests"></a><a id="verify-these-boundaries-in-code"></a><a id="research-and-development"></a><a id="contributor-coordination"></a>
 
 Earlier technical sections are preserved in [the technical README snapshot](README-TECHNICAL.md).

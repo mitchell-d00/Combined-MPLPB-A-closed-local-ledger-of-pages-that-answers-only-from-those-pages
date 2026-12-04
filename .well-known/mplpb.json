@@ -68,9 +68,19 @@
       "authority": "local work-store host credential",
       "seat_api": false,
       "read_only": true,
-      "request_fields": ["op", "execution_receipt_id", "storage_receipt_id"],
+      "request_fields": [
+        "op",
+        "execution_receipt_id",
+        "storage_receipt_id"
+      ],
       "response_schema": "mnemosyne-current-output-v1",
-      "statuses": ["ready", "withheld", "unverified"]
+      "statuses": [
+        "ready",
+        "withheld",
+        "unverified"
+      ],
+      "mnemonic_name": "Mnemosyne",
+      "functional_name": "Current saved-output verifier"
     }
   },
   "browser_helper": {
@@ -452,5 +462,16 @@
       ],
       "literal_card_rule": "Put the literal locator fields inside the copyable prompt. A rich-link label alone is not a locator; never guess missing URL/commit/path."
     }
+  },
+  "component_architecture": {
+    "hub": "Nabu — Public component hub and evidence index",
+    "offerings": "Shipped modular components: role definitions, tools, games, methods and their published guides or study records.",
+    "adoption": "Choose a cast role, tool, game or method; adopt as much or as little as needed. Each component keeps its documented dependencies and permissions.",
+    "integrated_demonstration": "Combined MPLPB demonstrates the full system being used to build and maintain MPLPB, under human direction.",
+    "naming": "Names and illustrations are memory aids for delivered functions. Show the literal function alongside every mnemonic handle.",
+    "maintenance": "Complementary components cross-check records, dependencies and handoffs, helping expose stale or missing state. Record the correction explicitly; preserve prior outcomes.",
+    "artifact_status": "A shipped role or method can be a published usable definition or protocol. Published, installed, deployed and experimentally validated remain distinct statuses.",
+    "user_comfort_map": "docs/USER_COMFORT_MAP.md",
+    "machine_map": ".well-known/user-comfort-map.json"
   }
 }

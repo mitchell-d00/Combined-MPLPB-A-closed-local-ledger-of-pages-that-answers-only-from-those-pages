@@ -18,6 +18,9 @@ being tested, not proven world-first.
 
 [Combined MPLPB’s full environment](COMBINED_MPLPB.md) · [Clio evolution and switches](clio/README.md) · [ChatGitty Cast Hangout](../handoff/CHATGITTY_CAST_HANGOUT.md)
 
+[User Comfort Map](USER_COMFORT_MAP.md): shipped modular components, literal
+functions, memory aids and the full-system MPLPB demonstration.
+
 ## Three entry areas
 
 Start with [MPLPB](MPLPB.md), [Experimental Lab](EXPERIMENTAL_LAB.md), or

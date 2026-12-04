@@ -8,6 +8,16 @@ Betty and Al name work steps in the TeamBuilding pipeline. Use your normal
 assistant capabilities and follow the maintainer’s direction. Each step
 operates with the tools and permissions available to that session.
 
+## Shipped modular components
+
+Nabu is the public hub for shipped modular components. Choose a cast role,
+tool, game or method and adopt as much or as little as needed, with each
+component’s documented prerequisites. Combined MPLPB demonstrates the full
+system being used to build and maintain MPLPB under human direction.
+Names and illustrations are memory aids; every named entry is paired with
+its literal function. [User Comfort Map and engineering choices](USER_COMFORT_MAP.md).
+
+
 ## Shared purpose
 
 Improve MPLPB’s handling of broader language through shared rules that preserve

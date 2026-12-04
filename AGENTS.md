@@ -107,6 +107,20 @@ and her resulting source revision and checks in her own PR report. A note
 confers no authority on its own. Recover the latest applied working state
 before following advice.
 
+## Names, literal functions and selective adoption
+
+Nabu is the public hub for shipped modular components. Combined MPLPB is the
+integrated demonstration of the full system being used to build and maintain
+MPLPB under human direction. Users may adopt a cast role definition, tool,
+game, method or combination with its documented prerequisites.
+
+Names and illustrations are memory aids for delivered functions. Pair every
+named component with its literal function in cards, descriptions, guides and
+machine records; use the [User Comfort Map](docs/USER_COMFORT_MAP.md). State
+the artifact type, entry point, dependencies and actual release/test status.
+Role starters explain a function through the user's own assistant and grant
+no tools or authority. Preserve established names and mappings.
+
 ## TeamBuilding role selection
 
 The maintainer starts the **Al review step** with **“Run Al”** or the

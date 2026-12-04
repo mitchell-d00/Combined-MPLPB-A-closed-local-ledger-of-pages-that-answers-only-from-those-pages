@@ -1,6 +1,6 @@
 # Combined MPLPB — the ledger, laboratory and continuity environment
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 **Combined MPLPB is a closed local ledger of pages that answers only from
 those pages, extended into a full research and continuity environment.**
@@ -11,6 +11,16 @@ permission checks and handoffs used to build and maintain that answering system.
 Mitchell’s claim is **checkable continuity**: someone else can inspect what
 carried forward, what was lost and what actually got done. His exact statement
 and the retained #196 example are in the [M note](../handoff/M_CONTINUITY.md).
+
+## Shipped modular components
+
+Nabu is the public hub for shipped modular components. Choose a cast role,
+tool, game or method and adopt as much or as little as needed, with each
+component’s documented prerequisites. Combined MPLPB demonstrates the full
+system being used to build and maintain MPLPB under human direction.
+Names and illustrations are memory aids; every named entry is paired with
+its literal function. [User Comfort Map and engineering choices](USER_COMFORT_MAP.md).
+
 
 ## The ledger and its answers
 

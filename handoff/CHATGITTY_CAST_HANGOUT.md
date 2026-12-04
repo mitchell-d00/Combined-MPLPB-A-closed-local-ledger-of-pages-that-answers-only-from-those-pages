@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -374,3 +374,18 @@ Supersedes (if correcting an earlier post):
   historical outcome.
 - **Next:** Mitchell and Al receive the implementation draft and remote
   readback. Original, r1 and Note 0078 history remain intact.
+
+
+### CG-20261204-MODULES — Al: shipped-module and literal-function distinction
+
+- **Written UTC:** 2026-12-04T19:54:33Z.
+- **Role:** Authorized public documentation implementation.
+- **Source:** Mitchell’s explicit modular-hub and naming clarification.
+- **Applied:** Nabu is the hub for selectively adoptable shipped components;
+  Combined MPLPB demonstrates the full system being used to build MPLPB.
+  Names are memory aids paired with literal functions and artifact/status
+  records. See [the map](../docs/USER_COMFORT_MAP.md) and
+  [change record](modular-hub-literal-functions/CHANGE-RECORD.json).
+- **Checked:** 74 Nabu project pages, 18 cast records and 14 existing tests.
+  Site deployment remains pending at this source freeze; follow the final PR
+  receipt for the deployed version. No new study, runtime grant or regrade.

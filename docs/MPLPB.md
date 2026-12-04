@@ -1,6 +1,6 @@
 # MPLPB product — the usable artifact
 
-Last reviewed: 2026-12-01.
+Last reviewed: 2026-12-04.
 
 [Open browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/) · [Installation](INSTALLATION.md)
 · [Components](COMPONENT_MAP.md) · [Test Index](TEST_INDEX.md)
@@ -15,6 +15,16 @@ Scope: released user operations. Check [current status](CURRENT_STATUS.md) and
 [development history](DEVELOPMENT_HISTORY.md) keeps earlier contracts separate.
 
 [Product distribution and responsibilities](RESPONSIBILITY_BOUNDARIES.md) explains what is delivered and what is shared.
+
+## Shipped modular components
+
+Nabu is the public hub for shipped modular components. Choose a cast role,
+tool, game or method and adopt as much or as little as needed, with each
+component’s documented prerequisites. Combined MPLPB demonstrates the full
+system being used to build and maintain MPLPB under human direction.
+Names and illustrations are memory aids; every named entry is paired with
+its literal function. [User Comfort Map and engineering choices](USER_COMFORT_MAP.md).
+
 
 ## Start
 

@@ -1,6 +1,6 @@
 # Experimental Lab
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 [MPLPB](MPLPB.md) · [Testing apparatus and evidence](TESTING_APPARATUS.md)
 · [Component map](COMPONENT_MAP.md) · [Test Index](TEST_INDEX.md)
@@ -15,6 +15,16 @@ revision and [the current handoff](../HANDOFF.md) to continue work; the
 [history index](DEVELOPMENT_HISTORY.md) distinguishes earlier contracts.
 
 [Project dependencies and packaging boundaries](RESPONSIBILITY_BOUNDARIES.md) maps the tools shared with the released product.
+
+## Shipped modular components
+
+Nabu is the public hub for shipped modular components. Choose a cast role,
+tool, game or method and adopt as much or as little as needed, with each
+component’s documented prerequisites. Combined MPLPB demonstrates the full
+system being used to build and maintain MPLPB under human direction.
+Names and illustrations are memory aids; every named entry is paired with
+its literal function. [User Comfort Map and engineering choices](USER_COMFORT_MAP.md).
+
 
 ## Concrete continuation example — the unfinished receipt audit
 
