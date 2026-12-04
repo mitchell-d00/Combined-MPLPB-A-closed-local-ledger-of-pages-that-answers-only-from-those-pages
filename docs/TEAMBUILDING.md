@@ -485,12 +485,19 @@ return and failed or blocked attempt.
 | Score lock | Runner/custodian; exact first score, hashes and readback receipt | Required judges are sealed; no judge sees another’s unreleased score |
 | Authorized reveal | Audience named in Mitchell’s reveal direction; only the approved mapping/results | Separate reveal authorization and required seals verified |
 
+This is a procedurally blinded handoff under the frozen human/cast custody
+and release rules. Record actual received material and known exposures or
+rule deviations; do not silently count a compromised turn as blind. Technical
+account isolation is a separate claim. Private user activity, cast chats and
+held files stay outside the public record unless specifically authorized.
+Imp observes only approved published receipts, not private sessions.
+
 For each handoff, put a short stage card in the draft report:
 
 - Run/stage ID, release status, sender, intended recipient and next owner.
 - Exact full commit and packet/artifact path or approved custody link, with SHA-256.
 - Allowed reads and what remains withheld; the prior return/score seal that permits advancement.
-- UTC release observation time, recipient acknowledgment/verified readback time, and return/score lock time when they actually occur.
+- UTC release observation time, recipient acknowledgment/verified readback time, actual received material, known exposures/deviations, and return/score lock time when they actually occur.
 - Git commit identity/date and available GitHub push, PR or workflow timestamps as separate provenance records. Do not invent an unavailable timestamp or treat a locally set Git date as an independently certified exposure time.
 
 The preferred method uses Git/PR records to make stage order and release timing
@@ -520,6 +527,11 @@ ZIP, judge key, raw returns and logs retained their private custody.
 also records public setup alongside owner-only subject/dummy payload references.
 This establishes the historical draft-ledger pattern; it does not claim every
 held payload was publicly committed or that a new blind run occurred here.
+
+The [blind human-in-the-loop path](FROZEN_TARTARUS.md#path-to-a-blind-human-in-the-loop-test)
+proposes a neutral human relay that stays blind to keys, mappings and interim
+results. Its per-turn exposure record is separate from onboarding and answer
+accuracy. This update does not expose a new participant.
 
 ### Blind Tartarus across separate sessions
 

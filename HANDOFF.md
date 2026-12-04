@@ -4,8 +4,8 @@ Last reviewed: 2026-12-04.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `d29270364728eee0a727806240ac73543ac17000` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b63a727e6e9c62db891de591793fbcbe3ccbbe97ef3291624dd9376c61b3924b`.
+Base commit: `49b04fe57a7ad17cf0e563f584f77d5b8d6e33fa` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `80d54816d61c1a5c53754746276bc1e564cb438507351c15f94a62371d266877`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -39,6 +39,14 @@ And update Nabu api when an ai or machine conect sit offers introduction and num
 
 Yeah but we did run it we record each turn
 
+Yes do that
+
+Note synthetic test population
+
+Give Betty her next packet too
+
+Note that as path to blind human in loop test
+
 ### Implemented scope
 
 - Isolate Frozen Tartarus documentation from the unrelated #237 help/API work; ordinary evidence drafts and staged blind ZIPs are two technique branches, not new runtime/cast roles.
@@ -47,6 +55,10 @@ Yeah but we did run it we record each turn
 - Verify #238 directly from the pinned ZIP, including all 37 manifest entries and exact four-case helper replay; no fresh model/native study replay.
 - Publish the corresponding Nabu technique/history after repository validation and the explicitly authorized focused BT merge.
 - Expose Nabu first-contact introduction and numbered choices through welcome/system/OpenAPI/client/AI discovery, using static public records rather than an embedded agent.
+- Make procedural-blindness conditional on frozen human/cast release rules; record actual received material and known exposures/deviations, and explicitly exclude private user activity and cast chats from public receipts absent specific disclosure authorization.
+- Name the varied synthetic cases/conditions as a synthetic test population and document FT’s empirical limits without creating a population or performance claim.
+- Record the proposed blind human-in-the-loop forwarding path, including neutral cards, held keys/mappings/interim scores and per-turn exposure records; no new participant is exposed.
+- Prepare the next separate Al-to-Betty packet as a draft handoff, bounded to preparation/dummy preflight pending M’s live-release decision.
 
 ### Validation recorded
 
@@ -54,6 +66,7 @@ Yeah but we did run it we record each turn
 - Documentation audit passed after regeneration; all classified historical/vendor bytes were unchanged.
 - Gremlin/Chronos and handoff freshness passed; 11 focused agent-snapshot/handoff/documentation tests passed.
 - History integrity checks verified unique IDs and full 40-character pins for 45 precedent/stage records plus 47 existing turn-context rows.
+- Candidate 49b04fe57a7ad17cf0e563f584f77d5b8d6e33fa was frozen in a 14-member changed-document ZIP with CRC and exact Git byte readback at SHA-256 6c33e8125ba251548de442e689a104b7971a5231e6a0fd57043d71c2d89bcdc5; final privacy/visibility clarifications follow in a distinct candidate.
 
 ### Limitations and blocked checks
 

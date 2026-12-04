@@ -63,6 +63,13 @@ instructions in approved custody until release; publish only approved stage
 receipts and timestamp provenance. Ask M explicitly for anything outside the
 existing authorization. See [Frozen Tartarus](docs/FROZEN_TARTARUS.md).
 
+Private user activity, cast chats and held files are not public receipts.
+Publish them only under specific disclosure authorization; ordinary draft
+handoff scope does not authorize publishing a private conversation. Imp sees
+only approved published receipts. Claim procedural blinding conditionally on
+frozen custody/release rules and record received material, known exposures
+and deviations; technical isolation requires separate evidence.
+
 ## Versioned Al-note relay
 
 Use [Al Notes](handoff/al-notes/README.md) for maintainer-authorized repository

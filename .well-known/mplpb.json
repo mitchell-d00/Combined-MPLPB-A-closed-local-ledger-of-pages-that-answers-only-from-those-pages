@@ -278,10 +278,25 @@
         "UTC release observation",
         "recipient acknowledgment/readback",
         "lock timestamp",
-        "separate Git/GitHub timing provenance"
+        "separate Git/GitHub timing provenance",
+        "actual received material",
+        "known exposures or rule deviations",
+        "unavailable observations"
       ],
       "access_boundary": "Public PR role labels route work; they do not enforce access. Held payloads stay in approved custody until permitted release.",
-      "fallback": "Two-ZIP attachment relay when approved links cannot deliver the packet."
+      "fallback": "Two-ZIP attachment relay when approved links cannot deliver the packet.",
+      "blinding_claim": "Procedurally blinded when the human/cast follow frozen custody and release rules; record actual received material and known exposures/deviations. Technical isolation is separately tested.",
+      "human_relay_test": {
+        "status": "proposed path; not run in this update",
+        "guide": "docs/FROZEN_TARTARUS.md#path-to-a-blind-human-in-the-loop-test",
+        "blind_to": [
+          "key",
+          "condition mapping",
+          "interim results",
+          "future held payloads"
+        ],
+        "record": "Actual received material, readback, exposure/deviation and release/lock times per turn."
+      }
     },
     "mnemonic": "Frozen Tartarus",
     "guide": "docs/FROZEN_TARTARUS.md",
@@ -294,6 +309,8 @@
       "every_return": "Give this to [exact next recipient], with a copy-ready prompt, approved evidence and return destination.",
       "release": "Keep future ZIPs/instructions in approved custody until authorized release; record PR stage and actual UTC release/acknowledgment/seal separately.",
       "outside_scope": "Explicitly ask M; never infer authorization from a prior return, role name or public link."
-    }
+    },
+    "private_activity": "Private user activity, cast conversations and held files stay outside the public record without specific disclosure authorization. Imp observes approved published receipts only.",
+    "synthetic_test_population": "Cases, roles, sources and conditions varied by the bag and dice; report draw/version, coverage and correlations separately. Not a real-human demographic representation claim."
   }
 }

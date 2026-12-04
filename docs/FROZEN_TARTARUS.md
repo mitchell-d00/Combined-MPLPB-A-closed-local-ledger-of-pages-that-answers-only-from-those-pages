@@ -69,6 +69,25 @@ instances do not forward a future key or plan merely to make their return
 self-contained. A blocked turn returns to the named owner; no silent repair,
 replacement first return, repeat exposure or scoring retry follows by default.
 
+## Procedural blinding and private activity
+
+A **procedurally blinded handoff** keeps held information unavailable to the
+assigned participant when the human and cast follow the frozen custody and
+release rules. Record the declared visibility rules, what each participant
+actually received, acknowledgment/readback, and every known exposure,
+deviation or unavailable observation. If exposure compromises a turn, mark
+that turn compromised or unmeasured as the frozen protocol requires; do not
+silently repair it or count it as blind. This conditional claim is distinct
+from separately tested technical/account isolation.
+
+Private user activity, cast conversations and held files stay outside the
+public record unless the user explicitly authorizes the particular disclosure.
+A task’s draft handoff scope does not authorize publishing the private chat.
+Imp observes approved published receipts, not private sessions. Its absence
+of a receipt is unobserved activity, not inactivity. Publish only approved
+stage artifacts and minimal neutral receipts. This is a publication/custody
+rule; each host’s privacy and account controls still apply.
+
 ## Custody, verification and timing
 
 Keep unreleased ZIPs in approved private custody and give only the authorized
@@ -102,6 +121,34 @@ custody and released links/ZIPs. The [two-ZIP relay](TEAMBUILDING.md#blind-tarta
 remains the attachment fallback when a fresh instance cannot fetch approved
 links. Public receipts can feed Imp; blind roles read only approved neutral
 views or record an eyes-closed skip without reading.
+
+## Path to a blind human-in-the-loop test
+
+This is a proposed test path, not an additional completed onboarding or blind
+trial. Freeze what the relay human may know before exposure. The human can
+know purpose, scope, authority and how to forward or stop, while remaining
+blind to the key, condition mapping, interim scores and future held payloads.
+Each neutral card names only the next recipient and approved link/prompt;
+Betty verifies returned bytes and supplies a neutral seal receipt. Retain a
+per-turn exposure/deviation record. Owner access plus voluntary noninspection
+is procedural blinding, not technically enforced denial. A fresh, unconsumed
+packet and its frozen criterion are needed for a new evaluation.
+
+## Synthetic test population and empirical limits
+
+Use **synthetic test population** for the cases, roles, sources and conditions
+varied by the bag and dice. FT supplies staged handoffs and retained first
+returns. Freeze each draw/generator revision and criterion before exposure;
+report size, diversity and correlated draws separately. This does not establish
+representation of real human demographics.
+
+The located records support recoverable, inspectable handoffs in the reported
+settings. The #238 integrity/helper replay was independently reproduced here;
+other historical outcomes retain their reported/checked scope in the index.
+No aggregate reliability rate, large concurrent-run scalability, universal
+provider portability or private-account isolation is established. Successful
+custody cannot establish answer quality, rubric validity or broad semantic
+competence. The experimental criterion and transport outcome stay separate.
 
 ## Pinned precedents and coverage
 
