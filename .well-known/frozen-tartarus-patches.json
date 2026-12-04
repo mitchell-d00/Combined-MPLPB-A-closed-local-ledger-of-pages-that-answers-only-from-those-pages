@@ -1,0 +1,194 @@
+{
+  "schema": "frozen-tartarus-patches-v1",
+  "reviewed_on": "2026-12-04",
+  "recorded_at_utc": "2026-12-04T12:43:45Z",
+  "reviewed_base": "16ba4966e23d11d32d90194380025a2675b61691",
+  "meaning": "Versioned method patches, not experiment counts. Historical patch IDs are assigned now for navigation, not retroactive release version numbers.",
+  "source_pin_rule": "Earlier patches cite published commits. Current entries are pinned by this file’s publication commit in the PR report and Nabu source_revision; no self-referential commit is embedded.",
+  "turn_protocol": {
+    "schema": "frozen-tartarus-turn-protocol-v1",
+    "outer_loop": [
+      "Al",
+      "Betty"
+    ],
+    "human_role": "M authorizes scope and manually relays the addressed prompts/links; a permitted blind human relay can forward without opening held contents.",
+    "canonical_route": [
+      "Al",
+      "Betty",
+      "Reader",
+      "Betty: verify returns and release judge key/packet",
+      "Judge",
+      "Al"
+    ],
+    "reader_role": "Temporary fresh test instance; e.g. reader-1, reader-2. Not a new permanent cast member.",
+    "judge_role": "Separate assigned judge instance; e.g. judge-1, judge-2. Fresh session and technical/account independence are distinct claims.",
+    "fanout": {
+      "reader_assignments": "Frozen before exposure; one retained first return per required alias.",
+      "judge_release": "Only after all prerequisite reader returns are verified/sealed and existing M authority permits release.",
+      "judge_views": "Neutral sealed returns and approved rubric/key; no held mapping or other judges’ first scores before own score lock.",
+      "aggregation": "Freeze agreement/disagreement, tie/missing-score handling and combination rule before judging. Never select a preferred score afterward."
+    },
+    "pr_rule": "Every cast supplies a timestamped own-turn record and exact next-recipient prompt. Authorized writers update only their own current PR section and retain the historical receipt/pin. Read-only instances return the exact entry for M/Betty to post with actor and recorded_by distinct.",
+    "turn_fields": [
+      "run_id",
+      "turn_id",
+      "actor",
+      "role",
+      "recorded_by",
+      "phase",
+      "recorded_at_utc",
+      "observed_at_utc",
+      "authorization_ref",
+      "approved_view",
+      "artifact_commit",
+      "artifact_path",
+      "outer_sha256",
+      "member_manifest",
+      "prior_seal",
+      "actual_received_material",
+      "known_exposure_or_deviation",
+      "next_recipient",
+      "next_copy_ready_prompt",
+      "release_at_utc",
+      "acknowledged_at_utc",
+      "sealed_at_utc"
+    ],
+    "timestamp_rule": "Use actual observed UTC times; leave unobserved/unavailable events null. Git author/committer, PR edit, release, readback and seal times retain separate provenance. A PR edit is not acknowledgment or execution.",
+    "history_rule": "A mutable PR body alone is not the historical seal. Pin original return/score bytes and append-only turn records; append corrections rather than replacing first evidence.",
+    "visibility_rule": "PR is the ledger, not automatically a public payload channel. Only approved stage artifacts/metadata are published. Release keys only within M’s audience/stage authority after prerequisite seals. M can remain procedurally blind by not opening the contents.",
+    "reader_entry_rule": "Blind Reader/Judge fetch only their approved exact commit/path; do not browse the moving PR head, full diff, other returns/scores, general notes or status board unless explicitly permitted.",
+    "delivery_rule": "A workspace download path is not a transferred file. Verify destination access with dummy transport first, then supply exact approved URL/commit/path/hash or an actual attachment. Do not substitute the public preparation-evidence ZIP for a live subject ZIP.",
+    "active_freeze_rule": "These protocol clarifications are prospective. Changing an already frozen/released attempt requires a recorded M direction; preserve the original block or first result.",
+    "dispatch": "No automatic agent dispatch, new runtime API or extra permissions are created by this record."
+  },
+  "patches": [
+    {
+      "id": "FT-P01",
+      "recorded_on": "2026-12-04",
+      "title": "One pinned draft handoff",
+      "problem_or_reason": "Downloading and reattaching each evidence file makes the human a file transporter.",
+      "change": "Use one draft PR URL, full commit, artifact path and SHA-256; permitted readers fetch directly.",
+      "status": "adopted",
+      "source_commit": "d68376860e7e88e595097fed827adeda08adf346",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/238"
+      ],
+      "historical_results": "Preserve original inputs, first dispositions, grades and custody limits; this entry is not a new experiment."
+    },
+    {
+      "id": "FT-P02",
+      "recorded_on": "2026-12-04",
+      "title": "Stage-specific blind ledger",
+      "problem_or_reason": "A moving PR head and a full packet can expose information before its turn.",
+      "change": "Release only stage-approved links/ZIPs at immutable pins; retain future payloads in approved custody.",
+      "status": "adopted",
+      "source_commit": "4e292d5ffc72cbe84d86707fc95ff1a72c2c8211",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/188",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/212"
+      ],
+      "historical_results": "Preserve original inputs, first dispositions, grades and custody limits; this entry is not a new experiment."
+    },
+    {
+      "id": "FT-P03",
+      "recorded_on": "2026-12-04",
+      "title": "Address every next handoff",
+      "problem_or_reason": "A return without a named next recipient leaves M to reconstruct the route.",
+      "change": "Every permanent or temporary participant supplies Give this to [recipient] and the approved next prompt; Al plans and M authorizes scope.",
+      "status": "adopted",
+      "source_commit": "4e292d5ffc72cbe84d86707fc95ff1a72c2c8211",
+      "evidence": [],
+      "historical_results": "Preserve original inputs, first dispositions, grades and custody limits; this entry is not a new experiment."
+    },
+    {
+      "id": "FT-P04",
+      "recorded_on": "2026-12-04",
+      "title": "Custody, byte identity and separate timestamps",
+      "problem_or_reason": "A ZIP hash is not secrecy; a Git date is not proof of recipient exposure.",
+      "change": "Keep unreleased ZIPs in custody; verify outer/member hashes and seals. Record release, acknowledgment, return and lock times separately from Git/platform dates.",
+      "status": "adopted",
+      "source_commit": "4e292d5ffc72cbe84d86707fc95ff1a72c2c8211",
+      "evidence": [],
+      "historical_results": "Preserve original inputs, first dispositions, grades and custody limits; this entry is not a new experiment."
+    },
+    {
+      "id": "FT-P05",
+      "recorded_on": "2026-12-04",
+      "title": "Procedural blinding and private activity",
+      "problem_or_reason": "Fresh chats or role labels alone do not establish isolated access. Private activity is not a public receipt.",
+      "change": "Claim blinding conditionally on frozen human/cast rules; record received material and exposures/deviations. Publish private activity only with specific disclosure authority.",
+      "status": "adopted",
+      "source_commit": "4e292d5ffc72cbe84d86707fc95ff1a72c2c8211",
+      "evidence": [],
+      "historical_results": "Preserve original inputs, first dispositions, grades and custody limits; this entry is not a new experiment."
+    },
+    {
+      "id": "FT-P06",
+      "recorded_on": "2026-12-04",
+      "title": "Blind human relay path",
+      "problem_or_reason": "The relay human should be able to forward prompts without seeing held key, mapping or interim scores.",
+      "change": "Define the human blind dimensions, neutral cards, approved receipts and per-turn exposure records before a new test.",
+      "status": "proposed test path; not executed by this documentation update",
+      "source_commit": "4e292d5ffc72cbe84d86707fc95ff1a72c2c8211",
+      "evidence": [],
+      "historical_results": "Preserve original inputs, first dispositions, grades and custody limits; this entry is not a new experiment."
+    },
+    {
+      "id": "FT-P07",
+      "recorded_on": "2026-12-04",
+      "title": "Synthetic test population",
+      "problem_or_reason": "A large collection of synthetic draws does not establish representation of real human demographics.",
+      "change": "Use synthetic test population for varied cases/roles/sources/conditions. Freeze draws and report size, diversity, correlations and empirical limits separately.",
+      "status": "terminology adopted; no population result asserted",
+      "source_commit": "4e292d5ffc72cbe84d86707fc95ff1a72c2c8211",
+      "evidence": [],
+      "historical_results": "Preserve original inputs, first dispositions, grades and custody limits; this entry is not a new experiment."
+    },
+    {
+      "id": "FT-P08",
+      "recorded_on": "2026-12-04",
+      "title": "Verify the destination transport",
+      "problem_or_reason": "M relayed a fresh-session report: Input ZIP not found in the conversation or workspace. A local download link had not delivered the archive bytes.",
+      "change": "Retain the blocked delivery as its original first disposition. Prefer an approved pinned draft route with actual reader access; rehearse destination retrieval with dummy bytes. If unavailable, state the blocker and actually attach the fallback ZIP. Do not silently restart or relabel the frozen attempt.",
+      "status": "delivery failure reported by M; new transport not yet independently demonstrated",
+      "source_commit": null,
+      "evidence": [
+        "M-provided recipient report; private chat, participant identity and live payload excluded"
+      ],
+      "historical_results": "Preserve original inputs, first dispositions, grades and custody limits; this entry is not a new experiment."
+    },
+    {
+      "id": "FT-P09",
+      "recorded_on": "2026-12-04",
+      "title": "Every cast records its own PR turn",
+      "problem_or_reason": "The turn must be visible without M narrating the private session.",
+      "change": "Within authorized write/visibility scope, each cast edits its own current PR turn and preserves a pinned append-only receipt; a read-only cast returns the exact entry for an authorized recorder.",
+      "status": "prospective rule; preserves the current frozen attempt",
+      "source_commit": null,
+      "evidence": [],
+      "historical_results": "Preserve original inputs, first dispositions, grades and custody limits; this entry is not a new experiment."
+    },
+    {
+      "id": "FT-P10",
+      "recorded_on": "2026-12-04",
+      "title": "Al–Betty loop with multiple readers and judges",
+      "problem_or_reason": "A single fixed subject/judge chain cannot describe multi-reader or multi-judge studies.",
+      "change": "Freeze reader/judge aliases, assignments, first-return/score seals and judgment aggregation. Keep other answers/scores outside each participant’s approved first-attempt view.",
+      "status": "prospective protocol; no additional participant launched",
+      "source_commit": null,
+      "evidence": [],
+      "historical_results": "Preserve original inputs, first dispositions, grades and custody limits; this entry is not a new experiment."
+    },
+    {
+      "id": "FT-P11",
+      "recorded_on": "2026-12-04",
+      "title": "Record patches while they happen",
+      "problem_or_reason": "Unlogged operational corrections can be mistaken for the original method or first result.",
+      "change": "Append a dated patch with reason, change, scope, evidence pin, validation and remaining limit. Keep previous entries and first failures; identify superseding corrections explicitly.",
+      "status": "adopted documentation rule",
+      "source_commit": null,
+      "evidence": [],
+      "historical_results": "Preserve original inputs, first dispositions, grades and custody limits; this entry is not a new experiment."
+    }
+  ]
+}

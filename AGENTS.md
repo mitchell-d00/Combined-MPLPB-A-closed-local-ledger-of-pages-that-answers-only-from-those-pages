@@ -70,6 +70,17 @@ only approved published receipts. Claim procedural blinding conditionally on
 frozen custody/release rules and record received material, known exposures
 and deviations; technical isolation requires separate evidence.
 
+Each cast, including a temporary reader/judge, supplies its own timestamped
+PR turn and exact next-recipient prompt. Write only under actual permission
+and approved stage visibility; read-only instances return the exact entry for
+an authorized recorder. Preserve original artifacts and immutable receipts.
+Use the Al → Betty → Reader → Betty key release → Judge → Al loop, with
+frozen multi-reader/multi-judge assignments and aggregation. Blind instances
+read only their exact approved stage commit/path, not the full PR/head.
+Append each BT method change to [the patch log](docs/FROZEN_TARTARUS_PATCHES.md)
+with reason, source pin, actual checks and remaining limit. Preserve active
+frozen attempts and blocked first deliveries; do not silently retry them.
+
 ## Versioned Al-note relay
 
 Use [Al Notes](handoff/al-notes/README.md) for maintainer-authorized repository

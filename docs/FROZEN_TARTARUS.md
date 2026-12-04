@@ -8,6 +8,22 @@ Al can fetch it directly. **Blind:** keep future packets in custody and
 release only the authorized turn’s ZIP, with a pinned draft ledger of approved
 commitments and receipts. It is not a new agent, cast role or execution API.
 
+## Versioned turns and patches
+
+The [method patch log](FROZEN_TARTARUS_PATCHES.md) records changes as they occur,
+including the current local-download delivery gap, per-cast timestamped PR
+turns and multi-reader/multi-judge routing. The canonical example is
+**Al → Betty → Reader → Betty releases key → Judge → Al**. Al and Betty form
+the recurring loop under M’s direction; temporary readers/judges branch from
+the frozen plan. Every cast records its turn and gives M the next addressed
+prompt. Actual writes require permission and approved visibility; read-only
+participants return an exact entry for an authorized recorder. Keep original
+artifacts and immutable receipts, not only a mutable PR paragraph.
+
+The [turn protocol and patch JSON](../.well-known/frozen-tartarus-patches.json)
+specifies stage fields, allowed views and aggregation rules. These patches do
+not silently repair, retry or change an already frozen attempt.
+
 ## Who acts next
 
 Al starts by proposing the turns and their release conditions. M authorizes

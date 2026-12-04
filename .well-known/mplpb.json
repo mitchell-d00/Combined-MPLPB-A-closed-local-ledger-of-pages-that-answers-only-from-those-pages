@@ -16,7 +16,8 @@
     "sorter_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/PREPROCESSING_SORTER.md",
     "documentation_index": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/README.md",
     "team_building_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md",
-    "frozen_tartarus": "docs/FROZEN_TARTARUS.md"
+    "frozen_tartarus": "docs/FROZEN_TARTARUS.md",
+    "frozen_tartarus_patches": ".well-known/frozen-tartarus-patches.json"
   },
   "runtime": {
     "engine": "full Python MPLPB via browser WebAssembly",
@@ -311,6 +312,63 @@
       "outside_scope": "Explicitly ask M; never infer authorization from a prior return, role name or public link."
     },
     "private_activity": "Private user activity, cast conversations and held files stay outside the public record without specific disclosure authorization. Imp observes approved published receipts only.",
-    "synthetic_test_population": "Cases, roles, sources and conditions varied by the bag and dice; report draw/version, coverage and correlations separately. Not a real-human demographic representation claim."
+    "synthetic_test_population": "Cases, roles, sources and conditions varied by the bag and dice; report draw/version, coverage and correlations separately. Not a real-human demographic representation claim.",
+    "patch_log": "docs/FROZEN_TARTARUS_PATCHES.md",
+    "turn_protocol": {
+      "schema": "frozen-tartarus-turn-protocol-v1",
+      "outer_loop": [
+        "Al",
+        "Betty"
+      ],
+      "human_role": "M authorizes scope and manually relays the addressed prompts/links; a permitted blind human relay can forward without opening held contents.",
+      "canonical_route": [
+        "Al",
+        "Betty",
+        "Reader",
+        "Betty: verify returns and release judge key/packet",
+        "Judge",
+        "Al"
+      ],
+      "reader_role": "Temporary fresh test instance; e.g. reader-1, reader-2. Not a new permanent cast member.",
+      "judge_role": "Separate assigned judge instance; e.g. judge-1, judge-2. Fresh session and technical/account independence are distinct claims.",
+      "fanout": {
+        "reader_assignments": "Frozen before exposure; one retained first return per required alias.",
+        "judge_release": "Only after all prerequisite reader returns are verified/sealed and existing M authority permits release.",
+        "judge_views": "Neutral sealed returns and approved rubric/key; no held mapping or other judges’ first scores before own score lock.",
+        "aggregation": "Freeze agreement/disagreement, tie/missing-score handling and combination rule before judging. Never select a preferred score afterward."
+      },
+      "pr_rule": "Every cast supplies a timestamped own-turn record and exact next-recipient prompt. Authorized writers update only their own current PR section and retain the historical receipt/pin. Read-only instances return the exact entry for M/Betty to post with actor and recorded_by distinct.",
+      "turn_fields": [
+        "run_id",
+        "turn_id",
+        "actor",
+        "role",
+        "recorded_by",
+        "phase",
+        "recorded_at_utc",
+        "observed_at_utc",
+        "authorization_ref",
+        "approved_view",
+        "artifact_commit",
+        "artifact_path",
+        "outer_sha256",
+        "member_manifest",
+        "prior_seal",
+        "actual_received_material",
+        "known_exposure_or_deviation",
+        "next_recipient",
+        "next_copy_ready_prompt",
+        "release_at_utc",
+        "acknowledged_at_utc",
+        "sealed_at_utc"
+      ],
+      "timestamp_rule": "Use actual observed UTC times; leave unobserved/unavailable events null. Git author/committer, PR edit, release, readback and seal times retain separate provenance. A PR edit is not acknowledgment or execution.",
+      "history_rule": "A mutable PR body alone is not the historical seal. Pin original return/score bytes and append-only turn records; append corrections rather than replacing first evidence.",
+      "visibility_rule": "PR is the ledger, not automatically a public payload channel. Only approved stage artifacts/metadata are published. Release keys only within M’s audience/stage authority after prerequisite seals. M can remain procedurally blind by not opening the contents.",
+      "reader_entry_rule": "Blind Reader/Judge fetch only their approved exact commit/path; do not browse the moving PR head, full diff, other returns/scores, general notes or status board unless explicitly permitted.",
+      "delivery_rule": "A workspace download path is not a transferred file. Verify destination access with dummy transport first, then supply exact approved URL/commit/path/hash or an actual attachment. Do not substitute the public preparation-evidence ZIP for a live subject ZIP.",
+      "active_freeze_rule": "These protocol clarifications are prospective. Changing an already frozen/released attempt requires a recorded M direction; preserve the original block or first result.",
+      "dispatch": "No automatic agent dispatch, new runtime API or extra permissions are created by this record."
+    }
   }
 }
