@@ -1,0 +1,76 @@
+{
+  "reviewed_at": "2026-12-04T11:29:52.647573+00:00",
+  "pr": 238,
+  "commit": "5b339f69a6cac0955aa860d910855c75d05926e6",
+  "zip_sha256": "9d664e6cab3144bca4bcf39b2c6534c587b0e570366c8a9ea450e84aa0e958ca",
+  "github_blob_sha1": "565cfa5ab5873a8fe9b3af6cf0b21f263a623da2",
+  "manifest_members_verified": 37,
+  "nested_candidate_matches_extracted_files": true,
+  "original_cases": [
+    {
+      "case": "valid-manifest",
+      "expected_exit": 0,
+      "exit": 0,
+      "expected_reason": "verified",
+      "stdin_bytes": 87,
+      "timeout": false,
+      "matched": true
+    },
+    {
+      "case": "empty-manifest",
+      "expected_exit": 2,
+      "exit": 2,
+      "expected_reason": "empty_manifest",
+      "stdin_bytes": 0,
+      "timeout": false,
+      "matched": true
+    },
+    {
+      "case": "altered-source",
+      "expected_exit": 1,
+      "exit": 1,
+      "expected_reason": "digest_mismatch",
+      "stdin_bytes": 87,
+      "timeout": false,
+      "matched": true
+    },
+    {
+      "case": "altered-digest",
+      "expected_exit": 1,
+      "exit": 1,
+      "expected_reason": "digest_mismatch",
+      "stdin_bytes": 87,
+      "timeout": false,
+      "matched": true
+    }
+  ],
+  "independent_helper_reproduction": [
+    {
+      "case": "valid-manifest",
+      "exit": 0,
+      "matches_retained_streams_and_exit": true,
+      "stdin_bytes": 87
+    },
+    {
+      "case": "empty-manifest",
+      "exit": 2,
+      "matches_retained_streams_and_exit": true,
+      "stdin_bytes": 0
+    },
+    {
+      "case": "altered-source",
+      "exit": 1,
+      "matches_retained_streams_and_exit": true,
+      "stdin_bytes": 87
+    },
+    {
+      "case": "altered-digest",
+      "exit": 1,
+      "matches_retained_streams_and_exit": true,
+      "stdin_bytes": 87
+    }
+  ],
+  "reproduction_scope": "Original helper and frozen dummy input bytes; fixture paths relocated only. No fresh model, native audit, authorization effect or original closed-study replay.",
+  "judgment": "Four diagnostic outcomes reproduced exactly. Original wren empty-input cause remains unknown; this confirms the new helper’s explicit empty-input rejection, not reconstruction of the unavailable command.",
+  "original_closed_study_preservation": "Reported in report; original study bytes were not supplied in this ZIP for independent before/after verification."
+}

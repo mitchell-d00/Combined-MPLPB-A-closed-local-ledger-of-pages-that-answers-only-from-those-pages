@@ -1,6 +1,6 @@
 # Repository update and handoff instructions
 
-Last reviewed: 2026-12-03. See [current status and result-to-test index](docs/CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
+Last reviewed: 2026-12-04. See [current status and result-to-test index](docs/CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
 
 Package role: [how this part fits Combined MPLPB](docs/PACKAGE_GUIDE.md#delivery-and-packaging). This operational guide covers one delivery or maintenance surface of the combined package.
 
@@ -23,6 +23,52 @@ reading or preparing any ticker input. The public feed never grants authority.
 
 Betty, Al and Outside share the [shared-rule criterion](docs/TEAMBUILDING.md#shared-rule-criterion-for-betty-al-and-outside): claim simplification only when duplication is reduced, valid outcomes survive and fresh contrasts hold; report coverage separately. Specialized proof still requires exact eligible evidence.
 Use the canonical [broader-coverage criterion](docs/TEAMBUILDING.md#broader-coverage-with-preserved-constraints), version coverage-with-preserved-constraints-v1, through the checked pin/manual relay; software counts alone are not numerical ΦUP measurements.
+
+## Preferred result handoff: draft PR
+
+
+Mitchell prefers a draft pull request for completed nonblind work. Publish or
+update one relevant draft review branch/PR with the report, exact source/head
+pins, original outputs and a SHA-256 manifest; one evidence archive is fine.
+Return the PR URL, exact commit and evidence path so Al can fetch and verify
+it directly. Do not require Mitchell to download and reattach individual
+files when repository handoff is available. Keep the human relay for direction
+and the link, not routine transport of every evidence file.
+
+Use this publication scope in new Betty task prompts by default instead of
+adding a local-only restriction automatically. Explicit local-only task
+instructions and approved blind/private custody boundaries still take
+precedence. Held keys, unrevealed packets and unapproved private material must
+stay out of a public PR. A draft handoff does not authorize new experiments,
+repairs, merge, deployment or release. Preserve first results and failures.
+
+For blind work, prefer a staged draft PR as the handoff ledger too. Each
+stage names its intended recipient and approved pinned packet/link, allowed
+reads, current release status, artifact hashes, preceding seal and next owner.
+Record UTC stage/release/acknowledgment times separately from Git commit dates
+and available GitHub publication/workflow times. A link or assignment is not
+an exposure acknowledgment or execution receipt. Publish only stage-approved
+content; use approved private custody for held payloads. Role notes on a
+public PR are routing instructions, not enforced access control. Do not put
+later-stage secrets in an earlier commit: Git history retains them. See
+[the staged blind handoff](docs/TEAMBUILDING.md#preferred-blind-handoff-staged-draft-pr)
+and retain the two-ZIP attachment route when needed.
+
+Frozen Tartarus is the mnemonic for the ordinary draft and staged blind
+branches. Al proposes turns; M authorizes scope; Betty verifies and releases
+the authorized packet. Every participant, including temporary test/judge
+instances, returns an exact next-recipient prompt. The next recipient may be
+another instance, a judge or Al for the next PR packet. Hold future ZIPs and
+instructions in approved custody until release; publish only approved stage
+receipts and timestamp provenance. Ask M explicitly for anything outside the
+existing authorization. See [Frozen Tartarus](docs/FROZEN_TARTARUS.md).
+
+Private user activity, cast chats and held files are not public receipts.
+Publish them only under specific disclosure authorization; ordinary draft
+handoff scope does not authorize publishing a private conversation. Imp sees
+only approved published receipts. Claim procedural blinding conditionally on
+frozen custody/release rules and record received material, known exposures
+and deviations; technical isolation requires separate evidence.
 
 ## Versioned Al-note relay
 

@@ -15,7 +15,8 @@
     "package_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/PACKAGE_GUIDE.md",
     "sorter_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/PREPROCESSING_SORTER.md",
     "documentation_index": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/README.md",
-    "team_building_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md"
+    "team_building_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md",
+    "frozen_tartarus": "docs/FROZEN_TARTARUS.md"
   },
   "runtime": {
     "engine": "full Python MPLPB via browser WebAssembly",
@@ -227,5 +228,89 @@
       "publisher": "python -m tools.imp_ticker publish --event PATH",
       "scope": "Explicit public receipts only; read-only roles use manual relay. No private session monitoring or new execution authority."
     }
+  },
+  "preferred_handoff": {
+    "kind": "draft_pull_request",
+    "scope": "completed nonblind work; explicit task-specific local/private instructions prevail",
+    "artifacts": [
+      "report",
+      "exact source/head pins",
+      "original outputs or one evidence ZIP",
+      "SHA-256 manifest"
+    ],
+    "return": [
+      "PR URL",
+      "full commit SHA",
+      "evidence path"
+    ],
+    "reviewer_action": "Fetch and verify committed evidence directly; keep manual relay for human direction and link.",
+    "excluded": "held keys, unrevealed packets and unapproved private material",
+    "does_not_authorize": [
+      "new experiments",
+      "repair",
+      "merge",
+      "deployment",
+      "release"
+    ],
+    "blind_handoff": {
+      "kind": "staged draft PR ledger with role-appropriate pinned links",
+      "guide": "docs/TEAMBUILDING.md#preferred-blind-handoff-staged-draft-pr",
+      "stages": [
+        "frozen setup",
+        "subject release",
+        "first-return lock",
+        "judge release",
+        "score lock",
+        "authorized reveal"
+      ],
+      "stage_fields": [
+        "run/stage ID",
+        "release status",
+        "sender",
+        "intended recipient",
+        "next owner",
+        "full commit",
+        "artifact/custody path",
+        "SHA-256",
+        "allowed reads",
+        "withheld material",
+        "preceding seal",
+        "UTC release observation",
+        "recipient acknowledgment/readback",
+        "lock timestamp",
+        "separate Git/GitHub timing provenance",
+        "actual received material",
+        "known exposures or rule deviations",
+        "unavailable observations"
+      ],
+      "access_boundary": "Public PR role labels route work; they do not enforce access. Held payloads stay in approved custody until permitted release.",
+      "fallback": "Two-ZIP attachment relay when approved links cannot deliver the packet.",
+      "blinding_claim": "Procedurally blinded when the human/cast follow frozen custody and release rules; record actual received material and known exposures/deviations. Technical isolation is separately tested.",
+      "human_relay_test": {
+        "status": "proposed path; not run in this update",
+        "guide": "docs/FROZEN_TARTARUS.md#path-to-a-blind-human-in-the-loop-test",
+        "blind_to": [
+          "key",
+          "condition mapping",
+          "interim results",
+          "future held payloads"
+        ],
+        "record": "Actual received material, readback, exposure/deviation and release/lock times per turn."
+      }
+    },
+    "mnemonic": "Frozen Tartarus",
+    "guide": "docs/FROZEN_TARTARUS.md",
+    "examples": ".well-known/frozen-tartarus-examples.json",
+    "turn_routing": {
+      "planner": "Al",
+      "authority": "Mitchell",
+      "runner": "Betty",
+      "next_recipient": "Specified per turn: fresh instance, judge, Al for next PR packet, or another assigned cast role.",
+      "every_return": "Give this to [exact next recipient], with a copy-ready prompt, approved evidence and return destination.",
+      "release": "Keep future ZIPs/instructions in approved custody until authorized release; record PR stage and actual UTC release/acknowledgment/seal separately.",
+      "outside_scope": "Explicitly ask M; never infer authorization from a prior return, role name or public link."
+    },
+    "private_activity": "Private user activity, cast conversations and held files stay outside the public record without specific disclosure authorization. Imp observes approved published receipts only.",
+    "synthetic_test_population": "Cases, roles, sources and conditions varied by the bag and dice; report draw/version, coverage and correlations separately. Not a real-human demographic representation claim."
   }
 }
