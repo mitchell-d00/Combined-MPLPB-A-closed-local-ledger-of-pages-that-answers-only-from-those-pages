@@ -207,12 +207,12 @@ class CurrentOutputTests(unittest.TestCase):
     def test_fresh_cli_ready_and_absent(self):
         execution, stored, path = self.saved_output()
         credential = self.base / 'credential.json'
-        with credential.open('x', opener=lambda name, flags: os.open(name, flags, 0o600)) as target:
+        with open(credential, 'x', opener=lambda name, flags: os.open(name, flags, 0o600)) as target:
             json.dump({'authority_credential': self.host}, target)
         data = self.parameters(execution, stored)
         runtime = Path(mplpb_work.__file__).resolve()
         if os.environ.get('MPLPB_ACCEPTANCE_INSTALLED'):
-            self.assertTrue(runtime.is_relative_to(Path(sys.prefix)))
+            self.assertIn(Path(sys.prefix).resolve(), runtime.parents)
             cwd = self.base
         else:
             cwd = runtime.parent.parent
