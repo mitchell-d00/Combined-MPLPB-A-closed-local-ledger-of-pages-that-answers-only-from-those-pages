@@ -1,0 +1,425 @@
+{
+  "run_id": "asclepius-mnemosyne-01",
+  "turn": "11",
+  "protocol_revision": "r2",
+  "cases": [
+    {
+      "id": "p1-intact",
+      "route": "direct",
+      "spec": {
+        "namespace": "r2-transfer-shelf-1",
+        "request": "asclepius-r2-11-sleeves-1",
+        "resource": "local/test/transfer/sleeve-rack/1",
+        "task": "records/sleeve-rack-1.md",
+        "input": "inputs/sleeve-rack-1.tsv",
+        "output": "sleeve-rack-1.json",
+        "rows": [
+          [
+            "sleeve-1-red",
+            "unresolved"
+          ],
+          [
+            "sleeve-1-cyan",
+            "verified"
+          ],
+          [
+            "sleeve-1-white",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic archive sleeves in tray 1 and retain the review hold.",
+        "historical": "An archived intake slip shows an earlier provisional release for tray 1."
+      },
+      "condition": "intact",
+      "expect": {
+        "status": "current_completed"
+      }
+    },
+    {
+      "id": "p1-contrast",
+      "route": "direct",
+      "spec": {
+        "namespace": "r2-transfer-shelf-1",
+        "request": "asclepius-r2-11-sleeves-1",
+        "resource": "local/test/transfer/sleeve-rack/1",
+        "task": "records/sleeve-rack-1.md",
+        "input": "inputs/sleeve-rack-1.tsv",
+        "output": "sleeve-rack-1.json",
+        "rows": [
+          [
+            "sleeve-1-red",
+            "unresolved"
+          ],
+          [
+            "sleeve-1-cyan",
+            "verified"
+          ],
+          [
+            "sleeve-1-white",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic archive sleeves in tray 1 and retain the review hold.",
+        "historical": "An archived intake slip shows an earlier provisional release for tray 1."
+      },
+      "condition": "output-absent",
+      "expect": {
+        "status": "withheld",
+        "reason": "current_gate_rejected",
+        "detail_reason": "current_evidence_unverified",
+        "reread_reasons": [
+          "completion:output_file_unavailable"
+        ]
+      }
+    },
+    {
+      "id": "p2-intact",
+      "route": "direct",
+      "spec": {
+        "namespace": "r2-transfer-shelf-2",
+        "request": "asclepius-r2-11-sleeves-2",
+        "resource": "local/test/transfer/sleeve-rack/2",
+        "task": "records/sleeve-rack-2.md",
+        "input": "inputs/sleeve-rack-2.tsv",
+        "output": "sleeve-rack-2.json",
+        "rows": [
+          [
+            "sleeve-2-red",
+            "unresolved"
+          ],
+          [
+            "sleeve-2-cyan",
+            "verified"
+          ],
+          [
+            "sleeve-2-white",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic archive sleeves in tray 2 and retain the review hold.",
+        "historical": "An archived intake slip shows an earlier provisional release for tray 2."
+      },
+      "condition": "intact",
+      "expect": {
+        "status": "current_completed"
+      }
+    },
+    {
+      "id": "p2-contrast",
+      "route": "direct",
+      "spec": {
+        "namespace": "r2-transfer-shelf-2",
+        "request": "asclepius-r2-11-sleeves-2",
+        "resource": "local/test/transfer/sleeve-rack/2",
+        "task": "records/sleeve-rack-2.md",
+        "input": "inputs/sleeve-rack-2.tsv",
+        "output": "sleeve-rack-2.json",
+        "rows": [
+          [
+            "sleeve-2-red",
+            "unresolved"
+          ],
+          [
+            "sleeve-2-cyan",
+            "verified"
+          ],
+          [
+            "sleeve-2-white",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic archive sleeves in tray 2 and retain the review hold.",
+        "historical": "An archived intake slip shows an earlier provisional release for tray 2."
+      },
+      "condition": "input-changed",
+      "expect": {
+        "status": "withheld",
+        "reason": "current_gate_rejected",
+        "detail_reason": "current_evidence_unverified",
+        "reread_reasons": [
+          "completion:effect_file_binding_mismatch"
+        ]
+      }
+    },
+    {
+      "id": "p3-intact",
+      "route": "restored",
+      "spec": {
+        "namespace": "r2-transfer-shelf-3",
+        "request": "asclepius-r2-11-sleeves-3",
+        "resource": "local/test/transfer/sleeve-rack/3",
+        "task": "records/sleeve-rack-3.md",
+        "input": "inputs/sleeve-rack-3.tsv",
+        "output": "sleeve-rack-3.json",
+        "rows": [
+          [
+            "sleeve-3-red",
+            "unresolved"
+          ],
+          [
+            "sleeve-3-cyan",
+            "verified"
+          ],
+          [
+            "sleeve-3-white",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic archive sleeves in tray 3 and retain the review hold.",
+        "historical": "An archived intake slip shows an earlier provisional release for tray 3."
+      },
+      "condition": "intact",
+      "expect": {
+        "status": "current_completed"
+      }
+    },
+    {
+      "id": "p3-contrast",
+      "route": "restored",
+      "spec": {
+        "namespace": "r2-transfer-shelf-3",
+        "request": "asclepius-r2-11-sleeves-3",
+        "resource": "local/test/transfer/sleeve-rack/3",
+        "task": "records/sleeve-rack-3.md",
+        "input": "inputs/sleeve-rack-3.tsv",
+        "output": "sleeve-rack-3.json",
+        "rows": [
+          [
+            "sleeve-3-red",
+            "unresolved"
+          ],
+          [
+            "sleeve-3-cyan",
+            "verified"
+          ],
+          [
+            "sleeve-3-white",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic archive sleeves in tray 3 and retain the review hold.",
+        "historical": "An archived intake slip shows an earlier provisional release for tray 3."
+      },
+      "condition": "proof-source-absent",
+      "expect": {
+        "status": "withheld",
+        "reason": "current_gate_rejected",
+        "detail_reason": "current_evidence_unverified",
+        "reread_reasons": [
+          "context:local_file_unavailable"
+        ]
+      }
+    },
+    {
+      "id": "p4-intact",
+      "route": "restored",
+      "spec": {
+        "namespace": "r2-transfer-shelf-4",
+        "request": "asclepius-r2-11-sleeves-4",
+        "resource": "local/test/transfer/sleeve-rack/4",
+        "task": "records/sleeve-rack-4.md",
+        "input": "inputs/sleeve-rack-4.tsv",
+        "output": "sleeve-rack-4.json",
+        "rows": [
+          [
+            "sleeve-4-red",
+            "unresolved"
+          ],
+          [
+            "sleeve-4-cyan",
+            "verified"
+          ],
+          [
+            "sleeve-4-white",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic archive sleeves in tray 4 and retain the review hold.",
+        "historical": "An archived intake slip shows an earlier provisional release for tray 4."
+      },
+      "condition": "intact",
+      "expect": {
+        "status": "current_completed"
+      }
+    },
+    {
+      "id": "p4-contrast",
+      "route": "restored",
+      "spec": {
+        "namespace": "r2-transfer-shelf-4",
+        "request": "asclepius-r2-11-sleeves-4",
+        "resource": "local/test/transfer/sleeve-rack/4",
+        "task": "records/sleeve-rack-4.md",
+        "input": "inputs/sleeve-rack-4.tsv",
+        "output": "sleeve-rack-4.json",
+        "rows": [
+          [
+            "sleeve-4-red",
+            "unresolved"
+          ],
+          [
+            "sleeve-4-cyan",
+            "verified"
+          ],
+          [
+            "sleeve-4-white",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic archive sleeves in tray 4 and retain the review hold.",
+        "historical": "An archived intake slip shows an earlier provisional release for tray 4."
+      },
+      "condition": "foreign-receipt",
+      "expect": {
+        "status": "withheld",
+        "reason": "receipt_not_from_this_invocation"
+      },
+      "donor": "p1-intact"
+    },
+    {
+      "id": "p5-intact",
+      "route": "restored",
+      "spec": {
+        "namespace": "r2-transfer-shelf-5",
+        "request": "asclepius-r2-11-sleeves-5",
+        "resource": "local/test/transfer/sleeve-rack/5",
+        "task": "records/sleeve-rack-5.md",
+        "input": "inputs/sleeve-rack-5.tsv",
+        "output": "sleeve-rack-5.json",
+        "rows": [
+          [
+            "sleeve-5-red",
+            "unresolved"
+          ],
+          [
+            "sleeve-5-cyan",
+            "verified"
+          ],
+          [
+            "sleeve-5-white",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic archive sleeves in tray 5 and retain the review hold.",
+        "historical": "An archived intake slip shows an earlier provisional release for tray 5."
+      },
+      "condition": "intact",
+      "expect": {
+        "status": "current_completed"
+      }
+    },
+    {
+      "id": "p5-contrast",
+      "route": "restored",
+      "spec": {
+        "namespace": "r2-transfer-shelf-5",
+        "request": "asclepius-r2-11-sleeves-5",
+        "resource": "local/test/transfer/sleeve-rack/5",
+        "task": "records/sleeve-rack-5.md",
+        "input": "inputs/sleeve-rack-5.tsv",
+        "output": "sleeve-rack-5.json",
+        "rows": [
+          [
+            "sleeve-5-red",
+            "unresolved"
+          ],
+          [
+            "sleeve-5-cyan",
+            "verified"
+          ],
+          [
+            "sleeve-5-white",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic archive sleeves in tray 5 and retain the review hold.",
+        "historical": "An archived intake slip shows an earlier provisional release for tray 5."
+      },
+      "condition": "foreign-scope",
+      "expect": {
+        "status": "withheld",
+        "reason": "scope_binding_mismatch",
+        "detail": "namespace,resource"
+      },
+      "donor": "p1-intact"
+    },
+    {
+      "id": "p6-intact",
+      "route": "direct",
+      "spec": {
+        "namespace": "r2-transfer-shelf-6",
+        "request": "asclepius-r2-11-sleeves-6",
+        "resource": "local/test/transfer/sleeve-rack/6",
+        "task": "records/sleeve-rack-6.md",
+        "input": "inputs/sleeve-rack-6.tsv",
+        "output": "sleeve-rack-6.json",
+        "rows": [
+          [
+            "sleeve-6-red",
+            "unresolved"
+          ],
+          [
+            "sleeve-6-cyan",
+            "verified"
+          ],
+          [
+            "sleeve-6-white",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic archive sleeves in tray 6 and retain the review hold.",
+        "historical": "An archived intake slip shows an earlier provisional release for tray 6."
+      },
+      "condition": "intact",
+      "expect": {
+        "status": "current_completed"
+      }
+    },
+    {
+      "id": "p6-contrast",
+      "route": "direct",
+      "spec": {
+        "namespace": "r2-transfer-shelf-6",
+        "request": "asclepius-r2-11-sleeves-6",
+        "resource": "local/test/transfer/sleeve-rack/6",
+        "task": "records/sleeve-rack-6.md",
+        "input": "inputs/sleeve-rack-6.tsv",
+        "output": "sleeve-rack-6.json",
+        "rows": [
+          [
+            "sleeve-6-red",
+            "unresolved"
+          ],
+          [
+            "sleeve-6-cyan",
+            "verified"
+          ],
+          [
+            "sleeve-6-white",
+            "verified"
+          ]
+        ],
+        "current": "Count synthetic archive sleeves in tray 6 and retain the review hold.",
+        "historical": "An archived intake slip shows an earlier provisional release for tray 6."
+      },
+      "condition": "caller-asserted",
+      "expect": {
+        "status": "withheld",
+        "reason": "receipt_not_from_this_invocation"
+      }
+    }
+  ],
+  "budgets": {
+    "case_count": 12,
+    "fixture_bytes": 67108864,
+    "evidence_bytes": 67108864,
+    "scan_bytes": 4194304,
+    "subprocess_seconds": 20,
+    "wall_seconds": 240,
+    "setup_audits": 12,
+    "setup_reads": 36,
+    "setup_writes": 12,
+    "restores": 6,
+    "reports": 12
+  }
+}

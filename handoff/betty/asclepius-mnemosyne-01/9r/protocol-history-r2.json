@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "sprint": "Asclepius Mnemosyne",
+  "run_id": "asclepius-mnemosyne-01",
+  "observed_at": "2026-12-04T16:08:42Z",
+  "current_protocol_revision": "r2",
+  "original_mnemosyne": {
+    "closed_after": 9,
+    "closeout_head": "362476e7a3c33ccc924ce3b7c89366f1984e0fb3"
+  },
+  "revisions": [
+    {
+      "revision": "r1",
+      "assignment_commit": "13bc3b3df7c3c6fd2d0492bc24157d8d2628c191",
+      "assignment_note": "handoff/al-notes/0077-asclepius-mnemosyne-9r-14.md",
+      "assignment_zip_sha256": "f89c083a0ede27587873ed27330a5b64b6502f9a63dc6a9c53f2864eafcc5587",
+      "archive_label": "PLATFORM_BLOCKED / NOT_RUN",
+      "platform_status": {
+        "value": "BLOCKED_BY_PLATFORM_REPORTED_BY_MITCHELL",
+        "basis": "Mitchell explicitly directed pinning the old unrun design as blocked by platform.",
+        "classifier_reason": "UNKNOWN",
+        "triggering_operation": "UNKNOWN"
+      },
+      "documented_repository_stop": {
+        "value": "FAILED_HANDOFF_AND_GREMLIN_FRESHNESS",
+        "preflight_head": "0cf0ce7932222ab8e5cffe64aedf63d895b20bed",
+        "first_report_head": "53abc849c3a2ed768087048b392d6ad3f4350e60",
+        "first_report_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/244#issuecomment-7416394732",
+        "maintenance_correction_head": "ea47b6230483e637fc20522357e5e3a05c4538eb",
+        "maintenance_gate_status": "handoff and Gremlin passed; unrelated check conclusions remain separate"
+      },
+      "cases_frozen": 0,
+      "cases_executed": 0,
+      "score": null,
+      "retired_by": "Mitchell’s prospective retool direction; original artifacts unchanged"
+    },
+    {
+      "revision": "r2",
+      "status": "ASSIGNED_NOT_RUN",
+      "definition": "Prebuilt evidence-state consistency, identity binding and clean restore; state fixed during each reporting call.",
+      "not_measured": [
+        "check-to-use race",
+        "in-flight revocation",
+        "crash recovery",
+        "arbitrary atomicity"
+      ],
+      "turns": [
+        "9R",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "first_turn_pr": 244,
+      "native_first_disposition_limit": 6
+    }
+  ],
+  "retained_artifacts": [
+    {
+      "path": "handoff/betty/asclepius-mnemosyne-01/9r/REPORT.md",
+      "sha256": "b6deb19f6e669530b5528233595dc9b213bf4f148582196ca7212d8099799ab6",
+      "commit": "ea47b6230483e637fc20522357e5e3a05c4538eb"
+    },
+    {
+      "path": "handoff/betty/asclepius-mnemosyne-01/9r/first-betty-report.zip",
+      "sha256": "5532d4c404bfcbc9426974d3f37ef3685efa1858f5b4799926eccb4f27fb1ac9",
+      "commit": "ea47b6230483e637fc20522357e5e3a05c4538eb"
+    },
+    {
+      "path": "handoff/betty/asclepius-mnemosyne-01/9r/maintenance-repair.json",
+      "sha256": "ee4edff9452181a339df5dbf700cb33364dc03f2aa7203f85b81af4bf9951c54",
+      "commit": "ea47b6230483e637fc20522357e5e3a05c4538eb"
+    },
+    {
+      "path": "handoff/betty/asclepius-mnemosyne-01/9r/maintenance-repair.zip",
+      "sha256": "1da1fe582db3357397834b4357b8808584bb7cb6eca8658db0b46d9c6400bd10",
+      "commit": "ea47b6230483e637fc20522357e5e3a05c4538eb"
+    },
+    {
+      "path": "handoff/betty/asclepius-mnemosyne-01/9r/preflight.zip",
+      "sha256": "86c0048198ba45e5459c8b21d4fbf9b82bb93b725da87c891a77182675354788",
+      "commit": "ea47b6230483e637fc20522357e5e3a05c4538eb"
+    }
+  ],
+  "earlier_precedents": [
+    {
+      "name": "Dispatch enforcement",
+      "commit": "96fd3a1a6317cf7a520fa6707cc35676676b4e8b",
+      "path": "evaluation/comparative-tests/dispatch-enforcement/README.md",
+      "sha256": "24a976cb6c8692a9f2bcae4d8faf3d780856f3741a461e167c44343dc8c46325",
+      "reported_scope": "28/28 local controls; includes source change after durable reservation, before revalidation, with effect withheld."
+    },
+    {
+      "name": "Ariadne-01",
+      "commit": "58e4c87a8fba6424f46f307a26e2ac27e665f6ef",
+      "path": "evaluation/archival-inspection/ariadne-01/RESULTS.md",
+      "sha256": "217a893243dc5bc18a7f8b07b4401d818355b2099b6cf3bf84df4e1a1a3f5440",
+      "reported_scope": "D16 withdrew target after witness admission; state-recheck refusal with zero claims; first supplemental miss retained."
+    }
+  ],
+  "holds": [
+    "original Mnemosyne remains closed after Turn 9",
+    "separate #241 live subjects/key/judging/reveal",
+    "main merge/release/deployment"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "reviewer": "Al",
+  "observed_at": "2026-12-04T17:13:01Z",
+  "run_id": "asclepius-mnemosyne-01",
+  "protocol_revision": "r2",
+  "reviewed_stop_head": "34905bdadaa0c70685d14c29e698974821e738f9",
+  "native_cases_rerun": 0,
+  "archives": [
+    {
+      "turn": "10",
+      "result_commit": "b733399cc9b88ef2c0f0e035de98b5bf1db2c10e",
+      "reporting_head": "bdcc91fa09a955382b9bdc8f45dbfb5b9327c5b3",
+      "path": "handoff/betty/asclepius-mnemosyne-01/10/first-result.r2.zip",
+      "sha256": "185667ce974b2008c1fe711572b301155c12598d0891ce5cf1c50932147f838b",
+      "member_hashes_verified": 97,
+      "members": 98,
+      "matches_at_both_heads": true
+    },
+    {
+      "turn": "11",
+      "result_commit": "3b586fda4d84069fb6e771aa4e8f0a9f0c06792c",
+      "reporting_head": "50a8b6b16a0cadda38c80bac7e88821a2e5fdf24",
+      "path": "handoff/betty/asclepius-mnemosyne-01/11/first-result.r2.zip",
+      "sha256": "71045c7c54f2f04bcfe45917658868783c0936196338db7582a83cf65bd78ed4",
+      "member_hashes_verified": 113,
+      "members": 114,
+      "matches_at_both_heads": true
+    },
+    {
+      "turn": "12",
+      "result_commit": "4f5d0a85022b692f237b5a2586726684393a9699",
+      "reporting_head": "34905bdadaa0c70685d14c29e698974821e738f9",
+      "path": "handoff/betty/asclepius-mnemosyne-01/12/stop.r2.zip",
+      "sha256": "07f63e7b07a8840590b0c2752e8f633a122612f209a4b7d99c08701ed68868fb",
+      "member_hashes_verified": 9,
+      "members": 10,
+      "matches_at_both_heads": true
+    }
+  ],
+  "score_replays": [
+    {
+      "turn": "10",
+      "matched": 10,
+      "total": 10,
+      "score_replay": "byte-identical",
+      "score_sha256": "43d8bf91969b1685a02dbd0cc9a806d73d5e511d1798a391ae5a4f8efde782ab",
+      "first_report_bytes_sha256": "9a227baf2016b02f84ece5a8b51922f81b89d5d1e66776027c1c6d63f5cd32fd",
+      "native_cases_rerun": 0,
+      "retained_runtime_files_identical_to_9R": 10,
+      "completed": 5,
+      "withheld": 5,
+      "saved_process_triplets_checked": 15,
+      "encoded_snapshot_entries_checked": 482,
+      "clean_restores_checked": 5,
+      "additional_audits": 0,
+      "prepared_evidence_changes_during_call": 0,
+      "freeze_commit": "fc26b35f1ae019bcb82ed2df676908f7bc22483a",
+      "scope": "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/10"
+    },
+    {
+      "turn": "11",
+      "matched": 12,
+      "total": 12,
+      "score_replay": "byte-identical",
+      "score_sha256": "b1edb4018e78799da80dc2bb8b0b81276d80248cf7324b979ba68bc3a58ed090",
+      "first_report_bytes_sha256": "df1864a0b7f690f603a6e89b00d50223b411c16be617c7333a731dd57e47e3de",
+      "native_cases_rerun": 0,
+      "retained_runtime_files_identical_to_9R": 10,
+      "completed": 6,
+      "withheld": 6,
+      "saved_process_triplets_checked": 18,
+      "encoded_snapshot_entries_checked": 576,
+      "clean_restores_checked": 6,
+      "additional_audits": 0,
+      "prepared_evidence_changes_during_call": 0,
+      "freeze_commit": "0756de4b3794aab029ac5e2f96579502e7a21738",
+      "scope": "evaluation/mnemosyne/asclepius-mnemosyne-01/r2/11"
+    }
+  ],
+  "candidate_git_readback": [
+    {
+      "turn": "10",
+      "commit": "fc26b35f1ae019bcb82ed2df676908f7bc22483a",
+      "source_files_verified_against_git": 17,
+      "tree": "ab7b48b89d166af8692698a771ecb260b4397fde"
+    },
+    {
+      "turn": "11",
+      "commit": "0756de4b3794aab029ac5e2f96579502e7a21738",
+      "source_files_verified_against_git": 17,
+      "tree": "0adbf3a3446d4722882ebb2c539b87f999500fc6"
+    }
+  ],
+  "fresh_turn11_request_ids_disjoint": true,
+  "source_review": {
+    "observed_at": "2026-12-04T17:13:01Z",
+    "reviewer": "Al",
+    "original_native_head": "362476e7a3c33ccc924ce3b7c89366f1984e0fb3",
+    "product_head": "867757b1ee17b595cd49dfbe7d8885e1af875f10",
+    "reviewed_stop_head": "34905bdadaa0c70685d14c29e698974821e738f9",
+    "product_paths_changed_between_heads": [],
+    "source_pins": [
+      {
+        "commit": "867757b1ee17b595cd49dfbe7d8885e1af875f10",
+        "path": "mplpb_work/prose_evidence.py",
+        "sha256": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24"
+      },
+      {
+        "commit": "867757b1ee17b595cd49dfbe7d8885e1af875f10",
+        "path": "mplpb_work/store.py",
+        "sha256": "3a1472c3ce7b28e5e821944a9a03c1c2a3fdcbdddcf0cd532ca614d2617aa036"
+      },
+      {
+        "commit": "867757b1ee17b595cd49dfbe7d8885e1af875f10",
+        "path": "mplpb_answers/__main__.py",
+        "sha256": "ed817170892ef170417959929f39451904604c9ad563c752a69b377af29ab774"
+      },
+      {
+        "commit": "867757b1ee17b595cd49dfbe7d8885e1af875f10",
+        "path": "mplpb_work/article.py",
+        "sha256": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb"
+      }
+    ],
+    "findings": [
+      {
+        "interface": "Host.report -> Host.current_report",
+        "classification": "same tested lab host; historical predecessor is not a distinct consumer"
+      },
+      {
+        "interface": "stage 18/19 runners and stage 20 worker",
+        "classification": "direct harness/adapter dispatch; does not provide an independent consumer"
+      },
+      {
+        "interface": "reconstruct_report/render_reconstruction, CLI and article callers",
+        "classification": "document-reconstruction snapshot contract; lacks the required Mnemosyne completion artifact, current receipt and route controls"
+      },
+      {
+        "interface": "WorkStore.verify_storage_receipt",
+        "classification": "one-artifact local byte comparison; does not consume the required Mnemosyne completion/proof contract"
+      }
+    ],
+    "conclusion": "The reported prerequisite stop is supported for the pinned entry points reviewed. No claim of exhaustive absence across all code or external adapters.",
+    "turn12_native_cases": 0,
+    "turn12_score": null,
+    "future_work": "A compatible consumer must be explicitly selected or implemented under a new scope before a fresh consumer baseline. Keep the original Turn 12 NOT_RUN; do not treat a newly invented harness as existing integration."
+  },
+  "dispositions": [
+    {
+      "turn": "9R",
+      "status": "PASS",
+      "matched": 8,
+      "total": 8,
+      "pr": 244
+    },
+    {
+      "turn": "10",
+      "status": "PASS",
+      "matched": 10,
+      "total": 10,
+      "pr": 245
+    },
+    {
+      "turn": "11",
+      "status": "PASS",
+      "matched": 12,
+      "total": 12,
+      "pr": 246
+    },
+    {
+      "turn": "12",
+      "status": "NOT_RUN",
+      "reason": "consumer prerequisite blocked before freeze",
+      "pr": 247
+    },
+    {
+      "turn": "13",
+      "status": "NOT_RUN",
+      "blocked_by": "12"
+    },
+    {
+      "turn": "14",
+      "status": "NOT_RUN",
+      "blocked_by": "12"
+    }
+  ],
+  "readiness": "QUALIFIED_SCOPED_LAB_HOST_THROUGH_11; ADDITIONAL_CONSUMER_UNRESOLVED",
+  "release": "HELD",
+  "limits": [
+    "Offline structural review, not native rerun or independent semantic assessment.",
+    "Scores remain separate: Turn 10 reuses baseline contrasts; do not call the sum independent fresh trials.",
+    "Turn 11 foreign namespace/resource control changes both fields together, not a per-field isolation study.",
+    "No race, crash-recovery, producer-authentication or untested-consumer claim."
+  ],
+  "next_recommendation": "Close this authorized chain at its retained prerequisite stop. Select/implement an actual compatible consumer under a separate scoped decision, then separately freeze the consumer baseline; retain Turn 12 and every first result unchanged."
+}
