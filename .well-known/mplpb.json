@@ -257,7 +257,8 @@
         "starter_aliases": [
           "Run Eleos",
           "Eleos",
-          "Hi Eleos"
+          "Hi Eleos",
+          "Help me use Eleos"
         ],
         "confirmation": "Eleos help step active.",
         "guide": "docs/eleos/README.md",
@@ -282,6 +283,12 @@
         "permissions": "Read-only help and drafting by default; role selection grants no repository writes, execution or automatic relay.",
         "implementation": "Documented assistant role; no new JavaScript, terminal or HTTP method.",
         "evaluation_status": "No fresh-user comfort or short-prompt reliability result claimed."
+      },
+      "cast_conversations": {
+        "guide": "docs/CAST_HELP.md",
+        "registry": ".well-known/cast-help.json",
+        "starter_pattern": "Help me use NAME https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+        "mode": "read-only help, discussion, examples and teaching; no automatic execution"
       }
     }
   },

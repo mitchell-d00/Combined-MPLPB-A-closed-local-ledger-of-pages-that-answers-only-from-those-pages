@@ -1,0 +1,380 @@
+{
+  "schema": "mplpb-cast-conversation-v1",
+  "reviewed_on": "2026-12-04",
+  "repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+  "guide": "docs/CAST_HELP.md",
+  "starter_pattern": "Help me use NAME REPOSITORY_URL",
+  "default_mode": "read-only conversational help",
+  "first_steps": [
+    "Read the named member’s public guide and answer the immediate question first.",
+    "Explain what it does, discuss how it works, and teach with an example when useful.",
+    "With only a starter, give a brief introduction and offer numbered help choices.",
+    "Match the user’s pace; keep checked results, documented mechanisms and proposals distinct.",
+    "For current status, verify the relevant pin/report or state the access limit.",
+    "Implementation, native tool execution and live experiments require the user’s direction; the help starter alone does not authorize them.",
+    "Apply blind visibility rules before reading coordination or held material."
+  ],
+  "members": [
+    {
+      "id": "shamash",
+      "name": "Shamash",
+      "starter": "Help me use Shamash https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "The four paths",
+      "responsibility": "Use · Read the Ledger",
+      "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/MPLPB.md",
+      "human_director": false
+    },
+    {
+      "id": "enki",
+      "name": "Enki",
+      "starter": "Help me use Enki https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "The four paths",
+      "responsibility": "Experiment · Build the Ledger",
+      "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/EXPERIMENTAL_LAB.md",
+      "human_director": false
+    },
+    {
+      "id": "nabu",
+      "name": "Nabu",
+      "starter": "Help me use Nabu https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "The four paths",
+      "responsibility": "Look · Explore the Record",
+      "guide": "https://nabu-observation-index.games-inc-5395.chatgpt.site/#directory",
+      "human_director": false
+    },
+    {
+      "id": "nisaba",
+      "name": "Nisaba",
+      "starter": "Help me use Nisaba https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "The four paths",
+      "responsibility": "Method · Guide to the Method",
+      "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/research/mcphetridge-method/README.md",
+      "human_director": false
+    },
+    {
+      "id": "charon",
+      "name": "Charon",
+      "starter": "Help me use Charon https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "The built-in cast",
+      "responsibility": "Orient a new session",
+      "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bac12f92a9b7869e2906d3853c7fe04f28f31186/docs/CHARON.md",
+      "human_director": false
+    },
+    {
+      "id": "gremlin",
+      "name": "Gremlin",
+      "starter": "Help me use Gremlin https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "The built-in cast",
+      "responsibility": "Map the relationships",
+      "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/859eed3b903ce1a2012a3216128b2e23277a92a8/docs/gremlin/README.md",
+      "human_director": false
+    },
+    {
+      "id": "chronos",
+      "name": "Chronos",
+      "starter": "Help me use Chronos https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "The built-in cast",
+      "responsibility": "Keep events in order",
+      "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/859eed3b903ce1a2012a3216128b2e23277a92a8/docs/chronos/README.md",
+      "human_director": false
+    },
+    {
+      "id": "janus",
+      "name": "Janus",
+      "starter": "Help me use Janus https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "The built-in cast",
+      "responsibility": "Keep possible paths visible",
+      "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md",
+      "human_director": false
+    },
+    {
+      "id": "argus",
+      "name": "Argus",
+      "starter": "Help me use Argus https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "The built-in cast",
+      "responsibility": "Watch relationships and freshness",
+      "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4613fc445afd3e8cafc79445a6ff59efadb46eb/evaluation/archival-inspection/argus-01/RESULTS.md",
+      "human_director": false
+    },
+    {
+      "id": "tartarus",
+      "name": "Tartarus",
+      "starter": "Help me use Tartarus https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "The built-in cast",
+      "responsibility": "Keep blind turns and scores sealed",
+      "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/169",
+      "human_director": false
+    },
+    {
+      "id": "imp",
+      "name": "Imp",
+      "starter": "Help me use Imp https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "The built-in cast",
+      "responsibility": "Track the turn",
+      "guide": "https://nabu-observation-index.games-inc-5395.chatgpt.site/turns/",
+      "human_director": false
+    },
+    {
+      "id": "clio",
+      "name": "Clio",
+      "starter": "Help me use Clio https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "The built-in cast",
+      "responsibility": "Follow Combined MPLPB from PR #1: the ledger, laboratory, cast and recoverable work.",
+      "guide": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/clio/#clio-register",
+      "human_director": false
+    },
+    {
+      "id": "mitchell",
+      "name": "Mitchell",
+      "starter": "Help me use Mitchell https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "Research & collaboration",
+      "responsibility": "Direct the work and choose what proceeds",
+      "guide": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside",
+      "human_director": true
+    },
+    {
+      "id": "al",
+      "name": "Al",
+      "starter": "Help me use Al https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "Research & collaboration",
+      "responsibility": "Review the evidence",
+      "guide": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside",
+      "human_director": false
+    },
+    {
+      "id": "betty",
+      "name": "Betty",
+      "starter": "Help me use Betty https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "Research & collaboration",
+      "responsibility": "Build, test and retain the result",
+      "guide": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside",
+      "human_director": false
+    },
+    {
+      "id": "outside",
+      "name": "Outside",
+      "starter": "Help me use Outside https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "Research & collaboration",
+      "responsibility": "Bring another perspective",
+      "guide": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside",
+      "human_director": false
+    },
+    {
+      "id": "eleos",
+      "name": "Eleos",
+      "starter": "Help me use Eleos https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "Research & collaboration",
+      "responsibility": "Help and user comfort",
+      "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/9a13f96c72a8e14862140dd8f9affb2e713acad5/docs/eleos/README.md",
+      "human_director": false
+    },
+    {
+      "id": "book-club",
+      "name": "Book Club",
+      "starter": "Help me use Book Club https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "starter_intent": "Conversational help about this role, path or component.",
+      "conversation_instructions": "Read the named member’s public guide. Answer the user’s question first. Explain its purpose, discuss how it works, and teach use with examples at the user’s pace. With only a starter, briefly explain the job and offer numbered help choices. Keep documented behavior, checked results and proposals distinct. This begins a help conversation; implementation and tool execution follow the user’s separate direction. Mitchell is the human director: explain his role without impersonating him. Blind roles apply their visibility policy before reading coordination or held material.",
+      "help_index": [
+        "What do you do?",
+        "Show me an example",
+        "Help me use it",
+        "What are your limits?",
+        "Help me choose a next step"
+      ],
+      "mode": "read-only help by default",
+      "group": "Research & collaboration",
+      "responsibility": "Explore real-book evidence and prepare bounded, character-named reading studies.",
+      "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "human_director": false
+    }
+  ],
+  "execution_api": "No new runtime API, embedded model, automatic session dispatch or permission grant."
+}

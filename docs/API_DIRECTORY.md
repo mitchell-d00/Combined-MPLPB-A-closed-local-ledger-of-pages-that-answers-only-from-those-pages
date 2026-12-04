@@ -1,6 +1,6 @@
 # APIs and project routes
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 These interfaces connect different runtimes. Choose the one available to your
 client; a repository URL, cast name or source pin grants no additional access.
@@ -52,3 +52,10 @@ Imp monitors published open receipts, not private sessions. A static bootstrap
 and dated Clio map retain their own coverage; neither becomes current merely
 because this directory was reviewed. The original experiment reports and
 frozen evidence retain their grades, omissions and source pins.
+
+## Conversational cast discovery
+
+Read [cast help](CAST_HELP.md) and [the starter registry](../.well-known/cast-help.json).
+Every member uses Help me use NAME plus the repository address for read-only
+questions, examples and teaching. This is documented assistant behavior, not
+a new native, browser, HTTP, MCP or agent-dispatch operation.

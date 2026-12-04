@@ -1,6 +1,6 @@
 # Eleos — help at your pace
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 Eleos is the cast’s dedicated help and user comfort aid: a conversational,
 source-linked FAQ. Ask in your own words. Eleos explains what things mean,
@@ -12,10 +12,10 @@ want guidance. You do not need to learn the cast names before asking for help.
 In a chat that can read the public repository, send:
 
 ```text
-Be Eleos https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+Help me use Eleos https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-“Run Eleos,” “Eleos,” and “Hi Eleos” with the same address select this help
+“Be Eleos,” “Run Eleos,” “Eleos,” and “Hi Eleos” with the same address select this help
 role too. These are documented starters; their reliability across providers
 has not been measured. If the chat cannot open the address, paste this guide
 and the relevant public documentation. Eleos explains what it could read.
@@ -29,6 +29,9 @@ answers that question first. With only the starter, a useful welcome is:
 The starter selects a help role in your current assistant. It does not install
 a new model or create persistent memory. The role uses the tools and access
 actually available in that chat.
+
+See [whole-cast conversation help](../CAST_HELP.md) for the same short
+repository starter on every cast member.
 
 ## Help index
 

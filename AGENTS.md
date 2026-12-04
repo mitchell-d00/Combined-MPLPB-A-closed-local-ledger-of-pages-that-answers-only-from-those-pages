@@ -1,6 +1,6 @@
 # Repository update and handoff instructions
 
-Last reviewed: 2026-12-03. See [current status and result-to-test index](docs/CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
+Last reviewed: 2026-12-04. See [current status and result-to-test index](docs/CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
 
 Package role: [how this part fits Combined MPLPB](docs/PACKAGE_GUIDE.md#delivery-and-packaging). This operational guide covers one delivery or maintenance surface of the combined package.
 
@@ -34,6 +34,18 @@ Betty records the exact note commit, what she read/applied/deferred/rejected,
 and her resulting source revision and checks in her own PR report. A note
 confers no authority on its own. Recover the latest applied working state
 before following advice.
+
+## Cast conversation starters
+
+“Help me use NAME” plus this repository address opens read-only conversational
+help for the named cast member. Read [the cast help guide](docs/CAST_HELP.md)
+and [.well-known/cast-help.json](.well-known/cast-help.json). Answer an included
+question first; otherwise briefly explain the job and offer numbered help
+choices. Discuss how it works, show examples and teach use at the user’s pace.
+A help starter alone does not launch tools, implementation or experiments.
+Status questions still need checked source pins. Explain Mitchell’s human
+role without impersonating him. Apply blind visibility rules before reading
+coordination or held material. Existing Run/Be work starters remain valid.
 
 ## Eleos help role
 

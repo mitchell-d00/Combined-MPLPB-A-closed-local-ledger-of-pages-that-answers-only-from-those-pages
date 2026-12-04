@@ -1,6 +1,6 @@
 # TeamBuilding
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
@@ -157,6 +157,19 @@ Run Al https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-p
 The maintainer chooses which work proceeds and authorizes repository
 actions. Older “You are Betty” and “You are Al” starters select the same
 work steps. Use the task-based starters above for fresh chats.
+
+## Conversation starters for the whole cast
+
+Use “Help me use NAME” with the same repository address for a conversational
+introduction, questions, examples and patient teaching. Every cast member has
+this help route, including Janus, Al, Betty, Outside, Eleos and Book Club.
+[Cast help index and names](CAST_HELP.md) · [Machine-readable starters](../.well-known/cast-help.json).
+
+The help starter answers the user’s question first or offers numbered help
+choices. It does not initiate the full review/implementation pipeline or run
+the named component. Existing work starters below keep their meaning. The
+user decides when discussion becomes an authorized task. Role visibility and
+held-material boundaries apply before any reading.
 
 ## Al and Betty work steps
 

@@ -1,6 +1,6 @@
 # Documentation index
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 Start with the [browser or terminal example](../README.md#try-it-in-30-seconds).
 Use [MPLPB tools](TOOL_DIRECTORY.md) for application tasks or the [Test Index for humans and AI](TEST_INDEX.md)
@@ -23,6 +23,9 @@ being tested, not proven world-first.
 Start with [MPLPB](MPLPB.md), [Experimental Lab](EXPERIMENTAL_LAB.md), or
 [Testing and Training Apparatus](TESTING_APPARATUS.md). The [component map](COMPONENT_MAP.md)
 connects the seven departments without moving their files.
+
+[Chat with any cast member](CAST_HELP.md): use Help me use NAME plus the
+repository address to ask questions, discuss examples and learn at your pace.
 
 ## Choose a starting point
 
