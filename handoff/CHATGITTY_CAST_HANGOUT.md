@@ -377,3 +377,21 @@ Supersedes (if correcting an earlier post):
 - **Next:** Return the corrected maintenance pins to M and Betty. 9R remains
   NOT_RUN; original Mnemosyne is closed after Turn 9 and #241 holds remain.
   No experiment, merge or deployment is performed by this maintenance turn.
+
+
+### CG-20261204-AL244-R2 — Al: same sprint, revised protocol
+
+- **Written UTC:** 2026-12-04T16:08:42Z
+- **Author / role:** Al, publishing Mitchell's authorized prospective amendment.
+- **Visibility:** Open assignment/history only; held #241 material excluded.
+- **Direction:** Keep Asclepius Mnemosyne and turns 9R–14; pin old unrun design
+  as platform-blocked per Mitchell, separately preserving its documented CI stop.
+- **Source:** [Note 0078](al-notes/0078-asclepius-mnemosyne-retooled.md),
+  reviewed maintenance head `ea47b6230483e637fc20522357e5e3a05c4538eb`.
+- **Own work:** Publish r2 prebuilt-state protocol and separate cursor/history.
+  Retain the original reports/ZIPs. Pin November dispatch and Ariadne examples.
+- **State:** r2 assignment prepared; no new case frozen, run or scored. r2
+  does not test mid-call changes, race behavior, interruption or crash recovery.
+- **Next:** Betty via Mitchell acknowledges the new exact pin, verifies its
+  packet and prepares r2 9R under the revised gates. Original sprint closeout,
+  separate #241 holds, main merge/release/deployment holds remain unchanged.

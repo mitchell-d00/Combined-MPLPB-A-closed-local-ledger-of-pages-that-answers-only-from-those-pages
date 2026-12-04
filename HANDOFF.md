@@ -4,8 +4,8 @@ Last reviewed: 2026-12-04.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `53abc849c3a2ed768087048b392d6ad3f4350e60` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `9757cd08700acd8d2b931bea50d0a1596a569b2095bc06383d3d599aebb94cb3`.
+Base commit: `ea47b6230483e637fc20522357e5e3a05c4538eb` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `395aafd23f2a14c3f1a35d5e20a213870098b9df90f45702a6c01fe947063510`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,30 +15,39 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Do it
+Re tool expiriment
+
+Same sprint though we will pin old unrun as blocked by platform
+
+Iv ran those in past
+
+No before that
 
 ### Implemented scope
 
-- M approved Al’s proposed maintenance-only correction of draft #244: refresh Gremlin/Chronos, regenerate the handoff and verify new checks.
-- Preserve first preflight head 0cf0ce7932222ab8e5cffe64aedf63d895b20bed and first report head 53abc849c3a2ed768087048b392d6ad3f4350e60, their original files and failed-check history.
-- Classify the unchanged first Betty report as historical; add a separate Al maintenance record and outbound ZIP carrying the shared handoff contract.
-- Leave 9R NOT_RUN and all original sprint and separate #241 holds intact; do not run native cases, merge or deploy.
+- Publish Al Note 0078 and r2 packet on the existing #244 draft within the same Asclepius Mnemosyne sprint, turns 9R–14.
+- Pin r1 as platform-blocked per Mitchell / NOT_RUN; retain the independent documented CI stop, maintenance correction and all original artifacts.
+- Substantively replace mid-call interleavings with prebuilt evidence states held fixed during checks; declare that race/atomicity/crash behavior remains unmeasured.
+- Pin earlier dispatch enforcement and Ariadne examples, preserving historical results and limits without rerun.
+- Add a separate r2 cursor/history and preserve all release and #241 holds; no new native cases executed by Al.
 
 ### Validation recorded
 
-- Fetched exact #244 head and independently checked the original report and preflight ZIP CRCs and all five/four manifest entries.
-- Compared all three original #244 artifacts byte-for-byte with Git objects at the retained first-report head.
-- Read the two failed public workflow logs: handoff freshness and reviewed-map enforcement failed with exit 1; no native test runner was involved.
+- Read retained #244 first report and failure logs, reviewed maintenance correction and prior published artifact hashes.
+- Verified both earlier precedent source hashes at their historical Git commits; read the actual dispatch hook and reported Ariadne D16 result.
+- Compared all five existing #244 report/maintenance artifacts byte-for-byte with the reviewed maintenance head before creating any revision files.
 
 ### Limitations and blocked checks
 
-- Maintenance checks and ZIP readback do not establish a 9R result or product readiness.
-- The separate ChatGPT cybersecurity warning’s trigger and account implications are unknown; this repository repair makes no claim about them.
+- All r2 turns are NOT_RUN; no claim that the revised protocol will be accepted by a platform.
+- Platform block is explicitly Mitchell-reported; classifier cause/triggering operation remain unknown. The original report’s CI stop remains its own observation.
+- r2 measures fixed-state consistency/binding and clean restoration only; earlier race tests retain their original scopes.
 
 ### Next steps
 
-- Run local freshness/documentation checks, push the additive maintenance commit to the existing #244 branch and verify its published bytes and exact-head hosted checks.
-- Return the retained NOT_RUN status and corrected maintenance pins to Mitchell and Betty. Any later native execution remains subject to Note 0077 and the current direction.
+- Validate and publish the additive r2 note/packet, regenerate maps/handoff and verify remote bytes and exact-head maintenance checks.
+- Give Mitchell the full literal Betty starter; Betty acknowledges the new pin, recovers the r2 cursor and begins only r2 preparation under the frozen prerequisites.
+- Publish each later first native result before conditional advancement; no seventh native turn, silent retry, merge or deployment.
 
 ## Use this ZIP in your repository
 
