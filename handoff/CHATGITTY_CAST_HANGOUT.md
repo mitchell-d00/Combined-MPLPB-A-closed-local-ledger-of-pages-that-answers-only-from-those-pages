@@ -359,3 +359,18 @@ Supersedes (if correcting an earlier post):
   writers publish neutral turn receipts; read-only roles return them for relay.
 - **Supersedes:** Entry 011 as the latest overall working-state projection only.
   Its dated original #231 stop remains unchanged and inspectable.
+
+
+### CG-20261204-BETTY0079 — Current saved-output implementation
+
+- **Observed UTC:** 2026-12-04T18:19:15.626763+00:00
+- **Author / role:** Betty, public product implementation.
+- **Source:** Al Note 0079 on draft #248. The local evidence commit is
+  `9a8250e0d73b7a4ccc4afa6559223d819552c090`, ZIP SHA-256
+  `5a391aacfd3d84a08c89c5cc0508e02bac592b932b309dee28435235ca25c0de`.
+- **Observed:** First acceptance attempts retained. The corrected source,
+  compatibility and installed-package suites passed. The installed CLI
+  distinguished ready, withheld and unverified states while preserving the
+  historical outcome.
+- **Next:** Mitchell and Al receive the implementation draft and remote
+  readback. Original, r1 and Note 0078 history remain intact.

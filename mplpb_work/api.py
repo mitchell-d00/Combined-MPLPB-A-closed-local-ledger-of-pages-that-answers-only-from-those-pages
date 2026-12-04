@@ -3,7 +3,8 @@ from .errors import WorkError
 
 SEAT_METHODS = {'snapshot', 'handoff', 'put', 'transfer', 'end', 'execute', 'historical_review', 'historical_reviews', 'source_note_search',
                 'training_replay', 'training_evaluate', 'training_record', 'training_sprint'}
-HOST_METHODS = {'head', 'assign', 'revoke', 'reconcile', 'audit', 'record_external_receipt', 'verify_storage_receipt'}
+HOST_METHODS = {'head', 'assign', 'revoke', 'reconcile', 'audit', 'record_external_receipt', 'verify_storage_receipt',
+                'current_output_report'}
 
 
 def request(store, credential, data, host_operations=False):
