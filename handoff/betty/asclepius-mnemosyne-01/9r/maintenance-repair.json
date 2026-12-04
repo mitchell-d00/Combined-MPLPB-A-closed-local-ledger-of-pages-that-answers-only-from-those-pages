@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "actor": "Al",
+  "observed_at": "2026-12-04T15:52:06Z",
+  "run": "asclepius-mnemosyne-01",
+  "turn": "9R",
+  "status": "NOT_RUN",
+  "authorization": {
+    "instruction": "Do it",
+    "scope": "Maintenance-only correction of draft #244 handoff/map freshness, preserving the first report and failed-check history; no native case execution."
+  },
+  "reviewed_head": "53abc849c3a2ed768087048b392d6ad3f4350e60",
+  "assignment_commit": "13bc3b3df7c3c6fd2d0492bc24157d8d2628c191",
+  "assignment_zip_sha256": "f89c083a0ede27587873ed27330a5b64b6502f9a63dc6a9c53f2864eafcc5587",
+  "failed_preflight_head": "0cf0ce7932222ab8e5cffe64aedf63d895b20bed",
+  "failures": [
+    {
+      "run_id": 47367521745,
+      "job_id": 145161256835,
+      "command": "python tools/build_handoff.py --check",
+      "exit": 1,
+      "message": "Handoff is stale: update handoff/update.json, stage intended files, and rebuild"
+    },
+    {
+      "run_id": 47367521787,
+      "job_id": 145161256997,
+      "command": "python -m test_tools.gremlin check",
+      "exit": 1,
+      "message": "Stale Gremlin map: review registry and run python -m test_tools.gremlin refresh"
+    }
+  ],
+  "correction": [
+    "Record the current maintenance direction and preserved NOT_RUN disposition in handoff/update.json.",
+    "Classify the unchanged first report as historical documentation with its retained SHA-256.",
+    "Refresh the reviewed Gremlin map and dependent Chronos index, then regenerate the committed handoff.",
+    "Validate and publish maintenance records to the existing draft without replacing original artifacts."
+  ],
+  "native_cases_frozen_by_Al": 0,
+  "native_cases_executed_by_Al": 0,
+  "experimental_source_changes": false,
+  "next_owner": "Mitchell and Betty after maintenance checks are reviewed; no execution in this maintenance turn.",
+  "holds": [
+    "original Mnemosyne closed after Turn 9",
+    "separate #241 live packets, key, judging and reveal",
+    "main merge, product release and deployment"
+  ],
+  "limits": [
+    "This repair does not explain or resolve the ChatGPT content warning.",
+    "Published preflight environment observations remain Betty-reported; Al verified their retained archive bytes, not her scratch environment.",
+    "Local and hosted checks are reported separately in the PR after they actually complete."
+  ]
+}

@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -100,3 +100,13 @@ visibility before loading the board; no held material belongs here.
 The canonical notes publication is pinned at
 `ad12821a36d15836501f4c016f98ab4282844c20`. This main-based infrastructure
 copy imports public coordination only, not Betty's lab code or experiments.
+
+## Asclepius Mnemosyne — revised protocol
+
+[Note 0078](0078-asclepius-mnemosyne-retooled.md) is Mitchell's prospective
+**r2** amendment within the same Asclepius Mnemosyne sprint and turns 9R–14.
+It pins the old r1 design as platform-blocked per Mitchell / NOT_RUN, preserving
+its separate documented CI stop and unchanged first artifacts. r2 uses prebuilt
+evidence states fixed during each check. It measures snapshot consistency and
+clean restoration, not a race during checking. Earlier dispatch and Ariadne
+precedents are pinned; none was rerun. New r2 cases remain NOT_RUN.
