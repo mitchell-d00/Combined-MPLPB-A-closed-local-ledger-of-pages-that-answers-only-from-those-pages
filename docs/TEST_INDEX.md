@@ -1,6 +1,6 @@
 # Test Index for humans and AI
 
-Last reviewed: 2026-12-01.
+Last reviewed: 2026-12-03.
 
 [Eye sprint 07 — One link to the evidence](../evaluation/eye-sprint/07-one-link/RESULTS.md). Inline met the frozen gate and beat traces alone on total reads. Combined reads were 18 for traces, 19 for full Eye, and 12 for inline.
 
@@ -615,3 +615,5 @@ Required exact-head gates rerun before merge; original strict-key failure retain
 [ES2-R-ONE and ES2-R-TWO](../evaluation/archival-inspection/eshu-02/release-control/BETTY_NOTE.md). Eshu-02 release verification held. Both lanes passed the one-owner exact citation, then detected the second eligible owner outside the selected pack and withheld completion, but retained one claim and citation. The frozen claim-free control failed.
 
 [ES2-R-ONE and ES2-R-TWO composer repair](../evaluation/archival-inspection/eshu-02/release-control/COMPOSER_REPAIR.md). The Eshu-02 composer repair passed the unchanged frozen control in CLI and Chromium. The one-owner exact citation survived, and the two-owner ambiguity carried zero claims and citations with its diagnostic proof retained. Both Eshu recoveries and existing checked partials passed preservation.
+
+[Separate December 3 entry observations](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/10eeee0f394d15818488a714bc1bd95dfdfd272b/evaluation/onboarding/2026-12-03-entry-observations/README.md) retain two human participants and minimal-prompt examples. They do not execute the older twelve-person protocol. Publication integrity is not an onboarding score, semantic review or Google freshness result.

@@ -1,6 +1,8 @@
 # MPLPB product — the usable artifact
 
-Last reviewed: 2026-12-01.
+Last reviewed: 2026-12-04.
+
+The basic ledger can be used without learning the cast. The [User Comfort Map](USER_COMFORT_MAP.md) pairs each optional name with its plain function and a self-explaining starter.
 
 [Open browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/) · [Installation](INSTALLATION.md)
 · [Components](COMPONENT_MAP.md) · [Test Index](TEST_INDEX.md)

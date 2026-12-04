@@ -14,7 +14,7 @@ BRANCH = 'imp/public-turn-feed'
 SCHEMA = 'imp-public-turns-v1'
 FIELDS = {'id', 'turn', 'actor', 'phase', 'observed_at', 'summary', 'evidence', 'visibility'}
 PHASES = {'assigned', 'acknowledged', 'working', 'returned', 'reviewed', 'blocked', 'stopped', 'closed', 'awaiting_decision'}
-ACTORS = {'Mitchell', 'Al', 'Betty', 'Outside', 'Imp', 'Charon', 'Gremlin', 'Chronos', 'Clio', 'Argus', 'Janus', 'Nabu', 'Nisaba', 'Tartarus'}
+ACTORS = {'Mitchell', 'Al', 'Betty', 'Outside', 'Eleos', 'Imp', 'Charon', 'Gremlin', 'Chronos', 'Clio', 'Argus', 'Janus', 'Nabu', 'Nisaba', 'Tartarus'}
 PUBLIC_PIN = re.compile(r'https://github\.com/' + re.escape(REPOSITORY) + r'/(?:blob/[a-f0-9]{40}/[A-Za-z0-9_./-]+|commit/[a-f0-9]{40})(?:#[A-Za-z0-9_.-]+)?\Z')
 
 def encoded(value):

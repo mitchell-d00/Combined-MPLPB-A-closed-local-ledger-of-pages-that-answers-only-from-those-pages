@@ -2,7 +2,7 @@
 
 <a id="testing-and-training-apparatus"></a>
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-12-03.
 
 [MPLPB](MPLPB.md) · [Experimental Lab](EXPERIMENTAL_LAB.md)
 · [Component map](COMPONENT_MAP.md) · **[Authoritative Test Index](TEST_INDEX.md)**
@@ -65,3 +65,5 @@ first-time users. The original twelve-person protocol remains **NOT_RUN**.
 Testing and Evaluation owns this area, with Delivery for reproducible packages
 and coordination, Applications for UI checks, and Reader/Ledger for protected
 proof and eligibility boundaries. [Department responsibilities](departments/README.md)
+
+[Separate December 3 entry observations](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/10eeee0f394d15818488a714bc1bd95dfdfd272b/evaluation/onboarding/2026-12-03-entry-observations/README.md) retain two human participants and minimal-prompt examples. They do not execute the older twelve-person protocol. Publication integrity is not an onboarding score, semantic review or Google freshness result.

@@ -165,9 +165,10 @@ globalThis.MPLPB=(()=>{
   listCorpora:()=>action(()=>async()=>(await api('/api/state')).corpora),
   handshake:()=>action(()=>async()=>{
    const state=await api('/api/state');
-   return {protocol:'mplpb-agent-handshake',version:'1.0',engine:'full MPLPB Python reader running in the selected browser runtime',
-    transport:'browser-page-local',remoteHttpQuery:false,corpora:state.corpora,profiles:state.profiles,
-    operations:['betty','al','relay','query','chat','listPages','readPage','getHistory','resumeChat','exportChat'],
+   return {protocol:'mplpb-agent-handshake',version:'1.0',engine:'full MPLPB Python reader in the selected application runtime',
+    transport:'page-local; browser worker or native loopback according to the opened application',remoteHttpQuery:false,corpora:state.corpora,profiles:state.profiles,
+    operations:Object.keys(methods),
+    discovery:{manifest:'.well-known/mplpb.json',interfaces:'.well-known/interfaces.json',nabu:'https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/system.json',help:'https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/eleos/'},
     policy:{reply:'verbatim MPLPB output',suggestions:'only when includeSuggestions:true',
      network:'local by default; explicit allowNetwork:true for optional chat acquisition',
      refusals:'preserve kind, authority, and citation; never promote an unsupported reply'}};

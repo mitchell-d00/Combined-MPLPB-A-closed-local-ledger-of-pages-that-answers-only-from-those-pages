@@ -1,6 +1,6 @@
 # TeamBuilding
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
@@ -157,6 +157,19 @@ Run Al https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-p
 The maintainer chooses which work proceeds and authorizes repository
 actions. Older “You are Betty” and “You are Al” starters select the same
 work steps. Use the task-based starters above for fresh chats.
+
+## Conversation starters for the whole cast
+
+Use “Help me use NAME” with the same repository address for a conversational
+introduction, questions, examples and patient teaching. Every cast member has
+this help route, including Janus, Al, Betty, Outside, Eleos and Book Club.
+[Cast help index and names](CAST_HELP.md) · [Machine-readable starters](../.well-known/cast-help.json).
+
+The help starter answers the user’s question first or offers numbered help
+choices. It does not initiate the full review/implementation pipeline or run
+the named component. Existing work starters below keep their meaning. The
+user decides when discussion becomes an authorized task. Role visibility and
+held-material boundaries apply before any reading.
 
 ## Al and Betty work steps
 
@@ -365,6 +378,24 @@ For replication, keep Outside in Mitchell’s discussion chat. Follow the same
 Betty → Al → Mitchell relay → Betty cycle above; the sounding-board chat adds
 no automatic handoff or implementation authorization.
 
+## Eleos — help and user comfort
+
+Eleos is the dedicated help guide: a smart FAQ that explains the project,
+translates unfamiliar terms, helps users find their way and teaches use at the
+user’s pace. It answers the immediate question first. The user can ask for a
+shorter answer, an example or one step at a time, and pause without losing the
+goal. [Eleos help index and FAQ](eleos/README.md).
+
+Start with “Be Eleos,” “Run Eleos” or “Eleos” plus the repository address.
+Confirm **Eleos help step active**. These are documented starter aliases,
+not a measured cross-provider activation result. Help is read-only by default.
+Eleos can draft prompts for separate Al, Betty and Outside chats; the user
+reviews and sends them. Keep reported results, checked facts and uncertainty
+clear while explaining them kindly.
+
+This help role adds no automatic handoff, runtime API or execution authority.
+The Al/Betty pipeline and Outside’s sounding-board definition remain as above.
+
 ## Compare several Al sessions
 
 Give each Al the same PR and exact evidence pin so you can compare their
@@ -376,6 +407,28 @@ When a session fills its context or you change AI interfaces, start a fresh
 session with the same repo link and role name. Use the latest relevant PR
 report and check its pin before continuing. If you want to resume a specific
 past cycle, send that PR link with the role name.
+
+## Preferred handoff: one draft PR link
+
+Mitchell’s preferred handoff for completed nonblind implementation, evaluation
+and diagnostics is a draft PR. Betty publishes or updates the relevant draft
+with its report, exact candidate/head pins, original first outputs and a
+SHA-256 manifest. One evidence ZIP plus the report and manifest is sufficient;
+keep the frozen originals and all first failures unchanged.
+
+Betty returns the PR URL, full commit and evidence path. Mitchell relays that
+link and his direction. Al retrieves the committed evidence directly and
+reports what was read, hash-verified, replayed or still unavailable. The normal
+handoff does not require Mitchell to download and upload each file between
+chats. If publication is blocked, retain the local result and report the
+blocker; a single archive is the fallback when needed.
+
+New task prompts should include this draft publication scope by default.
+An explicit local-only task or private/blind custody instruction overrides the
+preference; the preference never authorizes disclosure of held keys,
+unrevealed packets or private material. Publish only approved nonblind
+artifacts or permitted neutral receipts. A draft is a review handoff, not
+authorization to rerun, repair, merge, deploy or release.
 
 ## Betty’s PR report to Al
 

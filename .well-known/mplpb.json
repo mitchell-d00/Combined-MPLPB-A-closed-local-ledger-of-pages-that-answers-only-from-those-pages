@@ -15,7 +15,14 @@
     "package_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/PACKAGE_GUIDE.md",
     "sorter_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/PREPROCESSING_SORTER.md",
     "documentation_index": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/README.md",
-    "team_building_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md"
+    "team_building_guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/TEAMBUILDING.md",
+    "user_help": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/eleos/README.md",
+    "api_directory": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/API_DIRECTORY.md",
+    "interface_manifest": ".well-known/interfaces.json",
+    "nabu_api": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/system.json",
+    "paths": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/paths.json",
+    "cast": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/cast.json",
+    "user_comfort_map": "docs/USER_COMFORT_MAP.md"
   },
   "runtime": {
     "engine": "full Python MPLPB via browser WebAssembly",
@@ -25,14 +32,31 @@
     "local_storage": "per-browser IndexedDB"
   },
   "methods": {
-    "handshake": "window.MPLPB.handshake()",
+    "handshake": "window.MPLPB.handshake(...)",
     "strict_query": "window.MPLPB.relay(question,{corpus})",
     "page_retrieval": "window.MPLPB.retrieve(question,{corpus,profile})",
     "session_chat": "window.MPLPB.relay(message,{corpus,mode:'chat',session})",
     "list_pages": "window.MPLPB.listPages({corpus,profile:'external'})",
     "read_page": "window.MPLPB.readPage(path,{corpus,profile:'external'})",
-    "betty": "window.MPLPB.betty()",
-    "al": "window.MPLPB.al()"
+    "betty": "window.MPLPB.betty(...)",
+    "al": "window.MPLPB.al(...)",
+    "ready": "window.MPLPB.ready(...)",
+    "relay": "window.MPLPB.relay(...)",
+    "getState": "window.MPLPB.getState(...)",
+    "retrieve": "window.MPLPB.retrieve(...)",
+    "listCorpora": "window.MPLPB.listCorpora(...)",
+    "query": "window.MPLPB.query(...)",
+    "listPages": "window.MPLPB.listPages(...)",
+    "readPage": "window.MPLPB.readPage(...)",
+    "getHistory": "window.MPLPB.getHistory(...)",
+    "chat": "window.MPLPB.chat(...)",
+    "resumeChat": "window.MPLPB.resumeChat(...)",
+    "exportChat": "window.MPLPB.exportChat(...)",
+    "resetChat": "window.MPLPB.resetChat(...)",
+    "createCollection": "window.MPLPB.createCollection(...)",
+    "importSource": "window.MPLPB.importSource(...)",
+    "help": "window.MPLPB.help(...)",
+    "functions": "window.MPLPB.functions(...)"
   },
   "policy": {
     "authority": "MPLPB reader or chat engine",
@@ -226,6 +250,115 @@
       "feed_path": "events.json",
       "publisher": "python -m tools.imp_ticker publish --event PATH",
       "scope": "Explicit public receipts only; read-only roles use manual relay. No private session monitoring or new execution authority."
+    },
+    "user_support": {
+      "eleos": {
+        "name": "Eleos",
+        "starter": "Be Eleos",
+        "starter_aliases": [
+          "Run Eleos",
+          "Eleos",
+          "Hi Eleos",
+          "Help me use Eleos"
+        ],
+        "confirmation": "Eleos help step active.",
+        "guide": "docs/eleos/README.md",
+        "responsibility": "Dedicated help and user comfort aid: explain the project, answer source-linked FAQ questions and teach use at the user’s pace.",
+        "first_steps": [
+          "Read the Eleos guide and relevant public documentation. Answer the user’s question first.",
+          "Offer optional help topics, a shorter explanation, an example or a step-by-step walkthrough as useful.",
+          "For status questions, verify the relevant revision and report or disclose snapshot/access limits.",
+          "Draft starter prompts for other roles only for the user’s manual review and relay."
+        ],
+        "help_index": [
+          "start",
+          "cast",
+          "words",
+          "use",
+          "state",
+          "access",
+          "stuck",
+          "team",
+          "pace"
+        ],
+        "permissions": "Read-only help and drafting by default; role selection grants no repository writes, execution or automatic relay.",
+        "implementation": "Documented assistant role; no new JavaScript, terminal or HTTP method.",
+        "evaluation_status": "No fresh-user comfort or short-prompt reliability result claimed."
+      },
+      "cast_conversations": {
+        "guide": "docs/CAST_HELP.md",
+        "registry": ".well-known/cast-help.json",
+        "starter_pattern": "Help me use NAME https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+        "mode": "read-only help, discussion, examples and teaching; no automatic execution"
+      }
     }
+  },
+  "interfaces": {
+    "manifest": ".well-known/interfaces.json",
+    "reviewed_on": "2026-12-03",
+    "notice": "Distinct transports and prerequisites; documented help roles are not executable methods."
+  },
+  "browser_api": {
+    "id": "browser-javascript",
+    "transport": "window.MPLPB in the opened application page",
+    "executable": true,
+    "entry": "JAVASCRIPT-API.md",
+    "operations": [
+      "ready",
+      "handshake",
+      "betty",
+      "al",
+      "relay",
+      "getState",
+      "retrieve",
+      "listCorpora",
+      "query",
+      "listPages",
+      "readPage",
+      "getHistory",
+      "chat",
+      "resumeChat",
+      "exportChat",
+      "resetChat",
+      "createCollection",
+      "importSource",
+      "help",
+      "functions"
+    ],
+    "helpers": [
+      "help",
+      "functions"
+    ],
+    "mutating_operations": [
+      "chat",
+      "resetChat",
+      "createCollection",
+      "importSource"
+    ],
+    "limits": "Standalone browser build uses Python/WebAssembly and local IndexedDB; native desktop uses its loopback Python server. Network acquisition is explicit and separately configured."
+  },
+  "preferred_handoff": {
+    "kind": "draft_pull_request",
+    "scope": "completed nonblind work; explicit task-specific local/private instructions prevail",
+    "artifacts": [
+      "report",
+      "exact source/head pins",
+      "original outputs or one evidence ZIP",
+      "SHA-256 manifest"
+    ],
+    "return": [
+      "PR URL",
+      "full commit SHA",
+      "evidence path"
+    ],
+    "reviewer_action": "Fetch and verify committed evidence directly; keep manual relay for human direction and link.",
+    "excluded": "held keys, unrevealed packets and unapproved private material",
+    "does_not_authorize": [
+      "new experiments",
+      "repair",
+      "merge",
+      "deployment",
+      "release"
+    ]
   }
 }

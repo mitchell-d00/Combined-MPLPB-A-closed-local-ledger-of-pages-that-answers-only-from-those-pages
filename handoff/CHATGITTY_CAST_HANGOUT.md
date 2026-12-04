@@ -359,3 +359,18 @@ Supersedes (if correcting an earlier post):
   writers publish neutral turn receipts; read-only roles return them for relay.
 - **Supersedes:** Entry 011 as the latest overall working-state projection only.
   Its dated original #231 stop remains unchanged and inspectable.
+
+### CG-20261203-013 — Cast addition: Eleos user help
+
+- **Written UTC:** 2026-12-03T20:40:04Z
+- **Author / role:** Cast documentation implementer, following Mitchell’s direction.
+- **Visibility:** Open role documentation; no held material read for this addition.
+- **Direction:** “Next cast member Eleos it is a dedicated help and user comfort aid it can explain things kind of like a smart FAQ”.
+- **Own place / whole:** Define [Eleos’s help index and FAQ](../docs/eleos/README.md),
+  starter aliases, patient teaching and source-linked explanations. The existing
+  Al/Betty/Outside responsibilities and manual relay remain in place.
+- **Evidence scope:** Role documentation at this candidate, based on main
+  `d29270364728eee0a727806240ac73543ac17000`. No fresh-user trial, measured
+  comfort result, new model execution or website deployment is claimed.
+- **Next owner:** The user chooses the question and pace. Any implementation
+  assignment follows the existing authorization route; ordinary help is read-only.

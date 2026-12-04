@@ -581,6 +581,23 @@
         "handoff/IMP_TICKER.json"
       ],
       "note": "Separate append-only public feed publishes explicit turn receipts. Browser refresh lag and unreported sessions remain distinct. Blind input is excluded before preparation."
+    },
+    {
+      "id": "eleos-help",
+      "label": "Eleos help and user comfort guide",
+      "scopes": [
+        "project"
+      ],
+      "status": "documented help role; user evaluation not run",
+      "paths": [
+        "docs/eleos"
+      ],
+      "evidence": [
+        "docs/eleos/README.md",
+        "docs/TEAMBUILDING.md",
+        ".well-known/mplpb.json"
+      ],
+      "note": "Plain-language FAQ, optional help index and patient teaching; read-only manual guidance, not a new runtime or autonomous dispatcher."
     }
   ],
   "relations": [

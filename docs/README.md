@@ -1,6 +1,8 @@
 # Documentation index
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
+
+[User Comfort Map](USER_COMFORT_MAP.md) — names, plain functions, naming associations, complete starters and Mitchell’s engineering choices.
 
 Start with the [browser or terminal example](../README.md#try-it-in-30-seconds).
 Use [MPLPB tools](TOOL_DIRECTORY.md) for application tasks or the [Test Index for humans and AI](TEST_INDEX.md)
@@ -23,6 +25,9 @@ being tested, not proven world-first.
 Start with [MPLPB](MPLPB.md), [Experimental Lab](EXPERIMENTAL_LAB.md), or
 [Testing and Training Apparatus](TESTING_APPARATUS.md). The [component map](COMPONENT_MAP.md)
 connects the seven departments without moving their files.
+
+[Chat with any cast member](CAST_HELP.md): use Help me use NAME plus the
+repository address to ask questions, discuss examples and learn at your pace.
 
 ## Choose a starting point
 
@@ -153,6 +158,7 @@ are not rewritten to fit current package language.
 | [Production threat model](PRODUCTION_THREAT_MODEL.md) | Evidence and limits |
 | [Public evidence and relation tests](PUBLIC_EVIDENCE_TESTS.md) | Evidence and limits |
 | [Documentation index](README.md) | This guide index |
+| [Eleos — help at your pace](eleos/README.md) | Dedicated help role, optional help index, plain-language FAQ and patient walkthroughs |
 | [Candidate release evidence and required repository settings](RELEASE_EVIDENCE.md) | Evidence and limits |
 | [Supporting-infrastructure synchronization gate](REPOSITORY_INFRASTRUCTURE.md) | Evidence and limits |
 | [Results and their tests](RESULTS_AND_TESTS.md) | Evidence and limits |
@@ -194,3 +200,5 @@ packages and actual deployment evidence. No page title, guide review date or gre
 workflow grants historical truth or independent semantic validation.
 
 [Package documentation review](PACKAGE_AUDIT_2026-11-17.md) records the source inspection, corrected navigation issue, preservation checks and unmeasured claims for this update.
+
+[API and route directory](API_DIRECTORY.md) distinguishes Nabu, cast/help metadata, page-local browser operations, the terminal bridge, native loopback HTTP, local MCP, specialist work and the separately deployed crawler. Role names and published metadata confer no additional access.

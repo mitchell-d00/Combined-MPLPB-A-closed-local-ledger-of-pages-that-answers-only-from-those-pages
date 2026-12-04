@@ -6,7 +6,7 @@ Imp maps research turns among players, collaborators and the built-in cast.
 Each acknowledged handoff and checked return adds a pinned connection while
 earlier states stay recoverable.
 
-**Latest reconciled handoff:** The authorized Mnemosyne sprint ended after
+**Dated reconciled handoff · 18:38:53Z:** The authorized Mnemosyne sprint ended after
 Turn 9. The directly authorized Turn 8 successor in #232 reports 10/10;
 #233 reports 12/12 at `362476e7a3c33ccc924ce3b7c89366f1984e0fb3`.
 #234 records Mitchell’s authorization, Outside’s preparation and Betty’s
@@ -184,3 +184,14 @@ experimental candidate. The authorized sprint is closed.
 [turn8successor]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/c70b8abbb0864f0cbeb395cc310e7e9af6fcef5e/evaluation/mnemosyne/32-host-binding-guard-successor/RESULTS.md
 [turn9final]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/362476e7a3c33ccc924ce3b7c89366f1984e0fb3/evaluation/mnemosyne/31-host-final-transfer/RESULTS.md
 [directm]: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4c3716df01c79c63a3f9bb09d3019c6d6902f42/handoff/M_OUTSIDE_BETTY_TURNS.md
+
+## Later public working state · December 3
+
+#234 merged at `d29270364728eee0a727806240ac73543ac17000`; Pages passed.
+The separately authorized #235 at `3dae16359a7ba3e2ecc40c291a43ab2a7bb51721`
+stopped during setup before operator exposure. Both episodes remain NOT_RUN,
+with no operator result or score. #236 publishes dated entry observations and
+original images; the twelve-person pilot remains NOT_RUN. #237 adds Eleos help
+and reconciles API/discovery documentation. These drafts are separate from the
+closed Turn 9 sprint and do not change its original evidence. Follow the
+[API directory](../docs/API_DIRECTORY.md) and live PR heads for their scope.

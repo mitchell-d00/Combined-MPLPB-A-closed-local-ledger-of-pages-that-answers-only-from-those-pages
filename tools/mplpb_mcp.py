@@ -246,6 +246,7 @@ class Runtime:
         if name == 'mplpb_status':
             data = {'version': VERSION, 'policy_id': app.policy_id, 'profile': profile, 'network': False,
                     'source_management': False, 'mode': 'local-trusted-operator', 'instructions': INSTRUCTIONS,
+                    'discovery': {'interface_directory': 'https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/API_DIRECTORY.md', 'nabu': 'https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/system.json', 'cast': 'https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/cast.json', 'help': 'https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/eleos/'},
                     'capabilities': {'strict_reader': True, 'assisted_reader': False, 'saved_conversation': True, 'source_inspection': True},
                     'budgets': {'request_bytes': MAX_REQUEST, 'response_bytes': MAX_RESULT, 'conversation_bytes': MAX_STORE,
                                 'page_bytes': MAX_PAGE, 'corpus_bytes': MAX_CORPUS, 'corpus_pages': MAX_PAGES},
