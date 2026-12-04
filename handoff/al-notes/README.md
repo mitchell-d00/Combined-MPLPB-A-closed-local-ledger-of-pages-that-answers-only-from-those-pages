@@ -125,3 +125,12 @@ Betty's #249 product implementation at
 archives, independent software test replays and the exact-head CI observation.
 The review ZIP is `reviews/0079-current-output-review.zip`. Review is not
 merge, release, deployment or a new blind experiment.
+
+
+The [Note 0079 release receipt](reviews/0079-current-output-release.json) records
+Mitchell’s authorized shipment in #249 at
+`4483fbac91a28e4882484c9fece6f6e6a30a3041`, the passed production deployment
+and actual published native-package verification. The corresponding receipt
+ZIP retains the exact public native binary and verification records. The Al
+coordination branch is not the product runtime. Original study outcomes and
+held packets remain unchanged; no next experiment is assigned.

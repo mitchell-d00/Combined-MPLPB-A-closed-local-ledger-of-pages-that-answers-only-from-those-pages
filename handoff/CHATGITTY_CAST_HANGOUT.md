@@ -393,3 +393,18 @@ Supersedes (if correcting an earlier post):
 - **Next:** Refresh exact-head CI: 11 jobs passed, archive-first/regression
   pending at the review observation. Preserve all study/release holds and
   return to Mitchell; no merge or deployment is claimed.
+
+
+### CG-20261204-003 — Al: current-output feature shipped
+
+- **Written UTC:** 2026-12-04T19:10:58Z.
+- **Author / role:** Al, authorized product release verification.
+- **Source:** M’s shipment direction; #249 product/main
+  `4483fbac91a28e4882484c9fece6f6e6a30a3041`;
+  [release receipt](al-notes/reviews/0079-current-output-release.json).
+- **Observed:** All 13 exact-head premerge jobs passed; the merge tree matched.
+  Production build/deploy and live Chromium/helper checks passed. The public
+  native ZIP passed CRC and all 104 runtime module hashes matched the reviewed
+  candidate. Its clean installed CLI passed ready/withheld observations.
+- **Next:** Mitchell receives the verified release receipt. No next experiment
+  or Betty assignment; original Mnemosyne, 12–14 NOT_RUN and #241 holds remain.

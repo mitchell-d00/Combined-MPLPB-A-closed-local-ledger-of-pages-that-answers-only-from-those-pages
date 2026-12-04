@@ -4,8 +4,8 @@ Last reviewed: 2026-12-04.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `d54f16ae141a056b58674ddc6f33e071948b69a7` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c3e8d0f0f55181794c9157f032a9e2c537ddc2f4bf80f5eb9ef368a157a84bc6`.
+Base commit: `2afe9cfad51eb6c973e518addd38e8606f24b6da` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `2d6ad1e05f78871e4f8607728886a69d46da12bde67cd6185fa661a3a5cf6b27`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,34 +15,33 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Verify the ZIP and member checksums. Review the host boundary, saved-output
-and support bindings, and preservation of the historical result. Record the
-exact-head CI conclusions and stop on a required-check failure. Keep all
-existing study and release holds.
+Yes if it’s ready to ship ship it
 
 ### Implemented scope
 
-- Al reviewed Betty Note 0079 implementation PR #249 at cb805ee35c3ba58b7c0db3fabcebd0ca47e71b14, its exact tested candidate and retained first/retest evidence.
-- Published only Al review records and a checksum-bound review ZIP on the assignment branch. No product or experimental record was changed.
-- Reviewed strict host authority, trusted STORE/execution/task/source binding, raw-file hashing domain, current support/read-only semantics and legacy compatibility.
+- Applied Mitchell’s explicit shipment authorization to #249 only; existing study/held-packet dispositions remain intact.
+- Merged reviewed head cb805ee35c3ba58b7c0db3fabcebd0ca47e71b14 as 4483fbac91a28e4882484c9fece6f6e6a30a3041 after all 13 exact-head premerge checks passed.
+- Verified actual production deployment and published native package; retained this Al receipt and exact public native binary on the coordination branch. No runtime source was changed by Al.
 
 ### Validation recorded
 
-- Verified Betty outer ZIP SHA-256/CRC and all 49 member hashes; both inner source archive manifests and every source Git blob matched their pins.
-- Verified candidate runtime matches the reporting head and work-package wheel bytes; original first runtime and corrected runtime were identical.
-- Al readiness replay passed 17/17. Compatibility replay passed 101/101 with loopback allowed; retained the prior socket-denied replay. An earlier full-disk setup block is documented separately from product outcomes.
-- At the retained exact-head snapshot, 11 hosted jobs passed, archive-first and regression were pending and no failure was observed.
+- All 13 premerge exact-head jobs passed, including archive-first and regression.
+- Merge tree exactly matched the reviewed/tested head; main readback matched the product merge.
+- Production build and deployment workflow 47403113951 passed for this product commit.
+- Actual live Pages Chromium smoke and published helper/recovery checks passed in the deployment job.
+- Public native ZIP and nested wheel passed CRC; all 104 runtime modules matched the reviewed candidate.
+- A clean installation of the actual published wheel passed the fresh native CLI ready/withheld smoke; historical work bytes remained unchanged.
+- Local Al release ZIP CRC and all 12 internal SHA-256 entries passed.
 
 ### Limitations and blocked checks
 
-- No blocking implementation finding within reviewed native fixed-state scope; required exact-head CI must complete before any release decision.
-- Prior first/retest outcomes remain distinct; repeated software fixtures do not establish independent blind performance, semantic truth, delivery, future readiness, atomicity or crash recovery.
-- Main merge/release/deployment and existing study holds remain in force under the latest review card. No private Google observation or user/cast chat is published.
+- Native work-system host operation; the live browser checks verify deployed-site health, not a browser work-store UI. Fixed-state software fixtures do not establish blind model performance, future readiness, atomicity or crash recovery.
+- Al’s coordination branch holds receipts only; the shipped runtime is the pinned product/main commit. Old first outcomes and stage holds are unchanged.
 
 ### Next steps
 
-- Publish and remotely verify the Al review ZIP on draft #248; cross-link the exact review from #249 without changing its tested head.
-- Refresh #249 exact-head archive-first and regression; preserve holds and report any required-check failure to Mitchell.
+- Publish and remotely verify the final release receipt ZIP, cross-link it from #249, and close the fulfilled assignment PR without merging its older product base.
+- Mitchell can use the released native operation. No next study or Betty spin is assigned.
 
 ## Use this ZIP in your repository
 

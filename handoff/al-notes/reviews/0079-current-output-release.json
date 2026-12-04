@@ -1,0 +1,38 @@
+{
+  "schema": "al-note-0079-release-v1",
+  "role": "Al",
+  "observed_at": "2026-12-04T19:10:58Z",
+  "task": "asclepius-current-output-integration-01",
+  "pr": 249,
+  "authority": "Mitchell: Yes if it’s ready to ship ship it",
+  "authority_receipt_comment": 7421148636,
+  "status": "MERGED_AND_DEPLOYED_VERIFIED",
+  "product_commit": "4483fbac91a28e4882484c9fece6f6e6a30a3041",
+  "product_tree": "be5787467618e6be48381b670402a5101187723e",
+  "reviewed_head": "cb805ee35c3ba58b7c0db3fabcebd0ca47e71b14",
+  "review_commit": "2afe9cfad51eb6c973e518addd38e8606f24b6da",
+  "review_zip_sha256": "b522b4f69fcbb4e85a2a51831827f764f876fcb2b2443b34ba87644f25e98290",
+  "validation": [
+    "All 13 premerge exact-head jobs passed, including archive-first and regression.",
+    "Merge tree exactly matched the reviewed/tested head; main readback matched the product merge.",
+    "Production build and deployment workflow 47403113951 passed for this product commit.",
+    "Actual live Pages Chromium smoke and published helper/recovery checks passed in the deployment job.",
+    "Public native ZIP and nested wheel passed CRC; all 104 runtime modules matched the reviewed candidate.",
+    "A clean installation of the actual published wheel passed the fresh native CLI ready/withheld smoke; historical work bytes remained unchanged."
+  ],
+  "native_zip_url": "https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/downloads/mplpb-native.zip",
+  "native_zip_sha256": "81ecc440b67df723d0f83985f77b4d816b652eb3f0a7f5b9816cdb0e87341e60",
+  "wheel_sha256": "30c97767e232ba0c0a5d1fb21a109cff721d5574eabc362b3bfa2342fa695aff",
+  "native_observed_at": "2026-12-04T19:08:00Z",
+  "verification_script_sha256": "02e53d01d432185bb125e0eb13256f3adc75f5faf6dff205943655c5433fcccd",
+  "production_workflow_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47403113951",
+  "scoped_limit": "Native work-system host operation; the live browser checks verify deployed-site health, not a browser work-store UI. Fixed-state software fixtures do not establish blind model performance, future readiness, atomicity or crash recovery.",
+  "history_and_holds": [
+    "Original Mnemosyne remains closed.",
+    "Asclepius Note 0078 Turns 12-14 remain NOT_RUN; no restart or regrade.",
+    "PR 241 live subjects, key, judging and reveal remain held.",
+    "Original Betty and Al setup stops, first outcomes and separate retests remain intact."
+  ],
+  "next_owner": "Mitchell: release is verified; no next experiment, Betty assignment or user action is required.",
+  "packet_scope": "Al release receipt and exact published native binary, not a full product source distribution. The Al coordination branch is not the product runtime; use the pinned product/main commit or native download."
+}
