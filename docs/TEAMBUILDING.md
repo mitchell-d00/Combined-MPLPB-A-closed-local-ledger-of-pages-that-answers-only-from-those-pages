@@ -1,6 +1,6 @@
 # TeamBuilding
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
@@ -377,6 +377,56 @@ session with the same repo link and role name. Use the latest relevant PR
 report and check its pin before continuing. If you want to resume a specific
 past cycle, send that PR link with the role name.
 
+## Frozen Tartarus: turn-based handoffs
+
+**Frozen Tartarus** is Mitchell’s mnemonic name for two related handoff
+branches: ordinary draft evidence/review and staged blind packets. It is a
+technique within Tartarus and TeamBuilding, not a new cast member or runtime.
+Read the [turn guide and pinned precedents](FROZEN_TARTARUS.md) and
+[machine-readable history](../.well-known/frozen-tartarus-examples.json).
+
+**Al starts → Betty → the recipient named for that turn → back to Betty or Al.**
+Al proposes the sequence and release conditions. Mitchell authorizes its scope.
+Betty performs the authorized step, verifies the prerequisites, and releases
+only that step’s approved packet. The next turn may belong to a fresh test
+instance, a judge, Al for the next PR packet, or another named role. Every cast
+member, including a temporary instance, returns a copy-ready prompt headed
+**Give this to [exact next recipient]**. There is no fixed subject/judge loop
+and no automatic agent-to-agent relay.
+
+Al or the designated custodian retains unreleased instructions and future
+packets. Neither the full blind plan nor the next step’s held content belongs
+in the public draft before its authorized release. Record approved stage
+commitments, releases, acknowledgments and locks with separate timestamps.
+A SHA-256 verifies bytes; keeping the ZIP in approved custody controls when
+those bytes become available. A hash is not encryption or access control.
+Existing authorization can cover several conditional turns; ask Mitchell
+explicitly when the proposed action exceeds it. Al’s proposal and a recipient
+label grant no new authority.
+
+## Preferred handoff: one draft PR link
+
+Mitchell’s preferred handoff for completed nonblind implementation, evaluation
+and diagnostics is a draft PR. Betty publishes or updates the relevant draft
+with its report, exact candidate/head pins, original first outputs and a
+SHA-256 manifest. One evidence ZIP plus the report and manifest is sufficient;
+keep the frozen originals and all first failures unchanged.
+
+Betty returns the PR URL, full commit and evidence path. Mitchell relays that
+link and his direction. Al retrieves the committed evidence directly and
+reports what was read, hash-verified, replayed or still unavailable. The normal
+handoff does not require Mitchell to download and upload each file between
+chats. If publication is blocked, retain the local result and report the
+blocker; a single archive is the fallback when needed.
+
+New task prompts should include this draft publication scope by default.
+An explicit local-only task or private/blind custody instruction overrides the
+preference; the preference never authorizes disclosure of held keys,
+unrevealed packets or private material. Publish only approved nonblind
+artifacts or permitted neutral receipts. A draft is a review handoff, not
+authorization to rerun, repair, merge, deploy or release. Blind work uses the
+[staged draft handoff](#preferred-blind-handoff-staged-draft-pr) below.
+
 ## Betty’s PR report to Al
 
 The live PR report is the last state Betty actually applied. Update the
@@ -417,9 +467,63 @@ a reviewer was blinded. Public strategic review alone leaves independent
 semantic adjudication unmeasured.
 [Thespian proposal and browser workflow](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/93)
 
+### Preferred blind handoff: staged draft PR
+
+Mitchell also prefers a draft PR as the Git-pinned ledger for blind handoffs.
+The draft carries the current stage and a note saying **who receives which
+exact link next**. The human relays that link and direction; participants fetch
+the approved packet themselves when their tools and access permit. Use one
+relevant study draft with distinct, immutable stage pins. Retain every first
+return and failed or blocked attempt.
+
+| Stage | Recipient and allowed material | Advance only after |
+| --- | --- | --- |
+| Frozen setup | Runner/custodian; public draft exposes only approved protocol and commitments | Inputs, criterion, roles, custody and budgets are frozen |
+| Subject release | Named fresh subject; its assigned questions, eligible evidence, neutral instructions and return template | Assigned packet/hash verified and release recorded |
+| First-return lock | Runner/custodian; exact original return bytes and separate hashes | Assignment and original bytes verify; seal read back |
+| Judge release | Named fresh judge; neutral-labelled sealed returns, approved evidence, frozen rubric/key and score template | All required subject returns are sealed |
+| Score lock | Runner/custodian; exact first score, hashes and readback receipt | Required judges are sealed; no judge sees another’s unreleased score |
+| Authorized reveal | Audience named in Mitchell’s reveal direction; only the approved mapping/results | Separate reveal authorization and required seals verified |
+
+For each handoff, put a short stage card in the draft report:
+
+- Run/stage ID, release status, sender, intended recipient and next owner.
+- Exact full commit and packet/artifact path or approved custody link, with SHA-256.
+- Allowed reads and what remains withheld; the prior return/score seal that permits advancement.
+- UTC release observation time, recipient acknowledgment/verified readback time, and return/score lock time when they actually occur.
+- Git commit identity/date and available GitHub push, PR or workflow timestamps as separate provenance records. Do not invent an unavailable timestamp or treat a locally set Git date as an independently certified exposure time.
+
+The preferred method uses Git/PR records to make stage order and release timing
+inspectable. Record release when the approved packet becomes available to its intended
+recipient. A published link alone does not prove packet availability,
+recipient acknowledgment or execution. Record those receipts separately. The
+recipient-facing link should resolve to the exact stage, not a moving latest
+head that may later contain additional material.
+
+Publish only material approved for that stage and audience. A public draft’s
+recipient label does not restrict repository access. Held keys, arm mapping,
+private references and unreleased returns/scores remain in approved custody
+until their protocol and release authorization allow disclosure. A later
+commit cannot make an earlier public secret blind again. If the transport
+relies on eyes-closed instructions, state that procedural limit; do not call
+it enforced isolation. Verify any actual access-control claim separately.
+
+#### Earlier Tartarus precedent
+
+[Draft #188](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/188)
+records a frozen GitHub-readable draft before subject access, sealed first
+returns, a neutral judge handoff, the [version 3 score lock](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/76b8d1c6960a01df92d2aa309e06d87f1529b9e1/evaluation/sweeps/phrase-eye-room-to-save-read/BETTY_NOTE.md),
+and a later separately authorized [version 4 reveal](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/4883ea8fded575689eed5792a5088c548644146e/evaluation/sweeps/phrase-eye-room-to-save-read/REVEAL-RECEIPT.json).
+The draft published commitments and permitted results while original score
+ZIP, judge key, raw returns and logs retained their private custody.
+[Draft #212](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/212)
+also records public setup alongside owner-only subject/dummy payload references.
+This establishes the historical draft-ledger pattern; it does not claim every
+held payload was publicly committed or that a new blind run occurred here.
+
 ### Blind Tartarus across separate sessions
 
-Use the **two-ZIP attachment relay** when a fresh subject or judge works in a
+Keep the staged draft as the ledger. Use the **two-ZIP attachment relay** when a fresh subject or judge works in a
 separate instance. Mitchell carries the files between chats. The two ZIPs name
 the outbound subject and judge packets. Each recipient packages its own return
 in a separate ZIP. The fresh instances work from attachments and their own
