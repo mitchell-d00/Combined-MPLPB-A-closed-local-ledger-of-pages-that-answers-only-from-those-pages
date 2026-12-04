@@ -52,6 +52,7 @@ def _apply(state, event):
     p, kind = event['payload'], event['type']
     if kind == 'initialize':
         state['authority_hash'], state['corpora'] = p['authority_hash'], p['corpora']
+        state['workspace_id'] = digest(event)
     elif kind == 'assign':
         old = state['seats'].get(p['seat'])
         if old and state['instances'][old['instance']]['ended_at'] is None:
@@ -812,6 +813,7 @@ class WorkStore:
             receipt = {'id': uuid.uuid4().hex, 'action': id, 'action_revision': expected_revision,
                        'answer_supported':False,'content_truth_verified':False,
                        'instance': actor['instance'], 'seat': actor['seat'], 'fence': actor['fence'],
+                       'profile': actor['profile'],
                        'status': 'started', 'validation': {}, 'artifact_hash': None,
                        'task': action['payload']['task'], 'task_revision': action['payload']['task_revision'],
                        'input_pins': dict(state['records'][action['payload']['task']]['dependencies'], **action['dependencies'])}
@@ -933,6 +935,9 @@ class WorkStore:
                 'content_truth_verified':False,'external_world_verified':False,'basis':'host_declared'}
             if storage is not None:
                 observation['local_storage'] = storage
+                if execution['status'] == 'passed' and execution.get('profile'):
+                    from .mnemosyne import storage_binding
+                    observation['readiness_binding'] = storage_binding(state, execution, storage)
             self._append(db,state,'external_receipt',{'external_receipt':observation},'host',operator_seconds,'measured')
             return copy.deepcopy(observation)
 
@@ -953,6 +958,17 @@ class WorkStore:
             return {'receipt_id':receipt_id, 'status':status, 'current':current,
                     'answer_supported':False, 'external_world_verified':False,
                     'notice':'Current local byte comparison only; no delivery, human reading or completion proof.'}
+
+    def current_output_report(self, authority, *, execution_receipt_id, storage_receipt_id):
+        """Observe current output readiness without appending to the work history."""
+        from .mnemosyne import current_output_report
+        with self._transaction() as (_, state):
+            self._host(state, authority)
+            M.identifier(execution_receipt_id)
+            M.identifier(storage_receipt_id)
+            result = current_output_report(self, state, execution_receipt_id, storage_receipt_id)
+            result['observed_at'] = self.clock()
+            return result
 
     def audit(self, authority, checkpoint=None):
         with self._transaction() as (db, state):
