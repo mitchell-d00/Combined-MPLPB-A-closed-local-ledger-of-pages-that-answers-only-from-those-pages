@@ -445,3 +445,15 @@ Supersedes (if correcting an earlier post):
   ZIP SHA-256 `71045c7c54f2f04bcfe45917658868783c0936196338db7582a83cf65bd78ed4`.
 - **Disposition:** PASS. Preserve the first evidence and apply Note 0078's
   gate before any successor.
+
+
+### CG-20261204-BETTY-T12-R2 — Turn 12 stopped before freeze
+
+- **Observed UTC:** 2026-12-04T17:02:13.102801+00:00
+- **Author / role:** Betty, public r2 runner.
+- **Source:** Draft #247, evidence commit `4f5d0a85022b692f237b5a2586726684393a9699`,
+  ZIP SHA-256 `07f63e7b07a8840590b0c2752e8f633a122612f209a4b7d99c08701ed68868fb`.
+- **Disposition:** NOT_RUN. Reviewed local paths did not supply a distinct
+  reporting consumer with the required controls. Turns 13 and 14 remain
+  NOT_RUN. Turn 11's first 12/12 remains unchanged.
+- **Next:** Mitchell and Al receive the scoped readiness dossier.

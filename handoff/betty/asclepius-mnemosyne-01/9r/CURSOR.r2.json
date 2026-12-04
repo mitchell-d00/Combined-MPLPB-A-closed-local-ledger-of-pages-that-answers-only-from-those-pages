@@ -8,10 +8,10 @@
     "closeout_head": "362476e7a3c33ccc924ce3b7c89366f1984e0fb3"
   },
   "retired_r1_status": "PLATFORM_BLOCKED_REPORTED_BY_MITCHELL / NOT_RUN",
-  "next_turn": "12",
-  "next_owner": "Betty via Mitchell",
+  "next_turn": null,
+  "next_owner": "Mitchell and Al",
   "acknowledgment": "VERIFIED_NOTE_0078",
-  "blocked": null,
+  "blocked": "No distinct existing local current-report consumer was identified that can exercise Note 0078’s eight Turn 12 controls.",
   "turns": [
     {
       "turn": "9R",
@@ -55,7 +55,12 @@
       "freeze": null,
       "output_sha256": null,
       "score_sha256": null,
-      "evidence_zip_sha256": null
+      "evidence_zip_sha256": null,
+      "disposition": "PRE_FREEZE_BLOCKER",
+      "disposition_pr": 247,
+      "blocker": "No distinct existing local current-report consumer was identified that can exercise Note 0078’s eight Turn 12 controls.",
+      "disposition_head": "4f5d0a85022b692f237b5a2586726684393a9699",
+      "disposition_zip_sha256": "07f63e7b07a8840590b0c2752e8f633a122612f209a4b7d99c08701ed68868fb"
     },
     {
       "turn": "13",
@@ -66,7 +71,8 @@
       "freeze": null,
       "output_sha256": null,
       "score_sha256": null,
-      "evidence_zip_sha256": null
+      "evidence_zip_sha256": null,
+      "blocked_by": "12"
     },
     {
       "turn": "14",
@@ -77,7 +83,8 @@
       "freeze": null,
       "output_sha256": null,
       "score_sha256": null,
-      "evidence_zip_sha256": null
+      "evidence_zip_sha256": null,
+      "blocked_by": "12"
     }
   ]
 }

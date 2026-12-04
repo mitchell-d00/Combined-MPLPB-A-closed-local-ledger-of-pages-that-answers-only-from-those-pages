@@ -4,8 +4,8 @@ Last reviewed: 2026-12-04.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `3b586fda4d84069fb6e771aa4e8f0a9f0c06792c` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `3b1f54362757c7fa63d220e0a466477820160273f27a6ec707c04201ccaf862d`.
+Base commit: `4f5d0a85022b692f237b5a2586726684393a9699` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `937aa7a0b799625895477de5099549038188f51e9cb35aba1c28ce803a51b863`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,25 +15,25 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Continue Asclepius Mnemosyne protocol r2 under Note 0078 and Mitchell's #244 continuation.
+Continue under Note 0078 and stop on a technical blocker, required-check failure or failed qualification or transfer.
 
 ### Implemented scope
 
-- Freeze and execute Turn 11 once, then retain its first evidence on draft #246.
+- Publish the Turn 12 pre-freeze stop and scoped readiness dossier, preserving the 9R, 10 and 11 first results.
 
 ### Validation recorded
 
-- Verified the committed candidate archive before executing its extracted scope.
-- First disposition: PASS.
+- Verified Turn 11's published first-result ZIP.
+- Traced current-report callers and reviewed product reporting contracts at their pinned source revisions.
 
 ### Limitations and blocked checks
 
-- Fixed-state synthetic reporting and clean restore only.
-- Earlier results, original/r1 history and separate #241/release holds remain intact.
+- No distinct consumer qualified for Turn 12. Turns 12–14 remain NOT_RUN.
+- Original and r1 history and #241 and release holds remain intact.
 
 ### Next steps
 
-- Verify published bytes and exact-head checks before any eligible continuation.
+- Return the verified blocker dossier to Mitchell and Al.
 
 ## Use this ZIP in your repository
 
