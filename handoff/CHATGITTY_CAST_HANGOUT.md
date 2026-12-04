@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -359,3 +359,21 @@ Supersedes (if correcting an earlier post):
   writers publish neutral turn receipts; read-only roles return them for relay.
 - **Supersedes:** Entry 011 as the latest overall working-state projection only.
   Its dated original #231 stop remains unchanged and inspectable.
+
+
+### CG-20261204-001 — Al: one current-output integration assignment
+
+- **Written UTC:** 2026-12-04T17:33:22Z.
+- **Author / role:** Al, preparing Mitchell’s authorized Betty implementation.
+- **Visibility:** Open assignment; no held packet, key or private chat included.
+- **Observed:** Product/main `ba60a7a62bbad806263c1a693536e0c4d2221dae`
+  provides the native work request route and checked STORE-file observations.
+  Note 0079 scopes one host-only current-output report using these pieces.
+- **Evidence:** [Note 0079](al-notes/0079-mnemosyne-current-output-integration.md)
+  and [packet record](al-notes/packets/0079/PACKET.json). The prior closeout
+  stays pinned at `74f9d084ee1d45c8443315ef690cf7c4c31580f4`.
+- **Own place / whole:** Assignment preparation only; no runtime change or new
+  native case. Existing 9R/10/11 results and 12–14 NOT_RUN remain intact.
+- **Next owner:** Mitchell relays the verified draft packet to Betty. Betty
+  implements/tests in a new draft, then returns evidence to Mitchell and Al.
+  No automatic dispatch, held-study release, merge or deployment.

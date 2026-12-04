@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-04.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -100,3 +100,20 @@ visibility before loading the board; no held material belongs here.
 The canonical notes publication is pinned at
 `ad12821a36d15836501f4c016f98ab4282844c20`. This main-based infrastructure
 copy imports public coordination only, not Betty's lab code or experiments.
+
+
+## Current integration assignment — 2026-12-04
+
+[Note 0079](0079-mnemosyne-current-output-integration.md) gives Betty the
+small product integration Mitchell requested: a host-only native work-system
+report that checks the current saved output and its linked supporting records
+before returning ready. The existing request command is the actual consumer.
+The [packet record](packets/0079/PACKET.json) identifies the checksum-bound
+assignment ZIP; implementation and integration checks remain NOT_IMPLEMENTED
+and NOT_RUN until Betty publishes their retained evidence.
+
+The original Mnemosyne sprint remains closed. The Asclepius r2 closeout at
+`74f9d084ee1d45c8443315ef690cf7c4c31580f4` retains 9R 8/8, 10 10/10,
+11 12/12 and the prerequisite stop before Turn 12; 12–14 remain NOT_RUN.
+This assignment creates a consumer candidate for later review, not a restart
+or regrade. The dated December 3 projection above remains historical.
