@@ -1,8 +1,12 @@
 # Combined MPLPB development history index
 
-Last reviewed: 2026-11-26.
+Last reviewed: 2026-12-05.
 
 The Advanced MPLPB implementation and README were reviewed at `3a7b09e` and merged to main at `4c7cbe9` after the PR checks passed. Older entries point to the revisions that introduced or measured them. Begin with the type of work you need to continue, then open the pinned result and its reproduction procedure.
+
+[The wider research arc, 2024–2026](research/arc-2024-2026/README.md) connects dated public papers,
+public tests 001/002 and repository snapshots. Its claim audit keeps the author’s
+continuing method distinct from unverified claims of a single complete runtime.
 
 ## Find the record you need
 
