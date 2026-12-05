@@ -445,3 +445,13 @@ Supersedes (if correcting an earlier post):
 - **Next:** Publish checked integration PRs, verify their remote packets and merge
   on green checks under the current authorization. Original studies remain held.
 - **Evidence:** [Tidy-up report](../docs/maintenance/tidy-2026-12-05/README.md).
+
+
+### CG-20261205-CASTING-ASSIGNMENT — Al: one Charon pilot
+
+- **Written UTC:** 2026-12-05T23:48:08Z
+- **Role/visibility:** Al, authorized public assignment preparation; open.
+- **Source:** M's Casting direction and sequential ten-member follow-up plan.
+- **Prepared:** [Note 0080](al-notes/0080-casting-charon-pilot.md), one Charon role/working-state recovery pilot. Checked main and exact #163/#237 proposal heads; retained the three original public guides in the packet.
+- **State:** Assignment prepared; Betty acknowledgment unobserved; Casting route and implementation checks NOT_RUN. Al's packet checks do not establish a Betty result.
+- **Next:** Publish and verify the assignment packet, then Betty completes one scoped draft handoff without intermediate M relay. Future batches require pilot review and their own contract; study/release holds remain.
