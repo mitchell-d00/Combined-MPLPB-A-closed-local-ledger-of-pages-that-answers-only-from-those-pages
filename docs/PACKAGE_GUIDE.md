@@ -1,6 +1,6 @@
 # Combined MPLPB — how the pieces connect
 
-Last reviewed: 2026-11-22.
+Last reviewed: 2026-12-05.
 
 Combined MPLPB is a local evidence and work system. Its deterministic core checks what eligible source text supports. Other modules preserve originals, propose relationships for review, keep conversation and work history, and authorize covered actions. Optional acquisition and model assistance have their own dependencies.
 
@@ -15,6 +15,16 @@ interpretation and a supported answer are different results.
 Research status: attributable engineering contribution and technical case study,
 still being tested. The combination may be distinctive; it is not proven
 world-first. Independent historical semantic accuracy remains unestablished.
+
+## Shipped modular components
+
+Nabu is the public hub for shipped modular components. Choose a cast role,
+tool, game or method and adopt as much or as little as needed, with each
+component’s documented prerequisites. Combined MPLPB demonstrates the full
+system being used to build and maintain MPLPB under human direction.
+Names and illustrations are memory aids; every named entry is paired with
+its literal function. [User Comfort Map and engineering choices](USER_COMFORT_MAP.md).
+
 
 ## How sources, answers and actions connect
 
