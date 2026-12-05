@@ -4,8 +4,8 @@ Last reviewed: 2026-12-05.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `90716050e26e71323883589a91c862522ce3a6cc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `16f3d8260ca660831b4022776455a1c9f5bca3315a4a743a96b8387b675557cc`.
+Base commit: `e17e1b47c936708e5fc61c645fd3fb83e3c3ecfb` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3352a4d27582cf51ea71de55460c90b37a19c03c9783458bcfeaddb8cc1095d8`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,31 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Merge it they look good I examine on outside
-Also check for unmerged loose ends we will do a single tidy up too
+Make it explicit
+Outsid3 got confused and saw it as mplpb not ran and make it explicit oocc was tested a# it’s public prompt human set no public code has been released by Ben
+A bare “NOT_RUN” without naming the system and test type can be misread as applying to MPLPB’s own suite. The records distinguish them: MPLPB’s native tests are reported as executed and passing; the matching native OOCC arm remains unavailable due to lack of released runnable code. The clarification in that chat is accurate on the evidence.
 
 ### Implemented scope
 
-- Merge the verified arc in both repositories, then consolidate the three completed public documentation/evidence drafts and their two B-Tests mirrors in one tidy-up per repository.
-- Preserve the frozen paper, arc and research-principle packet bytes; reconcile guide insertions and refresh current coordination/maps/indexes.
-- Record the complete open-PR inventory, distinguishing included work, retained research checkpoints and older tasks needing separate review.
+- Make comparison statuses explicit by system, test type, pin and observation in MPLPB, B-Tests and Nabu.
+- Separate historical executed public OOCC/CAD instruction trials and native MPLPB results from unavailable native Gelhaus controller execution, new C5 prompt proposals and the 34-family roadmap.
+- Preserve original papers, source logs, first failures, labels and grades; publish a shared verification packet with exact original evidence pins.
 
 ### Validation recorded
 
-- Prior arc heads passed all 13 MPLPB and 5 B-Tests check runs before merge; published merged-main archive readbacks verified unchanged ZIP and all member hashes.
-- Integration imports original source deltas from pinned drafts and retains frozen packet bytes. Candidate and hosted validation are recorded in the integration receipt.
+- Inspected the canonical B-Tests scope and machine inventory, native comparison procedure, retained 887-test log and 7-probe before/after result record.
+- No new historical suite or model/native OOCC experiment run; candidate documentation and packet checks follow in the publication receipt.
 
 ### Limitations and blocked checks
 
-- Open-PR metadata inventory is not a complete source audit of all historical work.
-- 76 research checkpoints and 10 older public tasks remain open; this cleanup does not release studies or execute old plans.
-- Hosted checks on the new integration candidate and remote readback remain publication gates; no new experiment is authorized.
+- 887 is a dated reported development-suite count at cc21ce300b5ec228c07fc77a149804fba6c89792, not today’s test total or an independent accuracy metric.
+- Recorded unavailability concerns native Gelhaus OOCC/CAD and authorized state/readback access for these evaluations. Public MPLPB benchmark drivers and reported cloud workflow are separate artifacts.
+- The separate unexecuted C5 proposal and other held/native/human studies retain their own NOT_RUN statuses.
 
 ### Next steps
 
-- Verify combined documentation, inventories, unchanged archives and repository requirements.
-- Publish the two integration PRs, verify their exact remote packets and merge after green required checks under the user’s current authorization.
-- Return merge pins, exact conclusions and remaining queue.
+- Run packet verification and repository-required documentation checks, then publish review drafts and remote-readback receipts.
+- Publish the bounded Nabu scope clarification and return exact pointers without relabelling historical results.
 
 ## Use this ZIP in your repository
 

@@ -36,7 +36,7 @@ its literal function. [User Comfort Map and engineering choices](docs/USER_COMFO
 
 MPLPB freezes the test inputs, expected outcomes, and code revision. It verifies exact citations and reads back effects separately. First failures stay visible alongside repairs and reruns.
 
-[Nisaba’s reader guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/) · [McPhetridge Method](docs/research/mcphetridge-method/README.md) · [Research arc, 2024–2026](docs/research/arc-2024-2026/README.md) · [B-Tests harness and papers](https://github.com/mitchell-d00/B-Tests)
+[Nisaba’s reader guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/) · [McPhetridge Method](docs/research/mcphetridge-method/README.md) · [Research arc, 2024–2026](docs/research/arc-2024-2026/README.md) · [B-Tests harness and papers](https://github.com/mitchell-d00/B-Tests) · [Comparison status by system](docs/COMPARISON_STATUS_GUIDE.md)
 
 ## What can I do today?
 

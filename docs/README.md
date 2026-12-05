@@ -26,6 +26,8 @@ being tested, not proven world-first.
 [User Comfort Map](USER_COMFORT_MAP.md): shipped modular components, literal
 functions, memory aids and the full-system MPLPB demonstration.
 
+[Comparison status by system and test type](COMPARISON_STATUS_GUIDE.md) separates executed public OOCC/CAD instruction trials and native MPLPB tests from the unavailable native Gelhaus controller comparison.
+
 ## Three entry areas
 
 Start with [MPLPB](MPLPB.md), [Experimental Lab](EXPERIMENTAL_LAB.md), or

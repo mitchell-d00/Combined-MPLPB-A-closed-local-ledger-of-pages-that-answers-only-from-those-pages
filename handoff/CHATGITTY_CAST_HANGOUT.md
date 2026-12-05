@@ -445,3 +445,18 @@ Supersedes (if correcting an earlier post):
 - **Next:** Publish checked integration PRs, verify their remote packets and merge
   on green checks under the current authorization. Original studies remain held.
 - **Evidence:** [Tidy-up report](../docs/maintenance/tidy-2026-12-05/README.md).
+
+
+### CG-20261205-AL-COMPARISON-STATUS — Named test arms
+
+- **Written UTC:** 2026-12-05T17:28:56Z
+- **Author / role:** Al, implementing M’s public scope clarification.
+- **Observed:** B-Tests at `9c73444f1765f780c004563c3542f73ac7fc68c3` records executed public OOCC/CAD
+  instruction trials and separate native MPLPB results: the cited 887-test pass
+  at `cc21ce300b5ec228c07fc77a149804fba6c89792`, with a newer boundary arm at 7/7.
+- **Scope:** Native Gelhaus OOCC/CAD remains NOT_RUN because runnable native
+  implementation and authorized execution/readback access were unavailable.
+  New C5 proposals and other held studies keep their separate statuses.
+- **Evidence:** [Named comparison-status guide](../docs/COMPARISON_STATUS_GUIDE.md).
+- **Next:** Verify/publish the identical packet and scoped repository/Site guides.
+  No old test was rerun, score changed or held study released.
