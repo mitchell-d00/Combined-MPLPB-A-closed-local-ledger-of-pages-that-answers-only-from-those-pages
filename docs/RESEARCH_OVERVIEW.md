@@ -82,3 +82,15 @@ scores and frozen protocols keep their original wording and scope. See the
 [B-Tests paper/evidence catalog](https://github.com/mitchell-d00/B-Tests/tree/main/docs/papers),
 [full environment](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/COMBINED_MPLPB.md),
 and [method paper](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/research/mcphetridge-method/README.md).
+
+
+## Comparison status belongs to the named arm
+
+Gelhaus’s public OOCC/CAD instructions were tested as a prompt treatment.
+McPhetridge’s native MPLPB software was executed separately; the cited historical
+pin passed 887 native tests and its newer boundary arm met 7/7 criteria.
+The matching native Gelhaus OOCC/CAD arm remained `NOT_RUN` because runnable
+implementation and authorized execution/readback access were unavailable.
+That label does not describe MPLPB’s completed native suite. The newly prepared
+C5 prompt trial and other proposed or held studies retain their own statuses.
+[Read system, test type, status and exact source pins](COMPARISON_STATUS_GUIDE.md).
