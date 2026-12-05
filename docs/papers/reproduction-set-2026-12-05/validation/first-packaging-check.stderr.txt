@@ -1,0 +1,57 @@
+Traceback (most recent call last):
+  File "/workspace/paper-evidence-build/papers-and-evidence-2026-12-05/verify.py", line 127, in <module>
+    main()
+  File "/workspace/paper-evidence-build/papers-and-evidence-2026-12-05/verify.py", line 122, in main
+    software(work, report['checks'])
+  File "/workspace/paper-evidence-build/papers-and-evidence-2026-12-05/verify.py", line 104, in software
+    run(['-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_sorter*.py', '-v'],
+  File "/workspace/paper-evidence-build/papers-and-evidence-2026-12-05/verify.py", line 75, in run
+    raise RuntimeError(label + '\n' + p.stdout[-3000:] + p.stderr[-3000:])
+RuntimeError: pinned-sorter-regression-tests
+_stages_are_inspectable_without_resolving_identity_or_authority (test_sorter.SorterTests.test_stages_are_inspectable_without_resolving_identity_or_authority)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/paper-evidence-1k7a4g9i/shamash/tests/test_sorter.py", line 213, in test_stages_are_inspectable_without_resolving_identity_or_authority
+    self.fixtures();limits=S.limits_for()
+    ^^^^^^^^^^^^^^^
+  File "/tmp/paper-evidence-1k7a4g9i/shamash/tests/test_sorter.py", line 33, in fixtures
+    for path in FIXTURES.iterdir():self.put(path.name,path.read_bytes())
+                ^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1056, in iterdir
+    for name in os.listdir(self):
+                ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/paper-evidence-1k7a4g9i/shamash/tests/fixtures/sorter'
+
+======================================================================
+ERROR: test_sorter_excerpts (unittest.loader._FailedTest.test_sorter_excerpts)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_sorter_excerpts
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/tmp/paper-evidence-1k7a4g9i/shamash/tests/test_sorter_excerpts.py", line 8, in <module>
+    from tools.ledger_ui import App
+  File "/tmp/paper-evidence-1k7a4g9i/shamash/tools/ledger_ui.py", line 38, in <module>
+    from tools import conversation_continuity as CC
+  File "/tmp/paper-evidence-1k7a4g9i/shamash/tools/conversation_continuity.py", line 4, in <module>
+    from tools import conversation_engine as CE, conversation_branches as B, chat_language_graph as LG
+  File "/tmp/paper-evidence-1k7a4g9i/shamash/tools/chat_language_graph.py", line 10, in <module>
+    RAW=PATH.read_bytes()
+        ^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/paper-evidence-1k7a4g9i/shamash/resources/chat_language_graph.json'
+
+
+----------------------------------------------------------------------
+Ran 43 tests in 1.005s
+
+FAILED (errors=13)
+

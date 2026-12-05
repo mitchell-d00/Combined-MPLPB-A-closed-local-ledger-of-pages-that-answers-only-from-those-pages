@@ -4,8 +4,8 @@ Last reviewed: 2026-12-05.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `4483fbac91a28e4882484c9fece6f6e6a30a3041` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `4a5fb7d323a017f13c6adf88f3b77cc2aae15f0fe652a5f173f3eeb2415e2873`.
+Base commit: `90716050e26e71323883589a91c862522ce3a6cc` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `16f3d8260ca660831b4022776455a1c9f5bca3315a4a743a96b8387b675557cc`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,35 +15,31 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Search web back it up with repos and time stamps make an arc package in b test and mplpb
-Public mplpb test 001 & 002 search it
-Use my google scholar
-My medium is early stuff too and Phil
-My arc and even the arc everything I do is the method it’s just how I think and 2024 - today I’m formalizing it and empirically grounding it
-Just as mplpb is a microcosm of it in code
+Merge it they look good I examine on outside
+Also check for unmerged loose ends we will do a single tidy up too
 
 ### Implemented scope
 
-- Publish an identical, source-linked 2024–2026 research arc package in Combined MPLPB and B-Tests, with papers/source snapshots, dates, claims, bibliography and offline verification.
-- Make the continuing engineering method explicit: retained evidence, conditional outcomes, seam tests, diagnostic failures, self-application and test plus regression; separate prompt requests from bounded code mediation.
-- Preserve all historical papers, grades and custody. Keep source/date discrepancies and unsuccessful preparation attempts visible.
+- Merge the verified arc in both repositories, then consolidate the three completed public documentation/evidence drafts and their two B-Tests mirrors in one tidy-up per repository.
+- Preserve the frozen paper, arc and research-principle packet bytes; reconcile guide insertions and refresh current coordination/maps/indexes.
+- Record the complete open-PR inventory, distinguishing included work, retained research checkpoints and older tasks needing separate review.
 
 ### Validation recorded
 
-- Fresh outer ZIP extraction passed CRC, all 57 manifest file hashes and 388 member hashes across 12 retained source archives.
-- Offline parser replay matched all 193 captured Scholar entries; the complete public account inventory contained 53 repositories. Linked 34 sources and 32 dated events; reviewed 15 claim dispositions.
-- Negative byte-change control rejected the modified README. All 12 native source archives remain byte-identical to those in the retained failed first package.
+- Prior arc heads passed all 13 MPLPB and 5 B-Tests check runs before merge; published merged-main archive readbacks verified unchanged ZIP and all member hashes.
+- Integration imports original source deltas from pinned drafts and retains frozen packet bytes. Candidate and hosted validation are recorded in the integration receipt.
 
 ### Limitations and blocked checks
 
-- Selected dated witnesses and source audit; not independent scientific replication, a day-by-day activity log or proof of one universally gated runtime.
-- Several original archive downloads and direct Medium retrievals returned 403. Accessible metadata, public text compilations and captured source roles are distinguished.
-- No new model, physics or held-study trials; no old grade changes. Hosted CI and remote readback are separate publication checks.
+- Open-PR metadata inventory is not a complete source audit of all historical work.
+- 76 research checkpoints and 10 older public tasks remain open; this cleanup does not release studies or execute old plans.
+- Hosted checks on the new integration candidate and remote readback remain publication gates; no new experiment is authorized.
 
 ### Next steps
 
-- Run documentation, handoff, Gremlin, Chronos and repository checks; publish matching draft PRs and verify the remote ZIP at each full commit.
-- Return exact-head hosted conclusions and the pinned next-review prompt. Merge, release and deployment remain separate decisions.
+- Verify combined documentation, inventories, unchanged archives and repository requirements.
+- Publish the two integration PRs, verify their exact remote packets and merge after green required checks under the user’s current authorization.
+- Return merge pins, exact conclusions and remaining queue.
 
 ## Use this ZIP in your repository
 

@@ -393,3 +393,55 @@ Supersedes (if correcting an earlier post):
 - **Next:** Publish matching draft packets in Combined MPLPB and B-Tests; read back
   their exact bytes and report hosted checks separately. No new model/physics trials,
   historical regrades, merge, release, deployment or held-study change.
+
+
+
+### CG-20261204-MODULES — Al: shipped-module and literal-function distinction
+
+- **Written UTC:** 2026-12-04T19:54:33Z.
+- **Role:** Authorized public documentation implementation.
+- **Source:** Mitchell’s explicit modular-hub and naming clarification.
+- **Applied:** Nabu is the hub for selectively adoptable shipped components;
+  Combined MPLPB demonstrates the full system being used to build MPLPB.
+  Names are memory aids paired with literal functions and artifact/status
+  records. See [the map](../docs/USER_COMFORT_MAP.md) and
+  [change record](modular-hub-literal-functions/CHANGE-RECORD.json).
+- **Checked:** 74 Nabu project pages, 18 cast records and 14 existing tests.
+  Site deployment remains pending at this source freeze; follow the final PR
+  receipt for the deployed version. No new study, runtime grant or regrade.
+
+
+
+### CG-20261205-PAPER-EVIDENCE — Papers beside runnable public records
+
+- **Observed UTC:** 2026-12-05T12:02:07.405151+00:00
+- **Actor:** Al, authorized paper/evidence packaging and publication.
+- **Scope:** Four supplied editions plus two retained OOCC reviews; public pinned sources, original RWE ZIP and offline runner. Same bytes mirrored to B-Tests.
+- **Artifact:** `docs/papers/papers-and-evidence-2026-12-05.zip`; SHA-256 `ee8b587e817e6ee41af7bf1feeb4332d72b9dbced31f4e97a30803795e066b2b`.
+- **Observed:** Fresh-extraction checks passed. Both first packaging failures retained. The 8,001 case is code, not an original ZIP. No historical grade, private material or study hold changed.
+- **Next:** Publish both drafts, verify remote bytes, then Mitchell/Al review; merge/release not claimed.
+
+
+
+### CG-20261205-RESEARCH-PURPOSE — Claims answerable to evidence
+
+- **Observed UTC:** 2026-12-05T12:45:33.831419+00:00
+- **Actor:** Al, M-directed research documentation.
+- **Instruction:** Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.
+- **Applied:** Canonical `docs/RESEARCH_OVERVIEW.md`, research goals, discovery JSON and overview/method entry points. B-Tests and Nabu use the same principle.
+- **Scope:** Documentation/content only. Historical papers, original outcomes and held studies remain unchanged.
+- **Next:** Validate and publish the focused documentation drafts and the matching public Nabu content.
+
+
+### CG-20261205-AL-TIDY — Research documentation integration
+
+- **Written UTC:** 2026-12-05T14:31:24Z
+- **Author / role:** Al under Mitchell’s merge and tidy-up direction.
+- **Observed:** The arc merged after 13 MPLPB and 5 B-Tests exact-head passes.
+  The open queue held three more completed public packages and two B-Tests mirrors.
+- **Scope:** Consolidate those guides and unchanged evidence packets, reconcile
+  navigation and refresh generated records. The complete public PR inventory
+  distinguishes 76 retained research records from 10 older tasks needing review.
+- **Next:** Publish checked integration PRs, verify their remote packets and merge
+  on green checks under the current authorization. Original studies remain held.
+- **Evidence:** [Tidy-up report](../docs/maintenance/tidy-2026-12-05/README.md).
