@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-05.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -374,3 +374,13 @@ Supersedes (if correcting an earlier post):
   historical outcome.
 - **Next:** Mitchell and Al receive the implementation draft and remote
   readback. Original, r1 and Note 0078 history remain intact.
+
+
+### CG-20261205-PAPER-EVIDENCE — Papers beside runnable public records
+
+- **Observed UTC:** 2026-12-05T12:02:07.405151+00:00
+- **Actor:** Al, authorized paper/evidence packaging and publication.
+- **Scope:** Four supplied editions plus two retained OOCC reviews; public pinned sources, original RWE ZIP and offline runner. Same bytes mirrored to B-Tests.
+- **Artifact:** `docs/papers/papers-and-evidence-2026-12-05.zip`; SHA-256 `ee8b587e817e6ee41af7bf1feeb4332d72b9dbced31f4e97a30803795e066b2b`.
+- **Observed:** Fresh-extraction checks passed. Both first packaging failures retained. The 8,001 case is code, not an original ZIP. No historical grade, private material or study hold changed.
+- **Next:** Publish both drafts, verify remote bytes, then Mitchell/Al review; merge/release not claimed.

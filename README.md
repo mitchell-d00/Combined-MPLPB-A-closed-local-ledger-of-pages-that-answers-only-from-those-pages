@@ -1,6 +1,6 @@
 # Combined MPLPB
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-05.
 
 Combined MPLPB is a closed local ledger of pages that answers only from those
 pages, extended into a full research and continuity environment. It preserves
@@ -74,7 +74,7 @@ are retained on main; the native option has its own
 This project-navigation workflow is separate from Strict Ask’s finite answer
 rules. Finding or reconsidering an idea grants no source support or execution
 authority. [Pruning and recovery guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/pruning/)
-· [Public recoverability paper and replay package](https://github.com/mitchell-d00/B-Tests/tree/main/evaluation/rejection-without-erasure-2026-12-02)
+· [Papers with pinned evidence and offline reproduction](docs/papers/README.md)
 
 ## Try it in 30 seconds
 
