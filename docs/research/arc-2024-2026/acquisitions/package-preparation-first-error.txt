@@ -1,0 +1,16 @@
+fatal: pathspec 'evaluation/archival-inspection/argus-01/RESULTS.md' did not match any files
+Traceback (most recent call last):
+  File "/tmp/build_arc_package.py", line 102, in <module>
+    snapshot('S33','argus-failure-and-reuse',M,MPIN,['docs/argus/README.md','test_tools/argus.py','evaluation/archival-inspection/argus-01/RESULTS.md'])
+  File "/tmp/build_arc_package.py", line 59, in snapshot
+    raw=git(root,'archive','--format=zip',pin,*paths)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/build_arc_package.py", line 15, in git
+    def git(root,*args):return subprocess.check_output(['git',*args],cwd=root)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'archive', '--format=zip', '4483fbac91a28e4882484c9fece6f6e6a30a3041', 'docs/argus/README.md', 'test_tools/argus.py', 'evaluation/archival-inspection/argus-01/RESULTS.md']' returned non-zero exit status 128.

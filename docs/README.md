@@ -1,6 +1,6 @@
 # Documentation index
 
-Last reviewed: 2026-12-04.
+Last reviewed: 2026-12-05.
 
 Start with the [browser or terminal example](../README.md#try-it-in-30-seconds).
 Use [MPLPB tools](TOOL_DIRECTORY.md) for application tasks or the [Test Index for humans and AI](TEST_INDEX.md)
@@ -17,6 +17,8 @@ retain separate authority labels. Combined MPLPB is a technical case study, stil
 being tested, not proven world-first.
 
 [Combined MPLPB’s full environment](COMBINED_MPLPB.md) · [Clio evolution and switches](clio/README.md) · [ChatGitty Cast Hangout](../handoff/CHATGITTY_CAST_HANGOUT.md)
+
+[Research arc, 2024–2026](research/arc-2024-2026/README.md) — dated papers, public tests 001/002, repository snapshots and an offline evidence verifier.
 
 ## Three entry areas
 
