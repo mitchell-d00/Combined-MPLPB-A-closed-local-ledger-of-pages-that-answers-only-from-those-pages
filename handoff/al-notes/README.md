@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-05.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -100,3 +100,13 @@ visibility before loading the board; no held material belongs here.
 The canonical notes publication is pinned at
 `ad12821a36d15836501f4c016f98ab4282844c20`. This main-based infrastructure
 copy imports public coordination only, not Betty's lab code or experiments.
+
+## Casting assignment — 2026-12-05
+
+[Note 0080](0080-casting-charon-pilot.md) prepares one open Charon role/working-state
+recovery pilot for Betty. Scoped implementation, route checks, repairs and one
+verified draft handoff need no intermediate human relay. Ten-member sequential
+batches are a future proposal after this pilot's review. Assignment publication
+does not establish acknowledgment or execution. Prior note and result pins
+remain their own historical records; read the exact task instead of inferring
+authority from a note number or newest unrelated PR.

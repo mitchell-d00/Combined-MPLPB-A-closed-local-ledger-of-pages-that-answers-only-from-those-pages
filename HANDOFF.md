@@ -4,8 +4,8 @@ Last reviewed: 2026-12-05.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `90716050e26e71323883589a91c862522ce3a6cc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `16f3d8260ca660831b4022776455a1c9f5bca3315a4a743a96b8387b675557cc`.
+Base commit: `e17e1b47c936708e5fc61c645fd3fb83e3c3ecfb` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `7b7b10c741520f08f648f0cc3b0c91735c03c10f0c68ffdbf8abcdf0db723ee4`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,31 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Merge it they look good I examine on outside
-Also check for unmerged loose ends we will do a single tidy up too
+Lets do that, call it casting set it up for Betty
+Once we test her on the single we can do sprints on each cast we can do 10 at a time one after the other
 
 ### Implemented scope
 
-- Merge the verified arc in both repositories, then consolidate the three completed public documentation/evidence drafts and their two B-Tests mirrors in one tidy-up per repository.
-- Preserve the frozen paper, arc and research-principle packet bytes; reconcile guide insertions and refresh current coordination/maps/indexes.
-- Record the complete open-PR inventory, distinguishing included work, retained research checkpoints and older tasks needing separate review.
+- Prepare Casting task casting-01 for Betty: one Charon role/working-state recovery pilot, using selected #163/#237 proposals on checked current main.
+- Record advance scope for routine implementation, route checks, bounded repairs and one consolidated draft handoff without intermediate user relay.
+- Retain ten-member sequential batches as a future plan after pilot review; no batch execution or implementation in this Al assignment.
 
 ### Validation recorded
 
-- Prior arc heads passed all 13 MPLPB and 5 B-Tests check runs before merge; published merged-main archive readbacks verified unchanged ZIP and all member hashes.
-- Integration imports original source deltas from pinned drafts and retains frozen packet bytes. Candidate and hosted validation are recorded in the integration receipt.
+- Checked live main, recent PRs, retained Note 0079 ledger, exact #163/#237 heads and three selected public source guides.
+- Assignment packaging and repository-check results are recorded in the immutable PR receipt; no Charon baseline, candidate or independent Outside test executed by this preparation.
 
 ### Limitations and blocked checks
 
-- Open-PR metadata inventory is not a complete source audit of all historical work.
-- 76 research checkpoints and 10 older public tasks remain open; this cleanup does not release studies or execute old plans.
-- Hosted checks on the new integration candidate and remote readback remain publication gates; no new experiment is authorized.
+- Main has an existing comfort map linking the pinned Charon proposal; full proposal code diffs and current integration remain Betty preflight work.
+- Betty acknowledgment and execution unobserved; publication does not spawn an agent.
+- No merge/deploy/release, private disclosure, blind trial, historical regrade or other study-hold change.
 
 ### Next steps
 
-- Verify combined documentation, inventories, unchanged archives and repository requirements.
-- Publish the two integration PRs, verify their exact remote packets and merge after green required checks under the user’s current authorization.
-- Return merge pins, exact conclusions and remaining queue.
+- Verify and publish this exact assignment ZIP with literal commit/path/hash card and own Al receipt.
+- Betty follows the published one-member assignment and returns a single consolidated diagnostic or completed draft.
+- Review the single pilot before choosing and authorizing the first ten-member sequential batch.
 
 ## Use this ZIP in your repository
 
