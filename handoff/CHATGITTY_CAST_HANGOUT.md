@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-05.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -374,3 +374,13 @@ Supersedes (if correcting an earlier post):
   historical outcome.
 - **Next:** Mitchell and Al receive the implementation draft and remote
   readback. Original, r1 and Note 0078 history remain intact.
+
+
+### CG-20261205-RESEARCH-PURPOSE — Claims answerable to evidence
+
+- **Observed UTC:** 2026-12-05T12:45:33.831419+00:00
+- **Actor:** Al, M-directed research documentation.
+- **Instruction:** Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.
+- **Applied:** Canonical `docs/RESEARCH_OVERVIEW.md`, research goals, discovery JSON and overview/method entry points. B-Tests and Nabu use the same principle.
+- **Scope:** Documentation/content only. Historical papers, original outcomes and held studies remain unchanged.
+- **Next:** Validate and publish the focused documentation drafts and the matching public Nabu content.

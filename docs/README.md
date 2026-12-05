@@ -1,6 +1,6 @@
 # Documentation index
 
-Last reviewed: 2026-12-04.
+Last reviewed: 2026-12-05.
 
 Start with the [browser or terminal example](../README.md#try-it-in-30-seconds).
 Use [MPLPB tools](TOOL_DIRECTORY.md) for application tasks or the [Test Index for humans and AI](TEST_INDEX.md)
@@ -8,6 +8,7 @@ for training, evaluation and release checks. This index
 lists the individual guides, research notes, and maintenance instructions.
 
 [Repository overview](../README.md) · [How the pieces connect](PACKAGE_GUIDE.md) · [Install](INSTALLATION.md) · [Current evidence](CURRENT_STATUS.md)
+· [Research overview and goals](RESEARCH_OVERVIEW.md)
 · [Live application](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/)
 
 **One owner returns; two stop; none refuses.** Eligible ownership selects page

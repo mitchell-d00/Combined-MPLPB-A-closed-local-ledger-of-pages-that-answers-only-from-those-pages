@@ -1,6 +1,6 @@
 # Combined MPLPB — the ledger, laboratory and continuity environment
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-05.
 
 **Combined MPLPB is a closed local ledger of pages that answers only from
 those pages, extended into a full research and continuity environment.**
@@ -11,6 +11,11 @@ permission checks and handoffs used to build and maintain that answering system.
 Mitchell’s claim is **checkable continuity**: someone else can inspect what
 carried forward, what was lost and what actually got done. His exact statement
 and the retained #196 example are in the [M note](../handoff/M_CONTINUITY.md).
+
+The [research overview and goals](RESEARCH_OVERVIEW.md) state the central
+engineering idea: **make a claimed outcome answerable to retained evidence,
+and preserve the mismatch when they disagree.** The same principle connects
+source answering, experimental results, work effects and continuation checks.
 
 ## The ledger and its answers
 

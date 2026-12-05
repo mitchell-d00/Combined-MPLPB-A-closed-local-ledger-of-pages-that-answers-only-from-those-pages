@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-04.
+Last reviewed: 2026-12-05.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `9a8250e0d73b7a4ccc4afa6559223d819552c090` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `cf91c94189259752eaf02b49ff79fb5b969416ac7dca35072fdcea717922f1a0`.
+Base commit: `4483fbac91a28e4882484c9fece6f6e6a30a3041` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `9395a0557f5ee20e85ac3eaf567fc055c32c3994eff2dc0a0f73f120b1f27b82`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,27 +15,32 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Implement Mitchell’s host-only saved-output readiness report under Al Note 0079 and deliver a checked draft with original and retest evidence.
+Make central engineering idea: make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree. Explicit in research overview goals etc
 
 ### Implemented scope
 
-- Add current_output_report through the existing host CLI/API and verify saved file bytes and trusted supporting records.
-- Keep prior receipts and the separate Asclepius stop and #241 holds intact.
+- Add a canonical research overview and five explicit goals, with a matching machine-readable record.
+- State the central principle in the main introduction, full environment, Experimental Lab and TeamBuilding shared purpose.
+- Mirror the overview/goals in B-Tests and surface the same principle in Nabu home, Nisaba method and CED pages.
+- Keep historical papers, frozen protocols, raw evidence, original grades and study/release holds unchanged.
 
 ### Validation recorded
 
-- Retained distinct first integration and retest archives, streams and exits.
-- Corrected retests passed 17 native readiness tests, 101 compatibility tests and 17 installed-package readiness tests.
-- The installed CLI returned unverified for a checked STORE actually produced by the pinned prior runtime.
+- Nabu built all 74 existing project pages and passed all 14 existing tests.
+- Central principle verified in generated home, three project pages, AI index and catalog JSON.
+- B-Tests passed all 148 existing unit tests; MPLPB passed six focused snapshot/documentation tests.
+- The mirrored documentation ZIP passed CRC and all 13 member checksums.
 
 ### Limitations and blocked checks
 
-- Readiness covers linked local evidence when observed.
-- Historical status remains separate. Main merge, release and deployment remain held.
+- Documentation and content clarification only; no new experiment, native runtime change or independent certification.
+- Byte identity, correctness, outside-world truth, overlapping views and independently checked evidence remain distinct.
+- Repository publication/readback and hosted CI, plus actual Nabu publication status, are recorded in final PR receipts.
 
 ### Next steps
 
-- Fetch and verify the published evidence ZIP and return the exact pinned handoff to Mitchell and Al.
+- Validate the updated documentation and generated handoff.
+- Publish focused draft PRs with a checksum-bound documentation packet and update the existing Nabu public site.
 
 ## Use this ZIP in your repository
 

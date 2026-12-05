@@ -1,6 +1,6 @@
 # Experimental Lab
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-05.
 
 [MPLPB](MPLPB.md) · [Testing apparatus and evidence](TESTING_APPARATUS.md)
 · [Component map](COMPONENT_MAP.md) · [Test Index](TEST_INDEX.md)
@@ -15,6 +15,12 @@ revision and [the current handoff](../HANDOFF.md) to continue work; the
 [history index](DEVELOPMENT_HISTORY.md) distinguishes earlier contracts.
 
 [Project dependencies and packaging boundaries](RESPONSIBILITY_BOUNDARIES.md) maps the tools shared with the released product.
+
+The lab's central engineering idea is to **make a claimed outcome answerable to
+retained evidence, and preserve the mismatch when they disagree**. Its
+[research goals](RESEARCH_OVERVIEW.md#research-goals) turn that principle into
+traceable outcomes, visible disagreements, checkable continuation and bounded
+repair tests. Retaining a setup blocker does not turn an unrun test into a pass.
 
 ## Concrete continuation example — the unfinished receipt audit
 

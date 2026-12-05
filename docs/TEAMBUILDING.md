@@ -1,6 +1,6 @@
 # TeamBuilding
 
-Last reviewed: 2026-12-04.
+Last reviewed: 2026-12-05.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
@@ -9,6 +9,11 @@ assistant capabilities and follow the maintainer’s direction. Each step
 operates with the tools and permissions available to that session.
 
 ## Shared purpose
+
+**Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.**
+The [research overview and goals](RESEARCH_OVERVIEW.md) apply this purpose to
+each implementation, review and handoff. Preserve the report, actual observation
+and stopping point when they differ; keep an unexecuted test `NOT_RUN`.
 
 Improve MPLPB’s handling of broader language through shared rules that preserve
 valid behavior and enforce declared boundaries.

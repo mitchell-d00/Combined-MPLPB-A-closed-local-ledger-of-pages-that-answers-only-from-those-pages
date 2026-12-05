@@ -1,10 +1,10 @@
 # Combined MPLPB
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-05.
 
-Combined MPLPB is a closed local ledger of pages that answers only from those
-pages, extended into a full research and continuity environment. It preserves
-source-bound answers, experiments, failures, decisions and resumable work.
+Combined MPLPB is a closed local ledger of pages that answers only from those pages, extended into a full research and continuity environment. It preserves source-bound answers, experiments, failures, decisions and resumable work.
+
+**Central engineering idea: make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.** [Research overview and goals](docs/RESEARCH_OVERVIEW.md).
 [Full environment](docs/COMBINED_MPLPB.md) · [Clio history](docs/clio/README.md) · [ChatGitty Cast Hangout](handoff/CHATGITTY_CAST_HANGOUT.md)
 
 [Open the browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/)
