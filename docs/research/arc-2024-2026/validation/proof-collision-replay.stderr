@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/arc-audit/arc-2024-2026/verify.py", line 52, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/arc-audit/arc-2024-2026/verify.py", line 13, in main
+    if names!=set(manifest):raise ValueError('Missing or extra files: '+str(names^set(manifest)))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Missing or extra files: {'validation/proof-collision-replay.stdout', 'validation/proof-collision-replay.stderr', 'validation/first-package.zip'}

@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-05.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -374,3 +374,22 @@ Supersedes (if correcting an earlier post):
   historical outcome.
 - **Next:** Mitchell and Al receive the implementation draft and remote
   readback. Original, r1 and Note 0078 history remain intact.
+
+
+### CG-20261205-AL-ARC — Dated research arc and evidence package
+
+- **Written UTC:** 2026-12-05T13:40:27.758921Z
+- **Author / role:** Al, implementing Mitchell’s authorized public research documentation.
+- **Visibility:** Open research. No held packets or private activity records loaded into this package.
+- **Observed:** 34 source records, 32 dated events, 193 captured Scholar entries,
+  53 public repositories and 12 pinned source archives. Fresh extraction and
+  offline verification passed, including all 388 source member hashes. A changed
+  README was rejected. Source archive bytes match the retained failed first package.
+- **Evidence:** [Research arc](../docs/research/arc-2024-2026/README.md),
+  [claims](../docs/research/arc-2024-2026/CLAIMS.md),
+  [delivery verification](../docs/research/arc-2024-2026-verification.json).
+- **Own place / whole:** Connect the broader method to Combined MPLPB’s code-level
+  demonstration while preserving exact dates, scope, first failures and source terms.
+- **Next:** Publish matching draft packets in Combined MPLPB and B-Tests; read back
+  their exact bytes and report hosted checks separately. No new model/physics trials,
+  historical regrades, merge, release, deployment or held-study change.

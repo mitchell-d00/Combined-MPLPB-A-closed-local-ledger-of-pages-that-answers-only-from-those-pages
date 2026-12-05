@@ -1,6 +1,6 @@
 # Combined MPLPB
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-05.
 
 Combined MPLPB is a closed local ledger of pages that answers only from those
 pages, extended into a full research and continuity environment. It preserves
@@ -26,7 +26,7 @@ source-bound answers, experiments, failures, decisions and resumable work.
 
 MPLPB freezes the test inputs, expected outcomes, and code revision. It verifies exact citations and reads back effects separately. First failures stay visible alongside repairs and reruns.
 
-[Nisaba’s reader guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/) · [McPhetridge Method](docs/research/mcphetridge-method/README.md) · [B-Tests harness and papers](https://github.com/mitchell-d00/B-Tests)
+[Nisaba’s reader guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/) · [McPhetridge Method](docs/research/mcphetridge-method/README.md) · [Research arc, 2024–2026](docs/research/arc-2024-2026/README.md) · [B-Tests harness and papers](https://github.com/mitchell-d00/B-Tests)
 
 ## What can I do today?
 
