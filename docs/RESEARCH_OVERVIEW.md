@@ -1,0 +1,84 @@
+# Research overview and goals
+
+Last reviewed: 2026-12-05.
+
+## Central engineering idea
+
+**Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.**
+
+This is the organizing principle of Mitchell D. McPhetridge's Continuous
+Empirical Development (CED) and the research around Combined MPLPB. A report
+of success starts a check: follow the claim to the exact inputs, code revision,
+first output and observable effect. When the report and observation differ,
+retain both and identify the stopping point so the next decision can use it.
+
+Combined MPLPB demonstrates the full system being used to build and maintain
+MPLPB under human direction. Nabu is the hub for shipped modular components;
+users can adopt an individual role, tool, game or method with its documented
+prerequisites. Names and illustrations are memory aids for literal functions.
+
+[Dated research arc, 2024–2026](research/arc-2024-2026/README.md) connects the papers, public tests 001/002 and pinned repository evidence. [Paper and evidence file set](papers/reproduction-set-2026-12-05/README.md) provides the original editions and offline checks.
+
+## Research goals
+
+1. **Make outcomes traceable.** Bind each tested claim to its criteria, source
+   bytes, software revision, first return and separate effect/readback evidence.
+2. **Make disagreements inspectable.** Preserve false completion claims, absent
+   outputs, stale snapshots, failed checks and setup blockers. Keep a diagnostic
+   finding distinct from completion of the original task; an unexecuted test
+   stays `NOT_RUN`.
+3. **Make continuation checkable.** Let a successor recover the decision, evidence,
+   open task and authorized next step. Record event, publication and observation
+   times separately and retain superseded accounts at their original pins.
+4. **Turn retained failures into bounded checks.** Freeze the failure and contrasts,
+   test a general repair on the same inputs, preserve valid outcomes, then report
+   fresh transfer separately. Known-error populations stay available for inspection
+   and maintained regression checks; a later pass does not erase an earlier miss.
+5. **Make the research usable in parts.** Put papers, code, fixtures, raw returns,
+   scorers and reproduction commands within reach. State dependencies, permissions
+   and actual publication, deployment and test status for each component.
+
+## What a useful result record contains
+
+Record **claim and criterion → exact inputs and revision → actual execution or
+blocker → observed output/effect → disposition and next step**. Keep the original
+error or mismatch beside any correction. A setup blocker can be a complete
+diagnostic report while the planned experiment remains unrun. An interrupted
+effect can remain uncertain until reconciliation; do not invent a success or
+silently retry it.
+
+In the [retained #196 handoff](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/336272229a3a359d9a0a664eb02bbda204f5e9a0/evaluation/archival-inspection/handoff-matched/RESULTS.md),
+a session verified three records, then ended without invoking the audit or
+producing the required file. The first return and separate file readback expose
+the mismatch. The retained miss guides a subsequent test; it does not become
+a completed audit because the narrative named an output.
+
+## Overlapping views and their literal functions
+
+| Component | Literal function in the research workflow |
+| --- | --- |
+| Betty | Implements authorized work, executes the assigned checks and retains first results. |
+| Al | Reviews pinned evidence and proposes the next test; separate review does not itself establish independent judgment. |
+| Imp | Tracks published assignments, acknowledgments, returns and next decisions with observation times. |
+| Gremlin | Maps components, dependencies, open work and conditions requiring another check. |
+| Chronos | Records event order, distinct date roles and source links. |
+| Clio | Connects decisions, their recorded reasons and later dispositions. |
+| Nabu / Nisaba | Expose the component/evidence index and guide readers through the method. |
+
+These views provide additional routes to a discrepancy. Repeating the same
+underlying source through several views is not independent corroboration.
+
+## Evidence and measurement limits
+
+Hashes establish byte identity; they do not establish semantic correctness or
+outside-world truth. A refusal message alone does not prove that no effect
+occurred. A maintained, enforced regression gate can catch recurrence within
+its tested scope; storing a failure alone cannot guarantee detection. Fresh
+model trials, saved-output replays, software checks and independent assessments
+are different measurements and retain their own denominators and provenance.
+
+This overview states the current research purpose. Historical papers, first
+scores and frozen protocols keep their original wording and scope. See the
+[B-Tests paper/evidence catalog](https://github.com/mitchell-d00/B-Tests/tree/main/docs/papers),
+[full environment](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/COMBINED_MPLPB.md),
+and [method paper](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/research/mcphetridge-method/README.md).

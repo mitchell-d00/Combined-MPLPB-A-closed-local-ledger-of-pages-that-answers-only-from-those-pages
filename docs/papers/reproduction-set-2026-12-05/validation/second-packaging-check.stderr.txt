@@ -1,0 +1,50 @@
+Traceback (most recent call last):
+  File "/workspace/paper-evidence-build/fresh-extraction/verify.py", line 129, in <module>
+    main()
+  File "/workspace/paper-evidence-build/fresh-extraction/verify.py", line 124, in main
+    software(work, report['checks'])
+  File "/workspace/paper-evidence-build/fresh-extraction/verify.py", line 106, in software
+    run(['-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_sorter*.py', '-v'],
+  File "/workspace/paper-evidence-build/fresh-extraction/verify.py", line 75, in run
+    raise RuntimeError(label + '\n' + p.stdout[-3000:] + p.stderr[-3000:])
+RuntimeError: pinned-sorter-regression-tests
+nd_trip_without_normalizing (test_sorter.SorterTests.test_utf8_bom_crlf_and_multibyte_spans_round_trip_without_normalizing) ... ok
+test_validly_sealed_but_wrong_snapshot_body_is_not_published (test_sorter.SorterTests.test_validly_sealed_but_wrong_snapshot_body_is_not_published) ... ok
+test_exact_limit_keeps_original_download_format (test_sorter_excerpts.SorterExcerptTests.test_exact_limit_keeps_original_download_format) ... ok
+test_excerpt_budget_and_source_change (test_sorter_excerpts.SorterExcerptTests.test_excerpt_budget_and_source_change) ... ok
+test_preview_preserves_graph_and_exact_utf8_ranges (test_sorter_excerpts.SorterExcerptTests.test_preview_preserves_graph_and_exact_utf8_ranges) ... ok
+
+======================================================================
+ERROR: test_comparison_budget_does_not_change_extracted_header_roles (test_sorter.SorterTests.test_comparison_budget_does_not_change_extracted_header_roles)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/paper-evidence-77zelky0/shamash/tests/test_sorter.py", line 193, in test_comparison_budget_does_not_change_extracted_header_roles
+    self.scope_fixtures()
+  File "/tmp/paper-evidence-77zelky0/shamash/tests/test_sorter.py", line 38, in scope_fixtures
+    for path in (FIXTURES.parent/'sorter_header_scope').iterdir():
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1056, in iterdir
+    for name in os.listdir(self):
+                ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/paper-evidence-77zelky0/shamash/tests/fixtures/sorter_header_scope'
+
+======================================================================
+ERROR: test_fenced_example_is_observation_not_primary_identity_member (test_sorter.SorterTests.test_fenced_example_is_observation_not_primary_identity_member)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/paper-evidence-77zelky0/shamash/tests/test_sorter.py", line 42, in test_fenced_example_is_observation_not_primary_identity_member
+    self.scope_fixtures();raw=self.graph('not-compared');compared=self.graph()
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/paper-evidence-77zelky0/shamash/tests/test_sorter.py", line 38, in scope_fixtures
+    for path in (FIXTURES.parent/'sorter_header_scope').iterdir():
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1056, in iterdir
+    for name in os.listdir(self):
+                ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/paper-evidence-77zelky0/shamash/tests/fixtures/sorter_header_scope'
+
+----------------------------------------------------------------------
+Ran 45 tests in 1.700s
+
+FAILED (errors=2)
+

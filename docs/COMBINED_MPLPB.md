@@ -21,6 +21,21 @@ connects the earlier public work to later implementations, preserving failed
 paths and the limits of each success. Prompt requests, code-enforced contracts
 and observed effects have distinct boundaries.
 
+## Shipped modular components
+
+Nabu is the public hub for shipped modular components. Choose a cast role,
+tool, game or method and adopt as much or as little as needed, with each
+component’s documented prerequisites. Combined MPLPB demonstrates the full
+system being used to build and maintain MPLPB under human direction.
+Names and illustrations are memory aids; every named entry is paired with
+its literal function. [User Comfort Map and engineering choices](USER_COMFORT_MAP.md).
+
+
+The [research overview and goals](RESEARCH_OVERVIEW.md) state the central
+engineering idea: **make a claimed outcome answerable to retained evidence,
+and preserve the mismatch when they disagree.** The same principle connects
+source answering, experimental results, work effects and continuation checks.
+
 ## The ledger and its answers
 
 MPLPB keeps a local collection of documents and answers supported questions
