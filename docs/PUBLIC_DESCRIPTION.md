@@ -42,6 +42,9 @@ depends on the chosen origin and permissions; one local tool does not make an
 external service local. Exact citations establish support under eligible-source
 rules, while outside-world truth and interpretation require further evidence.
 
+For a small combination, use the [cited-count calculator example](../examples/reader_calculator/README.md)
+to check source quotations and add two counts with the same unit.
+
 ## Public, timestamped source record
 
 - MPLPB source observed at `e17e1b47c936708e5fc61c645fd3fb83e3c3ecfb`: [API and offline/runtime boundaries](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/e17e1b47c936708e5fc61c645fd3fb83e3c3ecfb/JAVASCRIPT-API.md) and [installation modes](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/e17e1b47c936708e5fc61c645fd3fb83e3c3ecfb/docs/INSTALLATION.md).

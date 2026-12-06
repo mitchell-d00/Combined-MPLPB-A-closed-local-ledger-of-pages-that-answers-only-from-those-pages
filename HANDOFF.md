@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `105347c4254371248dcd5ce850f9410e110499d9` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `d93aa46f53275f4e9cd2accf995cff1d028276b9ba81c0c6055deac554be14b6`.
+Base commit: `bb40a2c2d0eee37b025e7ea6e1a9a181d69ef1a1` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `499d93b80e3526cf8a790df6786a849f2a02207c3f6968778ddd7ba4aa98241c`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -41,11 +41,12 @@ repository change, eleventh task or further batch.
 
 ### Implemented scope
 
-- Record Journey 8’s sourced arithmetic, manually applied baseline and incompatible-unit contrast.
+- Add a reusable example for two exact source-bound counts and preserve the first Chromium setup error.
 
 ### Validation recorded
 
 - Journeys 1–7 passed published readback, compatibility and required exact-head CI.
+- The baseline’s native reads supported both source fixtures. Chromium startup failed under the shell socket restriction before the arithmetic invocation.
 
 ### Limitations and blocked checks
 
@@ -53,7 +54,7 @@ repository change, eleventh task or further batch.
 
 ### Next steps
 
-- Record the original module handoff with existing interfaces and then implement the small reusable example.
+- Freeze the example candidate and run the positive, unit mismatch and pin mismatch separately under the supported browser startup mode.
 
 ## Use this ZIP in your repository
 
