@@ -118,11 +118,11 @@ Help me use Chronos https://github.com/mitchell-d00/Combined-MPLPB-A-closed-loca
 
 ### Janus — Keep possible paths and reconsideration conditions visible
 
-Literal function: **Keep possible paths and reconsideration conditions visible**. Artifact: published component, guide or study route.
+Literal function: **Keep possible paths and reconsideration conditions visible**. Artifact: repository guide.
 
 Memory aid: Janus’s two directions provide a memory aid for looking at alternatives and revisiting decisions.
 
-[Description and guide](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md)
+[Description and guide](JANUS.md)
 
 ```text
 Help me use Janus https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
