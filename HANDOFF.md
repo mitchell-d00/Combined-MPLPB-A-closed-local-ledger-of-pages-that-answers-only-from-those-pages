@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ae14def2e1650c433ea955fa66b1c25ffa7bbbbc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `5272879edb31ce7fa195461365f68507d785c2b40c4bd3c92ebabf0910b2db17`.
+Base commit: `61e6a0a7c63bd634c96c25376a5c7abc0817a4db` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `19e97287c0a569d1886d22f6e4d3f783ac1ff96e2799e1c00d44f11d3a9bf3b4`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -41,12 +41,13 @@ repository change, eleventh task or further batch.
 
 ### Implemented scope
 
-- Record the sorter Journey 5 initial helper failure and the separate prospective retest.
+- Retain the first native selected-field refusal from Journey 5 and freeze exact-selector retest on unchanged saved pages.
 
 ### Validation recorded
 
 - Journeys 1–4 passed published readback, compatibility and required exact-head CI.
 - The sorter’s two modes, native verification and perusal passed. The original independent checker compared plain SHA-256 to the tagged digest; it stopped before admission or a native answer.
+- Native sorter spans, changed-byte refusal, explicit source admission, strict page validation and provisional/retired boundary passed. First admitted native ask refused an exact body field under natural-language routing.
 
 ### Limitations and blocked checks
 
@@ -54,7 +55,7 @@ repository change, eleventh task or further batch.
 
 ### Next steps
 
-- Freeze the scoped candidate and run the separate documented-hash-format retest.
+- Use documented explicit record and field selectors on the same saved bytes, keeping native missing-field and retired controls.
 
 ## Use this ZIP in your repository
 
