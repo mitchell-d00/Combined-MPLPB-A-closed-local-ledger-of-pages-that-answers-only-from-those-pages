@@ -113,7 +113,7 @@
       "entry": "docs/TEAMBUILDING.md; a pinned public report/review pair",
       "required_positive": "Use one public claim/report with original artifact and source pin to make a structured evidence-review worksheet: what ran, what supports the claim, uncertainty, retained first failure and a bounded proposed next check. Exercise available metadata/artifact readback.",
       "required_contrast": "Use a missing or mismatched evidence pin in a new disposable copy; mark the claim unverified and do not award a pass from its summary. Betty is checking the review interface, not becoming an independent Al evaluator of her own sprint.",
-      "status": "WAITING_FOR_REQUIRED_CI",
+      "status": "COMPLETE",
       "first_result": {
         "start": "2f48bd703a84290af46b0279608c6aa7281bfc23",
         "result": "Both original public ZIPs verified, first failure retained, changed pin left claim unverified."
@@ -124,9 +124,27 @@
           "result": "No-change candidate repeated 2/2 and passed all 10 documentation/handoff checks."
         }
       ],
-      "verified_remote_readback": null,
-      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
-      "advance_decision": "Wait for published verification and both exact-head required checks.",
+      "verified_remote_readback": {
+        "utc": "2026-12-06T13:09:08Z",
+        "bytes": 45334,
+        "sha256": "0e5c8faf93f7433f282eac0ea107ae96c64fe7e177a3aeaabe36e07c04f22635",
+        "members_checked": 40,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "5b72e7d62878c42f183dfd7923979a87ff8ac531",
+        "receipt": 7458213004,
+        "checked_utc": "2026-12-06T13:29:52.245006+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47653289100/job/146093933725"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47653289155/job/146093933591"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Betty after all required gates",
       "outbound_zip": {
         "sha256": "0e5c8faf93f7433f282eac0ea107ae96c64fe7e177a3aeaabe36e07c04f22635",
         "members_checked": 40,
