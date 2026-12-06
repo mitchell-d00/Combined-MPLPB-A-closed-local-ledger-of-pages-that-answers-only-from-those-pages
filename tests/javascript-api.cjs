@@ -152,7 +152,12 @@ async function tests(){
  assert.equal(betty.role.first_steps[1],al.role.first_steps[1]);
  assert.match(al.role.first_steps[1],/Read this public agent API manifest/);
  assert.match(al.role.first_steps[2],/Al review step active/);
- assert.match(al.role.first_steps[3],/Then open the newest PR by creation time/);
+ for(const role of [al.role,betty.role]){
+  assert.match(role.first_steps[3],/explicit task or PR from the user/);
+  assert.match(role.first_steps[3],/verify its applied report against the current head/);
+  assert.match(role.first_steps[3],/Use Charon to recover an unresolved track/);
+ }
+ assert(!api.functions().includes('charon'));
  assert.equal(betty.role.confirmation,'Betty implementation step active.');
  assert.equal(al.role.confirmation,'Al review step active.');
  assert.match(al.role.relationship,/judges Betty’s reported results/);

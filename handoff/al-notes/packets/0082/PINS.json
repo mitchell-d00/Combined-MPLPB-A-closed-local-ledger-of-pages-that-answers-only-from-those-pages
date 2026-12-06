@@ -1,0 +1,60 @@
+{
+  "schema": "casting-batch-assignment-v1",
+  "task": "casting-batch-02",
+  "note": "0082",
+  "visibility": "open",
+  "reviewed_main": "e17e1b47c936708e5fc61c645fd3fb83e3c3ecfb",
+  "implementation_start": {
+    "pr": 259,
+    "commit": "29f876384ef087e9d19f5105ce89573cd168b5ff",
+    "status": "accepted bounded batch 01; unmerged; required exact-head CI success is a start gate"
+  },
+  "prior_review": {
+    "commit": "29f876384ef087e9d19f5105ce89573cd168b5ff",
+    "path": "handoff/al-notes/reviews/0081-casting-batch/casting-batch-01-al-review.zip",
+    "sha256": "5a1f11a7fe15ecc561fe6244f6a282bb490ab63ff8e4292cb1ae83b20fe45108"
+  },
+  "prior_submitted_head": "17e81ccfd8342abdfdebe45de5d93df3a07aa7c8",
+  "prior_template": {
+    "commit": "c133b8722b9ce3ba1309ac304aad3a78d06a6517",
+    "path": "handoff/al-notes/packets/0081/casting-batch-01.zip",
+    "sha256": "c89172e31ab6e9932152131ca7eaf22106a3e4d5d46947db227c8e45958f3182",
+    "verified": "outer/CRC/inventory/all seven payload hashes verified before reuse"
+  },
+  "proposal_sources": [
+    {
+      "pr": 237,
+      "commit": "d68376860e7e88e595097fed827adeda08adf346",
+      "paths": [
+        "docs/eleos/README.md",
+        "docs/CAST_HELP.md",
+        "docs/API_DIRECTORY.md"
+      ],
+      "scope": "selected public help/discovery source only; keep proposal open"
+    },
+    {
+      "pr": 169,
+      "commit": "3a92c74b3e273b37fecc918468d80506ecd5ce13",
+      "path": "evaluation/comparative-tests/tartarus-01/turn_gate.py",
+      "scope": "existing lab-only code and caller-binding assumptions; new dummy fixtures only"
+    }
+  ],
+  "approved_task_count": 10,
+  "counting_scope": {
+    "remaining_cast_cards": 7,
+    "additional_shipped_functions_or_methods": 2,
+    "cross_cast_seams": 1,
+    "new_cast_members_invented": 0
+  },
+  "execution_order": "MEMBERS.json, strictly serial",
+  "betty_acknowledgment": "NOT_OBSERVED",
+  "execution": "NOT_RUN — all ten new checkpoints unstarted",
+  "independent_outside_participation": "NOT_RUN — not assigned",
+  "authority": "M: Let’s spin next 10 on Betty",
+  "limits": [
+    "No merge/release/deployment or further batch",
+    "All original closures, r1 stops, Asclepius 12–14 NOT_RUN and #241 holds remain",
+    "No new models/subjects/judges or fabricated role/user returns",
+    "No Site writes or private disclosures"
+  ]
+}

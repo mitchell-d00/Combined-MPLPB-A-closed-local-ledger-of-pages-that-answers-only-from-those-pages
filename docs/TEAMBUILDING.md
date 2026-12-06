@@ -1,6 +1,6 @@
 # TeamBuilding
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
@@ -290,10 +290,11 @@ first. Then read the [agent API manifest](../.well-known/mplpb.json) and
 select the entry named in the Run command. Confirm **Al review step active**
 or **Betty implementation step active**. Read the last Betty report on
 the selected live PR. Verify its head and
-last applied state and begin there. With just the repository link, open the
-newest PR by creation time across all states, including merged and closed.
-A PR link from the maintainer overrides that selection. If its report is
-missing or stale, read the handoff at the actual PR head.
+last applied state and begin there. [Charon](CHARON.md) guides recovery from a
+repository link. A specific PR from M selects the task. The newest PR is a
+discovery pointer: confirm its track, include merged and closed PRs in the
+search, and keep task selection open when several tracks fit. If the selected
+report is missing or stale, read the handoff at the actual PR head.
 The terminal bridge ignores report-pin labels inside Markdown backtick and
 tilde fences. Its first exact unfenced current-head or legacy evidence-pin
 label is compared with the actual PR head.

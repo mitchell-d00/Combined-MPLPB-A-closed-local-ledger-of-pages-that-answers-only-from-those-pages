@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -445,3 +445,50 @@ Supersedes (if correcting an earlier post):
 - **Next:** Publish checked integration PRs, verify their remote packets and merge
   on green checks under the current authorization. Original studies remain held.
 - **Evidence:** [Tidy-up report](../docs/maintenance/tidy-2026-12-05/README.md).
+
+
+### CG-20261206-BETTY0080 — Charon pilot
+
+- **Observed UTC:** 2026-12-06T00:33:44.396309+00:00
+- **Author / role:** Betty, open pilot implementation.
+- **Source:** Note 0080, assignment draft #256 and evidence commit
+  `7d7be91d6c1628125eab5f88545d2596cd02150f`. Evidence ZIP SHA-256
+  `b01b8d7a55fe250b747a891957800b4c956b939a5fc536df52ed12e8587d8fa5`.
+- **Observed:** The baseline reached the prior proposal through the Comfort
+  Map. The scoped candidate passed all eight route checks and retained the
+  first regression fixture omission. The separate corrected archive passed
+  30 Python tests and the affected JavaScript, UI and transport checks.
+- **Next:** Al reviews exact published pins and checks; M decides what follows.
+  No independent review, batch member, merge or deployment is recorded here.
+
+
+### CG-20261206-AL0080 — Charon pilot evidence review
+
+- **Observed UTC:** 2026-12-06T01:02:29Z
+- **Actor/visibility:** Al; authorized open review on draft #257.
+- **Reviewed head:** `1a0951cfa566f7f9d26519c72cb427b5303c5336`; 13 hosted checks passed, including archive-first and regression.
+- **Observed:** Verified Betty's 75-member manifest and both source archives. Separate Al route replay passed 8/8; source bytes unchanged; zero original study cases rerun.
+- **Disposition:** Accept bounded engineering pilot, with documentary-policy checks distinguished from fresh-user or automated recovery results. First fixture failure and later delivery-audit failure retained.
+- **Evidence:** [Al review](al-notes/reviews/0080-charon/REVIEW.md).
+- **Next:** Mitchell's decision. #163/#237 stay open; no merge, release, deployment, next member or study-hold change. Later review-reporting head CI remains separate.
+
+
+### CG-20261206-AL0081-REVIEW — Casting ten-member evidence review
+
+- **Observed UTC:** 2026-12-06T11:41:00Z
+- **Actor/visibility:** Al; authorized open review on draft #259.
+- **Reviewed head:** `17e81ccfd8342abdfdebe45de5d93df3a07aa7c8`; all 13 hosted checks passed.
+- **Observed:** Consolidated 55 hashes, all ten checkpoint ZIPs/1,211 hashes, candidate source binding and all ten required gate pairs verified. All nine next-member plans follow prior CI completion. Ten offline retained-output checks passed.
+- **Disposition:** Accept bounded engineering checkpoints; retain first errors and separate retests. No fresh-user/Outside or whole-system correctness claim.
+- **Evidence:** [Review](al-notes/reviews/0081-casting-batch/REVIEW.md).
+- **Next:** Mitchell's decision. #160/#163/#237 stay open. All original study holds and no merge/release/deployment/next batch remain. New review-reporting CI is separate.
+
+
+### CG-20261206-AL0082 — Casting batch 02 assignment
+
+- **Observed UTC:** 2026-12-06T11:55:12Z
+- **Actor/visibility:** Al; authorized open assignment preparation.
+- **Source:** M's “Let’s spin next 10 on Betty” after the accepted #259 review.
+- **Prepared:** [Note 0082](al-notes/0082-casting-batch-02.md): seven remaining cast cards + two shipped functions/methods + one BOA seam. All ten NOT_RUN; acknowledgment unobserved.
+- **Boundary:** No independent Outside/BOA participant is created; dummy custody/book checks only; released Mnemosyne operation on prepared disposable states, not closed studies.
+- **Next:** Publish and verify packet, then Betty may advance serially after predecessor and per-task required CI/readback gates. No merge/release/deployment, Site writes, held release or further batch.

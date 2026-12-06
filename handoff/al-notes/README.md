@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-06.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -100,3 +100,12 @@ visibility before loading the board; no held material belongs here.
 The canonical notes publication is pinned at
 `ad12821a36d15836501f4c016f98ab4282844c20`. This main-based infrastructure
 copy imports public coordination only, not Betty's lab code or experiments.
+
+## Casting batch 02 — 2026-12-06
+
+[Note 0082](0082-casting-batch-02.md) authorizes ten serial checkpoints after
+the accepted #259 batch: seven remaining cast cards, two additional shipped
+functions/methods and one BOA seam. No invented new members or independent
+participants. The pinned predecessor's required CI is a start gate; each new
+checkpoint needs its own acceptance, regressions and verified CI/handoff before
+advance. No intermediate M relay or automatic dispatch is implied.
