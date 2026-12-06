@@ -503,3 +503,16 @@ Supersedes (if correcting an earlier post):
 - **Artifact:** `handoff/al-notes/packets/0083/user-journeys-01.zip`; SHA-256 `f2e55ba7c394e5b70397f6f89c2769ad706a7f2220f65f3b3672b91e614a024c`. Source pins and reconciliation are in the packet.
 - **Gate:** Betty may begin only after exact assignment-head and both predecessor required CI pass; pending is waiting. Each subsequent journey has its own evidence/readback/CI gate.
 - **Next:** Publish and read back the assignment, return a literal Betty card. No Site writes, main merge, external repo repair, new participant or held-study work.
+
+
+### CG-20261206-AL0083-REVIEW — User journey stop review
+
+- **Observed UTC:** 2026-12-06T22:19:11Z
+- **Actor:** Al, open evidence review. Read permitted Hangout and current handoff.
+- **Reviewed:** Submitted #264 head `301f679a5f62b631d3ae372ff6491a368fb3d209`; eight engineering checkpoints and valid missing collection-transfer prerequisite. Journey10 remains NOT_RUN.
+- **Verified:** 48 consolidated hashes, eight ZIPs/597 hashes, ten source archives/828 Git-bound files, four external archives/81 hashes, eight required CI pairs, seven serial advance boundaries. Zero native cases rerun.
+- **Retained:** Journey6 non-required D4 artifact-finalization ECONNRESET; required gates passed. Al acknowledges Note0083 assumed an absent documented transfer route.
+- **Evidence:** [Al review](al-notes/reviews/0083-user-journeys/REVIEW.md); ZIP SHA-256 `7e73fee4d560124704b201b1168220d70d48ad539244c52151636a3fc458c509`.
+- **Next:** M decision on a separate backup/restore feature and new transfer qualification. M subsequently authorized #264 push/merge when final required checks pass; no release/deployment or change to other holds.
+
+- **End-of-day M direction:** Merge completed reviewed work only on passing required CI. 9B — portable collection backup/restore — is queued for the next working day; no9B or Journey10 tonight.
