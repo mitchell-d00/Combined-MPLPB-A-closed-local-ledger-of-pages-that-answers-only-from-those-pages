@@ -237,7 +237,7 @@ Literal function: **Explain, guide and teach at the user’s pace**. Artifact: p
 
 Memory aid: Eleos’s compassion association is a memory aid for patient help and user comfort.
 
-[Description and guide](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/9a13f96c72a8e14862140dd8f9affb2e713acad5/docs/eleos/README.md)
+[Description and guide](eleos/README.md)
 
 ```text
 Help me use Eleos https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
