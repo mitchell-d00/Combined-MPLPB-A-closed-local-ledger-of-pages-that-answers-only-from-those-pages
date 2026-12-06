@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f5b187c805ef700d55c98013d19edecc6df23a0e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `6bc63768f35d53036d2bed657a26d976b6593c1e56dfb9df30e4216680dde8ab`.
+Base commit: `b133b9e5260ce87dffb486a33d2fb9cd5677aa65` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `ce71c058b693a4da3671c2674a9623f84d9b730d232a53bfa10303df8c573706`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -41,19 +41,20 @@ repository change, eleventh task or further batch.
 
 ### Implemented scope
 
-- Record the prospective standalone calculator arithmetic, CAS and real-domain contrast for Journey 3.
+- Retain Journey 3 standalone calculator browser arithmetic, symbolic CAS, real-domain contrast and pinned compatibility. No shipped implementation changes.
 
 ### Validation recorded
 
 - Journeys 1 and 2 passed published ZIP readback, focused compatibility and required exact-head CI.
+- Real isolated Chromium returned 194 and factors of x²−25 after loopback setup, refused sqrt(-7) as a real input, and preserved default calculation state. The original and candidate captures and existing Node checks passed.
 
 ### Limitations and blocked checks
 
-- Journey 3 planned. Journeys 4–10 and independent user, Outside and BOA remain NOT_RUN.
+- Independent user, Outside and BOA stay NOT_RUN. Journey 3 is waiting on published ZIP readback and required exact reporting-head CI.
 
 ### Next steps
 
-- Run the pinned public standalone HTML through real isolated Chromium, record first result and frozen candidate, and gate advancement.
+- Publish and read back Journey 3 evidence on #264. Record the receipt and advance only on required CI pass.
 
 ## Use this ZIP in your repository
 
