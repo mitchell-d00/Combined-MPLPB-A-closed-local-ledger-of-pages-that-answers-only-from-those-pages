@@ -13,12 +13,30 @@
       "entry": "docs/USER_COMFORT_MAP.md; Nabu /projects/m-notes/",
       "required_positive": "Follow a user-facing route from the current card to one pinned original record and its current disposition. Reconcile current repository labels with M meaning any directing user, while preserving the stable mitchell identifier and historical author mentions. Show where Nabu and M Notes reduce the cost of finding and understanding the record.",
       "required_contrast": "Contrast a supplied explicit task with ambiguous/no authorization. M is not another AI or a universal repository administrator; the guide must leave the decision open and not impersonate the user. Record links, prerequisites and judgment still needed; do not invent user time.",
-      "status": "NOT_RUN",
-      "first_result": null,
-      "retests": [],
+      "status": "WAITING_FOR_REQUIRED_CI",
+      "first_result": {
+        "start": "29f876384ef087e9d19f5105ce89573cd168b5ff",
+        "result": "Published route reached exact original; person-specific local M card remained."
+      },
+      "retests": [
+        {
+          "commit": "4aa072d73cd6eaa10499f1f3e511a4e20ef08096",
+          "result": "Readback passed; first JavaScript role wording assertion failed."
+        },
+        {
+          "commit": "87ea115a30eb04b8eb5094a7053cc4fc97b2c395",
+          "result": "Selection and ambiguous worksheet passed, Python 10/10 and JavaScript API passed."
+        }
+      ],
       "verified_remote_readback": null,
       "exact_head_ci": null,
-      "advance_decision": null
+      "advance_decision": null,
+      "outbound_zip": {
+        "sha256": "e91c3535d68e306fbb00058cca68a94a6610ed1579773500af24b1447a3a40dd",
+        "members_checked": 56,
+        "bytes": 27500315,
+        "path": "handoff/betty/casting-batch-02/01-m/m-evidence.zip"
+      }
     },
     {
       "position": 2,

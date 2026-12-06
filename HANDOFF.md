@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `17e81ccfd8342abdfdebe45de5d93df3a07aa7c8` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `9ee967f2cbdadc832b09ea9d68c7cbef132d9f88fa15fbcfe86514e9b3dffba6`.
+Base commit: `87ea115a30eb04b8eb5094a7053cc4fc97b2c395` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `56d1368650ab8166b8319df6b882a5b2abe4201c9a459f65d037037f28c5d84b`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,33 +15,24 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Verify the pinned ZIP, CRC, inventory, and member checksums. Follow the enclosed HANDOFF-CONTRACT.md. Review the ten sealed checkpoints in order using CHECKPOINT-LOCATORS.json. Preserve the original outcomes and separate retests. Record the exact blocker and stop if verification fails.
-Return the review to Mitchell on draft #259. Keep #160, #163, and #237 open. Preserve Charon and original Mnemosyne’s closures, the r1 stops, Asclepius Turns 12–14 as NOT_RUN, and the #241 holds. No merge, release, deployment, eleventh member, or further batch.
+Verify and follow the packet. Start from its pinned predecessor after required CI passes. Complete the ten tasks serially without intermediate M relay. Preserve first outcomes and separate retests; require regression, exact-head CI and verified handoff before advancing. Stop on an unresolved blocker. Preserve all holds and independent-evaluation limits. No merge, deployment or further batch. Return one consolidated report to Al/M.
 
 ### Implemented scope
 
-- Al evidence review only for the ten-member Casting batch on #259.
-- Publish sealed review and open coordination; original product implementation, first results and retests remain unchanged.
+- Note 0082 member 1. Clarify M as the directing user and retain original identifiers and attribution.
 
 ### Validation recorded
 
-- Verified consolidated SHA-256/CRC/inventory/55 hashes and all ten checkpoint ZIPs with 1,211 member hashes in order.
-- Verified attached candidate archives and Git source bindings; independently matched the 78,248-file Gremlin source manifest to pinned Git bytes.
-- Confirmed required exact-head CI success for every member and all nine advance-order comparisons; final submitted head 17e81ccfd8342abdfdebe45de5d93df3a07aa7c8 has 13 passing checks.
-- Ten saved-output audit replays and pinned live Imp feed verification passed; own initial missing-directory replay setup error retained; zero original study cases run.
-- First local Chronos publication refresh reported missing public Git objects in the fresh partial clone; recovered and hash-verified catalog pins, then refreshed current. Setup error retained separately.
+- Verified starter, prior review archive and all 13 exact predecessor checks.
+- Working public route and scope contrast reproduced. Separate M retest passed 10 Python checks and JavaScript API.
 
 ### Limitations and blocked checks
 
-- Bounded engineering/evidence review; no fresh-user/independent Outside or causal usability/whole-system validation.
-- The full Gremlin source ZIP is not included in its public checkpoint; pinned Git source and manifest were independently verified instead.
-- Copied original assignment PINS.json has historical NOT_RUN labels; current completed states belong to the batch ledger and checkpoint receipts.
-- New Al review-reporting head CI is separate from the submitted head’s 13 passes. All study, release, deployment and next-batch holds remain.
+- Required exact-head CI and readback take their own receipts. Members 2–10 remain NOT_RUN. All holds remain.
 
 ### Next steps
 
-- Publish and verify the Al review ZIP on #259 and record an exact-pin own UTC receipt and next-Mitchell card.
-- Mitchell decides what follows; no merge, release, deployment or further member/batch authorized.
+- Verify remote artifact and required hosted checks before Eleos.
 
 ## Use this ZIP in your repository
 
