@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c11e3a94e0b68715d2ca87100e9b3aa990fedf5f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `60aca877e85d4464da2cbe81b9028165a8be1904690bc284146cc0e7ddced286`.
+Base commit: `313ab7e41190e3d6a24221dd895bd445485e23a0` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `ffe6bb1bb26b89dde670a119fcfc65b0020b02a90a1e5110df09055bcdd6e20d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,19 +19,19 @@ Verify and follow the packet. Start from its pinned predecessor after required C
 
 ### Implemented scope
 
-- Note 0082 task 3. Exercise the Al public review worksheet with original Charon evidence and mismatched-pin control.
+- Note 0082 task 4. Verify the Betty evidence contract through a disposable checksum run and return.
 
 ### Validation recorded
 
-- First two members cleared both required checks. Al verified both exact public ZIPs and its local contrast. Ten compatibility tests passed.
+- First three member gates cleared. Betty retained the failing first run and verified the corrected return and missing-output contrast. 11 tests passed.
 
 ### Limitations and blocked checks
 
-- No independent Al claim or reopened prior case. Tasks 4–10 NOT_RUN. All existing holds remain.
+- No other Betty or Outside instance. Tasks 5–10 NOT_RUN and all holds remain.
 
 ### Next steps
 
-- Verify Al’s reported checkpoint and both mandatory exact-head jobs before Betty.
+- Verify Betty’s published checkpoint and required exact-head jobs before Outside.
 
 ## Use this ZIP in your repository
 
