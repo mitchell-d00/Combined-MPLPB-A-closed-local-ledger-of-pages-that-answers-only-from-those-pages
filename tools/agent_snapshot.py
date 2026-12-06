@@ -6,6 +6,7 @@ serialization to the actual MPLPB App. Browser-local imports are never read.
 import json
 from pathlib import Path
 from tools.ledger_ui import App
+from tools.system_review import protocol as system_review_protocol
 
 BUNDLED = ('canned', 'studio', 'gate', 'dogs', 'system', 'logic', 'reference')
 
@@ -15,6 +16,7 @@ def export_public_ledger(target):
     output = {
         'schema': 'mplpb-published-external-pages-v1',
         'profile': 'external',
+        'system_review': system_review_protocol(),
         'notice': 'Build-time snapshot of externally eligible bundled pages. Not the live browser ledger. Source declarations do not authenticate truth or authorship.',
         'corpora': []
     }

@@ -121,6 +121,14 @@ the artifact type, entry point, dependencies and actual release/test status.
 Role starters explain a function through the user's own assistant and grant
 no tools or authority. Preserve established names and mappings.
 
+## Full-system review orientation
+
+Before reviewing Combined MPLPB / Nabu, follow [the review procedure](docs/SYSTEM_REVIEW.md)
+and inspect all four paths: Shamash (use), Enki (build/test), Nabu (catalog and
+record), Nisaba (method). Record exact pins, actual checks/evidence and coverage
+gaps; distinguish component findings from whole-system conclusions. Critical
+findings remain welcome. Follow actual access rules and preserve all holds.
+
 ## TeamBuilding role selection
 
 The maintainer starts the **Al review step** with **“Run Al”** or the

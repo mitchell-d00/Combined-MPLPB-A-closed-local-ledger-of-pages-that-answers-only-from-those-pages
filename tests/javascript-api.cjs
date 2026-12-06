@@ -137,6 +137,9 @@ async function tests(){
  const discovered=success(await api.handshake());
  assert.equal(discovered.protocol,'mplpb-agent-handshake');
  assert.equal(discovered.remoteHttpQuery,false);
+ assert.equal(discovered.system_review.schema,'mplpb-system-review-v1');
+ assert.deepEqual(Array.from(discovered.system_review.required_paths,p=>p.id),['shamash','enki','nabu','nisaba']);
+ const reviewHelp=api.help();reviewHelp.system_review.required_paths.pop();assert.equal(api.help().system_review.required_paths.length,4);
  assert(discovered.corpora.some(c=>c.key==='logic'));
  assert(api.functions().includes('relay'));
  const betty = success(await api.betty());

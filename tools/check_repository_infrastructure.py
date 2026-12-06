@@ -26,6 +26,7 @@ REQUIRED = (
     "docs/FREE_PUBLIC_HELPER.md", "assets/ai/manifest.json", "assets/ai/model.json",
     "tests/browser-ai-helper.cjs", "tests/browser-model-loader.cjs", "tests/browser-webgpu-limits.cjs", "tests/test_browser_ai_assets.py", "tests/test_owner_corpus.py",
     "docs/MCP_AGENT.md", "docs/PRODUCTION_READINESS.md", ".well-known/mplpb.json",
+    ".well-known/system-review.json", "docs/SYSTEM_REVIEW.md", "tools/system_review.py",
     ".github/workflows/pages.yml", ".github/workflows/pr-validation.yml",
     ".github/workflows/zip-release-validation.yml",
     ".github/workflows/infrastructure-audit.yml",
@@ -83,6 +84,13 @@ def audit(root=ROOT):
     ):
         if pattern not in text:
             problems.append("Missing linkage in "+name+": "+pattern)
+    review = json.loads((root / '.well-known/system-review.json').read_text())
+    if [p['id'] for p in review['required_paths']] != ['shamash', 'enki', 'nabu', 'nisaba']:
+        problems.append('Full-system review must cover all four paths')
+    if json.loads((root / '.well-known/mplpb.json').read_text()).get('system_review') != review:
+        problems.append('Agent handshake review contract differs from canonical review guidance')
+    if '.well-known/system-review.json' not in builder:
+        problems.append('Browser build must include the review contract for offline API discovery')
     from tools.build_ai_assets import embed, runtime
     try:
         embed(root, check=True)

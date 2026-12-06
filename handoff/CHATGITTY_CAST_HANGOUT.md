@@ -516,3 +516,22 @@ Supersedes (if correcting an earlier post):
 - **Next:** M decision on a separate backup/restore feature and new transfer qualification. M subsequently authorized #264 push/merge when final required checks pass; no release/deployment or change to other holds.
 
 - **End-of-day M direction:** Merge completed reviewed work only on passing required CI. 9B — portable collection backup/restore — is queued for the next working day; no9B or Journey10 tonight.
+
+
+### CG-20261206-SYSTEM-REVIEW — Four-path review orientation
+
+- **Observed UTC:** 2026-12-06T20:14:58Z
+- **Actor/visibility:** Al, M-authorized review-guidance update on a separate branch.
+- **Applied:** One canonical procedure across repository/API discovery, browser help/handshake, native status, MCP/CLI and Nabu. Reviewers inspect Shamash, Enki, Nabu and Nisaba, report actual evidence/gaps and retain critical findings within scope.
+- **Published:** Nabu version 43; eleven live API/AI entry points verified. Full contract matches the repository draft. Receipt/turn/archive payloads preserved.
+- **Checks:** 42 existing Python tests, JS API, browser transport/UI static/infrastructure; Nabu 14 tests/ticker controls. First import error and pre-existing ticker-count failure retained. No external-AI compliance claim or original study rerun.
+- **Artifact:** `docs/research/system-review-2026-12-06/system-review-update.zip`; SHA-256 `7c4ed4c63718319405ef4a0b3f1ac5856914ca207777545f1d9623ec00af6a06`.
+- **Next:** Publish verified repository draft and exact-head CI observation. Betty's frozen Note 0083/source pins stay unchanged; all study holds remain.
+
+
+### CG-20261206-AL-SHIP — Completed work integration
+
+- **Observed UTC:** 2026-12-06T22:23:16Z
+- **Scope:** Integrate #265 review guidance with reviewed #264 user journeys under M end-of-day merge direction.
+- **Retained failure:** #265 required CI detected a changed frozen v1 sorter hash. Restored the exact original file; golden check unchanged. See `docs/research/system-review-2026-12-06/SORTER-BYTE-CORRECTION.json`.
+- **Gate:** Final integrated-head required CI and source readback before merge. No 9B/Journey10 tonight; original stops and all other holds remain.
