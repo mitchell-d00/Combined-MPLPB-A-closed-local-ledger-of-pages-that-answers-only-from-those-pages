@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `6025b7fd3e9e02dce1ba639669b9c6eb2eede0e6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `8ae143a8975afef91d9fc695b28cbfdc05b9148714a70db7765c7097575880da`.
+Base commit: `0b4c15bb7e26572b04fffee265abd9a7e066d5b3` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `a1f04aae8e15583a569f607044ff9ae4cafb6d08a1a7501b290b4eb4d1078b40`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,20 +19,20 @@ Run Betty — Casting / casting-batch-01 / Note 0081. Verify and follow the pack
 
 ### Implemented scope
 
-- Casting member 5: Gremlin dependency check and independent trace of source evidence, plus disposable contrast. No product rule changes.
+- Casting member 6: Chronos date role, original public historical blob, and missing-history contrast. No runtime or index source change.
 
 ### Validation recorded
 
-- The first four members cleared exact-head gates.
-- Gremlin full source retest checked 78,248 blob members and passed the repository route, two isolated contrasts, and 9/9 compatibility tests.
+- The first five members cleared exact-head gates.
+- Chronos baseline and candidate matched two actual conditions. Three selected fixture regressions passed.
 
 ### Limitations and blocked checks
 
-- Gremlin snapshot is a curated dependency map. Remaining five members NOT_RUN. All other holds remain.
+- No new historic event, execution or regrade. Remaining four members NOT_RUN. All holds remain.
 
 ### Next steps
 
-- Verify the published Gremlin proof and required exact-head checks before Chronos.
+- Verify published Chronos proof and required exact-head checks before Janus.
 
 ## Use this ZIP in your repository
 
