@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `7e00ddcd557285913ff277a93c8ad55d78176861` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `8d32f049bb248a6de3a5ae0064baefbd064d7ec9260e861a4e931a3f33566c48`.
+Base commit: `105347c4254371248dcd5ce850f9410e110499d9` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `d93aa46f53275f4e9cd2accf995cff1d028276b9ba81c0c6055deac554be14b6`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -41,20 +41,19 @@ repository change, eleventh task or further batch.
 
 ### Implemented scope
 
-- Retain Journey 7 current-readiness CLI/API evidence and historical execution independently. No native implementation changes.
+- Record Journey 8’s sourced arithmetic, manually applied baseline and incompatible-unit contrast.
 
 ### Validation recorded
 
-- Journeys 1–6 passed published readback, compatibility and required exact-head CI.
-- Ready, changed, absent and wrong-seat controls passed in both phases. Store bytes and event counts stayed stable. Five compatibility checks passed, and the public bundle excludes fixture credentials/private store files.
+- Journeys 1–7 passed published readback, compatibility and required exact-head CI.
 
 ### Limitations and blocked checks
 
-- Independent user, Outside and BOA stay NOT_RUN. Journey 7 is waiting on published ZIP readback and required exact reporting-head CI.
+- Journey 8 planned. Journeys 9–10 and independent user, Outside and BOA remain NOT_RUN.
 
 ### Next steps
 
-- Publish and read back Journey 7 evidence on #264. Record the receipt and advance only on required CI pass.
+- Record the original module handoff with existing interfaces and then implement the small reusable example.
 
 ## Use this ZIP in your repository
 
