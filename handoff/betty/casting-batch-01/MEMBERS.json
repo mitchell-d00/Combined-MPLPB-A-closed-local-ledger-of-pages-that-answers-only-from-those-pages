@@ -112,13 +112,30 @@
       "entry": "https://nabu-observation-index.games-inc-5395.chatgpt.site/",
       "required_positive": "Read one actual public catalog/project JSON or page; trace a component entry to its literal function, prerequisites, source pin and retained evidence.",
       "required_contrast": "Contrast current catalog observation with a dated source/checkpoint and an unavailable capability. Static discovery must not imply execution or grant access. Site writes/deployment are outside this batch.",
-      "status": "NOT_RUN",
-      "first_result": null,
-      "retests": [],
-      "outbound_zip": null,
+      "status": "WAITING_FOR_REQUIRED_CI",
+      "first_result": {
+        "start": "d29113a6831e3bac9722377afd082536b395ff44",
+        "result": "Public trace bodies read successfully; first coordinate of prerequisite documentation was checked against the wrong file."
+      },
+      "retests": [
+        {
+          "commit": "ddec49f07dba4c0689b7f22cfe2d3b55470da106",
+          "result": "First frozen trace checker failed against wrong file. First snapshot regression omitted a tracked resource."
+        },
+        {
+          "commit": "06f56c8b2d2e2b6bdebad62620c9eb28bd54657d",
+          "result": "2/2 public trace and scope contrast, 6/6 compatibility checks, immutable extraction."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "30aff6f193d83611cd51a6ec33375c688853874462056b9255411aa7d32f8dc4",
+        "members_checked": 279,
+        "bytes": 20540761,
+        "path": "handoff/betty/casting-batch-01/03-nabu/nabu-evidence.zip"
+      },
       "verified_remote_readback": null,
-      "exact_head_ci": null,
-      "advance_decision": null
+      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
+      "advance_decision": "Wait for published verification and both exact-head required checks."
     },
     {
       "position": 4,
