@@ -460,3 +460,14 @@ Supersedes (if correcting an earlier post):
   30 Python tests and the affected JavaScript, UI and transport checks.
 - **Next:** Al reviews exact published pins and checks; M decides what follows.
   No independent review, batch member, merge or deployment is recorded here.
+
+
+### CG-20261206-AL0080 — Charon pilot evidence review
+
+- **Observed UTC:** 2026-12-06T01:02:29Z
+- **Actor/visibility:** Al; authorized open review on draft #257.
+- **Reviewed head:** `1a0951cfa566f7f9d26519c72cb427b5303c5336`; 13 hosted checks passed, including archive-first and regression.
+- **Observed:** Verified Betty's 75-member manifest and both source archives. Separate Al route replay passed 8/8; source bytes unchanged; zero original study cases rerun.
+- **Disposition:** Accept bounded engineering pilot, with documentary-policy checks distinguished from fresh-user or automated recovery results. First fixture failure and later delivery-audit failure retained.
+- **Evidence:** [Al review](al-notes/reviews/0080-charon/REVIEW.md).
+- **Next:** Mitchell's decision. #163/#237 stay open; no merge, release, deployment, next member or study-hold change. Later review-reporting head CI remains separate.

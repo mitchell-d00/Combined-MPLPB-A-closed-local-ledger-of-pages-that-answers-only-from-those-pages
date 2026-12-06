@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `7d7be91d6c1628125eab5f88545d2596cd02150f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `d7b3c5d63c9886969b995035a1f80f1f942cd9104f1ff0cd886e2c31d2807019`.
+Base commit: `1a0951cfa566f7f9d26519c72cb427b5303c5336` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f3c2e7fc8168ca076156603b98e6d68302e4fa1094283ff5212683c9ee589228`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,30 +15,31 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Betty — Casting / casting-01 / Note 0080
-Complete the single Charon pilot without intermediate M relay. Retain first failures, separate repairs/retests, and return one consolidated draft with verified evidence. Observe the packet’s stop rules and all existing holds. No merge, deployment or next member. Return the next-Al handoff card.
+Verify the pinned ZIP, CRC, inventory, and member checksums. Follow the included HANDOFF-CONTRACT.md. Review the Charon baseline, first result, separate retest, public example, and exact-head CI. Preserve the first outcomes. If verification fails, record the exact blocker and stop.
+Return your review to Mitchell on draft #257. Keep #163 and #237 open. Preserve original Mnemosyne’s closure, the r1 stops, Asclepius Turns 12–14 as NOT_RUN, and the #241 holds. No merge, release, deployment, or next member.
 
 ### Implemented scope
 
-- Bring the Charon guide and static discovery onto main-based candidate. Keep existing callable transports and the current comfort map.
-- Prefer explicit assignments, retain ambiguity, and verify one public nonblind evidence example.
+- Al review only for Casting / casting-01 / Note 0080 / Charon on draft #257.
+- Add sealed review and open coordination without modifying Betty first results or product implementation.
 
 ### Validation recorded
 
-- Verified Note 0080 ZIP inventory, CRC and eight member hashes; both source proposal revisions match.
-- Unmodified main route: 2 matches, 5 misses, 1 case unrun. First scoped archive: 8 route passes; one Python fixture omission retained.
-- Separate verified retest archive: 8 route passes, 30 Python passes, JavaScript API, UI and browser transport checks passed.
-- Retained the delivery audit’s stale HANDOFF.md review marker and passed the catalog correction without modifying the tested route.
+- Verified requested outer SHA-256, CRC, exact file inventory and all 75 member hashes; verified both candidate archives and Git file/blob binding.
+- Read prospective plan, baseline, first fixture failure, separate 30/30 retest, delivery audit correction, public example and current source diff.
+- Separately replayed eight route checks and public artifact readback; extracted source unchanged and zero original study cases run.
+- All 13 hosted checks passed at Betty reporting head 1a0951cfa566f7f9d26519c72cb427b5303c5336; later Al-reporting head CI is separate.
 
 ### Limitations and blocked checks
 
-- Local archive tests are scoped. Full-source hosted validation is recorded on its exact head.
-- No independent Outside result, merge, release, deployment, next member, or held-study work.
+- Documentary policy checks do not demonstrate automated task selection, enforced permissions or fresh-user onboarding performance.
+- No independent Outside trial or user-time/satisfaction measurement.
+- No merge, release, deployment, next member or change to any retained first outcome or hold.
 
 ### Next steps
 
-- Publish and verify one consolidated draft and evidence ZIP. Record the exact-head checks and open Imp turn.
-- Return the pinned next-Al card; M decides what follows after review.
+- Publish and verify Al outbound ZIP on the existing #257 branch, record own exact-pin UTC receipt and current reporting-head CI.
+- Mitchell decides what follows; future ten-member batch remains unstarted.
 
 ## Use this ZIP in your repository
 
