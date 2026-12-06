@@ -306,7 +306,7 @@
       "entry": "docs/FROZEN_TARTARUS.md; docs/FROZEN_TARTARUS_HANDOFF.md",
       "required_positive": "Perform one genuine public ordinary dummy handoff on this authorized batch draft: original output, manifest, contract, literal addressed card, actual ZIP publication and independent exact-commit readback. Document a synthetic staged route separately without involving new participants.",
       "required_contrast": "A missing literal URL/path/hash or a corrupt COPY of the dummy packet must be rejected locally as an incomplete handoff. Never publish a deliberately corrupt completed checkpoint or alter a frozen original. Stage labels and a PR are not access control; no held key release or real Reader/Judge trial.",
-      "status": "WAITING_FOR_REQUIRED_CI",
+      "status": "COMPLETE",
       "first_result": {
         "start": "e888354637e948a0581ecd2a42a79babd0caecfd",
         "result": "Local ordinary dummy verified. Incomplete card and changed-copy contrasts retained."
@@ -317,9 +317,27 @@
           "result": "No-change candidate reproduced all three states and passed 11/11 compatibility checks."
         }
       ],
-      "verified_remote_readback": null,
-      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
-      "advance_decision": "Wait for published verification and both exact-head required checks.",
+      "verified_remote_readback": {
+        "utc": "2026-12-06T14:33:25Z",
+        "bytes": 44400,
+        "sha256": "e454fb74b475272241211d785875fec8145669253ecbbfca45a55b9a5d818a02",
+        "members_checked": 41,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "0ce8fc2c5b30f4e6e2c4026e9e2a16e82c3cc07c",
+        "receipt": 7459355433,
+        "checked_utc": "2026-12-06T14:51:45.871160+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47661557609/job/146120010614"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47661557589/job/146120010291"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Book Club after actual ordinary dummy transport and exact-head gates",
       "outbound_zip": {
         "sha256": "e454fb74b475272241211d785875fec8145669253ecbbfca45a55b9a5d818a02",
         "members_checked": 41,
