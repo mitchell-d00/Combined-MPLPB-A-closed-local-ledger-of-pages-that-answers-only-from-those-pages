@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `d76699df7b9975efdd144a57ce896b2b50c8cb04` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `68680f49043726f383eb324d953952f10fd3fbd3b859f7099e444faebb58c010`.
+Base commit: `7b533f5ed9ca7861b6373eb3ed2129fdc14c9eb4` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `0489707992ae22d260e7681c0b09025d2d5b2e7d563581553bad35ba13f6c383`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,20 +19,21 @@ Run Betty — Casting / casting-batch-01 / Note 0081. Verify and follow the pack
 
 ### Implemented scope
 
-- Casting member 10: read-only Clio reconstruction and historical date-role trace, plus modified disposable copy.
+- Completed Casting batch 01 in assigned order and published the ten checkpoints in draft #259.
+- Shamash citation clarification and Janus’s bounded revision-local guide/navigation. Eight other members used existing behavior.
 
 ### Validation recorded
 
-- Nine prior members cleared exact-head gates.
-- Clio baseline and frozen candidate matched the exact retained first return, verified date role boundaries and rejected altered bytes. Ten selected compatibility tests passed.
+- All ten member artifacts passed exact-commit remote SHA-256, CRC, inventory and member verification, and each required exact-head gate passed before advance.
+- First misses, blockers and separate retests remain pinned. The consolidated return’s own delivery and hosted status appear in its draft receipt.
 
 ### Limitations and blocked checks
 
-- No rerun, merge, release, deployment, eleventh member or further batch. All holds remain.
+- No independent Outside result, deployed validation claim, historical regrade or widened execution authority. All prior holds remain.
 
 ### Next steps
 
-- Verify the published Clio evidence and required exact-head checks, then seal the consolidated batch return for Al.
+- Al reviews the sealed consolidated evidence and reports to Mitchell. No additional member, batch, merge, release or deployment is authorized.
 
 ## Use this ZIP in your repository
 

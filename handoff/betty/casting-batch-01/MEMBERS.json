@@ -445,7 +445,7 @@
       "entry": "docs/clio/README.md",
       "required_positive": "Trace one existing project-history entry through its original PR/note/source pin and recorded reason; use the existing switch reconstruction or native continuation timeline where applicable.",
       "required_contrast": "Distinguish original execution, later publication, review and retained NOT_RUN/hold dispositions. Missing history stays unresolved until fetched; do not restamp historical records as current or rerun their original studies.",
-      "status": "WAITING_FOR_REQUIRED_CI",
+      "status": "COMPLETE",
       "first_result": {
         "start": "028a956a4f29ed57f60621ac4b36a5de002e9145",
         "result": "Reconstructed five retained states, checked original bytes, distinguished date roles and rejected the altered copy."
@@ -462,9 +462,27 @@
         "bytes": 96581,
         "path": "handoff/betty/casting-batch-01/10-clio/clio-evidence.zip"
       },
-      "verified_remote_readback": null,
-      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
-      "advance_decision": "Wait for published verification and both exact-head required checks."
+      "verified_remote_readback": {
+        "utc": "2026-12-06T04:47:28Z",
+        "bytes": 96581,
+        "sha256": "f2eb87297ad0116e8983f33b4dc4e3c9fcdd8ce0d5ebc503143093b8cd212451",
+        "members_checked": 100,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "7b533f5ed9ca7861b6373eb3ed2129fdc14c9eb4",
+        "receipt": 7452005014,
+        "checked_utc": "2026-12-06T05:05:38.144501+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47609923662/job/145957015330"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47609923701/job/145957015800"
+          }
+        ]
+      },
+      "advance_decision": "Batch complete. Return to Al for review; no further member or batch."
     }
   ]
 }
