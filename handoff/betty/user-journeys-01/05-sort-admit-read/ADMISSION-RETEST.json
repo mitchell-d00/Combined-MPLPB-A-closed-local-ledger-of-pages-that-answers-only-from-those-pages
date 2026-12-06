@@ -1,0 +1,12 @@
+{
+  "first_candidate": "61e6a0a7c63bd634c96c25376a5c7abc0817a4db",
+  "first_native_answer": "Exit 3 exact_field_missing despite strict-valid admitted original.",
+  "mechanism": "The native writer collapses adjacent lines within plain-text paragraphs, rendering Record-ID: REED-360 and Status: current together. The natural-language inline record route failed. Preserve original as admitted and use documented explicit native record and field selectors to target the actual DOC-0001 while still requiring body proof.",
+  "docs": "docs/SCOPED_EVIDENCE_EXTENSIONS.md",
+  "input_pin": "exact saved admitted file SHA-256 f5e1495f905b78d0b1fa9626ee6f302b214290f452e125d5a97083b1ce8f4a40",
+  "control_pin": "exact retired graph file SHA-256 bfa9280ff8e1bdc8c3c6221d455fb06ad5860f339f4efafe5e3771f6d7eb78f6",
+  "positive": ["What is the accession date for record REED-360?", "--record-id", "DOC-0001", "--field", "Accession Date"],
+  "contrast": ["What is the shelf code for record REED-360?", "--record-id", "DOC-0001", "--field", "Shelf code"],
+  "retired_control": ["What is the accession date for record REED-360?", "--record-id", "SORTER-CANDIDATES", "--field", "Accession Date"],
+  "acceptance": "Return original exact quotation and eligible canonical citation only on positive. Both missing field and actual retired record refuse. Preserve prior graph, fixture, page and first refusal unchanged."
+}
