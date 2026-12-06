@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `17e81ccfd8342abdfdebe45de5d93df3a07aa7c8` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `9ee967f2cbdadc832b09ea9d68c7cbef132d9f88fa15fbcfe86514e9b3dffba6`.
+Base commit: `29f876384ef087e9d19f5105ce89573cd168b5ff` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `79f96e8a0e818b31a7e656d053590db0f5566d11f217b0ccfcfdd247fe013893`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,33 +15,31 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Verify the pinned ZIP, CRC, inventory, and member checksums. Follow the enclosed HANDOFF-CONTRACT.md. Review the ten sealed checkpoints in order using CHECKPOINT-LOCATORS.json. Preserve the original outcomes and separate retests. Record the exact blocker and stop if verification fails.
-Return the review to Mitchell on draft #259. Keep #160, #163, and #237 open. Preserve Charon and original Mnemosyne’s closures, the r1 stops, Asclepius Turns 12–14 as NOT_RUN, and the #241 holds. No merge, release, deployment, eleventh member, or further batch.
+Let’s spin next 10 on Betty
 
 ### Implemented scope
 
-- Al evidence review only for the ten-member Casting batch on #259.
-- Publish sealed review and open coordination; original product implementation, first results and retests remain unchanged.
+- Prepare Note 0082 / casting-batch-02 for Betty after accepted batch 01.
+- Ten serial tasks: seven remaining cast cards, two additional shipped functions/methods, one BOA seam; no invented new cast or independent participants.
+- Carry forward baseline/first-result preservation, scoped repairs, affected regressions, exact-head CI and verified checkpoint gates without intermediate human relay.
 
 ### Validation recorded
 
-- Verified consolidated SHA-256/CRC/inventory/55 hashes and all ten checkpoint ZIPs with 1,211 member hashes in order.
-- Verified attached candidate archives and Git source bindings; independently matched the 78,248-file Gremlin source manifest to pinned Git bytes.
-- Confirmed required exact-head CI success for every member and all nine advance-order comparisons; final submitted head 17e81ccfd8342abdfdebe45de5d93df3a07aa7c8 has 13 passing checks.
-- Ten saved-output audit replays and pinned live Imp feed verification passed; own initial missing-directory replay setup error retained; zero original study cases run.
-- First local Chronos publication refresh reported missing public Git objects in the fresh partial clone; recovered and hash-verified catalog pins, then refreshed current. Setup error retained separately.
+- Checked live main and #259 source head, current Comfort Map/card inventory, additional shipped functions, relevant native operation and public proposal pins.
+- Verified prior Note 0081 assignment ZIP and its seven payload hashes before reusing the serial-task contract.
+- At initial check, predecessor review-head required archive-first/regression were still running; fresh success remains a start gate. Assignment publication checks recorded in receipt.
+- First preparation documentation audit found the inherited Hangout header marker mismatch; corrected the current marker without editing dated posts and retained the failure in PREPARATION-CHECK.json.
 
 ### Limitations and blocked checks
 
-- Bounded engineering/evidence review; no fresh-user/independent Outside or causal usability/whole-system validation.
-- The full Gremlin source ZIP is not included in its public checkpoint; pinned Git source and manifest were independently verified instead.
-- Copied original assignment PINS.json has historical NOT_RUN labels; current completed states belong to the batch ledger and checkpoint receipts.
-- New Al review-reporting head CI is separate from the submitted head’s 13 passes. All study, release, deployment and next-batch holds remain.
+- Assignment only: ten tasks NOT_RUN and acknowledgment unobserved.
+- Outside/BOA fresh independent evaluation remains NOT_RUN; role text is not runtime enforcement.
+- All original study holds remain; no merge/release/deployment, Site writes, private disclosure, real held-stage release or further batch.
 
 ### Next steps
 
-- Publish and verify the Al review ZIP on #259 and record an exact-pin own UTC receipt and next-Mitchell card.
-- Mitchell decides what follows; no merge, release, deployment or further member/batch authorized.
+- Publish and verify the new assignment ZIP and own UTC Al receipt with literal Betty starter.
+- Betty starts a new branch from the pinned accepted predecessor after verifying required CI, then completes ten serial checkpoints or returns the first unresolved stop.
 
 ## Use this ZIP in your repository
 

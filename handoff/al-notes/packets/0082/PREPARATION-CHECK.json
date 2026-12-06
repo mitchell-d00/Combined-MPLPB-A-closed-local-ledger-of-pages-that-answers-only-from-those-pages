@@ -1,0 +1,10 @@
+{
+  "first_check": {
+    "command": "python -B -m tools.audit_documentation",
+    "exit": 1,
+    "error": "Missing, duplicate or stale review marker: handoff/CHATGITTY_CAST_HANGOUT.md"
+  },
+  "cause": "The inherited current header still read December 5 while this task reviewed the catalog entry on December 6.",
+  "repair": "Update only the current header marker; preserve all historic dated posts and checkpoint outcomes. Regenerate maps/handoff and run checks again.",
+  "checkpoint_cases_run": 0
+}
