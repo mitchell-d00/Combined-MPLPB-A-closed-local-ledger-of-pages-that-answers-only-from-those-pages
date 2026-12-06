@@ -2,16 +2,17 @@
   "instruction": "Give this to Betty\nRun: Casting / user-journeys-01 / Note 0083\nPR URL: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/263\nZIP URL: https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/ab862d65ee87eba6adb3fe857173bfb2110e47b4/handoff/al-notes/packets/0083/user-journeys-01.zip\nFull commit: ab862d65ee87eba6adb3fe857173bfb2110e47b4\nZIP path: handoff/al-notes/packets/0083/user-journeys-01.zip\nExpected SHA-256: f2e55ba7c394e5b70397f6f89c2769ad706a7f2220f65f3b3672b91e614a024c\n\nVerify the packet and follow HANDOFF-CONTRACT.md.\nStart one new cumulative implementation draft from this exact commit.\n\nWait for required CI here and at both source pins in PINS.json.\nStop on required failure. Once gates pass, execute the ten journeys\nstrictly in order without intermediate M relay.\n\nPreserve first outcomes and separate retests. Require compatibility,\nexact-head CI and verified published ZIP readback before advancing.\nStop after ten or at the first unresolved blocker.\nReturn one consolidated report and verified ZIP to Al/M.\n\nPreserve all existing holds. Independent user/Outside/BOA evaluation\nstays NOT_RUN. No merge, release, deployment, Site write, external\nrepository change, eleventh task or further batch.",
   "reviewed_on": "2026-12-06",
   "scope": [
-    "Add a reusable example for two exact source-bound counts and preserve the first Chromium setup error."
+    "Add and validate the cited-count calculator example with bounded source and unit checks and a public discovery link. Native modules unchanged."
   ],
   "validation": [
     "Journeys 1–7 passed published readback, compatibility and required exact-head CI.",
-    "The baseline’s native reads supported both source fixtures. Chromium startup failed under the shell socket restriction before the arithmetic invocation."
+    "The baseline’s native reads supported both source fixtures. Chromium startup failed under the shell socket restriction before the arithmetic invocation.",
+    "Actual calculator returned 25 from exact cited 17 and 8. Unit and source-pin contrasts stopped before browser dispatch. First startup exit retained beside separate candidate output and focused compatibility."
   ],
   "limitations": [
-    "Journey 8 planned. Journeys 9–10 and independent user, Outside and BOA remain NOT_RUN."
+    "Independent user, Outside and BOA stay NOT_RUN. Journey 8 is waiting on published ZIP readback and required exact reporting-head CI."
   ],
   "next_steps": [
-    "Freeze the example candidate and run the positive, unit mismatch and pin mismatch separately under the supported browser startup mode."
+    "Publish and read back Journey 8 evidence on #264. Record the receipt and advance only on required CI pass."
   ]
 }
