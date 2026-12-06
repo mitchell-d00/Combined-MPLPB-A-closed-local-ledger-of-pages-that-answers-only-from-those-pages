@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b96bb6d8fcbc3b319775d76c9ae50c835d5af94a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `6646f4f9b39c3aa4c8d2623168e32f0a6431623fec4ac41f6d4d02f6462adf6b`.
+Base commit: `e632e3165e7f7619ae9fc509ef44d130adb76c44` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `7dd08a984db8b7527cd8eb03d96b678fffd84dce34865ddd66ec451b34ca0828`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -41,19 +41,20 @@ repository change, eleventh task or further batch.
 
 ### Implemented scope
 
-- Record the prospective boxed native-ledger save, fresh-process recovery and stale-copy contrast for Journey 6.
+- Retain Journey 6 saved native result and fresh-process recovery with stale-copy contrast. No shipped implementation changes.
 
 ### Validation recorded
 
 - Journeys 1–5 passed published readback, compatibility and required exact-head CI.
+- Two phases verified fresh-process ledger readback, native validation and historical disposition. The altered copy failed strict validation while both original page hashes remained unchanged. Five focused compatibility tests passed.
 
 ### Limitations and blocked checks
 
-- Journey 6 planned. Journeys 7–10 and independent user, Outside and BOA remain NOT_RUN.
+- Independent user, Outside and BOA stay NOT_RUN. Journey 6 is waiting on published ZIP readback and required exact reporting-head CI.
 
 ### Next steps
 
-- Freeze and exercise the synthetic new ledger, preserving actual process boundaries and current-versus-historical evidence.
+- Publish and read back Journey 6 evidence on #264. Record the receipt and advance only on required CI pass.
 
 ## Use this ZIP in your repository
 
