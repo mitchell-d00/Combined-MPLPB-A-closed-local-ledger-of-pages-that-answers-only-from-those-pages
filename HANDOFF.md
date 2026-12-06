@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `90716050e26e71323883589a91c862522ce3a6cc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `16f3d8260ca660831b4022776455a1c9f5bca3315a4a743a96b8387b675557cc`.
+Base commit: `e17e1b47c936708e5fc61c645fd3fb83e3c3ecfb` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b2366c1ccbedb8a8fc39c3ef6f9d720bf8ce13b0823e15b05049282a3d65229b`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,30 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Merge it they look good I examine on outside
-Also check for unmerged loose ends we will do a single tidy up too
+Let’s give her sprints
+Earlier batch direction: Once we test her on the single we can do sprints on each cast we can do 10 at a time one after the other
 
 ### Implemented scope
 
-- Merge the verified arc in both repositories, then consolidate the three completed public documentation/evidence drafts and their two B-Tests mirrors in one tidy-up per repository.
-- Preserve the frozen paper, arc and research-principle packet bytes; reconcile guide insertions and refresh current coordination/maps/indexes.
-- Record the complete open-PR inventory, distinguishing included work, retained research checkpoints and older tasks needing separate review.
+- Prepare Casting batch casting-batch-01 for Betty: ten named members in strict sequence after the accepted Charon pilot.
+- Authorize routine scoped implementation/checks/repairs/public checkpoints without intermediate human relay, with exact-head CI and verified delivery gates before each advance.
+- Prepare assignment only; no member execution or automatic dispatch by Al.
 
 ### Validation recorded
 
-- Prior arc heads passed all 13 MPLPB and 5 B-Tests check runs before merge; published merged-main archive readbacks verified unchanged ZIP and all member hashes.
-- Integration imports original source deltas from pinned drafts and retains frozen packet bytes. Candidate and hosted validation are recorded in the integration receipt.
+- Checked live main, #257 latest head and exact pilot review-head CI: ten success and three in progress, zero observed failures.
+- Inspected current cast/function mappings and relevant public source entry points; packet verifier and repository publication checks follow in the PR receipt.
 
 ### Limitations and blocked checks
 
-- Open-PR metadata inventory is not a complete source audit of all historical work.
-- 76 research checkpoints and 10 older public tasks remain open; this cleanup does not release studies or execute old plans.
-- Hosted checks on the new integration candidate and remote readback remain publication gates; no new experiment is authorized.
+- Pilot review head must finish required CI successfully before first member begins.
+- All ten members remain NOT_RUN and Betty acknowledgment is unobserved.
+- No merge/release/deployment, next batch, private disclosure, held study, independent Outside trial or historical regrade.
 
 ### Next steps
 
-- Verify combined documentation, inventories, unchanged archives and repository requirements.
-- Publish the two integration PRs, verify their exact remote packets and merge after green required checks under the user’s current authorization.
-- Return merge pins, exact conclusions and remaining queue.
+- Publish and remotely verify the assignment ZIP, record own timestamped Al receipt and literal Betty starter.
+- Betty verifies prerequisite CI, completes each member and verified checkpoint serially, then returns one consolidated result or first-stop report.
 
 ## Use this ZIP in your repository
 

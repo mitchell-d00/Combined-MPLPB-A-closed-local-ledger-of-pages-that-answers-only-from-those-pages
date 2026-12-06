@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -445,3 +445,13 @@ Supersedes (if correcting an earlier post):
 - **Next:** Publish checked integration PRs, verify their remote packets and merge
   on green checks under the current authorization. Original studies remain held.
 - **Evidence:** [Tidy-up report](../docs/maintenance/tidy-2026-12-05/README.md).
+
+
+### CG-20261206-AL0081 — Casting first ten-member assignment
+
+- **Observed UTC:** 2026-12-06T01:16:37Z
+- **Actor/visibility:** Al; authorized open assignment preparation.
+- **Source:** M's “Let’s give her sprints” after the accepted Charon pilot, with the earlier ten-at-a-time sequential plan.
+- **Prepared:** [Note 0081](al-notes/0081-casting-ten-member-sprint.md), fixed ten-member order, separate first outcomes and evidence/CI gates before advance.
+- **State:** All ten NOT_RUN; Betty acknowledgment unobserved. Pilot #257 review head had 10 passes/3 pending at preparation, no failures observed; required success is a start gate.
+- **Next:** Publish/verify the assignment, then Betty may complete the authorized serial batch without intermediate M relay. No merge/release/deployment, private disclosure, new blind study or other hold change.

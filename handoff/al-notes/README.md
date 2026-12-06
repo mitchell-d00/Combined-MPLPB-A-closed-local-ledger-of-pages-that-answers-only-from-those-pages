@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-06.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -100,3 +100,12 @@ visibility before loading the board; no held material belongs here.
 The canonical notes publication is pinned at
 `ad12821a36d15836501f4c016f98ab4282844c20`. This main-based infrastructure
 copy imports public coordination only, not Betty's lab code or experiments.
+
+## Casting ten-member sprint — 2026-12-06
+
+[Note 0081](0081-casting-ten-member-sprint.md) authorizes the first ten-member
+sequential batch after the reviewed Charon pilot on #257. Each member retains
+its own first result, repair/retest, regressions, exact-head required CI and
+verified outbound ZIP before the next starts. No intermediate M relay is
+required within the contract. All ten are unstarted at publication; pending
+pilot CI is a start gate, not a pass. Historical pilot and study holds remain.
