@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b133b9e5260ce87dffb486a33d2fb9cd5677aa65` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `ce71c058b693a4da3671c2674a9623f84d9b730d232a53bfa10303df8c573706`.
+Base commit: `18fce9970fcd4e4d8c882f44937dfb3752c9e684` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `221b6a99af0ea569f2d0c99c73325ebd5ddd06ff381c57abc07c43e015a8a163`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -41,20 +41,19 @@ repository change, eleventh task or further batch.
 
 ### Implemented scope
 
-- Retain Journey 3 standalone calculator browser arithmetic, symbolic CAS, real-domain contrast and pinned compatibility. No shipped implementation changes.
+- Record the prospective standalone chess review with legal and illegal synthetic PGN.
 
 ### Validation recorded
 
-- Journeys 1 and 2 passed published ZIP readback, focused compatibility and required exact-head CI.
-- Real isolated Chromium returned 194 and factors of x²−25 after loopback setup, refused sqrt(-7) as a real input, and preserved default calculation state. The original and candidate captures and existing Node checks passed.
+- Journeys 1–3 passed published readback, compatibility and required exact-head CI.
 
 ### Limitations and blocked checks
 
-- Independent user, Outside and BOA stay NOT_RUN. Journey 3 is waiting on published ZIP readback and required exact reporting-head CI.
+- Journey 4 planned. Journeys 5–10 and independent user, Outside and BOA remain NOT_RUN.
 
 ### Next steps
 
-- Publish and read back Journey 3 evidence on #264. Record the receipt and advance only on required CI pass.
+- Run the pinned chess HTML through real offline Chromium, retain actual UI state and regression evidence, and gate progression.
 
 ## Use this ZIP in your repository
 
