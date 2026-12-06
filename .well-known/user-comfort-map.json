@@ -308,5 +308,17 @@
       "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/FROZEN_TARTARUS.md",
       "scope": "Tracks pins, authorized releases, first returns, seals and next owners. Held content stays in approved custody."
     }
-  ]
+  ],
+  "system_review": {
+    "schema": "mplpb-system-review-v1",
+    "manifest": ".well-known/system-review.json",
+    "guide": "docs/SYSTEM_REVIEW.md",
+    "required_paths": [
+      "shamash",
+      "enki",
+      "nabu",
+      "nisaba"
+    ],
+    "requirement": "Before reviewing Combined MPLPB / Nabu, orient to the complete system through all four paths and inspect the relevant implementation, contracts, tests, retained evidence and limits. Do not turn a single component observation into a whole-system verdict."
+  }
 }

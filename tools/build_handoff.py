@@ -70,7 +70,7 @@ def render(record, manifest):
           'Source inventory SHA-256: `'+manifest['inventory_sha256']+'`.', '',
           '[Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.', '',
           '## Betty report for Al', '',
-          'Run the Betty implementation step first, then the Al review step in a separate chat. Both inspect the repository and the public API manifest, confirm their step, then read the last Betty report on the newest PR by creation time. A specific PR link selects that PR. The maintainer pastes Al’s response and direction to Betty, who tests and updates that PR. Resume from the last applied state after a pause.', '',
+          'Run the Betty implementation step first, then the Al review step in a separate chat. Both inspect the repository and the public API manifest, then use [Charon](docs/CHARON.md) to find the applicable Betty report. An explicit task or PR takes precedence. Leave selection open when several tracks fit. The maintainer pastes Al’s response and direction to Betty, who tests and updates that PR. Resume from the last applied state after a pause.', '',
           '### Latest user update instructions', '', record['instruction'], '']
     for field,title in (('scope','Implemented scope'),('validation','Validation recorded'),
                         ('limitations','Limitations and blocked checks'),('next_steps','Next steps')):

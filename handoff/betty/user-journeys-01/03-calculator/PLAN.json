@@ -1,0 +1,26 @@
+{
+  "journey": "journey-03-calculator",
+  "base": "f5b187c805ef700d55c98013d19edecc6df23a0e",
+  "prior_gate_observed_utc": "2026-12-06T18:24:24.262776+00:00",
+  "catalog": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/projects/mitchell-tech.json",
+  "repo": "mitchell-d00/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-",
+  "source_commit": "d6f6ccb4fddf11890c0b6b5aaa510157e7308ac6",
+  "html_hash": "7b673ae049997f6e14f0aadaf122f1efb85e44bcd6624c4f03311260750c1242",
+  "inputs": {
+    "arithmetic": "35*(8-3)+19",
+    "expected_arithmetic": 194,
+    "cas": "factor(x^2-25)",
+    "expected_coefficients": [-25, 0, 1],
+    "invalid_real": "sqrt(-7)"
+  },
+  "scope": "Real Chromium with fresh context, pinned local HTML, authorized loopback-only page setup, then offline API operations. No ledger, account, hosted application call or data persistence is required.",
+  "expected": [
+    "Nabu links the named calculator repository and archived revision. Default branch observed separately.",
+    "One finite exact arithmetic operation returns 194. Before/after default calculation state and history agree.",
+    "Symbolic CAS returns reordered or signed factors equivalent to x^2−25. Verify returned coefficients independently through exact polynomial operations, including x=−5 and x=5 roots.",
+    "Calculating sqrt(-7) in the real calculator returns a structured error and no finite value. That is distinct from CAS using its complex domain.",
+    "Only temporary localhost page acquisition is allowed. Record offline state, requests, page errors and worker observations."
+  ],
+  "budget": "25 seconds per read-only catalog input. 15 seconds for loopback entry, browser call time includes the documented eight-second CAS operation limit. No implicit rerun.",
+  "regressions": "Existing pinned JavaScript API and CAS checks use a Node harness. Report them separately from real-browser execution. No app or external repo changes."
+}

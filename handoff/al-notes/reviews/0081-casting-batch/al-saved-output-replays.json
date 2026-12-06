@@ -1,0 +1,72 @@
+[
+  {
+    "position": 1,
+    "kind": "offline verification of retained outputs; no original cases rerun",
+    "exit": 0,
+    "stdout": "{\n  \"cite_matches\": [\n    {\n      \"body_span\": [\n        0,\n        22\n      ],\n      \"quote\": \"Name: Riverside Museum\",\n      \"source\": \"doc-0001.html\",\n      \"record_hash\": \"sha256:a3746112d62919bc2bcd7a89c609c195be2c3118e3fa24c6a825c41fabc3fd06\",\n      \"file_sha256\": \"1ee6cfadf6091a70adee78dd6f06d29ef859749a79fa9b35cd2a3b11246c0ab7\"\n    },\n    {\n      \"body_span\": [\n        23,\n        43\n      ],\n      \"quote\": \"Opening time: 09:00.\",\n      \"source\": \"doc-0001.html\",\n      \"record_hash\": \"sha256:a3746112d62919bc2bcd7a89c609c195be2c3118e3fa24c6a825c41fabc3fd06\",\n      \"file_sha256\": \"1ee6cfadf6091a70adee78dd6f06d29ef859749a79fa9b35cd2a3b11246c0ab7\"\n    }\n  ],\n  \"contrast\": \"exact_field_missing\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "position": 2,
+    "kind": "offline verification of retained outputs; no original cases rerun",
+    "exit": 0,
+    "stdout": "{\n  \"verified_sources\": 2,\n  \"verified_spans\": 14,\n  \"edges\": 30,\n  \"comparison_proposals\": 0,\n  \"graph_sha256\": \"sha256:ca50e5a6e824e26d1bc98e779362aded3471c7efcd923a4437006d6ccb57d1ca\",\n  \"contrast\": \"refused\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "position": 3,
+    "kind": "offline verification of retained outputs; no original cases rerun",
+    "exit": 0,
+    "stdout": "{\n  \"catalog_as_of\": \"2026-11-30\",\n  \"catalog_project_count\": 75,\n  \"dated_note_utc\": \"2026-12-04T19:54:33Z\",\n  \"dated_note_build_count\": 74,\n  \"project\": \"Shamash \\u2014 Use \\u00b7 Read the Ledger\",\n  \"remote_http_query\": false,\n  \"guide_url_uses_moving_main\": true,\n  \"trace_sha256\": {\n    \"released-contract.body\": \"a16d5edcf999620342d8b5c7f96e7be9f902f1208c50c44556c9bd266e6b16fc\",\n    \"project.body\": \"3219c9b92be142dcee70dc9018990af508a8db1181347c66cdac4cc7011c295d\",\n    \"root.body\": \"624cbb68e003224601fa0a2be6754d1125a6025b1df762015fca958c9bcbcd23\",\n    \"original-receipt.body\": \"0b69ecd42d4fa59af91b9e94a99f8fb1cd001a6ad4f5bb76be0c201116a1a3a2\",\n    \"dated.body\": \"abda3b8c568a3c6c3276e42254d3db2ca1a9c02b0e8fd71dc9da36193a9fce90\",\n    \"original.body\": \"5d479ce1fe666c8c0e91077af00f17fbb63d2fe67380aa2875b2c6571899b17d\",\n    \"shamash.body\": \"a015a7175fdb342f7bade7c98e3ec2843ca49cfcc14a42e0bacf1147d0000ab2\",\n    \"guide.body\": \"db16b5d89fd604b1d676094c723d9b29444c6cc3855a5483003735aa9e606ff1\",\n    \"quickstart.body\": \"a948396df54a27a406ece61c160b528686306bae61f40fb786a3cbeda6b9c25c\",\n    \"catalog.body\": \"467eac9f94543e7a522413f55c4a7cd4c7aa8f7f145969ba6181e0d794e756c4\",\n    \"prerequisites.body\": \"9717a99737b98961bdbea2be94154498178f7e57b486179c86f45bd94bbc884c\"\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "position": 4,
+    "kind": "offline verification of retained outputs; no original cases rerun",
+    "exit": 0,
+    "stdout": "{\n  \"author_statement\": \"An absent field and evidence of absence are different.\",\n  \"retained_execution\": {\n    \"evaluated_records\": 1000,\n    \"verified_matches\": 334,\n    \"unresolved_records\": 333,\n    \"evaluation_complete\": false,\n    \"complete\": false,\n    \"predicates\": [\n      {\n        \"field\": \"water\",\n        \"operation\": \"is explicitly absent\",\n        \"value\": \"\"\n      }\n    ]\n  },\n  \"candidate\": \"141374727a0890b163d3e296c61bef8ab4a5b7dc\",\n  \"archive_first\": \"recorded success\",\n  \"merge_revision\": \"9c9212e5b9789e3b3e1b28e0426b2bdc7c9ee79c\",\n  \"proposed_unrun_here\": \"Independent replication with an evaluator\\u2019s own cases.\",\n  \"scope\": \"Read-only evidence trace. This turn did not execute the recipe cases.\",\n  \"public_digests\": {\n    \"archived-ci.body\": \"4d83e2c92ef81a53976c4129b65a65827538f82367a0ef7af51df4ed66cfdd84\",\n    \"candidate-handoff.body\": \"1922d8159e06ecf95dd7b0008d8f6029073ac8bba8250e74c318e71ea38e7f3a\",\n    \"paper.body\": \"d7d64dd0c016117f96009d83b65a9927f0da527966f046b362e0a91c5809961a\",\n    \"evidence.body\": \"ff0a62c35d8b4fc7e976337cb354915128bc29324f7f1be14df833ae11013607\"\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "position": 5,
+    "kind": "offline verification of retained outputs; no original cases rerun",
+    "exit": 0,
+    "stdout": "{\n  \"component\": \"ledger\",\n  \"original_evidence\": {\n    \"path\": \"docs/departments/ledger.md\",\n    \"sha256\": \"716e93f9cd6f6d68a5cbfdedcfe95aca1a3b06b7ff6ad6e40f578ed450e361ca\"\n  },\n  \"direct\": [\n    \"ledger\"\n  ],\n  \"proposed_links\": [\n    [\n      \"study:archival-inspection\",\n      \"ledger\"\n    ],\n    [\n      \"study:archival-inspection\",\n      \"reference-data\"\n    ],\n    [\n      \"study:archival-inspection\",\n      \"study:historical-synonym-graph\"\n    ],\n    [\n      \"study:archival-inspection\",\n      \"study:sorter-first-originals\"\n    ]\n  ],\n  \"independent_nonproposal_paths\": {\n    \"ledger\": [\n      \"ledger\"\n    ],\n    \"intake-research\": [\n      \"ledger\",\n      \"intake-research\"\n    ],\n    \"native-distribution\": [\n      \"ledger\",\n      \"native-distribution\"\n    ],\n    \"reader\": [\n      \"ledger\",\n      \"reader\"\n    ],\n    \"shamash\": [\n      \"ledger\",\n      \"intake-research\",\n      \"shamash\"\n    ],\n    \"browser-runtime\": [\n      \"ledger\",\n      \"reader\",\n      \"browser-runtime\"\n    ],\n    \"chronos\": [\n      \"ledger\",\n      \"reader\",\n      \"chronos\"\n    ],\n    \"heka-01\": [\n      \"ledger\",\n      \"reader\",\n      \"heka-01\"\n    ],\n    \"study:archival-inspection\": [\n      \"ledger\",\n      \"reader\",\n      \"study:archival-inspection\"\n    ],\n    \"ares-01\": [\n      \"ledger\",\n      \"reader\",\n      \"heka-01\",\n      \"ares-01\"\n    ],\n    \"greek-effect-sprint\": [\n      \"ledger\",\n      \"reader\",\n      \"heka-01\",\n      \"greek-effect-sprint\"\n    ],\n    \"hermes-02\": [\n      \"ledger\",\n      \"reader\",\n      \"heka-01\",\n      \"hermes-02\"\n    ],\n    \"instruction-record-01\": [\n      \"ledger\",\n      \"reader\",\n      \"heka-01\",\n      \"instruction-record-01\"\n    ],\n    \"study:god-cryptid-closure\": [\n      \"ledger\",\n      \"reader\",\n      \"heka-01\",\n      \"study:god-cryptid-closure\"\n    ],\n    \"apollo-01\": [\n      \"ledger\",\n      \"reader\",\n      \"heka-01\",\n      \"hermes-02\",\n      \"apollo-01\"\n    ]\n  },\n  \"snapshot_self_reports_freshness\": false,\n  \"current_byte_check\": \"passed\",\n  \"fixture_contrasts\": \"stale modified bytes detected; proposed link excluded\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "position": 6,
+    "kind": "offline verification of retained outputs; no original cases rerun",
+    "exit": 0,
+    "stdout": "{\n  \"event\": \"IR131-REPAIR\",\n  \"declared_time\": {\n    \"literal\": \"2026-11-28T15:44:54Z\",\n    \"role\": \"merge\",\n    \"precision\": \"second\",\n    \"timezone\": \"UTC\",\n    \"basis_ref\": \"repair\",\n    \"status\": \"declared\"\n  },\n  \"git_author_time\": \"2026-11-28T10:44:53-05:00\",\n  \"git_committer_time\": \"2026-11-28T10:44:53-05:00\",\n  \"original_blob\": {\n    \"commit\": \"cabcd140ee438b0a63784faa2c0fc4b2a8c54e66\",\n    \"path\": \"evaluation/egyptian-gods/instruction-date-01/README.md\",\n    \"sha256\": \"e37b75057a297f865f878a3465f282308c6d544e465c85578cc28d91ae847420\"\n  },\n  \"missing_history_status\": \"unresolved\",\n  \"disclosed_events\": 0\n}\n",
+    "stderr": ""
+  },
+  {
+    "position": 7,
+    "kind": "offline verification of retained outputs; no original cases rerun",
+    "exit": 0,
+    "stdout": "{\n  \"local_guide\": \"docs/JANUS.md\",\n  \"historical_evidence_sha256\": \"f8b05e028f15eb63d192507365ef006e56397c610130bea1e4ceac65f59fe25a\",\n  \"historical_disposition\": \"prototype did not qualify for promotion\",\n  \"alternative\": \"proposed\",\n  \"owner\": \"Betty following separate authorization\",\n  \"dispatches_work\": false\n}\n",
+    "stderr": ""
+  },
+  {
+    "position": 8,
+    "kind": "offline verification of retained outputs; no original cases rerun",
+    "exit": 0,
+    "stdout": "{\n  \"source_relationship\": [\n    \"argus-pr-watch\",\n    \"depends_on\",\n    \"gremlin\"\n  ],\n  \"exact_head_witness\": {\n    \"path\": \"test_tools/argus.py\",\n    \"sha256\": \"942d67c77ee53dd6d96449b5f607b06e27d12fac129fb9bf423293e08af5fcbd\",\n    \"basis\": \"source\",\n    \"head_sha256\": \"942d67c77ee53dd6d96449b5f607b06e27d12fac129fb9bf423293e08af5fcbd\",\n    \"status\": \"matches\"\n  },\n  \"fixture_contrast\": [\n    \"stale\",\n    \"unavailable\"\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "position": 9,
+    "kind": "offline verification of retained outputs; no original cases rerun",
+    "exit": 0,
+    "stdout": "{\n  \"sequence\": 1,\n  \"first_receipt_sha256\": \"a05814216b4dd73a15ba6f710e67805bd0303d5cd046adf2361b7714e01f1b3c\",\n  \"duplicate_unchanged\": true,\n  \"altered_rejected\": true,\n  \"held_rejected\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "position": 10,
+    "kind": "offline verification of retained outputs; no original cases rerun",
+    "exit": 0,
+    "stdout": "{\n  \"pr_created_utc\": \"2026-12-02T15:38:49Z\",\n  \"source_run_reported_start_utc\": \"2026-12-02T15:40:02.955270+00:00\",\n  \"followup_record_pin\": \"10f40db1835832df512a9984c2d85412063bacfd\",\n  \"followup_action_time\": \"not inferred\",\n  \"milestone_recognized_utc\": \"2026-12-03T10:18:23Z\",\n  \"states\": {\n    \"CONT-196-S01\": \"ON\",\n    \"CONT-196-S02\": \"OFF\",\n    \"CONT-196-S03\": \"ABSENT\",\n    \"CONT-196-S04\": \"RETAINED\",\n    \"CONT-196-S05\": \"AUTHORIZED_FOLLOWUP\"\n  },\n  \"original_bytes_sha256\": \"3046f5125e3f8e594dfd6fd62d0588668f6e71db8a44698651d76baab7bc9cb4\",\n  \"altered_copy\": \"rejected\",\n  \"new_model_calls\": 0,\n  \"audit_runs\": 0\n}\n",
+    "stderr": ""
+  }
+]

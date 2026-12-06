@@ -1,0 +1,13 @@
+{
+  "prior_candidate": "1cb9b440252347fe7f406788b6da2807e2c998f9",
+  "prior_native_error": "Exit 2 Explicit selector contradicts the parsed question, for all three requests. The question contained REED-360 while the supplied stable ledger ID was DOC-0001 or SORTER-CANDIDATES.",
+  "source_rule": "The documented exact-field reader accepts complete lines in the initial header block. The selected exact field in the whole document lies after prose. A human can explicitly admit the reviewed exact span as an attributed excerpt without asserting support for the rest of the source.",
+  "repair": "Keep original and retired artifacts unchanged. Verify the sorter’s selected bytes against the pinned original and create a separately labelled single-line attributed excerpt through native write. Use the documented neutral Inspect question and explicit stable ID/field options. No native implementation change or fixture/source alteration.",
+  "span_byte_start": 72,
+  "span_byte_end": 99,
+  "positive": ["Inspect accession date", "--record-id", "DOC-0001", "--field", "Accession Date"],
+  "contrast": ["Inspect shelf code", "--record-id", "DOC-0001", "--field", "Shelf code"],
+  "retired_control": ["Inspect accession date", "--record-id", "SORTER-CANDIDATES", "--field", "Accession Date"],
+  "acceptance": "Admitted exact excerpt answers 1937-06-28 with body bytes and native citation; unsupported and retired requests refuse. Source hash, excerpt hash, exact span and independent command/results retained.",
+  "scope": "Only this distinct admission procedure and controls. Preserve all previous outputs. Stop the batch if the retest still cannot establish acceptance on these unchanged source bytes."
+}

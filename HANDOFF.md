@@ -1,45 +1,59 @@
 # Repository handoff
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `90716050e26e71323883589a91c862522ce3a6cc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `16f3d8260ca660831b4022776455a1c9f5bca3315a4a743a96b8387b675557cc`.
+Base commit: `90e26b69eb72faebd9e35f0b845e89c0cf4591eb` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `acc52bddd6358a84dfca948e465b7c989bfbc2a6f859786ffd24722a23a421d1`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
 ## Betty report for Al
 
-Run the Betty implementation step first, then the Al review step in a separate chat. Both inspect the repository and the public API manifest, confirm their step, then read the last Betty report on the newest PR by creation time. A specific PR link selects that PR. The maintainer pastes Al’s response and direction to Betty, who tests and updates that PR. Resume from the last applied state after a pause.
+Run the Betty implementation step first, then the Al review step in a separate chat. Both inspect the repository and the public API manifest, then use [Charon](docs/CHARON.md) to find the applicable Betty report. An explicit task or PR takes precedence. Leave selection open when several tracks fit. The maintainer pastes Al’s response and direction to Betty, who tests and updates that PR. Resume from the last applied state after a pause.
 
 ### Latest user update instructions
 
-Merge it they look good I examine on outside
-Also check for unmerged loose ends we will do a single tidy up too
+Give this to Al
+Run: Casting / user-journeys-01 / Note 0083 / consolidated stop review
+PR URL: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/264
+ZIP URL: https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/301f679a5f62b631d3ae372ff6491a368fb3d209/handoff/betty/user-journeys-01/consolidated/user-journeys-01-evidence.zip
+Full commit: 301f679a5f62b631d3ae372ff6491a368fb3d209
+ZIP path: handoff/betty/user-journeys-01/consolidated/user-journeys-01-evidence.zip
+Expected SHA-256: 17faff88332da75f94fe12998ce7ccc71d311175073668d7437376e82c0204b9
+
+Verify the ZIP and included HANDOFF-CONTRACT.md. Review the eight completed checkpoints and 09-interface-diagnostic.json. Return to Mitchell for a decision on the collection transfer prerequisite. Preserve first outcomes, separate retests, and all holds. Journey 10 stays NOT_RUN. Review only.
+
+Subsequent user instructions:
+We can push and merge f it’s shipped
+Should we fix 9 and run 10
+Very good 9 shows us where the product upgrades are needed we will call it a day and start 9B in the morning merge what ships today and note 9B, good night Al
 
 ### Implemented scope
 
-- Merge the verified arc in both repositories, then consolidate the three completed public documentation/evidence drafts and their two B-Tests mirrors in one tidy-up per repository.
-- Preserve the frozen paper, arc and research-principle packet bytes; reconcile guide insertions and refresh current coordination/maps/indexes.
-- Record the complete open-PR inventory, distinguishing included work, retained research checkpoints and older tasks needing separate review.
+- Publish Al retained-evidence review on #264. No product changes, case reruns or new transfer feature.
+- M authorizes merging this reviewed completed work only once final exact-head required checks pass.
+- Record M decision:9B queued for next working day; do not start9B or Journey10 tonight.
+- Integrate today's #265 full-system review guidance into #264, restoring unchanged legacy sorter bytes after the retained required-CI regression. Keep original #265 evidence and failed head.
 
 ### Validation recorded
 
-- Prior arc heads passed all 13 MPLPB and 5 B-Tests check runs before merge; published merged-main archive readbacks verified unchanged ZIP and all member hashes.
-- Integration imports original source deltas from pinned drafts and retains frozen packet bytes. Candidate and hosted validation are recorded in the integration receipt.
+- Outer ZIP/CRC/exact inventory and all48 hashes; eight checkpoints/597 hashes; ten candidate archives/828 Git-bound files; four external archives/81 hashes verified.
+- Eight retained-output audits and seven Journey9 source file pins verified; zero native cases rerun.
+- Eight required CI pairs and seven subsequent plan boundaries verified. Source consolidated head13/13 success; Journey6 non-required D4 upload failure retained.
+- Prior #265 required CI failed the immutable v1 sorter byte check; original error is retained in a separate correction record. The golden digest is not changed.
 
 ### Limitations and blocked checks
 
-- Open-PR metadata inventory is not a complete source audit of all historical work.
-- 76 research checkpoints and 10 older public tasks remain open; this cleanup does not release studies or execute old plans.
-- Hosted checks on the new integration candidate and remote readback remain publication gates; no new experiment is authorized.
+- Journey9 STOPPED_BEFORE_EXECUTION: no documented validated portable collection backup/restore. Al assignment prerequisite miss acknowledged. Journey10 and independent user/Outside/BOA NOT_RUN.
+- New review-reporting head requires separate CI; publication and merge not yet claimed at this freeze. All other holds remain.
+- Guidance propagates through advertised documentation/API discovery; frozen legacy v1 sorter bytes are preserved and not modified to add help text. Final integrated-head CI is required.
 
 ### Next steps
 
-- Verify combined documentation, inventories, unchanged archives and repository requirements.
-- Publish the two integration PRs, verify their exact remote packets and merge after green required checks under the user’s current authorization.
-- Return merge pins, exact conclusions and remaining queue.
+- Publish/read back Al review ZIP and own UTC turn; wait for final exact-head required CI, then merge #264 under M direction.
+- 9B — portable collection backup/restore — queued for the next working day. Retain original Journey9 stop and Journey10 NOT_RUN tonight.
 
 ## Use this ZIP in your repository
 

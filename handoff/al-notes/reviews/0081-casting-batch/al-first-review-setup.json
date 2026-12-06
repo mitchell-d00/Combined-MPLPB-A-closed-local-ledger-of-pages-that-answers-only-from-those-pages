@@ -1,0 +1,9 @@
+[
+  {
+    "position": 1,
+    "kind": "offline verification of retained outputs; no original cases rerun",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/casting-batch-review/audit-cwd/01/saved-run/verify_citations.py\", line 9, in <module>\n    ledger = Ledger(root)\n             ^^^^^^^^^^^^\n  File \"/workspace/casting-batch-review/audit-cwd/01/mplpb_combined/ledger.py\", line 112, in __init__\n    raise FileNotFoundError(f\"not a directory: {self.root}\")\nFileNotFoundError: not a directory: demo-ledger\n"
+  }
+]
