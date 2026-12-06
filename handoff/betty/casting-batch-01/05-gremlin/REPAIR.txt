@@ -1,0 +1,8 @@
+Gremlin commands and both fixture contrasts passed in the baseline; the
+independent checker incorrectly assumed that a node with a proposed edge has
+no other established path. The actual graph has ledger → reader →
+study:archival-inspection through non-proposal dependencies. The fresh
+candidate traces the whole closure using only depends_on and uses_data links
+with explicit non-proposal basis. The isolated fixture continues to prove
+that an otherwise unsupported proposal never propagates. Product map rules,
+registry and developer guide stay unchanged.
