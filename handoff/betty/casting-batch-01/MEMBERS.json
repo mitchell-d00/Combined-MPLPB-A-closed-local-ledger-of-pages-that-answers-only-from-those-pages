@@ -257,7 +257,7 @@
       "entry": "docs/chronos/README.md",
       "required_positive": "Use an existing timeline/event/context query with its required pinned Git history; inspect exact source and date-role output.",
       "required_contrast": "In disposable fixture states, distinguish author/committer/observation/publication roles or unresolved/missing pins. Fetch legitimate public history if needed; do not invent an event or reinterpret timestamps as execution.",
-      "status": "WAITING_FOR_REQUIRED_CI",
+      "status": "COMPLETE",
       "first_result": {
         "start": "26f5443ff0c56331c5534ef880803c31bbbe2cdc",
         "result": "2/2: declared date role and original blob verified; empty history unresolved with no event details."
@@ -274,9 +274,27 @@
         "bytes": 629144,
         "path": "handoff/betty/casting-batch-01/06-chronos/chronos-evidence.zip"
       },
-      "verified_remote_readback": null,
-      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
-      "advance_decision": "Wait for published verification and both exact-head required checks."
+      "verified_remote_readback": {
+        "utc": "2026-12-06T03:41:42Z",
+        "bytes": 629144,
+        "sha256": "b8a1a6c65556a0d1f824f300b25d6e2fd3882cf64a86d655acbf1f426e2e1138",
+        "members_checked": 84,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "97231bec37df2d40beaece2489015214c94009a7",
+        "receipt": 7451088667,
+        "checked_utc": "2026-12-06T03:54:48.152236+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47604557505/job/145940107019"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47604557532/job/145940107342"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Janus after all stated gates"
     },
     {
       "position": 7,
