@@ -29,6 +29,7 @@ fi
 fetch project "$domain/api/v1/projects/shamash.json"
 fetch guide "$repos/docs/MPLPB.md"
 fetch prerequisites "$repos/docs/INSTALLATION.md"
+fetch quickstart "$repos/README.md"
 fetch original "$repos/evaluation/newcomer-navigation/README.md"
 fetch released-contract "$repos/.well-known/mplpb.json"
 fetch dated "$repos/handoff/modular-hub-literal-functions/CHANGE-RECORD.json"
