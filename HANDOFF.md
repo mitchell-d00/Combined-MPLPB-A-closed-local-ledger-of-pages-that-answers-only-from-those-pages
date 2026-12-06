@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `06f56c8b2d2e2b6bdebad62620c9eb28bd54657d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c182e10c6975889dff425d3fd304e0ed161eccb69c96927c91e6a6270f2080e0`.
+Base commit: `2b1c7fb72d8fdd3c2f2cb3c35785ffc27bd88b48` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `dc4e142ce3d6fb9d591ba8b5d52d4aef58cb7ec7440a4bfb14fc07453ba52b51`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,20 +19,20 @@ Run Betty — Casting / casting-batch-01 / Note 0081. Verify and follow the pack
 
 ### Implemented scope
 
-- Casting batch checkpoint 3 for public Nabu navigation and dated source contrast. No product or site change.
+- Casting batch checkpoint 4 for Nisaba. Read public retained method evidence and exact historical candidate receipts.
 
 ### Validation recorded
 
-- Shamash and Enki cleared their required exact-head gates.
-- Nabu resolved the project route to pinned requirements and original evidence. Separate retest passed 2/2 trace/contrast observations and 6/6 compatibility checks.
+- First three members cleared their required exact-head gates.
+- Nisaba baseline and frozen candidate passed public evidence trace and the conditional scope contrast. Selected compatibility checks 10/10.
 
 ### Limitations and blocked checks
 
-- Nabu read-only static evidence; no browser, native query, site edit or deployment. Remaining seven members NOT_RUN. All prior holds remain.
+- No independent evaluation or historical run occurred. Remaining six members NOT_RUN. All prior holds remain.
 
 ### Next steps
 
-- Verify the remotely published Nabu checkpoint and required exact-head checks before Nisaba.
+- Verify the remotely published Nisaba checkpoint and required exact-head checks before Gremlin.
 
 ## Use this ZIP in your repository
 
