@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ba7cefc9c5fd25b203254e408f2c4b7d0e023c3b` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `9587c8baccec2d453f2adb719b1c449615f0d679074ba4a47b79e26502920f1c`.
+Base commit: `f5b187c805ef700d55c98013d19edecc6df23a0e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `6bc63768f35d53036d2bed657a26d976b6593c1e56dfb9df30e4216680dde8ab`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -41,20 +41,19 @@ repository change, eleventh task or further batch.
 
 ### Implemented scope
 
-- Retain Journey 2 native supported quotation, missing-field refusal and corrected independent verifier. No shipped application code changes.
+- Record the prospective standalone calculator arithmetic, CAS and real-domain contrast for Journey 3.
 
 ### Validation recorded
 
-- Journey 1 published bytes and required exact reporting-head CI passed.
-- The native CLI returned the exact accession date and refused missing shelf code in baseline and frozen candidate. The first verifier failure was preserved beside the normalized-body readback repair and five focused regressions.
+- Journeys 1 and 2 passed published ZIP readback, focused compatibility and required exact-head CI.
 
 ### Limitations and blocked checks
 
-- Independent user, Outside and BOA stay NOT_RUN. Journey 2 awaits published ZIP readback and required exact reporting-head CI.
+- Journey 3 planned. Journeys 4–10 and independent user, Outside and BOA remain NOT_RUN.
 
 ### Next steps
 
-- Publish Journey 2 evidence on #264, verify remote bytes and post the receipt. Advance only on exact-head required CI pass.
+- Run the pinned public standalone HTML through real isolated Chromium, record first result and frozen candidate, and gate advancement.
 
 ## Use this ZIP in your repository
 
