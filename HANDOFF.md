@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `1cb9b440252347fe7f406788b6da2807e2c998f9` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `654669ba1f9cd975bf817fb94f32d392b8068eafe6a03cad29f0fbe87f041d61`.
+Base commit: `88e11340a5f8003513d13a81d9d96a30faeed48b` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `15cef8037117f84287b1c8c840e7b60f0ed9911af5833ae4fdfe4936e12e743a`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -41,7 +41,7 @@ repository change, eleventh task or further batch.
 
 ### Implemented scope
 
-- Record conflicting explicit selector rejection. Freeze a distinct, attributed exact-span admission using the documented field header and native selector route.
+- Retain Journey 5 mixed-input sorting, explicit source excerpt admission, native quotation and all initial refusals. No native implementation changes.
 
 ### Validation recorded
 
@@ -49,14 +49,15 @@ repository change, eleventh task or further batch.
 - The sorter’s two modes, native verification and perusal passed. The original independent checker compared plain SHA-256 to the tagged digest; it stopped before admission or a native answer.
 - Native sorter spans, changed-byte refusal, explicit source admission, strict page validation and provisional/retired boundary passed. First admitted native ask refused an exact body field under natural-language routing.
 - The unchanged-page exact-selector retest refused with exit 2 because the parsed question and explicit ledger ID disagreed.
+- The exact reviewed byte excerpt supported 1937-06-28 through the strict reader. Missing and retired controls refused. Both sorter graphs matched their first bytes; seven focused compatibility tests and scoped source checks passed.
 
 ### Limitations and blocked checks
 
-- Journey 5 planned. Journeys 6–10 and independent user, Outside and BOA remain NOT_RUN.
+- Independent user, Outside and BOA stay NOT_RUN. Journey 5 is waiting on published ZIP readback and required exact reporting-head CI.
 
 ### Next steps
 
-- Use only the exact reviewed excerpt from the original pinned source via native write, then exercise neutral explicit selection and controls.
+- Publish and read back Journey 5 evidence on #264. Record the receipt and advance only on required CI pass.
 
 ## Use this ZIP in your repository
 
