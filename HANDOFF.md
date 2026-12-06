@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `4e5f735e3432d255c65914b5a968710d2c6705cd` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `1a1e92dc3bd9e0f6753b85885a4fc2cb773672281196c8cc1371878227f5df2e`.
+Base commit: `40280e9bf5b271fe490ae7951e20ccf99ac026b8` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `7e22c924e62795a6ad2d78550a80227adc84cae8fb7227f0fb34e8b92b6aec15`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -41,20 +41,19 @@ repository change, eleventh task or further batch.
 
 ### Implemented scope
 
-- Retain Journey 4 offline chess adoption evidence on draft #264. No shipped implementation changes.
+- Record Journey 5’s prospective mixed-source sorting, explicit admission and native serving boundary.
 
 ### Validation recorded
 
-- Journeys 1–3 passed published readback, compatibility and required exact-head CI.
-- Real Chromium reviewed three legal PGN plies and refused Nc7 without changing the saved position. First and candidate captures plus the existing pinned position-tools tests and source readbacks passed.
+- Journeys 1–4 passed published readback, compatibility and required exact-head CI.
 
 ### Limitations and blocked checks
 
-- Independent user, Outside and BOA stay NOT_RUN. Journey 4 is waiting on published ZIP readback and required exact reporting-head CI.
+- Journey 5 planned. Journeys 6–10 and independent user, Outside and BOA remain NOT_RUN.
 
 ### Next steps
 
-- Publish and read back Journey 4 evidence on #264. Record the receipt and advance only on required CI pass.
+- Run the original frozen synthetic inputs through the offline sorter and native reader, preserve first evidence and gate advancement.
 
 ## Use this ZIP in your repository
 
