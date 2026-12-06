@@ -445,13 +445,26 @@
       "entry": "docs/clio/README.md",
       "required_positive": "Trace one existing project-history entry through its original PR/note/source pin and recorded reason; use the existing switch reconstruction or native continuation timeline where applicable.",
       "required_contrast": "Distinguish original execution, later publication, review and retained NOT_RUN/hold dispositions. Missing history stays unresolved until fetched; do not restamp historical records as current or rerun their original studies.",
-      "status": "NOT_RUN",
-      "first_result": null,
-      "retests": [],
-      "outbound_zip": null,
+      "status": "WAITING_FOR_REQUIRED_CI",
+      "first_result": {
+        "start": "028a956a4f29ed57f60621ac4b36a5de002e9145",
+        "result": "Reconstructed five retained states, checked original bytes, distinguished date roles and rejected the altered copy."
+      },
+      "retests": [
+        {
+          "commit": "d76699df7b9975efdd144a57ce896b2b50c8cb04",
+          "result": "No-change candidate reproduced the trace and contrast. Existing documentation and handoff tests 10/10."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "f2eb87297ad0116e8983f33b4dc4e3c9fcdd8ce0d5ebc503143093b8cd212451",
+        "members_checked": 100,
+        "bytes": 96581,
+        "path": "handoff/betty/casting-batch-01/10-clio/clio-evidence.zip"
+      },
       "verified_remote_readback": null,
-      "exact_head_ci": null,
-      "advance_decision": null
+      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
+      "advance_decision": "Wait for published verification and both exact-head required checks."
     }
   ]
 }
