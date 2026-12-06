@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `8ad8a8b5c7d68d2445973501ac6523a11ea1b41f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `0687b59eb456542185484071c278940d8a68b36365852a98986bdfce8d9c71c6`.
+Base commit: `ba7cefc9c5fd25b203254e408f2c4b7d0e023c3b` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `9587c8baccec2d453f2adb719b1c449615f0d679074ba4a47b79e26502920f1c`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -41,19 +41,20 @@ repository change, eleventh task or further batch.
 
 ### Implemented scope
 
-- Record the prospective plan and original UTF-8 source for Journey 2.
+- Retain Journey 2 native supported quotation, missing-field refusal and corrected independent verifier. No shipped application code changes.
 
 ### Validation recorded
 
 - Journey 1 published bytes and required exact reporting-head CI passed.
+- The native CLI returned the exact accession date and refused missing shelf code in baseline and frozen candidate. The first verifier failure was preserved beside the normalized-body readback repair and five focused regressions.
 
 ### Limitations and blocked checks
 
-- Journey 2 planned. Journeys 3–10 and independent user, Outside and BOA remain NOT_RUN.
+- Independent user, Outside and BOA stay NOT_RUN. Journey 2 awaits published ZIP readback and required exact reporting-head CI.
 
 ### Next steps
 
-- Import the planned source with the actual CLI and verify exact citations, refusal and candidate compatibility.
+- Publish Journey 2 evidence on #264, verify remote bytes and post the receipt. Advance only on exact-head required CI pass.
 
 ## Use this ZIP in your repository
 
