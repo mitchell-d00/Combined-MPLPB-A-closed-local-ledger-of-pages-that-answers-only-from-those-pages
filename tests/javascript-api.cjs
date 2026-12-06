@@ -161,7 +161,8 @@ async function tests(){
  assert.equal(betty.role.confirmation,'Betty implementation step active.');
  assert.equal(al.role.confirmation,'Al review step active.');
  assert.match(al.role.relationship,/judges Betty’s reported results/);
- assert.match(betty.role.relationship,/receives Al’s advice through Mitchell/);
+ assert.match(betty.role.relationship,/receives Al’s advice through the directing user/);
+ assert.match(betty.role.relationship,/acts within that user’s authorized scope/);
  assert.deepEqual(betty.start_order,['betty','al']);
  assert.match(al.relay.maintainer_relays,/copies Al’s response from the separate Al chat/);
  assert.match(betty.relay.betty_updates_pr,/authorized tests.*same live PR/);
