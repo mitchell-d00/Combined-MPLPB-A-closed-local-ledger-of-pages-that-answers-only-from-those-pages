@@ -1,6 +1,6 @@
 # Combined MPLPB
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 Combined MPLPB is a closed local ledger of pages that answers only from those pages, extended into a full research and continuity environment. It preserves source-bound answers, experiments, failures, decisions and resumable work.
 
@@ -22,6 +22,7 @@ its literal function. [User Comfort Map and engineering choices](docs/USER_COMFO
 
 ## Choose a route
 
+- [Charon — Orient a new session / recover role and working state](docs/CHARON.md) to recover the requested assignment and the evidence behind its current status.
 - [Shamash — Read the Ledger](docs/MPLPB.md) for installation, importing documents and checking citations.
 - [Enki — Build the Ledger](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling.
 - [Nabu — Explore the Record](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, see what happened, and follow its evidence.

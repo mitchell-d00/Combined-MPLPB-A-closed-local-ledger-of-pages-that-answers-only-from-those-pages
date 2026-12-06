@@ -152,11 +152,17 @@ async function tests(){
  assert.equal(betty.role.first_steps[1],al.role.first_steps[1]);
  assert.match(al.role.first_steps[1],/Read this public agent API manifest/);
  assert.match(al.role.first_steps[2],/Al review step active/);
- assert.match(al.role.first_steps[3],/Then open the newest PR by creation time/);
+ for(const role of [al.role,betty.role]){
+  assert.match(role.first_steps[3],/explicit task or PR from the user/);
+  assert.match(role.first_steps[3],/verify its applied report against the current head/);
+  assert.match(role.first_steps[3],/Use Charon to recover an unresolved track/);
+ }
+ assert(!api.functions().includes('charon'));
  assert.equal(betty.role.confirmation,'Betty implementation step active.');
  assert.equal(al.role.confirmation,'Al review step active.');
  assert.match(al.role.relationship,/judges Betty’s reported results/);
- assert.match(betty.role.relationship,/receives Al’s advice through Mitchell/);
+ assert.match(betty.role.relationship,/receives Al’s advice through the directing user/);
+ assert.match(betty.role.relationship,/acts within that user’s authorized scope/);
  assert.deepEqual(betty.start_order,['betty','al']);
  assert.match(al.relay.maintainer_relays,/copies Al’s response from the separate Al chat/);
  assert.match(betty.relay.betty_updates_pr,/authorized tests.*same live PR/);

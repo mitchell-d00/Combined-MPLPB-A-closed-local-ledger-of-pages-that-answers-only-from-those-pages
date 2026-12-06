@@ -1,0 +1,488 @@
+{
+  "batch": "casting-batch-01",
+  "count": 10,
+  "order": "strictly sequential",
+  "members": [
+    {
+      "position": 1,
+      "task_id": "casting-02-shamash",
+      "mnemonic": "Shamash",
+      "literal_function": "Read the ledger and inspect source-backed answers",
+      "entry": "docs/MPLPB.md",
+      "required_positive": "Follow one documented native/local quickstart on a disposable source collection; inspect an admitted answer and its actual cited source bytes.",
+      "required_contrast": "Contrast a supported query with an unsupported or missing-source query. Preserve source eligibility, refusal behavior and citation coordinates; no answer by narrative alone.",
+      "status": "COMPLETE",
+      "first_result": {
+        "start": "7458b9a8b057dc2213133e45110b4bbb6d11c0aa",
+        "native_write_exit": 0,
+        "native_positive_exit": 0,
+        "native_contrast_exit": 3,
+        "citation_inspection_exit": 1,
+        "disposition": "documented coordinate-space gap and verifier mismatch"
+      },
+      "retests": [
+        {
+          "commit": "45e8745c23f61f47c1e4cdd5ae6f0155873fee07",
+          "acceptance": "2/2 and citations verified",
+          "regression": "two archive fixture errors"
+        },
+        {
+          "commit": "5437b93d34e99d0d21e6ca696c263eac6569e192",
+          "acceptance": "2/2 and citations verified",
+          "regression": "loopback socket EPERM"
+        },
+        {
+          "commit": "8e6ec5c867612e8737fe81397f3875b0707d26af",
+          "acceptance": "2/2 and citations verified",
+          "regression": "66/66 head-local source extraction"
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "c4135a19abf17fc3552835d84e5ab89cf85246d08a79f437c4f040f8667ea9c8",
+        "members_checked": 277,
+        "bytes": 49684801,
+        "path": "handoff/betty/casting-batch-01/01-shamash/shamash-evidence.zip"
+      },
+      "verified_remote_readback": {
+        "utc": "2026-12-06T01:52:40Z",
+        "members_verified": 277,
+        "crc": "pass",
+        "sha256": "c4135a19abf17fc3552835d84e5ab89cf85246d08a79f437c4f040f8667ea9c8"
+      },
+      "exact_head_ci": {
+        "head": "54fe44d12f9badc3a394e0f539468c4609e2f2c7",
+        "archive-first": "success",
+        "regression": "success",
+        "receipt": 7449770194
+      },
+      "advance_decision": "Advance to Enki after all gates"
+    },
+    {
+      "position": 2,
+      "task_id": "casting-03-enki",
+      "mnemonic": "Enki",
+      "literal_function": "Build and test a bounded ledger experiment",
+      "entry": "docs/EXPERIMENTAL_LAB.md",
+      "required_positive": "Follow one documented lab/developer entry using a new disposable, public synthetic fixture and inspect its retained result.",
+      "required_contrast": "Include one broken prerequisite or unsupported input with an explicit diagnostic result. Do not rerun or regrade a frozen study as the new baseline.",
+      "status": "COMPLETE",
+      "first_result": {
+        "start": "54fe44d12f9badc3a394e0f539468c4609e2f2c7",
+        "result": "2/2; 2 file hashes, 14 spans and explicit changed-source refusal"
+      },
+      "retests": [
+        {
+          "commit": "d38e26dd0003ddd295267bf5b114b989bc458dce",
+          "result": "No product repair. Frozen candidate reproduced both outcomes, 92/92 selected regressions."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "a6f663efc9c88363bf09225e9e35ab5181e421752f6ccf644c65fc0458a6344a",
+        "members_checked": 87,
+        "bytes": 13992564,
+        "path": "handoff/betty/casting-batch-01/02-enki/enki-evidence.zip"
+      },
+      "verified_remote_readback": {
+        "utc": "2026-12-06T02:16:26Z",
+        "bytes": 13992564,
+        "sha256": "a6f663efc9c88363bf09225e9e35ab5181e421752f6ccf644c65fc0458a6344a",
+        "members_checked": 87,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "d29113a6831e3bac9722377afd082536b395ff44",
+        "receipt": 7449981228,
+        "checked_utc": "2026-12-06T02:29:39.995886+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47597364433/job/145917396194"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47597364481/job/145917396604"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Nabu after acceptance, published readback, Imp and exact-head gates"
+    },
+    {
+      "position": 3,
+      "task_id": "casting-04-nabu",
+      "mnemonic": "Nabu",
+      "literal_function": "Find modular components and their public evidence",
+      "entry": "https://nabu-observation-index.games-inc-5395.chatgpt.site/",
+      "required_positive": "Read one actual public catalog/project JSON or page; trace a component entry to its literal function, prerequisites, source pin and retained evidence.",
+      "required_contrast": "Contrast current catalog observation with a dated source/checkpoint and an unavailable capability. Static discovery must not imply execution or grant access. Site writes/deployment are outside this batch.",
+      "status": "COMPLETE",
+      "first_result": {
+        "start": "d29113a6831e3bac9722377afd082536b395ff44",
+        "result": "Public trace bodies read successfully; first coordinate of prerequisite documentation was checked against the wrong file."
+      },
+      "retests": [
+        {
+          "commit": "ddec49f07dba4c0689b7f22cfe2d3b55470da106",
+          "result": "First frozen trace checker failed against wrong file. First snapshot regression omitted a tracked resource."
+        },
+        {
+          "commit": "06f56c8b2d2e2b6bdebad62620c9eb28bd54657d",
+          "result": "2/2 public trace and scope contrast, 6/6 compatibility checks, immutable extraction."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "30aff6f193d83611cd51a6ec33375c688853874462056b9255411aa7d32f8dc4",
+        "members_checked": 279,
+        "bytes": 20540761,
+        "path": "handoff/betty/casting-batch-01/03-nabu/nabu-evidence.zip"
+      },
+      "verified_remote_readback": {
+        "utc": "2026-12-06T02:34:47Z",
+        "bytes": 20540761,
+        "sha256": "30aff6f193d83611cd51a6ec33375c688853874462056b9255411aa7d32f8dc4",
+        "members_checked": 279,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "4edbc5681f7b318b3b57f4a1ac4a4aa3761db568",
+        "receipt": 7450315884,
+        "checked_utc": "2026-12-06T02:55:45.602606+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47598956853/job/145922493800"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47598956820/job/145922493928"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Nisaba after all stated gates"
+    },
+    {
+      "position": 4,
+      "task_id": "casting-05-nisaba",
+      "mnemonic": "Nisaba",
+      "literal_function": "Explain the method through retained claims and evidence",
+      "entry": "docs/research/mcphetridge-method/README.md",
+      "required_positive": "Trace one public method statement to a pinned example, original result or retained failure; perform actual artifact/manifest readback.",
+      "required_contrast": "Separate author statement, executed observation and proposed/unrun check. Show that success/failure is conditional on its declared constraints; do not call the whole method empirically validated by a document check.",
+      "status": "COMPLETE",
+      "first_result": {
+        "start": "4edbc5681f7b318b3b57f4a1ac4a4aa3761db568",
+        "result": "2/2, traced method claim to recorded conditional partial answer and separated proposed future independent replication."
+      },
+      "retests": [
+        {
+          "commit": "2b1c7fb72d8fdd3c2f2cb3c35785ffc27bd88b48",
+          "result": "No-change candidate 2/2, 10/10 selected regressions, no source mutation."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "ed7ec039c336b2a30d3d36deca190ae09df24a247ab96ddf973316adebe0e632",
+        "members_checked": 73,
+        "bytes": 1311891,
+        "path": "handoff/betty/casting-batch-01/04-nisaba/nisaba-evidence.zip"
+      },
+      "verified_remote_readback": {
+        "utc": "2026-12-06T02:58:59Z",
+        "bytes": 1311891,
+        "sha256": "ed7ec039c336b2a30d3d36deca190ae09df24a247ab96ddf973316adebe0e632",
+        "members_checked": 73,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "2d8da40c39f90c3ae0e4bb035519f32bbbf28f5f",
+        "receipt": 7450531820,
+        "checked_utc": "2026-12-06T03:14:10.382727+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47600919291/job/145928709054"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47600919302/job/145928709189"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Gremlin after all stated gates"
+    },
+    {
+      "position": 5,
+      "task_id": "casting-06-gremlin",
+      "mnemonic": "Gremlin",
+      "literal_function": "Map components, dependencies and reusable work",
+      "entry": "docs/gremlin/README.md",
+      "required_positive": "Use existing check/show/impact commands on one declared component and changed path; follow a dependency to original evidence.",
+      "required_contrast": "Use an isolated copied fixture for a stale map or broken/unknown relationship. Preserve proposal versus established dependency and snapshot versus current-byte freshness; do not alter original graph/evidence to pass.",
+      "status": "COMPLETE",
+      "first_result": {
+        "start": "2d8da40c39f90c3ae0e4bb035519f32bbbf28f5f",
+        "result": "Actual check, show, impact and both isolated contrasts passed; independent first auditor missed an established indirect route."
+      },
+      "retests": [
+        {
+          "commit": "6025b7fd3e9e02dce1ba639669b9c6eb2eede0e6",
+          "result": "Full source retest reconciled actual graph and source binding, two isolated contrasts and 9/9 compatibility checks."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "f76b22429f1d4be5096aaefff2451fafd56a978871b4ac5df407d492e90c75dd",
+        "members_checked": 73,
+        "bytes": 2154629,
+        "path": "handoff/betty/casting-batch-01/05-gremlin/gremlin-evidence.zip"
+      },
+      "verified_remote_readback": {
+        "utc": "2026-12-06T03:21:12Z",
+        "bytes": 2154629,
+        "sha256": "f76b22429f1d4be5096aaefff2451fafd56a978871b4ac5df407d492e90c75dd",
+        "members_checked": 73,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "26f5443ff0c56331c5534ef880803c31bbbe2cdc",
+        "receipt": 7450861419,
+        "checked_utc": "2026-12-06T03:38:36.277640+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47602815556/job/145934663197"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47602815506/job/145934663188"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Chronos after all stated gates"
+    },
+    {
+      "position": 6,
+      "task_id": "casting-07-chronos",
+      "mnemonic": "Chronos",
+      "literal_function": "Track dates, revisions and event order",
+      "entry": "docs/chronos/README.md",
+      "required_positive": "Use an existing timeline/event/context query with its required pinned Git history; inspect exact source and date-role output.",
+      "required_contrast": "In disposable fixture states, distinguish author/committer/observation/publication roles or unresolved/missing pins. Fetch legitimate public history if needed; do not invent an event or reinterpret timestamps as execution.",
+      "status": "COMPLETE",
+      "first_result": {
+        "start": "26f5443ff0c56331c5534ef880803c31bbbe2cdc",
+        "result": "2/2: declared date role and original blob verified; empty history unresolved with no event details."
+      },
+      "retests": [
+        {
+          "commit": "0b4c15bb7e26572b04fffee265abd9a7e066d5b3",
+          "result": "3/3 affected fixture regressions; fresh extraction reproduced both cases and post-run source hashes."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "b8a1a6c65556a0d1f824f300b25d6e2fd3882cf64a86d655acbf1f426e2e1138",
+        "members_checked": 84,
+        "bytes": 629144,
+        "path": "handoff/betty/casting-batch-01/06-chronos/chronos-evidence.zip"
+      },
+      "verified_remote_readback": {
+        "utc": "2026-12-06T03:41:42Z",
+        "bytes": 629144,
+        "sha256": "b8a1a6c65556a0d1f824f300b25d6e2fd3882cf64a86d655acbf1f426e2e1138",
+        "members_checked": 84,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "97231bec37df2d40beaece2489015214c94009a7",
+        "receipt": 7451088667,
+        "checked_utc": "2026-12-06T03:54:48.152236+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47604557505/job/145940107019"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47604557532/job/145940107342"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Janus after all stated gates"
+    },
+    {
+      "position": 7,
+      "task_id": "casting-08-janus",
+      "mnemonic": "Janus",
+      "literal_function": "Keep possible paths and reconsideration conditions visible",
+      "entry": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md",
+      "required_positive": "Inspect the pinned #160 proposal and current implementation first. Trace one documented alternative, its evidence basis, owner and revisit condition; verify a real public source artifact.",
+      "required_contrast": "Distinguish proposed paths from authorized work. Missing current-main integration is visible; bring only the minimal needed guide/metadata onto the batch branch. Do not implement a new scheduler or merge #160 wholesale.",
+      "status": "COMPLETE",
+      "first_result": {
+        "start": "97231bec37df2d40beaece2489015214c94009a7",
+        "result": "Guide absent on main and starting branch (HTTP 404), pinned proposal and original public evidence readable."
+      },
+      "retests": [
+        {
+          "commit": "aa9cd8796e1e1d35c4ba3491980219f215758602",
+          "result": "2/2 local guide/original evidence and permission contrast, 10/10 documentation/handoff and passing JavaScript/Charon compatibility."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "932bb76f787f6f3ac362b34a82b19b920e532653a9b7fde11a12cc19bbfff538",
+        "members_checked": 70,
+        "bytes": 13770817,
+        "path": "handoff/betty/casting-batch-01/07-janus/janus-evidence.zip"
+      },
+      "verified_remote_readback": {
+        "utc": "2026-12-06T03:58:24Z",
+        "bytes": 13770817,
+        "sha256": "932bb76f787f6f3ac362b34a82b19b920e532653a9b7fde11a12cc19bbfff538",
+        "members_checked": 70,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "6f2e493d3c04e60617f86d8f2e1e300251b3e606",
+        "receipt": 7451291189,
+        "checked_utc": "2026-12-06T04:11:35.478938+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47605881277/job/145944239160"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47605881275/job/145944239253"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Argus after all stated gates"
+    },
+    {
+      "position": 8,
+      "task_id": "casting-09-argus",
+      "mnemonic": "Argus",
+      "literal_function": "Check relationships, supporting evidence and freshness",
+      "entry": "test_tools/argus.py",
+      "required_positive": "Use the existing read-only watcher/check interface on one bounded public/local review fixture; inspect a source-backed relationship or freshness finding.",
+      "required_contrast": "Exercise a stale/missing evidence condition using disposable fixtures and existing tests. An observation is not a source-truth certification or authority to modify another PR; do not restart archived Argus experiments.",
+      "status": "COMPLETE",
+      "first_result": {
+        "start": "6f2e493d3c04e60617f86d8f2e1e300251b3e606",
+        "result": "Matched real source witness and verified stale and unavailable states against disposable committed input."
+      },
+      "retests": [
+        {
+          "commit": "4692c2e261182b8c34d86efc5cc697c1101eacc7",
+          "result": "No product repair. Fresh verified extraction replayed the real match and both contrasts. Existing watcher tests 5/5."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "da05a4a0940e28684f229826665ddfe81a372f416eeec137f1edafa92f04dbbb",
+        "members_checked": 72,
+        "bytes": 43683,
+        "path": "handoff/betty/casting-batch-01/08-argus/argus-evidence.zip"
+      },
+      "verified_remote_readback": {
+        "utc": "2026-12-06T04:14:20Z",
+        "bytes": 43683,
+        "sha256": "da05a4a0940e28684f229826665ddfe81a372f416eeec137f1edafa92f04dbbb",
+        "members_checked": 72,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "749d7807f72daa997f5ef7a6c03ea4a3ee8e9856",
+        "receipt": 7451523827,
+        "checked_utc": "2026-12-06T04:28:24.875685+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47607207777/job/145948449217"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47607207742/job/145948449191"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Imp after all stated gates"
+    },
+    {
+      "position": 9,
+      "task_id": "casting-10-imp",
+      "mnemonic": "Imp",
+      "literal_function": "Publish and verify sourced turn receipts",
+      "entry": "docs/imp/README.md",
+      "required_positive": "Validate and roundtrip a disposable receipt fixture, then publish only the real own-member public turn after its evidence exists and verify the feed commit.",
+      "required_contrast": "Test duplicate/altered receipt or held-visibility rejection locally with nonsecret dummy data. No fabricated activity or test events in the live feed. Published receipts are not running sessions, authentication or action authority.",
+      "status": "COMPLETE",
+      "first_result": {
+        "start": "749d7807f72daa997f5ef7a6c03ea4a3ee8e9856",
+        "result": "Disposable receipt stored, hash matched, duplicate unchanged, altered and held visibility rejected."
+      },
+      "retests": [
+        {
+          "commit": "433864ff14b61556d3dae179888e18d8c383a772",
+          "result": "No-change extraction repeated first roundtrip and controls; 6/6 existing ticker tests."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "a5b3252b27d3e15f7358df3217a7c0d2142dd5beb1d3f67e108da6c141443d38",
+        "members_checked": 96,
+        "bytes": 35623,
+        "path": "handoff/betty/casting-batch-01/09-imp/imp-evidence.zip"
+      },
+      "verified_remote_readback": {
+        "utc": "2026-12-06T04:30:52Z",
+        "bytes": 35623,
+        "sha256": "a5b3252b27d3e15f7358df3217a7c0d2142dd5beb1d3f67e108da6c141443d38",
+        "members_checked": 96,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "028a956a4f29ed57f60621ac4b36a5de002e9145",
+        "receipt": 7451731430,
+        "checked_utc": "2026-12-06T04:44:12.624280+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47608588816/job/145952815258"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47608588829/job/145952815337"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Clio after local roundtrip, real live receipt and both exact-head checks"
+    },
+    {
+      "position": 10,
+      "task_id": "casting-11-clio",
+      "mnemonic": "Clio",
+      "literal_function": "Trace project history and recorded reasons",
+      "entry": "docs/clio/README.md",
+      "required_positive": "Trace one existing project-history entry through its original PR/note/source pin and recorded reason; use the existing switch reconstruction or native continuation timeline where applicable.",
+      "required_contrast": "Distinguish original execution, later publication, review and retained NOT_RUN/hold dispositions. Missing history stays unresolved until fetched; do not restamp historical records as current or rerun their original studies.",
+      "status": "COMPLETE",
+      "first_result": {
+        "start": "028a956a4f29ed57f60621ac4b36a5de002e9145",
+        "result": "Reconstructed five retained states, checked original bytes, distinguished date roles and rejected the altered copy."
+      },
+      "retests": [
+        {
+          "commit": "d76699df7b9975efdd144a57ce896b2b50c8cb04",
+          "result": "No-change candidate reproduced the trace and contrast. Existing documentation and handoff tests 10/10."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "f2eb87297ad0116e8983f33b4dc4e3c9fcdd8ce0d5ebc503143093b8cd212451",
+        "members_checked": 100,
+        "bytes": 96581,
+        "path": "handoff/betty/casting-batch-01/10-clio/clio-evidence.zip"
+      },
+      "verified_remote_readback": {
+        "utc": "2026-12-06T04:47:28Z",
+        "bytes": 96581,
+        "sha256": "f2eb87297ad0116e8983f33b4dc4e3c9fcdd8ce0d5ebc503143093b8cd212451",
+        "members_checked": 100,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "7b533f5ed9ca7861b6373eb3ed2129fdc14c9eb4",
+        "receipt": 7452005014,
+        "checked_utc": "2026-12-06T05:05:38.144501+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47609923662/job/145957015330"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47609923701/job/145957015800"
+          }
+        ]
+      },
+      "advance_decision": "Batch complete. Return to Al for review; no further member or batch."
+    }
+  ]
+}

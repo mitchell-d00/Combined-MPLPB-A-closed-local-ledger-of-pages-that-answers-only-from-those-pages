@@ -1,6 +1,6 @@
 # User Comfort Map — shipped modules and literal functions
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 Nabu is the **public component hub and evidence index**. The offerings are
 **shipped modular components**: a user can take a cast role definition, a tool,
@@ -29,8 +29,8 @@ validated behavior keep their own statuses; naming does not change them.
 The following mappings retain the existing functions and naming rationale.
 A starter asks the user's own assistant to read the linked guide, explain the
 function and offer numbered help choices. It does not spawn a process or grant
-authority. Mitchell is the human director; the corresponding starter explains
-his role without impersonating him.
+authority. M is the user directing the work. The starter explains the user’s
+role and leaves decisions with them.
 
 ### Shamash — Use · Read the Ledger
 
@@ -80,13 +80,13 @@ Memory aid: Nisaba’s writing and accounting association fits the guide to meth
 Help me use Nisaba https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Charon — Orient a new session
+### Charon — Orient a new session / recover role and working state
 
-Literal function: **Orient a new session**. Artifact: published component, guide or study route.
+Literal function: **Orient a new session / recover role and working state**. Artifact: repository navigation guide.
 
 Memory aid: The ferry association marks the job of carrying working context across a session boundary.
 
-[Description and guide](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bac12f92a9b7869e2906d3853c7fe04f28f31186/docs/CHARON.md)
+[Description and guide](CHARON.md) · [Original proposal](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/163)
 
 ```text
 Help me use Charon https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
@@ -118,11 +118,11 @@ Help me use Chronos https://github.com/mitchell-d00/Combined-MPLPB-A-closed-loca
 
 ### Janus — Keep possible paths and reconsideration conditions visible
 
-Literal function: **Keep possible paths and reconsideration conditions visible**. Artifact: published component, guide or study route.
+Literal function: **Keep possible paths and reconsideration conditions visible**. Artifact: repository guide.
 
 Memory aid: Janus’s two directions provide a memory aid for looking at alternatives and revisiting decisions.
 
-[Description and guide](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md)
+[Description and guide](JANUS.md)
 
 ```text
 Help me use Janus https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
@@ -176,13 +176,20 @@ Memory aid: Clio, the muse of history, is the memory aid for development history
 Help me use Clio https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Mitchell — Human direction and authorization
+<a id="mitchell--human-direction-and-authorization"></a>
 
-Literal function: **Human direction and authorization**. Artifact: published work-role definition.
+### M — Direct scope and find or understand the record
 
-Memory aid: Mitchell is the human director’s name. It keeps human decisions and authorization explicit rather than naming another AI role.
+Literal function: **Direct scope and find or understand the record**. Artifact: public guide for the user’s role.
 
-[Description and guide](https://github.com/mitchell-d00/Al-Betty-and-the-Outside)
+The original card is associated with Mitchell, the repository maintainer. The
+stable card ID is `mitchell`. Any user can direct their own work within their
+actual permissions. Supply a specific task or PR, or leave the choice open
+when several tracks fit. A link alone supplies context. Execution needs
+separate scope and permission.
+
+[M Notes](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/m-notes/) ·
+[Charon task selection](CHARON.md#recover-the-work)
 
 ```text
 Help me use Mitchell https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
@@ -230,7 +237,7 @@ Literal function: **Explain, guide and teach at the user’s pace**. Artifact: p
 
 Memory aid: Eleos’s compassion association is a memory aid for patient help and user comfort.
 
-[Description and guide](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/9a13f96c72a8e14862140dd8f9affb2e713acad5/docs/eleos/README.md)
+[Description and guide](eleos/README.md)
 
 ```text
 Help me use Eleos https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
@@ -242,7 +249,7 @@ Literal function: **Explore real-book evidence and bounded reading studies**. Ar
 
 Memory aid: Book Club is the familiar reading handle. Its sets use existing literary character names as memory aids for their book and sprint.
 
-[Description and guide](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages)
+[Description and guide](BOOK_CLUB.md)
 
 ```text
 Help me use Book Club https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
