@@ -406,12 +406,26 @@
       "entry": "docs/SPECIALIST_CONTINUITY_API.md#current-saved-output-readiness; tests/test_current_output_report.py",
       "required_positive": "Use the released current_output_report path through the real native CLI/API on a NEW disposable store with local test credentials and a valid bound saved output. Verify ready, exact checked pins and preservation of historical execution separately.",
       "required_contrast": "Prepare missing/changed required file or mismatched support/receipt states BEFORE each report call; verify withheld/unverified and no report-induced event/output mutation. Use existing host/seat boundary checks. No mid-call writes, concurrency/race/interruption study, real credentials, new arbitrary executor, or original Mnemosyne/Asclepius study rerun.",
-      "status": "NOT_RUN",
-      "first_result": null,
-      "retests": [],
+      "status": "WAITING_FOR_REQUIRED_CI",
+      "first_result": {
+        "start": "50928c28a445ab3437f39f40d027a161421b0d65",
+        "result": "CLI/API ready, absent, changed, and unbound states plus seat denial. Store/output unchanged and historical pass preserved."
+      },
+      "retests": [
+        {
+          "commit": "28e771995e7cdfa7a98633aaf0f1480817c10a43",
+          "result": "Installed no-change wheel reproduced all fixed states and seat denial; 17/17 existing tests."
+        }
+      ],
       "verified_remote_readback": null,
-      "exact_head_ci": null,
-      "advance_decision": null
+      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
+      "advance_decision": "Wait for published verification and both exact-head required checks.",
+      "outbound_zip": {
+        "sha256": "218bb0402883b819cd2542aa027b491445b47856af4eb0e06d17382b678fa813",
+        "members_checked": 46,
+        "bytes": 920010,
+        "path": "handoff/betty/casting-batch-02/09-mnemosyne/mnemosyne-evidence.zip"
+      }
     },
     {
       "position": 10,

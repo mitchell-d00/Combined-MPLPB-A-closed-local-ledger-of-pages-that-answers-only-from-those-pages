@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `bef9fd983d0fcd300223dda0fc888581a2522b69` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `ed6de1d3dfd3be8a461ba02bc92912b2901f5752e384b19f655fa6c82fa7e44c`.
+Base commit: `28e771995e7cdfa7a98633aaf0f1480817c10a43` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `bc222e9d6201673a4beffd43f0afe5ad67dee3c1f4846f6718f39c1f068c3c5f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,20 +19,19 @@ Verify and follow the packet. Start from its pinned predecessor after required C
 
 ### Implemented scope
 
-- Note 0082 task 8. Newly licensed public synthetic source, exact quote and checksum controls plus a local Book Club guide.
+- Note 0082 task 9. New fixed-state acceptance of released Mnemosyne native CLI and API, including installed package.
 
 ### Validation recorded
 
-- First seven required gates passed. Book Club’s separate extraction checked source rights, hashes and exact coordinates, and passed 11/11 selected tests.
-- First delivery audit reported unclassified prior dummy card. Registered the immutable published card; exact error retained.
+- The first eight task gates passed. The installed package reproduced checked file and support pins, withheld and unverified states, seat denial and historical preservation. 17/17 tests passed.
 
 ### Limitations and blocked checks
 
-- No old source judgement, key, or independent model trial. Tasks 9 and 10 NOT_RUN. All holds remain.
+- No original studies or race/interruption cases. BOA is NOT_RUN until exact gate success. All prior holds remain.
 
 ### Next steps
 
-- Verify the remote Book Club handoff and exact-head CI before Mnemosyne.
+- Verify Mnemosyne's published evidence, real receipt and exact-head checks before BOA.
 
 ## Use this ZIP in your repository
 
