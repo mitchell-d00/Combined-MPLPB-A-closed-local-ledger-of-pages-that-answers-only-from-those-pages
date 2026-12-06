@@ -482,3 +482,14 @@ Supersedes (if correcting an earlier post):
 - **Disposition:** Accept bounded engineering checkpoints; retain first errors and separate retests. No fresh-user/Outside or whole-system correctness claim.
 - **Evidence:** [Review](al-notes/reviews/0081-casting-batch/REVIEW.md).
 - **Next:** Mitchell's decision. #160/#163/#237 stay open. All original study holds and no merge/release/deployment/next batch remain. New review-reporting CI is separate.
+
+
+### CG-20261206-AL0082-REVIEW — Casting batch 02 evidence review
+
+- **Observed UTC:** 2026-12-06T16:58:11Z
+- **Actor/visibility:** Al, authorized open review on draft #261.
+- **Reviewed head:** `1adce431952a8bb7e3946c22e3b387cc145675df`; 13 hosted checks passed.
+- **Verified:** Consolidated 53 hashes, ten checkpoint ZIPs/451 hashes, eleven source archives/3,243 Git-bound files, ten required CI gate pairs and nine subsequent plan boundaries. Ten retained-output audits passed; no native cases or original studies rerun.
+- **Disposition:** Accept ten bounded engineering checkpoints. Independent Outside/BOA remains NOT_RUN; original failures and separate retests preserved.
+- **Evidence:** [Al review](al-notes/reviews/0082-casting-batch/REVIEW.md); review ZIP SHA-256 `0e40ff82f4c0bcff70db6717f86f4c69631ac62bd903924a8586ed582f4b795f`.
+- **Next:** M’s decision. All study holds and #160/#163/#237 remain; no merge/release/deployment/next task or further batch. The review publication head gets separate CI.
