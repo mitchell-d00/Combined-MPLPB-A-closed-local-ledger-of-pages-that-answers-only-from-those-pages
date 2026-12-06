@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `1a0951cfa566f7f9d26519c72cb427b5303c5336` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `f3c2e7fc8168ca076156603b98e6d68302e4fa1094283ff5212683c9ee589228`.
+Base commit: `b9fafff84fd9d41c170ce9fccf255d2ed1af6619` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `7c87d5f0f8e4777a83c460d25353637f1c54b3e4aaa09c333c73c1be55050fc9`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,26 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Verify the pinned ZIP, CRC, inventory, and member checksums. Follow the included HANDOFF-CONTRACT.md. Review the Charon baseline, first result, separate retest, public example, and exact-head CI. Preserve the first outcomes. If verification fails, record the exact blocker and stop.
-Return your review to Mitchell on draft #257. Keep #163 and #237 open. Preserve original Mnemosyne’s closure, the r1 stops, Asclepius Turns 12–14 as NOT_RUN, and the #241 holds. No merge, release, deployment, or next member.
+Run Betty — Casting / casting-batch-01 / Note 0081. Verify and follow the packet. Start from the pinned Charon checkpoint specified in PINS.json. Complete the ten members in order without intermediate M relay. Preserve first outcomes and separate retests. Advance only after each member’s acceptance, regressions, verified ZIP handoff and required exact-head CI pass. Stop the chain on a required failure or unresolved blocker. Return one consolidated report to Al/M. Preserve all holds; no merge, release, deployment or further batch.
 
 ### Implemented scope
 
-- Al review only for Casting / casting-01 / Note 0080 / Charon on draft #257.
-- Add sealed review and open coordination without modifying Betty first results or product implementation.
+- Shamash: native quickstart and saved citations, first of ten authorized members.
+- Clarify the museum example coordinate space.
 
 ### Validation recorded
 
-- Verified requested outer SHA-256, CRC, exact file inventory and all 75 member hashes; verified both candidate archives and Git file/blob binding.
-- Read prospective plan, baseline, first fixture failure, separate 30/30 retest, delivery audit correction, public example and current source diff.
-- Separately replayed eight route checks and public artifact readback; extracted source unchanged and zero original study cases run.
-- All 13 hosted checks passed at Betty reporting head 1a0951cfa566f7f9d26519c72cb427b5303c5336; later Al-reporting head CI is separate.
+- Verified Note 0081 starter and all 13 checks on pinned Charon review head.
+- First native opening and closing cases returned supported and exact_field_missing. First citation auditor exposed a heading/coordinate mismatch.
 
 ### Limitations and blocked checks
 
-- Documentary policy checks do not demonstrate automated task selection, enforced permissions or fresh-user onboarding performance.
-- No independent Outside trial or user-time/satisfaction measurement.
-- No merge, release, deployment, next member or change to any retained first outcome or hold.
+- Current candidate and hosted gates pending. Remaining nine members NOT_RUN.
+- Independent Outside review remains separate. Existing holds remain.
 
 ### Next steps
 
-- Publish and verify Al outbound ZIP on the existing #257 branch, record own exact-pin UTC receipt and current reporting-head CI.
-- Mitchell decides what follows; future ten-member batch remains unstarted.
+- Verify and test the frozen source extraction, publish its evidence and wait for required exact-head checks before Enki.
 
 ## Use this ZIP in your repository
 
