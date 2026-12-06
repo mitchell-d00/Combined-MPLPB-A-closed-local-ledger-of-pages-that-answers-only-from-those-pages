@@ -1,18 +1,18 @@
-# Combined MPLPB
+# Combined MPLPB / Nabu
 
 Last reviewed: 2026-12-06.
 
-Combined MPLPB is a closed local ledger of pages that answers only from those pages, extended into a full research and continuity environment. It preserves source-bound answers, experiments, failures, decisions and resumable work.
+Combined MPLPB / Nabu combines a closed local ledger that answers only from eligible pages with citations, a retained evidence and continuity workflow, and a modular product catalog and user guide. Nabu helps users select components, understand prerequisites, and plan how to combine or construct the tools they need; its catalog includes separately usable local computation such as Mitchell Tech. The system preserves tests, handoffs, first failures and repairs so claimed outcomes can be checked against retained evidence.
 
 **Central engineering idea: make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.** [Research overview and goals](docs/RESEARCH_OVERVIEW.md).
-[Full environment](docs/COMBINED_MPLPB.md) · [Clio history](docs/clio/README.md) · [ChatGitty Cast Hangout](handoff/CHATGITTY_CAST_HANGOUT.md)
+[Public description and operating boundaries](docs/PUBLIC_DESCRIPTION.md) · [Full environment](docs/COMBINED_MPLPB.md) · [Clio history](docs/clio/README.md) · [ChatGitty Cast Hangout](handoff/CHATGITTY_CAST_HANGOUT.md)
 
 [Open the browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/)
 · [Installation choices](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md)
 
 ## Shipped modular components
 
-Nabu is the public hub for shipped modular components. Choose a cast role,
+Nabu is the modular product catalog and user guide. Choose a cast role,
 tool, game or method and adopt as much or as little as needed, with each
 component’s documented prerequisites. Combined MPLPB demonstrates the full
 system being used to build and maintain MPLPB under human direction.
@@ -22,7 +22,6 @@ its literal function. [User Comfort Map and engineering choices](docs/USER_COMFO
 
 ## Choose a route
 
-- [Charon — Orient a new session / recover role and working state](docs/CHARON.md) to recover the requested assignment and the evidence behind its current status.
 - [Shamash — Read the Ledger](docs/MPLPB.md) for installation, importing documents and checking citations.
 - [Enki — Build the Ledger](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling.
 - [Nabu — Explore the Record](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, see what happened, and follow its evidence.
