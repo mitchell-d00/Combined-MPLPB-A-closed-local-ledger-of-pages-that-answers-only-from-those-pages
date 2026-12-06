@@ -1,6 +1,6 @@
 # User Comfort Map — shipped modules and literal functions
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 Nabu is the **public component hub and evidence index**. The offerings are
 **shipped modular components**: a user can take a cast role definition, a tool,
@@ -80,13 +80,13 @@ Memory aid: Nisaba’s writing and accounting association fits the guide to meth
 Help me use Nisaba https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Charon — Orient a new session
+### Charon — Orient a new session / recover role and working state
 
-Literal function: **Orient a new session**. Artifact: published component, guide or study route.
+Literal function: **Orient a new session / recover role and working state**. Artifact: repository navigation guide.
 
 Memory aid: The ferry association marks the job of carrying working context across a session boundary.
 
-[Description and guide](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/bac12f92a9b7869e2906d3853c7fe04f28f31186/docs/CHARON.md)
+[Description and guide](CHARON.md) · [Original proposal](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/163)
 
 ```text
 Help me use Charon https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
@@ -118,11 +118,11 @@ Help me use Chronos https://github.com/mitchell-d00/Combined-MPLPB-A-closed-loca
 
 ### Janus — Keep possible paths and reconsideration conditions visible
 
-Literal function: **Keep possible paths and reconsideration conditions visible**. Artifact: published component, guide or study route.
+Literal function: **Keep possible paths and reconsideration conditions visible**. Artifact: repository guide.
 
 Memory aid: Janus’s two directions provide a memory aid for looking at alternatives and revisiting decisions.
 
-[Description and guide](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md)
+[Description and guide](JANUS.md)
 
 ```text
 Help me use Janus https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages

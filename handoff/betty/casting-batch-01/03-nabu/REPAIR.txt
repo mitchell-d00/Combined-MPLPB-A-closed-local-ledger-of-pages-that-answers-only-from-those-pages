@@ -1,0 +1,8 @@
+First baseline and frozen trace both fetched the specified public records.
+The checker then incorrectly required the installation guide to contain "venv".
+The guide states "Python and pip." The terminal example in the pinned README
+documents venv separately. The retest checks both original documents for their
+actual requirements without changing either document or the expected trace.
+The first archive regression also lacked resources/chat_language_graph.json.
+Include resources, examples and the supported snapshot prerequisites in the
+new archive. No product, site, or compatibility test changes.

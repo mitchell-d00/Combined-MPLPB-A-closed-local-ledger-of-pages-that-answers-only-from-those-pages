@@ -1,45 +1,47 @@
 # Repository handoff
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `90716050e26e71323883589a91c862522ce3a6cc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `16f3d8260ca660831b4022776455a1c9f5bca3315a4a743a96b8387b675557cc`.
+Base commit: `17e81ccfd8342abdfdebe45de5d93df3a07aa7c8` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `9ee967f2cbdadc832b09ea9d68c7cbef132d9f88fa15fbcfe86514e9b3dffba6`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
 ## Betty report for Al
 
-Run the Betty implementation step first, then the Al review step in a separate chat. Both inspect the repository and the public API manifest, confirm their step, then read the last Betty report on the newest PR by creation time. A specific PR link selects that PR. The maintainer pastes Al’s response and direction to Betty, who tests and updates that PR. Resume from the last applied state after a pause.
+Run the Betty implementation step first, then the Al review step in a separate chat. Both inspect the repository and the public API manifest, then use [Charon](docs/CHARON.md) to find the applicable Betty report. An explicit task or PR takes precedence. Leave selection open when several tracks fit. The maintainer pastes Al’s response and direction to Betty, who tests and updates that PR. Resume from the last applied state after a pause.
 
 ### Latest user update instructions
 
-Merge it they look good I examine on outside
-Also check for unmerged loose ends we will do a single tidy up too
+Verify the pinned ZIP, CRC, inventory, and member checksums. Follow the enclosed HANDOFF-CONTRACT.md. Review the ten sealed checkpoints in order using CHECKPOINT-LOCATORS.json. Preserve the original outcomes and separate retests. Record the exact blocker and stop if verification fails.
+Return the review to Mitchell on draft #259. Keep #160, #163, and #237 open. Preserve Charon and original Mnemosyne’s closures, the r1 stops, Asclepius Turns 12–14 as NOT_RUN, and the #241 holds. No merge, release, deployment, eleventh member, or further batch.
 
 ### Implemented scope
 
-- Merge the verified arc in both repositories, then consolidate the three completed public documentation/evidence drafts and their two B-Tests mirrors in one tidy-up per repository.
-- Preserve the frozen paper, arc and research-principle packet bytes; reconcile guide insertions and refresh current coordination/maps/indexes.
-- Record the complete open-PR inventory, distinguishing included work, retained research checkpoints and older tasks needing separate review.
+- Al evidence review only for the ten-member Casting batch on #259.
+- Publish sealed review and open coordination; original product implementation, first results and retests remain unchanged.
 
 ### Validation recorded
 
-- Prior arc heads passed all 13 MPLPB and 5 B-Tests check runs before merge; published merged-main archive readbacks verified unchanged ZIP and all member hashes.
-- Integration imports original source deltas from pinned drafts and retains frozen packet bytes. Candidate and hosted validation are recorded in the integration receipt.
+- Verified consolidated SHA-256/CRC/inventory/55 hashes and all ten checkpoint ZIPs with 1,211 member hashes in order.
+- Verified attached candidate archives and Git source bindings; independently matched the 78,248-file Gremlin source manifest to pinned Git bytes.
+- Confirmed required exact-head CI success for every member and all nine advance-order comparisons; final submitted head 17e81ccfd8342abdfdebe45de5d93df3a07aa7c8 has 13 passing checks.
+- Ten saved-output audit replays and pinned live Imp feed verification passed; own initial missing-directory replay setup error retained; zero original study cases run.
+- First local Chronos publication refresh reported missing public Git objects in the fresh partial clone; recovered and hash-verified catalog pins, then refreshed current. Setup error retained separately.
 
 ### Limitations and blocked checks
 
-- Open-PR metadata inventory is not a complete source audit of all historical work.
-- 76 research checkpoints and 10 older public tasks remain open; this cleanup does not release studies or execute old plans.
-- Hosted checks on the new integration candidate and remote readback remain publication gates; no new experiment is authorized.
+- Bounded engineering/evidence review; no fresh-user/independent Outside or causal usability/whole-system validation.
+- The full Gremlin source ZIP is not included in its public checkpoint; pinned Git source and manifest were independently verified instead.
+- Copied original assignment PINS.json has historical NOT_RUN labels; current completed states belong to the batch ledger and checkpoint receipts.
+- New Al review-reporting head CI is separate from the submitted head’s 13 passes. All study, release, deployment and next-batch holds remain.
 
 ### Next steps
 
-- Verify combined documentation, inventories, unchanged archives and repository requirements.
-- Publish the two integration PRs, verify their exact remote packets and merge after green required checks under the user’s current authorization.
-- Return merge pins, exact conclusions and remaining queue.
+- Publish and verify the Al review ZIP on #259 and record an exact-pin own UTC receipt and next-Mitchell card.
+- Mitchell decides what follows; no merge, release, deployment or further member/batch authorized.
 
 ## Use this ZIP in your repository
 
