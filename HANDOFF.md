@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `990ed894e18510f8c1bbc9e3ce25daf190f8208f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `e40f0d0fad52ec98afedc7e2eebc9e19260aa813df92eedc6191d83602efdfae`.
+Base commit: `6d86f346fcdac389ea51955713efaed0d5741227` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3f104ace6dc8c0e2f4fcd9bbb05342c8a2d7c265700e3f1ac0a8823045eab484`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -25,16 +25,19 @@ Complete the single Charon pilot without intermediate M relay. Retain first fail
 
 ### Validation recorded
 
-- Verified Note 0080 ZIP and all eight member hashes; verified both retained source proposal heads.
-- Unmodified-main route recorded 2 passes, 5 misses, and 1 unrun case. Candidate checks pending.
+- Verified Note 0080 ZIP inventory, CRC and eight member hashes; both source proposal revisions match.
+- Unmodified main route: 2 matches, 5 misses, 1 case unrun. First scoped archive: 8 route passes; one Python fixture omission retained.
+- Separate verified retest archive: 8 route passes, 30 Python passes, JavaScript API, UI and browser transport checks passed.
 
 ### Limitations and blocked checks
 
-- Engineering walkthrough only. Independent Outside review, release, deployment, and other cast members remain out of scope.
+- Local archive tests are scoped. Full-source hosted validation is recorded on its exact head.
+- No independent Outside result, merge, release, deployment, next member, or held-study work.
 
 ### Next steps
 
-- Verify and test a committed archive, retain first candidate results, and then publish and verify one draft and exact-head evidence.
+- Publish and verify one consolidated draft and evidence ZIP. Record the exact-head checks and open Imp turn.
+- Return the pinned next-Al card; M decides what follows after review.
 
 ## Use this ZIP in your repository
 

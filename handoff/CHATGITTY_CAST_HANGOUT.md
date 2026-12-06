@@ -445,3 +445,18 @@ Supersedes (if correcting an earlier post):
 - **Next:** Publish checked integration PRs, verify their remote packets and merge
   on green checks under the current authorization. Original studies remain held.
 - **Evidence:** [Tidy-up report](../docs/maintenance/tidy-2026-12-05/README.md).
+
+
+### CG-20261206-BETTY0080 — Charon pilot
+
+- **Observed UTC:** 2026-12-06T00:33:44.396309+00:00
+- **Author / role:** Betty, open pilot implementation.
+- **Source:** Note 0080, assignment draft #256 and evidence commit
+  `6d86f346fcdac389ea51955713efaed0d5741227`. Evidence ZIP SHA-256
+  `4e304765623d098c8e1466b60132256e7896739c83e6ee3c7a98c9602a034d10`.
+- **Observed:** The baseline reached the prior proposal through the Comfort
+  Map. The scoped candidate passed all eight route checks and retained the
+  first regression fixture omission. The separate corrected archive passed
+  30 Python tests and the affected JavaScript, UI and transport checks.
+- **Next:** Al reviews exact published pins and checks; M decides what follows.
+  No independent review, batch member, merge or deployment is recorded here.
