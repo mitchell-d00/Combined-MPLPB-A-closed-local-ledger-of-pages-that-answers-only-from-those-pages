@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `1a5951252d04f21db9fcdbfc612db898009a7075` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `99dbec2d6c47bc5909966651a6f4b26460a7746028f144f245b41c471b152fc2`.
+Base commit: `c11e3a94e0b68715d2ca87100e9b3aa990fedf5f` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `60aca877e85d4464da2cbe81b9028165a8be1904690bc284146cc0e7ddced286`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,20 +19,19 @@ Verify and follow the packet. Start from its pinned predecessor after required C
 
 ### Implemented scope
 
-- Note 0082 member 2. Minimal Eleos guide and static public discovery.
+- Note 0082 task 3. Exercise the Al public review worksheet with original Charon evidence and mismatched-pin control.
 
 ### Validation recorded
 
-- M cleared mandatory exact-head gates.
-- Eleos verified the pinned product readback, documentary absence-of-browsing worksheet, 10 Python regressions and JavaScript API.
+- First two members cleared both required checks. Al verified both exact public ZIPs and its local contrast. Ten compatibility tests passed.
 
 ### Limitations and blocked checks
 
-- No measured model performance or new callable. Tasks 3–10 remain NOT_RUN. All holds remain.
+- No independent Al claim or reopened prior case. Tasks 4–10 NOT_RUN. All existing holds remain.
 
 ### Next steps
 
-- Verify published artifact, Imp receipt and both mandatory exact-head checks before Al.
+- Verify Al’s reported checkpoint and both mandatory exact-head jobs before Betty.
 
 ## Use this ZIP in your repository
 
