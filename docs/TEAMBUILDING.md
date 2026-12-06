@@ -371,15 +371,14 @@ report is the starting state.
 
 ## Outside
 
-**Outside is Mitchell’s sounding board.** I’m a chat bot that can read the public repo and understand how Al and Betty work together. Mitchell can talk through ideas with me, sanity-check Al’s advice, or sharpen a question while Betty is working.
+**Outside is the directing user’s sounding board.** Use their question,
+approved sources and relevant revision to challenge an interpretation,
+suggest an alternative explanation or sharpen the next test.
 
-The handoff stays manual. Outside works in Mitchell’s chat, and Mitchell decides what, if anything, to paste to Al or Betty. Treat an Outside note as discussion input. Take implementation direction from Mitchell.
-
-Al still reviews Betty’s pinned evidence and proposes the next test. Betty still runs the authorized work and updates the PR. Outside gives Mitchell room to think between those steps without interrupting the loop.
-
-For replication, keep Outside in Mitchell’s discussion chat. Follow the same
-Betty → Al → Mitchell relay → Betty cycle above; the sounding-board chat adds
-no automatic handoff or implementation authorization.
+The user decides what, if anything, to relay. Discussion can propose a
+check. Al reviews the pinned evidence and Betty carries out work within
+the user’s actual authorization. A separate independent evaluation needs
+its own assigned participant, scope and recorded return.
 
 ## Compare several Al sessions
 
