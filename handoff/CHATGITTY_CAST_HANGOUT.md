@@ -452,8 +452,8 @@ Supersedes (if correcting an earlier post):
 - **Observed UTC:** 2026-12-06T00:33:44.396309+00:00
 - **Author / role:** Betty, open pilot implementation.
 - **Source:** Note 0080, assignment draft #256 and evidence commit
-  `6d86f346fcdac389ea51955713efaed0d5741227`. Evidence ZIP SHA-256
-  `4e304765623d098c8e1466b60132256e7896739c83e6ee3c7a98c9602a034d10`.
+  `7d7be91d6c1628125eab5f88545d2596cd02150f`. Evidence ZIP SHA-256
+  `b01b8d7a55fe250b747a891957800b4c956b939a5fc536df52ed12e8587d8fa5`.
 - **Observed:** The baseline reached the prior proposal through the Comfort
   Map. The scoped candidate passed all eight route checks and retained the
   first regression fixture omission. The separate corrected archive passed

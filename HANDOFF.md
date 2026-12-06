@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `6d86f346fcdac389ea51955713efaed0d5741227` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `3f104ace6dc8c0e2f4fcd9bbb05342c8a2d7c265700e3f1ac0a8823045eab484`.
+Base commit: `7d7be91d6c1628125eab5f88545d2596cd02150f` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `d7b3c5d63c9886969b995035a1f80f1f942cd9104f1ff0cd886e2c31d2807019`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -28,6 +28,7 @@ Complete the single Charon pilot without intermediate M relay. Retain first fail
 - Verified Note 0080 ZIP inventory, CRC and eight member hashes; both source proposal revisions match.
 - Unmodified main route: 2 matches, 5 misses, 1 case unrun. First scoped archive: 8 route passes; one Python fixture omission retained.
 - Separate verified retest archive: 8 route passes, 30 Python passes, JavaScript API, UI and browser transport checks passed.
+- Retained the delivery audit’s stale HANDOFF.md review marker and passed the catalog correction without modifying the tested route.
 
 ### Limitations and blocked checks
 
