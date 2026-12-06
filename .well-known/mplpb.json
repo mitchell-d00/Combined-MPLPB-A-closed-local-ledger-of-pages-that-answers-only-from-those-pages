@@ -21,7 +21,8 @@
     "frozen_tartarus_patches": ".well-known/frozen-tartarus-patches.json",
     "frozen_tartarus_handoff": "docs/FROZEN_TARTARUS_HANDOFF.md",
     "research_overview": "docs/RESEARCH_OVERVIEW.md",
-    "research_goals": ".well-known/research-overview.json"
+    "research_goals": ".well-known/research-overview.json",
+    "janus": "docs/JANUS.md"
   },
   "charon": {
     "label": "Charon — Orient a new session / recover role and working state",
@@ -115,13 +116,13 @@
       "betty": {
         "name": "Betty",
         "starter": "Run Betty",
-        "responsibility": "Inside repository and archive editor. Verify the public pin and carry out the maintainer\u2019s authorized edits, frozen tests, scoring and publication.",
+        "responsibility": "Inside repository and archive editor. Verify the public pin and carry out the maintainer’s authorized edits, frozen tests, scoring and publication.",
         "first_steps": [
           "Read the repository deeply first. Follow the full-package inspection directions and inspect the relevant implementation, tests and public evidence.",
-          "Read this public agent API manifest. Select the team_building.roles entry named by the maintainer\u2019s Run command.",
-          "Confirm the selected task with \u201cBetty implementation step active.\u201d",
+          "Read this public agent API manifest. Select the team_building.roles entry named by the maintainer’s Run command.",
+          "Confirm the selected task with “Betty implementation step active.”",
           "Follow the explicit task or PR from the user and verify its applied report against the current head. Use Charon to recover an unresolved track before starting.",
-          "Carry out the maintainer\u2019s authorized tests. Record the new applied state, checked head, results and next step in the same PR, and leave a current HANDOFF.md with every push."
+          "Carry out the maintainer’s authorized tests. Record the new applied state, checked head, results and next step in the same PR, and leave a current HANDOFF.md with every push."
         ],
         "step": "authorized_repo_and_archive_work",
         "starter_aliases": [
@@ -130,16 +131,16 @@
           "Run the Betty implementation step for this repository."
         ],
         "confirmation": "Betty implementation step active.",
-        "relationship": "Betty produces the PR report for Al. Al judges the evidence and drafts the next test prompt. Betty receives Al\u2019s advice through Mitchell and acts on Mitchell\u2019s direction."
+        "relationship": "Betty produces the PR report for Al. Al judges the evidence and drafts the next test prompt. Betty receives Al’s advice through Mitchell and acts on Mitchell’s direction."
       },
       "al": {
         "name": "Al",
         "starter": "Run Al",
-        "responsibility": "Outside read-only strategist. Judge Betty\u2019s reported results against pinned evidence and draft the next falsifiable prompt.",
+        "responsibility": "Outside read-only strategist. Judge Betty’s reported results against pinned evidence and draft the next falsifiable prompt.",
         "first_steps": [
           "Read the repository deeply first. Follow the full-package inspection directions and inspect the relevant implementation, tests and public evidence.",
-          "Read this public agent API manifest. Select the team_building.roles entry named by the maintainer\u2019s Run command.",
-          "Confirm the selected task with \u201cAl review step active.\u201d",
+          "Read this public agent API manifest. Select the team_building.roles entry named by the maintainer’s Run command.",
+          "Confirm the selected task with “Al review step active.”",
           "Follow the explicit task or PR from the user and verify its applied report against the current head. Use Charon to recover an unresolved track before starting.",
           "Judge the reported results against the frozen evidence. Address your review and a ready-to-send next test prompt to Betty. Return it to the maintainer to relay."
         ],
@@ -150,7 +151,7 @@
           "Run the Al review step for this repository."
         ],
         "confirmation": "Al review step active.",
-        "relationship": "Betty applies authorized repository changes, runs tests, and leaves the evidence in the PR. Al independently judges Betty\u2019s reported results and drafts the next test prompt for Betty. Mitchell relays the advice and supplies direction."
+        "relationship": "Betty applies authorized repository changes, runs tests, and leaves the evidence in the PR. Al independently judges Betty’s reported results and drafts the next test prompt for Betty. Mitchell relays the advice and supplies direction."
       }
     },
     "source_archives": {
@@ -210,8 +211,8 @@
     "repository_review": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/README.md#directions-for-an-ai-to-inspect-the-full-combined-mplpb-package",
     "relay": {
       "betty_calls_al": "Start Betty first. Betty leaves a current report for Al on every push and in the relevant PR. Then open a separate Al chat with the repository link and role name.",
-      "al_calls_betty": "Al reads the repository and Betty\u2019s live PR report, judges the results against the evidence, and drafts the next prompt for Betty.",
-      "maintainer_relays": "The maintainer copies Al\u2019s response from the separate Al chat and pastes it with their own direction into Betty\u2019s chat.",
+      "al_calls_betty": "Al reads the repository and Betty’s live PR report, judges the results against the evidence, and drafts the next prompt for Betty.",
+      "maintainer_relays": "The maintainer copies Al’s response from the separate Al chat and pastes it with their own direction into Betty’s chat.",
       "betty_updates_pr": "Betty runs the authorized tests and updates the same live PR report with the current head, last applied change, measured results, shareable advice, maintainer direction and next step. Commit the current handoff with every push.",
       "start_from_last_report": "Both roles inspect the full repo first, read the public agent API manifest and confirm their selected step, then read the last Betty report on the selected live PR and verify the applied state.",
       "repeat_or_pause": "Repeat from the last applied state. Pausing stops the loop. A fresh chat resumes by reading the repository and the last Betty report."
@@ -221,7 +222,7 @@
       "al"
     ],
     "resume": {
-      "report_contract": "The live PR carries Betty\u2019s latest applied state for that track. Update its current report after each push, test run or maintainer decision.",
+      "report_contract": "The live PR carries Betty’s latest applied state for that track. Update its current report after each push, test run or maintainer decision.",
       "fields": [
         "current PR head",
         "last change applied",
@@ -230,7 +231,7 @@
         "next authorized step",
         "archive recovery when applicable"
       ],
-      "verify": "Read the live PR before resuming. Compare the report\u2019s pin with head.sha. If they differ, use HANDOFF.md at the current head to reconcile the report before relying on it.",
+      "verify": "Read the live PR before resuming. Compare the report’s pin with head.sha. If they differ, use HANDOFF.md at the current head to reconcile the report before relying on it.",
       "terminal": "Both terminal commands read the newest PR from a repository or Pages URL. A GitHub PR URL overrides discovery.",
       "pole_evaluation_report": {
         "freeze": "Freeze only the authorized named cases and controls before scoring.",
@@ -251,8 +252,8 @@
       "kind": "repository_review_and_implementation",
       "description": "Betty and Al are labels for two pipeline steps. Use your usual assistant capabilities, tools and permissions.",
       "public_manifest_url": "https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/HEAD/.well-known/mplpb.json",
-      "web_only_review": "Read the public repository and then this manifest. Confirm the Al review step, read the explicit PR or a confirmed PR in the relevant track, judge Betty\u2019s report, and draft the next test for Betty. The JavaScript and terminal commands are optional ways to discover this work.",
-      "maintainer_handoff": "The maintainer relays Al\u2019s review and their direction to Betty. Betty applies authorized work and updates the same PR."
+      "web_only_review": "Read the public repository and then this manifest. Confirm the Al review step, read the explicit PR or a confirmed PR in the relevant track, judge Betty’s report, and draft the next test for Betty. The JavaScript and terminal commands are optional ways to discover this work.",
+      "maintainer_handoff": "The maintainer relays Al’s review and their direction to Betty. Betty applies authorized work and updates the same PR."
     },
     "cast_hangout": {
       "path": "handoff/CHATGITTY_CAST_HANGOUT.md",
@@ -371,7 +372,7 @@
       "fanout": {
         "reader_assignments": "Frozen before exposure; one retained first return per required alias.",
         "judge_release": "Only after all prerequisite reader returns are verified/sealed and existing M authority permits release.",
-        "judge_views": "Neutral sealed returns and approved rubric/key; no held mapping or other judges\u2019 first scores before own score lock.",
+        "judge_views": "Neutral sealed returns and approved rubric/key; no held mapping or other judges’ first scores before own score lock.",
         "aggregation": "Freeze agreement/disagreement, tie/missing-score handling and combination rule before judging. Never select a preferred score afterward."
       },
       "pr_rule": "Every work/handoff cast publishes the outbound ZIP into the approved draft, verifies the remote bytes, records its own timestamped turn/full pin/hash and gives the user the next-cast prompt. If actual write/access/visibility blocks it, report that explicitly; never silently substitute a local link.",
@@ -401,7 +402,7 @@
       ],
       "timestamp_rule": "Use actual observed UTC times; leave unobserved/unavailable events null. Git author/committer, PR edit, release, readback and seal times retain separate provenance. A PR edit is not acknowledgment or execution.",
       "history_rule": "A mutable PR body alone is not the historical seal. Pin original return/score bytes and append-only turn records; append corrections rather than replacing first evidence.",
-      "visibility_rule": "PR is the ledger, not automatically a public payload channel. Only approved stage artifacts/metadata are published. Release keys only within M\u2019s audience/stage authority after prerequisite seals. M can remain procedurally blind by not opening the contents.",
+      "visibility_rule": "PR is the ledger, not automatically a public payload channel. Only approved stage artifacts/metadata are published. Release keys only within M’s audience/stage authority after prerequisite seals. M can remain procedurally blind by not opening the contents.",
       "reader_entry_rule": "Blind Reader/Judge fetch only their approved exact commit/path; do not browse the moving PR head, full diff, other returns/scores, general notes or status board unless explicitly permitted.",
       "delivery_rule": "A workspace download path is not a transferred file. Verify destination access with dummy transport first, then supply exact approved URL/commit/path/hash or an actual attachment. Do not substitute the public preparation-evidence ZIP for a live subject ZIP.",
       "active_freeze_rule": "These protocol clarifications are prospective. Changing an already frozen/released attempt requires a recorded M direction; preserve the original block or first result.",
@@ -418,7 +419,7 @@
         "not_complete": "A workspace download link, local path or textual promise is not a completed PR artifact handoff.",
         "visibility": "Public drafts may carry stage artifacts once M authorizes their public release. Unreleased/held material remains private; key release follows all prerequisite seals. A ZIP is not permanently excluded from PRs merely because it was previously held.",
         "blocked_publication": "If write permission, destination access or approved visibility is unavailable, report the concrete blocker and an addressed next prompt. Do not silently substitute an attachment/local link or claim publication. An alternative route needs existing or new M direction.",
-        "blind_entry": "Fetch only the approved exact artifact commit/path. Do not browse the full draft/head or others\u2019 answers/scores outside the frozen view.",
+        "blind_entry": "Fetch only the approved exact artifact commit/path. Do not browse the full draft/head or others’ answers/scores outside the frozen view.",
         "freeze": "A new handoff rule does not silently restart/regrade or change an active frozen attempt. Record any M-authorized delivery/protocol correction separately.",
         "human": "M can relay only links/prompts and remain blind to held contents. Read-only participants return the exact entry/artifact to an authorized recorder; actor and recorded_by stay distinct.",
         "template": "docs/FROZEN_TARTARUS_HANDOFF.md",
@@ -460,7 +461,7 @@
       "not_complete": "A workspace download link, local path or textual promise is not a completed PR artifact handoff.",
       "visibility": "Public drafts may carry stage artifacts once M authorizes their public release. Unreleased/held material remains private; key release follows all prerequisite seals. A ZIP is not permanently excluded from PRs merely because it was previously held.",
       "blocked_publication": "If write permission, destination access or approved visibility is unavailable, report the concrete blocker and an addressed next prompt. Do not silently substitute an attachment/local link or claim publication. An alternative route needs existing or new M direction.",
-      "blind_entry": "Fetch only the approved exact artifact commit/path. Do not browse the full draft/head or others\u2019 answers/scores outside the frozen view.",
+      "blind_entry": "Fetch only the approved exact artifact commit/path. Do not browse the full draft/head or others’ answers/scores outside the frozen view.",
       "freeze": "A new handoff rule does not silently restart/regrade or change an active frozen attempt. Record any M-authorized delivery/protocol correction separately.",
       "human": "M can relay only links/prompts and remain blind to held contents. Read-only participants return the exact entry/artifact to an authorized recorder; actor and recorded_by stay distinct.",
       "template": "docs/FROZEN_TARTARUS_HANDOFF.md",
@@ -487,5 +488,12 @@
     "artifact_status": "A shipped role or method can be a published usable definition or protocol. Published, installed, deployed and experimentally validated remain distinct statuses.",
     "user_comfort_map": "docs/USER_COMFORT_MAP.md",
     "machine_map": ".well-known/user-comfort-map.json"
+  },
+  "janus": {
+    "label": "Janus — Keep possible paths and reconsideration conditions visible",
+    "guide": "docs/JANUS.md",
+    "artifact_type": "static_repository_guide",
+    "prerequisite": "A pinned observation and the user’s authority for any separately scoped work",
+    "dispatches_work": false
   }
 }
