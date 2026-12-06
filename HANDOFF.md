@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `d38e26dd0003ddd295267bf5b114b989bc458dce` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `04e20b991282043cc6065f2ca39826ab46b56fb97e563a7042b54a92eb717acf`.
+Base commit: `06f56c8b2d2e2b6bdebad62620c9eb28bd54657d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `c182e10c6975889dff425d3fd304e0ed161eccb69c96927c91e6a6270f2080e0`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,20 +19,20 @@ Run Betty — Casting / casting-batch-01 / Note 0081. Verify and follow the pack
 
 ### Implemented scope
 
-- Casting batch members 1 and 2 on the cumulative draft. Shamash cleared the gate. Enki uses the existing sorter with fresh synthetic input.
+- Casting batch checkpoint 3 for public Nabu navigation and dated source contrast. No product or site change.
 
 ### Validation recorded
 
-- Shamash verified published ZIP, Imp and required exact-head CI.
-- Enki baseline and extracted candidate matched 2/2 cases, both source digests and 14 witness spans. Selected compatibility checks passed 92/92.
+- Shamash and Enki cleared their required exact-head gates.
+- Nabu resolved the project route to pinned requirements and original evidence. Separate retest passed 2/2 trace/contrast observations and 6/6 compatibility checks.
 
 ### Limitations and blocked checks
 
-- Enki publication and required exact-head CI have separate receipts. Remaining eight members unstarted. No independent Outside result. All holds remain.
+- Nabu read-only static evidence; no browser, native query, site edit or deployment. Remaining seven members NOT_RUN. All prior holds remain.
 
 ### Next steps
 
-- Verify Enki’s published artifact and required exact-head CI before starting Nabu.
+- Verify the remotely published Nabu checkpoint and required exact-head checks before Nisaba.
 
 ## Use this ZIP in your repository
 
