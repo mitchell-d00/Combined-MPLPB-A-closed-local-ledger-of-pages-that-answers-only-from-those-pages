@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `433864ff14b61556d3dae179888e18d8c383a772` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `8a5a2ae6916cbd58a586c90fd94fb397e2f527a40680cd5e042a049fa53fe0c9`.
+Base commit: `d76699df7b9975efdd144a57ce896b2b50c8cb04` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `68680f49043726f383eb324d953952f10fd3fbd3b859f7099e444faebb58c010`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,20 +19,20 @@ Run Betty — Casting / casting-batch-01 / Note 0081. Verify and follow the pack
 
 ### Implemented scope
 
-- Casting member 9: Imp’s disposable receipt handling and own live receipt after verified publication.
+- Casting member 10: read-only Clio reconstruction and historical date-role trace, plus modified disposable copy.
 
 ### Validation recorded
 
-- The first eight members cleared their exact-head gates.
-- Imp’s synthetic roundtrip and contrasts passed on baseline and frozen candidate. Six existing ticker tests passed.
+- Nine prior members cleared exact-head gates.
+- Clio baseline and frozen candidate matched the exact retained first return, verified date role boundaries and rejected altered bytes. Ten selected compatibility tests passed.
 
 ### Limitations and blocked checks
 
-- Fixture events stay local. Live receipt and CI recorded separately. Clio remains NOT_RUN. All other holds remain.
+- No rerun, merge, release, deployment, eleventh member or further batch. All holds remain.
 
 ### Next steps
 
-- Verify published Imp evidence, then publish and verify the actual open receipt and wait for required exact-head checks before Clio.
+- Verify the published Clio evidence and required exact-head checks, then seal the consolidated batch return for Al.
 
 ## Use this ZIP in your repository
 

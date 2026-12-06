@@ -2,16 +2,16 @@
   "instruction": "Run Betty — Casting / casting-batch-01 / Note 0081. Verify and follow the packet. Start from the pinned Charon checkpoint specified in PINS.json. Complete the ten members in order without intermediate M relay. Preserve first outcomes and separate retests. Advance only after each member’s acceptance, regressions, verified ZIP handoff and required exact-head CI pass. Stop the chain on a required failure or unresolved blocker. Return one consolidated report to Al/M. Preserve all holds; no merge, release, deployment or further batch.",
   "reviewed_on": "2026-12-06",
   "scope": [
-    "Casting member 9: Imp’s disposable receipt handling and own live receipt after verified publication."
+    "Casting member 10: read-only Clio reconstruction and historical date-role trace, plus modified disposable copy."
   ],
   "validation": [
-    "The first eight members cleared their exact-head gates.",
-    "Imp’s synthetic roundtrip and contrasts passed on baseline and frozen candidate. Six existing ticker tests passed."
+    "Nine prior members cleared exact-head gates.",
+    "Clio baseline and frozen candidate matched the exact retained first return, verified date role boundaries and rejected altered bytes. Ten selected compatibility tests passed."
   ],
   "limitations": [
-    "Fixture events stay local. Live receipt and CI recorded separately. Clio remains NOT_RUN. All other holds remain."
+    "No rerun, merge, release, deployment, eleventh member or further batch. All holds remain."
   ],
   "next_steps": [
-    "Verify published Imp evidence, then publish and verify the actual open receipt and wait for required exact-head checks before Clio."
+    "Verify the published Clio evidence and required exact-head checks, then seal the consolidated batch return for Al."
   ]
 }
