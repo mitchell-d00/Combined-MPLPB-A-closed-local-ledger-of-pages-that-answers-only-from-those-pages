@@ -1,6 +1,6 @@
 # TeamBuilding
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
@@ -20,7 +20,7 @@ its literal function. [User Comfort Map and engineering choices](USER_COMFORT_MA
 
 ## Shared purpose
 
-**Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.**
+**Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree. Success remains conditional on the tested constraints; retained failures remain available for reconsideration under new ones.**
 The [research overview and goals](RESEARCH_OVERVIEW.md) apply this purpose to
 each implementation, review and handoff. Preserve the report, actual observation
 and stopping point when they differ; keep an unexecuted test `NOT_RUN`.

@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `90716050e26e71323883589a91c862522ce3a6cc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `16f3d8260ca660831b4022776455a1c9f5bca3315a4a743a96b8387b675557cc`.
+Base commit: `e17e1b47c936708e5fc61c645fd3fb83e3c3ecfb` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `209f03f6e6ad23d204f630b9efce8f27d44760ac0d664c94e16ef8f011525ca0`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Merge it they look good I examine on outside
-Also check for unmerged loose ends we will do a single tidy up too
+I agree The central idea deserves an explicit sentence:
+
+Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree. Success remains conditional on the tested constraints; retained failures remain available for reconsideration under new ones.
 
 ### Implemented scope
 
-- Merge the verified arc in both repositories, then consolidate the three completed public documentation/evidence drafts and their two B-Tests mirrors in one tidy-up per repository.
-- Preserve the frozen paper, arc and research-principle packet bytes; reconcile guide insertions and refresh current coordination/maps/indexes.
-- Record the complete open-PR inventory, distinguishing included work, retained research checkpoints and older tasks needing separate review.
+- Use the exact approved two-sentence engineering principle in current research overview/goals and machine-readable summaries in MPLPB and B-Tests.
+- Align MPLPB shared-purpose and full-environment explanations; preserve original papers and historical results.
 
 ### Validation recorded
 
-- Prior arc heads passed all 13 MPLPB and 5 B-Tests check runs before merge; published merged-main archive readbacks verified unchanged ZIP and all member hashes.
-- Integration imports original source deltas from pinned drafts and retains frozen packet bytes. Candidate and hosted validation are recorded in the integration receipt.
+- Current overview Markdown and JSON are byte-identical across both repository workspaces; snapshot verification and required documentation checks follow in publication receipts.
 
 ### Limitations and blocked checks
 
-- Open-PR metadata inventory is not a complete source audit of all historical work.
-- 76 research checkpoints and 10 older public tasks remain open; this cleanup does not release studies or execute old plans.
-- Hosted checks on the new integration candidate and remote readback remain publication gates; no new experiment is authorized.
+- Documentation/goal clarification only; no new experiment, historical rerun/regrade, runtime change, merge, release or deployment.
+- Existing study and release holds remain; published Site content was not changed by this repository update.
 
 ### Next steps
 
-- Verify combined documentation, inventories, unchanged archives and repository requirements.
-- Publish the two integration PRs, verify their exact remote packets and merge after green required checks under the user’s current authorization.
-- Return merge pins, exact conclusions and remaining queue.
+- Publish and remotely verify both documentation drafts and their identical snapshot ZIP.
+- Return exact review links and actual CI conclusions; preserve pending states separately.
 
 ## Use this ZIP in your repository
 

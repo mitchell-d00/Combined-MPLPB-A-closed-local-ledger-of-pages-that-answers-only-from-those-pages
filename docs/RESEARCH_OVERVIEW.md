@@ -1,10 +1,10 @@
 # Research overview and goals
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 ## Central engineering idea
 
-**Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.**
+**Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree. Success remains conditional on the tested constraints; retained failures remain available for reconsideration under new ones.**
 
 This is the organizing principle of Mitchell D. McPhetridge's Continuous
 Empirical Development (CED) and the research around Combined MPLPB. A report
@@ -18,6 +18,11 @@ users can adopt an individual role, tool, game or method with its documented
 prerequisites. Names and illustrations are memory aids for literal functions.
 
 [Dated research arc, 2024–2026](research/arc-2024-2026/README.md) connects the papers, public tests 001/002 and pinned repository evidence. [Paper and evidence file set](papers/reproduction-set-2026-12-05/README.md) provides the original editions and offline checks.
+
+Each result belongs to its recorded inputs, criteria, revision and conditions.
+A change at an interface or assumption creates a new question. Record the new
+observation under its changed constraints and retain both accounts.
+Reconsideration does not rewrite the earlier outcome.
 
 ## Research goals
 
@@ -37,6 +42,11 @@ prerequisites. Names and illustrations are memory aids for literal functions.
 5. **Make the research usable in parts.** Put papers, code, fixtures, raw returns,
    scorers and reproduction commands within reach. State dependencies, permissions
    and actual publication, deployment and test status for each component.
+
+6. **Keep constraint changes visible.** State changes in inputs, criteria,
+   interfaces or assumptions. Check the affected seams and record new outcomes
+   separately; reconsider retained failures without changing their original
+   disposition.
 
 ## What a useful result record contains
 

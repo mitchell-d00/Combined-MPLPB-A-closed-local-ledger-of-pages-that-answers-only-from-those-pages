@@ -1,6 +1,6 @@
 # Combined MPLPB — the ledger, laboratory and continuity environment
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 **Combined MPLPB is a closed local ledger of pages that answers only from
 those pages, extended into a full research and continuity environment.**
@@ -14,8 +14,7 @@ and the retained #196 example are in the [M note](../handoff/M_CONTINUITY.md).
 
 ## The engineering method and its wider arc
 
-Make a claimed outcome answerable to retained evidence, and preserve the mismatch
-when they disagree. Combined MPLPB is a code-level microcosm of this method: it
+Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree. Success remains conditional on the tested constraints; retained failures remain available for reconsideration under new ones. Combined MPLPB is a code-level microcosm of this method: it
 uses the records and checks it also helps build. The [2024–2026 research arc](research/arc-2024-2026/README.md)
 connects the earlier public work to later implementations, preserving failed
 paths and the limits of each success. Prompt requests, code-enforced contracts
