@@ -1,6 +1,8 @@
 # Combined MPLPB — how the pieces connect
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
+
+[Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
 Combined MPLPB is a local evidence and work system. Its deterministic core checks what eligible source text supports. Other modules preserve originals, propose relationships for review, keep conversation and work history, and authorize covered actions. Optional acquisition and model assistance have their own dependencies.
 

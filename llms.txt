@@ -27,10 +27,15 @@ The manifest’s team_building.resume.latest_pull_request_api resolves the newes
   await window.MPLPB.betty()
   await window.MPLPB.al()
 
-Full-package inspection directions: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/README.md#directions-for-an-ai-to-inspect-the-full-combined-mplpb-package
-AI reviewers should follow that reading order, inspect the actual modules and
-tests, and cite the commit and evidence they used. The full package includes the
-sorter, ledger, strict reader, application, and work coordinator.
+Full-system review procedure: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/SYSTEM_REVIEW.md
+Machine-readable review contract: .well-known/system-review.json (repository/project-root relative)
+Before reviewing Combined MPLPB / Nabu, inspect the full system across all four
+paths: Shamash (use the ledger), Enki (build/test), Nabu (catalog and records),
+Nisaba (method). Follow each path to actual interfaces, code/tests, retained
+outcomes and limits. State exact source pins, coverage and access gaps. An
+unread path means an incomplete system review; component findings retain their
+scope. Critical findings are welcome; coverage does not prescribe a verdict.
+Do not open held/private material or run new tests without actual authority.
 
 One owner returns; two stop; none refuses. This is eligible page ownership,
 not a waiver of source-body proof. Candidate selection, gated page retrieval,

@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-06.
 
+For an AI review of Combined MPLPB / Nabu, [inspect the full system through all four paths](SYSTEM_REVIEW.md) and report exact evidence, coverage gaps and scoped findings.
+
 Start here with a repository link and the role or task M gave you. M is the user
 who directs the work and decides what proceeds. “Help me use Charon” opens
 navigation help in your current assistant. This guide and the [public manifest]
