@@ -210,13 +210,26 @@
       "entry": "docs/gremlin/README.md",
       "required_positive": "Use existing check/show/impact commands on one declared component and changed path; follow a dependency to original evidence.",
       "required_contrast": "Use an isolated copied fixture for a stale map or broken/unknown relationship. Preserve proposal versus established dependency and snapshot versus current-byte freshness; do not alter original graph/evidence to pass.",
-      "status": "NOT_RUN",
-      "first_result": null,
-      "retests": [],
-      "outbound_zip": null,
+      "status": "WAITING_FOR_REQUIRED_CI",
+      "first_result": {
+        "start": "2d8da40c39f90c3ae0e4bb035519f32bbbf28f5f",
+        "result": "Actual check, show, impact and both isolated contrasts passed; independent first auditor missed an established indirect route."
+      },
+      "retests": [
+        {
+          "commit": "6025b7fd3e9e02dce1ba639669b9c6eb2eede0e6",
+          "result": "Full source retest reconciled actual graph and source binding, two isolated contrasts and 9/9 compatibility checks."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "f76b22429f1d4be5096aaefff2451fafd56a978871b4ac5df407d492e90c75dd",
+        "members_checked": 73,
+        "bytes": 2154629,
+        "path": "handoff/betty/casting-batch-01/05-gremlin/gremlin-evidence.zip"
+      },
       "verified_remote_readback": null,
-      "exact_head_ci": null,
-      "advance_decision": null
+      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
+      "advance_decision": "Wait for published verification and both exact-head required checks."
     },
     {
       "position": 6,

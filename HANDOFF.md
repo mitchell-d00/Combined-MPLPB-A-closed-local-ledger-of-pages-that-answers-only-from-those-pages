@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `7911b2cb09486895f0b236d9b8241d2fdfca7fdc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `4fbfc196298cb8214ed822a298736569c1cc67dfa29029ba6a846afd51b0dfe8`.
+Base commit: `6025b7fd3e9e02dce1ba639669b9c6eb2eede0e6` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `8ae143a8975afef91d9fc695b28cbfdc05b9148714a70db7765c7097575880da`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,20 +19,20 @@ Run Betty — Casting / casting-batch-01 / Note 0081. Verify and follow the pack
 
 ### Implemented scope
 
-- Casting batch checkpoint 4 for Nisaba. Read public retained method evidence and exact historical candidate receipts.
+- Casting member 5: Gremlin dependency check and independent trace of source evidence, plus disposable contrast. No product rule changes.
 
 ### Validation recorded
 
-- First three members cleared their required exact-head gates.
-- Nisaba baseline and frozen candidate passed public evidence trace and the conditional scope contrast. Selected compatibility checks 10/10.
+- The first four members cleared exact-head gates.
+- Gremlin full source retest checked 78,248 blob members and passed the repository route, two isolated contrasts, and 9/9 compatibility tests.
 
 ### Limitations and blocked checks
 
-- No independent evaluation or historical run occurred. Remaining six members NOT_RUN. All prior holds remain.
+- Gremlin snapshot is a curated dependency map. Remaining five members NOT_RUN. All other holds remain.
 
 ### Next steps
 
-- Verify the remotely published Nisaba checkpoint and required exact-head checks before Gremlin.
+- Verify the published Gremlin proof and required exact-head checks before Chronos.
 
 ## Use this ZIP in your repository
 
