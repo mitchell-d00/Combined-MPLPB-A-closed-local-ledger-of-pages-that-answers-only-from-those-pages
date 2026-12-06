@@ -454,13 +454,27 @@
       "entry": "docs/TEAMBUILDING.md; Charon; current handoff; public Nabu BOA/M Notes guides",
       "required_positive": "Trace one clearly labelled engineering handoff fixture from M scope through Betty output, Outside-question route, Al review criteria and back to M decision. Read actual corresponding public role/metadata records and verify literal artifact/receipt/next-owner bindings; preserve the segment/turn/round aid.",
       "required_contrast": "Missing evidence, unresolved criticism or a proposed action without M scope must leave the fixture at a diagnostic stop rather than auto-advance. This is contract/route validation, not an actually executed independent BOA round. No fabricated user approval, Outside result, Al judgment, agent dispatch or further work authority.",
-      "status": "NOT_RUN",
-      "first_result": null,
-      "retests": [],
+      "status": "WAITING_FOR_REQUIRED_CI",
+      "first_result": {
+        "start": "1ec9f2d369425031e1d04851608c0ab57aae4612",
+        "result": "Verified actual scope and three output pins through the documented routes. Valid worksheet returns to M; three changed worksheets stop."
+      },
+      "retests": [
+        {
+          "commit": "3b68379c08eee6d94d73df2ac25b67937ef18e39",
+          "result": "No-change candidate replayed public readback and worksheet stops. Ten selected tests passed."
+        }
+      ],
       "verified_remote_readback": null,
-      "exact_head_ci": null,
-      "advance_decision": null,
-      "independent_participant_result": "NOT_RUN — no fresh independent participant assigned by this sprint"
+      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
+      "advance_decision": "Wait for published verification and both exact-head required checks.",
+      "independent_participant_result": "NOT_RUN — no fresh independent participant assigned by this sprint",
+      "outbound_zip": {
+        "sha256": "04b8553f5fb89ec77e6a00a6c53d1ef7588ecccdef552091a3ebce63cae7cb6d",
+        "members_checked": 85,
+        "bytes": 568133,
+        "path": "handoff/betty/casting-batch-02/10-boa/boa-evidence.zip"
+      }
     }
   ]
 }
