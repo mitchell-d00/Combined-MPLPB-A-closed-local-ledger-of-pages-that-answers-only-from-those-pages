@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ab862d65ee87eba6adb3fe857173bfb2110e47b4` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `d9bffe7be1a91a54df5447c81db149df9031c3e9744c31bd345121c09380fd10`.
+Base commit: `4af45c3f944d5839d61a3f3d525cf04201a7a08d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `0d6f0cff817ff1466129dc6cae28f8c4ba758508a39eb0514b92310cbd149dba`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -41,11 +41,12 @@ repository change, eleventh task or further batch.
 
 ### Implemented scope
 
-- Record the prospective plan for Journey 1 and its operator/browser scope.
+- Pin and preserve Journey 1 baseline and the separate browser transport retest plan.
 
 ### Validation recorded
 
 - Note 0083 starter and two source seals verified. Exact assignment and source required hosted gates passed.
+- The actual catalog and source route matched. Chromium refused file navigation under environment policy before calculation.
 
 ### Limitations and blocked checks
 
@@ -53,7 +54,7 @@ repository change, eleventh task or further batch.
 
 ### Next steps
 
-- Run the retained Journey 1 baseline before candidate exercise, publication and CI.
+- Freeze and test the same pinned public HTML through the documented temporary loopback browser route.
 
 ## Use this ZIP in your repository
 
