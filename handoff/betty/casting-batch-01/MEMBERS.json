@@ -163,7 +163,7 @@
       "entry": "docs/research/mcphetridge-method/README.md",
       "required_positive": "Trace one public method statement to a pinned example, original result or retained failure; perform actual artifact/manifest readback.",
       "required_contrast": "Separate author statement, executed observation and proposed/unrun check. Show that success/failure is conditional on its declared constraints; do not call the whole method empirically validated by a document check.",
-      "status": "WAITING_FOR_REQUIRED_CI",
+      "status": "COMPLETE",
       "first_result": {
         "start": "4edbc5681f7b318b3b57f4a1ac4a4aa3761db568",
         "result": "2/2, traced method claim to recorded conditional partial answer and separated proposed future independent replication."
@@ -180,9 +180,27 @@
         "bytes": 1311891,
         "path": "handoff/betty/casting-batch-01/04-nisaba/nisaba-evidence.zip"
       },
-      "verified_remote_readback": null,
-      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
-      "advance_decision": "Wait for published verification and both exact-head required checks."
+      "verified_remote_readback": {
+        "utc": "2026-12-06T02:58:59Z",
+        "bytes": 1311891,
+        "sha256": "ed7ec039c336b2a30d3d36deca190ae09df24a247ab96ddf973316adebe0e632",
+        "members_checked": 73,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "2d8da40c39f90c3ae0e4bb035519f32bbbf28f5f",
+        "receipt": 7450531820,
+        "checked_utc": "2026-12-06T03:14:10.382727+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47600919291/job/145928709054"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47600919302/job/145928709189"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Gremlin after all stated gates"
     },
     {
       "position": 5,
