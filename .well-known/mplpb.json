@@ -6,6 +6,7 @@
   "site": "https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/",
   "discovery": {
     "manifest": ".well-known/mplpb.json",
+    "charon": "docs/CHARON.md",
     "agent_notes": "llms.txt",
     "public_ledger": "mplpb-public-ledger.json",
     "instructions": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/AGENT_MIDDLEWARE.md",
@@ -21,6 +22,17 @@
     "frozen_tartarus_handoff": "docs/FROZEN_TARTARUS_HANDOFF.md",
     "research_overview": "docs/RESEARCH_OVERVIEW.md",
     "research_goals": ".well-known/research-overview.json"
+  },
+  "charon": {
+    "label": "Charon — Orient a new session / recover role and working state",
+    "guide": "docs/CHARON.md",
+    "artifact_type": "static_repository_guide",
+    "guide_path_relative_to": "repository_root",
+    "starter": "Help me use Charon",
+    "prerequisite": "Repository link, requested role or task, and authorized access to its records",
+    "selection": "Prefer an explicit task or PR. Keep task selection open when multiple tracks fit.",
+    "authority": "The user's existing direction and permissions govern every action",
+    "dispatches_work": false
   },
   "runtime": {
     "engine": "full Python MPLPB via browser WebAssembly",
@@ -108,7 +120,7 @@
           "Read the repository deeply first. Follow the full-package inspection directions and inspect the relevant implementation, tests and public evidence.",
           "Read this public agent API manifest. Select the team_building.roles entry named by the maintainer\u2019s Run command.",
           "Confirm the selected task with \u201cBetty implementation step active.\u201d",
-          "Then open the newest PR by creation time, or the PR the maintainer named. Read its last Betty report, verify its applied state against the current head, and start from that state.",
+          "Follow the explicit task or PR from the user and verify its applied report against the current head. Use Charon to recover an unresolved track before starting.",
           "Carry out the maintainer\u2019s authorized tests. Record the new applied state, checked head, results and next step in the same PR, and leave a current HANDOFF.md with every push."
         ],
         "step": "authorized_repo_and_archive_work",
@@ -128,7 +140,7 @@
           "Read the repository deeply first. Follow the full-package inspection directions and inspect the relevant implementation, tests and public evidence.",
           "Read this public agent API manifest. Select the team_building.roles entry named by the maintainer\u2019s Run command.",
           "Confirm the selected task with \u201cAl review step active.\u201d",
-          "Then open the newest PR by creation time, or the PR the maintainer named. Read its last Betty report, verify its applied state against the current head, and start from that state.",
+          "Follow the explicit task or PR from the user and verify its applied report against the current head. Use Charon to recover an unresolved track before starting.",
           "Judge the reported results against the frozen evidence. Address your review and a ready-to-send next test prompt to Betty. Return it to the maintainer to relay."
         ],
         "step": "public_evidence_review",
@@ -233,13 +245,13 @@
         "acceptance": "Zero false-supported bridges. Preserve prior measured outcomes and all unexecuted evaluation labels."
       },
       "latest_pull_request_api": "https://api.github.com/repos/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pulls?state=all&sort=created&direction=desc&per_page=1",
-      "selection": "Use an explicit PR link if supplied. With only the repo link, fetch the newest PR by creation time across all states. Verify its report against its current head. If the report is missing or stale, inspect HANDOFF.md pinned to that head. If there are no PRs, read the default-branch handoff."
+      "selection": "Use an explicit PR link if supplied. With only a repository link, use Charon to identify the relevant track. Newest-PR discovery is a pointer; leave selection open when multiple tracks fit. Verify the selected report against its active head and read HANDOFF.md at that pin when needed."
     },
     "pipeline": {
       "kind": "repository_review_and_implementation",
       "description": "Betty and Al are labels for two pipeline steps. Use your usual assistant capabilities, tools and permissions.",
       "public_manifest_url": "https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/HEAD/.well-known/mplpb.json",
-      "web_only_review": "Read the public repository and then this manifest. Confirm the Al review step, read the newest PR by creation time or the explicit PR link, judge Betty\u2019s report, and draft the next test for Betty. The JavaScript and terminal commands are optional ways to discover this work.",
+      "web_only_review": "Read the public repository and then this manifest. Confirm the Al review step, read the explicit PR or a confirmed PR in the relevant track, judge Betty\u2019s report, and draft the next test for Betty. The JavaScript and terminal commands are optional ways to discover this work.",
       "maintainer_handoff": "The maintainer relays Al\u2019s review and their direction to Betty. Betty applies authorized work and updates the same PR."
     },
     "cast_hangout": {

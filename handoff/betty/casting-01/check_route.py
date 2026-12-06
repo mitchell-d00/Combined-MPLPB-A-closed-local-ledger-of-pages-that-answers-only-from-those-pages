@@ -48,7 +48,7 @@ def check_archive(guide, facts, scratch):
             assert all(sha(z.read(name))==digest for name,digest in manifest.items())
             result = json.loads(z.read('AL-CLOSEOUT-REVIEW.json'))
             assert result['native_cases_rerun']==0
-            dispositions=result['dispositions']
+            dispositions={row['turn']:row for row in result['dispositions']}
             for turn in explicit['expected']['stopped_turns']:
                 assert 'NOT_RUN' in json.dumps(dispositions[turn])
             raw.update({'archive_sha256':explicit['sha256'],'member_checks':len(manifest),
