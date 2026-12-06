@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `2ed493898b3214686f3c338f4b05abe721b9b735` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `27bc027e16f453ac600d72c4c431000b37c09b9f6346192f5e19524a2185d41e`.
+Base commit: `384bc25c376bba950366da9de6e327f90f1e84b8` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3f62819bf2bfdc6e0673e3b4faf4b7b376cb93703f7b98054890dab444ec1c0f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -41,21 +41,19 @@ repository change, eleventh task or further batch.
 
 ### Implemented scope
 
-- Retain Journey 1 discovery, original setup failure and verified-source browser transport retest in draft #264. No shipped application code changes.
+- Record the prospective plan and original UTF-8 source for Journey 2.
 
 ### Validation recorded
 
-- Note 0083 starter and two source seals verified. Exact assignment and source required hosted gates passed.
-- The actual catalog and source route matched. Chromium refused file navigation under environment policy before calculation.
-- Loopback setup with pinned calculator HTML succeeded. Chromium evaluated 9^2+sqrt(121) as 92 offline after setup. Focused compatibility and the source byte recheck passed.
+- Journey 1 published bytes and required exact reporting-head CI passed.
 
 ### Limitations and blocked checks
 
-- Independent user, Outside and BOA stay NOT_RUN. Journey 1 must pass published ZIP readback and exact reporting-head required CI before Journey 2 starts.
+- Journey 2 planned. Journeys 3–10 and independent user, Outside and BOA remain NOT_RUN.
 
 ### Next steps
 
-- Publish this checkpoint, independently fetch and verify its ZIP, record the receipt and wait for its required exact-head CI.
+- Import the planned source with the actual CLI and verify exact citations, refusal and candidate compatibility.
 
 ## Use this ZIP in your repository
 
