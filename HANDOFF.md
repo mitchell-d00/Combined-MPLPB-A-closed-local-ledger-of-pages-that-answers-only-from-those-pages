@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `3b68379c08eee6d94d73df2ac25b67937ef18e39` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `1f76576b39a7e9106fc1d522f7d650ff90738c076950562514049c6f6371e462`.
+Base commit: `a964617ffd96dca2e7d5f2a8213883e68358e1a2` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `57ab1dec20ac5deb74d7591f414994bf005034cbe1289d072b25e3d0920b43b5`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,19 +19,21 @@ Verify and follow the packet. Start from its pinned predecessor after required C
 
 ### Implemented scope
 
-- Note 0082 task 10. Cross-cast documentary BOA fixture and permission boundaries. No new cast member.
+- Completed all ten Note 0082 tasks in order on one draft #261.
+- Seven remaining cast cards, two shipped methods/functions and one cross-cast boundary.
 
 ### Validation recorded
 
-- First nine required gates passed. BOA verified four exact public archives and three documentary stopping conditions. Ten selected checks passed.
+- All ten exact published checkpoints verified. Both required hosted checks passed on each task’s exact head.
+- Independent Outside/BOA evaluations stayed NOT_RUN. First outcomes, scoped repairs and separate retests remain recorded. The consolidated reporting commit has its own CI receipt.
 
 ### Limitations and blocked checks
 
-- Independent BOA/Outside NOT_RUN. This is the final assigned task. Existing holds remain.
+- No new roles, agents, original outcomes, held-study work, merge, release, or deployment. All earlier holds remain.
 
 ### Next steps
 
-- Verify published BOA checkpoint and exact-head checks, then seal the one consolidated return for Al.
+- Al reviews the exact consolidated ZIP and returns to Mitchell. No additional task or further batch.
 
 ## Use this ZIP in your repository
 
