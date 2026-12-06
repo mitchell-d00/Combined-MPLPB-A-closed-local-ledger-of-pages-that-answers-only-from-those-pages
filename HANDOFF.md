@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a964617ffd96dca2e7d5f2a8213883e68358e1a2` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `57ab1dec20ac5deb74d7591f414994bf005034cbe1289d072b25e3d0920b43b5`.
+Base commit: `1adce431952a8bb7e3946c22e3b387cc145675df` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `cb316968e489e10e21a0333f1cdbdc8d8abda273e7ae66917930891a1381f67f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,25 +15,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Verify and follow the packet. Start from its pinned predecessor after required CI passes. Complete the ten tasks serially without intermediate M relay. Preserve first outcomes and separate retests; require regression, exact-head CI and verified handoff before advancing. Stop on an unresolved blocker. Preserve all holds and independent-evaluation limits. No merge, deployment or further batch. Return one consolidated report to Al/M.
+Run: Casting / casting-batch-02 / Note 0082. Verify the pinned ZIP, CRC, inventory, and member hashes. Follow the enclosed HANDOFF-CONTRACT.md. Review the ten checkpoints in order using CHECKPOINT-LOCATORS.json. Preserve the first outcomes, separate retests, and exact-head CI observations. Record the blocker and stop if verification fails. Return the review to Mitchell on draft #261. Preserve all existing holds, including original Mnemosyne’s closure, the r1 stops, Asclepius Turns 12–14 as NOT_RUN, and #241 custody. Independent Outside and BOA evaluation stays NOT_RUN. No merge, release, deployment, eleventh task, or further batch.
 
 ### Implemented scope
 
-- Completed all ten Note 0082 tasks in order on one draft #261.
-- Seven remaining cast cards, two shipped methods/functions and one cross-cast boundary.
+- Al review of the exact sealed Note 0082 return on draft #261; no product/runtime changes.
+- Accept ten bounded engineering checkpoints, retaining original failures, separate retests and documentary/native distinctions.
 
 ### Validation recorded
 
-- All ten exact published checkpoints verified. Both required hosted checks passed on each task’s exact head.
-- Independent Outside/BOA evaluations stayed NOT_RUN. First outcomes, scoped repairs and separate retests remain recorded. The consolidated reporting commit has its own CI receipt.
+- Consolidated 53 and checkpoint 451 member hashes; eleven source archives and 3,243 files bound to pinned Git; ten nested captured ZIP copies verified.
+- Ten required gate pairs and all nine advance boundaries checked; submitted head has 13 successful hosted checks. Active main branch rules name archive-first/regression.
+- Ten offline retained-output audits, eleven existing Python compatibility tests and JavaScript API suite passed. No native case or original study rerun.
 
 ### Limitations and blocked checks
 
-- No new roles, agents, original outcomes, held-study work, merge, release, or deployment. All earlier holds remain.
+- Independent Outside/BOA remains NOT_RUN; worksheets do not demonstrate enforced assistant behavior or participant independence.
+- Review publication head CI and remote review-ZIP readback are recorded separately after publication.
 
 ### Next steps
 
-- Al reviews the exact consolidated ZIP and returns to Mitchell. No additional task or further batch.
+- Publish review and verified outbound ZIP to existing draft #261; return to M for decision.
+- Keep all study holds and #160/#163/#237 open; no merge, release, deployment, eleventh task or further batch.
 
 ## Use this ZIP in your repository
 
