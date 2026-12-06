@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f0b8d2a4a2e57e5170bdb769d11b4e7a587164eb` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `4b27edf129cfd12fb1251c1c8aa78ed6d63322be8ce929f2b16dd5d95a027337`.
+Base commit: `6314f324cbfdb28d97c460d537293985a87dc5a0` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3f8da3a2e956cb8b7f139da8548604512f7efc019b43c024cbd0de2844dbf4a7`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,19 +19,20 @@ Verify and follow the packet. Start from its pinned predecessor after required C
 
 ### Implemented scope
 
-- Note 0082 task 6. Existing Tartarus lab-only gate and a new public synthetic receipt transition.
+- Note 0082 task 7. Authorized ordinary public dummy ZIP and separate staged documentary fixture.
 
 ### Validation recorded
 
-- Five preceding task gates passed. The local public dummy snapshot and three rejection states were verified. Eleven selected regressions passed.
+- First six members cleared required exact-head checks. Frozen Tartarus verified the local card and two incomplete contrasts, plus 11/11 regressions.
+- First delivery audit reported the unclassified dummy file. Registered exact original dummy bytes and retained the error in the sealed return.
 
 ### Limitations and blocked checks
 
-- No authentication or independent blind evaluation. Tasks 7–10 NOT_RUN. All prior holds remain.
+- Public dummy verification recorded separately. No real staged payload or participant. Tasks 8–10 NOT_RUN. All prior holds remain.
 
 ### Next steps
 
-- Verify the Tartarus evidence receipt and exact-head checks before Frozen Tartarus.
+- Publish and verify the exact ordinary dummy and both required jobs before Book Club.
 
 ## Use this ZIP in your repository
 
