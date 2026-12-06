@@ -65,13 +65,26 @@
       "entry": "docs/EXPERIMENTAL_LAB.md",
       "required_positive": "Follow one documented lab/developer entry using a new disposable, public synthetic fixture and inspect its retained result.",
       "required_contrast": "Include one broken prerequisite or unsupported input with an explicit diagnostic result. Do not rerun or regrade a frozen study as the new baseline.",
-      "status": "IN_PROGRESS",
-      "first_result": null,
-      "retests": [],
-      "outbound_zip": null,
+      "status": "WAITING_FOR_REQUIRED_CI",
+      "first_result": {
+        "start": "54fe44d12f9badc3a394e0f539468c4609e2f2c7",
+        "result": "2/2; 2 file hashes, 14 spans and explicit changed-source refusal"
+      },
+      "retests": [
+        {
+          "commit": "d38e26dd0003ddd295267bf5b114b989bc458dce",
+          "result": "No product repair. Frozen candidate reproduced both outcomes, 92/92 selected regressions."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "a6f663efc9c88363bf09225e9e35ab5181e421752f6ccf644c65fc0458a6344a",
+        "members_checked": 87,
+        "bytes": 13992564,
+        "path": "handoff/betty/casting-batch-01/02-enki/enki-evidence.zip"
+      },
       "verified_remote_readback": null,
-      "exact_head_ci": null,
-      "advance_decision": null
+      "exact_head_ci": "WAITING; see the draft receipt",
+      "advance_decision": "No advance while required checks are pending"
     },
     {
       "position": 3,
