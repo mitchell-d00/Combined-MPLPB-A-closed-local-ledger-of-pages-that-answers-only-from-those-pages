@@ -29,8 +29,8 @@ validated behavior keep their own statuses; naming does not change them.
 The following mappings retain the existing functions and naming rationale.
 A starter asks the user's own assistant to read the linked guide, explain the
 function and offer numbered help choices. It does not spawn a process or grant
-authority. Mitchell is the human director; the corresponding starter explains
-his role without impersonating him.
+authority. M is the user directing the work. The starter explains the user’s
+role and leaves decisions with them.
 
 ### Shamash — Use · Read the Ledger
 
@@ -176,13 +176,20 @@ Memory aid: Clio, the muse of history, is the memory aid for development history
 Help me use Clio https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Mitchell — Human direction and authorization
+<a id="mitchell--human-direction-and-authorization"></a>
 
-Literal function: **Human direction and authorization**. Artifact: published work-role definition.
+### M — Direct scope and find or understand the record
 
-Memory aid: Mitchell is the human director’s name. It keeps human decisions and authorization explicit rather than naming another AI role.
+Literal function: **Direct scope and find or understand the record**. Artifact: public guide for the user’s role.
 
-[Description and guide](https://github.com/mitchell-d00/Al-Betty-and-the-Outside)
+The original card is associated with Mitchell, the repository maintainer. The
+stable card ID is `mitchell`. Any user can direct their own work within their
+actual permissions. Supply a specific task or PR, or leave the choice open
+when several tracks fit. A link alone supplies context. Execution needs
+separate scope and permission.
+
+[M Notes](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/m-notes/) ·
+[Charon task selection](CHARON.md#recover-the-work)
 
 ```text
 Help me use Mitchell https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
