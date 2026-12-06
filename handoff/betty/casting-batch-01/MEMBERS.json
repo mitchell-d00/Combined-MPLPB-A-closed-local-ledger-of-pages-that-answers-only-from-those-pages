@@ -11,7 +11,7 @@
       "entry": "docs/MPLPB.md",
       "required_positive": "Follow one documented native/local quickstart on a disposable source collection; inspect an admitted answer and its actual cited source bytes.",
       "required_contrast": "Contrast a supported query with an unsupported or missing-source query. Preserve source eligibility, refusal behavior and citation coordinates; no answer by narrative alone.",
-      "status": "WAITING_FOR_REQUIRED_CI",
+      "status": "COMPLETE",
       "first_result": {
         "start": "7458b9a8b057dc2213133e45110b4bbb6d11c0aa",
         "native_write_exit": 0,
@@ -43,9 +43,19 @@
         "bytes": 49684801,
         "path": "handoff/betty/casting-batch-01/01-shamash/shamash-evidence.zip"
       },
-      "verified_remote_readback": null,
-      "exact_head_ci": "WAITING; see the draft receipt for the exact reporting head",
-      "advance_decision": "No advance while required exact-head checks are pending"
+      "verified_remote_readback": {
+        "utc": "2026-12-06T01:52:40Z",
+        "members_verified": 277,
+        "crc": "pass",
+        "sha256": "c4135a19abf17fc3552835d84e5ab89cf85246d08a79f437c4f040f8667ea9c8"
+      },
+      "exact_head_ci": {
+        "head": "54fe44d12f9badc3a394e0f539468c4609e2f2c7",
+        "archive-first": "success",
+        "regression": "success",
+        "receipt": 7449770194
+      },
+      "advance_decision": "Advance to Enki after all gates"
     },
     {
       "position": 2,
@@ -55,7 +65,7 @@
       "entry": "docs/EXPERIMENTAL_LAB.md",
       "required_positive": "Follow one documented lab/developer entry using a new disposable, public synthetic fixture and inspect its retained result.",
       "required_contrast": "Include one broken prerequisite or unsupported input with an explicit diagnostic result. Do not rerun or regrade a frozen study as the new baseline.",
-      "status": "NOT_RUN",
+      "status": "IN_PROGRESS",
       "first_result": null,
       "retests": [],
       "outbound_zip": null,
