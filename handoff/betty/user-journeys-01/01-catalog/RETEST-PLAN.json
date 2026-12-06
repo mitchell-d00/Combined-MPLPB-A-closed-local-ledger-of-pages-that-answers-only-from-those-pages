@@ -1,0 +1,9 @@
+{
+  "original_plan": "4af45c3f944d5839d61a3f3d525cf04201a7a08d",
+  "first_observed_at": "2026-12-06T17:42:24.117478Z",
+  "first_result": "Discovery and contrast were recorded. Playwright file:// navigation was blocked by local Chromium administrator policy before any calculator expression ran.",
+  "mechanism": "Use the repository's documented temporary loopback Chromium candidate route for the same pinned public HTML. Bind localhost, permit exactly the source-page request under test, then set an offline browser context before invoking the API. Existing browser policy and source bytes are kept.",
+  "expectation": "Same selection, contrast, and numeric answer 92. Only the loopback setup request appears. navigator.onLine is false during calculation. Original file:// result remains a setup error.",
+  "command": "python3 observe_loopback.py INPUTS OUTPUT from a fresh verified extraction",
+  "budget": "Same as the original plan, one loopback entry and one calculation. No hidden retry."
+}
