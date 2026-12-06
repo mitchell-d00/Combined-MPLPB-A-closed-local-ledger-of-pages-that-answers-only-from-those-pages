@@ -2,15 +2,16 @@
   "instruction": "Give this to Betty\nRun: Casting / user-journeys-01 / Note 0083\nPR URL: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/263\nZIP URL: https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/ab862d65ee87eba6adb3fe857173bfb2110e47b4/handoff/al-notes/packets/0083/user-journeys-01.zip\nFull commit: ab862d65ee87eba6adb3fe857173bfb2110e47b4\nZIP path: handoff/al-notes/packets/0083/user-journeys-01.zip\nExpected SHA-256: f2e55ba7c394e5b70397f6f89c2769ad706a7f2220f65f3b3672b91e614a024c\n\nVerify the packet and follow HANDOFF-CONTRACT.md.\nStart one new cumulative implementation draft from this exact commit.\n\nWait for required CI here and at both source pins in PINS.json.\nStop on required failure. Once gates pass, execute the ten journeys\nstrictly in order without intermediate M relay.\n\nPreserve first outcomes and separate retests. Require compatibility,\nexact-head CI and verified published ZIP readback before advancing.\nStop after ten or at the first unresolved blocker.\nReturn one consolidated report and verified ZIP to Al/M.\n\nPreserve all existing holds. Independent user/Outside/BOA evaluation\nstays NOT_RUN. No merge, release, deployment, Site write, external\nrepository change, eleventh task or further batch.",
   "reviewed_on": "2026-12-06",
   "scope": [
-    "Record the prospective standalone chess review with legal and illegal synthetic PGN."
+    "Retain Journey 4 offline chess adoption evidence on draft #264. No shipped implementation changes."
   ],
   "validation": [
-    "Journeys 1–3 passed published readback, compatibility and required exact-head CI."
+    "Journeys 1–3 passed published readback, compatibility and required exact-head CI.",
+    "Real Chromium reviewed three legal PGN plies and refused Nc7 without changing the saved position. First and candidate captures plus the existing pinned position-tools tests and source readbacks passed."
   ],
   "limitations": [
-    "Journey 4 planned. Journeys 5–10 and independent user, Outside and BOA remain NOT_RUN."
+    "Independent user, Outside and BOA stay NOT_RUN. Journey 4 is waiting on published ZIP readback and required exact reporting-head CI."
   ],
   "next_steps": [
-    "Run the pinned chess HTML through real offline Chromium, retain actual UI state and regression evidence, and gate progression."
+    "Publish and read back Journey 4 evidence on #264. Record the receipt and advance only on required CI pass."
   ]
 }
