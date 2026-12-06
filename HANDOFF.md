@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `8e6ec5c867612e8737fe81397f3875b0707d26af` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `010b767f92379eab1952b1d4276b84e91e4a47f4a97e5991682bc06b3da0892d`.
+Base commit: `d38e26dd0003ddd295267bf5b114b989bc458dce` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `04e20b991282043cc6065f2ca39826ab46b56fb97e563a7042b54a92eb717acf`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,23 +19,20 @@ Run Betty — Casting / casting-batch-01 / Note 0081. Verify and follow the pack
 
 ### Implemented scope
 
-- Shamash: native quickstart and saved citations, first of ten authorized members.
-- Clarify the museum example coordinate space.
+- Casting batch members 1 and 2 on the cumulative draft. Shamash cleared the gate. Enki uses the existing sorter with fresh synthetic input.
 
 ### Validation recorded
 
-- Verified Note 0081 starter and all 13 checks on pinned Charon review head.
-- First native opening and closing cases returned supported and exact_field_missing. First citation auditor exposed a heading/coordinate mismatch.
-- The separate permissions retest matched both accepted citation spans against the saved bytes and passed 66/66 selected compatibility tests. The earlier package and runner errors are retained.
+- Shamash verified published ZIP, Imp and required exact-head CI.
+- Enki baseline and extracted candidate matched 2/2 cases, both source digests and 14 witness spans. Selected compatibility checks passed 92/92.
 
 ### Limitations and blocked checks
 
-- Required hosted exact-head results and published readback are tracked in the draft receipt. Remaining nine members NOT_RUN at this checkpoint.
-- Independent Outside review and all other holds remain.
+- Enki publication and required exact-head CI have separate receipts. Remaining eight members unstarted. No independent Outside result. All holds remain.
 
 ### Next steps
 
-- Verify and test the frozen source extraction, publish its evidence and wait for required exact-head checks before Enki.
+- Verify Enki’s published artifact and required exact-head CI before starting Nabu.
 
 ## Use this ZIP in your repository
 
