@@ -18,4 +18,3 @@ The [Primary Book Test](../test_tools/primary_book_test.py) and its
 [disposable fixture](../tests/test_primary_book_test.py) show exact quote,
 changed-quote and digest checks. A public help starter opens discussion in
 your current assistant. A new test needs its own input, scope and authority.
-The [White Rabbit guide](WHITE_RABBIT.md) describes a separate prior method.
