@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `87ea115a30eb04b8eb5094a7053cc4fc97b2c395` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `56d1368650ab8166b8319df6b882a5b2abe4201c9a459f65d037037f28c5d84b`.
+Base commit: `1a5951252d04f21db9fcdbfc612db898009a7075` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `99dbec2d6c47bc5909966651a6f4b26460a7746028f144f245b41c471b152fc2`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,20 +19,20 @@ Verify and follow the packet. Start from its pinned predecessor after required C
 
 ### Implemented scope
 
-- Note 0082 member 1. Clarify M as the directing user and retain original identifiers and attribution.
+- Note 0082 member 2. Minimal Eleos guide and static public discovery.
 
 ### Validation recorded
 
-- Verified starter, prior review archive and all 13 exact predecessor checks.
-- Working public route and scope contrast reproduced. Separate M retest passed 10 Python checks and JavaScript API.
+- M cleared mandatory exact-head gates.
+- Eleos verified the pinned product readback, documentary absence-of-browsing worksheet, 10 Python regressions and JavaScript API.
 
 ### Limitations and blocked checks
 
-- Required exact-head CI and readback take their own receipts. Members 2–10 remain NOT_RUN. All holds remain.
+- No measured model performance or new callable. Tasks 3–10 remain NOT_RUN. All holds remain.
 
 ### Next steps
 
-- Verify remote artifact and required hosted checks before Eleos.
+- Verify published artifact, Imp receipt and both mandatory exact-head checks before Al.
 
 ## Use this ZIP in your repository
 
