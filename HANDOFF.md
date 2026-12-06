@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `88e11340a5f8003513d13a81d9d96a30faeed48b` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `15cef8037117f84287b1c8c840e7b60f0ed9911af5833ae4fdfe4936e12e743a`.
+Base commit: `b96bb6d8fcbc3b319775d76c9ae50c835d5af94a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `6646f4f9b39c3aa4c8d2623168e32f0a6431623fec4ac41f6d4d02f6462adf6b`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -41,23 +41,19 @@ repository change, eleventh task or further batch.
 
 ### Implemented scope
 
-- Retain Journey 5 mixed-input sorting, explicit source excerpt admission, native quotation and all initial refusals. No native implementation changes.
+- Record the prospective boxed native-ledger save, fresh-process recovery and stale-copy contrast for Journey 6.
 
 ### Validation recorded
 
-- Journeys 1–4 passed published readback, compatibility and required exact-head CI.
-- The sorter’s two modes, native verification and perusal passed. The original independent checker compared plain SHA-256 to the tagged digest; it stopped before admission or a native answer.
-- Native sorter spans, changed-byte refusal, explicit source admission, strict page validation and provisional/retired boundary passed. First admitted native ask refused an exact body field under natural-language routing.
-- The unchanged-page exact-selector retest refused with exit 2 because the parsed question and explicit ledger ID disagreed.
-- The exact reviewed byte excerpt supported 1937-06-28 through the strict reader. Missing and retired controls refused. Both sorter graphs matched their first bytes; seven focused compatibility tests and scoped source checks passed.
+- Journeys 1–5 passed published readback, compatibility and required exact-head CI.
 
 ### Limitations and blocked checks
 
-- Independent user, Outside and BOA stay NOT_RUN. Journey 5 is waiting on published ZIP readback and required exact reporting-head CI.
+- Journey 6 planned. Journeys 7–10 and independent user, Outside and BOA remain NOT_RUN.
 
 ### Next steps
 
-- Publish and read back Journey 5 evidence on #264. Record the receipt and advance only on required CI pass.
+- Freeze and exercise the synthetic new ledger, preserving actual process boundaries and current-versus-historical evidence.
 
 ## Use this ZIP in your repository
 
