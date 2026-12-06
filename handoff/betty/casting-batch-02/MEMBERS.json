@@ -209,13 +209,27 @@
       "entry": "docs/TEAMBUILDING.md#outside; public role/help route",
       "required_positive": "Trace the Outside role, source/revision boundary and return route using an existing public critique or an explicitly labelled critique worksheet. Retain alternative explanations and a proposed discriminating check, with concrete evidence readback.",
       "required_contrast": "Keep reported success distinct from unsupported extrapolation. The same Betty session cannot establish fresh independent Outside judgment. Record external/fresh Outside evaluation as NOT_RUN even if the role-guide/worksheet check completes; do not spawn a reviewer or model call.",
-      "status": "NOT_RUN",
-      "first_result": null,
-      "retests": [],
+      "status": "WAITING_FOR_REQUIRED_CI",
+      "first_result": {
+        "start": "f8f8bf6c36ecbad84b316577c9898ea00cefa865",
+        "result": "Read public role entry and verified all 53 members of the original checksum proof. Retained one alternative explanation and flagged unsupported authority extrapolation."
+      },
+      "retests": [
+        {
+          "commit": "b1cfc6158b91169bab2641435a42b1f06326f10f",
+          "result": "Clarified role boundary, replayed public documentary worksheet and passed 10/10 selected tests."
+        }
+      ],
       "verified_remote_readback": null,
-      "exact_head_ci": null,
-      "advance_decision": null,
-      "independent_participant_result": "NOT_RUN — no fresh independent participant assigned by this sprint"
+      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
+      "advance_decision": "Wait for published verification and both exact-head required checks.",
+      "independent_participant_result": "NOT_RUN — no fresh independent participant assigned by this sprint",
+      "outbound_zip": {
+        "sha256": "4c49eb7c074bacd807aadc3c0b2fd1059d55b69b5650b8eeaf471461f1f84634",
+        "members_checked": 42,
+        "bytes": 143488,
+        "path": "handoff/betty/casting-batch-02/05-outside/outside-evidence.zip"
+      }
     },
     {
       "position": 6,

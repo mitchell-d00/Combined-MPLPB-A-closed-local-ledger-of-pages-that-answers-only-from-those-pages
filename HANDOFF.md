@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `313ab7e41190e3d6a24221dd895bd445485e23a0` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `ffe6bb1bb26b89dde670a119fcfc65b0020b02a90a1e5110df09055bcdd6e20d`.
+Base commit: `b1cfc6158b91169bab2641435a42b1f06326f10f` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `6145f499b3221368f86b2801442d1cad572e10dffc4c337ac11cd816bbc413bb`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,19 +19,19 @@ Verify and follow the packet. Start from its pinned predecessor after required C
 
 ### Implemented scope
 
-- Note 0082 task 4. Verify the Betty evidence contract through a disposable checksum run and return.
+- Note 0082 task 5. Outside public role, interpretation worksheet and directing-user return boundary.
 
 ### Validation recorded
 
-- First three member gates cleared. Betty retained the failing first run and verified the corrected return and missing-output contrast. 11 tests passed.
+- The first four members passed all required exact-head gates. Outside verified the original result and rejected authorization extrapolation. 10/10 selected checks passed.
 
 ### Limitations and blocked checks
 
-- No other Betty or Outside instance. Tasks 5–10 NOT_RUN and all holds remain.
+- Independent Outside participation NOT_RUN. Tasks 6–10 NOT_RUN. All existing holds remain.
 
 ### Next steps
 
-- Verify Betty’s published checkpoint and required exact-head jobs before Outside.
+- Verify the public Outside checkpoint and its required exact-head checks before Tartarus.
 
 ## Use this ZIP in your repository
 
