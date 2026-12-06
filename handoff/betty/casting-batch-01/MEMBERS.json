@@ -398,7 +398,7 @@
       "entry": "docs/imp/README.md",
       "required_positive": "Validate and roundtrip a disposable receipt fixture, then publish only the real own-member public turn after its evidence exists and verify the feed commit.",
       "required_contrast": "Test duplicate/altered receipt or held-visibility rejection locally with nonsecret dummy data. No fabricated activity or test events in the live feed. Published receipts are not running sessions, authentication or action authority.",
-      "status": "WAITING_FOR_REQUIRED_CI",
+      "status": "COMPLETE",
       "first_result": {
         "start": "749d7807f72daa997f5ef7a6c03ea4a3ee8e9856",
         "result": "Disposable receipt stored, hash matched, duplicate unchanged, altered and held visibility rejected."
@@ -415,9 +415,27 @@
         "bytes": 35623,
         "path": "handoff/betty/casting-batch-01/09-imp/imp-evidence.zip"
       },
-      "verified_remote_readback": null,
-      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
-      "advance_decision": "Wait for published verification and both exact-head required checks."
+      "verified_remote_readback": {
+        "utc": "2026-12-06T04:30:52Z",
+        "bytes": 35623,
+        "sha256": "a5b3252b27d3e15f7358df3217a7c0d2142dd5beb1d3f67e108da6c141443d38",
+        "members_checked": 96,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "028a956a4f29ed57f60621ac4b36a5de002e9145",
+        "receipt": 7451731430,
+        "checked_utc": "2026-12-06T04:44:12.624280+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47608588816/job/145952815258"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47608588829/job/145952815337"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Clio after local roundtrip, real live receipt and both exact-head checks"
     },
     {
       "position": 10,
