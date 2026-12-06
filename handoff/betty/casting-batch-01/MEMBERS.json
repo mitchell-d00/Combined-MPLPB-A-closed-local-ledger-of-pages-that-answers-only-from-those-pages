@@ -257,13 +257,26 @@
       "entry": "docs/chronos/README.md",
       "required_positive": "Use an existing timeline/event/context query with its required pinned Git history; inspect exact source and date-role output.",
       "required_contrast": "In disposable fixture states, distinguish author/committer/observation/publication roles or unresolved/missing pins. Fetch legitimate public history if needed; do not invent an event or reinterpret timestamps as execution.",
-      "status": "NOT_RUN",
-      "first_result": null,
-      "retests": [],
-      "outbound_zip": null,
+      "status": "WAITING_FOR_REQUIRED_CI",
+      "first_result": {
+        "start": "26f5443ff0c56331c5534ef880803c31bbbe2cdc",
+        "result": "2/2: declared date role and original blob verified; empty history unresolved with no event details."
+      },
+      "retests": [
+        {
+          "commit": "0b4c15bb7e26572b04fffee265abd9a7e066d5b3",
+          "result": "3/3 affected fixture regressions; fresh extraction reproduced both cases and post-run source hashes."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "b8a1a6c65556a0d1f824f300b25d6e2fd3882cf64a86d655acbf1f426e2e1138",
+        "members_checked": 84,
+        "bytes": 629144,
+        "path": "handoff/betty/casting-batch-01/06-chronos/chronos-evidence.zip"
+      },
       "verified_remote_readback": null,
-      "exact_head_ci": null,
-      "advance_decision": null
+      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
+      "advance_decision": "Wait for published verification and both exact-head required checks."
     },
     {
       "position": 7,
