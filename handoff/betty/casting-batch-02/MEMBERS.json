@@ -354,7 +354,7 @@
       "entry": "test_tools/primary_book_test.py; tests/test_primary_book_test.py; pinned #237 help proposal",
       "required_positive": "Use a newly declared public-domain or explicitly licensed short source at a full pin/hash. Follow the real source/quote evidence route with existing book tooling; verify one exact quotation against eligible saved bytes and publish source/rights provenance.",
       "required_contrast": "A changed quotation, wrong source coordinate or missing source pin must not inherit support. Use only a new explicitly public engineering fixture; no model subjects, live blind study, consumed key, hidden scoring population or reopening of a prior Book Club/White Rabbit attempt. Quote fidelity does not establish semantic interpretation.",
-      "status": "WAITING_FOR_REQUIRED_CI",
+      "status": "COMPLETE",
       "first_result": {
         "start": "0ce8fc2c5b30f4e6e2c4026e9e2a16e82c3cc07c",
         "result": "Native original quotation supported and changed quote withheld; first verifier missed the full supporting sentence shape."
@@ -369,9 +369,27 @@
           "result": "Exact original span, altered quote and changed source controls passed; 11/11 focused regressions."
         }
       ],
-      "verified_remote_readback": null,
-      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
-      "advance_decision": "Wait for published verification and both exact-head required checks.",
+      "verified_remote_readback": {
+        "utc": "2026-12-06T14:56:14Z",
+        "bytes": 480899,
+        "sha256": "b2ed17c076cd0f7c6a4aa271fa90c45bfa90611e5b0b14a1c599abe4b6b54d78",
+        "members_checked": 31,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "50928c28a445ab3437f39f40d027a161421b0d65",
+        "receipt": 7459719526,
+        "checked_utc": "2026-12-06T15:17:01.495442+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47663816079/job/146127154163"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47663816068/job/146127153464"
+          }
+        ]
+      },
+      "advance_decision": "Advance to the released operation only; original closed studies stay untouched",
       "outbound_zip": {
         "sha256": "b2ed17c076cd0f7c6a4aa271fa90c45bfa90611e5b0b14a1c599abe4b6b54d78",
         "members_checked": 31,
