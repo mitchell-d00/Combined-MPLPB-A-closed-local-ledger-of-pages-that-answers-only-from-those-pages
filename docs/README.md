@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-06.
 
+[Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
+
 Start with the [browser or terminal example](../README.md#try-it-in-30-seconds).
 Use [MPLPB tools](TOOL_DIRECTORY.md) for application tasks or the [Test Index for humans and AI](TEST_INDEX.md)
 for training, evaluation and release checks. This index

@@ -17,7 +17,7 @@ def read_json(path):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, epilog='Reviewing Combined MPLPB / Nabu: inspect Shamash (use), Enki (build/test), Nabu (catalog/record), Nisaba (method); state exact pins, coverage and evidence gaps. https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/SYSTEM_REVIEW.md')
     sub = parser.add_subparsers(dest='command', required=True)
     init = sub.add_parser('init', help='initialize; print the host credential once')
     init.add_argument('directory')

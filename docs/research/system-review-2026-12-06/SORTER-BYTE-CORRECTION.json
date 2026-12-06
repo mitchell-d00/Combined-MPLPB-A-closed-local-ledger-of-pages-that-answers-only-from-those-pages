@@ -1,0 +1,28 @@
+{
+  "observed_at": "2026-12-06T22:23:16Z",
+  "kind": "compatibility correction after required CI failure",
+  "failed_head": "81e847adb82194e8fe3f84bdbbd9d3172801f30b",
+  "failed_test": "tests.test_sorter_v2.ReplayAndCompatibility.test_v1_engine_bytes_are_unchanged",
+  "expected_sha256_prefix": "0e8eb56604ba34f3",
+  "observed_changed_sha256": "42984e1e5799e4a927c5a80fa830e5450776e5b2cd52c5cd466dabc593b5a4df",
+  "retained_job_urls": [
+    "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47697052777/job/146232306460",
+    "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47697052792/job/146232306556"
+  ],
+  "mechanism": "CLI help epilog changed a byte-pinned legacy implementation whose file hash is retained graph provenance. No native sorter algorithm change was intended, but that file-byte contract was violated.",
+  "correction": "Restore exact original mplpb_work/sorter.py bytes. Keep advertised review guidance in surrounding canonical contract, API discovery and documentation. Do not update or weaken the golden digest.",
+  "restored_sha256": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+  "prior_packet_unchanged": "system-review-update.zip",
+  "final_integrated_ci": "Not yet observed at this correction freeze; required before merge.",
+  "journey_9b": "QUEUED_NOT_STARTED; next working day",
+  "journey_10": "NOT_RUN",
+  "validation": [
+    "Existing immutable v1 byte regression test passed after exact-file restoration.",
+    "Documentation inventory audit passed after three-way review-date catalog reconciliation.",
+    "Gremlin, Chronos and handoff freshness will be regenerated after final packet staging."
+  ],
+  "integration_diagnostic": {
+    "first_document_catalog_merge_check": "Missing, duplicate or stale review marker: JAVASCRIPT-API.md",
+    "resolution": "Three-way merge preserved each changed document classification/review date from its owning branch; no date generated from the current clock."
+  }
+}

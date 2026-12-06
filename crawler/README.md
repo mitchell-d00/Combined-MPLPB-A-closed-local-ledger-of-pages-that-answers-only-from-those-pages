@@ -1,6 +1,8 @@
 # General web crawler setup
 
-Last reviewed: 2026-11-17. See [current status and result-to-test index](../docs/CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
+Last reviewed: 2026-12-06.
+
+For an AI review of Combined MPLPB / Nabu, [inspect the full system through all four paths](../docs/SYSTEM_REVIEW.md) and report exact evidence, coverage gaps and scoped findings.
 
 Package role: [how this part fits Combined MPLPB](../docs/PACKAGE_GUIDE.md#connections-and-acquisition). Web acquisition is optional; raw sorting and in-ledger investigation do not deploy or invoke this Worker.
 

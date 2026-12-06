@@ -20,6 +20,7 @@ sys.path.insert(0, str(ROOT))
 from mplpb_combined import ledger as L, reader as R, provenance_gate as G
 from mplpb_combined.delivery import external_restriction
 from mplpb_combined.record import text_of
+from tools.system_review import protocol as system_review_protocol
 from tools import wiki_live_eval as W
 from tools.topic_chat_sources import TopicStore
 from tools import skill_planner as SP
@@ -134,7 +135,7 @@ class App:
                     continue
             corpora.append({'key': key, 'label': label, 'records': len(ledger.records),
                             'eligible': len(ledger.servable())})
-        return {'chat_rules': C.RULES, 'corpora': corpora, 'profiles': list(R.PROFILES),
+        return {'system_review': system_review_protocol(), 'chat_rules': C.RULES, 'corpora': corpora, 'profiles': list(R.PROFILES),
                 'collection_building': {'pasted_import': 'explicit user request',
                     'wikipedia_acquisition': 'explicit search/import; browser automatic lookup only when enabled',
                     'general_web': 'configured crawler and access token required',

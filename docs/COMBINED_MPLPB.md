@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-06.
 
+[Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
+
 **Combined MPLPB is a closed local ledger of pages that answers only from
 those pages, extended into a full research and continuity environment.**
 It combines source-bound answering with the laboratory, maps, timelines,

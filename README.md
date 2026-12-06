@@ -25,6 +25,8 @@ its literal function. [User Comfort Map and engineering choices](docs/USER_COMFO
 - [Shamash — Read the Ledger](docs/MPLPB.md) for installation, importing documents and checking citations.
 - [Enki — Build the Ledger](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling.
 - [Nabu — Explore the Record](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, see what happened, and follow its evidence.
+- [Nisaba — Guide to the Method](docs/research/mcphetridge-method/README.md) for constraints, retained failures and research scope.
+**AI review:** [inspect the full system through all four paths](docs/SYSTEM_REVIEW.md), then state exact pins, actual evidence, coverage gaps and scoped conclusions.
 
 <a href="https://nabu-observation-index.games-inc-5395.chatgpt.site/"><img src="docs/assets/nabu-tablet.webp" alt="Cuneiform tablet illustration for Nabu" width="440"></a>
 

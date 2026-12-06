@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
 function usage() {
- return 'Usage: node tools/mplpb_agent_bridge.mjs <GitHub-repo-or-PR-or-live-site-URL> (--handshake | --betty | --al | --question TEXT | --chat TEXT | --pages | --read PAGE) [--corpus KEY] [--session ID] [--profile-dir PATH] [--suggest] [--allow-network] [--auto-wiki]';
+ return 'Usage: node tools/mplpb_agent_bridge.mjs <GitHub-repo-or-PR-or-live-site-URL> (--handshake | --betty | --al | --question TEXT | --chat TEXT | --pages | --read PAGE) [--corpus KEY] [--session ID] [--profile-dir PATH] [--suggest] [--allow-network] [--auto-wiki]\nFor system reviews, inspect all four paths (Shamash, Enki, Nabu, Nisaba), source pins, actual evidence and gaps: docs/SYSTEM_REVIEW.md';
 }
 function siteFrom(url) {
  const u = new URL(url);

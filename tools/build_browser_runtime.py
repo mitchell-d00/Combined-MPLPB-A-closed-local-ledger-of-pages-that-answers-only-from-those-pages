@@ -40,6 +40,7 @@ def build(core_archive, output):
     paths.difference_update((wiki / 'reports').rglob('*'))
     paths.add(ROOT / 'LICENSE')
     paths.add(ROOT / '.well-known/mplpb.json')
+    paths.add(ROOT / '.well-known/system-review.json')
     paths.update(ROOT / 'mplpb_work' / name for name in (
         '__init__.py', 'errors.py', 'store.py', 'model.py', 'source_support.py',
         'sorter.py', 'sorter_excerpts.py', 'prose_relations.py', 'source_mapping.py', 'historical_verifier.py',
@@ -91,6 +92,7 @@ def build(core_archive, output):
     handshake_dir = output.parent / '.well-known'
     handshake_dir.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(ROOT / '.well-known/mplpb.json', handshake_dir / 'mplpb.json')
+    shutil.copyfile(ROOT / '.well-known/system-review.json', handshake_dir / 'system-review.json')
     shutil.copyfile(ROOT / 'llms.txt', output.parent / 'llms.txt')
     # Direct script invocation sets sys.path[0] to tools/, not the repository root.
     if str(ROOT) not in sys.path:

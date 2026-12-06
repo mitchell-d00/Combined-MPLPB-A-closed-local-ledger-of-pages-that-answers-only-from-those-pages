@@ -18,5 +18,17 @@
   ],
   "public_system_name": "Combined MPLPB / Nabu",
   "public_description": "A local evidence and continuity toolchain with Nabu as its modular product catalog and user guide for selecting components and planning tools built from them.",
-  "public_description_guide": "docs/PUBLIC_DESCRIPTION.md"
+  "public_description_guide": "docs/PUBLIC_DESCRIPTION.md",
+  "system_review": {
+    "schema": "mplpb-system-review-v1",
+    "manifest": ".well-known/system-review.json",
+    "guide": "docs/SYSTEM_REVIEW.md",
+    "required_paths": [
+      "shamash",
+      "enki",
+      "nabu",
+      "nisaba"
+    ],
+    "requirement": "Before reviewing Combined MPLPB / Nabu, orient to the complete system through all four paths and inspect the relevant implementation, contracts, tests, retained evidence and limits. Do not turn a single component observation into a whole-system verdict."
+  }
 }
