@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `4692c2e261182b8c34d86efc5cc697c1101eacc7` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `5ccb50dd4ee8c3dad431fe7617f7a4c58f528250344a6b1786d6a1ec5861db88`.
+Base commit: `433864ff14b61556d3dae179888e18d8c383a772` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `8a5a2ae6916cbd58a586c90fd94fb397e2f527a40680cd5e042a049fa53fe0c9`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,20 +19,20 @@ Run Betty — Casting / casting-batch-01 / Note 0081. Verify and follow the pack
 
 ### Implemented scope
 
-- Casting member 8: existing read-only Argus watcher and disposable stale/missing evidence controls.
+- Casting member 9: Imp’s disposable receipt handling and own live receipt after verified publication.
 
 ### Validation recorded
 
-- The first seven members cleared exact-head gates.
-- Argus verified the bounded real relationship and contrasted two fixture states. Five existing watcher regressions passed.
+- The first eight members cleared their exact-head gates.
+- Imp’s synthetic roundtrip and contrasts passed on baseline and frozen candidate. Six existing ticker tests passed.
 
 ### Limitations and blocked checks
 
-- No source truth or permission claim. Remaining two members NOT_RUN. All prior holds remain.
+- Fixture events stay local. Live receipt and CI recorded separately. Clio remains NOT_RUN. All other holds remain.
 
 ### Next steps
 
-- Verify published Argus proof and required exact-head checks before Imp.
+- Verify published Imp evidence, then publish and verify the actual open receipt and wait for required exact-head checks before Clio.
 
 ## Use this ZIP in your repository
 

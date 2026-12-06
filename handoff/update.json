@@ -2,16 +2,16 @@
   "instruction": "Run Betty — Casting / casting-batch-01 / Note 0081. Verify and follow the packet. Start from the pinned Charon checkpoint specified in PINS.json. Complete the ten members in order without intermediate M relay. Preserve first outcomes and separate retests. Advance only after each member’s acceptance, regressions, verified ZIP handoff and required exact-head CI pass. Stop the chain on a required failure or unresolved blocker. Return one consolidated report to Al/M. Preserve all holds; no merge, release, deployment or further batch.",
   "reviewed_on": "2026-12-06",
   "scope": [
-    "Casting member 8: existing read-only Argus watcher and disposable stale/missing evidence controls."
+    "Casting member 9: Imp’s disposable receipt handling and own live receipt after verified publication."
   ],
   "validation": [
-    "The first seven members cleared exact-head gates.",
-    "Argus verified the bounded real relationship and contrasted two fixture states. Five existing watcher regressions passed."
+    "The first eight members cleared their exact-head gates.",
+    "Imp’s synthetic roundtrip and contrasts passed on baseline and frozen candidate. Six existing ticker tests passed."
   ],
   "limitations": [
-    "No source truth or permission claim. Remaining two members NOT_RUN. All prior holds remain."
+    "Fixture events stay local. Live receipt and CI recorded separately. Clio remains NOT_RUN. All other holds remain."
   ],
   "next_steps": [
-    "Verify published Argus proof and required exact-head checks before Imp."
+    "Verify published Imp evidence, then publish and verify the actual open receipt and wait for required exact-head checks before Clio."
   ]
 }

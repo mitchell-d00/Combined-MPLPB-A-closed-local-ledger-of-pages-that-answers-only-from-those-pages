@@ -398,13 +398,26 @@
       "entry": "docs/imp/README.md",
       "required_positive": "Validate and roundtrip a disposable receipt fixture, then publish only the real own-member public turn after its evidence exists and verify the feed commit.",
       "required_contrast": "Test duplicate/altered receipt or held-visibility rejection locally with nonsecret dummy data. No fabricated activity or test events in the live feed. Published receipts are not running sessions, authentication or action authority.",
-      "status": "NOT_RUN",
-      "first_result": null,
-      "retests": [],
-      "outbound_zip": null,
+      "status": "WAITING_FOR_REQUIRED_CI",
+      "first_result": {
+        "start": "749d7807f72daa997f5ef7a6c03ea4a3ee8e9856",
+        "result": "Disposable receipt stored, hash matched, duplicate unchanged, altered and held visibility rejected."
+      },
+      "retests": [
+        {
+          "commit": "433864ff14b61556d3dae179888e18d8c383a772",
+          "result": "No-change extraction repeated first roundtrip and controls; 6/6 existing ticker tests."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "a5b3252b27d3e15f7358df3217a7c0d2142dd5beb1d3f67e108da6c141443d38",
+        "members_checked": 96,
+        "bytes": 35623,
+        "path": "handoff/betty/casting-batch-01/09-imp/imp-evidence.zip"
+      },
       "verified_remote_readback": null,
-      "exact_head_ci": null,
-      "advance_decision": null
+      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
+      "advance_decision": "Wait for published verification and both exact-head required checks."
     },
     {
       "position": 10,
