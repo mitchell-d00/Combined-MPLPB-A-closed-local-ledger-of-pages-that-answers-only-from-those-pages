@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `40280e9bf5b271fe490ae7951e20ccf99ac026b8` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `7e22c924e62795a6ad2d78550a80227adc84cae8fb7227f0fb34e8b92b6aec15`.
+Base commit: `ae14def2e1650c433ea955fa66b1c25ffa7bbbbc` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5272879edb31ce7fa195461365f68507d785c2b40c4bd3c92ebabf0910b2db17`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -41,11 +41,12 @@ repository change, eleventh task or further batch.
 
 ### Implemented scope
 
-- Record Journey 5’s prospective mixed-source sorting, explicit admission and native serving boundary.
+- Record the sorter Journey 5 initial helper failure and the separate prospective retest.
 
 ### Validation recorded
 
 - Journeys 1–4 passed published readback, compatibility and required exact-head CI.
+- The sorter’s two modes, native verification and perusal passed. The original independent checker compared plain SHA-256 to the tagged digest; it stopped before admission or a native answer.
 
 ### Limitations and blocked checks
 
@@ -53,7 +54,7 @@ repository change, eleventh task or further batch.
 
 ### Next steps
 
-- Run the original frozen synthetic inputs through the offline sorter and native reader, preserve first evidence and gate advancement.
+- Freeze the scoped candidate and run the separate documented-hash-format retest.
 
 ## Use this ZIP in your repository
 
