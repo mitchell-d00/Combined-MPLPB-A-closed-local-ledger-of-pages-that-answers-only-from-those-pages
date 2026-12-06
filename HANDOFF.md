@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `6314f324cbfdb28d97c460d537293985a87dc5a0` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `3f8da3a2e956cb8b7f139da8548604512f7efc019b43c024cbd0de2844dbf4a7`.
+Base commit: `bef9fd983d0fcd300223dda0fc888581a2522b69` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `ed6de1d3dfd3be8a461ba02bc92912b2901f5752e384b19f655fa6c82fa7e44c`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,20 +19,20 @@ Verify and follow the packet. Start from its pinned predecessor after required C
 
 ### Implemented scope
 
-- Note 0082 task 7. Authorized ordinary public dummy ZIP and separate staged documentary fixture.
+- Note 0082 task 8. Newly licensed public synthetic source, exact quote and checksum controls plus a local Book Club guide.
 
 ### Validation recorded
 
-- First six members cleared required exact-head checks. Frozen Tartarus verified the local card and two incomplete contrasts, plus 11/11 regressions.
-- First delivery audit reported the unclassified dummy file. Registered exact original dummy bytes and retained the error in the sealed return.
+- First seven required gates passed. Book Club’s separate extraction checked source rights, hashes and exact coordinates, and passed 11/11 selected tests.
+- First delivery audit reported unclassified prior dummy card. Registered the immutable published card; exact error retained.
 
 ### Limitations and blocked checks
 
-- Public dummy verification recorded separately. No real staged payload or participant. Tasks 8–10 NOT_RUN. All prior holds remain.
+- No old source judgement, key, or independent model trial. Tasks 9 and 10 NOT_RUN. All holds remain.
 
 ### Next steps
 
-- Publish and verify the exact ordinary dummy and both required jobs before Book Club.
+- Verify the remote Book Club handoff and exact-head CI before Mnemosyne.
 
 ## Use this ZIP in your repository
 
