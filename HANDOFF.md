@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `90716050e26e71323883589a91c862522ce3a6cc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `16f3d8260ca660831b4022776455a1c9f5bca3315a4a743a96b8387b675557cc`.
+Base commit: `c54bb1d190d4103c9c6e1dc682cae3470db7f9e1` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `96200a76735bfe8deaf30e22aee3e03c39cc85771ca90eb104df49662c647530`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,30 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Merge it they look good I examine on outside
-Also check for unmerged loose ends we will do a single tidy up too
+Yeah I’m building a cohesive doc in Nabu so it becomes a modular product catalog for the system and users Nabu can help users construct the tools they need or select from my growing catalog of modules
 
 ### Implemented scope
 
-- Merge the verified arc in both repositories, then consolidate the three completed public documentation/evidence drafts and their two B-Tests mirrors in one tidy-up per repository.
-- Preserve the frozen paper, arc and research-principle packet bytes; reconcile guide insertions and refresh current coordination/maps/indexes.
-- Record the complete open-PR inventory, distinguishing included work, retained research checkpoints and older tasks needing separate review.
+- Make the approved public description explicit under Combined MPLPB / Nabu in README, current guides and discovery metadata.
+- Document local ledger/evidence continuity, modular Nabu discovery and separately adoptable deterministic calculator with pinned public sources and runtime conditions.
+- Retain the exact approved conditional-success principle, six research goals, original snapshot and all historical papers/results.
+- Clarify Nabu as a cohesive modular product catalog and guide from user needs to module selection, combination and construction planning.
 
 ### Validation recorded
 
-- Prior arc heads passed all 13 MPLPB and 5 B-Tests check runs before merge; published merged-main archive readbacks verified unchanged ZIP and all member hashes.
-- Integration imports original source deltas from pinned drafts and retains frozen packet bytes. Candidate and hosted validation are recorded in the integration receipt.
+- Read the pinned calculator README/API/testing and HTML; no external script-src references and both API/CAS markers present. Captured public Nabu catalog points to the same calculator commit.
+- Shared public-description/overview/JSON files and snapshot match across MPLPB/B-Tests; publication checks and remote readback follow.
+- Existing JavaScript API regression first hit sandbox child-process EPERM/empty stdout; the original failure is retained and an unsandboxed run is recorded separately.
 
 ### Limitations and blocked checks
 
-- Open-PR metadata inventory is not a complete source audit of all historical work.
-- 76 research checkpoints and 10 older public tasks remain open; this cleanup does not release studies or execute old plans.
-- Hosted checks on the new integration candidate and remote readback remain publication gates; no new experiment is authorized.
+- Static/source documentation checks do not rerun calculator/browser/model benchmarks or establish whole-system truth.
+- Existing API globals, package/repository identities and held-study states remain; no merge, release or Site deployment claimed.
 
 ### Next steps
 
-- Verify combined documentation, inventories, unchanged archives and repository requirements.
-- Publish the two integration PRs, verify their exact remote packets and merge after green required checks under the user’s current authorization.
-- Return merge pins, exact conclusions and remaining queue.
+- Validate affected metadata/docs, update the two existing documentation drafts and verify exact published snapshots.
+- Report actual exact-head CI separately from prior heads and historical results.
 
 ## Use this ZIP in your repository
 

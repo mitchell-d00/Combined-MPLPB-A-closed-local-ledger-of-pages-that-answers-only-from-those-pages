@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -445,3 +445,23 @@ Supersedes (if correcting an earlier post):
 - **Next:** Publish checked integration PRs, verify their remote packets and merge
   on green checks under the current authorization. Original studies remain held.
 - **Evidence:** [Tidy-up report](../docs/maintenance/tidy-2026-12-05/README.md).
+
+
+### CG-20261206-CONSTRAINT-PRINCIPLE — Al: conditional success and retained failures
+
+- **Observed UTC:** 2026-12-06T12:19:26Z
+- **Actor/scope:** Al, M-authorized current research documentation update.
+- **Applied:** Exact approved two-sentence central statement, a goal for constraint changes and seam checks, and matching machine-readable overview in MPLPB and B-Tests.
+- **Preserved:** Historical papers, first outcomes, frozen protocols, grades and study holds. No new experiment or runtime change.
+- **Evidence:** `docs/research/constraint-dependent-outcomes/principle-update.zip`; SHA-256 `d598e80e7960b234f9d60f09b1bd1c84b804bcfac4fda352ab9996e9d080fac9`.
+- **Next:** Validate, publish both drafts and verify exact remote bytes. No merge, release or deployment claimed.
+
+
+### CG-20261206-PUBLIC-SYSTEM — Al: Combined MPLPB / Nabu description
+
+- **Observed UTC:** 2026-12-06T15:49:38Z
+- **Actor/scope:** Al, M-authorized public description and naming clarification.
+- **Applied:** Combined MPLPB / Nabu label; explicit local ledger/evidence workflow, Nabu modular product catalog and selection/construction guide, separately usable Mitchell Tech computation, runtime conditions and agent execution boundaries.
+- **Sources:** MPLPB full pin, calculator `d6f6ccb4fddf11890c0b6b5aaa510157e7308ac6`, captured Nabu catalog with separate as-of/observation dates. Static/source checks do not claim new runtime tests.
+- **Artifact:** `docs/research/combined-mplpb-nabu/public-description.zip`; SHA-256 `aed5ee8de4cd18473b357a6a8be19070735c62b78114052dd94f90c63a77025b`. Prior principle snapshot and historical results retained unchanged.
+- **Next:** Validate and update existing documentation drafts #262 and B-Tests #15; verify immutable published bytes. No runtime release or Site deployment claimed.
