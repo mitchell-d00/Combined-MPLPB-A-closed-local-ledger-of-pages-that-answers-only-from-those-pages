@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `aa9cd8796e1e1d35c4ba3491980219f215758602` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `93cbbb9ff09cf54fe075647ad16e1e035ac2fd9483ff8caeb8d1ee928063e608`.
+Base commit: `4692c2e261182b8c34d86efc5cc697c1101eacc7` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5ccb50dd4ee8c3dad431fe7617f7a4c58f528250344a6b1786d6a1ec5861db88`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,20 +19,20 @@ Run Betty — Casting / casting-batch-01 / Note 0081. Verify and follow the pack
 
 ### Implemented scope
 
-- Casting member 7: minimal Janus guide, Comfort Map and static discovery integration. Historical Argus disposition retained.
+- Casting member 8: existing read-only Argus watcher and disposable stale/missing evidence controls.
 
 ### Validation recorded
 
-- The first six members cleared exact-head gates.
-- Janus froze a working local route, read public original evidence, preserved Charon contracts and passed the selected documentation and JavaScript checks.
+- The first seven members cleared exact-head gates.
+- Argus verified the bounded real relationship and contrasted two fixture states. Five existing watcher regressions passed.
 
 ### Limitations and blocked checks
 
-- Janus is a guide, with no dispatch, deployment, or authorization change. Remaining three members NOT_RUN. All existing holds remain.
+- No source truth or permission claim. Remaining two members NOT_RUN. All prior holds remain.
 
 ### Next steps
 
-- Verify published Janus proof and required exact-head checks before Argus.
+- Verify published Argus proof and required exact-head checks before Imp.
 
 ## Use this ZIP in your repository
 
