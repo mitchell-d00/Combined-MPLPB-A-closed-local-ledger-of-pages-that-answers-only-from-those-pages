@@ -113,12 +113,26 @@
       "entry": "docs/TEAMBUILDING.md; a pinned public report/review pair",
       "required_positive": "Use one public claim/report with original artifact and source pin to make a structured evidence-review worksheet: what ran, what supports the claim, uncertainty, retained first failure and a bounded proposed next check. Exercise available metadata/artifact readback.",
       "required_contrast": "Use a missing or mismatched evidence pin in a new disposable copy; mark the claim unverified and do not award a pass from its summary. Betty is checking the review interface, not becoming an independent Al evaluator of her own sprint.",
-      "status": "NOT_RUN",
-      "first_result": null,
-      "retests": [],
+      "status": "WAITING_FOR_REQUIRED_CI",
+      "first_result": {
+        "start": "2f48bd703a84290af46b0279608c6aa7281bfc23",
+        "result": "Both original public ZIPs verified, first failure retained, changed pin left claim unverified."
+      },
+      "retests": [
+        {
+          "commit": "c11e3a94e0b68715d2ca87100e9b3aa990fedf5f",
+          "result": "No-change candidate repeated 2/2 and passed all 10 documentation/handoff checks."
+        }
+      ],
       "verified_remote_readback": null,
-      "exact_head_ci": null,
-      "advance_decision": null
+      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
+      "advance_decision": "Wait for published verification and both exact-head required checks.",
+      "outbound_zip": {
+        "sha256": "0e5c8faf93f7433f282eac0ea107ae96c64fe7e177a3aeaabe36e07c04f22635",
+        "members_checked": 40,
+        "bytes": 45334,
+        "path": "handoff/betty/casting-batch-02/03-al/al-evidence.zip"
+      }
     },
     {
       "position": 4,
