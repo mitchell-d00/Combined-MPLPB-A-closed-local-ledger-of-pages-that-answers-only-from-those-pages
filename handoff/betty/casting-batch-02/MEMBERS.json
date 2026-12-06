@@ -258,12 +258,26 @@
       "entry": "evaluation/comparative-tests/tartarus-01/turn_gate.py; public #169 source pin",
       "required_positive": "Inspect the existing lab-only gate and its trusted-caller assumptions. Exercise one permitted synthetic stage transition and receipt/seal binding with newly generated public dummy packet, dummy key and dummy mapping; all are plainly nonsecret fixture data.",
       "required_contrast": "Reject an out-of-order, wrong prior seal or wrong actor-stage input using actual existing gate behavior and retain first rejection. Scope the result to this local state machine and caller binding; do not claim conversational blinding or identity authentication. Never open or advance real #241 or other held stages.",
-      "status": "NOT_RUN",
-      "first_result": null,
-      "retests": [],
+      "status": "WAITING_FOR_REQUIRED_CI",
+      "first_result": {
+        "start": "97a8b19afe862c516c9cc7e010eb24c7a5f13f3d",
+        "result": "Dummy prepare→run transition and separate audit passed. Wrong actor, wrong digest and used ID refused without logical mutation."
+      },
+      "retests": [
+        {
+          "commit": "f0b8d2a4a2e57e5170bdb769d11b4e7a587164eb",
+          "result": "No-change extraction reproduced baseline output byte-for-byte and passed 11/11 compatibility checks."
+        }
+      ],
       "verified_remote_readback": null,
-      "exact_head_ci": null,
-      "advance_decision": null
+      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
+      "advance_decision": "Wait for published verification and both exact-head required checks.",
+      "outbound_zip": {
+        "sha256": "9f4051e149c7ded90cad8001129fe437e03231097894cd3f2744be26e90cfe2c",
+        "members_checked": 20,
+        "bytes": 28264,
+        "path": "handoff/betty/casting-batch-02/06-tartarus/tartarus-evidence.zip"
+      }
     },
     {
       "position": 7,

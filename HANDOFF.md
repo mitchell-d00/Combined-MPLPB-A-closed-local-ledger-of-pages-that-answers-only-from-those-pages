@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b1cfc6158b91169bab2641435a42b1f06326f10f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `6145f499b3221368f86b2801442d1cad572e10dffc4c337ac11cd816bbc413bb`.
+Base commit: `f0b8d2a4a2e57e5170bdb769d11b4e7a587164eb` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `4b27edf129cfd12fb1251c1c8aa78ed6d63322be8ce929f2b16dd5d95a027337`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,19 +19,19 @@ Verify and follow the packet. Start from its pinned predecessor after required C
 
 ### Implemented scope
 
-- Note 0082 task 5. Outside public role, interpretation worksheet and directing-user return boundary.
+- Note 0082 task 6. Existing Tartarus lab-only gate and a new public synthetic receipt transition.
 
 ### Validation recorded
 
-- The first four members passed all required exact-head gates. Outside verified the original result and rejected authorization extrapolation. 10/10 selected checks passed.
+- Five preceding task gates passed. The local public dummy snapshot and three rejection states were verified. Eleven selected regressions passed.
 
 ### Limitations and blocked checks
 
-- Independent Outside participation NOT_RUN. Tasks 6–10 NOT_RUN. All existing holds remain.
+- No authentication or independent blind evaluation. Tasks 7–10 NOT_RUN. All prior holds remain.
 
 ### Next steps
 
-- Verify the public Outside checkpoint and its required exact-head checks before Tartarus.
+- Verify the Tartarus evidence receipt and exact-head checks before Frozen Tartarus.
 
 ## Use this ZIP in your repository
 
