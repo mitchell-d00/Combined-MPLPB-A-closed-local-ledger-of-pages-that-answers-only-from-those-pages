@@ -249,7 +249,7 @@ Literal function: **Explore real-book evidence and bounded reading studies**. Ar
 
 Memory aid: Book Club is the familiar reading handle. Its sets use existing literary character names as memory aids for their book and sprint.
 
-[Description and guide](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages)
+[Description and guide](BOOK_CLUB.md)
 
 ```text
 Help me use Book Club https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
