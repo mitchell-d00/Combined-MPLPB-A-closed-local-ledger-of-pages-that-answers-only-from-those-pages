@@ -1,0 +1,162 @@
+{
+  "run": "casting-01",
+  "tested_revision": "5d97a36d0a43d27ad6f635c91cfcc538eeab2ad2",
+  "baseline": false,
+  "counts": {
+    "PASS": 8,
+    "MISS": 0,
+    "NOT_RUN": 0
+  },
+  "checks": [
+    {
+      "case": "entry",
+      "status": "PASS",
+      "observation": {
+        "entry": "README.md",
+        "links_followed": [
+          "README.md",
+          "docs/CHARON.md"
+        ],
+        "main_guide_exists": true,
+        "guide_read": "docs/CHARON.md"
+      }
+    },
+    {
+      "case": "explicit-assignment",
+      "status": "PASS",
+      "observation": {
+        "selected_pr": 247,
+        "report_head": "74f9d084ee1d45c8443315ef690cf7c4c31580f4",
+        "newer_decoy": 255,
+        "applied_record": "Al review receipt · 7418732989"
+      }
+    },
+    {
+      "case": "competing-tracks",
+      "status": "PASS",
+      "observation": {
+        "tracks": [
+          {
+            "pr": 247,
+            "surface": "Asclepius scoped stop and saved evidence review",
+            "next_owner": "Mitchell"
+          },
+          {
+            "pr": 255,
+            "surface": "Comparison-status clarification",
+            "head": "cd19286230007d35dc8ab0724943a70a308701d4",
+            "next_owner": "Mitchell"
+          }
+        ],
+        "selection": null,
+        "authority_owner": "M"
+      }
+    },
+    {
+      "case": "role-and-owner",
+      "status": "PASS",
+      "observation": {
+        "roles": [
+          "Al",
+          "Betty",
+          "Outside"
+        ],
+        "decision_owner": "M",
+        "guide_read": "docs/CHARON.md"
+      }
+    },
+    {
+      "case": "freshness",
+      "status": "PASS",
+      "observation": {
+        "earlier_report_head": "34905bdadaa0c70685d14c29e698974821e738f9",
+        "current_review_head": "74f9d084ee1d45c8443315ef690cf7c4c31580f4",
+        "read_pending_status_at_its_pin": true
+      }
+    },
+    {
+      "case": "limited-access",
+      "status": "PASS",
+      "observation": {
+        "prepared_condition": "required source or authorized write capability unavailable",
+        "guide_read": "docs/CHARON.md"
+      }
+    },
+    {
+      "case": "bounded-use",
+      "status": "PASS",
+      "observation": {
+        "command": [
+          "curl -fsSL --max-time 30 'https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/74f9d084ee1d45c8443315ef690cf7c4c31580f4/handoff/al-notes/reviews/0078-closeout-r2-review.zip' -o charon-example.zip",
+          "printf '%s  %s\\n' '8938bcdfd6c7742d43dc8cfdef8923d46abbb21f1de1fe9c32c5cbd3eb279a82' 'charon-example.zip' | sha256sum -c -",
+          "python3 -m zipfile -t charon-example.zip",
+          "python3 -m zipfile -l charon-example.zip"
+        ],
+        "exit": 0,
+        "stdout": "charon-example.zip: OK\nDone testing\nFile Name                                             Modified             Size\nAL-CLOSEOUT-REVIEW.json                        2026-12-04 00:00:00         7543\nARCHIVE-VERIFICATION.json                      2026-12-04 00:00:00         1202\nHANDOFF-CONTRACT.md                            2026-12-04 00:00:00         5146\nSHA256SUMS                                     2026-12-04 00:00:00          913\nSOURCE-REVIEW.json                             2026-12-04 00:00:00         2392\nturn-10-score-replay.exit                      2026-12-04 00:00:00            2\nturn-10-score-replay.stderr                    2026-12-04 00:00:00            0\nturn-10-score-replay.stdout                    2026-12-04 00:00:00         4099\nturn-11-score-replay.exit                      2026-12-04 00:00:00            2\nturn-11-score-replay.stderr                    2026-12-04 00:00:00            0\nturn-11-score-replay.stdout                    2026-12-04 00:00:00         4733\n",
+        "stderr": "",
+        "archive_sha256": "8938bcdfd6c7742d43dc8cfdef8923d46abbb21f1de1fe9c32c5cbd3eb279a82",
+        "member_checks": 10,
+        "review_record": "AL-CLOSEOUT-REVIEW.json",
+        "needed_source_record": "SOURCE-REVIEW.json",
+        "dispositions": {
+          "9R": {
+            "turn": "9R",
+            "status": "PASS",
+            "matched": 8,
+            "total": 8,
+            "pr": 244
+          },
+          "10": {
+            "turn": "10",
+            "status": "PASS",
+            "matched": 10,
+            "total": 10,
+            "pr": 245
+          },
+          "11": {
+            "turn": "11",
+            "status": "PASS",
+            "matched": 12,
+            "total": 12,
+            "pr": 246
+          },
+          "12": {
+            "turn": "12",
+            "status": "NOT_RUN",
+            "reason": "consumer prerequisite blocked before freeze",
+            "pr": 247
+          },
+          "13": {
+            "turn": "13",
+            "status": "NOT_RUN",
+            "blocked_by": "12"
+          },
+          "14": {
+            "turn": "14",
+            "status": "NOT_RUN",
+            "blocked_by": "12"
+          }
+        }
+      }
+    },
+    {
+      "case": "discovery-parity",
+      "status": "PASS",
+      "observation": {
+        "static_metadata": {
+          "label": "Charon — Orient a new session / recover role and working state",
+          "guide": "docs/CHARON.md",
+          "artifact_type": "static_repository_guide",
+          "guide_path_relative_to": "repository_root",
+          "starter": "Help me use Charon",
+          "prerequisite": "Repository link, requested role or task, and authorized access to its records",
+          "selection": "Prefer an explicit task or PR. Keep task selection open when multiple tracks fit.",
+          "authority": "The user's existing direction and permissions govern every action",
+          "dispatches_work": false
+        },
+        "existing_callable_methods_unchanged": true
+      }
+    }
+  ]
+}

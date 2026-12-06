@@ -1,45 +1,45 @@
 # Repository handoff
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `90716050e26e71323883589a91c862522ce3a6cc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `16f3d8260ca660831b4022776455a1c9f5bca3315a4a743a96b8387b675557cc`.
+Base commit: `1a0951cfa566f7f9d26519c72cb427b5303c5336` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f3c2e7fc8168ca076156603b98e6d68302e4fa1094283ff5212683c9ee589228`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
 ## Betty report for Al
 
-Run the Betty implementation step first, then the Al review step in a separate chat. Both inspect the repository and the public API manifest, confirm their step, then read the last Betty report on the newest PR by creation time. A specific PR link selects that PR. The maintainer pastes Al’s response and direction to Betty, who tests and updates that PR. Resume from the last applied state after a pause.
+Run the Betty implementation step first, then the Al review step in a separate chat. Both inspect the repository and the public API manifest, then use [Charon](docs/CHARON.md) to find the applicable Betty report. An explicit task or PR takes precedence. Leave selection open when several tracks fit. The maintainer pastes Al’s response and direction to Betty, who tests and updates that PR. Resume from the last applied state after a pause.
 
 ### Latest user update instructions
 
-Merge it they look good I examine on outside
-Also check for unmerged loose ends we will do a single tidy up too
+Verify the pinned ZIP, CRC, inventory, and member checksums. Follow the included HANDOFF-CONTRACT.md. Review the Charon baseline, first result, separate retest, public example, and exact-head CI. Preserve the first outcomes. If verification fails, record the exact blocker and stop.
+Return your review to Mitchell on draft #257. Keep #163 and #237 open. Preserve original Mnemosyne’s closure, the r1 stops, Asclepius Turns 12–14 as NOT_RUN, and the #241 holds. No merge, release, deployment, or next member.
 
 ### Implemented scope
 
-- Merge the verified arc in both repositories, then consolidate the three completed public documentation/evidence drafts and their two B-Tests mirrors in one tidy-up per repository.
-- Preserve the frozen paper, arc and research-principle packet bytes; reconcile guide insertions and refresh current coordination/maps/indexes.
-- Record the complete open-PR inventory, distinguishing included work, retained research checkpoints and older tasks needing separate review.
+- Al review only for Casting / casting-01 / Note 0080 / Charon on draft #257.
+- Add sealed review and open coordination without modifying Betty first results or product implementation.
 
 ### Validation recorded
 
-- Prior arc heads passed all 13 MPLPB and 5 B-Tests check runs before merge; published merged-main archive readbacks verified unchanged ZIP and all member hashes.
-- Integration imports original source deltas from pinned drafts and retains frozen packet bytes. Candidate and hosted validation are recorded in the integration receipt.
+- Verified requested outer SHA-256, CRC, exact file inventory and all 75 member hashes; verified both candidate archives and Git file/blob binding.
+- Read prospective plan, baseline, first fixture failure, separate 30/30 retest, delivery audit correction, public example and current source diff.
+- Separately replayed eight route checks and public artifact readback; extracted source unchanged and zero original study cases run.
+- All 13 hosted checks passed at Betty reporting head 1a0951cfa566f7f9d26519c72cb427b5303c5336; later Al-reporting head CI is separate.
 
 ### Limitations and blocked checks
 
-- Open-PR metadata inventory is not a complete source audit of all historical work.
-- 76 research checkpoints and 10 older public tasks remain open; this cleanup does not release studies or execute old plans.
-- Hosted checks on the new integration candidate and remote readback remain publication gates; no new experiment is authorized.
+- Documentary policy checks do not demonstrate automated task selection, enforced permissions or fresh-user onboarding performance.
+- No independent Outside trial or user-time/satisfaction measurement.
+- No merge, release, deployment, next member or change to any retained first outcome or hold.
 
 ### Next steps
 
-- Verify combined documentation, inventories, unchanged archives and repository requirements.
-- Publish the two integration PRs, verify their exact remote packets and merge after green required checks under the user’s current authorization.
-- Return merge pins, exact conclusions and remaining queue.
+- Publish and verify Al outbound ZIP on the existing #257 branch, record own exact-pin UTC receipt and current reporting-head CI.
+- Mitchell decides what follows; future ten-member batch remains unstarted.
 
 ## Use this ZIP in your repository
 
