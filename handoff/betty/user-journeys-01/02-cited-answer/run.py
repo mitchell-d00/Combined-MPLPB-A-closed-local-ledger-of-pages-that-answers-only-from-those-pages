@@ -36,7 +36,7 @@ assert any(link["title"] == "Public repository" and link["url"].endswith(
 ) for link in project["links"])
 
 def native(label, arguments, expected):
-    command = [sys.executable, "-B", "-m", "mplpb_combined", *arguments]
+    command = [sys.executable, "-B", "-m", "mplpb_answers", *arguments]
     started = timestamp()
     result = subprocess.run(command, timeout=30, capture_output=True, check=False)
     (output / f"{label}.stdout").write_bytes(result.stdout)
