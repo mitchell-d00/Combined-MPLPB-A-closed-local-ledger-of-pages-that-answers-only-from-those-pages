@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `28e771995e7cdfa7a98633aaf0f1480817c10a43` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `bc222e9d6201673a4beffd43f0afe5ad67dee3c1f4846f6718f39c1f068c3c5f`.
+Base commit: `3b68379c08eee6d94d73df2ac25b67937ef18e39` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `1f76576b39a7e9106fc1d522f7d650ff90738c076950562514049c6f6371e462`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,19 +19,19 @@ Verify and follow the packet. Start from its pinned predecessor after required C
 
 ### Implemented scope
 
-- Note 0082 task 9. New fixed-state acceptance of released Mnemosyne native CLI and API, including installed package.
+- Note 0082 task 10. Cross-cast documentary BOA fixture and permission boundaries. No new cast member.
 
 ### Validation recorded
 
-- The first eight task gates passed. The installed package reproduced checked file and support pins, withheld and unverified states, seat denial and historical preservation. 17/17 tests passed.
+- First nine required gates passed. BOA verified four exact public archives and three documentary stopping conditions. Ten selected checks passed.
 
 ### Limitations and blocked checks
 
-- No original studies or race/interruption cases. BOA is NOT_RUN until exact gate success. All prior holds remain.
+- Independent BOA/Outside NOT_RUN. This is the final assigned task. Existing holds remain.
 
 ### Next steps
 
-- Verify Mnemosyne's published evidence, real receipt and exact-head checks before BOA.
+- Verify published BOA checkpoint and exact-head checks, then seal the one consolidated return for Al.
 
 ## Use this ZIP in your repository
 
