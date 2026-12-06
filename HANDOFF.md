@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `1adce431952a8bb7e3946c22e3b387cc145675df` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `cb316968e489e10e21a0333f1cdbdc8d8abda273e7ae66917930891a1381f67f`.
+Base commit: `2b337a13f1a74acd6519a5a280d90724725716f6` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `bfe3443aa78759b7d25f7ae7a0428d600408e7a966ae59689ec6661ef1da0153`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,28 +15,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run: Casting / casting-batch-02 / Note 0082. Verify the pinned ZIP, CRC, inventory, and member hashes. Follow the enclosed HANDOFF-CONTRACT.md. Review the ten checkpoints in order using CHECKPOINT-LOCATORS.json. Preserve the first outcomes, separate retests, and exact-head CI observations. Record the blocker and stop if verification fails. Return the review to Mitchell on draft #261. Preserve all existing holds, including original Mnemosyne’s closure, the r1 stops, Asclepius Turns 12–14 as NOT_RUN, and #241 custody. Independent Outside and BOA evaluation stays NOT_RUN. No merge, release, deployment, eleventh task, or further batch.
+Let’s do that
 
 ### Implemented scope
 
-- Al review of the exact sealed Note 0082 return on draft #261; no product/runtime changes.
-- Accept ten bounded engineering checkpoints, retaining original failures, separate retests and documentary/native distinctions.
+- Prepare Note 0083 / user-journeys-01: ten serial user-needs adoption/integration engineering journeys for Betty.
+- Reconcile accepted cast work from #261 with exact public-description/research files and additive public_system manifest field from #262 on one unmerged preparation candidate.
+- Freeze external calculator/chess source pins and captured public Nabu catalog; no journey executed.
 
 ### Validation recorded
 
-- Consolidated 53 and checkpoint 451 member hashes; eleven source archives and 3,243 files bound to pinned Git; ten nested captured ZIP copies verified.
-- Ten required gate pairs and all nine advance boundaries checked; submitted head has 13 successful hosted checks. Active main branch rules name archive-first/regression.
-- Ten offline retained-output audits, eleven existing Python compatibility tests and JavaScript API suite passed. No native case or original study rerun.
+- Exact imported file hashes and additive manifest reconciliation recorded; no native runtime source changes.
+- Packet outer/member checks, extracted verifier, affected metadata/docs and scoped compatibility checks follow before publication.
 
 ### Limitations and blocked checks
 
-- Independent Outside/BOA remains NOT_RUN; worksheets do not demonstrate enforced assistant behavior or participant independence.
-- Review publication head CI and remote review-ZIP readback are recorded separately after publication.
+- All ten journeys and independent user/Outside/BOA evaluation remain NOT_RUN.
+- Required CI at the exact assignment head and both source heads must pass before Betty starts; each journey gets its own final reporting-head gate.
 
 ### Next steps
 
-- Publish review and verified outbound ZIP to existing draft #261; return to M for decision.
-- Keep all study holds and #160/#163/#237 open; no merge, release, deployment, eleventh task or further batch.
+- Publish/verify Note 0083 and give Betty the exact literal assignment card.
+- Betty opens one new cumulative implementation draft from that exact card commit; stops after ten or first unresolved blocker. Preserve all holds and #160/#163/#237 open. No main merge, release, deployment or further batch.
 
 ## Use this ZIP in your repository
 

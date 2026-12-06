@@ -493,3 +493,13 @@ Supersedes (if correcting an earlier post):
 - **Disposition:** Accept ten bounded engineering checkpoints. Independent Outside/BOA remains NOT_RUN; original failures and separate retests preserved.
 - **Evidence:** [Al review](al-notes/reviews/0082-casting-batch/REVIEW.md); review ZIP SHA-256 `0e40ff82f4c0bcff70db6717f86f4c69631ac62bd903924a8586ed582f4b795f`.
 - **Next:** M’s decision. All study holds and #160/#163/#237 remain; no merge/release/deployment/next task or further batch. The review publication head gets separate CI.
+
+
+### CG-20261206-AL0083 — User-journey batch preparation
+
+- **Observed UTC:** 2026-12-06T17:14:15Z
+- **Actor/visibility:** Al, authorized open preparation after M said “Let’s do that.”
+- **Scope:** One unmerged candidate combines #261 accepted cast work with #262 public catalog wording. Ten serial needs-to-modules engineering journeys assigned; all NOT_RUN.
+- **Artifact:** `handoff/al-notes/packets/0083/user-journeys-01.zip`; SHA-256 `f2e55ba7c394e5b70397f6f89c2769ad706a7f2220f65f3b3672b91e614a024c`. Source pins and reconciliation are in the packet.
+- **Gate:** Betty may begin only after exact assignment-head and both predecessor required CI pass; pending is waiting. Each subsequent journey has its own evidence/readback/CI gate.
+- **Next:** Publish and read back the assignment, return a literal Betty card. No Site writes, main merge, external repo repair, new participant or held-study work.

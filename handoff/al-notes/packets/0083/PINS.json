@@ -1,0 +1,117 @@
+{
+  "schema": "user-journeys-pins-v1",
+  "task": "user-journeys-01",
+  "note": "0083",
+  "visibility": "open",
+  "reviewed_main": "e17e1b47c936708e5fc61c645fd3fb83e3c3ecfb",
+  "accepted_casting_review": {
+    "pr": 261,
+    "commit": "2b337a13f1a74acd6519a5a280d90724725716f6",
+    "path": "handoff/al-notes/reviews/0082-casting-batch/casting-batch-02-al-review.zip",
+    "sha256": "0e40ff82f4c0bcff70db6717f86f4c69631ac62bd903924a8586ed582f4b795f"
+  },
+  "catalog_description_source": {
+    "pr": 262,
+    "commit": "7a2ae5b6600e5d803924133dacd87a42f9fa32d9",
+    "path": "docs/research/combined-mplpb-nabu/public-description.zip",
+    "sha256": "aed5ee8de4cd18473b357a6a8be19070735c62b78114052dd94f90c63a77025b"
+  },
+  "implementation_start": {
+    "rule": "Use the full exact assignment commit in the literal handoff card. It contains the reconciled candidate and this assignment. Do not start from the older cast-only head or a guessed newest PR.",
+    "source_parent": "2b337a13f1a74acd6519a5a280d90724725716f6",
+    "reconciliation": "RECONCILIATION.json",
+    "gate": "Before first journey baseline/freeze, required exact-head CI must pass for the assignment-card commit and both source heads above; freshly verify actual live main rule contexts."
+  },
+  "external_components": [
+    {
+      "name": "Mitchell Tech V120.2 — scientific and graphing calculator",
+      "repository": "mitchell-d00/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-",
+      "commit": "d6f6ccb4fddf11890c0b6b5aaa510157e7308ac6",
+      "nabu_slug": "mitchell-tech"
+    },
+    {
+      "name": "Mitchell D. Chess — standalone offline chess",
+      "repository": "mitchell-d00/Mitchell-D-Chess-",
+      "commit": "6c15fcfc128b8a933c0282c1725f9bd2bf7a1cf2",
+      "nabu_slug": "mitchell-chess"
+    }
+  ],
+  "external_file_hashes": {
+    "observed_at": "2026-12-06T17:11:10.632585+00:00",
+    "scope": "Source preparation only; no browser/app case executed",
+    "files": [
+      {
+        "repository": "mitchell-d00/Mitchell-D-Chess-",
+        "commit": "6c15fcfc128b8a933c0282c1725f9bd2bf7a1cf2",
+        "path": "README.md",
+        "url": "https://raw.githubusercontent.com/mitchell-d00/Mitchell-D-Chess-/6c15fcfc128b8a933c0282c1725f9bd2bf7a1cf2/README.md",
+        "bytes": 28206,
+        "sha256": "ee32d025626ab79066666ed721ad79b3e85d820685f1d525b8cf9c7b1740b0fc"
+      },
+      {
+        "repository": "mitchell-d00/Mitchell-D-Chess-",
+        "commit": "6c15fcfc128b8a933c0282c1725f9bd2bf7a1cf2",
+        "path": "LICENSE",
+        "url": "https://raw.githubusercontent.com/mitchell-d00/Mitchell-D-Chess-/6c15fcfc128b8a933c0282c1725f9bd2bf7a1cf2/LICENSE",
+        "bytes": 1080,
+        "sha256": "717920d56fc0d123b7a0f7adc4cedf2a8ba0f785628be1681f380a1094ececa3"
+      },
+      {
+        "repository": "mitchell-d00/Mitchell-D-Chess-",
+        "commit": "6c15fcfc128b8a933c0282c1725f9bd2bf7a1cf2",
+        "path": "index.html",
+        "url": "https://raw.githubusercontent.com/mitchell-d00/Mitchell-D-Chess-/6c15fcfc128b8a933c0282c1725f9bd2bf7a1cf2/index.html",
+        "bytes": 680543,
+        "sha256": "236b306d494da168db7dce618355678b92630eb8d878f55adc54f9dbdb4e775d"
+      },
+      {
+        "repository": "mitchell-d00/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-",
+        "commit": "d6f6ccb4fddf11890c0b6b5aaa510157e7308ac6",
+        "path": "README.md",
+        "url": "https://raw.githubusercontent.com/mitchell-d00/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-/d6f6ccb4fddf11890c0b6b5aaa510157e7308ac6/README.md",
+        "bytes": 6690,
+        "sha256": "56cbdd009d0066f6d905f20c46271e0fd920b6436e5f612ace9c1b915c6feac7"
+      },
+      {
+        "repository": "mitchell-d00/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-",
+        "commit": "d6f6ccb4fddf11890c0b6b5aaa510157e7308ac6",
+        "path": "JAVASCRIPT-API.md",
+        "url": "https://raw.githubusercontent.com/mitchell-d00/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-/d6f6ccb4fddf11890c0b6b5aaa510157e7308ac6/JAVASCRIPT-API.md",
+        "bytes": 13381,
+        "sha256": "26ce24213eb023ab6d6f829a4b71fca75c2f016f4b5a1e170df8e0339ad3eced"
+      },
+      {
+        "repository": "mitchell-d00/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-",
+        "commit": "d6f6ccb4fddf11890c0b6b5aaa510157e7308ac6",
+        "path": "TESTING.md",
+        "url": "https://raw.githubusercontent.com/mitchell-d00/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-/d6f6ccb4fddf11890c0b6b5aaa510157e7308ac6/TESTING.md",
+        "bytes": 8081,
+        "sha256": "2ef545f34d742ea7a7ddcd296c08151b77065e6fb397566b4623c70f53ab18ef"
+      },
+      {
+        "repository": "mitchell-d00/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-",
+        "commit": "d6f6ccb4fddf11890c0b6b5aaa510157e7308ac6",
+        "path": "index.html",
+        "url": "https://raw.githubusercontent.com/mitchell-d00/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-/d6f6ccb4fddf11890c0b6b5aaa510157e7308ac6/index.html",
+        "bytes": 652498,
+        "sha256": "7b673ae049997f6e14f0aadaf122f1efb85e44bcd6624c4f03311260750c1242"
+      }
+    ]
+  },
+  "nabu_catalog_observation": {
+    "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/projects.json",
+    "observed_at": "2026-12-06T17:10:14.956377+00:00",
+    "sha256": "467eac9f94543e7a522413f55c4a7cd4c7aa8f7f145969ba6181e0d794e756c4",
+    "bytes": 399331,
+    "scope": "Preparation/source observation only, no journey run"
+  },
+  "execution": "NOT_RUN — preparation only",
+  "independent_users_outside_boa": "NOT_RUN — not assigned",
+  "authority": "M: Let’s do that, accepting the proposed ten sequential user journeys after cast coverage and coherent-candidate preparation.",
+  "limits": [
+    "No main merge, release, deployment, Site writes or external repository changes",
+    "No new models/participants, private disclosures, real staged releases or original study reruns",
+    "Keep #160/#163/#237 open; all original closures, r1 stops, Asclepius 12–14 NOT_RUN and #241 holds remain",
+    "Exactly ten listed journeys; no eleventh or subsequent batch"
+  ]
+}

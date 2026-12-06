@@ -1,7 +1,8 @@
-# Combined MPLPB: package and agent entry points
+# Combined MPLPB / Nabu: package and agent entry points
 
 Last reviewed: 2026-12-06.
 
+Public description: docs/PUBLIC_DESCRIPTION.md (repository-root relative; public system label, component scopes and pinned sources)
 Repository: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 Package guide: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/PACKAGE_GUIDE.md
 Documentation index: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/README.md
@@ -17,13 +18,12 @@ Public pipeline manifest: https://raw.githubusercontent.com/mitchell-d00/Combine
 Start Betty first. Betty calls Al by leaving a report on every push and in the
 relevant PR. Both read the repo deeply and then the manifest. The Run
 command selects the manifest entry. Confirm “Al review step active” or
-“Betty implementation step active.” Use Charon to recover the requested role, the explicit task or PR, and the applied report at its exact pin.
-If several tracks fit, leave task selection open. The maintainer copies Al’s response and pastes it with
+“Betty implementation step active,” then read the last Betty report on the newest PR by creation time across all states. A specific PR
+link selects that PR. Use the selected PR’s checked applied state. The maintainer copies Al’s response and pastes it with
 their direction to Betty, who tests and updates the same PR.
 Al judges Betty’s reported results and drafts the next test for Betty.
 Betty produces the report for Al and implements Mitchell’s direction.
-Charon guide: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/CHARON.md
-The manifest’s team_building.resume.latest_pull_request_api lists the newest PR as a discovery pointer. The manifest also lists the tested source archives.
+The manifest’s team_building.resume.latest_pull_request_api resolves the newest PR. It also lists the tested source archives.
   await window.MPLPB.betty()
   await window.MPLPB.al()
 
