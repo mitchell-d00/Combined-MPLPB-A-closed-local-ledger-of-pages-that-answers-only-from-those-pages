@@ -65,7 +65,7 @@
       "entry": "Pinned #237 docs/eleos/README.md; current Comfort Map",
       "required_positive": "Trace the published help starter to its actual guide, one concrete question/example and source-backed next step. Integrate only the missing revision-local help/discovery portion of #237 if needed, with name plus function and selective adoption.",
       "required_contrast": "Check missing browsing or unsupported tool capability using an explicitly labelled help/document fixture. Answering an included question and respecting pace are guidance criteria, not a measured model-performance result. No new MPLPB.eleos operation or model installed by a starter.",
-      "status": "WAITING_FOR_REQUIRED_CI",
+      "status": "COMPLETE",
       "first_result": {
         "start": "56c7ce5bc7e96b0e963d89ba84a4918e082cdd78",
         "result": "Baseline local guide 404; original public help guide and product path returned 200."
@@ -76,9 +76,27 @@
           "result": "Source-linked worksheet passed; 10/10 Python and JavaScript API compatibility passed. First setup error retained."
         }
       ],
-      "verified_remote_readback": null,
-      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
-      "advance_decision": "Wait for published verification and both exact-head required checks.",
+      "verified_remote_readback": {
+        "utc": "2026-12-06T12:45:26Z",
+        "bytes": 13816348,
+        "sha256": "e488f08efbca8f420b543d10f51f332009add5b11b0786c3395efb7e6b50dcec",
+        "members_checked": 37,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "2f48bd703a84290af46b0279608c6aa7281bfc23",
+        "receipt": 7457890153,
+        "checked_utc": "2026-12-06T13:06:11.471673+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47651060524/job/146086975111"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47651060477/job/146086974836"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Al after acceptance, remote checkpoint and exact-head CI",
       "outbound_zip": {
         "sha256": "e488f08efbca8f420b543d10f51f332009add5b11b0786c3395efb7e6b50dcec",
         "members_checked": 37,
