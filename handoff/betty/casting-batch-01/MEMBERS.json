@@ -304,13 +304,26 @@
       "entry": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md",
       "required_positive": "Inspect the pinned #160 proposal and current implementation first. Trace one documented alternative, its evidence basis, owner and revisit condition; verify a real public source artifact.",
       "required_contrast": "Distinguish proposed paths from authorized work. Missing current-main integration is visible; bring only the minimal needed guide/metadata onto the batch branch. Do not implement a new scheduler or merge #160 wholesale.",
-      "status": "NOT_RUN",
-      "first_result": null,
-      "retests": [],
-      "outbound_zip": null,
+      "status": "WAITING_FOR_REQUIRED_CI",
+      "first_result": {
+        "start": "97231bec37df2d40beaece2489015214c94009a7",
+        "result": "Guide absent on main and starting branch (HTTP 404), pinned proposal and original public evidence readable."
+      },
+      "retests": [
+        {
+          "commit": "aa9cd8796e1e1d35c4ba3491980219f215758602",
+          "result": "2/2 local guide/original evidence and permission contrast, 10/10 documentation/handoff and passing JavaScript/Charon compatibility."
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "932bb76f787f6f3ac362b34a82b19b920e532653a9b7fde11a12cc19bbfff538",
+        "members_checked": 70,
+        "bytes": 13770817,
+        "path": "handoff/betty/casting-batch-01/07-janus/janus-evidence.zip"
+      },
       "verified_remote_readback": null,
-      "exact_head_ci": null,
-      "advance_decision": null
+      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
+      "advance_decision": "Wait for published verification and both exact-head required checks."
     },
     {
       "position": 8,
