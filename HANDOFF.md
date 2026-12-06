@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `5437b93d34e99d0d21e6ca696c263eac6569e192` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c74ef549eba4d9d55bcada782617b34b490f787a5ee725033df0922f5d06e87c`.
+Base commit: `8e6ec5c867612e8737fe81397f3875b0707d26af` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `010b767f92379eab1952b1d4276b84e91e4a47f4a97e5991682bc06b3da0892d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -26,11 +26,12 @@ Run Betty — Casting / casting-batch-01 / Note 0081. Verify and follow the pack
 
 - Verified Note 0081 starter and all 13 checks on pinned Charon review head.
 - First native opening and closing cases returned supported and exact_field_missing. First citation auditor exposed a heading/coordinate mismatch.
+- The separate permissions retest matched both accepted citation spans against the saved bytes and passed 66/66 selected compatibility tests. The earlier package and runner errors are retained.
 
 ### Limitations and blocked checks
 
-- Current candidate and hosted gates pending. Remaining nine members NOT_RUN.
-- Independent Outside review remains separate. Existing holds remain.
+- Required hosted exact-head results and published readback are tracked in the draft receipt. Remaining nine members NOT_RUN at this checkpoint.
+- Independent Outside review and all other holds remain.
 
 ### Next steps
 

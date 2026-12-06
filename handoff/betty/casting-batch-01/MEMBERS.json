@@ -11,7 +11,7 @@
       "entry": "docs/MPLPB.md",
       "required_positive": "Follow one documented native/local quickstart on a disposable source collection; inspect an admitted answer and its actual cited source bytes.",
       "required_contrast": "Contrast a supported query with an unsupported or missing-source query. Preserve source eligibility, refusal behavior and citation coordinates; no answer by narrative alone.",
-      "status": "BASELINE_RECORDED",
+      "status": "WAITING_FOR_REQUIRED_CI",
       "first_result": {
         "start": "7458b9a8b057dc2213133e45110b4bbb6d11c0aa",
         "native_write_exit": 0,
@@ -20,11 +20,32 @@
         "citation_inspection_exit": 1,
         "disposition": "documented coordinate-space gap and verifier mismatch"
       },
-      "retests": [],
-      "outbound_zip": null,
+      "retests": [
+        {
+          "commit": "45e8745c23f61f47c1e4cdd5ae6f0155873fee07",
+          "acceptance": "2/2 and citations verified",
+          "regression": "two archive fixture errors"
+        },
+        {
+          "commit": "5437b93d34e99d0d21e6ca696c263eac6569e192",
+          "acceptance": "2/2 and citations verified",
+          "regression": "loopback socket EPERM"
+        },
+        {
+          "commit": "8e6ec5c867612e8737fe81397f3875b0707d26af",
+          "acceptance": "2/2 and citations verified",
+          "regression": "66/66 head-local source extraction"
+        }
+      ],
+      "outbound_zip": {
+        "sha256": "c4135a19abf17fc3552835d84e5ab89cf85246d08a79f437c4f040f8667ea9c8",
+        "members_checked": 277,
+        "bytes": 49684801,
+        "path": "handoff/betty/casting-batch-01/01-shamash/shamash-evidence.zip"
+      },
       "verified_remote_readback": null,
-      "exact_head_ci": null,
-      "advance_decision": null
+      "exact_head_ci": "WAITING; see the draft receipt for the exact reporting head",
+      "advance_decision": "No advance while required exact-head checks are pending"
     },
     {
       "position": 2,
