@@ -503,3 +503,14 @@ Supersedes (if correcting an earlier post):
 - **Artifact:** `handoff/al-notes/packets/0083/user-journeys-01.zip`; SHA-256 `f2e55ba7c394e5b70397f6f89c2769ad706a7f2220f65f3b3672b91e614a024c`. Source pins and reconciliation are in the packet.
 - **Gate:** Betty may begin only after exact assignment-head and both predecessor required CI pass; pending is waiting. Each subsequent journey has its own evidence/readback/CI gate.
 - **Next:** Publish and read back the assignment, return a literal Betty card. No Site writes, main merge, external repo repair, new participant or held-study work.
+
+
+### CG-20261206-SYSTEM-REVIEW — Four-path review orientation
+
+- **Observed UTC:** 2026-12-06T20:14:58Z
+- **Actor/visibility:** Al, M-authorized review-guidance update on a separate branch.
+- **Applied:** One canonical procedure across repository/API discovery, browser help/handshake, native status, MCP/CLI and Nabu. Reviewers inspect Shamash, Enki, Nabu and Nisaba, report actual evidence/gaps and retain critical findings within scope.
+- **Published:** Nabu version 43; eleven live API/AI entry points verified. Full contract matches the repository draft. Receipt/turn/archive payloads preserved.
+- **Checks:** 42 existing Python tests, JS API, browser transport/UI static/infrastructure; Nabu 14 tests/ticker controls. First import error and pre-existing ticker-count failure retained. No external-AI compliance claim or original study rerun.
+- **Artifact:** `docs/research/system-review-2026-12-06/system-review-update.zip`; SHA-256 `7c4ed4c63718319405ef4a0b3f1ac5856914ca207777545f1d9623ec00af6a06`.
+- **Next:** Publish verified repository draft and exact-head CI observation. Betty's frozen Note 0083/source pins stay unchanged; all study holds remain.

@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-06.
 
+For an AI review of Combined MPLPB / Nabu, [inspect the full system through all four paths](SYSTEM_REVIEW.md) and report exact evidence, coverage gaps and scoped findings.
+
 Nabu is the **public component hub and evidence index**. The offerings are
 **shipped modular components**: a user can take a cast role definition, a tool,
 a game, a method, or a combination, and adopt as much or as little as needed.

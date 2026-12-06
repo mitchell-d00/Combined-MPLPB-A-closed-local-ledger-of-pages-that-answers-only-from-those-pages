@@ -1,6 +1,8 @@
 # Specialist work API and operation
 
-Last reviewed: 2026-12-04. See [current status and result-to-test index](CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
+Last reviewed: 2026-12-06.
+
+[Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
 Package role: [how this part fits Combined MPLPB](PACKAGE_GUIDE.md#work-and-receipts). Work continuity and execution receipts preserve observations without creating source authority.
 

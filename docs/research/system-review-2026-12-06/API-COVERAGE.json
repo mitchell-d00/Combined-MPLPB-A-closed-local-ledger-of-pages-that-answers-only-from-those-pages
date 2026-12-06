@@ -1,0 +1,46 @@
+{
+  "schema": "system-review-coverage-v1",
+  "observed_at": "2026-12-06T20:14:58Z",
+  "required_path_ids": [
+    "shamash",
+    "enki",
+    "nabu",
+    "nisaba"
+  ],
+  "repository_surfaces": [
+    "AGENTS.md and canonical docs/SYSTEM_REVIEW.md",
+    "README.md four routes and llms.txt",
+    "Public .well-known/mplpb.json and system-review.json",
+    "Research overview and user comfort map discovery",
+    "window.MPLPB.help(), handshake(), getState()",
+    "Al/Betty role metadata and terminal manifest bridge",
+    "Native HTTP /api/state",
+    "Local stdio MCP initialize instructions and mplpb_status",
+    "Combined/answers/work/sorter CLI help",
+    "Published eligible-ledger snapshot metadata",
+    "Standalone browser embed and published .well-known sidecar"
+  ],
+  "nabu_surfaces": [
+    "Live /review/ and /llms.txt",
+    "/api/v1/system-review.json and /.well-known/system-review.json",
+    "System, path, cast, help, welcome, capability, comfort-map and project discovery records",
+    "All ten advertised interface records",
+    "All OpenAPI GET operation metadata",
+    "Nabu.reviewProtocol() defensive-copy getter"
+  ],
+  "compatibility": {
+    "python_existing_tests": 42,
+    "javascript_api": "passed",
+    "browser_transport": "passed",
+    "ui_script_static": "passed",
+    "infrastructure_linkage": "passed",
+    "nabu_python_tests": 14,
+    "nabu_ticker_controls": "passed after correcting pre-existing stale fixture count"
+  },
+  "limits": [
+    "No external-AI compliance measurement; this is advertised review procedure, not enforced model behavior.",
+    "No new permission or source-answer rule; raw citation/source/held-study payloads preserved.",
+    "No browser layout/IndexedDB QA in this update; full exact-head hosted checks remain separately observed.",
+    "Betty Note 0083 and all first outputs remain unchanged at their original pins."
+  ]
+}

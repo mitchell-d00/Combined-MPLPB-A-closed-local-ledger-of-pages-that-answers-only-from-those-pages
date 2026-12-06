@@ -579,7 +579,7 @@ def _save(path,value,source_directory=None):
 
 
 def main(argv=None):
-    parser=argparse.ArgumentParser(description=__doc__)
+    parser=argparse.ArgumentParser(description=__doc__, epilog='For Combined MPLPB / Nabu reviews, inspect Shamash (use), Enki (build/test), Nabu (catalog/record), Nisaba (method); state exact pins, actual evidence and coverage gaps. See docs/SYSTEM_REVIEW.md in the source repository.')
     sub=parser.add_subparsers(dest='command',required=True)
     sort=sub.add_parser('sort');sort.add_argument('sources');sort.add_argument('--mode',choices=('compare','not-compared','not compared'),default='not-compared')
     sort.add_argument('--output',required=True);sort.add_argument('--prior');sort.add_argument('--limits',help='JSON file of lowered resource bounds')

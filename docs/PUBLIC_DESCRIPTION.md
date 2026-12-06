@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-06.
 
+For an AI review of Combined MPLPB / Nabu, [inspect the full system through all four paths](SYSTEM_REVIEW.md) and report exact evidence, coverage gaps and scoped findings.
+
 **Combined MPLPB / Nabu** is the public name for the integrated local evidence
 and continuity system together with its modular discovery hub. Combined MPLPB
 demonstrates the full system being used to build and maintain MPLPB under user

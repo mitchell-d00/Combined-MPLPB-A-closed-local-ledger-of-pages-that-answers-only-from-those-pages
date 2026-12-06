@@ -1,0 +1,19 @@
+{
+  "instruction": "Make it explicit that ai when reviewing it must evaluate full system and the 4 paths before reviewing ie no knee jerk make it explicit in all apis so ai review fully",
+  "base_commit": "ab862d65ee87eba6adb3fe857173bfb2110e47b4",
+  "scope": "Full-system review procedure across documentation and discovery/help/status/handshake surfaces; existing source-answer and permission rules unchanged.",
+  "paths": [
+    "shamash",
+    "enki",
+    "nabu",
+    "nisaba"
+  ],
+  "baseline": "Existing full-package directions did not specify four-path coverage and llms.txt linked an absent README inspection anchor.",
+  "independent_ai_compliance": "NOT_RUN — advertised procedure, no claim of mechanically enforcing external model behavior",
+  "betty_sprint": "Existing Note 0083 source pins remain unchanged on their separate branches.",
+  "prepublication_document_audit": {
+    "result": "Unclassified or removed documents: docs/SYSTEM_REVIEW.md",
+    "cause": "The new guide was not yet staged, so tracked inventory did not include it.",
+    "resolution": "Stage new guide and catalog before final map/handoff/documentation checks."
+  }
+}
