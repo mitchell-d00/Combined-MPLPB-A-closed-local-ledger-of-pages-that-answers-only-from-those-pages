@@ -351,7 +351,7 @@
       "entry": "test_tools/argus.py",
       "required_positive": "Use the existing read-only watcher/check interface on one bounded public/local review fixture; inspect a source-backed relationship or freshness finding.",
       "required_contrast": "Exercise a stale/missing evidence condition using disposable fixtures and existing tests. An observation is not a source-truth certification or authority to modify another PR; do not restart archived Argus experiments.",
-      "status": "WAITING_FOR_REQUIRED_CI",
+      "status": "COMPLETE",
       "first_result": {
         "start": "6f2e493d3c04e60617f86d8f2e1e300251b3e606",
         "result": "Matched real source witness and verified stale and unavailable states against disposable committed input."
@@ -368,9 +368,27 @@
         "bytes": 43683,
         "path": "handoff/betty/casting-batch-01/08-argus/argus-evidence.zip"
       },
-      "verified_remote_readback": null,
-      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
-      "advance_decision": "Wait for published verification and both exact-head required checks."
+      "verified_remote_readback": {
+        "utc": "2026-12-06T04:14:20Z",
+        "bytes": 43683,
+        "sha256": "da05a4a0940e28684f229826665ddfe81a372f416eeec137f1edafa92f04dbbb",
+        "members_checked": 72,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "749d7807f72daa997f5ef7a6c03ea4a3ee8e9856",
+        "receipt": 7451523827,
+        "checked_utc": "2026-12-06T04:28:24.875685+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47607207777/job/145948449217"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47607207742/job/145948449191"
+          }
+        ]
+      },
+      "advance_decision": "Advance to Imp after all stated gates"
     },
     {
       "position": 9,
