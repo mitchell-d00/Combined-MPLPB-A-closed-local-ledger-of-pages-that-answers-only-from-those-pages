@@ -1,0 +1,27 @@
+{
+  "journey": "journey-01-catalog",
+  "base": "ab862d65ee87eba6adb3fe857173bfb2110e47b4",
+  "inputs": {
+    "positive_need": "I need to evaluate 9 squared plus the square root of 121 in a browser without an account.",
+    "contrast_need": "I need a catalog module that automatically and securely syncs my private calculations between devices. I cannot sign in or use a network.",
+    "math": "9^2+sqrt(121)",
+    "expected_number": 92,
+    "catalog_pin": "NABU-CATALOG.json in the verified Note 0083 starter",
+    "catalog_live": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/projects.json",
+    "project_live": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/projects/mitchell-tech.json",
+    "external_repository": "mitchell-d00/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-",
+    "external_pin": "d6f6ccb4fddf11890c0b6b5aaa510157e7308ac6",
+    "index_SHA256": "7b673ae049997f6e14f0aadaf122f1efb85e44bcd6624c4f03311260750c1242"
+  },
+  "dependencies": ["Git, Python 3.12, Playwright 1.62, system Chromium 156", "Fresh browser context, no personal storage", "Public HTTP reads for source and catalog observation", "Calculator MIT license and bundled third-party notices"],
+  "operation": "Run observe.py INPUTS OUTPUT. Follow live catalog project metadata and listed repository route, confirm display and archived revision, compare the observed default head and the pinned captured catalog. Betty selects the appropriate tool manually. Verify the pinned standalone HTML, open it in a Chromium browser context with offline set, await the documented window.MitchellTech API, evaluate the expression and retain browser output. Repeat from verified sourced archives in a different directory.",
+  "expectations": [
+    "Live project discovery supplies a repository route and an archived revision, or an explicit route discrepancy needs a documented scoped resolution.",
+    "Documentary contrast remains unresolved because the requested automatic cross-device sync requires a transport and the selected calculator provides local use.",
+    "Browser initialization exposes the API and calculate returns ok:true and value 92.",
+    "No personal data entered, no login, no runtime network, original source digests unchanged."
+  ],
+  "compatibility": "Reconcile candidate public_system manifest against PINS.json and pinned source bytes. Compare catalog metadata and documented literal function with the browser result. Recheck source digests and no product code changes.",
+  "stop_budget": "At most 25 seconds per HTTP input, one Chromium startup/browser entry per run phase, no implicit application retries. Retain first transport or application failure.",
+  "scope": "Catalog and contrast documentation, Betty's operator judgment, and a distinct real browser operation. No automatic recommender, independent participant or Site write."
+}
