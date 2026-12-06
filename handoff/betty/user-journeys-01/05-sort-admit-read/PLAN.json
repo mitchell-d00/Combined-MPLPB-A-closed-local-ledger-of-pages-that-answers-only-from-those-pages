@@ -1,0 +1,27 @@
+{
+  "journey": "journey-05-sort-admit-read",
+  "base": "40280e9bf5b271fe490ae7951e20ccf99ac026b8",
+  "prior_gate_observed_utc": "2026-12-06T19:08:50.449577+00:00",
+  "sources": {
+    "draft.md": "e67b0f54a0c2ad276f375070229c68ee3029602e8ee0bfb3cc70a754611b0e61",
+    "receipt.txt": "ad2e74a19402e091aff8b50d5c4770ae2c6547dbe60cf90771ce5ec010080f8a"
+  },
+  "route": "Nabu Combined MPLPB package, repository preprocessing sorter, rules v2 and optional-review documentation. Strict CLI from PAGE_RETRIEVAL and terminal source-writing route from MPLPB.md.",
+  "selection": {
+    "name": "receipt.txt",
+    "record": "REED-360",
+    "field": "Accession Date: 1937-06-28",
+    "question": "What is the accession date for record REED-360?"
+  },
+  "operator_review": "Verify full original and matching exact statement byte/character span. The operator explicitly admits only the original receipt as a new native human-origin record with the established CLI write. Keep the sorter graph as a separate retired inspection artifact. No provisional label admits anything.",
+  "contrasts": [
+    "A retired export of the same graph, containing a provisional current label, must be inspectable but fail native gate and strict ask for the selected field.",
+    "Remove the selected field only in a separate source copy. Verifying the original graph against that copy must refuse."
+  ],
+  "expected": [
+    "Two bounded graph modes over identical bytes share sources and nodes. Compare edges extend native observations.",
+    "Original field and surrounding UTF-8 exact in source. Byte and character positions differ after Café.",
+    "Only explicitly admitted original supports the field and returns an exact citation."
+  ],
+  "limits": "Public synthetic fixtures. One native sorter invocation per planned mode and one call per named native command per phase. 30 seconds per command. No model, arbitrary executor input, imported dump or service access."
+}

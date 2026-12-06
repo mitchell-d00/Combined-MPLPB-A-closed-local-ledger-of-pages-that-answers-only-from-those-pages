@@ -1,6 +1,6 @@
 # MPLPB product — the usable artifact
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 [Open browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/) · [Installation](INSTALLATION.md)
 · [Components](COMPONENT_MAP.md) · [Test Index](TEST_INDEX.md)
@@ -82,8 +82,12 @@ records the supported, refusal and pasted-text browser checks.
 
 In the browser, inspect the supporting passage and source record shown with the
 answer. With the CLI, append `--json` and inspect `answer_contract.claims[].citations[]`: source
-identifier, hash, quoted text and coordinates. Check the complete sentence and
-its context, including reporting, conditions and negation. Citation validation
+identifier, hash, quoted text and coordinates. For the terminal museum example,
+open the source named by the citation’s `path` in the ledger directory.
+The `body_start` and `body_end` positions for this result count characters in the
+reader’s normalized body text, which excludes the generated title heading.
+Use the quoted text to locate the passage in the saved HTML. Check the complete
+sentence and its context, including reporting, conditions and negation. Citation validation
 checks that the quotation and coordinates match eligible source bytes at that
 revision. Native proof checks whether those passages support the claim under
 the reader's rules. Outside-world truth requires independent evidence.

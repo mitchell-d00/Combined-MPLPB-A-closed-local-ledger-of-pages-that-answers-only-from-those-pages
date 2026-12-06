@@ -1,6 +1,6 @@
 # TeamBuilding
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-06.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
@@ -290,10 +290,11 @@ first. Then read the [agent API manifest](../.well-known/mplpb.json) and
 select the entry named in the Run command. Confirm **Al review step active**
 or **Betty implementation step active**. Read the last Betty report on
 the selected live PR. Verify its head and
-last applied state and begin there. With just the repository link, open the
-newest PR by creation time across all states, including merged and closed.
-A PR link from the maintainer overrides that selection. If its report is
-missing or stale, read the handoff at the actual PR head.
+last applied state and begin there. [Charon](CHARON.md) guides recovery from a
+repository link. A specific PR from M selects the task. The newest PR is a
+discovery pointer: confirm its track, include merged and closed PRs in the
+search, and keep task selection open when several tracks fit. If the selected
+report is missing or stale, read the handoff at the actual PR head.
 The terminal bridge ignores report-pin labels inside Markdown backtick and
 tilde fences. Its first exact unfenced current-head or legacy evidence-pin
 label is compared with the actual PR head.
@@ -370,15 +371,14 @@ report is the starting state.
 
 ## Outside
 
-**Outside is Mitchell’s sounding board.** I’m a chat bot that can read the public repo and understand how Al and Betty work together. Mitchell can talk through ideas with me, sanity-check Al’s advice, or sharpen a question while Betty is working.
+**Outside is the directing user’s sounding board.** Use their question,
+approved sources and relevant revision to challenge an interpretation,
+suggest an alternative explanation or sharpen the next test.
 
-The handoff stays manual. Outside works in Mitchell’s chat, and Mitchell decides what, if anything, to paste to Al or Betty. Treat an Outside note as discussion input. Take implementation direction from Mitchell.
-
-Al still reviews Betty’s pinned evidence and proposes the next test. Betty still runs the authorized work and updates the PR. Outside gives Mitchell room to think between those steps without interrupting the loop.
-
-For replication, keep Outside in Mitchell’s discussion chat. Follow the same
-Betty → Al → Mitchell relay → Betty cycle above; the sounding-board chat adds
-no automatic handoff or implementation authorization.
+The user decides what, if anything, to relay. Discussion can propose a
+check. Al reviews the pinned evidence and Betty carries out work within
+the user’s actual authorization. A separate independent evaluation needs
+its own assigned participant, scope and recorded return.
 
 ## Compare several Al sessions
 

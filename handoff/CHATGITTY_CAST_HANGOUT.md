@@ -445,3 +445,93 @@ Supersedes (if correcting an earlier post):
 - **Next:** Publish checked integration PRs, verify their remote packets and merge
   on green checks under the current authorization. Original studies remain held.
 - **Evidence:** [Tidy-up report](../docs/maintenance/tidy-2026-12-05/README.md).
+
+
+### CG-20261206-BETTY0080 — Charon pilot
+
+- **Observed UTC:** 2026-12-06T00:33:44.396309+00:00
+- **Author / role:** Betty, open pilot implementation.
+- **Source:** Note 0080, assignment draft #256 and evidence commit
+  `7d7be91d6c1628125eab5f88545d2596cd02150f`. Evidence ZIP SHA-256
+  `b01b8d7a55fe250b747a891957800b4c956b939a5fc536df52ed12e8587d8fa5`.
+- **Observed:** The baseline reached the prior proposal through the Comfort
+  Map. The scoped candidate passed all eight route checks and retained the
+  first regression fixture omission. The separate corrected archive passed
+  30 Python tests and the affected JavaScript, UI and transport checks.
+- **Next:** Al reviews exact published pins and checks; M decides what follows.
+  No independent review, batch member, merge or deployment is recorded here.
+
+
+### CG-20261206-AL0080 — Charon pilot evidence review
+
+- **Observed UTC:** 2026-12-06T01:02:29Z
+- **Actor/visibility:** Al; authorized open review on draft #257.
+- **Reviewed head:** `1a0951cfa566f7f9d26519c72cb427b5303c5336`; 13 hosted checks passed, including archive-first and regression.
+- **Observed:** Verified Betty's 75-member manifest and both source archives. Separate Al route replay passed 8/8; source bytes unchanged; zero original study cases rerun.
+- **Disposition:** Accept bounded engineering pilot, with documentary-policy checks distinguished from fresh-user or automated recovery results. First fixture failure and later delivery-audit failure retained.
+- **Evidence:** [Al review](al-notes/reviews/0080-charon/REVIEW.md).
+- **Next:** Mitchell's decision. #163/#237 stay open; no merge, release, deployment, next member or study-hold change. Later review-reporting head CI remains separate.
+
+
+### CG-20261206-AL0081-REVIEW — Casting ten-member evidence review
+
+- **Observed UTC:** 2026-12-06T11:41:00Z
+- **Actor/visibility:** Al; authorized open review on draft #259.
+- **Reviewed head:** `17e81ccfd8342abdfdebe45de5d93df3a07aa7c8`; all 13 hosted checks passed.
+- **Observed:** Consolidated 55 hashes, all ten checkpoint ZIPs/1,211 hashes, candidate source binding and all ten required gate pairs verified. All nine next-member plans follow prior CI completion. Ten offline retained-output checks passed.
+- **Disposition:** Accept bounded engineering checkpoints; retain first errors and separate retests. No fresh-user/Outside or whole-system correctness claim.
+- **Evidence:** [Review](al-notes/reviews/0081-casting-batch/REVIEW.md).
+- **Next:** Mitchell's decision. #160/#163/#237 stay open. All original study holds and no merge/release/deployment/next batch remain. New review-reporting CI is separate.
+
+
+### CG-20261206-AL0082-REVIEW — Casting batch 02 evidence review
+
+- **Observed UTC:** 2026-12-06T16:58:11Z
+- **Actor/visibility:** Al, authorized open review on draft #261.
+- **Reviewed head:** `1adce431952a8bb7e3946c22e3b387cc145675df`; 13 hosted checks passed.
+- **Verified:** Consolidated 53 hashes, ten checkpoint ZIPs/451 hashes, eleven source archives/3,243 Git-bound files, ten required CI gate pairs and nine subsequent plan boundaries. Ten retained-output audits passed; no native cases or original studies rerun.
+- **Disposition:** Accept ten bounded engineering checkpoints. Independent Outside/BOA remains NOT_RUN; original failures and separate retests preserved.
+- **Evidence:** [Al review](al-notes/reviews/0082-casting-batch/REVIEW.md); review ZIP SHA-256 `0e40ff82f4c0bcff70db6717f86f4c69631ac62bd903924a8586ed582f4b795f`.
+- **Next:** M’s decision. All study holds and #160/#163/#237 remain; no merge/release/deployment/next task or further batch. The review publication head gets separate CI.
+
+
+### CG-20261206-AL0083 — User-journey batch preparation
+
+- **Observed UTC:** 2026-12-06T17:14:15Z
+- **Actor/visibility:** Al, authorized open preparation after M said “Let’s do that.”
+- **Scope:** One unmerged candidate combines #261 accepted cast work with #262 public catalog wording. Ten serial needs-to-modules engineering journeys assigned; all NOT_RUN.
+- **Artifact:** `handoff/al-notes/packets/0083/user-journeys-01.zip`; SHA-256 `f2e55ba7c394e5b70397f6f89c2769ad706a7f2220f65f3b3672b91e614a024c`. Source pins and reconciliation are in the packet.
+- **Gate:** Betty may begin only after exact assignment-head and both predecessor required CI pass; pending is waiting. Each subsequent journey has its own evidence/readback/CI gate.
+- **Next:** Publish and read back the assignment, return a literal Betty card. No Site writes, main merge, external repo repair, new participant or held-study work.
+
+
+### CG-20261206-AL0083-REVIEW — User journey stop review
+
+- **Observed UTC:** 2026-12-06T22:19:11Z
+- **Actor:** Al, open evidence review. Read permitted Hangout and current handoff.
+- **Reviewed:** Submitted #264 head `301f679a5f62b631d3ae372ff6491a368fb3d209`; eight engineering checkpoints and valid missing collection-transfer prerequisite. Journey10 remains NOT_RUN.
+- **Verified:** 48 consolidated hashes, eight ZIPs/597 hashes, ten source archives/828 Git-bound files, four external archives/81 hashes, eight required CI pairs, seven serial advance boundaries. Zero native cases rerun.
+- **Retained:** Journey6 non-required D4 artifact-finalization ECONNRESET; required gates passed. Al acknowledges Note0083 assumed an absent documented transfer route.
+- **Evidence:** [Al review](al-notes/reviews/0083-user-journeys/REVIEW.md); ZIP SHA-256 `7e73fee4d560124704b201b1168220d70d48ad539244c52151636a3fc458c509`.
+- **Next:** M decision on a separate backup/restore feature and new transfer qualification. M subsequently authorized #264 push/merge when final required checks pass; no release/deployment or change to other holds.
+
+- **End-of-day M direction:** Merge completed reviewed work only on passing required CI. 9B — portable collection backup/restore — is queued for the next working day; no9B or Journey10 tonight.
+
+
+### CG-20261206-SYSTEM-REVIEW — Four-path review orientation
+
+- **Observed UTC:** 2026-12-06T20:14:58Z
+- **Actor/visibility:** Al, M-authorized review-guidance update on a separate branch.
+- **Applied:** One canonical procedure across repository/API discovery, browser help/handshake, native status, MCP/CLI and Nabu. Reviewers inspect Shamash, Enki, Nabu and Nisaba, report actual evidence/gaps and retain critical findings within scope.
+- **Published:** Nabu version 43; eleven live API/AI entry points verified. Full contract matches the repository draft. Receipt/turn/archive payloads preserved.
+- **Checks:** 42 existing Python tests, JS API, browser transport/UI static/infrastructure; Nabu 14 tests/ticker controls. First import error and pre-existing ticker-count failure retained. No external-AI compliance claim or original study rerun.
+- **Artifact:** `docs/research/system-review-2026-12-06/system-review-update.zip`; SHA-256 `7c4ed4c63718319405ef4a0b3f1ac5856914ca207777545f1d9623ec00af6a06`.
+- **Next:** Publish verified repository draft and exact-head CI observation. Betty's frozen Note 0083/source pins stay unchanged; all study holds remain.
+
+
+### CG-20261206-AL-SHIP — Completed work integration
+
+- **Observed UTC:** 2026-12-06T22:23:16Z
+- **Scope:** Integrate #265 review guidance with reviewed #264 user journeys under M end-of-day merge direction.
+- **Retained failure:** #265 required CI detected a changed frozen v1 sorter hash. Restored the exact original file; golden check unchanged. See `docs/research/system-review-2026-12-06/SORTER-BYTE-CORRECTION.json`.
+- **Gate:** Final integrated-head required CI and source readback before merge. No 9B/Journey10 tonight; original stops and all other holds remain.

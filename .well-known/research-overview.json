@@ -1,18 +1,34 @@
 {
   "schema": "research-overview-v1",
-  "reviewed_on": "2026-12-05",
-  "central_engineering_idea": "Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.",
+  "reviewed_on": "2026-12-06",
+  "central_engineering_idea": "Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree. Success remains conditional on the tested constraints; retained failures remain available for reconsideration under new ones.",
   "goals": [
     "Make outcomes traceable to criteria, exact inputs, revisions and observed effects.",
     "Preserve disagreements, first failures and setup blockers without changing old grades or NOT_RUN status.",
     "Make continuation checkable through retained decisions, evidence, open tasks and authorized next steps.",
     "Test bounded repairs with preserved valid outcomes, contrasts and separately reported fresh transfer.",
-    "Make papers, code, evidence and shipped modules usable with explicit dependencies and status."
+    "Make papers, code, evidence and shipped modules usable with explicit dependencies and status.",
+    "Record changes in constraints, check affected seams and reconsider retained failures through separately recorded observations without rewriting their original disposition."
   ],
   "measurement_scope": "Research purpose; no new experiment, semantic certification or release result.",
   "limits": [
     "Byte identity is not semantic correctness or outside-world truth.",
     "Overlapping views are not independent corroboration merely by repeating one source.",
     "Regression protection requires maintained, enforced checks within measured coverage."
-  ]
+  ],
+  "public_system_name": "Combined MPLPB / Nabu",
+  "public_description": "A local evidence and continuity toolchain with Nabu as its modular product catalog and user guide for selecting components and planning tools built from them.",
+  "public_description_guide": "docs/PUBLIC_DESCRIPTION.md",
+  "system_review": {
+    "schema": "mplpb-system-review-v1",
+    "manifest": ".well-known/system-review.json",
+    "guide": "docs/SYSTEM_REVIEW.md",
+    "required_paths": [
+      "shamash",
+      "enki",
+      "nabu",
+      "nisaba"
+    ],
+    "requirement": "Before reviewing Combined MPLPB / Nabu, orient to the complete system through all four paths and inspect the relevant implementation, contracts, tests, retained evidence and limits. Do not turn a single component observation into a whole-system verdict."
+  }
 }

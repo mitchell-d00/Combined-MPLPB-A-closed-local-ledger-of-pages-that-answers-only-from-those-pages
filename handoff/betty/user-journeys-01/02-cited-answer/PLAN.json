@@ -1,0 +1,24 @@
+{
+  "journey": "journey-02-cited-answer",
+  "base": "384bc25c376bba950366da9de6e327f90f1e84b8",
+  "prior_gate_observed_utc": "2026-12-06T18:04:17.064107+00:00",
+  "route": "Live Nabu MPLPB project metadata to the listed Combined MPLPB repository, then pinned docs/MPLPB.md terminal entry.",
+  "source": "source.utf8",
+  "source_sha256": "9f50f3eae3dc3a30733429665b7ee1a76370fe4765c9d9abf8f68d1ca4e2a342",
+  "rights": "New, synthetic source authored for this journey. Public evidence authorized.",
+  "admission": "Write one human-origin record with native write --body-file into a new private scratch ledger, then require validate --strict and read the saved HTML record.",
+  "inputs": {
+    "positive": "What is the accession date for record MOSS-724?",
+    "contrast": "What is the shelf code for record MOSS-724?",
+    "expected_quote": "Accession Date: 1912-09-23",
+    "title": "MOSS-724 accession record",
+    "scope": "MOSS-724 accession record",
+    "expected_supported_exit": 0,
+    "expected_refusal_exit": 3
+  },
+  "budget": "One native write, one strict validation and an ask per input per phase. 25 seconds per open catalog read and 30 seconds per native command.",
+  "verification": "Require returned citation ID, path, hash, text and coordinates. Re-read the exact eligible saved HTML and independently hash the document and check the native normalized source body span. Contrast must not present supported evidence for the absent field.",
+  "environment": "Python 3.12, standard library, bundled mplpb_combined and mplpb_answers. Public catalog GETs separate from native offline work. No model or held input.",
+  "native_entry": "python3 -B -m mplpb_answers (the installed mplpb-combined entry in pyproject.toml)",
+  "plan_revision": "Before any native execution, used the strict citation entry named by docs/PAGE_RETRIEVAL.md, not the legacy lexical module with a similar name. Source, expectations and contrast are unchanged."
+}

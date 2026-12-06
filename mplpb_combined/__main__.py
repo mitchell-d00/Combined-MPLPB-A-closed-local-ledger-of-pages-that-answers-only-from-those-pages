@@ -164,7 +164,8 @@ def cmd_killtest(a) -> int:
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         prog="mplpb_combined",
-        description="A closed local ledger of pages. Return, ambiguous, or not in corpus. Never blend.")
+        description="A closed local ledger of pages. Return, ambiguous, or not in corpus. Never blend.",
+        epilog='Reviewing Combined MPLPB / Nabu: inspect Shamash (use), Enki (build/test), Nabu (catalog/record), Nisaba (method); state exact pins, coverage and evidence gaps. https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/SYSTEM_REVIEW.md')
     p.add_argument("--version", action="version", version=__version__)
     sub = p.add_subparsers(dest="cmd")
 

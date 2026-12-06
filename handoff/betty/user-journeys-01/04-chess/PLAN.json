@@ -1,0 +1,25 @@
+{
+  "journey": "journey-04-chess",
+  "base": "18fce9970fcd4e4d8c882f44937dfb3752c9e684",
+  "prior_gate_observed_utc": "2026-12-06T18:50:29.558834+00:00",
+  "catalog": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/projects/mitchell-chess.json",
+  "repo": "mitchell-d00/Mitchell-D-Chess-",
+  "source_commit": "6c15fcfc128b8a933c0282c1725f9bd2bf7a1cf2",
+  "html_hash": "236b306d494da168db7dce618355678b92630eb8d878f55adc54f9dbdb4e775d",
+  "inputs": {
+    "valid_pgn": "[Event \"Betty synthetic review fixture\"]\n[Result \"*\"]\n\n1. c4 e5 2. Nc3 *",
+    "invalid_pgn": "[Event \"Betty illegal knight fixture\"]\n[Result \"*\"]\n\n1. c4 e5 2. Nc7 *",
+    "expected_fen": "rnbqkbnr/pppp1ppp/8/4p3/2P5/2N5/PP1PPPPP/R1BQKBNR b KQkq - 1 2",
+    "board": {"c4": "c4, White pawn", "e5": "e5, Black pawn", "c3": "c3, White knight", "b1": "b1, empty"}
+  },
+  "expectations": [
+    "Use live public Nabu metadata to identify the pinned single-file chess game and compare default branch head.",
+    "Paste valid PGN into the documented import modal and load for review. Actual rendered board, move list, position, no active clock, and no computer turn agree with the three supplied legal plies.",
+    "Paste invalid PGN through the same dialog. Require visible error and identical board, FEN, move list and review state after rejection.",
+    "Use no clipboard, personal saves, hosted app operation, engine match or external changes."
+  ],
+  "interface": "README.md Import FEN / PGN and pinned scripts/browser-tools-test.cjs UI selectors. Real Chromium, exact loopback-only HTML setup, then offline real UI, observed requests and Blob workers.",
+  "budget": "25 seconds per public metadata input, 15 seconds for local first navigation, 10 seconds for each modal result, one valid and one invalid submission per phase.",
+  "compatibility": "Run pinned existing Node test-position-tools.cjs from verified source; verify reproducible standalone build and PGN/FEN behavior. It is separate from the real browser.",
+  "rights": "Standalone source and accompanying modular support files verified at exact public MIT-licensed revision. Synthetic PGNs authored for this journey."
+}

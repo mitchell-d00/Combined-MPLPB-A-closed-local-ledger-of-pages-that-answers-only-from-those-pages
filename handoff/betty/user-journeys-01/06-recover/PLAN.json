@@ -1,0 +1,17 @@
+{
+  "journey": "journey-06-recover",
+  "base": "b96bb6d8fcbc3b319775d76c9ae50c835d5af94a",
+  "prior_gate_observed_utc": "2026-12-06T19:32:35.261558+00:00",
+  "route": "Charon verify-working-state steps, current draft handoff and native ledger write, ask, validate and show.",
+  "synthetic_task": "Record a bounded opening-time result, close the writer, reopen evidence, then stop pending a separate fresh request.",
+  "input_file": "original.utf8",
+  "question": "Inspect opening time",
+  "field": "Opening time",
+  "expected_quote": "Opening time: 06:47",
+  "historical_disposition": "CLOSED_RETAINED",
+  "next_step": "Read the retained evidence and return its status. Do not rerun the saved question.",
+  "contrast": "Copy the ledger and change the saved source bytes from 06:47 to 08:11 without changing the saved result. Native strict validation must reject. Current verification is UNVERIFIED and the original historical result stays CLOSED_RETAINED.",
+  "budget": "Three separate fresh Python worker processes per phase, each bounded to 90 seconds. Native commands limited to 20 seconds. Only writer executes the original query.",
+  "labels": "Native storage, query, validation and readback are actual CLI work. Comparing pins and describing next scope is Betty's documented Charon procedure, not automatic authority or fresh proof.",
+  "rights": "New local synthetic source and record. No held study or external data."
+}

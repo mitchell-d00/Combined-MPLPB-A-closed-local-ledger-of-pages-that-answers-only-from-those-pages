@@ -1,6 +1,6 @@
 # Repository update and handoff instructions
 
-Last reviewed: 2026-12-05. See [current status and result-to-test index](docs/CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
+Last reviewed: 2026-12-06. See [current status and result-to-test index](docs/CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
 
 Package role: [how this part fits Combined MPLPB](docs/PACKAGE_GUIDE.md#delivery-and-packaging). This operational guide covers one delivery or maintenance surface of the combined package.
 
@@ -121,6 +121,14 @@ the artifact type, entry point, dependencies and actual release/test status.
 Role starters explain a function through the user's own assistant and grant
 no tools or authority. Preserve established names and mappings.
 
+## Full-system review orientation
+
+Before reviewing Combined MPLPB / Nabu, follow [the review procedure](docs/SYSTEM_REVIEW.md)
+and inspect all four paths: Shamash (use), Enki (build/test), Nabu (catalog and
+record), Nisaba (method). Record exact pins, actual checks/evidence and coverage
+gaps; distinguish component findings from whole-system conclusions. Critical
+findings remain welcome. Follow actual access rules and preserve all holds.
+
 ## TeamBuilding role selection
 
 The maintainer starts the **Al review step** with **“Run Al”** or the
@@ -136,10 +144,10 @@ Al** in the generated `HANDOFF.md`. Betty also posts the report on each PR
 she opens or updates. The maintainer starts Betty first and opens a separate
 Al chat after Betty leaves the report. Both roles inspect the repository in
 depth first, then read the [agent API manifest](.well-known/mplpb.json).
-Confirm the step named by the Run command. Open the newest PR by creation
-time and read its last
-Betty report to recover the current applied state. Use an explicit PR link
-when the maintainer provides one. Include closed and merged PRs in discovery. The maintainer pastes Al’s response
+Confirm the step named by the Run command and follow [Charon](docs/CHARON.md)
+to recover the task and last applied evidence. Use the explicit PR the user
+steers you to. Include closed and merged PRs in discovery and leave selection
+open when several tracks could fit. The maintainer pastes Al’s response
 and their direction to Betty, who runs the authorized tests and updates
 the same PR. Keep the live PR report current with the last applied change,
 checked head, measured outcomes, and next authorized step. Reconcile a stale
