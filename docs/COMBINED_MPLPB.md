@@ -1,4 +1,4 @@
-# Combined MPLPB — the ledger, laboratory and continuity environment
+# Combined MPLPB / Nabu — the ledger, laboratory and continuity environment
 
 Last reviewed: 2026-12-06.
 
@@ -7,6 +7,10 @@ those pages, extended into a full research and continuity environment.**
 It combines source-bound answering with the laboratory, maps, timelines,
 permission checks and handoffs used to build and maintain that answering system.
 [Clio maps its evolution from PR #1](clio/README.md).
+
+[Public description and source pins](PUBLIC_DESCRIPTION.md) name the combined
+system and distinguish the local ledger, Nabu discovery hub and related local
+computation tools. Each keeps its own documented entry, prerequisites and limits.
 
 Mitchell’s claim is **checkable continuity**: someone else can inspect what
 carried forward, what was lost and what actually got done. His exact statement

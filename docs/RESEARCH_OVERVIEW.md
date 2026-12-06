@@ -1,6 +1,9 @@
-# Research overview and goals
+# Combined MPLPB / Nabu — research overview and goals
 
 Last reviewed: 2026-12-06.
+
+[Public system description](PUBLIC_DESCRIPTION.md) distinguishes the local
+ledger, Nabu discovery hub and separately adoptable computation tools.
 
 ## Central engineering idea
 
@@ -13,9 +16,10 @@ first output and observable effect. When the report and observation differ,
 retain both and identify the stopping point so the next decision can use it.
 
 Combined MPLPB demonstrates the full system being used to build and maintain
-MPLPB under human direction. Nabu is the hub for shipped modular components;
-users can adopt an individual role, tool, game or method with its documented
-prerequisites. Names and illustrations are memory aids for literal functions.
+MPLPB under human direction. Nabu is the modular product catalog and user
+guide: users can select an individual role, tool, game or method, understand
+its prerequisites, and plan tools composed or constructed for their needs.
+Names and illustrations are memory aids for literal functions.
 
 [Dated research arc, 2024–2026](research/arc-2024-2026/README.md) connects the papers, public tests 001/002 and pinned repository evidence. [Paper and evidence file set](papers/reproduction-set-2026-12-05/README.md) provides the original editions and offline checks.
 

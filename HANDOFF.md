@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e17e1b47c936708e5fc61c645fd3fb83e3c3ecfb` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `209f03f6e6ad23d204f630b9efce8f27d44760ac0d664c94e16ef8f011525ca0`.
+Base commit: `c54bb1d190d4103c9c6e1dc682cae3470db7f9e1` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `96200a76735bfe8deaf30e22aee3e03c39cc85771ca90eb104df49662c647530`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,28 +15,30 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-I agree The central idea deserves an explicit sentence:
-
-Make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree. Success remains conditional on the tested constraints; retained failures remain available for reconsideration under new ones.
+Yeah I’m building a cohesive doc in Nabu so it becomes a modular product catalog for the system and users Nabu can help users construct the tools they need or select from my growing catalog of modules
 
 ### Implemented scope
 
-- Use the exact approved two-sentence engineering principle in current research overview/goals and machine-readable summaries in MPLPB and B-Tests.
-- Align MPLPB shared-purpose and full-environment explanations; preserve original papers and historical results.
+- Make the approved public description explicit under Combined MPLPB / Nabu in README, current guides and discovery metadata.
+- Document local ledger/evidence continuity, modular Nabu discovery and separately adoptable deterministic calculator with pinned public sources and runtime conditions.
+- Retain the exact approved conditional-success principle, six research goals, original snapshot and all historical papers/results.
+- Clarify Nabu as a cohesive modular product catalog and guide from user needs to module selection, combination and construction planning.
 
 ### Validation recorded
 
-- Current overview Markdown and JSON are byte-identical across both repository workspaces; snapshot verification and required documentation checks follow in publication receipts.
+- Read the pinned calculator README/API/testing and HTML; no external script-src references and both API/CAS markers present. Captured public Nabu catalog points to the same calculator commit.
+- Shared public-description/overview/JSON files and snapshot match across MPLPB/B-Tests; publication checks and remote readback follow.
+- Existing JavaScript API regression first hit sandbox child-process EPERM/empty stdout; the original failure is retained and an unsandboxed run is recorded separately.
 
 ### Limitations and blocked checks
 
-- Documentation/goal clarification only; no new experiment, historical rerun/regrade, runtime change, merge, release or deployment.
-- Existing study and release holds remain; published Site content was not changed by this repository update.
+- Static/source documentation checks do not rerun calculator/browser/model benchmarks or establish whole-system truth.
+- Existing API globals, package/repository identities and held-study states remain; no merge, release or Site deployment claimed.
 
 ### Next steps
 
-- Publish and remotely verify both documentation drafts and their identical snapshot ZIP.
-- Return exact review links and actual CI conclusions; preserve pending states separately.
+- Validate affected metadata/docs, update the two existing documentation drafts and verify exact published snapshots.
+- Report actual exact-head CI separately from prior heads and historical results.
 
 ## Use this ZIP in your repository
 
