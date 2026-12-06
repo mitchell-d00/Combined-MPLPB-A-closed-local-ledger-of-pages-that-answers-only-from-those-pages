@@ -1,18 +1,25 @@
 {
-  "instruction": "Run Betty — Casting / casting-batch-01 / Note 0081. Verify and follow the packet. Start from the pinned Charon checkpoint specified in PINS.json. Complete the ten members in order without intermediate M relay. Preserve first outcomes and separate retests. Advance only after each member’s acceptance, regressions, verified ZIP handoff and required exact-head CI pass. Stop the chain on a required failure or unresolved blocker. Return one consolidated report to Al/M. Preserve all holds; no merge, release, deployment or further batch.",
+  "instruction": "Verify the pinned ZIP, CRC, inventory, and member checksums. Follow the enclosed HANDOFF-CONTRACT.md. Review the ten sealed checkpoints in order using CHECKPOINT-LOCATORS.json. Preserve the original outcomes and separate retests. Record the exact blocker and stop if verification fails.\nReturn the review to Mitchell on draft #259. Keep #160, #163, and #237 open. Preserve Charon and original Mnemosyne’s closures, the r1 stops, Asclepius Turns 12–14 as NOT_RUN, and the #241 holds. No merge, release, deployment, eleventh member, or further batch.",
   "reviewed_on": "2026-12-06",
   "scope": [
-    "Completed Casting batch 01 in assigned order and published the ten checkpoints in draft #259.",
-    "Shamash citation clarification and Janus’s bounded revision-local guide/navigation. Eight other members used existing behavior."
+    "Al evidence review only for the ten-member Casting batch on #259.",
+    "Publish sealed review and open coordination; original product implementation, first results and retests remain unchanged."
   ],
   "validation": [
-    "All ten member artifacts passed exact-commit remote SHA-256, CRC, inventory and member verification, and each required exact-head gate passed before advance.",
-    "First misses, blockers and separate retests remain pinned. The consolidated return’s own delivery and hosted status appear in its draft receipt."
+    "Verified consolidated SHA-256/CRC/inventory/55 hashes and all ten checkpoint ZIPs with 1,211 member hashes in order.",
+    "Verified attached candidate archives and Git source bindings; independently matched the 78,248-file Gremlin source manifest to pinned Git bytes.",
+    "Confirmed required exact-head CI success for every member and all nine advance-order comparisons; final submitted head 17e81ccfd8342abdfdebe45de5d93df3a07aa7c8 has 13 passing checks.",
+    "Ten saved-output audit replays and pinned live Imp feed verification passed; own initial missing-directory replay setup error retained; zero original study cases run.",
+    "First local Chronos publication refresh reported missing public Git objects in the fresh partial clone; recovered and hash-verified catalog pins, then refreshed current. Setup error retained separately."
   ],
   "limitations": [
-    "No independent Outside result, deployed validation claim, historical regrade or widened execution authority. All prior holds remain."
+    "Bounded engineering/evidence review; no fresh-user/independent Outside or causal usability/whole-system validation.",
+    "The full Gremlin source ZIP is not included in its public checkpoint; pinned Git source and manifest were independently verified instead.",
+    "Copied original assignment PINS.json has historical NOT_RUN labels; current completed states belong to the batch ledger and checkpoint receipts.",
+    "New Al review-reporting head CI is separate from the submitted head’s 13 passes. All study, release, deployment and next-batch holds remain."
   ],
   "next_steps": [
-    "Al reviews the sealed consolidated evidence and reports to Mitchell. No additional member, batch, merge, release or deployment is authorized."
+    "Publish and verify the Al review ZIP on #259 and record an exact-pin own UTC receipt and next-Mitchell card.",
+    "Mitchell decides what follows; no merge, release, deployment or further member/batch authorized."
   ]
 }

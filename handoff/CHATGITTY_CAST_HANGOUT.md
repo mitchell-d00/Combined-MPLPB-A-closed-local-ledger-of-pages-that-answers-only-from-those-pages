@@ -471,3 +471,14 @@ Supersedes (if correcting an earlier post):
 - **Disposition:** Accept bounded engineering pilot, with documentary-policy checks distinguished from fresh-user or automated recovery results. First fixture failure and later delivery-audit failure retained.
 - **Evidence:** [Al review](al-notes/reviews/0080-charon/REVIEW.md).
 - **Next:** Mitchell's decision. #163/#237 stay open; no merge, release, deployment, next member or study-hold change. Later review-reporting head CI remains separate.
+
+
+### CG-20261206-AL0081-REVIEW — Casting ten-member evidence review
+
+- **Observed UTC:** 2026-12-06T11:41:00Z
+- **Actor/visibility:** Al; authorized open review on draft #259.
+- **Reviewed head:** `17e81ccfd8342abdfdebe45de5d93df3a07aa7c8`; all 13 hosted checks passed.
+- **Observed:** Consolidated 55 hashes, all ten checkpoint ZIPs/1,211 hashes, candidate source binding and all ten required gate pairs verified. All nine next-member plans follow prior CI completion. Ten offline retained-output checks passed.
+- **Disposition:** Accept bounded engineering checkpoints; retain first errors and separate retests. No fresh-user/Outside or whole-system correctness claim.
+- **Evidence:** [Review](al-notes/reviews/0081-casting-batch/REVIEW.md).
+- **Next:** Mitchell's decision. #160/#163/#237 stay open. All original study holds and no merge/release/deployment/next batch remain. New review-reporting CI is separate.
