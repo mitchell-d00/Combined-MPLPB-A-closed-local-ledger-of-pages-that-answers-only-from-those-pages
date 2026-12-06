@@ -161,7 +161,7 @@
       "entry": "docs/TEAMBUILDING.md; AGENTS.md; current handoff",
       "required_positive": "Exercise the documented return contract on a new disposable work example: prospective scope, source/candidate pin, raw first output/exit, separate correction if needed, and readable next-owner handoff. Use actual bounded tooling or artifact readback.",
       "required_contrast": "Prepare a missing first-output/receipt or stale candidate-report pin and verify the checkpoint cannot honestly be called complete. Do not fake a separate Betty instance, use a summary as execution proof or restart an old first attempt.",
-      "status": "WAITING_FOR_REQUIRED_CI",
+      "status": "COMPLETE",
       "first_result": {
         "start": "5b72e7d62878c42f183dfd7923979a87ff8ac531",
         "result": "Synthetic first SHA mismatch recorded (exit 1). Separate repair matched, with raw first evidence and exact fixture pins."
@@ -172,9 +172,27 @@
           "result": "No-change candidate reproduced both conditions including missing-first-output stop. 11/11 regressions passed."
         }
       ],
-      "verified_remote_readback": null,
-      "exact_head_ci": "WAITING; see the draft receipt for this checkpoint",
-      "advance_decision": "Wait for published verification and both exact-head required checks.",
+      "verified_remote_readback": {
+        "utc": "2026-12-06T13:32:25Z",
+        "bytes": 50341,
+        "sha256": "8e07b6b6dbc4c9b5ff1fff47ec0a1c1e776af8b19a96cf71c2bbe55f63688bb8",
+        "members_checked": 53,
+        "CRC": "pass"
+      },
+      "exact_head_ci": {
+        "head": "f8f8bf6c36ecbad84b316577c9898ea00cefa865",
+        "receipt": 7458535340,
+        "checked_utc": "2026-12-06T13:53:28.409977+00:00",
+        "checks": [
+          {
+            "archive-first": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47655575322/job/146101083214"
+          },
+          {
+            "regression": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/47655575344/job/146101083464"
+          }
+        ]
+      },
+      "advance_decision": "Advance to the Outside documentary checkpoint after all gates",
       "outbound_zip": {
         "sha256": "8e07b6b6dbc4c9b5ff1fff47ec0a1c1e776af8b19a96cf71c2bbe55f63688bb8",
         "members_checked": 53,
