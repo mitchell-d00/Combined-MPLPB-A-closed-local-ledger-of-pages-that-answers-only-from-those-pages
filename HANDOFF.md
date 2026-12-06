@@ -4,8 +4,8 @@ Last reviewed: 2026-12-06.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `8a68de32cbe9969821b49acdcad98eb7b88d19ef` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `abbc95cbc21cb9b4e9c542441fba7221fd51615f5b0c39de612069dddade2681`.
+Base commit: `301f679a5f62b631d3ae372ff6491a368fb3d209` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f47cd39443f01daf0dfceee1a002957f79f2969acd5e1a8fad63e052d154c4cf`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,47 +15,42 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Give this to Betty
-Run: Casting / user-journeys-01 / Note 0083
-PR URL: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/263
-ZIP URL: https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/ab862d65ee87eba6adb3fe857173bfb2110e47b4/handoff/al-notes/packets/0083/user-journeys-01.zip
-Full commit: ab862d65ee87eba6adb3fe857173bfb2110e47b4
-ZIP path: handoff/al-notes/packets/0083/user-journeys-01.zip
-Expected SHA-256: f2e55ba7c394e5b70397f6f89c2769ad706a7f2220f65f3b3672b91e614a024c
+Give this to Al
+Run: Casting / user-journeys-01 / Note 0083 / consolidated stop review
+PR URL: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/264
+ZIP URL: https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/301f679a5f62b631d3ae372ff6491a368fb3d209/handoff/betty/user-journeys-01/consolidated/user-journeys-01-evidence.zip
+Full commit: 301f679a5f62b631d3ae372ff6491a368fb3d209
+ZIP path: handoff/betty/user-journeys-01/consolidated/user-journeys-01-evidence.zip
+Expected SHA-256: 17faff88332da75f94fe12998ce7ccc71d311175073668d7437376e82c0204b9
 
-Verify the packet and follow HANDOFF-CONTRACT.md.
-Start one new cumulative implementation draft from this exact commit.
+Verify the ZIP and included HANDOFF-CONTRACT.md. Review the eight completed checkpoints and 09-interface-diagnostic.json. Return to Mitchell for a decision on the collection transfer prerequisite. Preserve first outcomes, separate retests, and all holds. Journey 10 stays NOT_RUN. Review only.
 
-Wait for required CI here and at both source pins in PINS.json.
-Stop on required failure. Once gates pass, execute the ten journeys
-strictly in order without intermediate M relay.
-
-Preserve first outcomes and separate retests. Require compatibility,
-exact-head CI and verified published ZIP readback before advancing.
-Stop after ten or at the first unresolved blocker.
-Return one consolidated report and verified ZIP to Al/M.
-
-Preserve all existing holds. Independent user/Outside/BOA evaluation
-stays NOT_RUN. No merge, release, deployment, Site write, external
-repository change, eleventh task or further batch.
+Subsequent user instructions:
+We can push and merge f it’s shipped
+Should we fix 9 and run 10
+Very good 9 shows us where the product upgrades are needed we will call it a day and start 9B in the morning merge what ships today and note 9B, good night Al
 
 ### Implemented scope
 
-- Return eight completed serial journeys and the Journey 9 prerequisite stop on the existing Note 0083 draft.
+- Publish Al retained-evidence review on #264. No product changes, case reruns or new transfer feature.
+- M authorizes merging this reviewed completed work only once final exact-head required checks pass.
+- Record M decision:9B queued for next working day; do not start9B or Journey10 tonight.
 
 ### Validation recorded
 
-- All eight checkpoint ZIPs were published and verified by outer hash, exact inventory, CRC and member hashes. The required checks passed on each exact journey reporting head.
-- At the pinned Journey 8 head, documentation and actual public browser interfaces exposed transcript export and individual supplied-text import. The documented full collection export and restore prerequisite was missing.
+- Outer ZIP/CRC/exact inventory and all48 hashes; eight checkpoints/597 hashes; ten candidate archives/828 Git-bound files; four external archives/81 hashes verified.
+- Eight retained-output audits and seven Journey9 source file pins verified; zero native cases rerun.
+- Eight required CI pairs and seven subsequent plan boundaries verified. Source consolidated head13/13 success; Journey6 non-required D4 upload failure retained.
 
 ### Limitations and blocked checks
 
-- Journey 9 stopped before browser execution. Journey 10 and independent user, Outside and BOA evaluation remain NOT_RUN.
-- The consolidated reporting-only commit has its own readback and hosted CI. All holds remain.
+- Journey9 STOPPED_BEFORE_EXECUTION: no documented validated portable collection backup/restore. Al assignment prerequisite miss acknowledged. Journey10 and independent user/Outside/BOA NOT_RUN.
+- New review-reporting head requires separate CI; publication and merge not yet claimed at this freeze. All other holds remain.
 
 ### Next steps
 
-- Publish and verify the consolidated evidence. Give Al the exact diagnostic handoff for review, then return to Mitchell for a decision.
+- Publish/read back Al review ZIP and own UTC turn; wait for final exact-head required CI, then merge #264 under M direction.
+- 9B — portable collection backup/restore — queued for the next working day. Retain original Journey9 stop and Journey10 NOT_RUN tonight.
 
 ## Use this ZIP in your repository
 
