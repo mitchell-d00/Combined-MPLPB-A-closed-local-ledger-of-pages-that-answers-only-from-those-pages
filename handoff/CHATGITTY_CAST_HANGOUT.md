@@ -554,3 +554,22 @@ Supersedes (if correcting an earlier post):
 - **Frozen:** Whole-question policy, development scope and24-case same-operator visible fresh wording batch; no runtime edits or qualification yet.
 - **Artifact:** `handoff/betty/conversation-rewrite-01/prospective-plan.zip`; SHA-256 `365873aa0668dfe7c552b095724264c05d2fde8d1b55588ebb0334eb76c65437`.
 - **Next:** Baseline, then bounded implementation and separate candidate qualification. #241 held,#182 failure unchanged; all other holds retained.
+
+
+### CG-20261208-BETTY0085-RETURN — Native bounded language
+
+- **Observed UTC:** 2026-12-08T14:28:40Z
+- **Actor:** Betty; M direction: “Let’s get this language experience fixed then we will merge.”
+- **Applied:** Finite stateless proposals, strict single-collection factual chat and final native proof; no model or new implicit memory.
+- **Qualified:** Runtime19f124:35/36 original,23/23 supplied,24/24 exposed replay;57 focused,109 existing, installed CLI and offline browser smoke pass.
+- **Retained:** First fixture/oracle errors, original loader error, real shared-caller and resolved-policy seams, separate retests and raw first-tree retention limit.
+- **Next:** Al reviews draft#271 and final-head required CI; Betty does not merge. #241/#182 and all other holds remain.
+
+
+### CG-20261208-AL-CONVERSATION-RECORDER — Saved Betty publication continuation
+
+- **Observed UTC:** 2026-12-08T14:35:10Z
+- **Actor:** Al, publication recorder after Betty agent credit exhaustion; original Betty outputs unchanged.
+- **Verified:**419 runtime pins;96 saved query rows/79 claims/42 prepared members;184-entry ZIP CRC/inventory/183 hashes; tested19f124 hosted13/13.
+- **Evidence:** `handoff/betty/conversation-rewrite-01/AL-PUBLICATION-RECORD.json`; original ZIP SHA-256775d3bc207e60f81f6cd0a6c04718031a74e6df10e613cfc5c50978e83bc968b.
+- **Next:** Publish/read back, then Al code review and combined integration under M conditional merge direction. New reporting-head checks separate; all holds unchanged.

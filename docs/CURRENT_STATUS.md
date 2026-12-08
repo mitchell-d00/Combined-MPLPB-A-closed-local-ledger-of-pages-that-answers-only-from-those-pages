@@ -47,8 +47,11 @@ executed suites. [Comparison scope](PUBLIC_DESCRIPTION.md)
 **Language draft:** [#271](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/271)
 implements Note0085's finite question proposals and single-collection strict
 factual routing. Its prospective policy/fresh24 and unchanged baseline are
-separate frozen records. Candidate qualification is pending; this is not yet
-merged or deployed, and no general conversation claim is made.
+separate frozen records. Final runtime19f124 matched35/36 original,23/23 supplied and24/24 exposed
+same-operator replay, with57 focused and109 existing checks passing. Installed
+CLI and offline browser smoke passed. Original failures and separate retests
+remain in its evidence; final reporting-head CI is a separate PR receipt. This
+is not yet merged or deployed, and no general conversation claim is made.
 [Interpretation and source boundaries](CONVERSATION_REWRITE.md)
 
 ## How this summary stays current
