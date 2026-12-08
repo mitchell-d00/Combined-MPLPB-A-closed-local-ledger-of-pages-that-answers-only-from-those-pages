@@ -7,9 +7,9 @@ import traceback
 from playwright.async_api import async_playwright
 
 
-async def run(html, output):
+async def run(html, output, setup_url):
     output.mkdir(parents=True,exist_ok=True)
-    report={'scope':'Two isolated Chromium contexts on one machine; local file, offline, no independent participants','network':[],'console':[],'stages':[],'passed':False}
+    report={'scope':'Two isolated Chromium contexts on one machine; localhost HTML setup, then offline before every product operation; no independent participants','network':[],'console':[],'stages':[],'passed':False}
     try:
         async with async_playwright() as p:
             browser=await p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox'])
@@ -18,12 +18,14 @@ async def run(html, output):
                 page=await context.new_page()
                 page.on('console',lambda m:report['console'].append({'context':label,'type':m.type,'text':m.text[:1000]}))
                 page.on('pageerror',lambda e:report['console'].append({'context':label,'error':str(e)}))
-                await page.goto(html.resolve().as_uri(),wait_until='load',timeout=60000)
+                await context.set_offline(False)  # Only the retained localhost HTML setup.
+                await page.goto(setup_url,wait_until='load',timeout=60000)
+                await context.set_offline(True)
                 await page.wait_for_function('typeof MPLPB!=="undefined"',timeout=30000)
                 ready=await page.evaluate('MPLPB.ready()'); assert ready['ok'],ready
                 report['stages'].append({'stage':label+' ready','receipt':ready})
                 return page
-            source=await browser.new_context(accept_downloads=True,offline=True)
+            source=await browser.new_context(accept_downloads=True,offline=False)
             page=await open_page(source,'exporter')
             prepared=await page.evaluate('''async()=>{
               const must=r=>{if(!r.ok)throw Error(JSON.stringify(r));return r.data;};
@@ -53,7 +55,7 @@ async def run(html, output):
             await page.screenshot(path=str(output/'exporter.png'),full_page=True)
             await source.close()  # Exporter is closed before destination exists.
             report['stages'].append({'stage':'exporter closed before restore','members':len(original['content']['files'])})
-            destination=await browser.new_context(accept_downloads=True,offline=True)
+            destination=await browser.new_context(accept_downloads=True,offline=False)
             page=await open_page(destination,'restorer')
             await page.evaluate('''()=>{document.querySelector('[data-view="explore"]').click();document.querySelector('#collection-workshop').open=true;document.querySelector('#collection-backup').open=true;}''')
             await page.locator('#collection-backup-file').set_input_files(output/'downloaded-backup.json')
@@ -90,7 +92,7 @@ async def run(html, output):
             assert reopened['backup']['ok'] and reopened['backup']['data']==original,'Reopened durable backup differs'
             (output/'reopened.json').write_text(json.dumps(reopened,ensure_ascii=False,indent=2)+'\n')
             report['stages'].append({'stage':'new page and worker reopened durable destination','passed':True})
-            assert not [r for r in report['network'] if r['url'].startswith(('http:','https:'))], 'Unexpected network request'
+            assert not [r for r in report['network'] if r['url'].startswith(('http:','https:')) and not r['url'].startswith(setup_url.rsplit('/',1)[0]+'/')], 'Unexpected external network request'
             await destination.close(); await browser.close()
             report['passed']=True
     except BaseException as exc:
@@ -100,5 +102,5 @@ async def run(html, output):
         (output/'browser-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('html',type=Path);parser.add_argument('output',type=Path);args=parser.parse_args()
-    asyncio.run(run(args.html,args.output))
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('html',type=Path);parser.add_argument('output',type=Path);parser.add_argument('--setup-url',required=True);args=parser.parse_args()
+    asyncio.run(run(args.html,args.output,args.setup_url))

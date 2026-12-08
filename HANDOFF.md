@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `bc2020f0d362530f1326c9d6a2889a58cf852b58` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `88fdc51f5a3e88be7898dddb27087f6a2cf3f4a83f6aefb5bf3fc96e52d062ec`.
+Base commit: `232aab0af6b155d479fbe3303b0a4fa7ea3d76e4` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `55b41467d937d2e300b3c256e6151fd749212338098c228316421a89a09f3cc4`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -27,20 +27,24 @@ Note * Leave #182’s failure preserved for a later focused experiment.
 
 ### Validation recorded
 
-- First extracted candidate bc2020f0d matched22/24 native cases. Original first failures and invalid-location setup run retained; no regrade.
-- Original ordinary color question is refused by unchanged reader. Prospective retest preserves that and adds explicit record-field positive, inspected during diagnosis.
-- First scoped archive omitted LICENSE, preventing standalone build before browser execution; original log retained. Next archive includes LICENSE.
+- First extracted candidatebc2020f matched22/24. Original failures and invalid-location/scoped-archive/permission setup attempts retained; no regrade or silent workflow rerun.
+- Separate candidate232aab0af passed25/25 corrected native controls; original ordinary-color-question refusal retained, known explicit-record-field positive separately tested.
+- Full tracked archive verified SHA/CRC/inventory/78506 member hashes, extracted before testing and all78506 source hashes unchanged afterward.
+- Actual standalone UI export, closed exporter, separate fresh browser context offline restore, exact backup/citation/refusal/reopen passed after localhost setup. File:// administrator-policy stop retained.
+- 60/60 affected existing Python tests, real native HTTP routes/readback/collision, existing JavaScript API, UI script/transport and full WebAssembly checks passed.
+- Separate saved-evidence verifier recomputed10 original member hashes and checked original/restored/reopened equality.
 
 ### Limitations and blocked checks
 
-- No passing feature claim before first qualification. No independent participants or new blind relay.
-- No power-loss or arbitrary external-writer durability; native checksum integrity is not authenticity or source truth.
-- Original plan did not pass. Two test instrumentation corrections and one known supported positive are separate retest; no reader repair or independent evaluation.
+- First plan remains22/24; no ordinary-question grammar repair, unseen evaluation or independent participants.
+- One source collection only; no global chats/workspaces/credentials/other collection backup. Quiescent single-operation snapshot, not external-writer or power-loss durability.
+- Cloudfile:// browser setup blocked by administrator; successful actual browser run used separately recorded localhost setup then offline operations.
+- Required archive-first/regression at implementation and final reporting head remain separate CI observations. No merge/release/deploy/Journey10 or held-study change.
 
 ### Next steps
 
-- Commit/archive/extract candidate, execute frozen first cases and affected regression; preserve all first failures separately from repairs.
-- Publish verified evidence and exact-head required CI in draft #267; return to Al/M. No merge/release/deploy.
+- Publish exact evidence ZIP and verify remote bytes, CRC and all member hashes; finish exact reporting-head required CI observations.
+- Betty returns evidence to Al/M on #267 with own UTC/Imp receipt. Preserve all holds; M decides any next work.
 
 ## Use this ZIP in your repository
 

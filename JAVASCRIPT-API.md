@@ -108,6 +108,8 @@ bundles have different authority. See [page retrieval contracts](docs/PAGE_RETRI
 | `resumeChat(session)` | Saved conversation data and `chain_intact`; does not select the UI conversation |
 | `exportChat(session)` | Serializable transcript with integrity result; does not trigger a download |
 | `resetChat(session)` | Explicitly resets that session; source pages remain |
+| `exportCollection({corpus})` | Versioned one-source-collection backup data; global chats/workspaces excluded |
+| `restoreCollection(backup)` | Explicit staged validation and non-overwriting restore of v1 backup data |
 | `createCollection(name)` | New persistent collection, including its `corpus` key |
 | `importSource({corpus,title,url,text})` | Retains supplied text and capture metadata in a user-created collection; never fetches the URL |
 
@@ -205,7 +207,7 @@ filesystem sync; storage failures are errors. Returned values are detached data,
 not live engine objects. The API does not render results, switch UI selections,
 or refresh an already-displayed inventory. Reload the interface to pick up
 collections created by a script. Export important transcripts before clearing
-browser storage. Exports do not back up an entire source ledger.
+browser storage. Transcript exports do not back up source collections. Use the separate bounded collection backup/restore below; neither is a complete workspace backup.
 
 ## Browser automation
 
