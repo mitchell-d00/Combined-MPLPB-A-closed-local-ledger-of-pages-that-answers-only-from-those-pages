@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a0d52efa80e8b766fe5cac67c0760e3e2d37fb14` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `afe28b8b1abd5e96b111d8d086bafb275ae0444ae711db77d8c96d2d80bd874f`.
+Base commit: `7775a3ffca81a75f7c85fef960a0540b02d5df2a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `1d6f2c283b9b462729c6eb7bd905edcc57910c994680c21767ee2c0044d92f01`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,10 +19,9 @@ Let’s do that — Note0085 / conversation-rewrite-01
 
 ### Implemented scope
 
-- Betty verifies assignment038426f8 packet and all11 source pins; reuses clean9B checkout on a new branch.
-- Freeze prospective whole-question policy,24-case visible same-operator fresh batch and plan before runtime changes.
-- Freeze complete baseline/candidate grading harness before any baseline or runtime edits.
-- Retain unchanged baseline from extracted a0d52e and prospectively distinguish lexical ambiguity from verified contradiction before implementation.
+- Implement declared stateless source-name/field rewriting and strict factual single-collection chat routing under Note0085.
+- Original-first supported/partial/source-proved conflicts preserved; native eligibility/source proof and final fresh validation unchanged in authority.
+- Preserve baseline and prospective policy/fresh24; freeze candidate before first qualification.
 
 ### Validation recorded
 
@@ -31,16 +30,17 @@ Let’s do that — Note0085 / conversation-rewrite-01
 - No baseline or feature qualification executed; no runtime source changed.
 - Baseline external oracle14/36 and10/23 reproduced; structured13/36 and9/23; fresh8/24,development5/9,chat4/7.
 - Zero network calls; original source bytes unchanged.
+- New runtime files compile. No candidate qualification or new test execution yet.
 
 ### Limitations and blocked checks
 
-- Not independent or blinded. Conversation feature NOT_RUN and not implemented.
-- Assignment hosted checks pending, no failure observed at last read.
+- Candidate not yet qualified; same-operator, not independent or blinded.
+- No new implicit memory/prose/model inference, CLI verbosity, release/deploy/merge/Journey10. All holds remain.
 
 ### Next steps
 
-- Publish/read back prospective packet and own acknowledgment.
-- Freeze baseline harness, retain actual original outcomes, then implement bounded native rewriting/factual routing. All holds remain; no merge/release/deploy/Journey10.
+- Archive committed candidate and verify exact bytes/CRC/inventory before qualification.
+- Retain first outcomes and any setup error; final exact-head required CI and published readback required before acceptance.
 
 ## Use this ZIP in your repository
 

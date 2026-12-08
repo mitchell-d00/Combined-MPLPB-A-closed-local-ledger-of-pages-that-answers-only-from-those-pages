@@ -1,6 +1,6 @@
 # MPLPB local JavaScript API · v1.0.0
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-08.
 
 [Full-system AI review procedure](docs/SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
@@ -335,3 +335,15 @@ A complete source-recorded arrangement does not establish delivery or execution.
 source support succeeds. See [current status](docs/CURRENT_STATUS.md) and the
 [solo workflow](docs/SOLO_RESEARCH_WORKFLOW.md); historical truth, candidate
 interpretation and quotation fidelity remain separate.
+
+## Finite factual wording in the native draft
+
+Note0085's native draft adds `answer_contract.question_normalization` metadata
+for a complete declared question rewrite: original/canonical question, eligible
+record bindings, explicit rules and `normalization_is_evidence: false`. The
+native checker still supplies every value, source conflict and exact citation.
+The selected-collection factual chat path uses that same checker and revalidates
+its original question at return. Zero-loaded chat, reference/browse modes and
+explicit context remain separate. See [bounded wording guide](docs/CONVERSATION_REWRITE.md)
+and [draft#271](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/271)
+for qualification status; no deployed browser change is claimed here.
