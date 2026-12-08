@@ -233,6 +233,8 @@ async def dispatch(url, data=None):
                     return app.chat(data)
                 finally: W.request = original
             result=app.chat(data)
+            if result['response'].get('factual_followup'):
+                return result
             planned_query=result['response'].get('language_plan',{}).get('acquisition',{}).get('query')
             request=(None,planned_query) if planned_query else None
             # One bounded fallback per user turn. Ordinary social text is never searched.

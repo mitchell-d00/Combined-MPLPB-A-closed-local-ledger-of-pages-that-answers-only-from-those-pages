@@ -29,9 +29,17 @@ This source tree includes the reviewed feature. Deployment is established by
 the exact merged-revision Pages receipt, separately from source availability. Original Journey 9
 remains `STOPPED_BEFORE_EXECUTION`; Journey 10 remains `NOT_RUN`.
 
-**Concise CLI candidate:** Default text for `ask`, `candidates` and `narrate`
-keeps the result and its evidence. Use `--verbose` for extended explanations.
-JSON contracts and reader behavior are unchanged. This change is for draft review.
+**Concise CLI shipped:** [#273](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/273)
+merged at `e6c9ab9d1813741a819e48c877549ffe3c8d5d44`. Default text for
+`ask`, `candidates` and `narrate` keeps the result and its evidence.
+Use `--verbose` for extended explanations. JSON contracts and reader
+behavior are unchanged. Its [post-merge Pages run](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/48114610986)
+succeeded.
+
+**Bounded follow-up draft:** [#274](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/274)
+adds one-turn Sunday opening and closing questions in one selected chat
+collection. The expanded question and fresh native proof are separate from
+the prior turn's interpretation context. See the [conversation guide](CONVERSATION_REWRITE.md#sunday-follow-ups-in-one-selected-chat).
 
 **Reader and conversation limits:** Strict Ask verifies supported question
 forms against eligible source bytes; unsupported phrasing can miss an existing

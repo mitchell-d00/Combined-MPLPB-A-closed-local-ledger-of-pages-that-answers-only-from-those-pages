@@ -101,6 +101,14 @@ The canonical notes publication is pinned at
 `ad12821a36d15836501f4c016f98ab4282844c20`. This main-based infrastructure
 copy imports public coordination only, not Betty's lab code or experiments.
 
-## Current 9B assignment
+## Retained 9B assignment
 
 [Note 0084](0084-portable-collection-backup-restore.md) assigns ordinary portable source-collection backup/restore development to Betty. #241 stays held, #182 keeps its first failure and Journey10 stays NOT_RUN. Follow the pinned packet and existing shared handoff contract.
+
+## Current Betty development assignment — 2026-12-08
+
+9B, finite conversation rewriting and onboarding updates merged through #272. Concise CLI output and the documentation correction merged through #273 at `e6c9ab9d1813741a819e48c877549ffe3c8d5d44`. Historical first outcomes and separate retests remain unchanged.
+
+[Note 0087: bounded factual follow-ups](0087-bounded-factual-followups.md) assigns one selected collection, one session and one verified subject/field to Betty under Mitchell's direction. Context interprets a request; fresh native proof alone supports its answer. Freeze the prospective policy, baseline and visible same-operator fresh batch before implementation. New feature execution remains NOT_RUN at assignment publication; no acknowledgement or running session is inferred.
+
+[Assignment packet](packets/0087/bounded-followups-01-assignment.zip). Al remains reviewer; Betty implements and reports; Mitchell directs and relays. All existing holds remain.

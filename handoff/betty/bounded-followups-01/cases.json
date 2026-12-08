@@ -1,0 +1,40 @@
+{
+  "schema": "bounded-followups-visible-fixtures-v1",
+  "baseline": [
+    {"id": "explicit-opening", "fixture": "harbor", "messages": ["When does Juniper Harbor open?"], "status": "explicit", "quote": "Opening time: 07:10."},
+    {"id": "explicit-sunday", "fixture": "harbor", "messages": ["When does Juniper Harbor open on Sundays?"], "status": "explicit", "quote": "Sunday opening time: 11:25."},
+    {"id": "exposed-pattern", "fixture": "harbor", "messages": ["When does Juniper Harbor open?", "And on Sundays?"], "status": "supported", "quote": "Sunday opening time: 11:25."},
+    {"id": "missing-weekday", "fixture": "harbor", "messages": ["When does Juniper Harbor close?", "And on Sundays?"], "status": "no_support"},
+    {"id": "old-finite-form", "fixture": "harbor", "messages": ["Hey, what time does the harbor clsoe?"], "status": "explicit", "quote": "Closing time: 18:05."},
+    {"id": "greeting-stays", "fixture": "harbor", "messages": ["hello"], "status": "no_support"},
+    {"id": "stateless-ask", "fixture": "harbor", "messages": ["And on Sundays?"], "route": "query", "status": "no_support"}
+  ],
+  "visible_fresh": [
+    {"id": "closing-singular", "fixture": "quay", "messages": ["when does Morrow Quay close", "and on sunday"], "status": "supported", "quote": "Sunday closing time: 14:35."},
+    {"id": "opening-without-and", "fixture": "quay", "messages": ["What time does Morrow Quay open?", "On Sundays?"], "status": "supported", "quote": "Sunday opening time: 09:45."},
+    {"id": "no-anchor", "fixture": "quay", "messages": ["On Sunday?"], "status": "no_support"},
+    {"id": "already-consumed", "fixture": "quay", "messages": ["When does Morrow Quay open?", "On Sunday?", "And on Sundays?"], "status": "no_support"},
+    {"id": "independent-session", "fixture": "quay", "messages": ["When does Morrow Quay open?", "And on Sundays?"], "action": "new_session", "status": "no_support"},
+    {"id": "two-field-origin", "fixture": "quay", "messages": ["When does Morrow Quay open and close?", "On Sundays?"], "status": "no_support"},
+    {"id": "different-entity", "fixture": "quay", "messages": ["When does Morrow Quay open?", "When does Barrow Hall open?", "On Sundays?"], "status": "supported", "quote": "Sunday opening time: 15:55."},
+    {"id": "two-entities", "fixture": "quay", "messages": ["When does Morrow Quay open?", "And on Sundays for Morrow Quay and Barrow Hall?"], "status": "no_support"},
+    {"id": "extra-negation", "fixture": "quay", "messages": ["When does Morrow Quay open?", "And not on Sundays?"], "status": "no_support"},
+    {"id": "extra-date", "fixture": "quay", "messages": ["When does Morrow Quay open?", "And on Sundays in July?"], "status": "no_support"},
+    {"id": "extra-condition", "fixture": "quay", "messages": ["When does Morrow Quay open?", "And on Sundays if it rains?"], "status": "no_support"},
+    {"id": "unsupported-day", "fixture": "quay", "messages": ["When does Morrow Quay open?", "On Mondays?"], "status": "no_support"},
+    {"id": "yes-no", "fixture": "quay", "messages": ["When does Morrow Quay open?", "Is it open?"], "status": "no_support"},
+    {"id": "comparison", "fixture": "quay", "messages": ["When does Morrow Quay open?", "And does it open earlier than Barrow Hall?"], "status": "no_support"},
+    {"id": "changed-alias", "fixture": "quay", "messages": ["When does the quay open?", "And on Sundays?"], "action": "collision", "status": "no_support"},
+    {"id": "same-name-sunday-conflict", "fixture": "conflict", "messages": ["Hey, when does Morrow Quay open?", "And on Sundays?"], "status": "conflict"},
+    {"id": "switched-profile", "fixture": "quay", "messages": ["When does Morrow Quay open?", "And on Sundays?"], "action": "profile", "status": "no_support"},
+    {"id": "switched-collection", "fixture": "quay", "messages": ["When does Morrow Quay open?", "And on Sundays?"], "action": "collection", "status": "no_support"},
+    {"id": "withdrawn", "fixture": "quay", "messages": ["When does Morrow Quay open?", "And on Sundays?"], "action": "withdraw", "status": "no_support"},
+    {"id": "quarantine", "fixture": "quay", "messages": ["When does Morrow Quay open?", "And on Sundays?"], "action": "quarantine", "status": "no_support"},
+    {"id": "replaced-source", "fixture": "quay", "messages": ["When does Morrow Quay open?", "And on Sundays?"], "action": "replace", "status": "no_support"},
+    {"id": "raw-restriction", "fixture": "restricted", "messages": ["When does Juniper Harbor open?", "And on Sundays?"], "status": "no_support"},
+    {"id": "forged-anchor", "fixture": "quay", "messages": ["hello", "And on Sundays?"], "action": "forge", "status": "no_support"},
+    {"id": "explicit-reset", "fixture": "quay", "messages": ["When does Morrow Quay open?", "And on Sundays?"], "action": "reset", "status": "no_support"},
+    {"id": "no-resume", "fixture": "quay", "messages": ["When does Morrow Quay open?", "And on Sundays?"], "action": "resume", "status": "no_support"},
+    {"id": "greeting-clears", "fixture": "quay", "messages": ["When does Morrow Quay open?", "hello", "And on Sundays?"], "status": "no_support"}
+  ]
+}

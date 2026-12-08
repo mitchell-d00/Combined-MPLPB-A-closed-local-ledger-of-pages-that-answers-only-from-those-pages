@@ -62,6 +62,7 @@ class App:
         self.session_store = SessionStore(session_path or (Path(topic_base).resolve() / 'session-save.json' if topic_base else ROOT / 'local/sessions/state.json'))
         self.sessions = self.session_store.load()
         self.free_sessions = {}
+        self.factual_anchors = {}
         self.collections = ExplorationStore(self.topics.base.parent / 'collections')
         self.corpora = {
             'canned': ('Patch canned · uneven names', ROOT / 'examples/patch-canned'),
@@ -220,10 +221,13 @@ class App:
             previous = self.sessions
             updated = {sid: s for sid, s in self.sessions.items() if s['corpus'] not in keys}
             self.session_store.save(updated); self.sessions = updated
-            try: return self.collections.reset_many(keys,previous)
+            try: result = self.collections.reset_many(keys,previous)
             except Exception:
                 self.session_store.save(previous); self.sessions = previous
                 raise
+            for sid in previous.keys() - updated.keys():
+                self.factual_anchors.pop(sid, None)
+            return result
 
     def topic_store(self, corpus):
         return self.collections.topics(corpus) if isinstance(corpus, str) and corpus.startswith('mind-') else self.topics
@@ -373,13 +377,17 @@ class App:
                 self.free_sessions.pop(data.get('session'),None)
                 data=dict(data,session=None,off_record=False)
             elif FC.active(data):
-                return FC.respond(self,data)
+                result = FC.respond(self,data)
+                if isinstance(data.get('session'), str):
+                    self.factual_anchors.pop(data['session'], None)
+                return result
             sid = data.get('session')
             if sid:
                 if sid not in self.sessions:
                     raise ValueError('Chat session expired; start a new chat')
                 session = copy.deepcopy(self.sessions[sid])
                 if session['corpus'] != corpus or session['profile'] != profile:
+                    self.factual_anchors.pop(sid, None)
                     session['context'] = None
                     session.get('mind',{}).pop('procedure_selector',None)
                     session.get('mind',{}).pop('procedure_pending',None)
@@ -415,8 +423,15 @@ class App:
             from tools import library_chat as LC
             if not original_message.casefold().startswith(('library choose ','library choices ')):
                 session['mind'].pop('library_pending',None)
-            from tools import factual_chat
+            from tools import factual_chat, factual_followup
+            request_sid = sid
+            prior_frame = factual_followup.frame(self.sessions.get(request_sid))
+            if data.get('reset_factual_context') is True:
+                self.factual_anchors.pop(request_sid, None)
+            anchor = copy.deepcopy(self.factual_anchors.get(request_sid))
             environment_result=factual_chat.handle(self,data,session,original_message,corpus,profile)
+            if environment_result is None:
+                environment_result = factual_followup.handle(self, data, session, corpus, profile, original_message, anchor)
             if environment_result is None:
                 environment_result=LC.handle(self,original_message,session,profile)
             if environment_result is None:
@@ -519,7 +534,12 @@ class App:
             result=LP.finish(result,language_request,session['mind'],len(session['log'])+1)
             result=CC.finish(interpretation,result,session)
             from tools.response_validation import validate_response
-            result=validate_response(self,result,profile,corpus,approved_message)
+            turn = (request_sid, data, session, corpus, profile, original_message, anchor, prior_frame)
+            result=validate_response(self,result,profile,corpus,approved_message,followup_turn=turn)
+            try:
+                next_anchor = factual_followup.seed(self, data, session, corpus, profile, original_message, result)
+            except (OSError, ValueError):
+                next_anchor = None
             M.record(session.setdefault('mind', {'notes': []}), result)
             result['question_frame']=E.IC.PF.frame(message)
             payload = {'question': original_message, 'corpus': corpus, 'profile': profile, 'response': result}
@@ -567,10 +587,18 @@ class App:
             payload['construction_sha256'] = hashlib.sha256(Path(N.__file__).read_bytes()).hexdigest()
             payload['social_chat_version'] = S.VERSION
             payload['social_chat_sha256'] = hashlib.sha256(Path(S.__file__).read_bytes()).hexdigest()
+            # A successful build can select a new destination session. The
+            # original saved session must still match the frame we started with.
+            if factual_followup.frame(self.sessions.get(request_sid)) != prior_frame:
+                self.factual_anchors.pop(request_sid, None)
+                raise ValueError('The chat session changed before delivery. Ask the full question again.')
             entry = C.log_turn(session['log'], payload)
             updated = dict(self.sessions, **{sid: session})
             self.session_store.save(updated)
             self.sessions = updated
+            self.factual_anchors.pop(request_sid, None)
+            if next_anchor is not None:
+                self.factual_anchors[sid] = next_anchor
             return {'session': sid, 'corpus': corpus, 'profile': profile, 'response': result,
                     'turn': entry['index'], 'turn_sha256': entry['sha256'],
                     'mind': {'notes': list(session['mind']['notes']), 'context': session['context']},
@@ -593,6 +621,7 @@ class App:
             updated.pop(data.get('session'), None)
             self.session_store.save(updated)
             self.sessions = updated
+            self.factual_anchors.pop(data.get('session'), None)
         return {'reset': True}
 
     def resume_chat(self, data):
@@ -601,6 +630,7 @@ class App:
             if sid not in self.sessions:
                 raise ValueError('Saved session unavailable. Nothing was automatically restarted.')
             session = self.sessions[sid]
+            self.factual_anchors.pop(sid, None)
             return {'session': sid, 'corpus': session['corpus'], 'profile': session['profile'],
                     'context': session['context'], 'notes': list(session.get('mind', {}).get('notes', [])),
                     'turns': copy.deepcopy(session['log']), 'chain_intact': C.verify_log(session['log'])}

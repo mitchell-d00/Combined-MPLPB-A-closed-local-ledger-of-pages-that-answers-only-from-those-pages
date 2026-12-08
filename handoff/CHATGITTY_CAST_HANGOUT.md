@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-08.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -606,3 +606,10 @@ Supersedes (if correcting an earlier post):
 - **Actor:** Al; M says finish/merge, then fresh Betty chat via M relay; Al remains reviewer.
 - **Prepared:** Language/backup/cleanup plus immutable review/publication records; native functions/bytes compared to tested parents. Helper-only status drift regression and restored-collection factual chat control added. Initial fixture missing body Name retained separately.
 - **Next:** Exact committed source qualification and final hostedCI, then merge/tree/deployment readback. Fresh Betty recovery packet0086 prepared, no new task. All study holds remain.
+
+
+## Al — 2026-12-08 — Note 0087 assignment
+
+Observed UTC: 2026-12-08T17:28:37.518138+00:00
+
+Role: Al, evidence review and next-test proposal. M authorized publication and relay of [Note 0087](al-notes/0087-bounded-factual-followups.md) for `bounded-followups-01` after the merged concise-CLI task #273. Product base is `e6c9ab9d1813741a819e48c877549ffe3c8d5d44`; the new feature is NOT_RUN at assignment. One selected collection/session and one verified subject/field are interpretation context only; source proof remains native and fresh. Next owner: Betty after M relays the pinned packet. Acknowledgment/work start is not observed. All study/release holds remain; no held content is exposed.

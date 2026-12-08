@@ -1,6 +1,7 @@
 """Single-selected-collection factual routing; no new contextual inference."""
 import re
 from mplpb_answers import conversation_rewrite as N
+from tools.factual_followup import selected
 
 VERSION = 'strict-factual-chat-v1'
 
@@ -8,14 +9,13 @@ VERSION = 'strict-factual-chat-v1'
 def handle(app, data, session, message, corpus, profile):
     if re.match(r'^(?:(?:topic|search|find|import|remember|forget|clear|load|reference|dictionary|synonyms|thesaurus)\b|library (?:choose|choices|browse|ask)\b)', message.strip(), re.I):
         return None
-    environment = session.get('environment')
-    if data.get('default_chat') and not environment:
-        return None
-    if environment and (environment.get('mode') != 'focus' or environment.get('corpora') != [corpus]):
-        return None
-    if not N.recognizes(message):
+    if not selected(data, session, corpus) or not N.recognizes(message):
         return None
     result = app.query({'corpus': corpus, 'profile': profile, 'question': message, 'mode': 'supported'})
+    return reply(result, session, message, corpus)
+
+
+def reply(result, session, message, corpus):
     reader = result['reader']
     contract = reader.get('answer_contract', {})
     if not contract:
