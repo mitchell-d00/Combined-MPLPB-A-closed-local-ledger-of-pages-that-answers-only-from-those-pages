@@ -27,6 +27,8 @@ def browser_code_pins():
 # Reviewed releases with unchanged capture/transport semantics. These hashes are
 # compatibility declarations, never proof of authorship or source truth.
 COMPATIBLE_CAPTURE_ADAPTERS = {
+    # Collection backup routes do not change capture/transport semantics.
+    '2d57907d7651e149c955d7682e9eca0144da28abcd3038b6fbca139891bc5bcd': '292e643b7dc1428fb25ed9fa46847205872c195e',
     'b101ec88849d8a09e8d554fc97c9b60bd48482062343033227c0304acdf9a8c5': '11b9007074e9cf8a19f7f1a7b9c2554ec4249687',
     '4e37d980e56f1a0681860b7cf2fd5be671e3864d261e8f5d30cbcf1b94be8918': "00b2dcf7acada5526520c517a2ba346d3adbf210",
     "210311922a9bf8e48a891f6cbb5229ff2e233c02bcc53a5ab44263138f5f6d33": "1cfb8ad34cd268683601de9e8798d5b020296e34",
@@ -155,6 +157,7 @@ async def dispatch(url, data=None):
             return app.collections.add(data.get('corpus'), data.get('title'), target, body, raw=raw, transport='browser-cors-fetch-v1')
         operations = {'/api/retrieve': app.retrieve, '/api/query': app.query, '/api/chat/resume': app.resume_chat,
                       '/api/collections/reset-many': app.reset_collections,
+                      '/api/collections/export': app.export_collection, '/api/collections/restore': app.restore_collection,
                       '/api/collections/create': app.create_collection, '/api/collections/reset': app.reset_collection, '/api/source/import': app.import_source,
                       '/api/sorter/preview': app.sort_sources,
                       '/api/chat/reset': app.reset_chat, '/api/chat/export': app.export_chat}

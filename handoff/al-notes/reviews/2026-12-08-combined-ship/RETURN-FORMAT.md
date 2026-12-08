@@ -1,0 +1,1 @@
+Return to M: final exact combined-headCI and merge/tree/deployment observations; literal fresh Betty starter pin/path/SHA for M relay. Al remains Al. Keep all held experiments and original results. New Betty recovers and reports readiness, no automatic next job. Follow included contract.

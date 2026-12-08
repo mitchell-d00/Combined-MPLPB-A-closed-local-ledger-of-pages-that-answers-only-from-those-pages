@@ -1,0 +1,25 @@
+{
+  "observed_at": "2026-12-08T05:52:27Z",
+  "role": "Al \u2014 assignment preparation",
+  "base": "292e643b7dc1428fb25ed9fa46847205872c195e",
+  "source_review": [
+    "Read collection index/raw capture/sealed page verification, topic-history storage, host/standalone routes and existing collection isolation/rollback tests.",
+    "Current API has individual text import and transcript export; current docs explicitly lack portable source-collection backup/restore.",
+    "Fresh main rule read requires strict archive-first/regression, app15368."
+  ],
+  "implementation": "NOT_STARTED",
+  "qualification": "NOT_RUN",
+  "notes": [
+    "An initial file-inventory inspection used the Nabu checkout instead of the product checkout; corrected before any feature implementation or qualification. No native case ran.",
+    "Cloud execution was briefly unavailable during startup; current runtime reports running and the isolated assignment checkout opened."
+  ],
+  "site_issue": "Nabu curated main turn card is static while Imp receipt footer refreshes; a separate scoped Al Site fix will reconcile display using verified receipts.",
+  "first_document_audit": {
+    "result": "Unclassified or removed documents: handoff/al-notes/packets/0084/USER-INSTRUCTION.txt",
+    "correction": "Classify frozen instruction text as historical with its exact hash before repeating the audit. No native case executed."
+  },
+  "second_document_audit": {
+    "result": "Missing, duplicate or stale review marker: HANDOFF.md",
+    "correction": "Explicitly mark the newly generated December8 handoff reviewed on December8 in the documentation catalog. Preserve unrelated dates."
+  }
+}

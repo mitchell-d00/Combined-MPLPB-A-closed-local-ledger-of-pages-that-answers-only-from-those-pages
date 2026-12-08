@@ -1,0 +1,35 @@
+AssertionError [ERR_ASSERTION]: Traceback (most recent call last):
+  File "/workspace/casting-9b-work/retest-extracted/tools/replay_report_pins.py", line 80, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/casting-9b-work/retest-extracted/tools/replay_report_pins.py", line 16, in main
+    raw = args.fixtures.read_bytes()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'evaluation/report-pins/2026-11-25/fixtures.json'
+
+
+1 !== 0
+
+    at checkFrozenReportPins (/workspace/casting-9b-work/retest-extracted/tests/javascript-api.cjs:125:10)
+    at tests (/workspace/casting-9b-work/retest-extracted/tests/javascript-api.cjs:129:2)
+    at Object.<anonymous> (/workspace/casting-9b-work/retest-extracted/tests/javascript-api.cjs:279:1)
+    at Module._compile (node:internal/modules/cjs/loader:1929:14)
+    at Object..js (node:internal/modules/cjs/loader:2060:10)
+    at Module.load (node:internal/modules/cjs/loader:1651:32)
+    at Module._load (node:internal/modules/cjs/loader:1443:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 1,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

@@ -1,9 +1,82 @@
 # Current implementation and evidence status
 
-Last reviewed: 2026-11-28.
+Last reviewed: 2026-12-08.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
+
+## Current checkpoint · 2026-12-08
+
+This source tree combines the reviewed language work, one-collection backup/restore,
+README/status cleanup and retained publication/review records. Required checks and
+post-merge deployment are tied to their exact Git revision in GitHub, not inferred
+from this summary. Earlier first outcomes retain their own pins.
+
+**Previous published checkpoint:** [#264](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/264)
+merged at `292e643b7dc1428fb25ed9fa46847205872c195e` on December 6.
+It includes the reviewed cast batches and eight completed user journeys, plus
+full-system review guidance. The integrated candidate passed all 13 checks;
+the merge's subsequent Pages deployment passed. These are retained checks,
+not a claim that this documentation update reran those experiments.
+
+**Included source-collection backup/restore:** [#267](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/267)
+at `9bff71ff76e65ea81cff9db2c91eb9563ece74bc` adds one-source-collection
+backup and validated restore. Its original 22/24 result remains; a separate
+corrected developer retest passed 25/25. The final draft passed 13/13 checks.
+Al verified the ZIP, saved transfer evidence and runtime pins in
+[review #269](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/269).
+This source tree includes the reviewed feature. Deployment is established by
+the exact merged-revision Pages receipt, separately from source availability. Original Journey 9
+remains `STOPPED_BEFORE_EXECUTION`; Journey 10 remains `NOT_RUN`.
+
+**Reader and conversation limits:** Strict Ask verifies supported question
+forms against eligible source bytes; unsupported phrasing can miss an existing
+fact. The supplied external conversation prototype reproduced 35/36 tuned and
+20/23 supplied held-out outcomes on main. A new withdrawn-page false-ambiguity
+case is retained in #269. That wrapper is not integrated, and those scores do
+not establish general conversation or independent semantic coverage.
+
+**Public hub:** Nabu version 44 now derives its main turn card and footer from
+the same validated public Imp receipts. [Publication receipt #268](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/268)
+records live verification. The older curated checkpoint is dated history;
+receipts do not establish live sessions or infer the next owner.
+
+**Holds and scoped failures:** #241's live Mnemosyne packets, judging and
+reveal remain held. #182's Eyes Open loss of four retained evidence spans is
+preserved, with no repair or rerun assigned. Original Mnemosyne/Charon closures,
+r1 stops and Asclepius Turns 12–14 `NOT_RUN` remain. Frozen cast/user-journey independent user/Outside/BOA evaluations
+and human onboarding remain `NOT_RUN`. Native OOCC/CAD execution is `NOT_RUN`
+because no runnable native system was supplied; the public instruction arm
+was tested separately. That native-system label does not describe MPLPB's
+executed suites. [Comparison scope](PUBLIC_DESCRIPTION.md)
+
+**Included bounded language experience:** [#271](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/271)
+implements Note0085's finite question proposals and single-collection strict
+factual routing. Its prospective policy/fresh24 and unchanged baseline are
+separate frozen records. Final runtime19f124 matched35/36 original,23/23 supplied and24/24 exposed
+same-operator replay, with57 focused and109 existing checks passing. Installed
+CLI and offline browser smoke passed. Original failures and separate retests
+remain in its evidence; final reporting-head CI is a separate PR receipt. This
+source tree contains the implementation; the exact merged-revision Pages receipt
+records deployment separately. No general conversation claim is made.
+[Interpretation and source boundaries](CONVERSATION_REWRITE.md)
+
+## How this summary stays current
+
+CI checks a recorded product-input snapshot and this summary's bytes through
+`python -m test_tools.status_freshness`. Changed product files, additions or
+removals require an explicit review and a refreshed record. A review date alone
+cannot conceal drift. After reviewing the text, use
+`python -m test_tools.status_freshness --record-review YYYY-MM-DD`.
+The gate works from tracked source and extracted handoff archives. It checks
+synchronization of declared inputs, not whether the prose is complete or true;
+new public receipts and pending PRs still require human review. Unchanged
+snapshots do not expire just because time passes. [Gate details](REPOSITORY_INFRASTRUCTURE.md)
+
+## Historical checkpoints below
+
+The entries below retain their original dates, conditions, measurements and
+then-pending decisions. Use the current checkpoint above for present disposition.
 
 ## FRUS reader checkpoints · 2026-11-28
 

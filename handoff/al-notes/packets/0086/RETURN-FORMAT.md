@@ -1,0 +1,1 @@
+Return to M/Al: exact source/ZIP verification, reviewed scope and literal role, merged/deployed receipt checks, capabilities/blockers and readiness. Recovery only; no new feature/test/merge/release authority. Follow included shared contract.

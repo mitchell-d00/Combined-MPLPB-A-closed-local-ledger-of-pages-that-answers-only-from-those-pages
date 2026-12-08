@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/workspace/casting-9b-work/first-extracted/tools/build_browser_runtime.py", line 123, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/casting-9b-work/first-extracted/tools/build_browser_runtime.py", line 114, in main
+    result = build(args.core_archive, args.output)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/casting-9b-work/first-extracted/tools/build_browser_runtime.py", line 51, in build
+    files = {p.relative_to(ROOT).as_posix(): encode(p.read_bytes()) for p in sorted(paths)}
+                                                    ^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/casting-9b-work/first-extracted/LICENSE'
