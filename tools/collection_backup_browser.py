@@ -33,11 +33,15 @@ async def run(html, output):
                 ['Café Orchid','https://example.org/cafe','Type: synthetic café\\nLocation: Zürich\\nColor: violet'],
                 ['Beacon','https://example.org/beacon','Type: synthetic beacon\\nLocation: Oslo']])
                 must(await MPLPB.importSource({corpus:created.corpus,title,url,text}));
-              const query=must(await MPLPB.query('What is the color of Café Orchid?',{corpus:created.corpus}));
+              const ordinary=must(await MPLPB.query('What is the color of Café Orchid?',{corpus:created.corpus}));
+              const inventory=must(await MPLPB.listPages({corpus:created.corpus}));
+              const current=inventory.pages.find(r=>r.eligible&&r.title==='Café Orchid');
+              const question='What is the color for record '+current.id+'?';
+              const query=must(await MPLPB.query(question,{corpus:created.corpus}));
               const absent=must(await MPLPB.query('What is the population of Café Orchid?',{corpus:created.corpus}));
               const external=must(await MPLPB.query('What is the color of Café Orchid?',{corpus:created.corpus,profile:'external'}));
               const backup=must(await MPLPB.exportCollection({corpus:created.corpus}));
-              return {created,query,absent,external,backup};
+              return {created,ordinary,question,query,absent,external,backup};
             }''')
             (output/'source.json').write_text(json.dumps(prepared,ensure_ascii=False,indent=2)+'\n')
             await page.evaluate('''async key=>{await refreshCollections(key);document.querySelector('[data-view="explore"]').click();document.querySelector('#collection-workshop').open=true;document.querySelector('#collection-backup').open=true;}''',prepared['created']['corpus'])
@@ -59,19 +63,20 @@ async def run(html, output):
             assert status.startswith('Restored '),status
             key=prepared['created']['corpus']
             async def inspect(page):
-                return await page.evaluate('''async key=>{
-                  const q=await MPLPB.query('What is the color of Café Orchid?',{corpus:key});
+                return await page.evaluate('''async ({key,question})=>{
+                  const q=await MPLPB.query(question,{corpus:key});
                   const absent=await MPLPB.query('What is the population of Café Orchid?',{corpus:key});
                   const external=await MPLPB.query('What is the color of Café Orchid?',{corpus:key,profile:'external'});
                   const backup=await MPLPB.exportCollection({corpus:key});
                   return {query:q,absent,external,backup};
-                }''',key)
+                }''',{'key':key,'question':prepared['question']})
             restored=await inspect(page)
             (output/'restored.json').write_text(json.dumps(restored,ensure_ascii=False,indent=2)+'\n')
             assert restored['backup']['ok'] and restored['backup']['data']==original,'Restored original bytes differ'
             for kind in ('query','absent','external'):
                 assert restored[kind]['ok'],restored[kind]
                 assert restored[kind]['data']['reader']==prepared[kind]['reader'],kind+' reader differs'
+            assert prepared['ordinary']['reader']['kind']=='not_in_corpus','Original ordinary question changed'
             assert restored['query']['data']['reader']['kind']=='return','Exact field answer not supported'
             assert restored['absent']['data']['reader']['kind']=='not_in_corpus','Absent field not refused'
             assert restored['external']['data']['reader']['kind']=='not_in_corpus','External delivery not withheld'
