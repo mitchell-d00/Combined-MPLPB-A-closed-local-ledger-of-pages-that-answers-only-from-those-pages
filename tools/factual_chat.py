@@ -1,10 +1,13 @@
 """Single-selected-collection factual routing; no new contextual inference."""
+import re
 from mplpb_answers import conversation_rewrite as N
 
 VERSION = 'strict-factual-chat-v1'
 
 
 def handle(app, data, session, message, corpus, profile):
+    if re.match(r'^(?:topic|search|find|import|remember|forget|clear|load|library|reference|dictionary|synonyms|thesaurus)\b', message.strip(), re.I):
+        return None
     environment = session.get('environment')
     if data.get('default_chat') and not environment:
         return None

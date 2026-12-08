@@ -27,6 +27,7 @@ from mplpb_combined import ledger as L, reader as R
 from tools.ledger_ui import App
 
 TASK = ROOT / 'handoff/betty/conversation-rewrite-01'
+FIXTURE_WHEN = json.loads((TASK / 'PLAN.json').read_text())['frozen_at']
 
 
 def digest(raw):
@@ -114,7 +115,7 @@ def query(root, question, expected, profile='internal', **kwargs):
     ok = ((contract['kind'] == 'supported_answer' and not errors)
           if expected_kind == 'answer' else contract['kind'] == 'conflict' and bool(contract['claims']) and not errors
           if expected_kind == 'conflict' else contract['kind'] in {'abstain', 'clarify'} and not contract['answer_supported'])
-    return {'question': question, 'expected': expected, 'matched': ok, 'proof_errors': errors,
+    return {'fixture': root.name, 'question': question, 'expected': expected, 'matched': ok, 'proof_errors': errors,
             'legacy_kind': result.legacy()['kind'], 'contract': contract}
 
 
@@ -123,7 +124,7 @@ def fresh_store(path, spec):
         lines = ['Name: ' + item['name']]
         lines += [label.capitalize() + ': ' + value for label, value in item['fields'].items()]
         L.write(path, title=item['name'], scope=item['name'], body='\n\n'.join(lines),
-                origin='machine', owner='unknown', source_authorship='unknown', external='no')
+                origin='machine', owner='unknown', source_authorship='unknown', external='no', when=FIXTURE_WHEN)
 
 
 def run(args):
@@ -163,7 +164,7 @@ def run(args):
                 root = temp / label
                 shutil.copytree(original / 'F', root)
                 if mutation == 'withdraw':
-                    L.withdraw(root, 'DOC-0004', note='Frozen development eligibility contrast')
+                    L.withdraw(root, 'DOC-0004', note='Frozen development eligibility contrast', when=FIXTURE_WHEN)
                 else:
                     p = root / 'doc-0004.html'
                     prior = p.read_bytes()
@@ -181,15 +182,15 @@ def run(args):
             duplicate = temp / 'duplicate'
             shutil.copytree(original / 'E', duplicate)
             L.write(duplicate, title='Second source', scope='Riverside Museum',
-                    body='Name: Riverside Museum\n\nClosing time: 17:00.', origin='human')
+                    body='Name: Riverside Museum\n\nClosing time: 17:00.', origin='human', when=FIXTURE_WHEN)
             development.append(query(duplicate, 'When does Riverside Museum close?',
                                      {'expected': 'answer', 'entity': 'Riverside Museum', 'fields': ['closing time']}))
             forbidden = temp / 'forbidden'
-            L.write(forbidden, title='Cedar Studio', scope='Cedar Studio', not_for='cedar',
-                    body='Name: Cedar Studio\n\nClosing time: 22:00.', origin='human')
+            L.write(forbidden, title='Cedar Studio', scope='Local hours', not_for='cedar',
+                    body='Name: Cedar Studio\n\nClosing time: 22:00.', origin='human', when=FIXTURE_WHEN)
             development.append(query(forbidden, 'When does Cedar Studio close?', {'expected': 'refuse'}))
             unnamed = temp / 'unnamed'
-            L.write(unnamed, title='Owl Hall', scope='Owl Hall', body='Closing time: 20:00.', origin='human')
+            L.write(unnamed, title='Owl Hall', scope='Owl Hall', body='Closing time: 20:00.', origin='human', when=FIXTURE_WHEN)
             development.append(query(unnamed, 'When does Owl Hall close?', {'expected': 'refuse'}))
             groups['development9'] = development
             chats = []
@@ -218,6 +219,12 @@ def run(args):
                      for name, rows in groups.items()}
         receipt = {'phase': args.phase, 'scope': 'Visible same-operator synthetic qualification; external original oracle separate.',
                    'groups': summaries, 'network_calls': calls, 'source_bytes_unchanged': True}
+        prepared = {name: original / name for name in ('E', 'F', 'G', 'H')}
+        prepared.update({name: temp / name for name in ('fresh', 'withdrawn', 'seal_changed', 'duplicate', 'forbidden', 'unnamed')})
+        for name, root in prepared.items():
+            shutil.copytree(root, output / 'prepared' / name)
+        receipt['prepared_source_members'] = tree(output / 'prepared')
+        receipt['fixture_time_is_synthetic'] = FIXTURE_WHEN
         (output / 'outcomes.json').write_text(json.dumps(groups, indent=2, ensure_ascii=False) + '\n')
         (output / 'receipt.json').write_text(json.dumps(receipt, indent=2) + '\n')
         print(json.dumps(receipt, indent=2))
