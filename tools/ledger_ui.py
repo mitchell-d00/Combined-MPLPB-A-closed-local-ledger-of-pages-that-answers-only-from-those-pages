@@ -423,10 +423,11 @@ class App:
             if not original_message.casefold().startswith(('library choose ','library choices ')):
                 session['mind'].pop('library_pending',None)
             from tools import factual_chat, factual_followup
-            prior_frame = factual_followup.frame(self.sessions.get(sid))
+            request_sid = sid
+            prior_frame = factual_followup.frame(self.sessions.get(request_sid))
             if data.get('reset_factual_context') is True:
-                self.factual_anchors.pop(sid, None)
-            anchor = copy.deepcopy(self.factual_anchors.get(sid))
+                self.factual_anchors.pop(request_sid, None)
+            anchor = copy.deepcopy(self.factual_anchors.get(request_sid))
             environment_result=factual_chat.handle(self,data,session,original_message,corpus,profile)
             if environment_result is None:
                 environment_result = factual_followup.handle(self, data, session, corpus, profile, original_message, anchor)
@@ -532,9 +533,9 @@ class App:
             result=LP.finish(result,language_request,session['mind'],len(session['log'])+1)
             result=CC.finish(interpretation,result,session)
             from tools.response_validation import validate_response
-            turn = (sid, data, session, corpus, profile, original_message, anchor, prior_frame)
+            turn = (request_sid, data, session, corpus, profile, original_message, anchor, prior_frame)
             result=validate_response(self,result,profile,corpus,approved_message,followup_turn=turn)
-            if factual_followup.frame(self.sessions.get(sid)) != prior_frame:
+            if result.get('factual_followup') and factual_followup.frame(self.sessions.get(request_sid)) != prior_frame:
                 raise ValueError('The chat session changed before delivery. Ask the full question again.')
             try:
                 next_anchor = factual_followup.seed(self, data, session, corpus, profile, original_message, result)
@@ -591,7 +592,7 @@ class App:
             updated = dict(self.sessions, **{sid: session})
             self.session_store.save(updated)
             self.sessions = updated
-            self.factual_anchors.pop(sid, None)
+            self.factual_anchors.pop(request_sid, None)
             if next_anchor is not None:
                 self.factual_anchors[sid] = next_anchor
             return {'session': sid, 'corpus': corpus, 'profile': profile, 'response': result,
