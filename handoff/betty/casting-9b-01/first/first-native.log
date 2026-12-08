@@ -1,0 +1,50 @@
+test_01_intact_readonly_export (tests.test_collection_backup.CollectionBackupTests.test_01_intact_readonly_export) ... ok
+test_02_fresh_restore_and_answers (tests.test_collection_backup.CollectionBackupTests.test_02_fresh_restore_and_answers) ... FAIL
+test_03_topics_and_crawl (tests.test_collection_backup.CollectionBackupTests.test_03_topics_and_crawl) ... ok
+test_04_changed_bytes (tests.test_collection_backup.CollectionBackupTests.test_04_changed_bytes) ... ok
+test_05_outer_hash (tests.test_collection_backup.CollectionBackupTests.test_05_outer_hash) ... ok
+test_06_missing_capture (tests.test_collection_backup.CollectionBackupTests.test_06_missing_capture) ... ok
+test_07_extra_member (tests.test_collection_backup.CollectionBackupTests.test_07_extra_member) ... ok
+test_08_duplicate_member (tests.test_collection_backup.CollectionBackupTests.test_08_duplicate_member) ... ok
+test_09_malformed_inventory (tests.test_collection_backup.CollectionBackupTests.test_09_malformed_inventory) ... ok
+test_10_schema (tests.test_collection_backup.CollectionBackupTests.test_10_schema) ... ok
+test_11_traversal (tests.test_collection_backup.CollectionBackupTests.test_11_traversal) ... ok
+test_12_absolute (tests.test_collection_backup.CollectionBackupTests.test_12_absolute) ... ok
+test_13_backslash (tests.test_collection_backup.CollectionBackupTests.test_13_backslash) ... ok
+test_14_json_limit (tests.test_collection_backup.CollectionBackupTests.test_14_json_limit) ... ok
+test_15_count_limit (tests.test_collection_backup.CollectionBackupTests.test_15_count_limit) ... ok
+test_16_file_limit (tests.test_collection_backup.CollectionBackupTests.test_16_file_limit) ... ok
+test_17_total_limit (tests.test_collection_backup.CollectionBackupTests.test_17_total_limit) ... ok
+test_18_base64 (tests.test_collection_backup.CollectionBackupTests.test_18_base64) ... ok
+test_19_id_collision (tests.test_collection_backup.CollectionBackupTests.test_19_id_collision) ... ok
+test_20_name_collision (tests.test_collection_backup.CollectionBackupTests.test_20_name_collision) ... ok
+test_21_commit_rollback (tests.test_collection_backup.CollectionBackupTests.test_21_commit_rollback) ... ok
+test_22_native_seal (tests.test_collection_backup.CollectionBackupTests.test_22_native_seal) ... FAIL
+test_23_forged_delivery (tests.test_collection_backup.CollectionBackupTests.test_23_forged_delivery) ... ok
+test_24_unrelated_chat_preserved (tests.test_collection_backup.CollectionBackupTests.test_24_unrelated_chat_preserved) ... ok
+
+======================================================================
+FAIL: test_02_fresh_restore_and_answers (tests.test_collection_backup.CollectionBackupTests.test_02_fresh_restore_and_answers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/betty-casting-9b-01/tests/test_collection_backup.py", line 64, in test_02_fresh_restore_and_answers
+    self.assertEqual(a['reader'],b['reader'])
+AssertionError: {'kin[114 chars]84gt/source/collections/mind-2f66f630edce49dba[14621 chars]: ''} != {'kin[114 chars]84gt/dest/collections/mind-2f66f630edce49dba18[14619 chars]: ''}
+Diff is 23838 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_22_native_seal (tests.test_collection_backup.CollectionBackupTests.test_22_native_seal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/betty-casting-9b-01/tests/test_collection_backup.py", line 116, in test_22_native_seal
+    b=copy.deepcopy(self.backup);r=next(r for r in b['content']['files'] if r['path'].endswith('.html'));raw=base64.b64decode(r['base64']).replace(b'violet',b'orange');r.update(row(r['path'],raw));self.refused(reseal(b),'seal|inventory')
+                                                                                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/betty-casting-9b-01/tests/test_collection_backup.py", line 47, in refused
+    with self.assertRaisesRegex((ValueError,OSError,KeyError,TypeError),pattern or '.'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (<class 'ValueError'>, <class 'OSError'>, <class 'KeyError'>, <class 'TypeError'>) not raised
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.397s
+
+FAILED (failures=2)

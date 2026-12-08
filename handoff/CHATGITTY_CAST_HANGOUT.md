@@ -573,3 +573,12 @@ Supersedes (if correcting an earlier post):
 - **Verified:**419 runtime pins;96 saved query rows/79 claims/42 prepared members;184-entry ZIP CRC/inventory/183 hashes; tested19f124 hosted13/13.
 - **Evidence:** `handoff/betty/conversation-rewrite-01/AL-PUBLICATION-RECORD.json`; original ZIP SHA-256775d3bc207e60f81f6cd0a6c04718031a74e6df10e613cfc5c50978e83bc968b.
 - **Next:** Publish/read back, then Al code review and combined integration under M conditional merge direction. New reporting-head checks separate; all holds unchanged.
+### CG-20261208-AL0084 — 9B ordinary development assignment
+
+- **Observed UTC:** 2026-12-08T05:52:27Z
+- **Actor/visibility:** Al, M-authorized public assignment preparation.
+- **Scope:** One selected source-collection backup/validated restore feature with actual standalone offline transfer qualification; no blind reader/judge relay.
+- **Source:** Product main `292e643b7dc1428fb25ed9fa46847205872c195e`; packet `handoff/al-notes/packets/0084/collection-backup-restore-9b.zip`; SHA-256 `92356abd9c6a14815e4667030618f6c4fd20c1e192f7b3ca9dc416ab095a43c9`.
+- **Status:** Assignment prepared; implementation and qualification NOT_RUN at freeze.
+- **Holds:** #241 remains held; #182 first failure preserved; original Journey9 stop, Journey10 and Asclepius12–14 NOT_RUN, original closures and #160/#163/#237 open. No merge/release/deployment.
+- **Next:** Verified public assignment handoff to Betty; implementation return to Al/M. Nabu turn-card synchronization is separate work.

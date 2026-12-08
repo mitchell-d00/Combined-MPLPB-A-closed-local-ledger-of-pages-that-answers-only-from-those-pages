@@ -150,6 +150,16 @@ class App:
         with self.chat_lock:
             return self.collections.create(data.get('name'))
 
+    def export_collection(self, data):
+        from tools.collection_backup import export_collection
+        with self.chat_lock:
+            return export_collection(self.collections, data.get('corpus'))
+
+    def restore_collection(self, data):
+        from tools.collection_backup import restore_collection
+        with self.chat_lock:
+            return restore_collection(self.collections, data.get('backup'))
+
     def sort_sources(self, data):
         from mplpb_work.sorter import DEFAULT_LIMITS, EXTENSIONS, sort_directory
         from mplpb_work.sorter_excerpts import add_excerpt_review
@@ -685,7 +695,8 @@ def handler(app):
             if app.work_store is not None and self.path != '/api/work':
                 return self.send(404, {'error': 'Not found'})
             operations = {'/api/work': lambda data: app.work(data, (self.headers.get('Authorization', '')[7:] if self.headers.get('Authorization', '').startswith('Bearer ') else '')), '/api/retrieve': app.retrieve, '/api/query': app.query, '/api/chat': app.chat,
-                          '/api/collections/reset-many': app.reset_collections, '/api/sorter/preview': app.sort_sources,
+                          '/api/collections/reset-many': app.reset_collections,
+                          '/api/collections/export': app.export_collection, '/api/collections/restore': app.restore_collection, '/api/sorter/preview': app.sort_sources,
                           '/api/collections/create': app.create_collection, '/api/collections/reset': app.reset_collection, '/api/source/import': app.import_source,
                           '/api/chat/resume': app.resume_chat, '/api/chat/export': app.export_chat, '/api/chat/reset': app.reset_chat}
             if self.path not in operations:
@@ -694,7 +705,7 @@ def handler(app):
                 return self.send(415, {'error': 'JSON required'})
             try:
                 length = int(self.headers.get('Content-Length', '0'))
-                limit = 11_250_000 if self.path == '/api/sorter/preview' else 16_384
+                limit = 24_000_100 if self.path == '/api/collections/restore' else (11_250_000 if self.path == '/api/sorter/preview' else 16_384)
                 if not 0 < length <= limit:
                     raise ValueError('Invalid request size')
                 data = json.loads(self.rfile.read(length))

@@ -1,0 +1,1288 @@
+{
+  "query": {
+    "ok": true,
+    "data": {
+      "reader": {
+        "kind": "return",
+        "question": "What is the color for record WEB-8349e591ad52da70-0002?",
+        "profile": "internal",
+        "root": "/mplpb-browser-save-v1/collections/mind-f88818f83c9b4e04a82b7aeba9d77cb4/combined",
+        "reason": "Exact source body field evidence; no inference from record identity.",
+        "id": null,
+        "path": null,
+        "hash": null,
+        "depth": null,
+        "text": "Color: violet",
+        "candidates": [],
+        "known": [],
+        "unknown": [
+          "0002",
+          "8349e591ad52da70",
+          "color",
+          "record",
+          "web"
+        ],
+        "matched_on": "",
+        "withheld": [],
+        "set_aside": [],
+        "quarantined": 0,
+        "route": [],
+        "answer_support": {
+          "status": "unsupported",
+          "version": "statement-support-v4",
+          "spans": [],
+          "frame": {
+            "relation": "description",
+            "entity": "color for record web-8349e591ad52da70-0002",
+            "canonical": "what is color for record web-8349e591ad52da70-0002",
+            "statement": "(?:the )?color\\ for\\ record\\ web\\-8349e591ad52da70\\-0002 (?:is|are) (?P<value>.+)",
+            "negative_statement": "(?:the )?color\\ for\\ record\\ web\\-8349e591ad52da70\\-0002 (?:is|are) not (?P<value>.+)",
+            "time_constraint": "",
+            "polarity": "affirmative",
+            "version": "support-frames-v1",
+            "normalization_is_evidence": false
+          },
+          "reason": "No eligible body statement supports the complete question.",
+          "candidate_checks": [
+            {
+              "id": "WEB-8349e591ad52da70-0002",
+              "path": "web-8349e591ad52da70-0002.html",
+              "hash": "sha256:f21155aed0e36cfcf5ad0f43fed8a4b6ee5dabc29540e4f277f2421880c730f5",
+              "status": "unsupported",
+              "spans": [],
+              "negative_spans": [],
+              "unresolved_spans": [],
+              "assertions": []
+            }
+          ],
+          "statement_conflict": false,
+          "code_sha256": {
+            "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+            "__main__.py": "ed817170892ef170417959929f39451904604c9ad563c752a69b377af29ab774",
+            "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+            "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+            "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+            "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+            "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+            "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+            "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+            "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+            "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+            "d6.py": "827b3bda13d2cc53d00a6aa25c3ba8e5cb50b2de0fd11d2378258a705319c96b",
+            "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+            "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+            "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+            "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+            "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+            "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+            "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+            "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+            "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+            "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+            "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+            "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+            "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+            "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+            "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+            "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+            "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+            "field_aliases.py": "2a2b1e997d02f8fed534e5ec4d555b3cfa40b6c6684d6176d88d8762b94c002a",
+            "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+            "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+            "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+            "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+            "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+            "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+            "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+            "ordinary_evidence.py": "252a1092ae8fc1fd09c9a42dbab075ba736d139f49b1704a8fa3924759c1d529",
+            "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+            "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+            "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+            "pipeline.py": "3bff81490c8b6b51eb86315e7e216d9a9c640097d5d1dac76d97aa6eb63819e6",
+            "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+            "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+            "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+            "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+            "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+            "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+            "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+            "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+            "relation_graph.py": "58003ad19f3a1f58a3ee3746cac3cb9017e3162e4146fd5004374bf32c730adc",
+            "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+            "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+            "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+            "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+            "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+            "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+            "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+            "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+            "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+            "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+          }
+        },
+        "answer_contract": {
+          "schema": "answer-contract-v1",
+          "mode": "strict",
+          "question": "What is the color for record WEB-8349e591ad52da70-0002?",
+          "kind": "supported_answer",
+          "answer_supported": true,
+          "text": "Color: violet",
+          "claims": [
+            {
+              "text": "Color: violet",
+              "qualifiers": [
+                "Source-declared field; source truth is unverified."
+              ],
+              "citations": [
+                {
+                  "field": "color",
+                  "value": "violet",
+                  "quote": "Color: violet",
+                  "source_id": "WEB-8349e591ad52da70-0002",
+                  "path": "web-8349e591ad52da70-0002.html",
+                  "hash": "sha256:f21155aed0e36cfcf5ad0f43fed8a4b6ee5dabc29540e4f277f2421880c730f5",
+                  "body_start": 38,
+                  "body_end": 51,
+                  "start": 38,
+                  "end": 51,
+                  "stacked_field_suspected": false
+                }
+              ]
+            }
+          ],
+          "missing": [],
+          "clarification": "",
+          "confidence": null,
+          "confidence_calibrated": false,
+          "sources": [
+            {
+              "id": "WEB-8349e591ad52da70-0002",
+              "path": "web-8349e591ad52da70-0002.html",
+              "hash": "sha256:f21155aed0e36cfcf5ad0f43fed8a4b6ee5dabc29540e4f277f2421880c730f5",
+              "title": "Café Orchid",
+              "origin": "machine",
+              "origin_depth": 1,
+              "scope": "Café Orchid",
+              "not_for": "",
+              "derived_from": [],
+              "supersedes": [
+                "WEB-8349e591ad52da70-0001@sha256:3a1d02064cef1c7aab22ed1b8adfab38998b6da55a2589be236062ff8d00b687"
+              ],
+              "evidence_roots": [
+                "WEB-8349e591ad52da70-0001@sha256:3a1d02064cef1c7aab22ed1b8adfab38998b6da55a2589be236062ff8d00b687"
+              ]
+            }
+          ],
+          "retrieval": {
+            "passages": [
+              {
+                "id": "sha256:22c7fb856befaa23656cb2ee3f41cf068998f6e186e3a7a715d4973e978d59f7",
+                "source_id": "WEB-8349e591ad52da70-0002",
+                "path": "web-8349e591ad52da70-0002.html",
+                "hash": "sha256:f21155aed0e36cfcf5ad0f43fed8a4b6ee5dabc29540e4f277f2421880c730f5",
+                "body_start": 0,
+                "text": "Type: synthetic café\nLocation: Zürich\nColor: violet\nSource capture: {\"source_url\": \"https://example.org/cafe\", \"title\": \"Café Orchid\", \"observed_at\": \"2026-12-08T06:20:16.235000+00:00\", \"source_sha256\": \"933d25e377812214b04a6f69a752b769cfb659dadedaf9f6ef24a5649f2260e4\", \"text_sha256\": \"933d25e377812214b04a6f69a752b769cfb659dadedaf9f6ef24a5649f2260e4\", \"transport\": \"user-pasted-text\", \"authorship\": \"unknown\", \"notice\": \"Captured bytes, not verified truth or authorship. Pasted text is user-supplied, not a verified download.\", \"projection_version\": \"body-text-no-headings-v1\", \"body_text_sha256\": \"933d25e377812214b04a6f69a752b769cfb659dadedaf9f6ef24a5649f2260e4\"}",
+                "body_projection": "body-text-no-headings-v1",
+                "context_truncated": false,
+                "retrieval_score": null
+              }
+            ],
+            "sources": [
+              {
+                "id": "WEB-8349e591ad52da70-0002",
+                "path": "web-8349e591ad52da70-0002.html",
+                "hash": "sha256:f21155aed0e36cfcf5ad0f43fed8a4b6ee5dabc29540e4f277f2421880c730f5",
+                "title": "Café Orchid",
+                "origin": "machine",
+                "origin_depth": 1,
+                "scope": "Café Orchid",
+                "not_for": "",
+                "derived_from": [],
+                "supersedes": [
+                  "WEB-8349e591ad52da70-0001@sha256:3a1d02064cef1c7aab22ed1b8adfab38998b6da55a2589be236062ff8d00b687"
+                ],
+                "evidence_roots": [
+                  "WEB-8349e591ad52da70-0001@sha256:3a1d02064cef1c7aab22ed1b8adfab38998b6da55a2589be236062ff8d00b687"
+                ]
+              }
+            ],
+            "eligible_pages": 2,
+            "total_passages": 1,
+            "search_complete": true,
+            "queries": [
+              "What is the color for record WEB-8349e591ad52da70-0002?"
+            ],
+            "corpus_snapshot": "sha256:9252856ce894aea2974636e6c9d73b04cf022e5c92fa4376c163132141721c26",
+            "ranking": "exact-field-no-ranking-v1",
+            "exact_status": "exact",
+            "independence_verified": false,
+            "omitted_passages": 0,
+            "lineage_groups": [],
+            "field_passages": [
+              {
+                "field": "color",
+                "value": "violet",
+                "quote": "Color: violet",
+                "source_id": "WEB-8349e591ad52da70-0002",
+                "path": "web-8349e591ad52da70-0002.html",
+                "hash": "sha256:f21155aed0e36cfcf5ad0f43fed8a4b6ee5dabc29540e4f277f2421880c730f5",
+                "body_start": 38,
+                "body_end": 51,
+                "start": 38,
+                "end": 51,
+                "stacked_field_suspected": false
+              }
+            ],
+            "omitted_field_passages": 0
+          },
+          "verification": {
+            "structural": true,
+            "semantic": "bounded_explicit_field",
+            "truth_verified": false,
+            "independence_verified": false
+          },
+          "reader": null,
+          "trace": [],
+          "diagnostic": {
+            "code": "supported",
+            "stage": "strict",
+            "message": "Exact source body field evidence; no inference from record identity.",
+            "category": "source_support_established",
+            "corpus_answerability": "not_established",
+            "next_steps": [
+              "Open the cited source and check its conditions and revision."
+            ]
+          },
+          "code_sha256": {
+            "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+            "__main__.py": "ed817170892ef170417959929f39451904604c9ad563c752a69b377af29ab774",
+            "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+            "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+            "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+            "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+            "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+            "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+            "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+            "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+            "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+            "d6.py": "827b3bda13d2cc53d00a6aa25c3ba8e5cb50b2de0fd11d2378258a705319c96b",
+            "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+            "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+            "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+            "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+            "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+            "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+            "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+            "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+            "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+            "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+            "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+            "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+            "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+            "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+            "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+            "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+            "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+            "field_aliases.py": "2a2b1e997d02f8fed534e5ec4d555b3cfa40b6c6684d6176d88d8762b94c002a",
+            "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+            "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+            "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+            "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+            "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+            "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+            "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+            "ordinary_evidence.py": "252a1092ae8fc1fd09c9a42dbab075ba736d139f49b1704a8fa3924759c1d529",
+            "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+            "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+            "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+            "pipeline.py": "3bff81490c8b6b51eb86315e7e216d9a9c640097d5d1dac76d97aa6eb63819e6",
+            "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+            "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+            "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+            "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+            "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+            "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+            "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+            "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+            "relation_graph.py": "58003ad19f3a1f58a3ee3746cac3cb9017e3162e4146fd5004374bf32c730adc",
+            "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+            "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+            "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+            "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+            "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+            "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+            "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+            "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+            "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+            "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+          },
+          "passage_budget": {
+            "max_passages": 12,
+            "max_characters": 8000,
+            "distinct_citation_spans": 1,
+            "citation_characters": 13,
+            "blocked_atomic_claims": 0,
+            "deduplicated_before_charge": true
+          },
+          "source_assurance": {
+            "basis": "source_attributed_only",
+            "outside_world_confirmation_required": true,
+            "outside_world_truth": "not_established",
+            "authorship_authenticated": false,
+            "independence_verified": false,
+            "declared_evidence_root_count": 1,
+            "single_declared_root": true,
+            "notice": "Source support establishes what eligible ledger pages state. Outside-world confirmation is required before treating those statements as historical truth. MPLPB cannot detect a coherent false original without contrary evidence, authenticate arbitrary testimony, or establish general historical reconstruction from source integrity alone."
+          }
+        },
+        "answer_diagnostics": {
+          "code": "supported",
+          "stage": "strict",
+          "message": "Exact source body field evidence; no inference from record identity.",
+          "category": "source_support_established",
+          "corpus_answerability": "not_established",
+          "next_steps": [
+            "Open the cited source and check its conditions and revision."
+          ]
+        },
+        "answer_supported": true,
+        "citation": ""
+      },
+      "gate": {
+        "kind": "source_bundle",
+        "question": "What is the color for record WEB-8349e591ad52da70-0002?",
+        "profile": "internal",
+        "query_terms": [
+          "0002",
+          "8349e591ad52da70",
+          "color",
+          "record",
+          "web"
+        ],
+        "sources": [
+          {
+            "id": "WEB-8349e591ad52da70-0002",
+            "path": "web-8349e591ad52da70-0002.html",
+            "title": "Café Orchid",
+            "origin": "machine",
+            "origin_depth": 1,
+            "owner": "unknown",
+            "updated": "2026-12-08T06:20Z",
+            "status": "current",
+            "declared_status": "current",
+            "hash": "sha256:f21155aed0e36cfcf5ad0f43fed8a4b6ee5dabc29540e4f277f2421880c730f5",
+            "derived_from": [],
+            "supersedes": [
+              "WEB-8349e591ad52da70-0001@sha256:3a1d02064cef1c7aab22ed1b8adfab38998b6da55a2589be236062ff8d00b687"
+            ],
+            "ratified_by": "",
+            "location": "local",
+            "scope": "Café Orchid",
+            "when_to_use": "",
+            "not_for": "",
+            "text": "Café Orchid\nType: synthetic café\nLocation: Zürich\nColor: violet\nSource capture: {\"source_url\": \"https://example.org/cafe\", \"title\": \"Café Orchid\", \"observed_at\": \"2026-12-08T06:20:16.235000+00:00\", \"source_sha256\": \"933d25e377812214b04a6f69a752b769cfb659dadedaf9f6ef24a5649f2260e4\", \"text_sha256\": \"933d25e377812214b04a6f69a752b769cfb659dadedaf9f6ef24a5649f2260e4\", \"transport\": \"user-pasted-text\", \"authorship\": \"unknown\", \"notice\": \"Captured bytes, not verified truth or authorship. Pasted text is user-supplied, not a verified download.\", \"projection_version\": \"body-text-no-headings-v1\", \"body_text_sha256\": \"933d25e377812214b04a6f69a752b769cfb659dadedaf9f6ef24a5649f2260e4\"}",
+            "matched_terms": [
+              "color"
+            ],
+            "scope_terms": [],
+            "prose_only_terms": [
+              "color"
+            ],
+            "unmatched_terms": [
+              "0002",
+              "8349e591ad52da70",
+              "record",
+              "web"
+            ],
+            "matches_every_query_term": false,
+            "ancestry": [
+              {
+                "id": "WEB-8349e591ad52da70-0001",
+                "path": "web-8349e591ad52da70-0001.html",
+                "title": "Café Orchid",
+                "origin": "machine",
+                "origin_depth": 1,
+                "owner": "unknown",
+                "updated": "2026-12-08T06:20Z",
+                "status": "retired",
+                "declared_status": "retired",
+                "hash": "sha256:3a1d02064cef1c7aab22ed1b8adfab38998b6da55a2589be236062ff8d00b687",
+                "derived_from": [],
+                "supersedes": [],
+                "ratified_by": "",
+                "location": "local"
+              }
+            ],
+            "evidence_basis": {
+              "delivery": "verbatim_page_text",
+              "content_truth_verified": false,
+              "original_claim_basis": "not_encoded_by_legacy_page_format"
+            },
+            "recheck_conditions": [
+              "source changes",
+              "dependency is superseded or retired",
+              "serving policy changes"
+            ],
+            "verification": {
+              "hash_intact": true,
+              "lineage_pinned": true,
+              "origin_explicit": true,
+              "authorship_authenticated": false
+            },
+            "source_authorship": {
+              "status": "unknown",
+              "verified": false,
+              "notice": "Who made this source is unknown. A person can supply a source attribution for review."
+            }
+          }
+        ],
+        "term_sources": {
+          "0002": [],
+          "8349e591ad52da70": [],
+          "color": [
+            "WEB-8349e591ad52da70-0002"
+          ],
+          "record": [],
+          "web": []
+        },
+        "unmatched_terms": [
+          "0002",
+          "8349e591ad52da70",
+          "record",
+          "web"
+        ],
+        "lexical_coverage": "partial",
+        "excluded": [
+          {
+            "id": "WEB-8349e591ad52da70-0001",
+            "path": "web-8349e591ad52da70-0001.html",
+            "reason": "retired"
+          }
+        ],
+        "query_flags": [],
+        "policy": {
+          "gate_version": 2,
+          "mode": "separate_lexical_sources",
+          "max_depth": 1,
+          "prose": true,
+          "not_for": true,
+          "enforce_sealed_external_policy": true,
+          "synthesize": false,
+          "follow_pointers": false,
+          "require_current_dependencies": true,
+          "serving_view": {
+            "as_of": null,
+            "field": "color"
+          },
+          "settings_hash": "sha256:1a74abaee09da3427a73f3d43900c4d0804b64bac3e368cea036498ba53841c7"
+        },
+        "corpus_snapshot": "sha256:9252856ce894aea2974636e6c9d73b04cf022e5c92fa4376c163132141721c26",
+        "shared_lineage": [],
+        "evidence_status": "retrieved_pages_not_truth_certification",
+        "relationship_status": "not_established_by_retrieval",
+        "answer_synthesized": false,
+        "authorship_authenticated": false,
+        "notice": "Each source is presented separately. Complete lexical coverage means the requested words occur across sources, not that a page answers the question or that separate facts are related. Origin and owner are page declarations, not authenticated identities."
+      },
+      "live_verified_by_this_query": false
+    }
+  },
+  "absent": {
+    "ok": true,
+    "data": {
+      "reader": {
+        "kind": "not_in_corpus",
+        "question": "What is the population of Café Orchid?",
+        "profile": "internal",
+        "root": "/mplpb-browser-save-v1/collections/mind-f88818f83c9b4e04a82b7aeba9d77cb4/combined",
+        "reason": "No eligible body statement supports the complete question.",
+        "id": null,
+        "path": null,
+        "hash": null,
+        "depth": null,
+        "text": "",
+        "candidates": [],
+        "known": [
+          "café",
+          "orchid"
+        ],
+        "unknown": [
+          "population"
+        ],
+        "matched_on": "scope",
+        "withheld": [],
+        "set_aside": [],
+        "quarantined": 0,
+        "route": [],
+        "answer_support": {
+          "status": "unsupported",
+          "version": "statement-support-v4",
+          "spans": [],
+          "frame": {
+            "relation": "description",
+            "entity": "population of café orchid",
+            "canonical": "what is population of café orchid",
+            "statement": "(?:the )?population\\ of\\ café\\ orchid (?:is|are) (?P<value>.+)",
+            "negative_statement": "(?:the )?population\\ of\\ café\\ orchid (?:is|are) not (?P<value>.+)",
+            "time_constraint": "",
+            "polarity": "affirmative",
+            "version": "support-frames-v1",
+            "normalization_is_evidence": false
+          },
+          "reason": "No eligible body statement supports the complete question.",
+          "candidate_checks": [
+            {
+              "id": "WEB-8349e591ad52da70-0002",
+              "path": "web-8349e591ad52da70-0002.html",
+              "hash": "sha256:f21155aed0e36cfcf5ad0f43fed8a4b6ee5dabc29540e4f277f2421880c730f5",
+              "status": "unsupported",
+              "spans": [],
+              "negative_spans": [],
+              "unresolved_spans": [],
+              "assertions": []
+            }
+          ],
+          "statement_conflict": false,
+          "code_sha256": {
+            "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+            "__main__.py": "ed817170892ef170417959929f39451904604c9ad563c752a69b377af29ab774",
+            "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+            "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+            "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+            "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+            "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+            "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+            "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+            "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+            "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+            "d6.py": "827b3bda13d2cc53d00a6aa25c3ba8e5cb50b2de0fd11d2378258a705319c96b",
+            "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+            "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+            "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+            "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+            "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+            "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+            "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+            "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+            "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+            "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+            "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+            "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+            "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+            "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+            "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+            "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+            "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+            "field_aliases.py": "2a2b1e997d02f8fed534e5ec4d555b3cfa40b6c6684d6176d88d8762b94c002a",
+            "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+            "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+            "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+            "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+            "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+            "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+            "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+            "ordinary_evidence.py": "252a1092ae8fc1fd09c9a42dbab075ba736d139f49b1704a8fa3924759c1d529",
+            "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+            "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+            "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+            "pipeline.py": "3bff81490c8b6b51eb86315e7e216d9a9c640097d5d1dac76d97aa6eb63819e6",
+            "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+            "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+            "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+            "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+            "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+            "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+            "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+            "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+            "relation_graph.py": "58003ad19f3a1f58a3ee3746cac3cb9017e3162e4146fd5004374bf32c730adc",
+            "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+            "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+            "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+            "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+            "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+            "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+            "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+            "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+            "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+            "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+          }
+        },
+        "answer_contract": {
+          "schema": "answer-contract-v1",
+          "mode": "strict",
+          "question": "What is the population of Café Orchid?",
+          "kind": "abstain",
+          "answer_supported": false,
+          "text": "",
+          "claims": [],
+          "missing": [],
+          "clarification": "",
+          "confidence": null,
+          "confidence_calibrated": false,
+          "sources": [],
+          "retrieval": {
+            "eligible_pages": 2,
+            "total_passages": 2,
+            "passages": [],
+            "sources": [],
+            "search_complete": false,
+            "corpus_snapshot": "sha256:9252856ce894aea2974636e6c9d73b04cf022e5c92fa4376c163132141721c26",
+            "ranking": "not_run"
+          },
+          "verification": {
+            "structural": false,
+            "semantic": "not_run",
+            "truth_verified": false,
+            "independence_verified": false
+          },
+          "reader": null,
+          "trace": [],
+          "diagnostic": {
+            "code": "evidence_not_established",
+            "stage": "strict",
+            "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+            "category": "insufficient_evidence",
+            "corpus_answerability": "not_established",
+            "next_steps": [
+              "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+            ]
+          },
+          "code_sha256": {
+            "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+            "__main__.py": "ed817170892ef170417959929f39451904604c9ad563c752a69b377af29ab774",
+            "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+            "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+            "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+            "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+            "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+            "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+            "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+            "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+            "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+            "d6.py": "827b3bda13d2cc53d00a6aa25c3ba8e5cb50b2de0fd11d2378258a705319c96b",
+            "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+            "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+            "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+            "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+            "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+            "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+            "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+            "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+            "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+            "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+            "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+            "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+            "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+            "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+            "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+            "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+            "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+            "field_aliases.py": "2a2b1e997d02f8fed534e5ec4d555b3cfa40b6c6684d6176d88d8762b94c002a",
+            "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+            "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+            "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+            "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+            "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+            "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+            "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+            "ordinary_evidence.py": "252a1092ae8fc1fd09c9a42dbab075ba736d139f49b1704a8fa3924759c1d529",
+            "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+            "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+            "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+            "pipeline.py": "3bff81490c8b6b51eb86315e7e216d9a9c640097d5d1dac76d97aa6eb63819e6",
+            "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+            "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+            "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+            "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+            "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+            "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+            "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+            "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+            "relation_graph.py": "58003ad19f3a1f58a3ee3746cac3cb9017e3162e4146fd5004374bf32c730adc",
+            "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+            "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+            "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+            "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+            "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+            "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+            "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+            "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+            "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+            "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+          },
+          "passage_budget": {
+            "max_passages": 12,
+            "max_characters": 8000,
+            "distinct_citation_spans": 0,
+            "citation_characters": 0,
+            "blocked_atomic_claims": 0,
+            "deduplicated_before_charge": true
+          },
+          "source_assurance": {
+            "basis": "source_attributed_only",
+            "outside_world_confirmation_required": true,
+            "outside_world_truth": "not_established",
+            "authorship_authenticated": false,
+            "independence_verified": false,
+            "declared_evidence_root_count": null,
+            "single_declared_root": null,
+            "notice": "Source support establishes what eligible ledger pages state. Outside-world confirmation is required before treating those statements as historical truth. MPLPB cannot detect a coherent false original without contrary evidence, authenticate arbitrary testimony, or establish general historical reconstruction from source integrity alone."
+          }
+        },
+        "answer_diagnostics": {
+          "code": "evidence_not_established",
+          "stage": "strict",
+          "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+          "category": "insufficient_evidence",
+          "corpus_answerability": "not_established",
+          "next_steps": [
+            "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+          ]
+        },
+        "answer_supported": false,
+        "citation": ""
+      },
+      "gate": {
+        "kind": "source_bundle",
+        "question": "What is the population of Café Orchid?",
+        "profile": "internal",
+        "query_terms": [
+          "café",
+          "orchid",
+          "population"
+        ],
+        "sources": [
+          {
+            "id": "WEB-8349e591ad52da70-0002",
+            "path": "web-8349e591ad52da70-0002.html",
+            "title": "Café Orchid",
+            "origin": "machine",
+            "origin_depth": 1,
+            "owner": "unknown",
+            "updated": "2026-12-08T06:20Z",
+            "status": "current",
+            "declared_status": "current",
+            "hash": "sha256:f21155aed0e36cfcf5ad0f43fed8a4b6ee5dabc29540e4f277f2421880c730f5",
+            "derived_from": [],
+            "supersedes": [
+              "WEB-8349e591ad52da70-0001@sha256:3a1d02064cef1c7aab22ed1b8adfab38998b6da55a2589be236062ff8d00b687"
+            ],
+            "ratified_by": "",
+            "location": "local",
+            "scope": "Café Orchid",
+            "when_to_use": "",
+            "not_for": "",
+            "text": "Café Orchid\nType: synthetic café\nLocation: Zürich\nColor: violet\nSource capture: {\"source_url\": \"https://example.org/cafe\", \"title\": \"Café Orchid\", \"observed_at\": \"2026-12-08T06:20:16.235000+00:00\", \"source_sha256\": \"933d25e377812214b04a6f69a752b769cfb659dadedaf9f6ef24a5649f2260e4\", \"text_sha256\": \"933d25e377812214b04a6f69a752b769cfb659dadedaf9f6ef24a5649f2260e4\", \"transport\": \"user-pasted-text\", \"authorship\": \"unknown\", \"notice\": \"Captured bytes, not verified truth or authorship. Pasted text is user-supplied, not a verified download.\", \"projection_version\": \"body-text-no-headings-v1\", \"body_text_sha256\": \"933d25e377812214b04a6f69a752b769cfb659dadedaf9f6ef24a5649f2260e4\"}",
+            "matched_terms": [
+              "café",
+              "orchid"
+            ],
+            "scope_terms": [
+              "café",
+              "orchid"
+            ],
+            "prose_only_terms": [],
+            "unmatched_terms": [
+              "population"
+            ],
+            "matches_every_query_term": false,
+            "ancestry": [
+              {
+                "id": "WEB-8349e591ad52da70-0001",
+                "path": "web-8349e591ad52da70-0001.html",
+                "title": "Café Orchid",
+                "origin": "machine",
+                "origin_depth": 1,
+                "owner": "unknown",
+                "updated": "2026-12-08T06:20Z",
+                "status": "retired",
+                "declared_status": "retired",
+                "hash": "sha256:3a1d02064cef1c7aab22ed1b8adfab38998b6da55a2589be236062ff8d00b687",
+                "derived_from": [],
+                "supersedes": [],
+                "ratified_by": "",
+                "location": "local"
+              }
+            ],
+            "evidence_basis": {
+              "delivery": "verbatim_page_text",
+              "content_truth_verified": false,
+              "original_claim_basis": "not_encoded_by_legacy_page_format"
+            },
+            "recheck_conditions": [
+              "source changes",
+              "dependency is superseded or retired",
+              "serving policy changes"
+            ],
+            "verification": {
+              "hash_intact": true,
+              "lineage_pinned": true,
+              "origin_explicit": true,
+              "authorship_authenticated": false
+            },
+            "source_authorship": {
+              "status": "unknown",
+              "verified": false,
+              "notice": "Who made this source is unknown. A person can supply a source attribution for review."
+            }
+          }
+        ],
+        "term_sources": {
+          "café": [
+            "WEB-8349e591ad52da70-0002"
+          ],
+          "orchid": [
+            "WEB-8349e591ad52da70-0002"
+          ],
+          "population": []
+        },
+        "unmatched_terms": [
+          "population"
+        ],
+        "lexical_coverage": "partial",
+        "excluded": [
+          {
+            "id": "WEB-8349e591ad52da70-0001",
+            "path": "web-8349e591ad52da70-0001.html",
+            "reason": "retired"
+          }
+        ],
+        "query_flags": [],
+        "policy": {
+          "gate_version": 2,
+          "mode": "separate_lexical_sources",
+          "max_depth": 1,
+          "prose": true,
+          "not_for": true,
+          "enforce_sealed_external_policy": true,
+          "synthesize": false,
+          "follow_pointers": false,
+          "require_current_dependencies": true,
+          "settings_hash": "sha256:2b95571a707e2341b9dedc11b579a05bdd494cc4f4f2f13d1cac7e67a2beb03c"
+        },
+        "corpus_snapshot": "sha256:9252856ce894aea2974636e6c9d73b04cf022e5c92fa4376c163132141721c26",
+        "shared_lineage": [],
+        "evidence_status": "retrieved_pages_not_truth_certification",
+        "relationship_status": "not_established_by_retrieval",
+        "answer_synthesized": false,
+        "authorship_authenticated": false,
+        "notice": "Each source is presented separately. Complete lexical coverage means the requested words occur across sources, not that a page answers the question or that separate facts are related. Origin and owner are page declarations, not authenticated identities."
+      },
+      "live_verified_by_this_query": false
+    }
+  },
+  "external": {
+    "ok": true,
+    "data": {
+      "reader": {
+        "kind": "not_in_corpus",
+        "question": "What is the color of Café Orchid?",
+        "profile": "external",
+        "root": "/mplpb-browser-save-v1/collections/mind-f88818f83c9b4e04a82b7aeba9d77cb4/combined",
+        "reason": "No eligible body statement supports the complete question.",
+        "id": null,
+        "path": null,
+        "hash": null,
+        "depth": null,
+        "text": "",
+        "candidates": [],
+        "known": [],
+        "unknown": [
+          "café",
+          "color",
+          "orchid"
+        ],
+        "matched_on": "",
+        "withheld": [
+          {
+            "id": "WEB-8349e591ad52da70-0002",
+            "depth": 1
+          }
+        ],
+        "set_aside": [],
+        "quarantined": 0,
+        "route": [],
+        "answer_support": {
+          "status": "unsupported",
+          "version": "statement-support-v4",
+          "spans": [],
+          "frame": {
+            "relation": "description",
+            "entity": "color of café orchid",
+            "canonical": "what is color of café orchid",
+            "statement": "(?:the )?color\\ of\\ café\\ orchid (?:is|are) (?P<value>.+)",
+            "negative_statement": "(?:the )?color\\ of\\ café\\ orchid (?:is|are) not (?P<value>.+)",
+            "time_constraint": "",
+            "polarity": "affirmative",
+            "version": "support-frames-v1",
+            "normalization_is_evidence": false
+          },
+          "reason": "No eligible body statement supports the complete question.",
+          "candidate_checks": [],
+          "statement_conflict": false,
+          "code_sha256": {
+            "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+            "__main__.py": "ed817170892ef170417959929f39451904604c9ad563c752a69b377af29ab774",
+            "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+            "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+            "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+            "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+            "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+            "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+            "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+            "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+            "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+            "d6.py": "827b3bda13d2cc53d00a6aa25c3ba8e5cb50b2de0fd11d2378258a705319c96b",
+            "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+            "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+            "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+            "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+            "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+            "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+            "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+            "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+            "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+            "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+            "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+            "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+            "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+            "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+            "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+            "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+            "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+            "field_aliases.py": "2a2b1e997d02f8fed534e5ec4d555b3cfa40b6c6684d6176d88d8762b94c002a",
+            "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+            "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+            "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+            "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+            "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+            "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+            "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+            "ordinary_evidence.py": "252a1092ae8fc1fd09c9a42dbab075ba736d139f49b1704a8fa3924759c1d529",
+            "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+            "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+            "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+            "pipeline.py": "3bff81490c8b6b51eb86315e7e216d9a9c640097d5d1dac76d97aa6eb63819e6",
+            "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+            "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+            "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+            "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+            "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+            "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+            "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+            "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+            "relation_graph.py": "58003ad19f3a1f58a3ee3746cac3cb9017e3162e4146fd5004374bf32c730adc",
+            "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+            "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+            "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+            "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+            "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+            "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+            "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+            "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+            "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+            "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+          }
+        },
+        "answer_contract": {
+          "schema": "answer-contract-v1",
+          "mode": "strict",
+          "question": "What is the color of Café Orchid?",
+          "kind": "abstain",
+          "answer_supported": false,
+          "text": "",
+          "claims": [],
+          "missing": [],
+          "clarification": "",
+          "confidence": null,
+          "confidence_calibrated": false,
+          "sources": [],
+          "retrieval": {
+            "eligible_pages": 0,
+            "total_passages": 0,
+            "passages": [],
+            "sources": [],
+            "search_complete": false,
+            "corpus_snapshot": "sha256:9252856ce894aea2974636e6c9d73b04cf022e5c92fa4376c163132141721c26",
+            "ranking": "not_run"
+          },
+          "verification": {
+            "structural": false,
+            "semantic": "not_run",
+            "truth_verified": false,
+            "independence_verified": false
+          },
+          "reader": null,
+          "trace": [],
+          "diagnostic": {
+            "code": "restricted_or_unavailable",
+            "stage": "eligibility",
+            "message": "No eligible body passages are available under this question and profile; corpus absence is not established.",
+            "category": "absent_eligible_source",
+            "corpus_answerability": "not_established",
+            "next_steps": [
+              "Check source integrity and delivery restrictions; restore or revise the source through the normal workflow, then ask again."
+            ]
+          },
+          "code_sha256": {
+            "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+            "__main__.py": "ed817170892ef170417959929f39451904604c9ad563c752a69b377af29ab774",
+            "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+            "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+            "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+            "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+            "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+            "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+            "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+            "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+            "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+            "d6.py": "827b3bda13d2cc53d00a6aa25c3ba8e5cb50b2de0fd11d2378258a705319c96b",
+            "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+            "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+            "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+            "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+            "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+            "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+            "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+            "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+            "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+            "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+            "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+            "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+            "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+            "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+            "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+            "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+            "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+            "field_aliases.py": "2a2b1e997d02f8fed534e5ec4d555b3cfa40b6c6684d6176d88d8762b94c002a",
+            "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+            "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+            "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+            "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+            "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+            "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+            "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+            "ordinary_evidence.py": "252a1092ae8fc1fd09c9a42dbab075ba736d139f49b1704a8fa3924759c1d529",
+            "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+            "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+            "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+            "pipeline.py": "3bff81490c8b6b51eb86315e7e216d9a9c640097d5d1dac76d97aa6eb63819e6",
+            "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+            "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+            "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+            "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+            "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+            "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+            "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+            "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+            "relation_graph.py": "58003ad19f3a1f58a3ee3746cac3cb9017e3162e4146fd5004374bf32c730adc",
+            "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+            "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+            "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+            "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+            "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+            "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+            "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+            "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+            "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+            "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+          },
+          "passage_budget": {
+            "max_passages": 12,
+            "max_characters": 8000,
+            "distinct_citation_spans": 0,
+            "citation_characters": 0,
+            "blocked_atomic_claims": 0,
+            "deduplicated_before_charge": true
+          },
+          "source_assurance": {
+            "basis": "source_attributed_only",
+            "outside_world_confirmation_required": true,
+            "outside_world_truth": "not_established",
+            "authorship_authenticated": false,
+            "independence_verified": false,
+            "declared_evidence_root_count": null,
+            "single_declared_root": null,
+            "notice": "Source support establishes what eligible ledger pages state. Outside-world confirmation is required before treating those statements as historical truth. MPLPB cannot detect a coherent false original without contrary evidence, authenticate arbitrary testimony, or establish general historical reconstruction from source integrity alone."
+          }
+        },
+        "answer_diagnostics": {
+          "code": "restricted_or_unavailable",
+          "stage": "eligibility",
+          "message": "No eligible body passages are available under this question and profile; corpus absence is not established.",
+          "category": "absent_eligible_source",
+          "corpus_answerability": "not_established",
+          "next_steps": [
+            "Check source integrity and delivery restrictions; restore or revise the source through the normal workflow, then ask again."
+          ]
+        },
+        "answer_supported": false,
+        "citation": ""
+      },
+      "gate": {
+        "kind": "not_in_corpus",
+        "question": "What is the color of Café Orchid?",
+        "profile": "external",
+        "query_terms": [
+          "café",
+          "color",
+          "orchid"
+        ],
+        "sources": [],
+        "term_sources": {
+          "café": [],
+          "color": [],
+          "orchid": []
+        },
+        "unmatched_terms": [
+          "café",
+          "color",
+          "orchid"
+        ],
+        "lexical_coverage": "none",
+        "excluded": [
+          {
+            "id": "WEB-6bd6fbc8317c2ac4-0001",
+            "path": "web-6bd6fbc8317c2ac4-0001.html",
+            "reason": "external delivery denied by sealed page policy"
+          },
+          {
+            "id": "WEB-8349e591ad52da70-0001",
+            "path": "web-8349e591ad52da70-0001.html",
+            "reason": "external delivery denied by sealed page policy"
+          },
+          {
+            "id": "WEB-8349e591ad52da70-0002",
+            "path": "web-8349e591ad52da70-0002.html",
+            "reason": "external delivery denied by sealed page policy"
+          }
+        ],
+        "query_flags": [],
+        "policy": {
+          "gate_version": 2,
+          "mode": "separate_lexical_sources",
+          "max_depth": 0,
+          "prose": false,
+          "not_for": true,
+          "enforce_sealed_external_policy": true,
+          "synthesize": false,
+          "follow_pointers": false,
+          "require_current_dependencies": true,
+          "settings_hash": "sha256:9a5792000912599856bb1ff33d484ba7c4a6c1ec67ac9e9b1ce950355b28f7a9"
+        },
+        "corpus_snapshot": "sha256:9252856ce894aea2974636e6c9d73b04cf022e5c92fa4376c163132141721c26",
+        "shared_lineage": [],
+        "evidence_status": "retrieved_pages_not_truth_certification",
+        "relationship_status": "not_established_by_retrieval",
+        "answer_synthesized": false,
+        "authorship_authenticated": false,
+        "notice": "Each source is presented separately. Complete lexical coverage means the requested words occur across sources, not that a page answers the question or that separate facts are related. Origin and owner are page declarations, not authenticated identities."
+      },
+      "live_verified_by_this_query": false
+    }
+  },
+  "backup": {
+    "ok": true,
+    "data": {
+      "schema": "mplpb-source-collection-backup-v1",
+      "content": {
+        "collection_id": "mind-f88818f83c9b4e04a82b7aeba9d77cb4",
+        "entry": {
+          "name": "Portable café",
+          "created_at": "2026-12-08T06:20:16.179000+00:00",
+          "captures": [
+            {
+              "id": "fbf59982d7ea43e7a27c582852de39b3",
+              "manifest_sha256": "70dd3860e21cbcafa505ec78232c38fb0b52b5e7b81547713b1f3ec613f6a79a"
+            },
+            {
+              "id": "895d82221abb4d9db567357787b9710c",
+              "manifest_sha256": "89fd439dccddb71ce315b3f1fedfe82ca19fd72b328a3cc7ea1c9aac85207fe9"
+            },
+            {
+              "id": "4f48ad7d251b467fa470a81f3deddc4c",
+              "manifest_sha256": "5da1dedc1550f8caa31dfb59021ae25852edaa86756245b34ad51a845b80bb78"
+            }
+          ],
+          "records": [
+            [
+              "WEB-6bd6fbc8317c2ac4-0001",
+              "90fae6b2dbce1f0981ffda2b5360d63f94d62bc0c6cc42e0f4020d8fb1132b9b"
+            ],
+            [
+              "WEB-8349e591ad52da70-0001",
+              "0d4f7974656db7b35a4845b3001714f54315a81ec2c83ae80f9603e1e10e9241"
+            ],
+            [
+              "WEB-8349e591ad52da70-0002",
+              "89a541a7f0d56fd29916ab5b87aadf2e48f90ecc1587d313ff6d2f459d98f0ce"
+            ]
+          ]
+        },
+        "files": [
+          {
+            "path": "captures/4f48ad7d251b467fa470a81f3deddc4c/manifest.json",
+            "bytes": 619,
+            "sha256": "5da1dedc1550f8caa31dfb59021ae25852edaa86756245b34ad51a845b80bb78",
+            "base64": "ewogICJzb3VyY2VfdXJsIjogImh0dHBzOi8vZXhhbXBsZS5vcmcvYmVhY29uIiwKICAidGl0bGUiOiAiQmVhY29uIiwKICAib2JzZXJ2ZWRfYXQiOiAiMjAyNi0xMi0wOFQwNjoyMDoxNi4yNTIwMDArMDA6MDAiLAogICJzb3VyY2Vfc2hhMjU2IjogImU0MTUzNGRjODExODBkMDM1MTU5NmVkZTZkNThhNGQ1YmNkYzhkNDVmNTYwNDkwOTQ0NmUzY2MyOGMzZTBjM2MiLAogICJ0ZXh0X3NoYTI1NiI6ICJlNDE1MzRkYzgxMTgwZDAzNTE1OTZlZGU2ZDU4YTRkNWJjZGM4ZDQ1ZjU2MDQ5MDk0NDZlM2NjMjhjM2UwYzNjIiwKICAidHJhbnNwb3J0IjogInVzZXItcGFzdGVkLXRleHQiLAogICJhdXRob3JzaGlwIjogInVua25vd24iLAogICJub3RpY2UiOiAiQ2FwdHVyZWQgYnl0ZXMsIG5vdCB2ZXJpZmllZCB0cnV0aCBvciBhdXRob3JzaGlwLiBQYXN0ZWQgdGV4dCBpcyB1c2VyLXN1cHBsaWVkLCBub3QgYSB2ZXJpZmllZCBkb3dubG9hZC4iLAogICJwcm9qZWN0aW9uX3ZlcnNpb24iOiAiYm9keS10ZXh0LW5vLWhlYWRpbmdzLXYxIiwKICAiYm9keV90ZXh0X3NoYTI1NiI6ICJlNDE1MzRkYzgxMTgwZDAzNTE1OTZlZGU2ZDU4YTRkNWJjZGM4ZDQ1ZjU2MDQ5MDk0NDZlM2NjMjhjM2UwYzNjIgp9Cg=="
+          },
+          {
+            "path": "captures/4f48ad7d251b467fa470a81f3deddc4c/source.bin",
+            "bytes": 37,
+            "sha256": "e41534dc81180d0351596ede6d58a4d5bcdc8d45f5604909446e3cc28c3e0c3c",
+            "base64": "VHlwZTogc3ludGhldGljIGJlYWNvbgpMb2NhdGlvbjogT3Nsbw=="
+          },
+          {
+            "path": "captures/895d82221abb4d9db567357787b9710c/manifest.json",
+            "bytes": 627,
+            "sha256": "89fd439dccddb71ce315b3f1fedfe82ca19fd72b328a3cc7ea1c9aac85207fe9",
+            "base64": "ewogICJzb3VyY2VfdXJsIjogImh0dHBzOi8vZXhhbXBsZS5vcmcvY2FmZSIsCiAgInRpdGxlIjogIkNhZlx1MDBlOSBPcmNoaWQiLAogICJvYnNlcnZlZF9hdCI6ICIyMDI2LTEyLTA4VDA2OjIwOjE2LjIzNTAwMCswMDowMCIsCiAgInNvdXJjZV9zaGEyNTYiOiAiOTMzZDI1ZTM3NzgxMjIxNGIwNGE2ZjY5YTc1MmI3NjljZmI2NTlkYWRlZGFmOWY2ZWYyNGE1NjQ5ZjIyNjBlNCIsCiAgInRleHRfc2hhMjU2IjogIjkzM2QyNWUzNzc4MTIyMTRiMDRhNmY2OWE3NTJiNzY5Y2ZiNjU5ZGFkZWRhZjlmNmVmMjRhNTY0OWYyMjYwZTQiLAogICJ0cmFuc3BvcnQiOiAidXNlci1wYXN0ZWQtdGV4dCIsCiAgImF1dGhvcnNoaXAiOiAidW5rbm93biIsCiAgIm5vdGljZSI6ICJDYXB0dXJlZCBieXRlcywgbm90IHZlcmlmaWVkIHRydXRoIG9yIGF1dGhvcnNoaXAuIFBhc3RlZCB0ZXh0IGlzIHVzZXItc3VwcGxpZWQsIG5vdCBhIHZlcmlmaWVkIGRvd25sb2FkLiIsCiAgInByb2plY3Rpb25fdmVyc2lvbiI6ICJib2R5LXRleHQtbm8taGVhZGluZ3MtdjEiLAogICJib2R5X3RleHRfc2hhMjU2IjogIjkzM2QyNWUzNzc4MTIyMTRiMDRhNmY2OWE3NTJiNzY5Y2ZiNjU5ZGFkZWRhZjlmNmVmMjRhNTY0OWYyMjYwZTQiCn0K"
+          },
+          {
+            "path": "captures/895d82221abb4d9db567357787b9710c/source.bin",
+            "bytes": 53,
+            "sha256": "933d25e377812214b04a6f69a752b769cfb659dadedaf9f6ef24a5649f2260e4",
+            "base64": "VHlwZTogc3ludGhldGljIGNhZsOpCkxvY2F0aW9uOiBaw7xyaWNoCkNvbG9yOiB2aW9sZXQ="
+          },
+          {
+            "path": "captures/fbf59982d7ea43e7a27c582852de39b3/manifest.json",
+            "bytes": 627,
+            "sha256": "70dd3860e21cbcafa505ec78232c38fb0b52b5e7b81547713b1f3ec613f6a79a",
+            "base64": "ewogICJzb3VyY2VfdXJsIjogImh0dHBzOi8vZXhhbXBsZS5vcmcvY2FmZSIsCiAgInRpdGxlIjogIkNhZlx1MDBlOSBPcmNoaWQiLAogICJvYnNlcnZlZF9hdCI6ICIyMDI2LTEyLTA4VDA2OjIwOjE2LjIyMDAwMCswMDowMCIsCiAgInNvdXJjZV9zaGEyNTYiOiAiN2VjOTE5ZjBiYWVhNzk2ZjFjMWNlZjg1MmU3NTljYzllMTkzOTAzYzg3YTY5ZWFjNTk4ZGM3MjE2MGYzMDJiMiIsCiAgInRleHRfc2hhMjU2IjogIjdlYzkxOWYwYmFlYTc5NmYxYzFjZWY4NTJlNzU5Y2M5ZTE5MzkwM2M4N2E2OWVhYzU5OGRjNzIxNjBmMzAyYjIiLAogICJ0cmFuc3BvcnQiOiAidXNlci1wYXN0ZWQtdGV4dCIsCiAgImF1dGhvcnNoaXAiOiAidW5rbm93biIsCiAgIm5vdGljZSI6ICJDYXB0dXJlZCBieXRlcywgbm90IHZlcmlmaWVkIHRydXRoIG9yIGF1dGhvcnNoaXAuIFBhc3RlZCB0ZXh0IGlzIHVzZXItc3VwcGxpZWQsIG5vdCBhIHZlcmlmaWVkIGRvd25sb2FkLiIsCiAgInByb2plY3Rpb25fdmVyc2lvbiI6ICJib2R5LXRleHQtbm8taGVhZGluZ3MtdjEiLAogICJib2R5X3RleHRfc2hhMjU2IjogIjdlYzkxOWYwYmFlYTc5NmYxYzFjZWY4NTJlNzU5Y2M5ZTE5MzkwM2M4N2E2OWVhYzU5OGRjNzIxNjBmMzAyYjIiCn0K"
+          },
+          {
+            "path": "captures/fbf59982d7ea43e7a27c582852de39b3/source.bin",
+            "bytes": 52,
+            "sha256": "7ec919f0baea796f1c1cef852e759cc9e193903c87a69eac598dc72160f302b2",
+            "base64": "VHlwZTogc3ludGhldGljIGNhZsOpCkxvY2F0aW9uOiBaw7xyaWNoCkNvbG9yOiBhbWJlcg=="
+          },
+          {
+            "path": "pages/_log/ledger.jsonl",
+            "bytes": 1578,
+            "sha256": "d3fff0d2d6acc05d27ee872cf6bbe4bd0086ea34faacf6a85d5be0456b3e6c7b",
+            "base64": "eyJlbnRyeV9oYXNoIjogInNoYTI1Njo0ODQwOGQ4MjYzNmQwOTUyMGNhMTRkZWFjNDg2MWZiMWE2ODU4YTBjY2VhZTc0MTliMDY3MGE2MDk5YWY5YzY0IiwgImV2ZW50IjogIndyaXRlIiwgImhhc2giOiAic2hhMjU2OjNhMWQwMjA2NGNlZjFjN2FhYjIyZWQxYjhhZGZhYjM4OTk4YjZkYTU1YTI1ODliZTIzNjA2MmZmOGQwMGI2ODciLCAiaWQiOiAiV0VCLTgzNDllNTkxYWQ1MmRhNzAtMDAwMSIsICJub3RlIjogIiIsICJwYXRoIjogIndlYi04MzQ5ZTU5MWFkNTJkYTcwLTAwMDEuaHRtbCIsICJwcmV2IjogIiIsICJzZXEiOiAxLCAidGltZSI6ICIyMDI2LTEyLTA4VDA2OjIwWiJ9CnsiZW50cnlfaGFzaCI6ICJzaGEyNTY6ZGYxYzBiZWQwNTUxN2JhM2YyMmM4ZTg3ZTY3NzRmMGZlZDMxZjdlOGY3ZThjMDRlMmRkZmZmOGM3MjM0ZTQ1OSIsICJldmVudCI6ICJyZXZpc2UiLCAiaGFzaCI6ICJzaGEyNTY6ZjIxMTU1YWVkMGUzNmNmY2Y1YWQwZjQzZmVkOGE0YjZlZTVkYWJjMjk1NDBlNGYyNzdmMjQyMTg4MGM3MzBmNSIsICJpZCI6ICJXRUItODM0OWU1OTFhZDUyZGE3MC0wMDAyIiwgIm5vdGUiOiAiIiwgInBhdGgiOiAid2ViLTgzNDllNTkxYWQ1MmRhNzAtMDAwMi5odG1sIiwgInByZXYiOiAic2hhMjU2OjQ4NDA4ZDgyNjM2ZDA5NTIwY2ExNGRlYWM0ODYxZmIxYTY4NThhMGNjZWFlNzQxOWIwNjcwYTYwOTlhZjljNjQiLCAic2VxIjogMiwgInRpbWUiOiAiMjAyNi0xMi0wOFQwNjoyMFoifQp7ImVudHJ5X2hhc2giOiAic2hhMjU2OmEyODM0NzFkMDliNDM2NGM4OGM2OWZlN2E1NWUxN2VhMmQzM2E3Yzg1YjBmOGEyZjU4ZjcyZjYwM2MzYzlkZTgiLCAiZXZlbnQiOiAicmV0aXJlIiwgImhhc2giOiAic2hhMjU2OjNhMWQwMjA2NGNlZjFjN2FhYjIyZWQxYjhhZGZhYjM4OTk4YjZkYTU1YTI1ODliZTIzNjA2MmZmOGQwMGI2ODciLCAiaWQiOiAiV0VCLTgzNDllNTkxYWQ1MmRhNzAtMDAwMSIsICJub3RlIjogInN1cGVyc2VkZWQgYnkgV0VCLTgzNDllNTkxYWQ1MmRhNzAtMDAwMiIsICJwYXRoIjogIndlYi04MzQ5ZTU5MWFkNTJkYTcwLTAwMDEuaHRtbCIsICJwcmV2IjogInNoYTI1NjpkZjFjMGJlZDA1NTE3YmEzZjIyYzhlODdlNjc3NGYwZmVkMzFmN2U4ZjdlOGMwNGUyZGRmZmY4YzcyMzRlNDU5IiwgInNlcSI6IDMsICJ0aW1lIjogIjIwMjYtMTItMDhUMDY6MjBaIn0KeyJlbnRyeV9oYXNoIjogInNoYTI1NjowNzEzMTkxYmVkYWY3YzI5YTJlOWUzM2QxNzFiMjNiMjU3YzUyYTY5YjhkOTJjNjczODM2NDExOTgxMGZlN2U2IiwgImV2ZW50IjogIndyaXRlIiwgImhhc2giOiAic2hhMjU2OjZkZWRkMGRlZWRkYmJlZmFkYTk0OTRmZGNiMGMyODAyYWIwYjJiNDNmNmVkY2UzM2UwYThmMjBkZDA0MDcyNTYiLCAiaWQiOiAiV0VCLTZiZDZmYmM4MzE3YzJhYzQtMDAwMSIsICJub3RlIjogIiIsICJwYXRoIjogIndlYi02YmQ2ZmJjODMxN2MyYWM0LTAwMDEuaHRtbCIsICJwcmV2IjogInNoYTI1NjphMjgzNDcxZDA5YjQzNjRjODhjNjlmZTdhNTVlMTdlYTJkMzNhN2M4NWIwZjhhMmY1OGY3MmY2MDNjM2M5ZGU4IiwgInNlcSI6IDQsICJ0aW1lIjogIjIwMjYtMTItMDhUMDY6MjBaIn0K"
+          },
+          {
+            "path": "pages/web-6bd6fbc8317c2ac4-0001.html",
+            "bytes": 1546,
+            "sha256": "90fae6b2dbce1f0981ffda2b5360d63f94d62bc0c6cc42e0f4020d8fb1132b9b",
+            "base64": "PCFkb2N0eXBlIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+CjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij4KPHRpdGxlPkJlYWNvbjwvdGl0bGU+CjxtZXRhIG5hbWU9Im1wbHBiOmRvY3VtZW50LWlkIiBjb250ZW50PSJXRUItNmJkNmZiYzgzMTdjMmFjNC0wMDAxIj4KPG1ldGEgbmFtZT0ibXBscGI6c2NvcGUiIGNvbnRlbnQ9IkJlYWNvbiI+CjxtZXRhIG5hbWU9Im1wbHBiOnN0YXR1cyIgY29udGVudD0iY3VycmVudCI+CjxtZXRhIG5hbWU9Im1wbHBiOmhhc2giIGNvbnRlbnQ9InNoYTI1Njo2ZGVkZDBkZWVkZGJiZWZhZGE5NDk0ZmRjYjBjMjgwMmFiMGIyYjQzZjZlZGNlMzNlMGE4ZjIwZGQwNDA3MjU2Ij4KPG1ldGEgbmFtZT0ibXBscGI6b3JpZ2luIiBjb250ZW50PSJtYWNoaW5lIj4KPG1ldGEgbmFtZT0ibXBscGI6b3JpZ2luLWRlcHRoIiBjb250ZW50PSIxIj4KPG1ldGEgbmFtZT0ibXBscGI6b3duZXIiIGNvbnRlbnQ9InVua25vd24iPgo8bWV0YSBuYW1lPSJtcGxwYjp1cGRhdGVkIiBjb250ZW50PSIyMDI2LTEyLTA4VDA2OjIwWiI+CjxtZXRhIG5hbWU9Im1wbHBiOmV4dGVybmFsIiBjb250ZW50PSJubyI+CjxtZXRhIG5hbWU9Im1wbHBiOnNvdXJjZS1hdXRob3JzaGlwIiBjb250ZW50PSJ1bmtub3duIj4KPC9oZWFkPgo8Ym9keT4KPGgxPkJlYWNvbjwvaDE+CjxwcmU+VHlwZTogc3ludGhldGljIGJlYWNvbgpMb2NhdGlvbjogT3NsbwoKU291cmNlIGNhcHR1cmU6IHsmcXVvdDtzb3VyY2VfdXJsJnF1b3Q7OiAmcXVvdDtodHRwczovL2V4YW1wbGUub3JnL2JlYWNvbiZxdW90OywgJnF1b3Q7dGl0bGUmcXVvdDs6ICZxdW90O0JlYWNvbiZxdW90OywgJnF1b3Q7b2JzZXJ2ZWRfYXQmcXVvdDs6ICZxdW90OzIwMjYtMTItMDhUMDY6MjA6MTYuMjUyMDAwKzAwOjAwJnF1b3Q7LCAmcXVvdDtzb3VyY2Vfc2hhMjU2JnF1b3Q7OiAmcXVvdDtlNDE1MzRkYzgxMTgwZDAzNTE1OTZlZGU2ZDU4YTRkNWJjZGM4ZDQ1ZjU2MDQ5MDk0NDZlM2NjMjhjM2UwYzNjJnF1b3Q7LCAmcXVvdDt0ZXh0X3NoYTI1NiZxdW90OzogJnF1b3Q7ZTQxNTM0ZGM4MTE4MGQwMzUxNTk2ZWRlNmQ1OGE0ZDViY2RjOGQ0NWY1NjA0OTA5NDQ2ZTNjYzI4YzNlMGMzYyZxdW90OywgJnF1b3Q7dHJhbnNwb3J0JnF1b3Q7OiAmcXVvdDt1c2VyLXBhc3RlZC10ZXh0JnF1b3Q7LCAmcXVvdDthdXRob3JzaGlwJnF1b3Q7OiAmcXVvdDt1bmtub3duJnF1b3Q7LCAmcXVvdDtub3RpY2UmcXVvdDs6ICZxdW90O0NhcHR1cmVkIGJ5dGVzLCBub3QgdmVyaWZpZWQgdHJ1dGggb3IgYXV0aG9yc2hpcC4gUGFzdGVkIHRleHQgaXMgdXNlci1zdXBwbGllZCwgbm90IGEgdmVyaWZpZWQgZG93bmxvYWQuJnF1b3Q7LCAmcXVvdDtwcm9qZWN0aW9uX3ZlcnNpb24mcXVvdDs6ICZxdW90O2JvZHktdGV4dC1uby1oZWFkaW5ncy12MSZxdW90OywgJnF1b3Q7Ym9keV90ZXh0X3NoYTI1NiZxdW90OzogJnF1b3Q7ZTQxNTM0ZGM4MTE4MGQwMzUxNTk2ZWRlNmQ1OGE0ZDViY2RjOGQ0NWY1NjA0OTA5NDQ2ZTNjYzI4YzNlMGMzYyZxdW90O308L3ByZT4KPC9ib2R5Pgo8L2h0bWw+Cg=="
+          },
+          {
+            "path": "pages/web-8349e591ad52da70-0001.html",
+            "bytes": 1583,
+            "sha256": "0d4f7974656db7b35a4845b3001714f54315a81ec2c83ae80f9603e1e10e9241",
+            "base64": "PCFkb2N0eXBlIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+CjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij4KPHRpdGxlPkNhZsOpIE9yY2hpZDwvdGl0bGU+CjxtZXRhIG5hbWU9Im1wbHBiOmRvY3VtZW50LWlkIiBjb250ZW50PSJXRUItODM0OWU1OTFhZDUyZGE3MC0wMDAxIj4KPG1ldGEgbmFtZT0ibXBscGI6c2NvcGUiIGNvbnRlbnQ9IkNhZsOpIE9yY2hpZCI+CjxtZXRhIG5hbWU9Im1wbHBiOnN0YXR1cyIgY29udGVudD0icmV0aXJlZCI+CjxtZXRhIG5hbWU9Im1wbHBiOmhhc2giIGNvbnRlbnQ9InNoYTI1NjozYTFkMDIwNjRjZWYxYzdhYWIyMmVkMWI4YWRmYWIzODk5OGI2ZGE1NWEyNTg5YmUyMzYwNjJmZjhkMDBiNjg3Ij4KPG1ldGEgbmFtZT0ibXBscGI6b3JpZ2luIiBjb250ZW50PSJtYWNoaW5lIj4KPG1ldGEgbmFtZT0ibXBscGI6b3JpZ2luLWRlcHRoIiBjb250ZW50PSIxIj4KPG1ldGEgbmFtZT0ibXBscGI6b3duZXIiIGNvbnRlbnQ9InVua25vd24iPgo8bWV0YSBuYW1lPSJtcGxwYjp1cGRhdGVkIiBjb250ZW50PSIyMDI2LTEyLTA4VDA2OjIwWiI+CjxtZXRhIG5hbWU9Im1wbHBiOmV4dGVybmFsIiBjb250ZW50PSJubyI+CjxtZXRhIG5hbWU9Im1wbHBiOnNvdXJjZS1hdXRob3JzaGlwIiBjb250ZW50PSJ1bmtub3duIj4KPC9oZWFkPgo8Ym9keT4KPGgxPkNhZsOpIE9yY2hpZDwvaDE+CjxwcmU+VHlwZTogc3ludGhldGljIGNhZsOpCkxvY2F0aW9uOiBaw7xyaWNoCkNvbG9yOiBhbWJlcgoKU291cmNlIGNhcHR1cmU6IHsmcXVvdDtzb3VyY2VfdXJsJnF1b3Q7OiAmcXVvdDtodHRwczovL2V4YW1wbGUub3JnL2NhZmUmcXVvdDssICZxdW90O3RpdGxlJnF1b3Q7OiAmcXVvdDtDYWbDqSBPcmNoaWQmcXVvdDssICZxdW90O29ic2VydmVkX2F0JnF1b3Q7OiAmcXVvdDsyMDI2LTEyLTA4VDA2OjIwOjE2LjIyMDAwMCswMDowMCZxdW90OywgJnF1b3Q7c291cmNlX3NoYTI1NiZxdW90OzogJnF1b3Q7N2VjOTE5ZjBiYWVhNzk2ZjFjMWNlZjg1MmU3NTljYzllMTkzOTAzYzg3YTY5ZWFjNTk4ZGM3MjE2MGYzMDJiMiZxdW90OywgJnF1b3Q7dGV4dF9zaGEyNTYmcXVvdDs6ICZxdW90OzdlYzkxOWYwYmFlYTc5NmYxYzFjZWY4NTJlNzU5Y2M5ZTE5MzkwM2M4N2E2OWVhYzU5OGRjNzIxNjBmMzAyYjImcXVvdDssICZxdW90O3RyYW5zcG9ydCZxdW90OzogJnF1b3Q7dXNlci1wYXN0ZWQtdGV4dCZxdW90OywgJnF1b3Q7YXV0aG9yc2hpcCZxdW90OzogJnF1b3Q7dW5rbm93biZxdW90OywgJnF1b3Q7bm90aWNlJnF1b3Q7OiAmcXVvdDtDYXB0dXJlZCBieXRlcywgbm90IHZlcmlmaWVkIHRydXRoIG9yIGF1dGhvcnNoaXAuIFBhc3RlZCB0ZXh0IGlzIHVzZXItc3VwcGxpZWQsIG5vdCBhIHZlcmlmaWVkIGRvd25sb2FkLiZxdW90OywgJnF1b3Q7cHJvamVjdGlvbl92ZXJzaW9uJnF1b3Q7OiAmcXVvdDtib2R5LXRleHQtbm8taGVhZGluZ3MtdjEmcXVvdDssICZxdW90O2JvZHlfdGV4dF9zaGEyNTYmcXVvdDs6ICZxdW90OzdlYzkxOWYwYmFlYTc5NmYxYzFjZWY4NTJlNzU5Y2M5ZTE5MzkwM2M4N2E2OWVhYzU5OGRjNzIxNjBmMzAyYjImcXVvdDt9PC9wcmU+CjwvYm9keT4KPC9odG1sPgo="
+          },
+          {
+            "path": "pages/web-8349e591ad52da70-0002.html",
+            "bytes": 1723,
+            "sha256": "89a541a7f0d56fd29916ab5b87aadf2e48f90ecc1587d313ff6d2f459d98f0ce",
+            "base64": "PCFkb2N0eXBlIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+CjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij4KPHRpdGxlPkNhZsOpIE9yY2hpZDwvdGl0bGU+CjxtZXRhIG5hbWU9Im1wbHBiOmRvY3VtZW50LWlkIiBjb250ZW50PSJXRUItODM0OWU1OTFhZDUyZGE3MC0wMDAyIj4KPG1ldGEgbmFtZT0ibXBscGI6c2NvcGUiIGNvbnRlbnQ9IkNhZsOpIE9yY2hpZCI+CjxtZXRhIG5hbWU9Im1wbHBiOnN0YXR1cyIgY29udGVudD0iY3VycmVudCI+CjxtZXRhIG5hbWU9Im1wbHBiOmhhc2giIGNvbnRlbnQ9InNoYTI1NjpmMjExNTVhZWQwZTM2Y2ZjZjVhZDBmNDNmZWQ4YTRiNmVlNWRhYmMyOTU0MGU0ZjI3N2YyNDIxODgwYzczMGY1Ij4KPG1ldGEgbmFtZT0ibXBscGI6b3JpZ2luIiBjb250ZW50PSJtYWNoaW5lIj4KPG1ldGEgbmFtZT0ibXBscGI6b3JpZ2luLWRlcHRoIiBjb250ZW50PSIxIj4KPG1ldGEgbmFtZT0ibXBscGI6c3VwZXJzZWRlcyIgY29udGVudD0iV0VCLTgzNDllNTkxYWQ1MmRhNzAtMDAwMUBzaGEyNTY6M2ExZDAyMDY0Y2VmMWM3YWFiMjJlZDFiOGFkZmFiMzg5OThiNmRhNTVhMjU4OWJlMjM2MDYyZmY4ZDAwYjY4NyI+CjxtZXRhIG5hbWU9Im1wbHBiOm93bmVyIiBjb250ZW50PSJ1bmtub3duIj4KPG1ldGEgbmFtZT0ibXBscGI6dXBkYXRlZCIgY29udGVudD0iMjAyNi0xMi0wOFQwNjoyMFoiPgo8bWV0YSBuYW1lPSJtcGxwYjpleHRlcm5hbCIgY29udGVudD0ibm8iPgo8bWV0YSBuYW1lPSJtcGxwYjpzb3VyY2UtYXV0aG9yc2hpcCIgY29udGVudD0idW5rbm93biI+CjwvaGVhZD4KPGJvZHk+CjxoMT5DYWbDqSBPcmNoaWQ8L2gxPgo8cHJlPlR5cGU6IHN5bnRoZXRpYyBjYWbDqQpMb2NhdGlvbjogWsO8cmljaApDb2xvcjogdmlvbGV0CgpTb3VyY2UgY2FwdHVyZTogeyZxdW90O3NvdXJjZV91cmwmcXVvdDs6ICZxdW90O2h0dHBzOi8vZXhhbXBsZS5vcmcvY2FmZSZxdW90OywgJnF1b3Q7dGl0bGUmcXVvdDs6ICZxdW90O0NhZsOpIE9yY2hpZCZxdW90OywgJnF1b3Q7b2JzZXJ2ZWRfYXQmcXVvdDs6ICZxdW90OzIwMjYtMTItMDhUMDY6MjA6MTYuMjM1MDAwKzAwOjAwJnF1b3Q7LCAmcXVvdDtzb3VyY2Vfc2hhMjU2JnF1b3Q7OiAmcXVvdDs5MzNkMjVlMzc3ODEyMjE0YjA0YTZmNjlhNzUyYjc2OWNmYjY1OWRhZGVkYWY5ZjZlZjI0YTU2NDlmMjI2MGU0JnF1b3Q7LCAmcXVvdDt0ZXh0X3NoYTI1NiZxdW90OzogJnF1b3Q7OTMzZDI1ZTM3NzgxMjIxNGIwNGE2ZjY5YTc1MmI3NjljZmI2NTlkYWRlZGFmOWY2ZWYyNGE1NjQ5ZjIyNjBlNCZxdW90OywgJnF1b3Q7dHJhbnNwb3J0JnF1b3Q7OiAmcXVvdDt1c2VyLXBhc3RlZC10ZXh0JnF1b3Q7LCAmcXVvdDthdXRob3JzaGlwJnF1b3Q7OiAmcXVvdDt1bmtub3duJnF1b3Q7LCAmcXVvdDtub3RpY2UmcXVvdDs6ICZxdW90O0NhcHR1cmVkIGJ5dGVzLCBub3QgdmVyaWZpZWQgdHJ1dGggb3IgYXV0aG9yc2hpcC4gUGFzdGVkIHRleHQgaXMgdXNlci1zdXBwbGllZCwgbm90IGEgdmVyaWZpZWQgZG93bmxvYWQuJnF1b3Q7LCAmcXVvdDtwcm9qZWN0aW9uX3ZlcnNpb24mcXVvdDs6ICZxdW90O2JvZHktdGV4dC1uby1oZWFkaW5ncy12MSZxdW90OywgJnF1b3Q7Ym9keV90ZXh0X3NoYTI1NiZxdW90OzogJnF1b3Q7OTMzZDI1ZTM3NzgxMjIxNGIwNGE2ZjY5YTc1MmI3NjljZmI2NTlkYWRlZGFmOWY2ZWYyNGE1NjQ5ZjIyNjBlNCZxdW90O308L3ByZT4KPC9ib2R5Pgo8L2h0bWw+Cg=="
+          }
+        ]
+      },
+      "sha256": "387c37e7371054f7005ea615df66ed6236b4a532c9df3eeb8e70664fd8cd1031"
+    }
+  }
+}
