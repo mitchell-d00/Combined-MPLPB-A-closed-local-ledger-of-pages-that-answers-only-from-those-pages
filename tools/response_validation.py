@@ -7,7 +7,7 @@ from tools import procedural_chat as PR
 VERSION='final-response-validation-v1'
 
 
-def validate_response(app, result, profile, corpus, approved_message):
+def validate_response(app, result, profile, corpus, approved_message, *, followup_turn=None):
     errors=[]; checks=[]
     if result.get('discussion_payload'):
         from tools.response_construction import discussion
@@ -39,6 +39,7 @@ def validate_response(app, result, profile, corpus, approved_message):
             if not revalidate_lexical(result):errors.append('Dictionary sense or constrained wording changed.')
         except (ValueError,KeyError,OSError):errors.append('Dictionary evidence is unavailable.')
         checks.append('fresh dictionary sense and exact constrained rendering')
+    followup = result.get('factual_followup')
     if result.get('strict_question_proof'):
         from mplpb_answers.pipeline import answer_query
         try:
@@ -109,10 +110,21 @@ def validate_response(app, result, profile, corpus, approved_message):
             if not any(all(s.get(k)==source[k] for k in ('path','id','hash')) for s in fresh.sources):
                 errors.append('Source pin is changed, withheld or no longer eligible.')
         except (ValueError,OSError):errors.append('Source collection unavailable.')
+    if followup and followup.get('status') == 'expanded':
+        from tools.factual_followup import revalidate
+        try:
+            if not revalidate(app, result, followup_turn):
+                errors.append('The follow-up context or interpretation changed before delivery.')
+        except (KeyError, ValueError, OSError):
+            errors.append('The follow-up context or source is no longer available.')
+        checks.append('fresh original and expanded policy, selected session and bound context')
     if errors:
         result={'kind':'unsupported','message':'Response withheld: '+' '.join(dict.fromkeys(errors)),
                 'context':None,'sources':[],'authority':'unsupported',
                 'response_structure':{'factual_claims':False,'mplpb_supported':False}}
+    if errors and followup:
+        result['factual_followup'] = {'version': followup['version'], 'original_question': followup['original_question'],
+                                      'context_is_evidence': False, 'status': 'discarded_before_delivery'}
     result['response_validation']={'version':VERSION,'status':'blocked' if errors else 'checked',
         'checks':checks or ['existing non-answer/reference contract; current local pins checked'],
         'context_is_evidence':False,'source_presence_is_support':False,'errors':errors}

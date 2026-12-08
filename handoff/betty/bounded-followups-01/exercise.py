@@ -51,6 +51,7 @@ def host(root):
                         return reply.status, json.load(reply)
                 except HTTPError as exc:
                     return exc.code, json.load(exc)
+            post.origin = f"http://127.0.0.1:{server.server_port}"
             yield app, post
         finally:
             server.shutdown()

@@ -20,6 +20,21 @@ Ambiguous entity/field binding, extra unrecognized conditions, exhausted inspect
 
 For a finite factual question in one selected local collection, native chat uses the same strict pipeline before unrelated reference skills. It reruns the complete native proof at final response validation. Zero-loaded Just chat does not silently gain a collection scope; multi-collection routing retains its existing separate paths. Refusals distinguish unbound wording, missing explicit fields and native source conflicts. Navigation is not relabeled as a supported fact.
 
+## Sunday follow-ups in one selected chat
+
+Ask “When does Riverside Museum open?” in one selected collection, then
+“And on Sundays?” in the same chat. The reply shows the expanded question.
+An explicit, eligible Sunday opening field must support the new answer. A
+missing Sunday field yields a refusal, and competing values stay visible.
+The same forms work for closing time. The previous answer never supplies the
+Sunday value or its evidence.
+
+The binding lasts for the next turn only. A greeting, topic switch, reset,
+saved chat resume, collection or profile change, or a source-state change
+requires another full question. The feature uses no model and provides no
+durable memory or multi-collection inference. Strict Ask remains stateless.
+See the [API contract](../JAVASCRIPT-API.md#bounded-sunday-follow-ups-in-selected-chat).
+
 ## Historical qualification
 
 The original external wrapper and its 35/36 tuned and 20/23 supplied-held-out results remain in [Al review#269](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/269). The known withdrawn-page false ambiguity is retained. [The #271 development record](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/271) separates the unchanged native baseline, prospective policy, visible same-operator batch of 24 and subsequent candidate qualification. At tested runtime `19f124209b07b3676ebc718639b86014fbd8afc8`, the historical qualification passed 35/36 original, 23/23 supplied and 24/24 exposed replay cases. The 57 focused checks and 109 existing checks also passed. These batches are not blinded or independent. Original misses and separate corrections remain in the [full result](../handoff/betty/conversation-rewrite-01/RESULTS.md); final reporting-head CI is a separate PR receipt.

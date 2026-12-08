@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e6c9ab9d1813741a819e48c877549ffe3c8d5d44` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `17136316887d5df7b0612188e5e31230477f4b64484514defcb397a8392e9436`.
+Base commit: `28788c33c0735b1b3216676666da0370bf4bee58` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `43d30589f553796b9814094ccedbae47ae0f08657a1db14942553819e5addf86`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,29 +15,65 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let’s get her going then give me prompt and update Al notes
+Run Betty — bounded-followups-01 / Note 0087
+
+PR URL: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/274
+ZIP URL: https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/e35135f2ec69546aedbcfd84d16724188767a0f8/handoff/al-notes/packets/0087/bounded-followups-01-assignment.zip
+Full commit: e35135f2ec69546aedbcfd84d16724188767a0f8
+ZIP path: handoff/al-notes/packets/0087/bounded-followups-01-assignment.zip
+Expected SHA-256: 35dfa936c80da69a6a6772f8dd9e1e4e9d7931b226a77d7c68472163c33fa94e
+Product base: e6c9ab9d1813741a819e48c877549ffe3c8d5d44
+
+Verify the packet, CRC, inventory, member hashes and all 14 source pins.
+Read NOTE-0087.md and HANDOFF-CONTRACT.md; acknowledge the exact note pin.
+
+Continue draft #274 on branch al/0087-bounded-followups.
+Do not open a duplicate PR.
+
+Implement bounded factual follow-ups within one selected collection and
+session, carrying only one verified subject and field. Show the expanded
+question and obtain fresh native evidence. Context is never evidence.
+
+Example: “When does Riverside Museum open?” followed by “And on Sundays?”
+requires an explicit Sunday field. Missing support, ambiguity, stale
+sources or collection/profile changes must not produce a guessed answer.
+
+Freeze the prospective interpretation/context/reset policy, baseline and
+separate visible same-operator fresh batch before runtime edits. Preserve
+first outcomes and separate corrections. Test the real host/API route,
+session isolation and source/context changes before final delivery.
+
+Preserve existing chat, stateless Ask, CLI/JSON/exit codes and native
+verification. No model calls, yes/no or comparison feature, unrestricted
+prose, durable memory or multi-collection inference.
+
+Use Mitchell’s configured Git identity. Keep Bear active and all holds.
+Publish and verify your evidence ZIP; return exact-head CI and results
+to Al. Stop on required-check failure or technical blocker.
+No merge, release, deployment or next feature.
 
 ### Implemented scope
 
-- Publish Note 0087 and a checksum-sealed bounded-followups-01 assignment for Betty from merged main e6c9ab9d1813741a819e48c877549ffe3c8d5d44.
-- Update Al Notes index and append an open Al assignment post; include fourteen product entry-point source pins, starter, return format and shared handoff contract.
-- Record assignment scope only; no feature implementation, test execution or hold changes.
+- Retain one verified subject and opening or closing field for the next chat turn in the actual explicitly selected session, collection and profile.
+- Expand only the declared Sunday forms. Use fresh raw and expanded policy, native explicit field proof and final delivery checks.
+- Expose expansion and interpretation metadata in chat. Clear on scope changes, another turn, reset, resume and host restarts.
 
 ### Validation recorded
 
-- Pinned current product source bytes and reviewed factual chat/native policy/final proof interfaces; new feature execution and qualification remain NOT_RUN.
-- Documentation inventory audit, repository infrastructure synchronization and git diff whitespace check passed for assignment-only source.
-- Assignment ZIP CRC, exact inventory and all five member checksums verified; all fourteen pinned entry-point files match the product base.
+- Verified the assignment archive, all five member hashes and all fourteen source pins against corrected main and the assigned draft.
+- Froze policy and cases at 5e81968496f13de556b668347ba11c553faeebdf. Executed the unchanged host baseline and retained its first outcomes and citation-grader correction.
+- First development implementation passed 7/7 development and preservation cases, 26/26 visible same-operator cases, and separate HTTP source, anchor, session, restart, forgery and browser-scope controls.
+- Corrected the Chromium locator after preserving its first setup failure. Desktop Chromium then showed the expansion and exact field, cleared context on a profile change, and passed the actual JavaScript API route.
 
 ### Limitations and blocked checks
 
-- This is a development assignment, not a feature result, Betty acknowledgement, running-session observation or independent user study.
-- Post-merge #273 Pages status is a separate hosted observation; preserve all research/release holds.
+- The visible wording batch is exposed development evidence. Independent user, Outside, BOA and onboarding remain NOT_RUN.
+- No change to stateless Ask, CLI runtime, or native proof code. No models, additional weekdays, yes/no or comparisons, unrestricted prose, durable memory or multi-collection inference.
+- Keep Bear and all existing holds. No merge, release, deployment or follow-on task.
 
 ### Next steps
 
-- Betty verifies the exact published assignment and source pins, freezes prospective policy/baseline/fresh batch, then implements and measures only bounded follow-ups.
-- Publish first outcomes and separate corrections in one implementation draft; return exact evidence and CI to Al. No merge, release or deployment.
+- Qualify the committed candidate from a verified source archive, publish and verify evidence on draft #274, and record exact reporting-head CI for Al.
 
 ## Use this ZIP in your repository
 

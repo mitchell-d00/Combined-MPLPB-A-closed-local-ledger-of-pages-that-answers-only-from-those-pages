@@ -347,8 +347,28 @@ native checker still supplies every value, source conflict and exact citation.
 The selected-collection factual chat path uses that same checker and revalidates
 its original question at return. Zero-loaded chat, reference/browse modes and
 explicit context remain separate. See [bounded wording guide](docs/CONVERSATION_REWRITE.md)
-and [draft#271](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/271)
-for qualification status; no deployed browser change is claimed here.
+and the [#271 development record](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/271)
+for historical qualification. #271 merged through #272.
+
+### Bounded Sunday follow-ups in selected chat
+
+Use the same session, corpus and profile for a verified opening or closing
+question and a follow-up such as “And on Sundays?”. The chat reply shows the
+expanded question and requires native evidence of the explicit Sunday field.
+For `MPLPB.chat` and `MPLPB.relay` in chat mode, inspect
+`response.factual_followup` for the original and expanded wording, scope,
+subject, fields and origin pins when available. `context_is_evidence` is false.
+`response.reader.answer_contract` carries the fresh field proof and citations.
+The previous turn's answer does not supply a value.
+
+The live binding lasts for one turn. A full verified question can replace it.
+A change of collection, profile, source eligibility, host instance or saved
+session restore requires a new full question. Session reset also clears the
+binding. HTTP chat callers can send `reset_factual_context: true` to explicitly
+clear only this binding before a message. The direct Ask/query path stays
+stateless. This route supports Sunday opening and closing fragments and
+leaves comparisons, yes/no inference and multi-collection context outside
+the follow-up policy.
 
 ## Portable source collection backup (v1)
 
