@@ -1,0 +1,1 @@
+Return to Mitchell: review accepted bounded9B evidence; choose a separately scoped next development job. Conversation prototype is not integrated; fresh withdrawn-page diagnostic must remain. No merge/release/deploy or held study authorized. Include HANDOFF-CONTRACT.md in the next assignment.
