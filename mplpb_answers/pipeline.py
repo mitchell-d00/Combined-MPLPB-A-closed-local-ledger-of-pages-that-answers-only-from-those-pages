@@ -197,6 +197,11 @@ def answer_query(root, question, profile=None, *, mode='strict', reader=None, mi
     proposal = N.propose(root, question, profile)
     if proposal is None:
         return original
+    if proposal['status'] == 'policy_withheld':
+        result = _graph_withhold(original, 'restricted_or_unavailable', proposal['reason'])
+        result.contract['diagnostic'].update(stage='normalization_policy', category='absent_eligible_source')
+        result.contract['question_normalization'] = proposal
+        return result
     if proposal['status'] != 'proposed':
         original.contract['question_normalization'] = proposal
         return original
