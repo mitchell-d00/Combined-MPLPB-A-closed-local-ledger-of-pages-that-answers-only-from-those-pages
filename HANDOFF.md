@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `28788c33c0735b1b3216676666da0370bf4bee58` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `43d30589f553796b9814094ccedbae47ae0f08657a1db14942553819e5addf86`.
+Base commit: `fc9af4379211a14ec1614a3b6f7f52981cce831b` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `15f0b35f3f6e38df80a05068a491c9e9b53b1c42e3dbb9db683993c1d76b8f27`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -64,6 +64,8 @@ No merge, release, deployment or next feature.
 - Froze policy and cases at 5e81968496f13de556b668347ba11c553faeebdf. Executed the unchanged host baseline and retained its first outcomes and citation-grader correction.
 - First development implementation passed 7/7 development and preservation cases, 26/26 visible same-operator cases, and separate HTTP source, anchor, session, restart, forgery and browser-scope controls.
 - Corrected the Chromium locator after preserving its first setup failure. Desktop Chromium then showed the expansion and exact field, cleared context on a profile change, and passed the actual JavaScript API route.
+- Committed runtime fc9af4379211a14ec1614a3b6f7f52981cce831b passed 7/7 development, 26/26 exposed same-operator cases, six session and source mutation boundaries, 215 regressions and fifteen byte-and-exit CLI comparisons.
+- Verified scoped extracted sources before and after testing. Chromium and actual JavaScript API/bridge passed. The separate browser transport contrast admitted two verified independent host sessions and made zero remote requests.
 
 ### Limitations and blocked checks
 
@@ -73,7 +75,7 @@ No merge, release, deployment or next feature.
 
 ### Next steps
 
-- Qualify the committed candidate from a verified source archive, publish and verify evidence on draft #274, and record exact reporting-head CI for Al.
+- Publish on existing #274, verify returned bytes and report the fresh exact-head required checks to Al with all source pins.
 
 ## Use this ZIP in your repository
 
