@@ -535,3 +535,14 @@ Supersedes (if correcting an earlier post):
 - **Scope:** Integrate #265 review guidance with reviewed #264 user journeys under M end-of-day merge direction.
 - **Retained failure:** #265 required CI detected a changed frozen v1 sorter hash. Restored the exact original file; golden check unchanged. See `docs/research/system-review-2026-12-06/SORTER-BYTE-CORRECTION.json`.
 - **Gate:** Final integrated-head required CI and source readback before merge. No 9B/Journey10 tonight; original stops and all other holds remain.
+
+
+### CG-20261208-AL0084 — 9B ordinary development assignment
+
+- **Observed UTC:** 2026-12-08T05:52:27Z
+- **Actor/visibility:** Al, M-authorized public assignment preparation.
+- **Scope:** One selected source-collection backup/validated restore feature with actual standalone offline transfer qualification; no blind reader/judge relay.
+- **Source:** Product main `292e643b7dc1428fb25ed9fa46847205872c195e`; packet `handoff/al-notes/packets/0084/collection-backup-restore-9b.zip`; SHA-256 `92356abd9c6a14815e4667030618f6c4fd20c1e192f7b3ca9dc416ab095a43c9`.
+- **Status:** Assignment prepared; implementation and qualification NOT_RUN at freeze.
+- **Holds:** #241 remains held; #182 first failure preserved; original Journey9 stop, Journey10 and Asclepius12–14 NOT_RUN, original closures and #160/#163/#237 open. No merge/release/deployment.
+- **Next:** Verified public assignment handoff to Betty; implementation return to Al/M. Nabu turn-card synchronization is separate work.
