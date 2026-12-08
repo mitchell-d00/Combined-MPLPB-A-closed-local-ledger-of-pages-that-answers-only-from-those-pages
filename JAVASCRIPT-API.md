@@ -1,6 +1,6 @@
 # MPLPB local JavaScript API · v1.0.0
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-08.
 
 [Full-system AI review procedure](docs/SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
@@ -335,3 +335,38 @@ A complete source-recorded arrangement does not establish delivery or execution.
 source support succeeds. See [current status](docs/CURRENT_STATUS.md) and the
 [solo workflow](docs/SOLO_RESEARCH_WORKFLOW.md); historical truth, candidate
 interpretation and quotation fidelity remain separate.
+
+## Portable source collection backup (v1)
+
+Use `await MPLPB.exportCollection({corpus})` to obtain a JSON backup in `data`,
+and explicitly call `await MPLPB.restoreCollection(backup)` in the destination
+installation. Both use the same validation as the workshop's **Download selected
+collection backup** and **Validate and restore backup** controls. Host transport
+is POST `/api/collections/export` with `{corpus}`, and POST
+`/api/collections/restore` with `{backup}`. Specialist work-seat RPC does not expose
+these operations. API calls do not select or render the UI.
+
+The unit is one source collection, preserving its original ID, index entry, raw
+captures, sealed pages/revisions, topic history and crawl provenance. Derived
+combined pages are rebuilt. Global saved chats/session notes, credentials, work
+databases, other collections, browser profiles and bundled corpora are excluded.
+This is not a complete workspace backup. Keep the original backup file.
+
+[The frozen v1 format](handoff/betty/casting-9b-01/FORMAT.json) specifies exact
+inventory, content and per-file SHA-256, 24 MB JSON / 16 MB decoded / 8 MB per-file /
+2,048 file limits. Paths are confined to known collection forms; source and
+archived renderer bytes are data, never executed. Unknown schemas, inconsistent
+originals, unsupported stored forms and existing collection IDs or exact names
+are refused. Checksums are consistency checks, not sender authentication or
+proof of source truth. Native source eligibility and delivery rules still apply.
+
+Restore validates an isolated staged store before reserving a new directory;
+atomic registry replacement activates it last. An application-level commit failure
+rolls back the new directory and retains prior active collections. The contract is
+a quiescent single operation, without power-loss or concurrent external-writer
+durability claims. Browser IDBFS flush failure stops the worker and requires a
+reload to inspect durable state. No implicit retry is performed.
+
+Qualification status and retained first outputs are recorded in
+[the 9B run](handoff/betty/casting-9b-01/PLAN.json); publication of this API alone is
+not a passing result or evidence of independent user evaluation.
