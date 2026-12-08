@@ -582,3 +582,11 @@ Supersedes (if correcting an earlier post):
 - **Status:** Assignment prepared; implementation and qualification NOT_RUN at freeze.
 - **Holds:** #241 remains held; #182 first failure preserved; original Journey9 stop, Journey10 and Asclepius12–14 NOT_RUN, original closures and #160/#163/#237 open. No merge/release/deployment.
 - **Next:** Verified public assignment handoff to Betty; implementation return to Al/M. Nabu turn-card synchronization is separate work.
+### CG-20261208-AL-NABU-CARD — Published turn-card synchronization
+
+- **Observed UTC:** 2026-12-08T06:13:38.359771Z
+- **Actor:** Al; open Site maintenance authorized by M.
+- **Applied:** Nabu version44 / source4a3facf; main/footer same verified public receipt; old curated checkpoint retained as dated history.
+- **Verified:** 14 Python checks, original feed controls, new valid/invalid/append/nonavailability control; live production card and refresh. Local preview failures remain recorded.
+- **Artifact:** `handoff/al-notes/reviews/2026-12-08-nabu-turn-card/nabu-turn-card-evidence.zip`; SHA-256 `68772f4a5f0a792473cb25934ac80ea3995181f5cc27c28a0c244b56d03a7856`.
+- **Next:** M inspection; Betty9B continues separately #267. #241 held, #182 failure preserved, Journey10 NOT_RUN. No repository merge.
