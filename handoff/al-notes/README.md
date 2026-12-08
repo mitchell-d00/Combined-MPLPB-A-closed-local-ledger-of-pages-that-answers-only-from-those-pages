@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-08.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -100,3 +100,7 @@ visibility before loading the board; no held material belongs here.
 The canonical notes publication is pinned at
 `ad12821a36d15836501f4c016f98ab4282844c20`. This main-based infrastructure
 copy imports public coordination only, not Betty's lab code or experiments.
+
+## Current 9B assignment
+
+[Note 0084](0084-portable-collection-backup-restore.md) assigns ordinary portable source-collection backup/restore development to Betty. #241 stays held, #182 keeps its first failure and Journey10 stays NOT_RUN. Follow the pinned packet and existing shared handoff contract.
