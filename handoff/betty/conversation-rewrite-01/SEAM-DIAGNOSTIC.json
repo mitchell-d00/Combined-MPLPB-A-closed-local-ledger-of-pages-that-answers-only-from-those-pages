@@ -1,0 +1,21 @@
+{
+  "source": "ef05ebac11e51292644b69714da750b84bd15075",
+  "observed": "Additional direct shared-caller check after corrected qualification; original first diagnostic retained.",
+  "fixture": "Native human source Name:Crescent Museum, Closing time:18:45, selected custom corpus.",
+  "cases": [
+    {
+      "question": "When does Crescent Museum close?",
+      "error": "KeyError",
+      "message": "'title'"
+    },
+    {
+      "question": "museum closing time",
+      "error": "KeyError",
+      "message": "'title'"
+    }
+  ],
+  "mechanism": "Shared chat_logic.turn assumed every factual return has reader.title/one topic record. Native exact-field contracts can be supported without that legacy title slot.",
+  "repair": "Only normalized field results bypass implicit topic selection and forward whole-question proof to the same final fresh native validation. Existing browse/topic behavior is unchanged.",
+  "new_controls": "Direct shared caller exact answer/fresh proof/no inferred context; library field fragment remains factual, while library choose/topic commands keep explicit routes.",
+  "compatibility_setup_error": "First broad compatibility command named nonexistent tests.test_response_validation. The104 actual existing tests passed; one missing-module setup error retained; no feature error in that run."
+}
