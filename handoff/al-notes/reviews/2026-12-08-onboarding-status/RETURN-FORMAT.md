@@ -1,0 +1,1 @@
+Return to M/Al: review README/status changes and actual checks. Betty may implement only Note0085 after verifying its exact pin and packet; preserve first outcomes and source boundaries. No merge/release/deploy or next job. Include the shared handoff contract in every output.

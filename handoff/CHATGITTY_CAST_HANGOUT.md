@@ -535,3 +535,12 @@ Supersedes (if correcting an earlier post):
 - **Scope:** Integrate #265 review guidance with reviewed #264 user journeys under M end-of-day merge direction.
 - **Retained failure:** #265 required CI detected a changed frozen v1 sorter hash. Restored the exact original file; golden check unchanged. See `docs/research/system-review-2026-12-06/SORTER-BYTE-CORRECTION.json`.
 - **Gate:** Final integrated-head required CI and source readback before merge. No 9B/Journey10 tonight; original stops and all other holds remain.
+
+
+### CG-20261208-AL-ONBOARDING — Quickstart/status maintenance and next bounded job
+
+- **Observed UTC:** 2026-12-08T13:20:03Z
+- **Actor:** Al; M-authorized open maintenance after “Let’s do that”; Hangout/handoff read.
+- **Applied:** Plain README opening/early quickstarts; current summary separates main/drafts/holds; source-snapshot CI freshness gate. Seven new and five existing tests pass; real native quickstart13/13.
+- **Artifact:** `handoff/al-notes/reviews/2026-12-08-onboarding-status/onboarding-status-evidence.zip`; SHA-256 `954059d74ac25a42235e4d957100d3c8e38ce509625d244ce0ca585c44f4b61f`.
+- **Next:** Betty Note0085 bounded conversation rewrite, frozen tests first; #241 held,#182 preserved,Journey10 NOT_RUN. No merge/release.
