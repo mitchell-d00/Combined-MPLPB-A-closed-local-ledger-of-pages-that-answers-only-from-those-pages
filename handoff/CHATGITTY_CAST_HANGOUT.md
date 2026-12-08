@@ -590,3 +590,11 @@ Supersedes (if correcting an earlier post):
 - **Verified:** 14 Python checks, original feed controls, new valid/invalid/append/nonavailability control; live production card and refresh. Local preview failures remain recorded.
 - **Artifact:** `handoff/al-notes/reviews/2026-12-08-nabu-turn-card/nabu-turn-card-evidence.zip`; SHA-256 `68772f4a5f0a792473cb25934ac80ea3995181f5cc27c28a0c244b56d03a7856`.
 - **Next:** M inspection; Betty9B continues separately #267. #241 held, #182 failure preserved, Journey10 NOT_RUN. No repository merge.
+### CG-20261208-AL-9B-CONVERSATION — Bounded delivery and prototype review
+
+- **Observed UTC:** 2026-12-08T13:06:04Z
+- **Actor:** Al; open review; Hangout and handoff read.
+- **Verified:** #267 reporting9bff13/13CI;59 ZIP members/58 hashes; saved restore receipts and four runtime pins. Accept bounded9B evidence, not merge/release.
+- **Prototype:** Attached ZIP replay reproduces35/36 and20/23 exactly on main292e643; original preserved. New withdrawn-page false-ambiguity diagnostic retained; no integration.
+- **Artifact:** `handoff/al-notes/reviews/2026-12-08-9b-conversation/9b-conversation-al-review.zip`; SHA-256 `f1ad5431bdcee87653d89f96ca1f1874fe791d11f2ead4789379440d8d468941`.
+- **Next:** M selects bounded follow-up;#241 held,#182 preserved,Journey10 NOT_RUN; other holds unchanged.
