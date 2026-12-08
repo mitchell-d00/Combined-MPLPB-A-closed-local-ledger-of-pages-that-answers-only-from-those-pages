@@ -1,6 +1,8 @@
 # Results and their tests
 
-Last reviewed: 2026-12-01.
+Last reviewed: 2026-12-08.
+
+[Casting9B collection backup/restore](../handoff/betty/casting-9b-01/RESULTS.md): first native22/24 retained; separate corrected25/25 and actual separate-context offline UI transfer passed. The ordinary-color-question reader miss remains. Global chats/workspaces excluded. Hosted required CI is a separate exact-head receipt; no Journey10, merge or release implied. Older sections keep their original scope and were not rerun by this update.
 
 [Eye sprint 07 — One link to the evidence](../evaluation/eye-sprint/07-one-link/RESULTS.md). Inline met the frozen gate and beat traces alone on total reads. Combined reads were 18 for traces, 19 for full Eye, and 12 for inline.
 

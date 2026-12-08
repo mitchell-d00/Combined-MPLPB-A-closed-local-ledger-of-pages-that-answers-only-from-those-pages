@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/casting-9b-work/retest-extracted/tools/build_browser_runtime.py", line 123, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/workspace/casting-9b-work/retest-extracted/tools/build_browser_runtime.py", line 114, in main
+    result = build(args.core_archive, args.output)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/casting-9b-work/retest-extracted/tools/build_browser_runtime.py", line 96, in build
+    shutil.copyfile(ROOT / 'llms.txt', output.parent / 'llms.txt')
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/shutil.py", line 260, in copyfile
+    with open(src, 'rb') as fsrc:
+         ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/casting-9b-work/retest-extracted/llms.txt'

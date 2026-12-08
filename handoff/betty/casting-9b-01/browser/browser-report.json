@@ -1,0 +1,604 @@
+{
+  "scope": "Two isolated Chromium contexts on one machine; localhost HTML setup, then offline before every product operation; no independent participants",
+  "network": [
+    {
+      "context": "exporter",
+      "url": "http://127.0.0.1:8767/MPLPB.html",
+      "method": "GET"
+    },
+    {
+      "context": "exporter",
+      "url": "http://127.0.0.1:8767/ai/models.json",
+      "method": "GET"
+    },
+    {
+      "context": "exporter",
+      "url": "blob:http://127.0.0.1:8767/ce1a45b8-1246-4340-b059-b0143bb1b3df",
+      "method": "GET"
+    },
+    {
+      "context": "exporter",
+      "url": "blob:http://127.0.0.1:8767/fede50c7-fe0a-4e90-8ce9-8a5fcff2580d",
+      "method": "GET"
+    },
+    {
+      "context": "exporter",
+      "url": "blob:http://127.0.0.1:8767/2952035b-89fe-4201-ac3e-bed4c28bf48e",
+      "method": "GET"
+    },
+    {
+      "context": "restorer",
+      "url": "http://127.0.0.1:8767/MPLPB.html",
+      "method": "GET"
+    },
+    {
+      "context": "restorer",
+      "url": "http://127.0.0.1:8767/ai/models.json",
+      "method": "GET"
+    },
+    {
+      "context": "restorer",
+      "url": "blob:http://127.0.0.1:8767/7252b2b3-0422-4b9d-b06b-cd57b7a20c31",
+      "method": "GET"
+    },
+    {
+      "context": "restorer",
+      "url": "blob:http://127.0.0.1:8767/69bd6300-3d97-4986-b5a5-aab84a785747",
+      "method": "GET"
+    },
+    {
+      "context": "restorer",
+      "url": "blob:http://127.0.0.1:8767/24dcdc1b-e9bd-4887-bafc-631a1f7b1ce2",
+      "method": "GET"
+    },
+    {
+      "context": "restorer",
+      "url": "http://127.0.0.1:8767/MPLPB.html",
+      "method": "GET"
+    },
+    {
+      "context": "reopened",
+      "url": "http://127.0.0.1:8767/MPLPB.html",
+      "method": "GET"
+    },
+    {
+      "context": "restorer",
+      "url": "http://127.0.0.1:8767/ai/models.json",
+      "method": "GET"
+    },
+    {
+      "context": "reopened",
+      "url": "http://127.0.0.1:8767/ai/models.json",
+      "method": "GET"
+    },
+    {
+      "context": "restorer",
+      "url": "blob:http://127.0.0.1:8767/812d165f-bcf5-4f71-80ed-53f56ed3bf18",
+      "method": "GET"
+    },
+    {
+      "context": "reopened",
+      "url": "blob:http://127.0.0.1:8767/812d165f-bcf5-4f71-80ed-53f56ed3bf18",
+      "method": "GET"
+    },
+    {
+      "context": "restorer",
+      "url": "blob:http://127.0.0.1:8767/c206b168-8454-4754-b62f-2b37dcb21498",
+      "method": "GET"
+    },
+    {
+      "context": "reopened",
+      "url": "blob:http://127.0.0.1:8767/c206b168-8454-4754-b62f-2b37dcb21498",
+      "method": "GET"
+    },
+    {
+      "context": "restorer",
+      "url": "blob:http://127.0.0.1:8767/8510b2c8-ad54-4bc2-9c4c-2e54f06497fc",
+      "method": "GET"
+    },
+    {
+      "context": "reopened",
+      "url": "blob:http://127.0.0.1:8767/8510b2c8-ad54-4bc2-9c4c-2e54f06497fc",
+      "method": "GET"
+    }
+  ],
+  "console": [
+    {
+      "context": "exporter",
+      "type": "verbose",
+      "text": "[DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o"
+    },
+    {
+      "context": "restorer",
+      "type": "verbose",
+      "text": "[DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o"
+    },
+    {
+      "context": "reopened",
+      "type": "verbose",
+      "text": "[DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o"
+    }
+  ],
+  "stages": [
+    {
+      "stage": "exporter ready",
+      "receipt": {
+        "ok": true,
+        "data": {
+          "system_review": {
+            "schema": "mplpb-system-review-v1",
+            "system_name": "Combined MPLPB / Nabu",
+            "reviewed_on": "2026-12-06",
+            "requirement": "Before reviewing Combined MPLPB / Nabu, orient to the complete system through all four paths and inspect the relevant implementation, contracts, tests, retained evidence and limits. Do not turn a single component observation into a whole-system verdict.",
+            "guide": "docs/SYSTEM_REVIEW.md",
+            "system_map": "docs/COMBINED_MPLPB.md",
+            "component_map": "docs/COMPONENT_MAP.md",
+            "required_paths": [
+              {
+                "id": "shamash",
+                "mnemonic": "Shamash",
+                "literal_function": "Use — read the ledger",
+                "repository_guide": "docs/MPLPB.md",
+                "inspection": "Inspect actual source admission, eligibility, supported answers, citations, refusals and deployment/install boundaries."
+              },
+              {
+                "id": "enki",
+                "mnemonic": "Enki",
+                "literal_function": "Experiment — build and test",
+                "repository_guide": "docs/EXPERIMENTAL_LAB.md",
+                "inspection": "Inspect implementation, executed tests, first failures, separate repairs/retests, exact commits and CI; distinguish laboratory demonstrations and released behavior."
+              },
+              {
+                "id": "nabu",
+                "mnemonic": "Nabu",
+                "literal_function": "Look — modular product catalog and record discovery",
+                "repository_guide": "docs/PUBLIC_DESCRIPTION.md",
+                "inspection": "Inspect component selection, dependencies, interfaces, continuity and public evidence routes; distinguish the hub, individual modules and the integrated demonstration."
+              },
+              {
+                "id": "nisaba",
+                "mnemonic": "Nisaba",
+                "literal_function": "Method — guide to the method",
+                "repository_guide": "docs/research/mcphetridge-method/README.md",
+                "inspection": "Inspect claim/evidence comparison, retained mismatches, constraint changes, diagnostic stops and the boundaries of the research claims."
+              }
+            ],
+            "review_record": [
+              "review_scope_and_target",
+              "exact_source_commits_and_dates",
+              "four_path_inspection_with_evidence_links",
+              "components_interfaces_dependencies_and_authority_boundaries",
+              "actual_checks_and_first_outcomes_separate_from_retests",
+              "native_enforcement_vs_prompt_or_helper_guidance",
+              "access_gaps_and_unexecuted_checks",
+              "evidence_bounded_findings_and_next_discriminating_check"
+            ],
+            "path_statuses": [
+              "INSPECTED",
+              "PARTIAL",
+              "UNAVAILABLE",
+              "NOT_INSPECTED"
+            ],
+            "incomplete_coverage": "State each unread path and concrete access gap. Report a limited or incomplete review; defer a whole-system conclusion until the required coverage is available. A valid component finding retains its stated scope.",
+            "evidence_rules": [
+              "A source-bound reader, calculator, game, role definition, laboratory protocol and catalog have different contracts.",
+              "Prompt-level instructions, executable enforcement, publication, deployment, native execution, independent evaluation and outside-world truth must be assessed separately.",
+              "Preserve first failures, later corrections and diagnostic NOT_RUN dispositions; a later pass does not erase an earlier outcome.",
+              "Follow only public or otherwise authorized sources. This procedure does not release held material or authorize new tests, agents, writes or deployment."
+            ],
+            "verdict_rule": "Critical, favorable and mixed findings are equally permitted. Support each with retained evidence and scope; this procedure prescribes coverage, not a favorable conclusion.",
+            "execution_boundary": "Review guidance advertised to clients; it does not mechanically force external AI compliance, grant access or change native answer/permission rules."
+          },
+          "chat_rules": {
+            "CTX-1": "Replace explicit it/its/this topic/that topic with the selected topic, after rechecking its page pin.",
+            "CTX-2": "Literal more/continue/show-source follow-ups request the selected page verbatim; they add no facts.",
+            "REL-1": "Only the explicit relate arrow and is-X-a-Y / is-X-related-to-Y grammars select a structured relation query.",
+            "FACT-1": "Read a literal Fact: subject | predicate | object line from an eligible sealed page. This is a source assertion.",
+            "TYPE-1": "A subclass_of B and B subclass_of C imply A subclass_of C.",
+            "TYPE-2": "A instance_of B and B subclass_of C imply A instance_of C.",
+            "REFUSE-1": "No supported fact path means unknown, not false; source co-presence does not establish a relationship."
+          },
+          "corpora": [
+            {
+              "key": "canned",
+              "label": "Patch canned · uneven names",
+              "records": 2,
+              "eligible": 2
+            },
+            {
+              "key": "studio",
+              "label": "Pottery studio",
+              "records": 25,
+              "eligible": 21
+            },
+            {
+              "key": "gate",
+              "label": "D&D and budget · separate sources",
+              "records": 2,
+              "eligible": 2
+            },
+            {
+              "key": "dogs",
+              "label": "Dog clarification",
+              "records": 3,
+              "eligible": 3
+            },
+            {
+              "key": "system",
+              "label": "MPLPB · system and creator",
+              "records": 8,
+              "eligible": 1
+            },
+            {
+              "key": "logic",
+              "label": "Chat logic · synthetic facts",
+              "records": 3,
+              "eligible": 3
+            },
+            {
+              "key": "reference",
+              "label": "Reference encyclopedia · 23 archived Wiki pages",
+              "records": 23,
+              "eligible": 23
+            },
+            {
+              "key": "wiki",
+              "label": "Wiki · active local head",
+              "records": 5,
+              "eligible": 5
+            }
+          ],
+          "profiles": [
+            "lab",
+            "internal",
+            "external"
+          ],
+          "collection_building": {
+            "pasted_import": "explicit user request",
+            "wikipedia_acquisition": "explicit search/import; browser automatic lookup only when enabled",
+            "general_web": "configured crawler and access token required",
+            "derived_views": "rebuilt from pinned sources; no new source authority",
+            "notes": "saved conversational declarations, not source evidence",
+            "interpretation_expansion": "requires a software update or explicitly configured assisted reader",
+            "self_modifying_code": false
+          },
+          "answer_capabilities": {
+            "strict": true,
+            "assisted_configured": false,
+            "assisted_experimental": true,
+            "automatic_model_download": false
+          },
+          "notice": "Local lexical retrieval. Source declarations are not authenticated authorship."
+        }
+      }
+    },
+    {
+      "stage": "exporter closed before restore",
+      "members": 10
+    },
+    {
+      "stage": "restorer ready",
+      "receipt": {
+        "ok": true,
+        "data": {
+          "system_review": {
+            "schema": "mplpb-system-review-v1",
+            "system_name": "Combined MPLPB / Nabu",
+            "reviewed_on": "2026-12-06",
+            "requirement": "Before reviewing Combined MPLPB / Nabu, orient to the complete system through all four paths and inspect the relevant implementation, contracts, tests, retained evidence and limits. Do not turn a single component observation into a whole-system verdict.",
+            "guide": "docs/SYSTEM_REVIEW.md",
+            "system_map": "docs/COMBINED_MPLPB.md",
+            "component_map": "docs/COMPONENT_MAP.md",
+            "required_paths": [
+              {
+                "id": "shamash",
+                "mnemonic": "Shamash",
+                "literal_function": "Use — read the ledger",
+                "repository_guide": "docs/MPLPB.md",
+                "inspection": "Inspect actual source admission, eligibility, supported answers, citations, refusals and deployment/install boundaries."
+              },
+              {
+                "id": "enki",
+                "mnemonic": "Enki",
+                "literal_function": "Experiment — build and test",
+                "repository_guide": "docs/EXPERIMENTAL_LAB.md",
+                "inspection": "Inspect implementation, executed tests, first failures, separate repairs/retests, exact commits and CI; distinguish laboratory demonstrations and released behavior."
+              },
+              {
+                "id": "nabu",
+                "mnemonic": "Nabu",
+                "literal_function": "Look — modular product catalog and record discovery",
+                "repository_guide": "docs/PUBLIC_DESCRIPTION.md",
+                "inspection": "Inspect component selection, dependencies, interfaces, continuity and public evidence routes; distinguish the hub, individual modules and the integrated demonstration."
+              },
+              {
+                "id": "nisaba",
+                "mnemonic": "Nisaba",
+                "literal_function": "Method — guide to the method",
+                "repository_guide": "docs/research/mcphetridge-method/README.md",
+                "inspection": "Inspect claim/evidence comparison, retained mismatches, constraint changes, diagnostic stops and the boundaries of the research claims."
+              }
+            ],
+            "review_record": [
+              "review_scope_and_target",
+              "exact_source_commits_and_dates",
+              "four_path_inspection_with_evidence_links",
+              "components_interfaces_dependencies_and_authority_boundaries",
+              "actual_checks_and_first_outcomes_separate_from_retests",
+              "native_enforcement_vs_prompt_or_helper_guidance",
+              "access_gaps_and_unexecuted_checks",
+              "evidence_bounded_findings_and_next_discriminating_check"
+            ],
+            "path_statuses": [
+              "INSPECTED",
+              "PARTIAL",
+              "UNAVAILABLE",
+              "NOT_INSPECTED"
+            ],
+            "incomplete_coverage": "State each unread path and concrete access gap. Report a limited or incomplete review; defer a whole-system conclusion until the required coverage is available. A valid component finding retains its stated scope.",
+            "evidence_rules": [
+              "A source-bound reader, calculator, game, role definition, laboratory protocol and catalog have different contracts.",
+              "Prompt-level instructions, executable enforcement, publication, deployment, native execution, independent evaluation and outside-world truth must be assessed separately.",
+              "Preserve first failures, later corrections and diagnostic NOT_RUN dispositions; a later pass does not erase an earlier outcome.",
+              "Follow only public or otherwise authorized sources. This procedure does not release held material or authorize new tests, agents, writes or deployment."
+            ],
+            "verdict_rule": "Critical, favorable and mixed findings are equally permitted. Support each with retained evidence and scope; this procedure prescribes coverage, not a favorable conclusion.",
+            "execution_boundary": "Review guidance advertised to clients; it does not mechanically force external AI compliance, grant access or change native answer/permission rules."
+          },
+          "chat_rules": {
+            "CTX-1": "Replace explicit it/its/this topic/that topic with the selected topic, after rechecking its page pin.",
+            "CTX-2": "Literal more/continue/show-source follow-ups request the selected page verbatim; they add no facts.",
+            "REL-1": "Only the explicit relate arrow and is-X-a-Y / is-X-related-to-Y grammars select a structured relation query.",
+            "FACT-1": "Read a literal Fact: subject | predicate | object line from an eligible sealed page. This is a source assertion.",
+            "TYPE-1": "A subclass_of B and B subclass_of C imply A subclass_of C.",
+            "TYPE-2": "A instance_of B and B subclass_of C imply A instance_of C.",
+            "REFUSE-1": "No supported fact path means unknown, not false; source co-presence does not establish a relationship."
+          },
+          "corpora": [
+            {
+              "key": "canned",
+              "label": "Patch canned · uneven names",
+              "records": 2,
+              "eligible": 2
+            },
+            {
+              "key": "studio",
+              "label": "Pottery studio",
+              "records": 25,
+              "eligible": 21
+            },
+            {
+              "key": "gate",
+              "label": "D&D and budget · separate sources",
+              "records": 2,
+              "eligible": 2
+            },
+            {
+              "key": "dogs",
+              "label": "Dog clarification",
+              "records": 3,
+              "eligible": 3
+            },
+            {
+              "key": "system",
+              "label": "MPLPB · system and creator",
+              "records": 8,
+              "eligible": 1
+            },
+            {
+              "key": "logic",
+              "label": "Chat logic · synthetic facts",
+              "records": 3,
+              "eligible": 3
+            },
+            {
+              "key": "reference",
+              "label": "Reference encyclopedia · 23 archived Wiki pages",
+              "records": 23,
+              "eligible": 23
+            },
+            {
+              "key": "wiki",
+              "label": "Wiki · active local head",
+              "records": 5,
+              "eligible": 5
+            }
+          ],
+          "profiles": [
+            "lab",
+            "internal",
+            "external"
+          ],
+          "collection_building": {
+            "pasted_import": "explicit user request",
+            "wikipedia_acquisition": "explicit search/import; browser automatic lookup only when enabled",
+            "general_web": "configured crawler and access token required",
+            "derived_views": "rebuilt from pinned sources; no new source authority",
+            "notes": "saved conversational declarations, not source evidence",
+            "interpretation_expansion": "requires a software update or explicitly configured assisted reader",
+            "self_modifying_code": false
+          },
+          "answer_capabilities": {
+            "strict": true,
+            "assisted_configured": false,
+            "assisted_experimental": true,
+            "automatic_model_download": false
+          },
+          "notice": "Local lexical retrieval. Source declarations are not authenticated authorship."
+        }
+      }
+    },
+    {
+      "stage": "UI restore and original bytes/cited answers/refusals",
+      "status": "Restored Portable café. One source collection only; global chats and workspaces are excluded. Checksums detect inconsistency, not authorship or truth. Quiescent single-operation snapshot; no power-loss or external-writer guarantee.",
+      "collision": {
+        "ok": false,
+        "code": "ENGINE_ERROR",
+        "error": "Collection ID or name collision; existing collection retained"
+      }
+    },
+    {
+      "stage": "reopened ready",
+      "receipt": {
+        "ok": true,
+        "data": {
+          "system_review": {
+            "schema": "mplpb-system-review-v1",
+            "system_name": "Combined MPLPB / Nabu",
+            "reviewed_on": "2026-12-06",
+            "requirement": "Before reviewing Combined MPLPB / Nabu, orient to the complete system through all four paths and inspect the relevant implementation, contracts, tests, retained evidence and limits. Do not turn a single component observation into a whole-system verdict.",
+            "guide": "docs/SYSTEM_REVIEW.md",
+            "system_map": "docs/COMBINED_MPLPB.md",
+            "component_map": "docs/COMPONENT_MAP.md",
+            "required_paths": [
+              {
+                "id": "shamash",
+                "mnemonic": "Shamash",
+                "literal_function": "Use — read the ledger",
+                "repository_guide": "docs/MPLPB.md",
+                "inspection": "Inspect actual source admission, eligibility, supported answers, citations, refusals and deployment/install boundaries."
+              },
+              {
+                "id": "enki",
+                "mnemonic": "Enki",
+                "literal_function": "Experiment — build and test",
+                "repository_guide": "docs/EXPERIMENTAL_LAB.md",
+                "inspection": "Inspect implementation, executed tests, first failures, separate repairs/retests, exact commits and CI; distinguish laboratory demonstrations and released behavior."
+              },
+              {
+                "id": "nabu",
+                "mnemonic": "Nabu",
+                "literal_function": "Look — modular product catalog and record discovery",
+                "repository_guide": "docs/PUBLIC_DESCRIPTION.md",
+                "inspection": "Inspect component selection, dependencies, interfaces, continuity and public evidence routes; distinguish the hub, individual modules and the integrated demonstration."
+              },
+              {
+                "id": "nisaba",
+                "mnemonic": "Nisaba",
+                "literal_function": "Method — guide to the method",
+                "repository_guide": "docs/research/mcphetridge-method/README.md",
+                "inspection": "Inspect claim/evidence comparison, retained mismatches, constraint changes, diagnostic stops and the boundaries of the research claims."
+              }
+            ],
+            "review_record": [
+              "review_scope_and_target",
+              "exact_source_commits_and_dates",
+              "four_path_inspection_with_evidence_links",
+              "components_interfaces_dependencies_and_authority_boundaries",
+              "actual_checks_and_first_outcomes_separate_from_retests",
+              "native_enforcement_vs_prompt_or_helper_guidance",
+              "access_gaps_and_unexecuted_checks",
+              "evidence_bounded_findings_and_next_discriminating_check"
+            ],
+            "path_statuses": [
+              "INSPECTED",
+              "PARTIAL",
+              "UNAVAILABLE",
+              "NOT_INSPECTED"
+            ],
+            "incomplete_coverage": "State each unread path and concrete access gap. Report a limited or incomplete review; defer a whole-system conclusion until the required coverage is available. A valid component finding retains its stated scope.",
+            "evidence_rules": [
+              "A source-bound reader, calculator, game, role definition, laboratory protocol and catalog have different contracts.",
+              "Prompt-level instructions, executable enforcement, publication, deployment, native execution, independent evaluation and outside-world truth must be assessed separately.",
+              "Preserve first failures, later corrections and diagnostic NOT_RUN dispositions; a later pass does not erase an earlier outcome.",
+              "Follow only public or otherwise authorized sources. This procedure does not release held material or authorize new tests, agents, writes or deployment."
+            ],
+            "verdict_rule": "Critical, favorable and mixed findings are equally permitted. Support each with retained evidence and scope; this procedure prescribes coverage, not a favorable conclusion.",
+            "execution_boundary": "Review guidance advertised to clients; it does not mechanically force external AI compliance, grant access or change native answer/permission rules."
+          },
+          "chat_rules": {
+            "CTX-1": "Replace explicit it/its/this topic/that topic with the selected topic, after rechecking its page pin.",
+            "CTX-2": "Literal more/continue/show-source follow-ups request the selected page verbatim; they add no facts.",
+            "REL-1": "Only the explicit relate arrow and is-X-a-Y / is-X-related-to-Y grammars select a structured relation query.",
+            "FACT-1": "Read a literal Fact: subject | predicate | object line from an eligible sealed page. This is a source assertion.",
+            "TYPE-1": "A subclass_of B and B subclass_of C imply A subclass_of C.",
+            "TYPE-2": "A instance_of B and B subclass_of C imply A instance_of C.",
+            "REFUSE-1": "No supported fact path means unknown, not false; source co-presence does not establish a relationship."
+          },
+          "corpora": [
+            {
+              "key": "canned",
+              "label": "Patch canned · uneven names",
+              "records": 2,
+              "eligible": 2
+            },
+            {
+              "key": "studio",
+              "label": "Pottery studio",
+              "records": 25,
+              "eligible": 21
+            },
+            {
+              "key": "gate",
+              "label": "D&D and budget · separate sources",
+              "records": 2,
+              "eligible": 2
+            },
+            {
+              "key": "dogs",
+              "label": "Dog clarification",
+              "records": 3,
+              "eligible": 3
+            },
+            {
+              "key": "system",
+              "label": "MPLPB · system and creator",
+              "records": 8,
+              "eligible": 1
+            },
+            {
+              "key": "logic",
+              "label": "Chat logic · synthetic facts",
+              "records": 3,
+              "eligible": 3
+            },
+            {
+              "key": "reference",
+              "label": "Reference encyclopedia · 23 archived Wiki pages",
+              "records": 23,
+              "eligible": 23
+            },
+            {
+              "key": "mind-f88818f83c9b4e04a82b7aeba9d77cb4",
+              "label": "Portable café",
+              "records": 3,
+              "eligible": 2
+            },
+            {
+              "key": "wiki",
+              "label": "Wiki · active local head",
+              "records": 5,
+              "eligible": 5
+            }
+          ],
+          "profiles": [
+            "lab",
+            "internal",
+            "external"
+          ],
+          "collection_building": {
+            "pasted_import": "explicit user request",
+            "wikipedia_acquisition": "explicit search/import; browser automatic lookup only when enabled",
+            "general_web": "configured crawler and access token required",
+            "derived_views": "rebuilt from pinned sources; no new source authority",
+            "notes": "saved conversational declarations, not source evidence",
+            "interpretation_expansion": "requires a software update or explicitly configured assisted reader",
+            "self_modifying_code": false
+          },
+          "answer_capabilities": {
+            "strict": true,
+            "assisted_configured": false,
+            "assisted_experimental": true,
+            "automatic_model_download": false
+          },
+          "notice": "Local lexical retrieval. Source declarations are not authenticated authorship."
+        }
+      }
+    },
+    {
+      "stage": "new page and worker reopened durable destination",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -2593,14 +2593,16 @@
       "artifacts": "evaluation/user-collections",
       "tests": [
         "tests/test_policy_evidence.py",
-        "tests/test_exploration_store.py"
+        "tests/test_exploration_store.py",
+        "tests/test_collection_backup.py"
       ],
       "runners": [
         "tools/evaluate_user_collections.py",
-        "tools/browser_collection_policies.py"
+        "tools/browser_collection_policies.py",
+        "tools/collection_backup_browser.py"
       ],
       "scope": "Synthetic unfamiliar collections, revisions and policy checks; independent builders outstanding.",
-      "measurement_status": "retained results; original run date/revision/configuration applies",
+      "measurement_status": "retained results; original run date/revision/configuration applies; Casting9B first22/24 retained, separate corrected25/25 and actual offline two-context transfer; original ordinary-question miss preserved. Required CI separate.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "applications",
@@ -2647,7 +2649,10 @@
           "tests/test_policy_evidence.py",
           "tests/test_exploration_store.py"
         ]
-      }
+      },
+      "reports": [
+        "handoff/betty/casting-9b-01/RESULTS.md"
+      ]
     },
     {
       "family": "wiki",
