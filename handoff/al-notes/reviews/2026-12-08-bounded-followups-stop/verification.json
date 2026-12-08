@@ -1,0 +1,31 @@
+{
+  "actor": "Al",
+  "observed_at": "2026-12-08T18:10:39.140387+00:00",
+  "reviewed_reporting_head": "a0a5e081806975a9958c9325e00f12869fb73c2d",
+  "tested_runtime": "fc9af4379211a14ec1614a3b6f7f52981cce831b",
+  "base": "e6c9ab9d1813741a819e48c877549ffe3c8d5d44",
+  "previous_seal": "35dfa936c80da69a6a6772f8dd9e1e4e9d7931b226a77d7c68472163c33fa94e",
+  "input_zip_sha256": "9759b572c5daa4bc74a19226845635832312830d30e024786f95e2edc0967f79",
+  "outer_CRC_inventory": "pass",
+  "members_verified": 87,
+  "hosted_required": {
+    "regression": "failure",
+    "archive-first": "failure",
+    "same_full_suite_summary": "2013 tests; two failures, one error, one skipped"
+  },
+  "reproduced_tests": [
+    "tests.test_browser_bridge.BrowserBridgeTests.test_search_crawls_wiki_builds_and_preserves_previous_session",
+    "tests.test_browser_bridge.BrowserBridgeTests.test_automatic_topic_lookup_captures_wiki_and_preserves_mode",
+    "tests.test_browser_bridge.BrowserBridgeTests.test_exhausted_local_text_expands_once_without_skipping_new_source"
+  ],
+  "base_result": "3 tests OK",
+  "candidate_result": "3 tests; 2 failures, 1 error",
+  "post_run_tracked_files_verified": {
+    "base": 1326,
+    "candidate": 919
+  },
+  "code_unchanged_from_tested_runtime": true,
+  "local_correction": "d710f46ed141b41570b21dd1bf0fe8f3e8475913 was reported by Betty but is not in the submitted pinned packet and was not accepted or retested by Al.",
+  "decision": "HOLD / not mergeable. Recommend a bounded compatibility repair and separate exact-three-test, full-regression and archive-first qualification under M direction.",
+  "holds": "unchanged"
+}
