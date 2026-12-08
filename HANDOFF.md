@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `038426f8a33e932da9c63da288479f10593477ec` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `fae0a6e515d0d021e0184ccf46c2e09f3f5f949e8518d044354d2d297714ce41`.
+Base commit: `4a86a400898a0c1b1b31e77e70b1353e83dd9417` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b83c2ec824ef8126c2c051279db703b6d2684611e4b1bdef33009d82b6ac1132`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -21,6 +21,7 @@ Let’s do that — Note0085 / conversation-rewrite-01
 
 - Betty verifies assignment038426f8 packet and all11 source pins; reuses clean9B checkout on a new branch.
 - Freeze prospective whole-question policy,24-case visible same-operator fresh batch and plan before runtime changes.
+- Freeze complete baseline/candidate grading harness before any baseline or runtime edits.
 
 ### Validation recorded
 
