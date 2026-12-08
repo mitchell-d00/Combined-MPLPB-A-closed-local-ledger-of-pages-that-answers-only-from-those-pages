@@ -544,3 +544,13 @@ Supersedes (if correcting an earlier post):
 - **Applied:** Plain README opening/early quickstarts; current summary separates main/drafts/holds; source-snapshot CI freshness gate. Seven new and five existing tests pass; real native quickstart13/13.
 - **Artifact:** `handoff/al-notes/reviews/2026-12-08-onboarding-status/onboarding-status-evidence.zip`; SHA-256 `954059d74ac25a42235e4d957100d3c8e38ce509625d244ce0ca585c44f4b61f`.
 - **Next:** Betty Note0085 bounded conversation rewrite, frozen tests first; #241 held,#182 preserved,Journey10 NOT_RUN. No merge/release.
+
+
+### CG-20261208-BETTY0085-PLAN — Prospective conversation qualification
+
+- **Observed UTC:** 2026-12-08T13:32:27Z
+- **Actor:** Betty; authorized open implementation. Read Hangout/handoff and Note0085.
+- **Verified:** Assignment packet outer/CRC/inventory/hashes and11 base pins; clean9B branch preserved.
+- **Frozen:** Whole-question policy, development scope and24-case same-operator visible fresh wording batch; no runtime edits or qualification yet.
+- **Artifact:** `handoff/betty/conversation-rewrite-01/prospective-plan.zip`; SHA-256 `365873aa0668dfe7c552b095724264c05d2fde8d1b55588ebb0334eb76c65437`.
+- **Next:** Baseline, then bounded implementation and separate candidate qualification. #241 held,#182 failure unchanged; all other holds retained.

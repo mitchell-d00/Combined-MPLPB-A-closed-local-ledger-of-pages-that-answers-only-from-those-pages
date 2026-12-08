@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `292e643b7dc1428fb25ed9fa46847205872c195e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b80acc47333636d10d1676a192d84893ed38546891fd7034a23cb0b5d3bba95c`.
+Base commit: `038426f8a33e932da9c63da288479f10593477ec` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `fae0a6e515d0d021e0184ccf46c2e09f3f5f949e8518d044354d2d297714ce41`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,30 +15,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let’s do that
+Let’s do that — Note0085 / conversation-rewrite-01
 
 ### Implemented scope
 
-- Move working quickstarts ahead of role names; retain four-path full-system and modular scope.
-- Refresh current status and add CI snapshot drift detection without rewriting historical entries.
-- Prepare Note0085 bounded conversation rewrite/native factual routing with preserved prototype and first diagnostic.
+- Betty verifies assignment038426f8 packet and all11 source pins; reuses clean9B checkout on a new branch.
+- Freeze prospective whole-question policy,24-case visible same-operator fresh batch and plan before runtime changes.
 
 ### Validation recorded
 
-- Published native quickstart ran verbatim in a new venv:13/13 checks pass.
-- Seven status drift controls and five existing documentation-audit tests pass.
-- Infrastructure synchronization and current-status118-input snapshot pass.
+- Assignment ZIP outer SHA/CRC/exact six-entry inventory and five member hashes verified.
+- Original prototype SHA verified;11 source pins at main292e643 verified.
+- No baseline or feature qualification executed; no runtime source changed.
 
 ### Limitations and blocked checks
 
-- No general conversation support, prototype integration, CLI-output change, actual Python3.8 run, public registry release or evidence migration in this cleanup.
-- Additional full worktree ran out of space; used a pre-existing clean checkout. No retained bytes removed.
-- Hosted final-head CI and archive qualification are subsequent observations.
+- Not independent or blinded. Conversation feature NOT_RUN and not implemented.
+- Assignment hosted checks pending, no failure observed at last read.
 
 ### Next steps
 
-- Publish/read back cleanup evidence and Note0085 packet; ordinary Betty implementation may start after its exact-packet verification.
-- Keep #241 held,#182 original failure preserved and all other holds; no merge/release/deploy or Journey10.
+- Publish/read back prospective packet and own acknowledgment.
+- Freeze baseline harness, retain actual original outcomes, then implement bounded native rewriting/factual routing. All holds remain; no merge/release/deploy/Journey10.
 
 ## Use this ZIP in your repository
 
