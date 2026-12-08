@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `aee23c9b93cf5984463a62462c96153ac874420f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `8e1ec5cb4c2053910e38ab6b9b51478cffa345ade4bba4870a51bb38c28d0670`.
+Base commit: `19f124209b07b3676ebc718639b86014fbd8afc8` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `e8085850d140d0da080762afeceaaa672ae034995660ccb56be3b7c88c2f5ce8`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,36 +15,32 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let’s do that — Note0085 / conversation-rewrite-01
+Let’s get this language experience fixed then we will merge.
+
+Report: user-supplied outside reproduction notes and retained retest2/unit.log question.
 
 ### Implemented scope
 
-- Close observed resolved-wording-to-policy seam by native delivery checks on both raw and fully bound language before canonical proof, with fresh rechecks.
-- Resolve library-prefix caller priority for finite factual fragments while retaining explicit library commands.
+- Publish saved Betty Note0085 final evidence after agent credit-limit interruption; Al is recorder, original Betty output and tested runtime unchanged.
+- Retain all first failures/retests and explain earlier55/56 log versus final57/57.
+- Prepare Al review and eventual combined integration with9B/#270, no merge before review and final combined checks.
 
 ### Validation recorded
 
-- Assignment ZIP outer SHA/CRC/exact six-entry inventory and five member hashes verified.
-- Original prototype SHA verified;11 source pins at main292e643 verified.
-- No baseline or feature qualification executed; no runtime source changed.
-- Baseline external oracle14/36 and10/23 reproduced; structured13/36 and9/23; fresh8/24,development5/9,chat4/7.
-- Zero network calls; original source bytes unchanged.
-- New runtime files compile. No candidate qualification or new test execution yet.
-- First candidate extracted qualification35/36,23/23,fresh24/24,development8/9,chat7/7; combined unit51/53. Original results retained.
-- No corrected retest executed yet. First candidate scores and unit51/53 retained.
-- Separate ef05 replay35/36,23/23,24/24,development9/9,chat7/7 and54/54 units; exact prepared ledger bytes retained.
-- Additional direct shared-caller first diagnostic KeyError title retained; new focused seam controls not yet executed.
-- aee23 replay35/36,23/23,24/24,development9/9,chat7/7;55/56 units; first library-prefix miss retained.
-- Actual typo-to-not-for first policy diagnostic retained with prepared source; final stronger boundary not yet qualified.
+- Al verified original ZIP CRC/exact184 entries/183 member hashes and419 runtime pins.
+- Read-only saved-artifact audit passed96 query rows/79 claims/42 prepared members.
+- Exact tested19f124 hosted13/13 success; original final57/57 and broader109/109 logs retained, not rerun.
 
 ### Limitations and blocked checks
 
-- Prepared raw first fresh/development fixture trees were not retained by initial grader; source generators, input declarations, complete outputs and original prototype remain. Corrected retest will retain raw ledgers.
-- All independence/scope/hold limits unchanged.
+- New reporting head has separate CI; public readback is subsequent.
+- Al has not yet completed code review or combined integration. No merge-ready claim.
+- Agent credits exhausted during packaging; saved original output recovered without rerunning cases.
 
 ### Next steps
 
-- Apply only declared fixture/retention corrections and explicit command guard, freeze a separate candidate, then rerun exposed developer material separately.
+- Publish/read back saved evidence and own Al recorder receipt, then review and integrate accepted components.
+- Keep all holds, #241 and #182 unchanged; no Journey10 or unrelated release.
 
 ## Use this ZIP in your repository
 

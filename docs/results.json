@@ -90,7 +90,7 @@
             "tools/bunyip_dpercent_packets.py"
           ],
           "scope": "Original paired questions; same source and matched budgets. D% worker, Dice Bag custody, D20 matched conditions. No parallel harness.",
-          "measurement_status": "Development12/32→32/32positives,108withholds;fresh8/24→14/24positive,84withholds,ten misses;3new original ordinary strings/6repeated executions/4unique source-question inputs.849prior contracts exact;no unsupported additions/lost valid support/citation failures. Same-operator not independent. No tag/layout/diagnostic gain credited.",
+          "measurement_status": "Development12/32\u219232/32positives,108withholds;fresh8/24\u219214/24positive,84withholds,ten misses;3new original ordinary strings/6repeated executions/4unique source-question inputs.849prior contracts exact;no unsupported additions/lost valid support/citation failures. Same-operator not independent. No tag/layout/diagnostic gain credited.",
           "responsible_department": "testing-evaluation",
           "implementation_departments": [
             "reader",
@@ -520,7 +520,7 @@
         "tools/audit_source_tags.py"
       ],
       "scope": "Frozen raw-vs-source-linked proposal comparison,72development/24sealed same-operator transfer; tree containment and complete native role/witness checks, no new answer coverage preclaimed.",
-      "measurement_status": "Raw72/72→72/72. Native2af8ba8proposal72/72(6valid66tamper),freshonce24/24(6valid18tamper),0wrongassignments,0answer recovery.280prior contracts preserved;1834native tests pass. First browserdeliveryFAILretained. UI-only065840dZIPafe52d43e335f5963b765d00c7ad373a6ec0fd6a5bb560c86a93d7d3a6bffb98hasidenticalnativebytes andpasses15software,58focused,WASM,bothChromiumwithactualsource-dialogwait. No transfer rerun. ExactpublicationCI/merge/livepending. Independent labels andnativeOOCC NOT_RUN.",
+      "measurement_status": "Raw72/72\u219272/72. Native2af8ba8proposal72/72(6valid66tamper),freshonce24/24(6valid18tamper),0wrongassignments,0answer recovery.280prior contracts preserved;1834native tests pass. First browserdeliveryFAILretained. UI-only065840dZIPafe52d43e335f5963b765d00c7ad373a6ec0fd6a5bb560c86a93d7d3a6bffb98hasidenticalnativebytes andpasses15software,58focused,WASM,bothChromiumwithactualsource-dialogwait. No transfer rerun. ExactpublicationCI/merge/livepending. Independent labels andnativeOOCC NOT_RUN.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "reader",
@@ -593,7 +593,7 @@
         "tools/bubble_wrap_fresh_packet.py"
       ],
       "scope": "Fail-closed isolated reported-content trial, separately frozen 32-case Wrap matrix and explicit preservation/accounting links. Original 20 inputs and 24 sealed transfer cases retained.",
-      "measurement_status": "Original development230/256→256/256 with disclosed v3 scorer amendment; first transferFAIL16/24 retained and consumed. Continuation272/280→280/280; nine guards6/9→9/9, one exposed false support removed; rejected wider candidate retained. Committed7f6641d ZIP f5be70718a1454171005493eba452e8fbd0602f3195e5325f57dd268840f8162 passes280/280,1810 native tests,52public controls,15software commands,WASM and Chromium. Fresh same-operator composition transfer16/24→24/24,12positives12withholds0false support; host preparation failure with0reader executions retained, same-source resume executed each candidate once.28non-target positive questions remain incomplete. Exact publication CI/merge/deployment pending. Independent evaluations and OOCC NOT_RUN. Source-tag experiment and12human onboarding are next authorized work, human observations NOT_RUN. Final2ab4b01 exact-headCI all10checks passed;1811native tests. Full bounded1000replay231/420complete580refusals retained189misses; old v1 unscored-support failure retained and21original positive witnesses checked by versioned host audit. Merged16948d5 with93/95/97 ancestry; allfourPRs merged,zeroopenaftercatchup. Pages45670095889 and six-module liveChromium observer passed.",
+      "measurement_status": "Original development230/256\u2192256/256 with disclosed v3 scorer amendment; first transferFAIL16/24 retained and consumed. Continuation272/280\u2192280/280; nine guards6/9\u21929/9, one exposed false support removed; rejected wider candidate retained. Committed7f6641d ZIP f5be70718a1454171005493eba452e8fbd0602f3195e5325f57dd268840f8162 passes280/280,1810 native tests,52public controls,15software commands,WASM and Chromium. Fresh same-operator composition transfer16/24\u219224/24,12positives12withholds0false support; host preparation failure with0reader executions retained, same-source resume executed each candidate once.28non-target positive questions remain incomplete. Exact publication CI/merge/deployment pending. Independent evaluations and OOCC NOT_RUN. Source-tag experiment and12human onboarding are next authorized work, human observations NOT_RUN. Final2ab4b01 exact-headCI all10checks passed;1811native tests. Full bounded1000replay231/420complete580refusals retained189misses; old v1 unscored-support failure retained and21original positive witnesses checked by versioned host audit. Merged16948d5 with93/95/97 ancestry; allfourPRs merged,zeroopenaftercatchup. Pages45670095889 and six-module liveChromium observer passed.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "reader"
@@ -2891,11 +2891,13 @@
       "artifacts": "evaluation",
       "tests": [
         "tests/test_evaluation.py",
-        "tests/test_primary_book_test.py"
+        "tests/test_primary_book_test.py",
+        "tests/test_conversation_rewrite.py"
       ],
       "runners": [
         "mplpb_combined/evaluate.py",
-        "test_tools/primary_book_test.py"
+        "test_tools/primary_book_test.py",
+        "tools/evaluate_conversation_rewrite.py"
       ],
       "scope": "Original frozen root benchmarks retain their labels and revision. The Primary Book Test generates separate quote controls and runs user-authored questions over pinned book excerpts.",
       "measurement_status": "Frozen benchmark results retain their scope. Primary Book Test batches have their own seeds, source receipts and case outcomes.",
@@ -2943,7 +2945,8 @@
           "tests/test_evaluation.py",
           "tests/test_primary_book_test.py"
         ]
-      }
+      },
+      "conversation_rewrite_evidence": "handoff/betty/conversation-rewrite-01/RESULTS.md"
     },
     {
       "family": "killtest",
@@ -3487,7 +3490,7 @@
         "tools/check_browser_wasm.mjs"
       ],
       "scope": "Finite source-attributed assertion certificates, independent question obligations and checked partial composition; no historical truth or independent human accuracy claim.",
-      "measurement_status": "Executed on extracted 6acf45a: 1068 Python tests, public 52/52, actual WebAssembly and Chromium. Unchanged original/government questions: checked partial answers 0→2/22, full supported answers 0→0/22; independent semantic review and unseen evaluation NOT RUN.",
+      "measurement_status": "Executed on extracted 6acf45a: 1068 Python tests, public 52/52, actual WebAssembly and Chromium. Unchanged original/government questions: checked partial answers 0\u21922/22, full supported answers 0\u21920/22; independent semantic review and unseen evaluation NOT RUN.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "reader"
@@ -3552,7 +3555,7 @@
         "tools/historical_targets.py"
       ],
       "scope": "Finite independent documentary checks and unchanged original-record development replay; graph candidates and synthetic truth fixtures never establish real historical truth.",
-      "measurement_status": "Executed: final extracted63cea98 passed1124 tests/public52/52/WASM/nine Chromium checks/MCP45. All22 unchanged cases completed; full0→1/22, checked partial2→2/22. Seven accepted citations rechecked and reverse-mapped. Independent review and >=200 unseen evaluation NOT RUN.",
+      "measurement_status": "Executed: final extracted63cea98 passed1124 tests/public52/52/WASM/nine Chromium checks/MCP45. All22 unchanged cases completed; full0\u21921/22, checked partial2\u21922/22. Seven accepted citations rechecked and reverse-mapped. Independent review and >=200 unseen evaluation NOT RUN.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "reader"
@@ -3682,7 +3685,7 @@
         "evaluation/solo-milestone/2026-11-17/certificate_audit.py"
       ],
       "scope": "22 unchanged original-record development questions, source-only recorded-arrangement completion, fresh-context blinded AI assessment and separately measured cache/inspection/storage improvements; no independent human/unseen validation.",
-      "measurement_status": "2026-11-17 before/after runs completed; AI-assessed complete1→2, correct refusal4→4, error/over-refusal17→16; code and quote-fidelity outcomes retained with failed intermediates.",
+      "measurement_status": "2026-11-17 before/after runs completed; AI-assessed complete1\u21922, correct refusal4\u21924, error/over-refusal17\u219216; code and quote-fidelity outcomes retained with failed intermediates.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "reader"
@@ -3942,7 +3945,7 @@
         "tools/evaluate_semantic_triage.py"
       ],
       "scope": "Supplied patch hardening, unchanged22 development replay, separate discovery, fictional process-interruption and optional live-model flag probes. No independent historical accuracy.",
-      "measurement_status": "Final runtime7c92db5:1364 unittest passed,52 public controls;unchanged22 complete2→2,partial1→2;draft anchors27/32 unchanged;fresh blinded AI assessment only;live tiny model no utility gain.",
+      "measurement_status": "Final runtime7c92db5:1364 unittest passed,52 public controls;unchanged22 complete2\u21922,partial1\u21922;draft anchors27/32 unchanged;fresh blinded AI assessment only;live tiny model no utility gain.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "delivery-operations"
@@ -4077,7 +4080,7 @@
         "tools/dpercent_features.py"
       ],
       "scope": "Original fictional structurally randomized prose;binary source-assertion answerability and refusal,bounded retrieval comparison;not historical accuracy.",
-      "measurement_status": "Frozen6e0de9e:1240/1240 executed;20→200/600 complete checked(160 source assertions,40 word locations),640/640 expected refusals,F0%,400 incomplete answerable cases.Historical complete2/22 unchanged.1431 archived tests,52 public controls,actualWASM and headlessChromium passed.All failed/interrupted attempts retained.Independent semantic review NOT RUN.",
+      "measurement_status": "Frozen6e0de9e:1240/1240 executed;20\u2192200/600 complete checked(160 source assertions,40 word locations),640/640 expected refusals,F0%,400 incomplete answerable cases.Historical complete2/22 unchanged.1431 archived tests,52 public controls,actualWASM and headlessChromium passed.All failed/interrupted attempts retained.Independent semantic review NOT RUN.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "reader"
@@ -4609,7 +4612,7 @@
         "evaluation/god-cryptid-closure/effect_lab.mjs"
       ],
       "scope": "Open God-line composition and Cryptid tests, with runtime and custody pinned before execution.",
-      "measurement_status": "Exact Round 4 F05 rerun missed before proof. Egyptian combinations matched four withholds and missed four requested positive/conflict/partial targets. Wampus direct one-source compound passed, both adjunct targets missed. Disposable effect matrices matched 5/5 Apollo–Ares, 4/4 Hestia and 8/8 instruction-record phases. The first reader setup errors remain separately retained.",
+      "measurement_status": "Exact Round 4 F05 rerun missed before proof. Egyptian combinations matched four withholds and missed four requested positive/conflict/partial targets. Wampus direct one-source compound passed, both adjunct targets missed. Disposable effect matrices matched 5/5 Apollo\u2013Ares, 4/4 Hestia and 8/8 instruction-record phases. The first reader setup errors remain separately retained.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "reader"
@@ -4636,7 +4639,7 @@
         "evaluation/horae/02-admission-fee/route-admission-fee/replay.py"
       ],
       "scope": "Synthetic, native Strict Ask opening-time and admission-hour question comparisons.",
-      "measurement_status": "Horae-01 matched 3/7 → 7/7 on six synthetic questions. Both opening forms retain identical claims and citations. Recognized admission questions require an exact ticketed window and distinguish missing evidence from unsupported wording. Horae-01B made all three frozen withhold explanations visible in the normal CLI and with `--why`. The seven native outcomes, including citations and the ticket condition, passed again. Horae-01C put each specific reason directly below NO SUPPORTED ANSWER in both CLI modes. All three withholds kept their codes and all seven original contracts passed. The native README quickstart passed. Horae-02 passed 7/7 development contracts. The first fresh wording withheld at a generic amount parser that bypassed the fee verifier. Horae-01 passed all seven native and three CLI preservation cases. Horae-02B recovered the known fee route, passed 4/4 routing checks and 1/1 separately held, and preserved all original contracts. Horae-02’s first fresh result remains 0/1.",
+      "measurement_status": "Horae-01 matched 3/7 \u2192 7/7 on six synthetic questions. Both opening forms retain identical claims and citations. Recognized admission questions require an exact ticketed window and distinguish missing evidence from unsupported wording. Horae-01B made all three frozen withhold explanations visible in the normal CLI and with `--why`. The seven native outcomes, including citations and the ticket condition, passed again. Horae-01C put each specific reason directly below NO SUPPORTED ANSWER in both CLI modes. All three withholds kept their codes and all seven original contracts passed. The native README quickstart passed. Horae-02 passed 7/7 development contracts. The first fresh wording withheld at a generic amount parser that bypassed the fee verifier. Horae-01 passed all seven native and three CLI preservation cases. Horae-02B recovered the known fee route, passed 4/4 routing checks and 1/1 separately held, and preserved all original contracts. Horae-02\u2019s first fresh result remains 0/1.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "reader"
