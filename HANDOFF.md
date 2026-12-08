@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e580ab9369d617cd169cd494f73fca9022991042` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `e1a86fe3a48c4c5b3cb0367d8c511009478f4f3b2b5d2bef5170ea4316213474`.
+Base commit: `9685074a10928cedf77b530c490c69d1e5a4f3e6` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b05b82e53cfe485677f798e702f4baf5fdae269eee1fd2f0d23ff568f0a747b3`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,9 +19,8 @@ Let’s do that — Note0085 / conversation-rewrite-01
 
 ### Implemented scope
 
-- Implement declared stateless source-name/field rewriting and strict factual single-collection chat routing under Note0085.
-- Original-first supported/partial/source-proved conflicts preserved; native eligibility/source proof and final fresh validation unchanged in authority.
-- Preserve baseline and prospective policy/fresh24; freeze candidate before first qualification.
+- Apply only RETEST-PLAN corrections: genuinely restricted original-question fixture, genuinely ambiguous filler-name fixture, retained prepared source ledgers, explicit chat-command preservation.
+- Native source/verification rules unchanged; finite interpretation implementation same as first candidate except command guard.
 
 ### Validation recorded
 
@@ -32,11 +31,12 @@ Let’s do that — Note0085 / conversation-rewrite-01
 - Zero network calls; original source bytes unchanged.
 - New runtime files compile. No candidate qualification or new test execution yet.
 - First candidate extracted qualification35/36,23/23,fresh24/24,development8/9,chat7/7; combined unit51/53. Original results retained.
+- No corrected retest executed yet. First candidate scores and unit51/53 retained.
 
 ### Limitations and blocked checks
 
-- Two diagnosed fixture/oracle errors and initial prepared-source retention limitation retained; separate correction/retest not yet executed.
-- No required hosted failure observed. All scope/hold limits unchanged.
+- Prepared raw first fresh/development fixture trees were not retained by initial grader; source generators, input declarations, complete outputs and original prototype remain. Corrected retest will retain raw ledgers.
+- All independence/scope/hold limits unchanged.
 
 ### Next steps
 

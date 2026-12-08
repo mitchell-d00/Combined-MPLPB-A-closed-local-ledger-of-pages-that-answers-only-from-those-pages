@@ -87,7 +87,7 @@ class ConversationRewriteTests(unittest.TestCase):
 
     def test_original_question_not_for_is_not_lost_in_id_rewrite(self):
         root = self.base / 'restricted'
-        L.write(root, title='Aspen Hall', scope='Aspen Hall', not_for='aspen', origin='human',
+        L.write(root, title='Aspen Hall', scope='Local hours', not_for='aspen', origin='human',
                 body='Name: Aspen Hall\n\nClosing time: 20:00.')
         self.assertFalse(answer_query(root, 'When does Aspen Hall close?').contract['answer_supported'])
 
@@ -97,6 +97,7 @@ class ConversationRewriteTests(unittest.TestCase):
         self.assertFalse(answer_query(root, 'When does Finch Hall close?').contract['answer_supported'])
 
     def test_filler_can_be_a_real_name_so_ambiguous_stripping_withholds(self):
+        self.page('Museum', 'Closing time: 16:00.')
         self.page('Hello Museum', 'Closing time: 17:00.')
         result = self.ask('Hello museum closing time?')
         self.assertFalse(result.contract['answer_supported'])
@@ -141,6 +142,12 @@ class ConversationRewriteTests(unittest.TestCase):
         response = app.chat({'corpus': 'custom', 'message': 'Who is the director of Crescent Museum?',
                              'default_chat': True})['response']
         self.assertNotIn('strict_question_proof', response)
+
+    def test_explicit_chat_commands_are_not_consumed_as_field_fragments(self):
+        from tools import factual_chat
+        app = App(topic_base=self.base / 'topics')
+        with patch.object(app, 'query', side_effect=AssertionError('command must stay in its existing route')):
+            self.assertIsNone(factual_chat.handle(app, {}, {}, 'topic Crescent Museum closing time', 'custom', 'internal'))
 
     def test_external_delivery_restrictions_still_apply(self):
         root = self.base / 'unknown'
