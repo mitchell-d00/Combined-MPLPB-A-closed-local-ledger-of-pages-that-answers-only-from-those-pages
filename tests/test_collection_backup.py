@@ -61,8 +61,10 @@ class CollectionBackupTests(unittest.TestCase):
         again=self.dest.export_collection({'corpus':self.key});self.assertEqual(again,self.backup)
         for question in ['What is the color of Café Orchid?','What is the population of Café Orchid?']:
             a=self.source.query(dict(corpus=self.key,question=question)); b=self.dest.query(dict(corpus=self.key,question=question))
-            self.assertEqual(a['reader'],b['reader'])
-            self.assertEqual(a['reader']['kind'],'return' if 'color' in question else 'not_in_corpus')
+            ar,br=dict(a['reader']),dict(b['reader'])
+            ar.pop('root',None);br.pop('root',None)  # Installation path, not source evidence.
+            self.assertEqual(ar,br)
+            self.assertEqual(a['reader']['kind'],'not_in_corpus')  # Original ordinary form remains unsupported.
         self.assertEqual(self.dest.query(dict(corpus=self.key,question='What is the color of Café Orchid?',profile='external'))['reader']['kind'],'not_in_corpus')
 
     def test_03_topics_and_crawl(self):
@@ -113,7 +115,7 @@ class CollectionBackupTests(unittest.TestCase):
             self.refused(self.backup,'injected registry')
         self.assertFalse((self.dest.collections.base/self.key).exists())
     def test_22_native_seal(self):
-        b=copy.deepcopy(self.backup);r=next(r for r in b['content']['files'] if r['path'].endswith('.html'));raw=base64.b64decode(r['base64']).replace(b'violet',b'orange');r.update(row(r['path'],raw));self.refused(reseal(b),'seal|inventory')
+        b=copy.deepcopy(self.backup);r=next(r for r in b['content']['files'] if r['path'].endswith('.html') and b'violet' in base64.b64decode(r['base64']));prior=base64.b64decode(r['base64']);raw=prior.replace(b'violet',b'orange');self.assertNotEqual(prior,raw);r.update(row(r['path'],raw));self.refused(reseal(b),'seal|inventory')
     def test_23_forged_delivery(self):
         # Construct an internally sealed but policy-incompatible native store.
         base=self.source.collections.base/self.key/'pages'; ledger=L.Ledger(base);old=ledger.servable()[0]
@@ -129,5 +131,14 @@ class CollectionBackupTests(unittest.TestCase):
             if name!='collections/index.json': self.assertEqual(after[name],raw,name)
         self.assertEqual(self.dest.resume_chat({'session':self.session})['notes'],['retained'])
         self.assertEqual(files(self.source.collections.base),self.original)
+
+    def test_25_separate_explicit_record_positive(self):
+        self.restore()
+        record=next(r for r in L.Ledger(self.source.collections.base/self.key/'pages').servable() if r.title=='Café Orchid')
+        q='What is the color for record '+record.id+'?'
+        a=self.source.query(dict(corpus=self.key,question=q))['reader'];b=self.dest.query(dict(corpus=self.key,question=q))['reader']
+        self.assertEqual(a['kind'],'return');self.assertEqual(a['text'],'Color: violet')
+        self.assertEqual(a['answer_contract']['claims'],b['answer_contract']['claims'])
+        self.assertEqual(a['answer_contract']['claims'][0]['citations'][0]['quote'],'Color: violet')
 
 if __name__=='__main__': unittest.main()

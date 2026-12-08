@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `9796e680be2a2c65b169c8cdc8eaf4f179eadf83` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `32ccca2427145303ff76409fa04785401f2b586436c837e304aad8d1d850c710`.
+Base commit: `bc2020f0d362530f1326c9d6a2889a58cf852b58` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `88fdc51f5a3e88be7898dddb27087f6a2cf3f4a83f6aefb5bf3fc96e52d062ec`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -27,13 +27,15 @@ Note * Leave #182’s failure preserved for a later focused experiment.
 
 ### Validation recorded
 
-- Packet SHA/CRC/exact inventory/nine member hashes and15 product-base file pins verified. Main strict archive-first/regression requirements freshly observed.
-- Implementation candidate prepared; qualification NOT_RUN before archival.
+- First extracted candidate bc2020f0d matched22/24 native cases. Original first failures and invalid-location setup run retained; no regrade.
+- Original ordinary color question is refused by unchanged reader. Prospective retest preserves that and adds explicit record-field positive, inspected during diagnosis.
+- First scoped archive omitted LICENSE, preventing standalone build before browser execution; original log retained. Next archive includes LICENSE.
 
 ### Limitations and blocked checks
 
 - No passing feature claim before first qualification. No independent participants or new blind relay.
 - No power-loss or arbitrary external-writer durability; native checksum integrity is not authenticity or source truth.
+- Original plan did not pass. Two test instrumentation corrections and one known supported positive are separate retest; no reader repair or independent evaluation.
 
 ### Next steps
 
