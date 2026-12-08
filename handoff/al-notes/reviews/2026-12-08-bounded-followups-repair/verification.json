@@ -1,0 +1,37 @@
+{
+  "actor": "Al",
+  "observed_at": "2026-12-08T19:20:22.559540+00:00",
+  "reviewed_head": "96ab15380bdeebd73196ecc237d513752a4fda48",
+  "tested_runtime": "323d515ecbdbc619abcb292aaa816b00a4b96c08",
+  "repair_zip_sha256": "4f2e7430a19bc08eaf978e72c2251d71e7d9bb82ad37408fe53cf4906cf9baa4",
+  "repair_members_verified": 48,
+  "retained_first_zip_sha256": "9759b572c5daa4bc74a19226845635832312830d30e024786f95e2edc0967f79",
+  "retained_first_members_verified": 87,
+  "retained_stop_review_sha256": "060e3b880647513ab3ae648fb34ee604cc9141db56153ab594ad599a94c35d95",
+  "retained_stop_review_members_verified": 7,
+  "code_configuration_objects_equal_to_tested_runtime": 1825,
+  "post_run_tracked_files_verified": 977,
+  "browser_and_transition_tests": {
+    "total": 27,
+    "result": "OK",
+    "existing_browser_tests": 23,
+    "frozen_transition_contrasts": 4
+  },
+  "HTTP_replay": {
+    "baseline_development": 7,
+    "visible_same_operator": 26,
+    "case_errors": 0
+  },
+  "mutation_isolation_boundaries": {
+    "total": 6,
+    "result": "pass"
+  },
+  "hosted_checks": {
+    "head": "96ab15380bdeebd73196ecc237d513752a4fda48",
+    "total": 13,
+    "result": "all success"
+  },
+  "decision": "No blocking issue; recommend the reviewed head for Mitchell merge decision. No merge performed.",
+  "holds": "All standing study/release holds unchanged.",
+  "scope": "Targeted follow-up and compatibility review. The visible replay is exposed development evidence, not independent user or blind evaluation."
+}
