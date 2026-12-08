@@ -91,6 +91,21 @@ class ConversationRewriteTests(unittest.TestCase):
                 body='Name: Aspen Hall\n\nClosing time: 20:00.')
         self.assertFalse(answer_query(root, 'When does Aspen Hall close?').contract['answer_supported'])
 
+    def test_resolved_alias_typo_and_field_wording_recheck_native_not_for(self):
+        for i, (forbidden, q) in enumerate([
+            ('museum', 'When does Crescent Musem close?'),
+            ('crescent', 'When does the museum close?'),
+            ('close', 'When does Crescent Museum clsoe?')]):
+            with self.subTest(q=q):
+                root = self.base / ('policy%d' % i)
+                L.write(root, title='Crescent Museum', scope='Local hours', not_for=forbidden,
+                        origin='human', body='Name: Crescent Museum\n\nClosing time: 18:45.')
+                result = answer_query(root, q).contract
+                self.assertFalse(result['answer_supported'])
+                self.assertEqual(result['claims'], [])
+                self.assertEqual(result['sources'], [])
+                self.assertEqual(result['question_normalization']['status'], 'policy_withheld')
+
     def test_title_alone_is_not_entity_evidence(self):
         root = self.base / 'unnamed'
         L.write(root, title='Finch Hall', scope='Finch Hall', origin='human', body='Closing time: 19:00.')

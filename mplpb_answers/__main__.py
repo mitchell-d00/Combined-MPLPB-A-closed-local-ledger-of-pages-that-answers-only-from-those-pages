@@ -73,7 +73,7 @@ def cmd_ask(args):
                     refusal_reason = 'The eligible sources don’t establish visitor admission hours.'
             normalization=result.contract.get('question_normalization',{})
             if (normalization.get('version')=='declared-conversation-rewrite-v1'
-                    and normalization.get('status') in {'unresolved','budget'}):
+                    and normalization.get('status') in {'unresolved','budget','policy_withheld'}):
                 refusal_reason = normalization['reason']
         rendered = (R.render(result.strict, why=args.why, refusal_reason=refusal_reason)
                     if data['kind'] == result.strict.kind else result.contract['text'] or data['reason'])

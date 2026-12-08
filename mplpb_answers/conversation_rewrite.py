@@ -159,6 +159,22 @@ def propose(root, question, profile=None):
             meta['reason'] = 'Several complete entity/field interpretations remain; none was selected.'
         return meta
     (name, labels), (bound, rules) = next(iter(interpretations.items()))
+    template = rules[-1].split(':', 1)[1]
+    meaning = template.replace('{entity}', name)
+    if '{entity}' not in template:
+        meaning += ' ' + name
+    if labels[0].startswith('sunday '):
+        meaning += ' on Sunday'
+    meaning += ' ' + ' '.join(labels)
+    resolved_gate = G.gather(root, meaning, profile, all_eligible=True)
+    resolved_allowed = {(s['path'], s['id'], s['hash']) for s in resolved_gate.sources}
+    bindings = {(item['pin']['path'], item['pin']['id'], item['pin']['hash']) for item in bound}
+    if not bindings <= resolved_allowed:
+        meta.update(status='policy_withheld',
+                    reason='Native source policy withholds the resolved entity/field wording; no rewritten evidence was accepted.')
+        return meta
+    meta['resolved_policy_question'] = meaning
+    meta['resolved_source_state'] = state(resolved_gate)
     ids = [item['pin']['id'] for item in bound]
     # Native exact selectors validate their own ID/field syntax and every value.
     if len(labels) == 2:
@@ -178,4 +194,7 @@ def propose(root, question, profile=None):
 
 
 def unchanged(root, question, profile, proposal):
-    return state(G.gather(root, question, profile or PROFILES[DEFAULT_PROFILE], all_eligible=True)) == proposal['source_state']
+    profile = profile or PROFILES[DEFAULT_PROFILE]
+    return (state(G.gather(root, question, profile, all_eligible=True)) == proposal['source_state']
+            and state(G.gather(root, proposal['resolved_policy_question'], profile, all_eligible=True))
+            == proposal['resolved_source_state'])

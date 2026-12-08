@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ef05ebac11e51292644b69714da750b84bd15075` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c5e8092c48d5351a8bf9a6964a58c0201336c9a3e0089ee9fe0d78660c257388`.
+Base commit: `aee23c9b93cf5984463a62462c96153ac874420f` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `8e1ec5cb4c2053910e38ab6b9b51478cffa345ade4bba4870a51bb38c28d0670`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,8 +19,8 @@ Let’s do that — Note0085 / conversation-rewrite-01
 
 ### Implemented scope
 
-- Repair observed shared-chat title-slot seam for newly normalized native field contracts; preserve explicit topic/browse behavior and forward final native proof.
-- Refine explicit library-command guard so a plain library field fragment stays a factual request.
+- Close observed resolved-wording-to-policy seam by native delivery checks on both raw and fully bound language before canonical proof, with fresh rechecks.
+- Resolve library-prefix caller priority for finite factual fragments while retaining explicit library commands.
 
 ### Validation recorded
 
@@ -34,6 +34,8 @@ Let’s do that — Note0085 / conversation-rewrite-01
 - No corrected retest executed yet. First candidate scores and unit51/53 retained.
 - Separate ef05 replay35/36,23/23,24/24,development9/9,chat7/7 and54/54 units; exact prepared ledger bytes retained.
 - Additional direct shared-caller first diagnostic KeyError title retained; new focused seam controls not yet executed.
+- aee23 replay35/36,23/23,24/24,development9/9,chat7/7;55/56 units; first library-prefix miss retained.
+- Actual typo-to-not-for first policy diagnostic retained with prepared source; final stronger boundary not yet qualified.
 
 ### Limitations and blocked checks
 

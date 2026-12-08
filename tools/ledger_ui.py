@@ -405,10 +405,10 @@ class App:
             from tools import library_chat as LC
             if not original_message.casefold().startswith(('library choose ','library choices ')):
                 session['mind'].pop('library_pending',None)
-            environment_result=LC.handle(self,original_message,session,profile)
+            from tools import factual_chat
+            environment_result=factual_chat.handle(self,data,session,original_message,corpus,profile)
             if environment_result is None:
-                from tools import factual_chat
-                environment_result=factual_chat.handle(self,data,session,original_message,corpus,profile)
+                environment_result=LC.handle(self,original_message,session,profile)
             if environment_result is None:
                 environment_result=PR.handle(self,session,original_message,corpus,profile)
             if environment_result is None:

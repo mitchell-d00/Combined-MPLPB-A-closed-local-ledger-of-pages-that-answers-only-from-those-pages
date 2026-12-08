@@ -6,7 +6,7 @@ VERSION = 'strict-factual-chat-v1'
 
 
 def handle(app, data, session, message, corpus, profile):
-    if re.match(r'^(?:(?:topic|search|find|import|remember|forget|clear|load|reference|dictionary|synonyms|thesaurus)\b|library (?:choose|choices)\b)', message.strip(), re.I):
+    if re.match(r'^(?:(?:topic|search|find|import|remember|forget|clear|load|reference|dictionary|synonyms|thesaurus)\b|library (?:choose|choices|browse|ask)\b)', message.strip(), re.I):
         return None
     environment = session.get('environment')
     if data.get('default_chat') and not environment:
@@ -26,6 +26,8 @@ def handle(app, data, session, message, corpus, profile):
         text = contract['text']
     elif contract['kind'] == 'conflict':
         text = contract['diagnostic']['message']
+    elif normalization.get('version') == N.VERSION and normalization.get('status') == 'policy_withheld':
+        text = normalization['reason']
     elif normalization.get('version') == N.VERSION and normalization.get('status') in {'unresolved', 'budget'}:
         text = normalization['reason'] + ' Try an exact entity name and a source field; this does not establish that the fact is absent.'
     elif contract['diagnostic']['code'] == 'exact_field_missing':
