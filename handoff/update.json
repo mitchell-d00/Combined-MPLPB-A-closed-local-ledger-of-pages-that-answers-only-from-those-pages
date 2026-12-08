@@ -6,13 +6,15 @@
   ],
   "validation": [
     "Retained 26 pre-edit baseline command outputs and separately documented the assisted-refusal expectation error.",
-    "First candidate comparison preserved the expected change in the CLI source SHA carried by JSON; corrected comparisons verify the actual provenance pin."
+    "First candidate comparison preserved the expected change in the CLI source SHA carried by JSON; corrected comparisons verify the actual provenance pin.",
+    "Verified full tracked source archive at 69a2fd4659666b8ac0021a8b76346e7d5f6f33a9. Passed 222 assertions over 46 CLI invocations, 207 regression tests on the separate loopback-enabled run, and 20 installed console invocations. Tracked extracted bytes still matched after testing.",
+    "Original baseline, candidate comparison and regression failures are retained next to corrected results."
   ],
   "limitations": [
     "No interpretation, model, verification, specialist, browser or source-policy behavior change. Original evidence and all holds remain.",
-    "Committed archive checks and hosted exact-head CI are subsequent."
+    "The final evidence and handoff commit has its own hosted exact-head CI, observed separately from the locally tested source pin."
   ],
   "next_steps": [
-    "Freeze this candidate, test from the verified source archive and publish one draft with retained originals and corrected checks."
+    "Publish the evidence to one draft and verify the returned ZIP bytes and internal manifest. Record exact-head CI, then return the literal handoff to Al."
   ]
 }

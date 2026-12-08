@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a324775e92325b18e35d6f5230a435af5518a12d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `00725a4cb46d810df552de3d36facaf73d4780d5214aea61e9e1696a6f0fd866`.
+Base commit: `69a2fd4659666b8ac0021a8b76346e7d5f6f33a9` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `a4e12677c14f0aa46fdca98e87ecfca2a226377831ed3712a780252c45aa64bc`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -56,15 +56,17 @@ Stop and report any required-check failure or technical blocker. No merge, relea
 
 - Retained 26 pre-edit baseline command outputs and separately documented the assisted-refusal expectation error.
 - First candidate comparison preserved the expected change in the CLI source SHA carried by JSON; corrected comparisons verify the actual provenance pin.
+- Verified full tracked source archive at 69a2fd4659666b8ac0021a8b76346e7d5f6f33a9. Passed 222 assertions over 46 CLI invocations, 207 regression tests on the separate loopback-enabled run, and 20 installed console invocations. Tracked extracted bytes still matched after testing.
+- Original baseline, candidate comparison and regression failures are retained next to corrected results.
 
 ### Limitations and blocked checks
 
 - No interpretation, model, verification, specialist, browser or source-policy behavior change. Original evidence and all holds remain.
-- Committed archive checks and hosted exact-head CI are subsequent.
+- The final evidence and handoff commit has its own hosted exact-head CI, observed separately from the locally tested source pin.
 
 ### Next steps
 
-- Freeze this candidate, test from the verified source archive and publish one draft with retained originals and corrected checks.
+- Publish the evidence to one draft and verify the returned ZIP bytes and internal manifest. Record exact-head CI, then return the literal handoff to Al.
 
 ## Use this ZIP in your repository
 
