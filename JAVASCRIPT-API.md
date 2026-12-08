@@ -338,9 +338,9 @@ source support succeeds. See [current status](docs/CURRENT_STATUS.md) and the
 [solo workflow](docs/SOLO_RESEARCH_WORKFLOW.md); historical truth, candidate
 interpretation and quotation fidelity remain separate.
 
-## Finite factual wording in the native draft
+## Finite factual wording in the native runtime
 
-Note0085's native draft adds `answer_contract.question_normalization` metadata
+Note0085's native runtime adds `answer_contract.question_normalization` metadata
 for a complete declared question rewrite: original/canonical question, eligible
 record bindings, explicit rules and `normalization_is_evidence: false`. The
 native checker still supplies every value, source conflict and exact citation.

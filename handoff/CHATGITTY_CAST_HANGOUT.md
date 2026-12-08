@@ -598,3 +598,11 @@ Supersedes (if correcting an earlier post):
 - **Prototype:** Attached ZIP replay reproduces35/36 and20/23 exactly on main292e643; original preserved. New withdrawn-page false-ambiguity diagnostic retained; no integration.
 - **Artifact:** `handoff/al-notes/reviews/2026-12-08-9b-conversation/9b-conversation-al-review.zip`; SHA-256 `f1ad5431bdcee87653d89f96ca1f1874fe791d11f2ead4789379440d8d468941`.
 - **Next:** M selects bounded follow-up;#241 held,#182 preserved,Journey10 NOT_RUN; other holds unchanged.
+
+
+### CG-20261208-AL-COMBINED-SHIP — M-authorized integration
+
+- **Observed UTC:** 2026-12-08T14:44:48Z
+- **Actor:** Al; M says finish/merge, then fresh Betty chat via M relay; Al remains reviewer.
+- **Prepared:** Language/backup/cleanup plus immutable review/publication records; native functions/bytes compared to tested parents. Helper-only status drift regression and restored-collection factual chat control added. Initial fixture missing body Name retained separately.
+- **Next:** Exact committed source qualification and final hostedCI, then merge/tree/deployment readback. Fresh Betty recovery packet0086 prepared, no new task. All study holds remain.

@@ -61,3 +61,15 @@ class StatusFreshnessTests(unittest.TestCase):
         (self.root / 'mplpb_answers/reader.py').unlink()
         with self.assertRaises(OSError):
             S.check(self.root)
+
+    def test_helper_only_changes_require_review(self):
+        for helper in ('chat_logic.py', 'factual_chat.py', 'response_validation.py'):
+            with self.subTest(helper=helper):
+                path = self.root / 'tools' / helper
+                path.parent.mkdir(exist_ok=True)
+                path.write_text('old helper')
+                self.inventory(['docs/CURRENT_STATUS.md', 'mplpb_answers/reader.py', 'tools/' + helper])
+                self.record()
+                path.write_text('changed helper alone')
+                with self.assertRaisesRegex(ValueError, 'out of sync'):
+                    S.check(self.root)

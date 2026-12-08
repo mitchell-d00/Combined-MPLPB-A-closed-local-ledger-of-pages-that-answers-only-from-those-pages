@@ -1,0 +1,9 @@
+{
+  "observed_at": "2026-12-08T14:42:28Z",
+  "status": "first development test failed before final candidate freeze",
+  "actual": "not_in_corpus",
+  "expected": "return",
+  "diagnosis": "The prepared source lacked the explicit Name body declaration required by the frozen normalizer. Title metadata is not source Name evidence. This is a test-fixture correction, not a runtime change.",
+  "correction": "Add Name: Canal Museum to prepared synthetic source body. No runtime or source-eligibility change. Original test bytes retained separately.",
+  "first_fixture_text": "Opening time: 09:15.\n\nClosing time: 17:45.\n\nDirector: Ada Reed."
+}

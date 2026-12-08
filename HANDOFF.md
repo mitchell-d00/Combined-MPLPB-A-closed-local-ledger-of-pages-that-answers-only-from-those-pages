@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `19f124209b07b3676ebc718639b86014fbd8afc8` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `e8085850d140d0da080762afeceaaa672ae034995660ccb56be3b7c88c2f5ce8`.
+Base commit: `ec70d6628051af2648339733c542f1b14dd16d25` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `27a2a143567b773697ddc8ce6942a7cebcc738fc555ae0254d4bfb200be2a7f7`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,32 +15,33 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let’s get this language experience fixed then we will merge.
-
-Report: user-supplied outside reproduction notes and retained retest2/unit.log question.
+Finish up and merge
+And we will get set for a seprate Betty chat I’ll relay
+Very good and you will stay the Al
 
 ### Implemented scope
 
-- Publish saved Betty Note0085 final evidence after agent credit-limit interruption; Al is recorder, original Betty output and tested runtime unchanged.
-- Retain all first failures/retests and explain earlier55/56 log versus final57/57.
-- Prepare Al review and eventual combined integration with9B/#270, no merge before review and final combined checks.
+- Integrate reviewed language#271, backup#267, cleanup#270 and retained Al/Nabu receipts with parent history preserved.
+- Strengthen current-status coverage for helper-only drift; add a real restored-collection factual-chat composition control.
+- Prepare separate fresh Betty recovery starter; Al remains reviewer and M relays.
 
 ### Validation recorded
 
-- Al verified original ZIP CRC/exact184 entries/183 member hashes and419 runtime pins.
-- Read-only saved-artifact audit passed96 query rows/79 claims/42 prepared members.
-- Exact tested19f124 hosted13/13 success; original final57/57 and broader109/109 logs retained, not rerun.
+- Source composition verified: five language helpers unchanged; backup/index/bridge unchanged; App query/chat and export/restore AST match tested parents; frozen sorter unchanged.
+- Eight status gate controls pass. Initial composition fixture without body Name refused; corrected fixture passed, no runtime change.
+- Component runtime19f124 and9B final reporting heads13/13CI passed; combined candidate checks not yet run.
 
 ### Limitations and blocked checks
 
-- New reporting head has separate CI; public readback is subsequent.
-- Al has not yet completed code review or combined integration. No merge-ready claim.
-- Agent credits exhausted during packaging; saved original output recovered without rerunning cases.
+- Intermediate local merge commits are unqualified; final combined exact-head checks required.
+- No general conversation/pronoun-memory, new yes/no inference, public package release or evidence/history migration.
+- Native component first results and all retained failures/retests remain unchanged.
 
 ### Next steps
 
-- Publish/read back saved evidence and own Al recorder receipt, then review and integrate accepted components.
-- Keep all holds, #241 and #182 unchanged; no Journey10 or unrelated release.
+- Commit/freeze combined candidate and qualify extracted source; publish/read back Al integration evidence and fresh-Betty packet.
+- Wait for final exact-head requiredCI, merge under M explicit direction, verify merge tree and post-merge deployment.
+- Keep all holds; give M a literal verified fresh-Betty starter after shipping.
 
 ## Use this ZIP in your repository
 
