@@ -1,6 +1,6 @@
 # Supporting-infrastructure synchronization gate
 
-Last reviewed: 2026-11-26. See [current status and result-to-test index](CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
+Last reviewed: 2026-12-08. See [current status and result-to-test index](CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
 
 Package role: [how this part fits Combined MPLPB](PACKAGE_GUIDE.md#evidence-and-limits). This guide covers evidence or operation limits; dated results keep the revision and scope they measured.
 
@@ -66,3 +66,19 @@ normal/extracted-ZIP checks do not incur model-provider calls or training jobs.
 > Update 2026-11-16: The [public 52-case evidence suite](PUBLIC_EVIDENCE_TESTS.md) and [bounded expert relation path](HISTORICAL_EXPERT_PATH.md) document the current update. Prior dated measurements and preserved historical sources retain their original scope; this note does not rerun or revise them.
 
 The bounded documentary acceptance artifact retains raw worker `result.json` files alongside scores, run receipts, failure records and worker logs, even when strict acceptance fails. Retention changes do not amend scoring expectations.
+
+## Current-status synchronization
+
+The infrastructure gate calls `test_tools.status_freshness` before release
+checks. `docs/current-status-review.json` binds the explicitly reviewed
+CURRENT_STATUS.md bytes to tracked native packages, browser inputs, host and
+collection surfaces, package metadata and the result registry. Additions and
+removals within those paths count as drift; retained historical evidence is
+not rewritten or treated as a fresh experiment. The archive's handoff manifest
+provides its tracked inventory when Git is absent.
+
+After inspecting changed inputs and correcting the current summary, run
+`python -m test_tools.status_freshness --record-review YYYY-MM-DD`, then build
+the handoff. Use the actual review date; the command does not supply one from
+the clock. This is a consistency gate, not proof that a reviewer found every
+change, a live GitHub monitor or evidence of runtime behavior.

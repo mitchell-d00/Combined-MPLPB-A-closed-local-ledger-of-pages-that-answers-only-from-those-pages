@@ -36,6 +36,11 @@ REQUIRED = (
 def audit(root=ROOT):
     root = Path(root)
     problems = []
+    from test_tools.status_freshness import check as check_status
+    try:
+        check_status(root)
+    except (ValueError, OSError, KeyError) as exc:
+        problems.append('Current-status review: ' + str(exc))
     for item in REQUIRED:
         if not (root / item).is_file():
             problems.append("Missing supporting infrastructure: "+item)
