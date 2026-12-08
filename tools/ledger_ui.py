@@ -387,6 +387,7 @@ class App:
                     raise ValueError('Chat session expired; start a new chat')
                 session = copy.deepcopy(self.sessions[sid])
                 if session['corpus'] != corpus or session['profile'] != profile:
+                    self.factual_anchors.pop(sid, None)
                     session['context'] = None
                     session.get('mind',{}).pop('procedure_selector',None)
                     session.get('mind',{}).pop('procedure_pending',None)
@@ -535,8 +536,6 @@ class App:
             from tools.response_validation import validate_response
             turn = (request_sid, data, session, corpus, profile, original_message, anchor, prior_frame)
             result=validate_response(self,result,profile,corpus,approved_message,followup_turn=turn)
-            if result.get('factual_followup') and factual_followup.frame(self.sessions.get(request_sid)) != prior_frame:
-                raise ValueError('The chat session changed before delivery. Ask the full question again.')
             try:
                 next_anchor = factual_followup.seed(self, data, session, corpus, profile, original_message, result)
             except (OSError, ValueError):
@@ -588,6 +587,11 @@ class App:
             payload['construction_sha256'] = hashlib.sha256(Path(N.__file__).read_bytes()).hexdigest()
             payload['social_chat_version'] = S.VERSION
             payload['social_chat_sha256'] = hashlib.sha256(Path(S.__file__).read_bytes()).hexdigest()
+            # A successful build can select a new destination session. The
+            # original saved session must still match the frame we started with.
+            if factual_followup.frame(self.sessions.get(request_sid)) != prior_frame:
+                self.factual_anchors.pop(request_sid, None)
+                raise ValueError('The chat session changed before delivery. Ask the full question again.')
             entry = C.log_turn(session['log'], payload)
             updated = dict(self.sessions, **{sid: session})
             self.session_store.save(updated)
