@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `292e643b7dc1428fb25ed9fa46847205872c195e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `97b9854d332f0c6fe16c48d8b7bbb0aed8037cdb069677a77bec56ffcccbac4e`.
+Base commit: `9796e680be2a2c65b169c8cdc8eaf4f179eadf83` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `32ccca2427145303ff76409fa04785401f2b586436c837e304aad8d1d850c710`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -21,25 +21,24 @@ Note * Leave #182’s failure preserved for a later focused experiment.
 
 ### Implemented scope
 
-- Publish Al Note0084 for ordinary 9B portable source-collection backup/restore development by Betty; prepare no blind-session relay.
-- Keep #241 held and #182 original failed experiment preserved. Journey10 remains NOT_RUN.
-- Nabu main-card synchronization is separate scoped Al Site work; not part of Betty product assignment.
+- Implement Note0084 portable one-source-collection backup/restore via native host and generated standalone API/UI, with original bytes, native provenance and staged validation.
+- Prospective format and 24 native classes plus real separate-context browser transfer frozen before execution.
+- Global chats/workspaces excluded. #241 held, #182 preserved, original Journey9 stop and Journey10 NOT_RUN unchanged.
 
 ### Validation recorded
 
-- Source storage/routes and documentation inspected at main292e643b; exact source-file hashes recorded.
-- Prepared packet outer SHA-256, CRC, exact inventory and all member hashes verified locally. No 9B implementation or case execution.
-- Fresh live main rules recorded: strict archive-first/regression under app15368.
+- Packet SHA/CRC/exact inventory/nine member hashes and15 product-base file pins verified. Main strict archive-first/regression requirements freshly observed.
+- Implementation candidate prepared; qualification NOT_RUN before archival.
 
 ### Limitations and blocked checks
 
-- Betty acknowledgment, implementation and new qualification remain NOT_RUN at assignment freeze.
-- Published assignment readback and its hosted CI are subsequent observations. No main merge/release/deployment or held-study change.
+- No passing feature claim before first qualification. No independent participants or new blind relay.
+- No power-loss or arbitrary external-writer durability; native checksum integrity is not authenticity or source truth.
 
 ### Next steps
 
-- Publish and remotely verify assignment ZIP; record own public UTC/Imp assignment receipt.
-- Deliver the exact pinned assignment to Betty for one ordinary implementation draft and return to Al/M.
+- Commit/archive/extract candidate, execute frozen first cases and affected regression; preserve all first failures separately from repairs.
+- Publish verified evidence and exact-head required CI in draft #267; return to Al/M. No merge/release/deploy.
 
 ## Use this ZIP in your repository
 
