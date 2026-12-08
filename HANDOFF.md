@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ec70d6628051af2648339733c542f1b14dd16d25` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `27a2a143567b773697ddc8ce6942a7cebcc738fc555ae0254d4bfb200be2a7f7`.
+Base commit: `18a33a64b5e9b71fc4624ddcd34d724e7d7e579c` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `eb3c5d51e277a372c789f0889137c8b29e692b606c6e6252fd26e63750bf5af4`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -27,9 +27,10 @@ Very good and you will stay the Al
 
 ### Validation recorded
 
-- Source composition verified: five language helpers unchanged; backup/index/bridge unchanged; App query/chat and export/restore AST match tested parents; frozen sorter unchanged.
-- Eight status gate controls pass. Initial composition fixture without body Name refused; corrected fixture passed, no runtime change.
-- Component runtime19f124 and9B final reporting heads13/13CI passed; combined candidate checks not yet run.
+- Candidate18a33a64 source composition checked against tested parents and frozen sorter.
+- Original scoped155/156 history-fixture miss retained. Separate unchanged-source corrected archive2435files/CRC/allhashes passed156/156 and exposed35/36,23/23,24/24,9/9,7/7.
+- 123-input status gate passed; zero tracked source changes after execution.
+- New final hosted-head full checks remain pending publication; merge/tree/deployment are subsequent.
 
 ### Limitations and blocked checks
 
@@ -39,9 +40,9 @@ Very good and you will stay the Al
 
 ### Next steps
 
-- Commit/freeze combined candidate and qualify extracted source; publish/read back Al integration evidence and fresh-Betty packet.
-- Wait for final exact-head requiredCI, merge under M explicit direction, verify merge tree and post-merge deployment.
-- Keep all holds; give M a literal verified fresh-Betty starter after shipping.
+- Publish/read back Al combined review and freshBetty0086; wait exact final-head hosted checks.
+- Merge if all required final checks pass under M direction; verify merge tree and post-merge Pages/live tests.
+- Give M literal fresh Betty starter; Al remains reviewer. All holds unchanged.
 
 ## Use this ZIP in your repository
 
