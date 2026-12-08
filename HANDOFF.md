@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `96841ff74deeb06341eb35dc792ab62453212b0d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `8159d0c7581f4f5bedbabb90e5136a0683fb041afb906b56a8343d4a2e6dd98b`.
+Base commit: `e6c9ab9d1813741a819e48c877549ffe3c8d5d44` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `17136316887d5df7b0612188e5e31230477f4b64484514defcb397a8392e9436`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,31 +15,29 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Resume #273 with a documentation-only correction. Shorten or relocate the added README explanation to satisfy the existing limit; do not weaken the check. Include the conversation-guide status correction. Preserve the failed commit and logs, regenerate the handoff, and publish a separate corrected commit for fresh CI. Keep the CLI runtime unchanged. Return to Al when checks finish. All holds remain; no merge.
+Let’s get her going then give me prompt and update Al notes
 
 ### Implemented scope
 
-- Shorten the README example explanation to 179 lines and preserve its verbose and JSON guidance.
-- Record that #271 merged through #272 and separate the shipped status from historical qualification in the conversation guide.
-- Keep the CLI runtime unchanged and retain the first reporting commit, its required failure and original evidence.
+- Publish Note 0087 and a checksum-sealed bounded-followups-01 assignment for Betty from merged main e6c9ab9d1813741a819e48c877549ffe3c8d5d44.
+- Update Al Notes index and append an open Al assignment post; include fourteen product entry-point source pins, starter, return format and shared handoff contract.
+- Record assignment scope only; no feature implementation, test execution or hold changes.
 
 ### Validation recorded
 
-- Retained 26 pre-edit baseline command outputs and separately documented the assisted-refusal expectation error.
-- First candidate comparison preserved the expected change in the CLI source SHA carried by JSON; corrected comparisons verify the actual provenance pin.
-- Verified full tracked source archive at 69a2fd4659666b8ac0021a8b76346e7d5f6f33a9. Passed 222 assertions over 46 CLI invocations, 207 regression tests on the separate loopback-enabled run, and 20 installed console invocations. Tracked extracted bytes still matched after testing.
-- Original baseline, candidate comparison and regression failures are retained next to corrected results.
-- The first reporting head 96841ff74deeb06341eb35dc792ab62453212b0d failed hosted regression and archive-first at the existing README limit of fewer than 180 lines. The failed log and receipt were retained.
-- Local infrastructure and documentation checks passed for the correction. The CLI entry file still matches both the failed reporting head and the originally tested runtime.
+- Pinned current product source bytes and reviewed factual chat/native policy/final proof interfaces; new feature execution and qualification remain NOT_RUN.
+- Documentation inventory audit, repository infrastructure synchronization and git diff whitespace check passed for assignment-only source.
+- Assignment ZIP CRC, exact inventory and all five member checksums verified; all fourteen pinned entry-point files match the product base.
 
 ### Limitations and blocked checks
 
-- The original CLI results refer to tested source 69a2fd4659666b8ac0021a8b76346e7d5f6f33a9. The corrected reporting head receives fresh hosted CI.
-- All holds remain, including #241, #182's retained failure, the original Journey 9 stop and Journey 10 NOT_RUN. No merge, release, deployment or follow-on task.
+- This is a development assignment, not a feature result, Betty acknowledgement, running-session observation or independent user study.
+- Post-merge #273 Pages status is a separate hosted observation; preserve all research/release holds.
 
 ### Next steps
 
-- Verify the corrected evidence ZIP from draft #273, record the exact-head required CI and return the pinned handoff to Al.
+- Betty verifies the exact published assignment and source pins, freezes prospective policy/baseline/fresh batch, then implements and measures only bounded follow-ups.
+- Publish first outcomes and separate corrections in one implementation draft; return exact evidence and CI to Al. No merge, release or deployment.
 
 ## Use this ZIP in your repository
 
