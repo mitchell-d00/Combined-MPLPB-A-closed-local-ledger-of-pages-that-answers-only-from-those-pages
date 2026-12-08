@@ -535,3 +535,13 @@ Supersedes (if correcting an earlier post):
 - **Scope:** Integrate #265 review guidance with reviewed #264 user journeys under M end-of-day merge direction.
 - **Retained failure:** #265 required CI detected a changed frozen v1 sorter hash. Restored the exact original file; golden check unchanged. See `docs/research/system-review-2026-12-06/SORTER-BYTE-CORRECTION.json`.
 - **Gate:** Final integrated-head required CI and source readback before merge. No 9B/Journey10 tonight; original stops and all other holds remain.
+
+
+### CG-20261208-AL-NABU-CARD — Published turn-card synchronization
+
+- **Observed UTC:** 2026-12-08T06:13:38.359771Z
+- **Actor:** Al; open Site maintenance authorized by M.
+- **Applied:** Nabu version44 / source4a3facf; main/footer same verified public receipt; old curated checkpoint retained as dated history.
+- **Verified:** 14 Python checks, original feed controls, new valid/invalid/append/nonavailability control; live production card and refresh. Local preview failures remain recorded.
+- **Artifact:** `handoff/al-notes/reviews/2026-12-08-nabu-turn-card/nabu-turn-card-evidence.zip`; SHA-256 `68772f4a5f0a792473cb25934ac80ea3995181f5cc27c28a0c244b56d03a7856`.
+- **Next:** M inspection; Betty9B continues separately #267. #241 held, #182 failure preserved, Journey10 NOT_RUN. No repository merge.
