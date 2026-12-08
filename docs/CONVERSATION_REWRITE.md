@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-12-08.
 
-This draft extends finite question interpretation and the native single-selected-collection chat path. It does not add an open-ended model, general prose understanding or new pronoun-follow-up memory. Existing browse/greeting and explicit context behavior remain separate.
+This runtime extends finite question interpretation and the native single-selected-collection chat path. It does not add an open-ended model, general prose understanding or new pronoun-follow-up memory. Existing browse/greeting and explicit context behavior remain separate.
 
 Strict Ask first runs the existing native reader. Supported/partial answers and source-proved conflicts retain their current contracts. When a complete declared phrase can bind an eligible body Name and field request, the new layer proposes a canonical native field question. Full names and unique suffix aliases, finite fillers, explicit typo entries and Sunday qualifiers are bounded interpretation rules. The layer never chooses a source value or asserts a conflict. Every eligible same-name appearance remains for the native verifier; retired, changed and profile-withheld records cannot supply an alias or conflict. A source-state recheck discards stale proposals.
 

@@ -82,3 +82,7 @@ After inspecting changed inputs and correcting the current summary, run
 the handoff. Use the actual review date; the command does not supply one from
 the clock. This is a consistency gate, not proof that a reviewer found every
 change, a live GitHub monitor or evidence of runtime behavior.
+
+Helper-only changes in `tools/chat_logic.py`, `tools/factual_chat.py` and
+`tools/response_validation.py` are also bound to the current-status review.
+The integration adds a regression for each helper changing without a package edit.
