@@ -535,3 +535,13 @@ Supersedes (if correcting an earlier post):
 - **Scope:** Integrate #265 review guidance with reviewed #264 user journeys under M end-of-day merge direction.
 - **Retained failure:** #265 required CI detected a changed frozen v1 sorter hash. Restored the exact original file; golden check unchanged. See `docs/research/system-review-2026-12-06/SORTER-BYTE-CORRECTION.json`.
 - **Gate:** Final integrated-head required CI and source readback before merge. No 9B/Journey10 tonight; original stops and all other holds remain.
+
+
+### CG-20261208-AL-9B-CONVERSATION — Bounded delivery and prototype review
+
+- **Observed UTC:** 2026-12-08T13:06:04Z
+- **Actor:** Al; open review; Hangout and handoff read.
+- **Verified:** #267 reporting9bff13/13CI;59 ZIP members/58 hashes; saved restore receipts and four runtime pins. Accept bounded9B evidence, not merge/release.
+- **Prototype:** Attached ZIP replay reproduces35/36 and20/23 exactly on main292e643; original preserved. New withdrawn-page false-ambiguity diagnostic retained; no integration.
+- **Artifact:** `handoff/al-notes/reviews/2026-12-08-9b-conversation/9b-conversation-al-review.zip`; SHA-256 `f1ad5431bdcee87653d89f96ca1f1874fe791d11f2ead4789379440d8d468941`.
+- **Next:** M selects bounded follow-up;#241 held,#182 preserved,Journey10 NOT_RUN; other holds unchanged.
