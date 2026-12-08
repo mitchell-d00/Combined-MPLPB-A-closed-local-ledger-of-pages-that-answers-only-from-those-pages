@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `18a33a64b5e9b71fc4624ddcd34d724e7d7e579c` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `eb3c5d51e277a372c789f0889137c8b29e692b606c6e6252fd26e63750bf5af4`.
+Base commit: `a324775e92325b18e35d6f5230a435af5518a12d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `00725a4cb46d810df552de3d36facaf73d4780d5214aea61e9e1696a6f0fd866`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,34 +15,56 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Finish up and merge
-And we will get set for a seprate Betty chat I’ll relay
-Very good and you will stay the Al
+Run Betty — concise-cli-01
+
+Repository:
+https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+
+Start from corrected main:
+a324775e92325b18e35d6f5230a435af5518a12d
+
+Goal: make ordinary CLI output easier to read. Keep essential results visible by default; move extended explanations and repeated disclaimers behind --verbose.
+
+Before editing:
+- Recover the current handoff and repository instructions.
+- Inspect existing CLI commands and freeze representative baseline outputs and expected behavior.
+- Create a separate task branch from the verified main.
+
+Preserve:
+- Answers, citations, ambiguity, refusal reasons and verification status.
+- JSON schemas and output, exit codes, source boundaries and native verification.
+- Existing command behavior and all original evidence.
+- All existing study and release holds, including #241, #182’s retained failure, original Journey 9’s stop and Journey 10 NOT_RUN.
+
+No model calls, new question interpretation, follow-up memory or unrelated changes.
+
+Test default and verbose output, JSON compatibility, supported answers, refusals, ambiguity and errors. Run the applicable regression checks. Keep first failures and corrected results separate.
+
+Use Mitchell’s configured Git identity. Betty is the role name in reports; never construct a GitHub email from it.
+
+Publish a draft PR with the current handoff, exact tested commit, retained results, evidence ZIP and SHA-256. Verify the published archive and member hashes. Record exact-head CI separately.
+
+Return a concise Betty report for Al, with the PR URL, evidence URL, full commit, ZIP path, SHA-256, outcomes and remaining blockers.
+
+Stop and report any required-check failure or technical blocker. No merge, release, deployment or additional task.
 
 ### Implemented scope
 
-- Integrate reviewed language#271, backup#267, cleanup#270 and retained Al/Nabu receipts with parent history preserved.
-- Strengthen current-status coverage for helper-only drift; add a real restored-collection factual-chat composition control.
-- Prepare separate fresh Betty recovery starter; Al remains reviewer and M relays.
+- Add concise default text and --verbose to ask, candidates and narrate; retain exact native answers, sources and diagnostics.
 
 ### Validation recorded
 
-- Candidate18a33a64 source composition checked against tested parents and frozen sorter.
-- Original scoped155/156 history-fixture miss retained. Separate unchanged-source corrected archive2435files/CRC/allhashes passed156/156 and exposed35/36,23/23,24/24,9/9,7/7.
-- 123-input status gate passed; zero tracked source changes after execution.
-- New final hosted-head full checks remain pending publication; merge/tree/deployment are subsequent.
+- Retained 26 pre-edit baseline command outputs and separately documented the assisted-refusal expectation error.
+- First candidate comparison preserved the expected change in the CLI source SHA carried by JSON; corrected comparisons verify the actual provenance pin.
 
 ### Limitations and blocked checks
 
-- Intermediate local merge commits are unqualified; final combined exact-head checks required.
-- No general conversation/pronoun-memory, new yes/no inference, public package release or evidence/history migration.
-- Native component first results and all retained failures/retests remain unchanged.
+- No interpretation, model, verification, specialist, browser or source-policy behavior change. Original evidence and all holds remain.
+- Committed archive checks and hosted exact-head CI are subsequent.
 
 ### Next steps
 
-- Publish/read back Al combined review and freshBetty0086; wait exact final-head hosted checks.
-- Merge if all required final checks pass under M direction; verify merge tree and post-merge Pages/live tests.
-- Give M literal fresh Betty starter; Al remains reviewer. All holds unchanged.
+- Freeze this candidate, test from the verified source archive and publish one draft with retained originals and corrected checks.
 
 ## Use this ZIP in your repository
 

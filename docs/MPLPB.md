@@ -1,6 +1,6 @@
 # MPLPB product — the usable artifact
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-08.
 
 [Open browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/) · [Installation](INSTALLATION.md)
 · [Components](COMPONENT_MAP.md) · [Test Index](TEST_INDEX.md)
@@ -77,6 +77,11 @@ records a checked opening-time answer, its citation and the missing closing-time
 refusal. Its native module fingerprints were checked against main `c01021c`.
 The [browser walkthrough receipt](../evaluation/newcomer-navigation/browser-route-2026-11-28.json)
 records the supported, refusal and pasted-text browser checks.
+
+The installed CLI keeps outcomes, citations and refusal reasons in the default
+text. Add `--verbose` to `ask`, `candidates` or `narrate` for extended details.
+The existing `--why` flag on `ask` and `candidates` still shows decision details.
+Use `--json` for the complete machine-readable output.
 
 ## Inspect an answer's citations
 

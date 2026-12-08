@@ -29,6 +29,10 @@ This source tree includes the reviewed feature. Deployment is established by
 the exact merged-revision Pages receipt, separately from source availability. Original Journey 9
 remains `STOPPED_BEFORE_EXECUTION`; Journey 10 remains `NOT_RUN`.
 
+**Concise CLI candidate:** Default text for `ask`, `candidates` and `narrate`
+keeps the result and its evidence. Use `--verbose` for extended explanations.
+JSON contracts and reader behavior are unchanged. This change is for draft review.
+
 **Reader and conversation limits:** Strict Ask verifies supported question
 forms against eligible source bytes; unsupported phrasing can miss an existing
 fact. The supplied external conversation prototype reproduced 35/36 tuned and

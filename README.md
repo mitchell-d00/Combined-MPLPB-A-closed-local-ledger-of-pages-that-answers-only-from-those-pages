@@ -147,7 +147,9 @@ authority. [Pruning and recovery guide](https://nabu-observation-index.games-inc
 ## Follow an answer to its source
 
 The opening-time answer in **DOC-0001** quotes the name and time from the
-body. To inspect the citations, add `--json`.
+body and prints its source citation. Add `--verbose` for the full explanations
+and source notices. Use `--json` for the structured result and exact citation
+coordinates.
 
 ```sh
 mplpb-combined ask demo-ledger "What time does Riverside Museum open?" --json

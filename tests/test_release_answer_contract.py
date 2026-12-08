@@ -54,6 +54,24 @@ class ReleaseAnswerContractTests(unittest.TestCase):
             self.assertIn('] The Aster service port is 8123.', output.getvalue())
             self.assertIn('] The Aster service port is 9123.', output.getvalue())
 
+    def test_concise_ask_keeps_source_and_json_while_verbose_keeps_notice(self):
+        with tempfile.TemporaryDirectory() as root:
+            write(root, doc_id='T-0001', title='Aster', scope='Aster service port',
+                  body='The Aster service port is 8123.')
+            outputs = []
+            for flags in ([], ['--verbose'], ['--json'], ['--json', '--verbose']):
+                with contextlib.redirect_stdout(io.StringIO()) as output:
+                    self.assertEqual(main(['ask', root, self.QUESTION, *flags]), 0)
+                outputs.append(output.getvalue())
+            compact, verbose, default_json, verbose_json = outputs
+            for text in (compact, verbose):
+                self.assertIn('The Aster service port is 8123.', text)
+                self.assertIn('T-0001', text)
+            self.assertIn('Outside-world truth unverified.', compact)
+            self.assertIn('Source support establishes what eligible ledger pages state.', verbose)
+            self.assertLess(len(compact), len(verbose))
+            self.assertEqual(default_json, verbose_json)
+
 
 if __name__ == '__main__':
     unittest.main()
