@@ -426,7 +426,8 @@ def _fan_out(out: Answer, ledger: Ledger, pointers: List[Record], question: str,
     return out
 
 
-def render(a: Answer, why: bool = False, *, refusal_reason: Optional[str] = None) -> str:
+def render(a: Answer, why: bool = False, *, refusal_reason: Optional[str] = None,
+           concise: bool = False) -> str:
     lines: List[str] = []
     if a.kind == RETURN and a.record:
         body = a.text.splitlines()
@@ -436,20 +437,27 @@ def render(a: Answer, why: bool = False, *, refusal_reason: Optional[str] = None
         lines += ["  " + ln for ln in body]
         lines += ["", "  " + a.citation()]
     elif a.kind == AMBIGUOUS:
-        lines += ["Ambiguous. " + a.reason[0].upper() + a.reason[1:] + ".",
-                  "  Nothing is blended. Narrow the question to one of:", ""]
+        reason = a.reason[0].upper() + a.reason[1:]
+        if concise:
+            lines.append("Ambiguous. " + reason.rstrip(".") + ".")
+        else:
+            lines += ["Ambiguous. " + reason + ".",
+                      "  Nothing is blended. Narrow the question to one of:", ""]
         for r, matched in a.candidates:
-            lines += [f"  {r.id}  {r.title}", f"      scope: {r.scope}",
-                      f"      matched: {', '.join(matched)}"]
+            lines.append(f"  {r.id}  {r.title}")
+            if not concise:
+                lines += [f"      scope: {r.scope}", f"      matched: {', '.join(matched)}"]
     else:
         if refusal_reason is None:
-            lines += ["Not in the corpus.", "  " + a.reason[0].upper() + a.reason[1:] + "."]
+            reason = a.reason[0].upper() + a.reason[1:]
+            lines += ["Not in the corpus.", "  " + (reason.rstrip(".") if concise else reason) + "."]
         else:
             lines.append(refusal_reason)
-        if a.unknown:
-            where = "found on no current page" if a.profile.prose else "declared by no current page"
-            lines.append(f"  Words {where}: " + ", ".join(a.unknown))
-        lines.append("  Nothing is answered from outside the folder.")
+        if not concise:
+            if a.unknown:
+                where = "found on no current page" if a.profile.prose else "declared by no current page"
+                lines.append(f"  Words {where}: " + ", ".join(a.unknown))
+            lines.append("  Nothing is answered from outside the folder.")
     if a.kind != RETURN or why:
         for r, words in a.set_aside:
             lines.append(f"  set aside: {r.id} says it is not for: {', '.join(words)}")
@@ -458,8 +466,9 @@ def render(a: Answer, why: bool = False, *, refusal_reason: Optional[str] = None
         restriction = external_restriction(r, a.profile)
         lines.append(f"  withheld by profile {a.profile.name}: {r.id}: {restriction}" if restriction
                      else f"  withheld by profile {a.profile.name}: {r.id} is depth {d}, limit {limit}")
-    for hop in a.route:
-        lines.append("  route: " + hop)
+    if not concise:
+        for hop in a.route:
+            lines.append("  route: " + hop)
     if a.quarantined:
         lines.append(f"  note: {a.quarantined} page(s) quarantined; run validate")
     if why:

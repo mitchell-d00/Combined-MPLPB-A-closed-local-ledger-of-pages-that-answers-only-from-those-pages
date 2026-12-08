@@ -7,6 +7,19 @@ from .support import supported_answer
 from . import __version__
 
 
+def _print_source_assurance(contract, verbose):
+    if verbose:
+        print(contract['source_assurance']['notice'])
+    elif contract['claims'] and not contract['verification']['truth_verified']:
+        print('Outside-world truth unverified.')
+
+
+def _print_citations(claims):
+    for claim in claims:
+        for cite in claim['citations']:
+            print('[{source_id} {hash}] {quote}'.format(**cite))
+
+
 def cmd_ask(args):
     from .pipeline import answer_query
     reader = None
@@ -31,11 +44,14 @@ def cmd_ask(args):
               else f'Invalid request: {exc}', file=sys.stderr)
         return 2
     data = result.legacy()
+    verbose = args.verbose or args.why
     if args.json:
         print(json.dumps(data, indent=2, ensure_ascii=False))
     elif 'collection_filter' in result.contract:
         print(result.contract['kind'].upper().replace('_', ' '))
         print(result.contract['text'] or result.contract['diagnostic']['message'])
+        if not verbose:
+            _print_citations(result.contract['claims'])
     elif (result.contract.get('documentary_support', {}).get('scope') == 'bounded_record_statements'
           or result.contract['diagnostic'].get('stage') == 'bounded_records'):
         contract = result.contract
@@ -52,8 +68,9 @@ def cmd_ask(args):
             print(label + ' [' + part['status'] + ']')
             if part['status'] != 'verified':
                 print(part['diagnostic']['message'])
-                for step in part['diagnostic']['next_steps']:
-                    print(step)
+                if verbose:
+                    for step in part['diagnostic']['next_steps']:
+                        print(step)
         for claim in contract['claims']:
             for cite in claim['citations']:
                 print('[{source_id} {hash}] {quote}'.format(**cite))
@@ -75,19 +92,19 @@ def cmd_ask(args):
             if (normalization.get('version')=='declared-conversation-rewrite-v1'
                     and normalization.get('status') in {'unresolved','budget','policy_withheld'}):
                 refusal_reason = normalization['reason']
-        rendered = (R.render(result.strict, why=args.why, refusal_reason=refusal_reason)
+        rendered = (R.render(result.strict, why=args.why, refusal_reason=refusal_reason,
+                             concise=not verbose)
                     if data['kind'] == result.strict.kind else result.contract['text'] or data['reason'])
         print(label + '\n' + rendered)
         if code == 'partial_procedure_evidence':
             print(result.contract['text'])
-        if result.contract['kind'] == 'conflict' and result.contract['claims']:
-            for claim in result.contract['claims']:
-                for citation in claim['citations']:
-                    print('[{source_id} {hash}] {quote}'.format(**citation))
+        if result.contract['kind'] == 'conflict' or (
+                not verbose and data['kind'] == 'return' and data['kind'] != result.strict.kind):
+            _print_citations(result.contract['claims'])
         if result.strict.kind != 'return':
             detail = code if refusal_reason is not None else f"{code} — {diagnostic['message']}"
             print(f'Diagnostic: {detail}')
-        if result.contract['diagnostic'].get('evidence_gap'):
+        if verbose and result.contract['diagnostic'].get('evidence_gap'):
             for step in result.contract['diagnostic']['next_steps']:
                 print('Next: ' + step)
     else:
@@ -105,9 +122,12 @@ def cmd_ask(args):
             print(c['clarification'])
     if not args.json:
         if (result.sync or {}).get('status') == 'mismatch':
-            print(json.dumps(result.sync, ensure_ascii=False, sort_keys=True))
+            if verbose:
+                print(json.dumps(result.sync, ensure_ascii=False, sort_keys=True))
+            else:
+                print('Experience graph: source snapshot mismatch.')
         _print_graph_helper(result.sync)
-        print(result.contract['source_assurance']['notice'])
+        _print_source_assurance(result.contract, verbose)
     if args.answer_mode == 'strict':
         return {'return': 0, 'ambiguous': 2, 'not_in_corpus': 3}[data['kind']]
     return {'supported_answer': 0, 'model_assisted_answer': 0, 'partial_answer': 4, 'conflict': 2, 'clarify': 5, 'abstain': 3}[result.contract['kind']]
@@ -119,7 +139,8 @@ def cmd_candidates(args):
     data.update(mode='candidate_retrieval', answer_supported=False,
                 notice='Legacy lexical candidates only. Scope does not establish body support.')
     print(json.dumps(data, indent=2, ensure_ascii=False) if args.json else
-          'CANDIDATE RETRIEVAL — NOT A SUPPORTED ANSWER\n' + R.render(result, why=args.why))
+          'CANDIDATE RETRIEVAL — NOT A SUPPORTED ANSWER\n' +
+          R.render(result, why=args.why, concise=not (args.verbose or args.why)))
     return {'return':0,'ambiguous':2,'not_in_corpus':3}[result.kind]
 
 
@@ -234,7 +255,7 @@ def cmd_narrate(args):
         for claim in result.ledger_result.get('claims', []):
             for cite in claim.get('citations', []):
                 print('[{source_id} {hash} {path}:{body_start}-{body_end}] {quote}'.format(**cite))
-        print(result.ledger_result['source_assurance']['notice'])
+        _print_source_assurance(result.ledger_result, args.verbose)
     return {'supported_answer': 0, 'conflict': 2, 'clarify': 5,
             'partial_answer': 4}.get(result.kind, 3)
 
@@ -330,6 +351,7 @@ def build_parser():
     sub = next(a for a in parser._actions if hasattr(a, 'choices') and isinstance(a.choices, dict))
     ask = sub.choices['ask']
     ask.set_defaults(fn=cmd_ask)
+    ask.add_argument('--verbose', action='store_true', help='show extended explanations and source notices in text output')
     from pathlib import Path
     ask.add_argument('--answer-mode', choices=['strict', 'assisted'], default='strict')
     ask.add_argument('--experience-graph', type=Path, help='Require a current matching experience graph path')
@@ -346,6 +368,7 @@ def build_parser():
     candidate = sub.add_parser('candidates', help='inspect legacy lexical candidates; not supported answers',
                                parents=[legacy_parser()._subparsers._group_actions[0].choices['ask']], add_help=False)
     candidate.set_defaults(fn=cmd_candidates)
+    candidate.add_argument('--verbose', action='store_true', help='show lexical matches and routing details in text output')
     advanced = sub.add_parser('advanced', help='choose a source inspection after strict Ask')
     advanced.add_argument('root')
     advanced.add_argument('question')
@@ -376,6 +399,7 @@ def build_parser():
     narrator.add_argument('--profile', choices=R.PROFILES, default=R.DEFAULT_PROFILE)
     narrator.add_argument('--no-model', action='store_true', help='use the pure ledger result without model calls')
     narrator.add_argument('--json', action='store_true')
+    narrator.add_argument('--verbose', action='store_true', help='show the complete source notice in text output')
     narrator.set_defaults(fn=cmd_narrate)
     tags=sub.add_parser('tag-procedure',help='draft numbered-step tags without promoting them to evidence')
     tags.add_argument('root');tags.add_argument('path')
