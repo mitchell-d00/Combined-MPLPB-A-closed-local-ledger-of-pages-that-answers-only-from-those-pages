@@ -128,6 +128,10 @@ def grade(case, transcript, root):
     if expected == "conflict":
         if supported or contract.get("kind") != "conflict" or len(contract.get("claims", [])) != 2:
             return ["native competing evidence absent"]
+    elif expected == "explicit":
+        quotes = {cite["quote"] for claim in contract.get("claims", []) for cite in claim.get("citations", [])}
+        if not supported or case["quote"] not in quotes:
+            return ["expected exact supported field absent"]
     elif not supported or contract.get("text") != case["quote"]:
         return ["expected exact supported field absent"]
     if expected != "explicit":
