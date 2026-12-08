@@ -53,7 +53,9 @@
     "list_pages": "window.MPLPB.listPages({corpus,profile:'external'})",
     "read_page": "window.MPLPB.readPage(path,{corpus,profile:'external'})",
     "betty": "window.MPLPB.betty()",
-    "al": "window.MPLPB.al()"
+    "al": "window.MPLPB.al()",
+    "export_collection": "window.MPLPB.exportCollection({corpus})",
+    "restore_collection": "window.MPLPB.restoreCollection(backup)"
   },
   "policy": {
     "authority": "MPLPB reader or chat engine",
@@ -650,5 +652,12 @@
     ],
     "verdict_rule": "Critical, favorable and mixed findings are equally permitted. Support each with retained evidence and scope; this procedure prescribes coverage, not a favorable conclusion.",
     "execution_boundary": "Review guidance advertised to clients; it does not mechanically force external AI compliance, grant access or change native answer/permission rules."
+  },
+  "collection_backup_v1": {
+    "schema": "mplpb-source-collection-backup-v1",
+    "contract": "handoff/betty/casting-9b-01/FORMAT.json",
+    "scope": "one source collection; global chats/workspaces excluded",
+    "integrity": "checksums, not authentication or truth",
+    "collisions": "refuse ID or exact name; never overwrite"
   }
 }

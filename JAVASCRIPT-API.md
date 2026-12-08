@@ -108,6 +108,8 @@ bundles have different authority. See [page retrieval contracts](docs/PAGE_RETRI
 | `resumeChat(session)` | Saved conversation data and `chain_intact`; does not select the UI conversation |
 | `exportChat(session)` | Serializable transcript with integrity result; does not trigger a download |
 | `resetChat(session)` | Explicitly resets that session; source pages remain |
+| `exportCollection({corpus})` | Versioned one-source-collection backup data; global chats/workspaces excluded |
+| `restoreCollection(backup)` | Explicit staged validation and non-overwriting restore of v1 backup data |
 | `createCollection(name)` | New persistent collection, including its `corpus` key |
 | `importSource({corpus,title,url,text})` | Retains supplied text and capture metadata in a user-created collection; never fetches the URL |
 
@@ -205,7 +207,7 @@ filesystem sync; storage failures are errors. Returned values are detached data,
 not live engine objects. The API does not render results, switch UI selections,
 or refresh an already-displayed inventory. Reload the interface to pick up
 collections created by a script. Export important transcripts before clearing
-browser storage. Exports do not back up an entire source ledger.
+browser storage. Transcript exports do not back up source collections. Use the separate bounded collection backup/restore below; neither is a complete workspace backup.
 
 ## Browser automation
 
@@ -347,3 +349,38 @@ its original question at return. Zero-loaded chat, reference/browse modes and
 explicit context remain separate. See [bounded wording guide](docs/CONVERSATION_REWRITE.md)
 and [draft#271](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/271)
 for qualification status; no deployed browser change is claimed here.
+
+## Portable source collection backup (v1)
+
+Use `await MPLPB.exportCollection({corpus})` to obtain a JSON backup in `data`,
+and explicitly call `await MPLPB.restoreCollection(backup)` in the destination
+installation. Both use the same validation as the workshop's **Download selected
+collection backup** and **Validate and restore backup** controls. Host transport
+is POST `/api/collections/export` with `{corpus}`, and POST
+`/api/collections/restore` with `{backup}`. Specialist work-seat RPC does not expose
+these operations. API calls do not select or render the UI.
+
+The unit is one source collection, preserving its original ID, index entry, raw
+captures, sealed pages/revisions, topic history and crawl provenance. Derived
+combined pages are rebuilt. Global saved chats/session notes, credentials, work
+databases, other collections, browser profiles and bundled corpora are excluded.
+This is not a complete workspace backup. Keep the original backup file.
+
+[The frozen v1 format](handoff/betty/casting-9b-01/FORMAT.json) specifies exact
+inventory, content and per-file SHA-256, 24 MB JSON / 16 MB decoded / 8 MB per-file /
+2,048 file limits. Paths are confined to known collection forms; source and
+archived renderer bytes are data, never executed. Unknown schemas, inconsistent
+originals, unsupported stored forms and existing collection IDs or exact names
+are refused. Checksums are consistency checks, not sender authentication or
+proof of source truth. Native source eligibility and delivery rules still apply.
+
+Restore validates an isolated staged store before reserving a new directory;
+atomic registry replacement activates it last. An application-level commit failure
+rolls back the new directory and retains prior active collections. The contract is
+a quiescent single operation, without power-loss or concurrent external-writer
+durability claims. Browser IDBFS flush failure stops the worker and requires a
+reload to inspect durable state. No implicit retry is performed.
+
+Qualification status and retained first outputs are recorded in
+[the 9B run](handoff/betty/casting-9b-01/PLAN.json); publication of this API alone is
+not a passing result or evidence of independent user evaluation.
