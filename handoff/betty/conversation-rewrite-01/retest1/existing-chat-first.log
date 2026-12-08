@@ -1,0 +1,19 @@
+Executing <Task finished name='Task-11' coro=<BrowserBridgeTests.test_automatic_lookup_can_be_disabled_and_failure_preserves_chain() done, defined at /workspace/conversation-rewrite-candidate-first-archive/extracted/tests/test_browser_bridge.py:124> result=None created at /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py:100> took 9.339 seconds
+Executing <Task finished name='Task-16' coro=<BrowserBridgeTests.test_automatic_topic_lookup_captures_wiki_and_preserves_mode() done, defined at /workspace/conversation-rewrite-candidate-first-archive/extracted/tests/test_browser_bridge.py:102> result=None created at /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py:100> took 2.247 seconds
+Executing <Task finished name='Task-36' coro=<BrowserBridgeTests.test_exhausted_local_text_expands_once_without_skipping_new_source() done, defined at /workspace/conversation-rewrite-candidate-first-archive/extracted/tests/test_browser_bridge.py:136> result=None created at /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py:100> took 0.419 seconds
+Executing <Task finished name='Task-91' coro=<BrowserBridgeTests.test_search_crawls_wiki_builds_and_preserves_previous_session() done, defined at /workspace/conversation-rewrite-candidate-first-archive/extracted/tests/test_browser_bridge.py:78> result=None created at /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py:100> took 0.142 seconds
+======================================================================
+ERROR: test_response_validation (unittest.loader._FailedTest.test_response_validation)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_response_validation
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'tests.test_response_validation'
+
+
+----------------------------------------------------------------------
+Ran 105 tests in 98.745s
+
+FAILED (errors=1)

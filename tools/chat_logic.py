@@ -149,16 +149,23 @@ def turn(app, corpus, root, profile, message, context):
                 'sources': list({(p['id'], p['hash']): p for f in results for p in f['premises']}.values())}
     result = app.query({'corpus': corpus, 'profile': profile, 'question': expanded, 'mode':'candidates' if inspection else 'supported'})
     reader = result['reader']
+    normalized = (reader.get('answer_contract', {}).get('question_normalization', {}).get('version')
+                  == 'declared-conversation-rewrite-v1')
     if reader['kind'] in {'return','candidate_only'}:
         message_out = reader['text']
-        context = context_for(root, reader['title'], profile)
+        if not normalized:
+            context = context_for(root, reader['title'], profile)
     elif reader['kind'] == 'ambiguous':
         message_out = 'Several eligible pages match. Choose a topic; I cannot select one as the answer.'
     else:
         message_out = 'I found no supported answer to that question in this corpus. You can still inspect the matching pages.'
-    return {'kind': reader['kind'], 'message': message_out, 'context': context,
+    response = {'kind': reader['kind'], 'message': message_out, 'context': context,
             'reasoning': reasoning + [{'rule': 'MPLPB reader', 'matched_on': reader['matched_on'], 'reason': reader['reason']}],
             'reader': reader, 'gate': result['gate'], 'sources': result['gate']['sources'] if reader['kind'] in {'return','candidate_only'} else []}
+    if normalized:
+        response['strict_question_proof'] = {'version': 'strict-factual-chat-v1', 'question': expanded}
+        response['source_corpus'] = corpus
+    return response
 
 
 def log_turn(log, payload):

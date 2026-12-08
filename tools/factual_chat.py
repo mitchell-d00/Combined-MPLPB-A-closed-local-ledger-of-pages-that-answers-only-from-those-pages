@@ -6,7 +6,7 @@ VERSION = 'strict-factual-chat-v1'
 
 
 def handle(app, data, session, message, corpus, profile):
-    if re.match(r'^(?:topic|search|find|import|remember|forget|clear|load|library|reference|dictionary|synonyms|thesaurus)\b', message.strip(), re.I):
+    if re.match(r'^(?:(?:topic|search|find|import|remember|forget|clear|load|reference|dictionary|synonyms|thesaurus)\b|library (?:choose|choices)\b)', message.strip(), re.I):
         return None
     environment = session.get('environment')
     if data.get('default_chat') and not environment:

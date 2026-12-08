@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `9685074a10928cedf77b530c490c69d1e5a4f3e6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b05b82e53cfe485677f798e702f4baf5fdae269eee1fd2f0d23ff568f0a747b3`.
+Base commit: `ef05ebac11e51292644b69714da750b84bd15075` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `c5e8092c48d5351a8bf9a6964a58c0201336c9a3e0089ee9fe0d78660c257388`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,8 +19,8 @@ Let’s do that — Note0085 / conversation-rewrite-01
 
 ### Implemented scope
 
-- Apply only RETEST-PLAN corrections: genuinely restricted original-question fixture, genuinely ambiguous filler-name fixture, retained prepared source ledgers, explicit chat-command preservation.
-- Native source/verification rules unchanged; finite interpretation implementation same as first candidate except command guard.
+- Repair observed shared-chat title-slot seam for newly normalized native field contracts; preserve explicit topic/browse behavior and forward final native proof.
+- Refine explicit library-command guard so a plain library field fragment stays a factual request.
 
 ### Validation recorded
 
@@ -32,6 +32,8 @@ Let’s do that — Note0085 / conversation-rewrite-01
 - New runtime files compile. No candidate qualification or new test execution yet.
 - First candidate extracted qualification35/36,23/23,fresh24/24,development8/9,chat7/7; combined unit51/53. Original results retained.
 - No corrected retest executed yet. First candidate scores and unit51/53 retained.
+- Separate ef05 replay35/36,23/23,24/24,development9/9,chat7/7 and54/54 units; exact prepared ledger bytes retained.
+- Additional direct shared-caller first diagnostic KeyError title retained; new focused seam controls not yet executed.
 
 ### Limitations and blocked checks
 

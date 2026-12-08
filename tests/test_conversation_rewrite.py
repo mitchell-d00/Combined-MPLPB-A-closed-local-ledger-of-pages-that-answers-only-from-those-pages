@@ -149,6 +149,25 @@ class ConversationRewriteTests(unittest.TestCase):
         with patch.object(app, 'query', side_effect=AssertionError('command must stay in its existing route')):
             self.assertIsNone(factual_chat.handle(app, {}, {}, 'topic Crescent Museum closing time', 'custom', 'internal'))
 
+    def test_shared_chat_caller_accepts_field_proof_without_inventing_topic_memory(self):
+        from tools import chat_logic
+        app = App(topic_base=self.base / 'topics')
+        app.corpora['custom'] = ('Qualification', self.root)
+        response = chat_logic.turn(app, 'custom', self.root, 'internal', 'When does Crescent Museum close?', None)
+        self.assertEqual(response['kind'], 'return')
+        self.assertEqual(response['message'], 'Closing time: 18:45.')
+        self.assertIsNone(response['context'])
+        checked = validate_response(app, response, 'internal', 'custom', response['message'])
+        self.assertEqual(checked['response_validation']['status'], 'checked')
+
+    def test_library_field_fragment_is_not_an_explicit_library_command(self):
+        app = App(topic_base=self.base / 'topics')
+        app.corpora['custom'] = ('Qualification', self.root)
+        self.page('Crescent Library', 'Closing time: 20:00.')
+        response = app.chat({'corpus': 'custom', 'message': 'library closing time'})['response']
+        self.assertEqual(response['kind'], 'return')
+        self.assertEqual(response['message'], 'Closing time: 20:00.')
+
     def test_external_delivery_restrictions_still_apply(self):
         root = self.base / 'unknown'
         L.write(root, title='Pine Hall', scope='Pine Hall', origin='machine', owner='unknown',
