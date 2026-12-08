@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `69a2fd4659666b8ac0021a8b76346e7d5f6f33a9` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `a4e12677c14f0aa46fdca98e87ecfca2a226377831ed3712a780252c45aa64bc`.
+Base commit: `96841ff74deeb06341eb35dc792ab62453212b0d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `8159d0c7581f4f5bedbabb90e5136a0683fb041afb906b56a8343d4a2e6dd98b`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,42 +15,13 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Betty — concise-cli-01
-
-Repository:
-https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
-
-Start from corrected main:
-a324775e92325b18e35d6f5230a435af5518a12d
-
-Goal: make ordinary CLI output easier to read. Keep essential results visible by default; move extended explanations and repeated disclaimers behind --verbose.
-
-Before editing:
-- Recover the current handoff and repository instructions.
-- Inspect existing CLI commands and freeze representative baseline outputs and expected behavior.
-- Create a separate task branch from the verified main.
-
-Preserve:
-- Answers, citations, ambiguity, refusal reasons and verification status.
-- JSON schemas and output, exit codes, source boundaries and native verification.
-- Existing command behavior and all original evidence.
-- All existing study and release holds, including #241, #182’s retained failure, original Journey 9’s stop and Journey 10 NOT_RUN.
-
-No model calls, new question interpretation, follow-up memory or unrelated changes.
-
-Test default and verbose output, JSON compatibility, supported answers, refusals, ambiguity and errors. Run the applicable regression checks. Keep first failures and corrected results separate.
-
-Use Mitchell’s configured Git identity. Betty is the role name in reports; never construct a GitHub email from it.
-
-Publish a draft PR with the current handoff, exact tested commit, retained results, evidence ZIP and SHA-256. Verify the published archive and member hashes. Record exact-head CI separately.
-
-Return a concise Betty report for Al, with the PR URL, evidence URL, full commit, ZIP path, SHA-256, outcomes and remaining blockers.
-
-Stop and report any required-check failure or technical blocker. No merge, release, deployment or additional task.
+Resume #273 with a documentation-only correction. Shorten or relocate the added README explanation to satisfy the existing limit; do not weaken the check. Include the conversation-guide status correction. Preserve the failed commit and logs, regenerate the handoff, and publish a separate corrected commit for fresh CI. Keep the CLI runtime unchanged. Return to Al when checks finish. All holds remain; no merge.
 
 ### Implemented scope
 
-- Add concise default text and --verbose to ask, candidates and narrate; retain exact native answers, sources and diagnostics.
+- Shorten the README example explanation to 179 lines and preserve its verbose and JSON guidance.
+- Record that #271 merged through #272 and separate the shipped status from historical qualification in the conversation guide.
+- Keep the CLI runtime unchanged and retain the first reporting commit, its required failure and original evidence.
 
 ### Validation recorded
 
@@ -58,15 +29,17 @@ Stop and report any required-check failure or technical blocker. No merge, relea
 - First candidate comparison preserved the expected change in the CLI source SHA carried by JSON; corrected comparisons verify the actual provenance pin.
 - Verified full tracked source archive at 69a2fd4659666b8ac0021a8b76346e7d5f6f33a9. Passed 222 assertions over 46 CLI invocations, 207 regression tests on the separate loopback-enabled run, and 20 installed console invocations. Tracked extracted bytes still matched after testing.
 - Original baseline, candidate comparison and regression failures are retained next to corrected results.
+- The first reporting head 96841ff74deeb06341eb35dc792ab62453212b0d failed hosted regression and archive-first at the existing README limit of fewer than 180 lines. The failed log and receipt were retained.
+- Local infrastructure and documentation checks passed for the correction. The CLI entry file still matches both the failed reporting head and the originally tested runtime.
 
 ### Limitations and blocked checks
 
-- No interpretation, model, verification, specialist, browser or source-policy behavior change. Original evidence and all holds remain.
-- The final evidence and handoff commit has its own hosted exact-head CI, observed separately from the locally tested source pin.
+- The original CLI results refer to tested source 69a2fd4659666b8ac0021a8b76346e7d5f6f33a9. The corrected reporting head receives fresh hosted CI.
+- All holds remain, including #241, #182's retained failure, the original Journey 9 stop and Journey 10 NOT_RUN. No merge, release, deployment or follow-on task.
 
 ### Next steps
 
-- Publish the evidence to one draft and verify the returned ZIP bytes and internal manifest. Record exact-head CI, then return the literal handoff to Al.
+- Verify the corrected evidence ZIP from draft #273, record the exact-head required CI and return the pinned handoff to Al.
 
 ## Use this ZIP in your repository
 
