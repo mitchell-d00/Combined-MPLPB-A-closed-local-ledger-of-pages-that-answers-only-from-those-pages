@@ -39,7 +39,21 @@ def validate_response(app, result, profile, corpus, approved_message):
             if not revalidate_lexical(result):errors.append('Dictionary sense or constrained wording changed.')
         except (ValueError,KeyError,OSError):errors.append('Dictionary evidence is unavailable.')
         checks.append('fresh dictionary sense and exact constrained rendering')
-    if result.get('procedure') or result.get('procedure_partial'):
+    if result.get('strict_question_proof'):
+        from mplpb_answers.pipeline import answer_query
+        try:
+            saved=result['reader']['answer_contract']
+            fresh=answer_query(app.root(result.get('source_corpus',corpus)),
+                               result['strict_question_proof']['question'],PROFILES[profile]).contract
+            keys=('kind','question','text','answer_supported','claims','sources','verification',
+                  'question_normalization','diagnostic')
+            if (any(saved.get(k)!=fresh.get(k) for k in keys)
+                    or result.get('message')!=approved_message):
+                errors.append('The factual question failed fresh native evidence or wording validation.')
+        except (ValueError,KeyError,OSError):
+            errors.append('The factual question source or interpretation is unavailable.')
+        checks.append('fresh whole-question native proof; interpretation is not evidence')
+    elif result.get('procedure') or result.get('procedure_partial'):
         if not PR.revalidate(app,result,profile): errors.append('Procedure constraints or generated wording changed.')
         checks.append('fresh procedure tags and exact constrained rendering')
     elif result.get('kind')=='return' and result.get('reader',{}).get('question'):

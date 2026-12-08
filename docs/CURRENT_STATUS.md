@@ -44,6 +44,13 @@ because no runnable native system was supplied; the public instruction arm
 was tested separately. That native-system label does not describe MPLPB's
 executed suites. [Comparison scope](PUBLIC_DESCRIPTION.md)
 
+**Language draft:** [#271](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/271)
+implements Note0085's finite question proposals and single-collection strict
+factual routing. Its prospective policy/fresh24 and unchanged baseline are
+separate frozen records. Candidate qualification is pending; this is not yet
+merged or deployed, and no general conversation claim is made.
+[Interpretation and source boundaries](CONVERSATION_REWRITE.md)
+
 ## How this summary stays current
 
 CI checks a recorded product-input snapshot and this summary's bytes through

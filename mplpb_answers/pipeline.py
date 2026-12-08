@@ -128,6 +128,9 @@ class QueryResult:
                 'partial_procedure_evidence', 'procedure_selection_needed', 'partial_documentary_evidence',
                 'compound_field_incomplete'} or self.contract['diagnostic'].get('stage') == 'bounded_records'):
             data.update(text=self.contract['text'], reason=self.contract['diagnostic']['message'])
+        if (self.contract.get('question_normalization', {}).get('version') == 'declared-conversation-rewrite-v1'
+                and self.contract['kind'] == 'conflict'):
+            data.update(kind='ambiguous', text=self.contract['text'], reason=self.contract['diagnostic']['message'])
         return data
 
 
@@ -175,6 +178,56 @@ def _competing_statements(strict, gate):
 
 
 def answer_query(root, question, profile=None, *, mode='strict', reader=None, min_confidence=0.8,
+                 max_passages=12, max_chars=8000, record_id=None, field=None, exact_value=None,
+                 as_of=None, relation_hops=None, source_hints=None, experience_graph=None):
+    """Preserve native results first; optional finite proposals still need native proof."""
+    kwargs = dict(mode=mode, reader=reader, min_confidence=min_confidence,
+                  max_passages=max_passages, max_chars=max_chars, record_id=record_id,
+                  field=field, exact_value=exact_value, as_of=as_of, relation_hops=relation_hops,
+                  source_hints=source_hints, experience_graph=experience_graph)
+    original = _answer_original(root, question, profile, **kwargs)
+    if (mode != 'strict' or any(v is not None for v in (record_id, field, exact_value, as_of,
+                                                       relation_hops, source_hints, experience_graph))
+            or original.contract['kind'] in {'supported_answer', 'partial_answer'}
+            or original.contract['kind'] == 'conflict' and original.contract['claims']
+            or original.contract['diagnostic']['code'] == 'source_changed'
+            or original.contract.get('question_normalization')):
+        return original
+    from . import conversation_rewrite as N
+    proposal = N.propose(root, question, profile)
+    if proposal is None:
+        return original
+    if proposal['status'] != 'proposed':
+        original.contract['question_normalization'] = proposal
+        return original
+    try:
+        rewritten = _answer_original(root, proposal['canonical_question'], profile,
+                                     mode='strict', reader=None, min_confidence=min_confidence,
+                                     max_passages=max_passages, max_chars=max_chars,
+                                     field=proposal['native_field_selector'])
+        allowed = {(r['path'], r['id'], r['hash']) for r in proposal['record_bindings']}
+        admitted = {(s['path'], s['id'], s['hash']) for s in rewritten.contract['sources']}
+        cited = {(c['path'], c['source_id'], c['hash']) for claim in rewritten.contract['claims']
+                 for c in claim.get('citations', [])}
+        stable = N.unchanged(root, question, profile, proposal) and admitted <= allowed and cited <= allowed
+    except (ValueError, OSError):
+        stable = False
+    if not stable:
+        result = _graph_withhold(original, 'source_changed',
+                                 'Eligible name/field bindings changed during interpretation; no rewritten evidence was accepted.')
+        result.contract['diagnostic'].update(stage='normalization_recheck', category='source_state_changed')
+        result.contract['question_normalization'] = {'version': N.VERSION,
+                'status': 'discarded_due_to_source_change', 'normalization_is_evidence': False,
+                'original_question': question}
+        return result
+    proposal['status'] = 'rewritten'
+    rewritten.contract['question_normalization'] = proposal
+    rewritten.contract['question'] = question
+    rewritten.strict.question = question
+    return rewritten
+
+
+def _answer_original(root, question, profile=None, *, mode='strict', reader=None, min_confidence=0.8,
                  max_passages=12, max_chars=8000, record_id=None, field=None, exact_value=None,
                  as_of=None, relation_hops=None, source_hints=None, experience_graph=None):
     if not isinstance(question,str) or not question.strip() or len(question)>4000:
