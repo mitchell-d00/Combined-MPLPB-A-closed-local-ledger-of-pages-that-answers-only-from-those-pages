@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `4a86a400898a0c1b1b31e77e70b1353e83dd9417` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b83c2ec824ef8126c2c051279db703b6d2684611e4b1bdef33009d82b6ac1132`.
+Base commit: `a0d52efa80e8b766fe5cac67c0760e3e2d37fb14` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `afe28b8b1abd5e96b111d8d086bafb275ae0444ae711db77d8c96d2d80bd874f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -22,12 +22,15 @@ Let’s do that — Note0085 / conversation-rewrite-01
 - Betty verifies assignment038426f8 packet and all11 source pins; reuses clean9B checkout on a new branch.
 - Freeze prospective whole-question policy,24-case visible same-operator fresh batch and plan before runtime changes.
 - Freeze complete baseline/candidate grading harness before any baseline or runtime edits.
+- Retain unchanged baseline from extracted a0d52e and prospectively distinguish lexical ambiguity from verified contradiction before implementation.
 
 ### Validation recorded
 
 - Assignment ZIP outer SHA/CRC/exact six-entry inventory and five member hashes verified.
 - Original prototype SHA verified;11 source pins at main292e643 verified.
 - No baseline or feature qualification executed; no runtime source changed.
+- Baseline external oracle14/36 and10/23 reproduced; structured13/36 and9/23; fresh8/24,development5/9,chat4/7.
+- Zero network calls; original source bytes unchanged.
 
 ### Limitations and blocked checks
 
