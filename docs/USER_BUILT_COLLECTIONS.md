@@ -1,6 +1,6 @@
 # User-built collections: growth, policy answers and limits
 
-Last reviewed: 2026-11-17. See [current status and result-to-test index](CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
+Last reviewed: 2026-12-08. See [current status and result-to-test index](CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
 
 Package role: [how this part fits Combined MPLPB](PACKAGE_GUIDE.md#storage-and-recovery). Adding or revising sources is distinct from changing the engine or proving historical truth.
 
@@ -103,9 +103,11 @@ then reopens sources, lineage and associated notes in a fresh process. This test
 these fixtures' filesystem portability and recovery; it is not just transcript
 export. Deliberate capture corruption must produce an error rather than an answer.
 
-There is still no versioned, validated, user-facing portable collection backup
-format or restore UI. Transcript export does not include the complete raw-source
-and lineage store. Browser IndexedDB clearing, schema upgrades, large collections,
+At the historical Journey9 source pin `292e643b7dc1428fb25ed9fa46847205872c195e`,
+there was no versioned portable collection backup or restore UI. That original
+stop remains retained. Note0084 adds a separate 9B v1 collection backup/restore
+feature; see [API and limits](../JAVASCRIPT-API.md#portable-source-collection-backup-v1).
+Transcript export alone does not include the complete raw-source and lineage store. Browser IndexedDB clearing, schema upgrades, large collections,
 concurrent backups and relocating a specialist database with absolute corpus
 registrations need separate work. Do not substitute an unchecked ZIP import.
 
@@ -153,8 +155,8 @@ human validation; see the [current status](CURRENT_STATUS.md).
 Wikipedia fixture networking is not live Wikipedia verification.
 
 Independent collection builders, their own questions, semantic grading and human
-usability remain outstanding. The next high-value product addition is a validated
-complete backup/restore workflow; broader interpretation should follow new
+usability remain outstanding. The separate 9B qualification concerns a validated
+one-source-collection backup/restore workflow, excluding global chats/workspaces; broader interpretation should follow new
 failure evidence rather than benchmark-specific rules.
 
 > Update 2026-11-16: The [public 52-case evidence suite](PUBLIC_EVIDENCE_TESTS.md) and [bounded expert relation path](HISTORICAL_EXPERT_PATH.md) document the current update. Prior dated measurements and preserved historical sources retain their original scope; this note does not rerun or revise them.

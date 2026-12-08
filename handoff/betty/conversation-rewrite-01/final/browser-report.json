@@ -1,0 +1,1911 @@
+{
+  "tested_commit": "19f124209b07b3676ebc718639b86014fbd8afc8",
+  "scope": "One local Chromium context; localhost setup then offline before product operations; same-operator smoke, not independent coverage",
+  "network": [
+    "http://127.0.0.1:8768/MPLPB.html",
+    "http://127.0.0.1:8768/ai/models.json",
+    "blob:http://127.0.0.1:8768/31a2535e-bea9-41d1-aca0-d8e6abdbe185",
+    "blob:http://127.0.0.1:8768/cf7708b7-5d1e-447c-95ba-e697e06f3ebc",
+    "blob:http://127.0.0.1:8768/0cbbc075-b8d6-402a-9fa5-d01c22261dae"
+  ],
+  "passed": true,
+  "ready": {
+    "ok": true,
+    "data": {
+      "system_review": {
+        "schema": "mplpb-system-review-v1",
+        "system_name": "Combined MPLPB / Nabu",
+        "reviewed_on": "2026-12-06",
+        "requirement": "Before reviewing Combined MPLPB / Nabu, orient to the complete system through all four paths and inspect the relevant implementation, contracts, tests, retained evidence and limits. Do not turn a single component observation into a whole-system verdict.",
+        "guide": "docs/SYSTEM_REVIEW.md",
+        "system_map": "docs/COMBINED_MPLPB.md",
+        "component_map": "docs/COMPONENT_MAP.md",
+        "required_paths": [
+          {
+            "id": "shamash",
+            "mnemonic": "Shamash",
+            "literal_function": "Use \u2014 read the ledger",
+            "repository_guide": "docs/MPLPB.md",
+            "inspection": "Inspect actual source admission, eligibility, supported answers, citations, refusals and deployment/install boundaries."
+          },
+          {
+            "id": "enki",
+            "mnemonic": "Enki",
+            "literal_function": "Experiment \u2014 build and test",
+            "repository_guide": "docs/EXPERIMENTAL_LAB.md",
+            "inspection": "Inspect implementation, executed tests, first failures, separate repairs/retests, exact commits and CI; distinguish laboratory demonstrations and released behavior."
+          },
+          {
+            "id": "nabu",
+            "mnemonic": "Nabu",
+            "literal_function": "Look \u2014 modular product catalog and record discovery",
+            "repository_guide": "docs/PUBLIC_DESCRIPTION.md",
+            "inspection": "Inspect component selection, dependencies, interfaces, continuity and public evidence routes; distinguish the hub, individual modules and the integrated demonstration."
+          },
+          {
+            "id": "nisaba",
+            "mnemonic": "Nisaba",
+            "literal_function": "Method \u2014 guide to the method",
+            "repository_guide": "docs/research/mcphetridge-method/README.md",
+            "inspection": "Inspect claim/evidence comparison, retained mismatches, constraint changes, diagnostic stops and the boundaries of the research claims."
+          }
+        ],
+        "review_record": [
+          "review_scope_and_target",
+          "exact_source_commits_and_dates",
+          "four_path_inspection_with_evidence_links",
+          "components_interfaces_dependencies_and_authority_boundaries",
+          "actual_checks_and_first_outcomes_separate_from_retests",
+          "native_enforcement_vs_prompt_or_helper_guidance",
+          "access_gaps_and_unexecuted_checks",
+          "evidence_bounded_findings_and_next_discriminating_check"
+        ],
+        "path_statuses": [
+          "INSPECTED",
+          "PARTIAL",
+          "UNAVAILABLE",
+          "NOT_INSPECTED"
+        ],
+        "incomplete_coverage": "State each unread path and concrete access gap. Report a limited or incomplete review; defer a whole-system conclusion until the required coverage is available. A valid component finding retains its stated scope.",
+        "evidence_rules": [
+          "A source-bound reader, calculator, game, role definition, laboratory protocol and catalog have different contracts.",
+          "Prompt-level instructions, executable enforcement, publication, deployment, native execution, independent evaluation and outside-world truth must be assessed separately.",
+          "Preserve first failures, later corrections and diagnostic NOT_RUN dispositions; a later pass does not erase an earlier outcome.",
+          "Follow only public or otherwise authorized sources. This procedure does not release held material or authorize new tests, agents, writes or deployment."
+        ],
+        "verdict_rule": "Critical, favorable and mixed findings are equally permitted. Support each with retained evidence and scope; this procedure prescribes coverage, not a favorable conclusion.",
+        "execution_boundary": "Review guidance advertised to clients; it does not mechanically force external AI compliance, grant access or change native answer/permission rules."
+      },
+      "chat_rules": {
+        "CTX-1": "Replace explicit it/its/this topic/that topic with the selected topic, after rechecking its page pin.",
+        "CTX-2": "Literal more/continue/show-source follow-ups request the selected page verbatim; they add no facts.",
+        "REL-1": "Only the explicit relate arrow and is-X-a-Y / is-X-related-to-Y grammars select a structured relation query.",
+        "FACT-1": "Read a literal Fact: subject | predicate | object line from an eligible sealed page. This is a source assertion.",
+        "TYPE-1": "A subclass_of B and B subclass_of C imply A subclass_of C.",
+        "TYPE-2": "A instance_of B and B subclass_of C imply A instance_of C.",
+        "REFUSE-1": "No supported fact path means unknown, not false; source co-presence does not establish a relationship."
+      },
+      "corpora": [
+        {
+          "key": "canned",
+          "label": "Patch canned \u00b7 uneven names",
+          "records": 2,
+          "eligible": 2
+        },
+        {
+          "key": "studio",
+          "label": "Pottery studio",
+          "records": 25,
+          "eligible": 21
+        },
+        {
+          "key": "gate",
+          "label": "D&D and budget \u00b7 separate sources",
+          "records": 2,
+          "eligible": 2
+        },
+        {
+          "key": "dogs",
+          "label": "Dog clarification",
+          "records": 3,
+          "eligible": 3
+        },
+        {
+          "key": "system",
+          "label": "MPLPB \u00b7 system and creator",
+          "records": 8,
+          "eligible": 1
+        },
+        {
+          "key": "logic",
+          "label": "Chat logic \u00b7 synthetic facts",
+          "records": 3,
+          "eligible": 3
+        },
+        {
+          "key": "reference",
+          "label": "Reference encyclopedia \u00b7 23 archived Wiki pages",
+          "records": 23,
+          "eligible": 23
+        }
+      ],
+      "profiles": [
+        "lab",
+        "internal",
+        "external"
+      ],
+      "collection_building": {
+        "pasted_import": "explicit user request",
+        "wikipedia_acquisition": "explicit search/import; browser automatic lookup only when enabled",
+        "general_web": "configured crawler and access token required",
+        "derived_views": "rebuilt from pinned sources; no new source authority",
+        "notes": "saved conversational declarations, not source evidence",
+        "interpretation_expansion": "requires a software update or explicitly configured assisted reader",
+        "self_modifying_code": false
+      },
+      "answer_capabilities": {
+        "strict": true,
+        "assisted_configured": false,
+        "assisted_experimental": true,
+        "automatic_model_download": false
+      },
+      "notice": "Local lexical retrieval. Source declarations are not authenticated authorship."
+    }
+  },
+  "api": {
+    "corpus": "mind-7f695f71c4254963bc17c93f5e5ce733",
+    "rows": [
+      {
+        "q": "Who is the director of Willow Gallery?",
+        "result": {
+          "reader": {
+            "kind": "return",
+            "question": "Who is the director of Willow Gallery?",
+            "profile": "internal",
+            "root": "/mplpb-browser-save-v1/collections/mind-7f695f71c4254963bc17c93f5e5ce733/combined",
+            "reason": "Exact source body field evidence; no inference from record identity.",
+            "id": null,
+            "path": null,
+            "hash": null,
+            "depth": null,
+            "text": "Director: Mira Vale.",
+            "candidates": [],
+            "known": [],
+            "unknown": [
+              "0001",
+              "director",
+              "fe8ab163f6b31777",
+              "record",
+              "web"
+            ],
+            "matched_on": "",
+            "withheld": [],
+            "set_aside": [],
+            "quarantined": 0,
+            "route": [],
+            "answer_support": {
+              "status": "unsupported",
+              "version": "statement-support-v4",
+              "spans": [],
+              "frame": {
+                "relation": "description",
+                "entity": "director for record web-fe8ab163f6b31777-0001",
+                "canonical": "what is director for record web-fe8ab163f6b31777-0001",
+                "statement": "(?:the )?director\\ for\\ record\\ web\\-fe8ab163f6b31777\\-0001 (?:is|are) (?P<value>.+)",
+                "negative_statement": "(?:the )?director\\ for\\ record\\ web\\-fe8ab163f6b31777\\-0001 (?:is|are) not (?P<value>.+)",
+                "time_constraint": "",
+                "polarity": "affirmative",
+                "version": "support-frames-v1",
+                "normalization_is_evidence": false
+              },
+              "reason": "No eligible body statement supports the complete question.",
+              "candidate_checks": [
+                {
+                  "id": "WEB-fe8ab163f6b31777-0001",
+                  "path": "web-fe8ab163f6b31777-0001.html",
+                  "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                  "status": "unsupported",
+                  "spans": [],
+                  "negative_spans": [],
+                  "unresolved_spans": [],
+                  "assertions": []
+                }
+              ],
+              "statement_conflict": false,
+              "code_sha256": {
+                "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+                "__main__.py": "1ae5129b54f1641fc953717f666c6c11fdafd7d2acd06905a93db4e04cf2efc7",
+                "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+                "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+                "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+                "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+                "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+                "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+                "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+                "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+                "conversation_rewrite.py": "68a87de775cb6fa76aebdc83f5a9e8f83f3c2b1098a83dd78ca1fbeeb21c2948",
+                "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+                "d6.py": "827b3bda13d2cc53d00a6aa25c3ba8e5cb50b2de0fd11d2378258a705319c96b",
+                "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+                "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+                "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+                "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+                "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+                "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+                "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+                "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+                "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+                "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+                "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+                "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+                "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+                "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+                "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+                "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+                "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+                "field_aliases.py": "2a2b1e997d02f8fed534e5ec4d555b3cfa40b6c6684d6176d88d8762b94c002a",
+                "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+                "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+                "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+                "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+                "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+                "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+                "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+                "ordinary_evidence.py": "252a1092ae8fc1fd09c9a42dbab075ba736d139f49b1704a8fa3924759c1d529",
+                "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+                "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+                "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+                "pipeline.py": "2741488254513f16d6106b06b9b1b9ceb7e3032a1ca03466f20d0fa010f69a8f",
+                "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+                "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+                "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+                "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+                "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+                "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+                "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+                "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+                "relation_graph.py": "58003ad19f3a1f58a3ee3746cac3cb9017e3162e4146fd5004374bf32c730adc",
+                "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+                "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+                "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+                "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+                "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+                "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+                "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+                "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+                "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+                "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+              }
+            },
+            "answer_contract": {
+              "schema": "answer-contract-v1",
+              "mode": "strict",
+              "question": "Who is the director of Willow Gallery?",
+              "kind": "supported_answer",
+              "answer_supported": true,
+              "text": "Director: Mira Vale.",
+              "claims": [
+                {
+                  "text": "Director: Mira Vale.",
+                  "qualifiers": [
+                    "Source-declared field; source truth is unverified."
+                  ],
+                  "citations": [
+                    {
+                      "field": "director",
+                      "value": "Mira Vale.",
+                      "quote": "Director: Mira Vale.",
+                      "source_id": "WEB-fe8ab163f6b31777-0001",
+                      "path": "web-fe8ab163f6b31777-0001.html",
+                      "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                      "body_start": 63,
+                      "body_end": 83,
+                      "start": 63,
+                      "end": 83,
+                      "stacked_field_suspected": false
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "clarification": "",
+              "confidence": null,
+              "confidence_calibrated": false,
+              "sources": [
+                {
+                  "id": "WEB-fe8ab163f6b31777-0001",
+                  "path": "web-fe8ab163f6b31777-0001.html",
+                  "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                  "title": "Willow Gallery",
+                  "origin": "machine",
+                  "origin_depth": 1,
+                  "scope": "Willow Gallery",
+                  "not_for": "",
+                  "derived_from": [],
+                  "supersedes": [],
+                  "evidence_roots": [
+                    "WEB-fe8ab163f6b31777-0001@sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325"
+                  ]
+                }
+              ],
+              "retrieval": {
+                "passages": [
+                  {
+                    "id": "sha256:5278cf9fccbd7c60a420016fa4b65346e367206edec80f57c6cc7d8957fb9ca9",
+                    "source_id": "WEB-fe8ab163f6b31777-0001",
+                    "path": "web-fe8ab163f6b31777-0001.html",
+                    "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                    "body_start": 0,
+                    "text": "Name: Willow Gallery\nOpening time: 09:15.\nClosing time: 18:30.\nDirector: Mira Vale.\nSource capture: {\"source_url\": \"https://example.org/willow\", \"title\": \"Willow Gallery\", \"observed_at\": \"2026-12-08T14:27:04.660999+00:00\", \"source_sha256\": \"75b9786a9db34ececead6e0344ab7629544871c537248f94b42d3513a64f1c5d\", \"text_sha256\": \"75b9786a9db34ececead6e0344ab7629544871c537248f94b42d3513a64f1c5d\", \"transport\": \"user-pasted-text\", \"authorship\": \"unknown\", \"notice\": \"Captured bytes, not verified truth or authorship. Pasted text is user-supplied, not a verified download.\", \"projection_version\": \"body-text-no-headings-v1\", \"body_text_sha256\": \"d04c585f36b136e4e357d985a57204163ac2449b99060a5bdbafed4f99bc4b90\"}",
+                    "body_projection": "body-text-no-headings-v1",
+                    "context_truncated": false,
+                    "retrieval_score": null
+                  }
+                ],
+                "sources": [
+                  {
+                    "id": "WEB-fe8ab163f6b31777-0001",
+                    "path": "web-fe8ab163f6b31777-0001.html",
+                    "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                    "title": "Willow Gallery",
+                    "origin": "machine",
+                    "origin_depth": 1,
+                    "scope": "Willow Gallery",
+                    "not_for": "",
+                    "derived_from": [],
+                    "supersedes": [],
+                    "evidence_roots": [
+                      "WEB-fe8ab163f6b31777-0001@sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325"
+                    ]
+                  }
+                ],
+                "eligible_pages": 1,
+                "total_passages": 1,
+                "search_complete": true,
+                "queries": [
+                  "What is the director for record WEB-fe8ab163f6b31777-0001?"
+                ],
+                "corpus_snapshot": "sha256:3b79c431ebd685118fb05ba8bf1bc414021982c866821b59e1c3847b553b4303",
+                "ranking": "exact-field-no-ranking-v1",
+                "exact_status": "exact",
+                "independence_verified": false,
+                "omitted_passages": 0,
+                "lineage_groups": [],
+                "field_passages": [
+                  {
+                    "field": "director",
+                    "value": "Mira Vale.",
+                    "quote": "Director: Mira Vale.",
+                    "source_id": "WEB-fe8ab163f6b31777-0001",
+                    "path": "web-fe8ab163f6b31777-0001.html",
+                    "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                    "body_start": 63,
+                    "body_end": 83,
+                    "start": 63,
+                    "end": 83,
+                    "stacked_field_suspected": false
+                  }
+                ],
+                "omitted_field_passages": 0
+              },
+              "verification": {
+                "structural": true,
+                "semantic": "bounded_explicit_field",
+                "truth_verified": false,
+                "independence_verified": false
+              },
+              "reader": null,
+              "trace": [],
+              "diagnostic": {
+                "code": "supported",
+                "stage": "strict",
+                "message": "Exact source body field evidence; no inference from record identity.",
+                "category": "source_support_established",
+                "corpus_answerability": "not_established",
+                "next_steps": [
+                  "Open the cited source and check its conditions and revision."
+                ]
+              },
+              "code_sha256": {
+                "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+                "__main__.py": "1ae5129b54f1641fc953717f666c6c11fdafd7d2acd06905a93db4e04cf2efc7",
+                "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+                "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+                "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+                "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+                "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+                "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+                "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+                "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+                "conversation_rewrite.py": "68a87de775cb6fa76aebdc83f5a9e8f83f3c2b1098a83dd78ca1fbeeb21c2948",
+                "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+                "d6.py": "827b3bda13d2cc53d00a6aa25c3ba8e5cb50b2de0fd11d2378258a705319c96b",
+                "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+                "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+                "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+                "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+                "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+                "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+                "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+                "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+                "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+                "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+                "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+                "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+                "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+                "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+                "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+                "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+                "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+                "field_aliases.py": "2a2b1e997d02f8fed534e5ec4d555b3cfa40b6c6684d6176d88d8762b94c002a",
+                "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+                "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+                "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+                "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+                "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+                "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+                "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+                "ordinary_evidence.py": "252a1092ae8fc1fd09c9a42dbab075ba736d139f49b1704a8fa3924759c1d529",
+                "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+                "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+                "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+                "pipeline.py": "2741488254513f16d6106b06b9b1b9ceb7e3032a1ca03466f20d0fa010f69a8f",
+                "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+                "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+                "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+                "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+                "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+                "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+                "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+                "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+                "relation_graph.py": "58003ad19f3a1f58a3ee3746cac3cb9017e3162e4146fd5004374bf32c730adc",
+                "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+                "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+                "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+                "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+                "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+                "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+                "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+                "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+                "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+                "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+              },
+              "passage_budget": {
+                "max_passages": 12,
+                "max_characters": 8000,
+                "distinct_citation_spans": 1,
+                "citation_characters": 20,
+                "blocked_atomic_claims": 0,
+                "deduplicated_before_charge": true
+              },
+              "source_assurance": {
+                "basis": "source_attributed_only",
+                "outside_world_confirmation_required": true,
+                "outside_world_truth": "not_established",
+                "authorship_authenticated": false,
+                "independence_verified": false,
+                "declared_evidence_root_count": 1,
+                "single_declared_root": true,
+                "notice": "Source support establishes what eligible ledger pages state. Outside-world confirmation is required before treating those statements as historical truth. MPLPB cannot detect a coherent false original without contrary evidence, authenticate arbitrary testimony, or establish general historical reconstruction from source integrity alone."
+              },
+              "question_normalization": {
+                "version": "declared-conversation-rewrite-v1",
+                "original_question": "Who is the director of Willow Gallery?",
+                "normalization_is_evidence": false,
+                "status": "rewritten",
+                "reason": "One complete declared interpretation; native field proof still required.",
+                "source_state": "sha256:028fdfa11e67884af46824141d6c9379dc8ad59392bccc06385bf9e72e635f23",
+                "resolved_policy_question": "who is director of Willow Gallery director",
+                "resolved_source_state": "sha256:028fdfa11e67884af46824141d6c9379dc8ad59392bccc06385bf9e72e635f23",
+                "canonical_question": "What is the director for record WEB-fe8ab163f6b31777-0001?",
+                "requested_fields": [
+                  "director"
+                ],
+                "entity": "Willow Gallery",
+                "record_bindings": [
+                  {
+                    "id": "WEB-fe8ab163f6b31777-0001",
+                    "path": "web-fe8ab163f6b31777-0001.html",
+                    "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325"
+                  }
+                ],
+                "rules": [
+                  "whole_question:who is director of {entity}"
+                ],
+                "native_field_selector": null
+              }
+            },
+            "answer_diagnostics": {
+              "code": "supported",
+              "stage": "strict",
+              "message": "Exact source body field evidence; no inference from record identity.",
+              "category": "source_support_established",
+              "corpus_answerability": "not_established",
+              "next_steps": [
+                "Open the cited source and check its conditions and revision."
+              ]
+            },
+            "answer_supported": true,
+            "citation": "WEB-fe8ab163f6b31777-0001@sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325"
+          },
+          "gate": {
+            "kind": "source_bundle",
+            "question": "What is the director for record WEB-fe8ab163f6b31777-0001?",
+            "profile": "internal",
+            "query_terms": [
+              "0001",
+              "director",
+              "fe8ab163f6b31777",
+              "record",
+              "web"
+            ],
+            "sources": [
+              {
+                "id": "WEB-fe8ab163f6b31777-0001",
+                "path": "web-fe8ab163f6b31777-0001.html",
+                "title": "Willow Gallery",
+                "origin": "machine",
+                "origin_depth": 1,
+                "owner": "unknown",
+                "updated": "2026-12-08T14:27Z",
+                "status": "current",
+                "declared_status": "current",
+                "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                "derived_from": [],
+                "supersedes": [],
+                "ratified_by": "",
+                "location": "local",
+                "scope": "Willow Gallery",
+                "when_to_use": "",
+                "not_for": "",
+                "text": "Willow Gallery\nName: Willow Gallery\nOpening time: 09:15.\nClosing time: 18:30.\nDirector: Mira Vale.\nSource capture: {\"source_url\": \"https://example.org/willow\", \"title\": \"Willow Gallery\", \"observed_at\": \"2026-12-08T14:27:04.660999+00:00\", \"source_sha256\": \"75b9786a9db34ececead6e0344ab7629544871c537248f94b42d3513a64f1c5d\", \"text_sha256\": \"75b9786a9db34ececead6e0344ab7629544871c537248f94b42d3513a64f1c5d\", \"transport\": \"user-pasted-text\", \"authorship\": \"unknown\", \"notice\": \"Captured bytes, not verified truth or authorship. Pasted text is user-supplied, not a verified download.\", \"projection_version\": \"body-text-no-headings-v1\", \"body_text_sha256\": \"d04c585f36b136e4e357d985a57204163ac2449b99060a5bdbafed4f99bc4b90\"}",
+                "matched_terms": [
+                  "director"
+                ],
+                "scope_terms": [],
+                "prose_only_terms": [
+                  "director"
+                ],
+                "unmatched_terms": [
+                  "0001",
+                  "fe8ab163f6b31777",
+                  "record",
+                  "web"
+                ],
+                "matches_every_query_term": false,
+                "ancestry": [],
+                "evidence_basis": {
+                  "delivery": "verbatim_page_text",
+                  "content_truth_verified": false,
+                  "original_claim_basis": "not_encoded_by_legacy_page_format"
+                },
+                "recheck_conditions": [
+                  "source changes",
+                  "dependency is superseded or retired",
+                  "serving policy changes"
+                ],
+                "verification": {
+                  "hash_intact": true,
+                  "lineage_pinned": true,
+                  "origin_explicit": true,
+                  "authorship_authenticated": false
+                },
+                "source_authorship": {
+                  "status": "unknown",
+                  "verified": false,
+                  "notice": "Who made this source is unknown. A person can supply a source attribution for review."
+                }
+              }
+            ],
+            "term_sources": {
+              "0001": [],
+              "director": [
+                "WEB-fe8ab163f6b31777-0001"
+              ],
+              "fe8ab163f6b31777": [],
+              "record": [],
+              "web": []
+            },
+            "unmatched_terms": [
+              "0001",
+              "fe8ab163f6b31777",
+              "record",
+              "web"
+            ],
+            "lexical_coverage": "partial",
+            "excluded": [],
+            "query_flags": [],
+            "policy": {
+              "gate_version": 2,
+              "mode": "separate_lexical_sources",
+              "max_depth": 1,
+              "prose": true,
+              "not_for": true,
+              "enforce_sealed_external_policy": true,
+              "synthesize": false,
+              "follow_pointers": false,
+              "require_current_dependencies": true,
+              "serving_view": {
+                "as_of": null,
+                "field": "director"
+              },
+              "settings_hash": "sha256:2412d2f488d3a62b65c1ddbffee2bae818994924372bc1f68f5d667689999758"
+            },
+            "corpus_snapshot": "sha256:3b79c431ebd685118fb05ba8bf1bc414021982c866821b59e1c3847b553b4303",
+            "shared_lineage": [],
+            "evidence_status": "retrieved_pages_not_truth_certification",
+            "relationship_status": "not_established_by_retrieval",
+            "answer_synthesized": false,
+            "authorship_authenticated": false,
+            "notice": "Each source is presented separately. Complete lexical coverage means the requested words occur across sources, not that a page answers the question or that separate facts are related. Origin and owner are page declarations, not authenticated identities."
+          },
+          "live_verified_by_this_query": false
+        }
+      },
+      {
+        "q": "When does Willow Gallery close?",
+        "result": {
+          "reader": {
+            "kind": "return",
+            "question": "When does Willow Gallery close?",
+            "profile": "internal",
+            "root": "/mplpb-browser-save-v1/collections/mind-7f695f71c4254963bc17c93f5e5ce733/combined",
+            "reason": "Exact source body field evidence; no inference from record identity.",
+            "id": null,
+            "path": null,
+            "hash": null,
+            "depth": null,
+            "text": "Closing time: 18:30.",
+            "candidates": [],
+            "known": [],
+            "unknown": [
+              "0001",
+              "closing",
+              "fe8ab163f6b31777",
+              "record",
+              "time",
+              "web"
+            ],
+            "matched_on": "",
+            "withheld": [],
+            "set_aside": [],
+            "quarantined": 0,
+            "route": [],
+            "answer_support": {
+              "status": "unsupported",
+              "version": "statement-support-v4",
+              "spans": [],
+              "frame": {
+                "relation": "description",
+                "entity": "closing time for record web-fe8ab163f6b31777-0001",
+                "canonical": "what is closing time for record web-fe8ab163f6b31777-0001",
+                "statement": "(?:the )?closing\\ time\\ for\\ record\\ web\\-fe8ab163f6b31777\\-0001 (?:is|are) (?P<value>.+)",
+                "negative_statement": "(?:the )?closing\\ time\\ for\\ record\\ web\\-fe8ab163f6b31777\\-0001 (?:is|are) not (?P<value>.+)",
+                "time_constraint": "",
+                "polarity": "affirmative",
+                "version": "support-frames-v1",
+                "normalization_is_evidence": false
+              },
+              "reason": "No eligible body statement supports the complete question.",
+              "candidate_checks": [
+                {
+                  "id": "WEB-fe8ab163f6b31777-0001",
+                  "path": "web-fe8ab163f6b31777-0001.html",
+                  "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                  "status": "unsupported",
+                  "spans": [],
+                  "negative_spans": [],
+                  "unresolved_spans": [],
+                  "assertions": []
+                }
+              ],
+              "statement_conflict": false,
+              "code_sha256": {
+                "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+                "__main__.py": "1ae5129b54f1641fc953717f666c6c11fdafd7d2acd06905a93db4e04cf2efc7",
+                "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+                "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+                "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+                "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+                "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+                "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+                "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+                "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+                "conversation_rewrite.py": "68a87de775cb6fa76aebdc83f5a9e8f83f3c2b1098a83dd78ca1fbeeb21c2948",
+                "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+                "d6.py": "827b3bda13d2cc53d00a6aa25c3ba8e5cb50b2de0fd11d2378258a705319c96b",
+                "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+                "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+                "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+                "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+                "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+                "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+                "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+                "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+                "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+                "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+                "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+                "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+                "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+                "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+                "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+                "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+                "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+                "field_aliases.py": "2a2b1e997d02f8fed534e5ec4d555b3cfa40b6c6684d6176d88d8762b94c002a",
+                "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+                "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+                "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+                "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+                "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+                "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+                "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+                "ordinary_evidence.py": "252a1092ae8fc1fd09c9a42dbab075ba736d139f49b1704a8fa3924759c1d529",
+                "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+                "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+                "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+                "pipeline.py": "2741488254513f16d6106b06b9b1b9ceb7e3032a1ca03466f20d0fa010f69a8f",
+                "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+                "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+                "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+                "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+                "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+                "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+                "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+                "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+                "relation_graph.py": "58003ad19f3a1f58a3ee3746cac3cb9017e3162e4146fd5004374bf32c730adc",
+                "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+                "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+                "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+                "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+                "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+                "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+                "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+                "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+                "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+                "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+              }
+            },
+            "answer_contract": {
+              "schema": "answer-contract-v1",
+              "mode": "strict",
+              "question": "When does Willow Gallery close?",
+              "kind": "supported_answer",
+              "answer_supported": true,
+              "text": "Closing time: 18:30.",
+              "claims": [
+                {
+                  "text": "Closing time: 18:30.",
+                  "qualifiers": [
+                    "Source-declared field; source truth is unverified."
+                  ],
+                  "citations": [
+                    {
+                      "field": "closing time",
+                      "value": "18:30.",
+                      "quote": "Closing time: 18:30.",
+                      "source_id": "WEB-fe8ab163f6b31777-0001",
+                      "path": "web-fe8ab163f6b31777-0001.html",
+                      "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                      "body_start": 42,
+                      "body_end": 62,
+                      "start": 42,
+                      "end": 62,
+                      "stacked_field_suspected": false
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "clarification": "",
+              "confidence": null,
+              "confidence_calibrated": false,
+              "sources": [
+                {
+                  "id": "WEB-fe8ab163f6b31777-0001",
+                  "path": "web-fe8ab163f6b31777-0001.html",
+                  "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                  "title": "Willow Gallery",
+                  "origin": "machine",
+                  "origin_depth": 1,
+                  "scope": "Willow Gallery",
+                  "not_for": "",
+                  "derived_from": [],
+                  "supersedes": [],
+                  "evidence_roots": [
+                    "WEB-fe8ab163f6b31777-0001@sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325"
+                  ]
+                }
+              ],
+              "retrieval": {
+                "passages": [
+                  {
+                    "id": "sha256:5278cf9fccbd7c60a420016fa4b65346e367206edec80f57c6cc7d8957fb9ca9",
+                    "source_id": "WEB-fe8ab163f6b31777-0001",
+                    "path": "web-fe8ab163f6b31777-0001.html",
+                    "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                    "body_start": 0,
+                    "text": "Name: Willow Gallery\nOpening time: 09:15.\nClosing time: 18:30.\nDirector: Mira Vale.\nSource capture: {\"source_url\": \"https://example.org/willow\", \"title\": \"Willow Gallery\", \"observed_at\": \"2026-12-08T14:27:04.660999+00:00\", \"source_sha256\": \"75b9786a9db34ececead6e0344ab7629544871c537248f94b42d3513a64f1c5d\", \"text_sha256\": \"75b9786a9db34ececead6e0344ab7629544871c537248f94b42d3513a64f1c5d\", \"transport\": \"user-pasted-text\", \"authorship\": \"unknown\", \"notice\": \"Captured bytes, not verified truth or authorship. Pasted text is user-supplied, not a verified download.\", \"projection_version\": \"body-text-no-headings-v1\", \"body_text_sha256\": \"d04c585f36b136e4e357d985a57204163ac2449b99060a5bdbafed4f99bc4b90\"}",
+                    "body_projection": "body-text-no-headings-v1",
+                    "context_truncated": false,
+                    "retrieval_score": null
+                  }
+                ],
+                "sources": [
+                  {
+                    "id": "WEB-fe8ab163f6b31777-0001",
+                    "path": "web-fe8ab163f6b31777-0001.html",
+                    "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                    "title": "Willow Gallery",
+                    "origin": "machine",
+                    "origin_depth": 1,
+                    "scope": "Willow Gallery",
+                    "not_for": "",
+                    "derived_from": [],
+                    "supersedes": [],
+                    "evidence_roots": [
+                      "WEB-fe8ab163f6b31777-0001@sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325"
+                    ]
+                  }
+                ],
+                "eligible_pages": 1,
+                "total_passages": 1,
+                "search_complete": true,
+                "queries": [
+                  "What is the closing time for record WEB-fe8ab163f6b31777-0001?"
+                ],
+                "corpus_snapshot": "sha256:3b79c431ebd685118fb05ba8bf1bc414021982c866821b59e1c3847b553b4303",
+                "ranking": "exact-field-no-ranking-v1",
+                "exact_status": "exact",
+                "independence_verified": false,
+                "omitted_passages": 0,
+                "lineage_groups": [],
+                "field_passages": [
+                  {
+                    "field": "closing time",
+                    "value": "18:30.",
+                    "quote": "Closing time: 18:30.",
+                    "source_id": "WEB-fe8ab163f6b31777-0001",
+                    "path": "web-fe8ab163f6b31777-0001.html",
+                    "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                    "body_start": 42,
+                    "body_end": 62,
+                    "start": 42,
+                    "end": 62,
+                    "stacked_field_suspected": false
+                  }
+                ],
+                "omitted_field_passages": 0
+              },
+              "verification": {
+                "structural": true,
+                "semantic": "bounded_explicit_field",
+                "truth_verified": false,
+                "independence_verified": false
+              },
+              "reader": null,
+              "trace": [],
+              "diagnostic": {
+                "code": "supported",
+                "stage": "strict",
+                "message": "Exact source body field evidence; no inference from record identity.",
+                "category": "source_support_established",
+                "corpus_answerability": "not_established",
+                "next_steps": [
+                  "Open the cited source and check its conditions and revision."
+                ]
+              },
+              "code_sha256": {
+                "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+                "__main__.py": "1ae5129b54f1641fc953717f666c6c11fdafd7d2acd06905a93db4e04cf2efc7",
+                "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+                "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+                "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+                "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+                "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+                "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+                "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+                "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+                "conversation_rewrite.py": "68a87de775cb6fa76aebdc83f5a9e8f83f3c2b1098a83dd78ca1fbeeb21c2948",
+                "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+                "d6.py": "827b3bda13d2cc53d00a6aa25c3ba8e5cb50b2de0fd11d2378258a705319c96b",
+                "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+                "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+                "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+                "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+                "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+                "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+                "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+                "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+                "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+                "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+                "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+                "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+                "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+                "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+                "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+                "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+                "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+                "field_aliases.py": "2a2b1e997d02f8fed534e5ec4d555b3cfa40b6c6684d6176d88d8762b94c002a",
+                "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+                "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+                "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+                "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+                "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+                "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+                "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+                "ordinary_evidence.py": "252a1092ae8fc1fd09c9a42dbab075ba736d139f49b1704a8fa3924759c1d529",
+                "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+                "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+                "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+                "pipeline.py": "2741488254513f16d6106b06b9b1b9ceb7e3032a1ca03466f20d0fa010f69a8f",
+                "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+                "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+                "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+                "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+                "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+                "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+                "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+                "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+                "relation_graph.py": "58003ad19f3a1f58a3ee3746cac3cb9017e3162e4146fd5004374bf32c730adc",
+                "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+                "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+                "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+                "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+                "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+                "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+                "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+                "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+                "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+                "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+              },
+              "passage_budget": {
+                "max_passages": 12,
+                "max_characters": 8000,
+                "distinct_citation_spans": 1,
+                "citation_characters": 20,
+                "blocked_atomic_claims": 0,
+                "deduplicated_before_charge": true
+              },
+              "source_assurance": {
+                "basis": "source_attributed_only",
+                "outside_world_confirmation_required": true,
+                "outside_world_truth": "not_established",
+                "authorship_authenticated": false,
+                "independence_verified": false,
+                "declared_evidence_root_count": 1,
+                "single_declared_root": true,
+                "notice": "Source support establishes what eligible ledger pages state. Outside-world confirmation is required before treating those statements as historical truth. MPLPB cannot detect a coherent false original without contrary evidence, authenticate arbitrary testimony, or establish general historical reconstruction from source integrity alone."
+              },
+              "question_normalization": {
+                "version": "declared-conversation-rewrite-v1",
+                "original_question": "When does Willow Gallery close?",
+                "normalization_is_evidence": false,
+                "status": "rewritten",
+                "reason": "One complete declared interpretation; native field proof still required.",
+                "source_state": "sha256:028fdfa11e67884af46824141d6c9379dc8ad59392bccc06385bf9e72e635f23",
+                "resolved_policy_question": "when does Willow Gallery close closing time",
+                "resolved_source_state": "sha256:028fdfa11e67884af46824141d6c9379dc8ad59392bccc06385bf9e72e635f23",
+                "canonical_question": "What is the closing time for record WEB-fe8ab163f6b31777-0001?",
+                "requested_fields": [
+                  "closing time"
+                ],
+                "entity": "Willow Gallery",
+                "record_bindings": [
+                  {
+                    "id": "WEB-fe8ab163f6b31777-0001",
+                    "path": "web-fe8ab163f6b31777-0001.html",
+                    "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325"
+                  }
+                ],
+                "rules": [
+                  "whole_question:when does {entity} close"
+                ],
+                "native_field_selector": null
+              }
+            },
+            "answer_diagnostics": {
+              "code": "supported",
+              "stage": "strict",
+              "message": "Exact source body field evidence; no inference from record identity.",
+              "category": "source_support_established",
+              "corpus_answerability": "not_established",
+              "next_steps": [
+                "Open the cited source and check its conditions and revision."
+              ]
+            },
+            "answer_supported": true,
+            "citation": "WEB-fe8ab163f6b31777-0001@sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325"
+          },
+          "gate": {
+            "kind": "source_bundle",
+            "question": "What is the closing time for record WEB-fe8ab163f6b31777-0001?",
+            "profile": "internal",
+            "query_terms": [
+              "0001",
+              "clos",
+              "fe8ab163f6b31777",
+              "record",
+              "tim",
+              "web"
+            ],
+            "sources": [
+              {
+                "id": "WEB-fe8ab163f6b31777-0001",
+                "path": "web-fe8ab163f6b31777-0001.html",
+                "title": "Willow Gallery",
+                "origin": "machine",
+                "origin_depth": 1,
+                "owner": "unknown",
+                "updated": "2026-12-08T14:27Z",
+                "status": "current",
+                "declared_status": "current",
+                "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                "derived_from": [],
+                "supersedes": [],
+                "ratified_by": "",
+                "location": "local",
+                "scope": "Willow Gallery",
+                "when_to_use": "",
+                "not_for": "",
+                "text": "Willow Gallery\nName: Willow Gallery\nOpening time: 09:15.\nClosing time: 18:30.\nDirector: Mira Vale.\nSource capture: {\"source_url\": \"https://example.org/willow\", \"title\": \"Willow Gallery\", \"observed_at\": \"2026-12-08T14:27:04.660999+00:00\", \"source_sha256\": \"75b9786a9db34ececead6e0344ab7629544871c537248f94b42d3513a64f1c5d\", \"text_sha256\": \"75b9786a9db34ececead6e0344ab7629544871c537248f94b42d3513a64f1c5d\", \"transport\": \"user-pasted-text\", \"authorship\": \"unknown\", \"notice\": \"Captured bytes, not verified truth or authorship. Pasted text is user-supplied, not a verified download.\", \"projection_version\": \"body-text-no-headings-v1\", \"body_text_sha256\": \"d04c585f36b136e4e357d985a57204163ac2449b99060a5bdbafed4f99bc4b90\"}",
+                "matched_terms": [
+                  "clos",
+                  "tim"
+                ],
+                "scope_terms": [],
+                "prose_only_terms": [
+                  "clos",
+                  "tim"
+                ],
+                "unmatched_terms": [
+                  "0001",
+                  "fe8ab163f6b31777",
+                  "record",
+                  "web"
+                ],
+                "matches_every_query_term": false,
+                "ancestry": [],
+                "evidence_basis": {
+                  "delivery": "verbatim_page_text",
+                  "content_truth_verified": false,
+                  "original_claim_basis": "not_encoded_by_legacy_page_format"
+                },
+                "recheck_conditions": [
+                  "source changes",
+                  "dependency is superseded or retired",
+                  "serving policy changes"
+                ],
+                "verification": {
+                  "hash_intact": true,
+                  "lineage_pinned": true,
+                  "origin_explicit": true,
+                  "authorship_authenticated": false
+                },
+                "source_authorship": {
+                  "status": "unknown",
+                  "verified": false,
+                  "notice": "Who made this source is unknown. A person can supply a source attribution for review."
+                }
+              }
+            ],
+            "term_sources": {
+              "0001": [],
+              "clos": [
+                "WEB-fe8ab163f6b31777-0001"
+              ],
+              "fe8ab163f6b31777": [],
+              "record": [],
+              "tim": [
+                "WEB-fe8ab163f6b31777-0001"
+              ],
+              "web": []
+            },
+            "unmatched_terms": [
+              "0001",
+              "fe8ab163f6b31777",
+              "record",
+              "web"
+            ],
+            "lexical_coverage": "partial",
+            "excluded": [],
+            "query_flags": [],
+            "policy": {
+              "gate_version": 2,
+              "mode": "separate_lexical_sources",
+              "max_depth": 1,
+              "prose": true,
+              "not_for": true,
+              "enforce_sealed_external_policy": true,
+              "synthesize": false,
+              "follow_pointers": false,
+              "require_current_dependencies": true,
+              "serving_view": {
+                "as_of": null,
+                "field": "closing time"
+              },
+              "settings_hash": "sha256:3f6e598594ec607db0e0c0cd39c59d5a1c4e703597a4d4798ae154ceb8f85fe0"
+            },
+            "corpus_snapshot": "sha256:3b79c431ebd685118fb05ba8bf1bc414021982c866821b59e1c3847b553b4303",
+            "shared_lineage": [],
+            "evidence_status": "retrieved_pages_not_truth_certification",
+            "relationship_status": "not_established_by_retrieval",
+            "answer_synthesized": false,
+            "authorship_authenticated": false,
+            "notice": "Each source is presented separately. Complete lexical coverage means the requested words occur across sources, not that a page answers the question or that separate facts are related. Origin and owner are page declarations, not authenticated identities."
+          },
+          "live_verified_by_this_query": false
+        }
+      },
+      {
+        "q": "Opening hours for Willow Gallery?",
+        "result": {
+          "reader": {
+            "kind": "return",
+            "question": "Opening hours for Willow Gallery?",
+            "profile": "internal",
+            "root": "/mplpb-browser-save-v1/collections/mind-7f695f71c4254963bc17c93f5e5ce733/combined",
+            "reason": "Both source fields were verified.",
+            "id": null,
+            "path": null,
+            "hash": null,
+            "depth": null,
+            "text": "Opening time: 09:15.\nClosing time: 18:30.",
+            "candidates": [],
+            "known": [],
+            "unknown": [
+              "0001",
+              "closing",
+              "fe8ab163f6b31777",
+              "opening",
+              "record",
+              "time",
+              "web"
+            ],
+            "matched_on": "",
+            "withheld": [],
+            "set_aside": [],
+            "quarantined": 0,
+            "route": [],
+            "answer_support": {
+              "status": "unsupported",
+              "version": "statement-support-v4",
+              "spans": [],
+              "frame": {
+                "relation": "description",
+                "entity": "opening time and closing time for record web-fe8ab163f6b31777-0001",
+                "canonical": "what is opening time and closing time for record web-fe8ab163f6b31777-0001",
+                "statement": "(?:the )?opening\\ time\\ and\\ closing\\ time\\ for\\ record\\ web\\-fe8ab163f6b31777\\-0001 (?:is|are) (?P<value>.+)",
+                "negative_statement": "(?:the )?opening\\ time\\ and\\ closing\\ time\\ for\\ record\\ web\\-fe8ab163f6b31777\\-0001 (?:is|are) not (?P<value>.+)",
+                "time_constraint": "",
+                "polarity": "affirmative",
+                "version": "support-frames-v1",
+                "normalization_is_evidence": false
+              },
+              "reason": "No eligible body statement supports the complete question.",
+              "candidate_checks": [
+                {
+                  "id": "WEB-fe8ab163f6b31777-0001",
+                  "path": "web-fe8ab163f6b31777-0001.html",
+                  "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                  "status": "unsupported",
+                  "spans": [],
+                  "negative_spans": [],
+                  "unresolved_spans": [],
+                  "assertions": []
+                }
+              ],
+              "statement_conflict": false,
+              "code_sha256": {
+                "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+                "__main__.py": "1ae5129b54f1641fc953717f666c6c11fdafd7d2acd06905a93db4e04cf2efc7",
+                "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+                "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+                "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+                "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+                "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+                "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+                "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+                "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+                "conversation_rewrite.py": "68a87de775cb6fa76aebdc83f5a9e8f83f3c2b1098a83dd78ca1fbeeb21c2948",
+                "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+                "d6.py": "827b3bda13d2cc53d00a6aa25c3ba8e5cb50b2de0fd11d2378258a705319c96b",
+                "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+                "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+                "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+                "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+                "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+                "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+                "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+                "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+                "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+                "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+                "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+                "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+                "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+                "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+                "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+                "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+                "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+                "field_aliases.py": "2a2b1e997d02f8fed534e5ec4d555b3cfa40b6c6684d6176d88d8762b94c002a",
+                "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+                "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+                "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+                "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+                "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+                "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+                "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+                "ordinary_evidence.py": "252a1092ae8fc1fd09c9a42dbab075ba736d139f49b1704a8fa3924759c1d529",
+                "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+                "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+                "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+                "pipeline.py": "2741488254513f16d6106b06b9b1b9ceb7e3032a1ca03466f20d0fa010f69a8f",
+                "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+                "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+                "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+                "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+                "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+                "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+                "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+                "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+                "relation_graph.py": "58003ad19f3a1f58a3ee3746cac3cb9017e3162e4146fd5004374bf32c730adc",
+                "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+                "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+                "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+                "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+                "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+                "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+                "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+                "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+                "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+                "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+              }
+            },
+            "answer_contract": {
+              "schema": "answer-contract-v1",
+              "mode": "strict",
+              "question": "Opening hours for Willow Gallery?",
+              "kind": "supported_answer",
+              "answer_supported": true,
+              "text": "Opening time: 09:15.\nClosing time: 18:30.",
+              "claims": [
+                {
+                  "text": "Opening time: 09:15.",
+                  "qualifiers": [
+                    "Source-declared field; source truth is unverified."
+                  ],
+                  "citations": [
+                    {
+                      "field": "opening time",
+                      "value": "09:15.",
+                      "quote": "Opening time: 09:15.",
+                      "source_id": "WEB-fe8ab163f6b31777-0001",
+                      "path": "web-fe8ab163f6b31777-0001.html",
+                      "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                      "body_start": 21,
+                      "body_end": 41,
+                      "start": 21,
+                      "end": 41,
+                      "stacked_field_suspected": false
+                    }
+                  ]
+                },
+                {
+                  "text": "Closing time: 18:30.",
+                  "qualifiers": [
+                    "Source-declared field; source truth is unverified."
+                  ],
+                  "citations": [
+                    {
+                      "field": "closing time",
+                      "value": "18:30.",
+                      "quote": "Closing time: 18:30.",
+                      "source_id": "WEB-fe8ab163f6b31777-0001",
+                      "path": "web-fe8ab163f6b31777-0001.html",
+                      "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                      "body_start": 42,
+                      "body_end": 62,
+                      "start": 42,
+                      "end": 62,
+                      "stacked_field_suspected": false
+                    }
+                  ]
+                }
+              ],
+              "missing": [],
+              "clarification": "",
+              "confidence": null,
+              "confidence_calibrated": false,
+              "sources": [
+                {
+                  "id": "WEB-fe8ab163f6b31777-0001",
+                  "path": "web-fe8ab163f6b31777-0001.html",
+                  "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325"
+                }
+              ],
+              "retrieval": {},
+              "verification": {
+                "structural": true,
+                "semantic": "bounded_compound_fields",
+                "truth_verified": false,
+                "independence_verified": false
+              },
+              "reader": null,
+              "trace": [],
+              "diagnostic": {
+                "code": "supported",
+                "stage": "strict",
+                "message": "Both source fields were verified.",
+                "category": "source_support_established",
+                "corpus_answerability": "not_established",
+                "next_steps": [
+                  "Open the cited source and check its conditions and revision."
+                ]
+              },
+              "code_sha256": {
+                "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+                "__main__.py": "1ae5129b54f1641fc953717f666c6c11fdafd7d2acd06905a93db4e04cf2efc7",
+                "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+                "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+                "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+                "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+                "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+                "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+                "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+                "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+                "conversation_rewrite.py": "68a87de775cb6fa76aebdc83f5a9e8f83f3c2b1098a83dd78ca1fbeeb21c2948",
+                "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+                "d6.py": "827b3bda13d2cc53d00a6aa25c3ba8e5cb50b2de0fd11d2378258a705319c96b",
+                "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+                "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+                "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+                "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+                "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+                "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+                "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+                "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+                "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+                "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+                "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+                "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+                "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+                "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+                "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+                "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+                "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+                "field_aliases.py": "2a2b1e997d02f8fed534e5ec4d555b3cfa40b6c6684d6176d88d8762b94c002a",
+                "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+                "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+                "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+                "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+                "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+                "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+                "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+                "ordinary_evidence.py": "252a1092ae8fc1fd09c9a42dbab075ba736d139f49b1704a8fa3924759c1d529",
+                "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+                "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+                "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+                "pipeline.py": "2741488254513f16d6106b06b9b1b9ceb7e3032a1ca03466f20d0fa010f69a8f",
+                "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+                "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+                "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+                "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+                "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+                "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+                "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+                "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+                "relation_graph.py": "58003ad19f3a1f58a3ee3746cac3cb9017e3162e4146fd5004374bf32c730adc",
+                "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+                "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+                "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+                "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+                "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+                "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+                "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+                "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+                "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+                "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+              },
+              "question_parts": [
+                {
+                  "field": "opening time",
+                  "status": "verified",
+                  "diagnostic": {
+                    "code": "supported",
+                    "stage": "strict",
+                    "message": "Exact source body field evidence; no inference from record identity.",
+                    "category": "source_support_established",
+                    "corpus_answerability": "not_established",
+                    "next_steps": [
+                      "Open the cited source and check its conditions and revision."
+                    ]
+                  }
+                },
+                {
+                  "field": "closing time",
+                  "status": "verified",
+                  "diagnostic": {
+                    "code": "supported",
+                    "stage": "strict",
+                    "message": "Exact source body field evidence; no inference from record identity.",
+                    "category": "source_support_established",
+                    "corpus_answerability": "not_established",
+                    "next_steps": [
+                      "Open the cited source and check its conditions and revision."
+                    ]
+                  }
+                }
+              ],
+              "passage_budget": {
+                "max_passages": 12,
+                "max_characters": 8000,
+                "distinct_citation_spans": 2,
+                "citation_characters": 40,
+                "blocked_atomic_claims": 0,
+                "deduplicated_before_charge": true
+              },
+              "source_assurance": {
+                "basis": "source_attributed_only",
+                "outside_world_confirmation_required": true,
+                "outside_world_truth": "not_established",
+                "authorship_authenticated": false,
+                "independence_verified": false,
+                "declared_evidence_root_count": 1,
+                "single_declared_root": true,
+                "notice": "Source support establishes what eligible ledger pages state. Outside-world confirmation is required before treating those statements as historical truth. MPLPB cannot detect a coherent false original without contrary evidence, authenticate arbitrary testimony, or establish general historical reconstruction from source integrity alone."
+              },
+              "question_normalization": {
+                "version": "declared-conversation-rewrite-v1",
+                "original_question": "Opening hours for Willow Gallery?",
+                "normalization_is_evidence": false,
+                "status": "rewritten",
+                "reason": "One complete declared interpretation; native field proof still required.",
+                "source_state": "sha256:028fdfa11e67884af46824141d6c9379dc8ad59392bccc06385bf9e72e635f23",
+                "resolved_policy_question": "opening hours for Willow Gallery opening time closing time",
+                "resolved_source_state": "sha256:028fdfa11e67884af46824141d6c9379dc8ad59392bccc06385bf9e72e635f23",
+                "canonical_question": "What are opening time and closing time for record WEB-fe8ab163f6b31777-0001?",
+                "requested_fields": [
+                  "opening time",
+                  "closing time"
+                ],
+                "entity": "Willow Gallery",
+                "record_bindings": [
+                  {
+                    "id": "WEB-fe8ab163f6b31777-0001",
+                    "path": "web-fe8ab163f6b31777-0001.html",
+                    "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325"
+                  }
+                ],
+                "rules": [
+                  "whole_question:opening hours for {entity}"
+                ],
+                "native_field_selector": null
+              }
+            },
+            "answer_diagnostics": {
+              "code": "supported",
+              "stage": "strict",
+              "message": "Both source fields were verified.",
+              "category": "source_support_established",
+              "corpus_answerability": "not_established",
+              "next_steps": [
+                "Open the cited source and check its conditions and revision."
+              ]
+            },
+            "answer_supported": true,
+            "citation": "WEB-fe8ab163f6b31777-0001@sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325"
+          },
+          "gate": {
+            "kind": "source_bundle",
+            "question": "What are opening time and closing time for record WEB-fe8ab163f6b31777-0001?",
+            "profile": "internal",
+            "query_terms": [
+              "0001",
+              "clos",
+              "fe8ab163f6b31777",
+              "open",
+              "record",
+              "tim",
+              "web"
+            ],
+            "sources": [
+              {
+                "id": "WEB-fe8ab163f6b31777-0001",
+                "path": "web-fe8ab163f6b31777-0001.html",
+                "title": "Willow Gallery",
+                "origin": "machine",
+                "origin_depth": 1,
+                "owner": "unknown",
+                "updated": "2026-12-08T14:27Z",
+                "status": "current",
+                "declared_status": "current",
+                "hash": "sha256:c1dc9766a40d9d61d633cab72f7e805dee4300355d19deea525abc7c7993b325",
+                "derived_from": [],
+                "supersedes": [],
+                "ratified_by": "",
+                "location": "local",
+                "scope": "Willow Gallery",
+                "when_to_use": "",
+                "not_for": "",
+                "text": "Willow Gallery\nName: Willow Gallery\nOpening time: 09:15.\nClosing time: 18:30.\nDirector: Mira Vale.\nSource capture: {\"source_url\": \"https://example.org/willow\", \"title\": \"Willow Gallery\", \"observed_at\": \"2026-12-08T14:27:04.660999+00:00\", \"source_sha256\": \"75b9786a9db34ececead6e0344ab7629544871c537248f94b42d3513a64f1c5d\", \"text_sha256\": \"75b9786a9db34ececead6e0344ab7629544871c537248f94b42d3513a64f1c5d\", \"transport\": \"user-pasted-text\", \"authorship\": \"unknown\", \"notice\": \"Captured bytes, not verified truth or authorship. Pasted text is user-supplied, not a verified download.\", \"projection_version\": \"body-text-no-headings-v1\", \"body_text_sha256\": \"d04c585f36b136e4e357d985a57204163ac2449b99060a5bdbafed4f99bc4b90\"}",
+                "matched_terms": [
+                  "clos",
+                  "open",
+                  "tim"
+                ],
+                "scope_terms": [],
+                "prose_only_terms": [
+                  "clos",
+                  "open",
+                  "tim"
+                ],
+                "unmatched_terms": [
+                  "0001",
+                  "fe8ab163f6b31777",
+                  "record",
+                  "web"
+                ],
+                "matches_every_query_term": false,
+                "ancestry": [],
+                "evidence_basis": {
+                  "delivery": "verbatim_page_text",
+                  "content_truth_verified": false,
+                  "original_claim_basis": "not_encoded_by_legacy_page_format"
+                },
+                "recheck_conditions": [
+                  "source changes",
+                  "dependency is superseded or retired",
+                  "serving policy changes"
+                ],
+                "verification": {
+                  "hash_intact": true,
+                  "lineage_pinned": true,
+                  "origin_explicit": true,
+                  "authorship_authenticated": false
+                },
+                "source_authorship": {
+                  "status": "unknown",
+                  "verified": false,
+                  "notice": "Who made this source is unknown. A person can supply a source attribution for review."
+                }
+              }
+            ],
+            "term_sources": {
+              "0001": [],
+              "clos": [
+                "WEB-fe8ab163f6b31777-0001"
+              ],
+              "fe8ab163f6b31777": [],
+              "open": [
+                "WEB-fe8ab163f6b31777-0001"
+              ],
+              "record": [],
+              "tim": [
+                "WEB-fe8ab163f6b31777-0001"
+              ],
+              "web": []
+            },
+            "unmatched_terms": [
+              "0001",
+              "fe8ab163f6b31777",
+              "record",
+              "web"
+            ],
+            "lexical_coverage": "partial",
+            "excluded": [],
+            "query_flags": [],
+            "policy": {
+              "gate_version": 2,
+              "mode": "separate_lexical_sources",
+              "max_depth": 1,
+              "prose": true,
+              "not_for": true,
+              "enforce_sealed_external_policy": true,
+              "synthesize": false,
+              "follow_pointers": false,
+              "require_current_dependencies": true,
+              "settings_hash": "sha256:2b95571a707e2341b9dedc11b579a05bdd494cc4f4f2f13d1cac7e67a2beb03c"
+            },
+            "corpus_snapshot": "sha256:3b79c431ebd685118fb05ba8bf1bc414021982c866821b59e1c3847b553b4303",
+            "shared_lineage": [],
+            "evidence_status": "retrieved_pages_not_truth_certification",
+            "relationship_status": "not_established_by_retrieval",
+            "answer_synthesized": false,
+            "authorship_authenticated": false,
+            "notice": "Each source is presented separately. Complete lexical coverage means the requested words occur across sources, not that a page answers the question or that separate facts are related. Origin and owner are page declarations, not authenticated identities."
+          },
+          "live_verified_by_this_query": false
+        }
+      },
+      {
+        "q": "What is the capital of France?",
+        "result": {
+          "reader": {
+            "kind": "not_in_corpus",
+            "question": "What is the capital of France?",
+            "profile": "internal",
+            "root": "/mplpb-browser-save-v1/collections/mind-7f695f71c4254963bc17c93f5e5ce733/combined",
+            "reason": "No eligible body statement supports the complete question.",
+            "id": null,
+            "path": null,
+            "hash": null,
+            "depth": null,
+            "text": "",
+            "candidates": [],
+            "known": [],
+            "unknown": [
+              "capital",
+              "france"
+            ],
+            "matched_on": "",
+            "withheld": [],
+            "set_aside": [],
+            "quarantined": 0,
+            "route": [],
+            "answer_support": {
+              "status": "unsupported",
+              "version": "statement-support-v4",
+              "spans": [],
+              "frame": {
+                "relation": "description",
+                "entity": "capital of france",
+                "canonical": "what is capital of france",
+                "statement": "(?:the )?capital\\ of\\ france (?:is|are) (?P<value>.+)",
+                "negative_statement": "(?:the )?capital\\ of\\ france (?:is|are) not (?P<value>.+)",
+                "time_constraint": "",
+                "polarity": "affirmative",
+                "version": "support-frames-v1",
+                "normalization_is_evidence": false
+              },
+              "reason": "No eligible body statement supports the complete question.",
+              "candidate_checks": [],
+              "statement_conflict": false,
+              "code_sha256": {
+                "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+                "__main__.py": "1ae5129b54f1641fc953717f666c6c11fdafd7d2acd06905a93db4e04cf2efc7",
+                "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+                "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+                "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+                "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+                "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+                "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+                "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+                "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+                "conversation_rewrite.py": "68a87de775cb6fa76aebdc83f5a9e8f83f3c2b1098a83dd78ca1fbeeb21c2948",
+                "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+                "d6.py": "827b3bda13d2cc53d00a6aa25c3ba8e5cb50b2de0fd11d2378258a705319c96b",
+                "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+                "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+                "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+                "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+                "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+                "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+                "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+                "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+                "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+                "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+                "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+                "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+                "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+                "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+                "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+                "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+                "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+                "field_aliases.py": "2a2b1e997d02f8fed534e5ec4d555b3cfa40b6c6684d6176d88d8762b94c002a",
+                "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+                "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+                "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+                "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+                "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+                "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+                "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+                "ordinary_evidence.py": "252a1092ae8fc1fd09c9a42dbab075ba736d139f49b1704a8fa3924759c1d529",
+                "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+                "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+                "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+                "pipeline.py": "2741488254513f16d6106b06b9b1b9ceb7e3032a1ca03466f20d0fa010f69a8f",
+                "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+                "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+                "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+                "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+                "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+                "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+                "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+                "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+                "relation_graph.py": "58003ad19f3a1f58a3ee3746cac3cb9017e3162e4146fd5004374bf32c730adc",
+                "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+                "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+                "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+                "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+                "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+                "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+                "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+                "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+                "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+                "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+              }
+            },
+            "answer_contract": {
+              "schema": "answer-contract-v1",
+              "mode": "strict",
+              "question": "What is the capital of France?",
+              "kind": "abstain",
+              "answer_supported": false,
+              "text": "",
+              "claims": [],
+              "missing": [],
+              "clarification": "",
+              "confidence": null,
+              "confidence_calibrated": false,
+              "sources": [],
+              "retrieval": {
+                "eligible_pages": 1,
+                "total_passages": 1,
+                "passages": [],
+                "sources": [],
+                "search_complete": false,
+                "corpus_snapshot": "sha256:3b79c431ebd685118fb05ba8bf1bc414021982c866821b59e1c3847b553b4303",
+                "ranking": "not_run"
+              },
+              "verification": {
+                "structural": false,
+                "semantic": "not_run",
+                "truth_verified": false,
+                "independence_verified": false
+              },
+              "reader": null,
+              "trace": [],
+              "diagnostic": {
+                "code": "evidence_not_established",
+                "stage": "strict",
+                "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+                "category": "insufficient_evidence",
+                "corpus_answerability": "not_established",
+                "next_steps": [
+                  "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+                ]
+              },
+              "code_sha256": {
+                "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+                "__main__.py": "1ae5129b54f1641fc953717f666c6c11fdafd7d2acd06905a93db4e04cf2efc7",
+                "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+                "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+                "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+                "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+                "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+                "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+                "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+                "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+                "conversation_rewrite.py": "68a87de775cb6fa76aebdc83f5a9e8f83f3c2b1098a83dd78ca1fbeeb21c2948",
+                "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+                "d6.py": "827b3bda13d2cc53d00a6aa25c3ba8e5cb50b2de0fd11d2378258a705319c96b",
+                "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+                "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+                "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+                "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+                "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+                "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+                "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+                "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+                "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+                "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+                "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+                "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+                "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+                "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+                "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+                "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+                "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+                "field_aliases.py": "2a2b1e997d02f8fed534e5ec4d555b3cfa40b6c6684d6176d88d8762b94c002a",
+                "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+                "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+                "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+                "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+                "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+                "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+                "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+                "ordinary_evidence.py": "252a1092ae8fc1fd09c9a42dbab075ba736d139f49b1704a8fa3924759c1d529",
+                "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+                "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+                "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+                "pipeline.py": "2741488254513f16d6106b06b9b1b9ceb7e3032a1ca03466f20d0fa010f69a8f",
+                "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+                "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+                "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+                "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+                "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+                "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+                "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+                "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+                "relation_graph.py": "58003ad19f3a1f58a3ee3746cac3cb9017e3162e4146fd5004374bf32c730adc",
+                "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+                "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+                "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+                "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+                "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+                "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+                "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+                "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+                "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+                "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+              },
+              "passage_budget": {
+                "max_passages": 12,
+                "max_characters": 8000,
+                "distinct_citation_spans": 0,
+                "citation_characters": 0,
+                "blocked_atomic_claims": 0,
+                "deduplicated_before_charge": true
+              },
+              "source_assurance": {
+                "basis": "source_attributed_only",
+                "outside_world_confirmation_required": true,
+                "outside_world_truth": "not_established",
+                "authorship_authenticated": false,
+                "independence_verified": false,
+                "declared_evidence_root_count": null,
+                "single_declared_root": null,
+                "notice": "Source support establishes what eligible ledger pages state. Outside-world confirmation is required before treating those statements as historical truth. MPLPB cannot detect a coherent false original without contrary evidence, authenticate arbitrary testimony, or establish general historical reconstruction from source integrity alone."
+              }
+            },
+            "answer_diagnostics": {
+              "code": "evidence_not_established",
+              "stage": "strict",
+              "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+              "category": "insufficient_evidence",
+              "corpus_answerability": "not_established",
+              "next_steps": [
+                "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+              ]
+            },
+            "answer_supported": false,
+            "citation": ""
+          },
+          "gate": {
+            "kind": "not_in_corpus",
+            "question": "What is the capital of France?",
+            "profile": "internal",
+            "query_terms": [
+              "capital",
+              "franc"
+            ],
+            "sources": [],
+            "term_sources": {
+              "capital": [],
+              "franc": []
+            },
+            "unmatched_terms": [
+              "capital",
+              "franc"
+            ],
+            "lexical_coverage": "none",
+            "excluded": [],
+            "query_flags": [],
+            "policy": {
+              "gate_version": 2,
+              "mode": "separate_lexical_sources",
+              "max_depth": 1,
+              "prose": true,
+              "not_for": true,
+              "enforce_sealed_external_policy": true,
+              "synthesize": false,
+              "follow_pointers": false,
+              "require_current_dependencies": true,
+              "settings_hash": "sha256:2b95571a707e2341b9dedc11b579a05bdd494cc4f4f2f13d1cac7e67a2beb03c"
+            },
+            "corpus_snapshot": "sha256:3b79c431ebd685118fb05ba8bf1bc414021982c866821b59e1c3847b553b4303",
+            "shared_lineage": [],
+            "evidence_status": "retrieved_pages_not_truth_certification",
+            "relationship_status": "not_established_by_retrieval",
+            "answer_synthesized": false,
+            "authorship_authenticated": false,
+            "notice": "Each source is presented separately. Complete lexical coverage means the requested words occur across sources, not that a page answers the question or that separate facts are related. Origin and owner are page declarations, not authenticated identities."
+          },
+          "live_verified_by_this_query": false
+        }
+      }
+    ]
+  },
+  "visible_text": "YOU\n\nload MPLPB\n\nMONSTER \u00b7 SERIOUS \u00b7 CONVERSATION \u00b7 NOT SOURCE-BACKED\n\nSerious mode; 1 MPLPB collections loaded. Each keeps its own evidence and delivery boundaries.\n\nYou can ask. Tap a question, then Send:\n\nshow loaded MPLPB\nshow my MPLPB\njust chat\nEvidence and decision rules\nYOU\n\nWho is the director of Willow Gallery?\n\nMONSTER \u00b7 SERIOUS \u00b7 SOURCES BELOW\n\nDirector: Mira Vale.\n\nYou can ask. Tap a question, then Send:\n\nwhat is it?\nsummarize it\nshow source\nshow my MPLPB\nSources\nWillow Gallery\nEvidence and decision rules",
+  "visible_status": "Turn 2 \u00b7 deterministic-mind-v1 \u00b7 no language model",
+  "html_sha256": "642cd6f2854c4c92be891c8e4fc9c6a3311485dd42f7b345f113cc2d89da1b9e"
+}

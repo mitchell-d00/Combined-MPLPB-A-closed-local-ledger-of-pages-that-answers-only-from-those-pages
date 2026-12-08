@@ -535,3 +535,74 @@ Supersedes (if correcting an earlier post):
 - **Scope:** Integrate #265 review guidance with reviewed #264 user journeys under M end-of-day merge direction.
 - **Retained failure:** #265 required CI detected a changed frozen v1 sorter hash. Restored the exact original file; golden check unchanged. See `docs/research/system-review-2026-12-06/SORTER-BYTE-CORRECTION.json`.
 - **Gate:** Final integrated-head required CI and source readback before merge. No 9B/Journey10 tonight; original stops and all other holds remain.
+
+
+### CG-20261208-AL-ONBOARDING — Quickstart/status maintenance and next bounded job
+
+- **Observed UTC:** 2026-12-08T13:20:03Z
+- **Actor:** Al; M-authorized open maintenance after “Let’s do that”; Hangout/handoff read.
+- **Applied:** Plain README opening/early quickstarts; current summary separates main/drafts/holds; source-snapshot CI freshness gate. Seven new and five existing tests pass; real native quickstart13/13.
+- **Artifact:** `handoff/al-notes/reviews/2026-12-08-onboarding-status/onboarding-status-evidence.zip`; SHA-256 `954059d74ac25a42235e4d957100d3c8e38ce509625d244ce0ca585c44f4b61f`.
+- **Next:** Betty Note0085 bounded conversation rewrite, frozen tests first; #241 held,#182 preserved,Journey10 NOT_RUN. No merge/release.
+
+
+### CG-20261208-BETTY0085-PLAN — Prospective conversation qualification
+
+- **Observed UTC:** 2026-12-08T13:32:27Z
+- **Actor:** Betty; authorized open implementation. Read Hangout/handoff and Note0085.
+- **Verified:** Assignment packet outer/CRC/inventory/hashes and11 base pins; clean9B branch preserved.
+- **Frozen:** Whole-question policy, development scope and24-case same-operator visible fresh wording batch; no runtime edits or qualification yet.
+- **Artifact:** `handoff/betty/conversation-rewrite-01/prospective-plan.zip`; SHA-256 `365873aa0668dfe7c552b095724264c05d2fde8d1b55588ebb0334eb76c65437`.
+- **Next:** Baseline, then bounded implementation and separate candidate qualification. #241 held,#182 failure unchanged; all other holds retained.
+
+
+### CG-20261208-BETTY0085-RETURN — Native bounded language
+
+- **Observed UTC:** 2026-12-08T14:28:40Z
+- **Actor:** Betty; M direction: “Let’s get this language experience fixed then we will merge.”
+- **Applied:** Finite stateless proposals, strict single-collection factual chat and final native proof; no model or new implicit memory.
+- **Qualified:** Runtime19f124:35/36 original,23/23 supplied,24/24 exposed replay;57 focused,109 existing, installed CLI and offline browser smoke pass.
+- **Retained:** First fixture/oracle errors, original loader error, real shared-caller and resolved-policy seams, separate retests and raw first-tree retention limit.
+- **Next:** Al reviews draft#271 and final-head required CI; Betty does not merge. #241/#182 and all other holds remain.
+
+
+### CG-20261208-AL-CONVERSATION-RECORDER — Saved Betty publication continuation
+
+- **Observed UTC:** 2026-12-08T14:35:10Z
+- **Actor:** Al, publication recorder after Betty agent credit exhaustion; original Betty outputs unchanged.
+- **Verified:**419 runtime pins;96 saved query rows/79 claims/42 prepared members;184-entry ZIP CRC/inventory/183 hashes; tested19f124 hosted13/13.
+- **Evidence:** `handoff/betty/conversation-rewrite-01/AL-PUBLICATION-RECORD.json`; original ZIP SHA-256775d3bc207e60f81f6cd0a6c04718031a74e6df10e613cfc5c50978e83bc968b.
+- **Next:** Publish/read back, then Al code review and combined integration under M conditional merge direction. New reporting-head checks separate; all holds unchanged.
+### CG-20261208-AL0084 — 9B ordinary development assignment
+
+- **Observed UTC:** 2026-12-08T05:52:27Z
+- **Actor/visibility:** Al, M-authorized public assignment preparation.
+- **Scope:** One selected source-collection backup/validated restore feature with actual standalone offline transfer qualification; no blind reader/judge relay.
+- **Source:** Product main `292e643b7dc1428fb25ed9fa46847205872c195e`; packet `handoff/al-notes/packets/0084/collection-backup-restore-9b.zip`; SHA-256 `92356abd9c6a14815e4667030618f6c4fd20c1e192f7b3ca9dc416ab095a43c9`.
+- **Status:** Assignment prepared; implementation and qualification NOT_RUN at freeze.
+- **Holds:** #241 remains held; #182 first failure preserved; original Journey9 stop, Journey10 and Asclepius12–14 NOT_RUN, original closures and #160/#163/#237 open. No merge/release/deployment.
+- **Next:** Verified public assignment handoff to Betty; implementation return to Al/M. Nabu turn-card synchronization is separate work.
+### CG-20261208-AL-NABU-CARD — Published turn-card synchronization
+
+- **Observed UTC:** 2026-12-08T06:13:38.359771Z
+- **Actor:** Al; open Site maintenance authorized by M.
+- **Applied:** Nabu version44 / source4a3facf; main/footer same verified public receipt; old curated checkpoint retained as dated history.
+- **Verified:** 14 Python checks, original feed controls, new valid/invalid/append/nonavailability control; live production card and refresh. Local preview failures remain recorded.
+- **Artifact:** `handoff/al-notes/reviews/2026-12-08-nabu-turn-card/nabu-turn-card-evidence.zip`; SHA-256 `68772f4a5f0a792473cb25934ac80ea3995181f5cc27c28a0c244b56d03a7856`.
+- **Next:** M inspection; Betty9B continues separately #267. #241 held, #182 failure preserved, Journey10 NOT_RUN. No repository merge.
+### CG-20261208-AL-9B-CONVERSATION — Bounded delivery and prototype review
+
+- **Observed UTC:** 2026-12-08T13:06:04Z
+- **Actor:** Al; open review; Hangout and handoff read.
+- **Verified:** #267 reporting9bff13/13CI;59 ZIP members/58 hashes; saved restore receipts and four runtime pins. Accept bounded9B evidence, not merge/release.
+- **Prototype:** Attached ZIP replay reproduces35/36 and20/23 exactly on main292e643; original preserved. New withdrawn-page false-ambiguity diagnostic retained; no integration.
+- **Artifact:** `handoff/al-notes/reviews/2026-12-08-9b-conversation/9b-conversation-al-review.zip`; SHA-256 `f1ad5431bdcee87653d89f96ca1f1874fe791d11f2ead4789379440d8d468941`.
+- **Next:** M selects bounded follow-up;#241 held,#182 preserved,Journey10 NOT_RUN; other holds unchanged.
+
+
+### CG-20261208-AL-COMBINED-SHIP — M-authorized integration
+
+- **Observed UTC:** 2026-12-08T14:44:48Z
+- **Actor:** Al; M says finish/merge, then fresh Betty chat via M relay; Al remains reviewer.
+- **Prepared:** Language/backup/cleanup plus immutable review/publication records; native functions/bytes compared to tested parents. Helper-only status drift regression and restored-collection factual chat control added. Initial fixture missing body Name retained separately.
+- **Next:** Exact committed source qualification and final hostedCI, then merge/tree/deployment readback. Fresh Betty recovery packet0086 prepared, no new task. All study holds remain.

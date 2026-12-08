@@ -1,14 +1,71 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-08.
 
-Combined MPLPB / Nabu combines a closed local ledger that answers only from eligible pages with citations, a retained evidence and continuity workflow, and a modular product catalog and user guide. Nabu helps users select components, understand prerequisites, and plan how to combine or construct the tools they need; its catalog includes separately usable local computation such as Mitchell Tech. The system preserves tests, handoffs, first failures and repairs so claimed outcomes can be checked against retained evidence.
+Keep a local, checkable record of documents and work.
+Ask supported questions and inspect exact source citations; ordinary wording can still be refused.
+Keep tests, first failures, changes and handoffs so someone else can check what happened.
+Use individual tools or the integrated system; the catalog and guides help you choose what you need.
+
+## Try it in 30 seconds
+
+1. [Open the browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/), choose **Chat logic · synthetic facts**, then open **Ask**.
+2. Select **Strict: only supported source statements**. Type **What is Dungeons and Dragons?** and submit it with **Ask**.
+3. Choose **Read source and sealed metadata** under the answer. The passage identifies it as a tabletop RPG. Close the source and ask **What time does the museum close?** to see **No supported answer**.
+
+The app initially needs internet access to load. Its bundled example pages are
+synthetic demonstration material. [Browser and offline options](docs/INSTALLATION.md)
+
+**Your documents.** Select **Use my documents**, then [create a collection and review your own text](docs/MPLPB.md#how-to-add-documents).
+
+## Try it from the terminal
+
+In a new, empty directory on macOS or Linux, use Python 3 with `venv` and pip:
+
+<!-- quickstart:start -->
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -c "import urllib.request; urllib.request.urlretrieve('https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/downloads/mplpb-native.zip', 'mplpb-native.zip')"
+python -m zipfile -e mplpb-native.zip mplpb-native
+python -m pip install --no-index mplpb-native/combined_mplpb-2.1.0rc1-py3-none-any.whl
+mplpb-combined write demo-ledger --title "Museum hours" --scope "museum hours" --body "Name: Riverside Museum
+
+Opening time: 09:00."
+mplpb-combined ask demo-ledger "What time does Riverside Museum open?"
+mplpb-combined ask demo-ledger "When does Riverside Museum close?" --record-id DOC-0001 --field "Closing time"
+```
+<!-- quickstart:end -->
+
+`--body` takes plain text. A blank line keeps the name and opening time in
+separate paragraphs so the reader can verify both fields. `--title` and
+`--scope` supply metadata. The closing-time command checks a specific field
+with `--record-id` and `--field`.
+
+Expected answer lines (the command also prints diagnostic and source-scope notes):
+
+```text
+SUPPORTED ANSWER
+Museum hours
+
+  Name: Riverside Museum
+  Opening time: 09:00.
+```
+
+The final command instead begins:
+
+```text
+NO SUPPORTED ANSWER
+Not in the corpus.
+```
+
+That refusal exits with code **3**; the supported answer exits with **0**.
+The write command reports `wrote DOC-0001` plus its file and content hash.
+[Exact clean-install transcript and verification](evaluation/newcomer-navigation/README.md)
+· [Windows and other installation options](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md)
 
 **Central engineering idea: make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.** [Research overview and goals](docs/RESEARCH_OVERVIEW.md).
 [Public description and operating boundaries](docs/PUBLIC_DESCRIPTION.md) · [Full environment](docs/COMBINED_MPLPB.md) · [Clio history](docs/clio/README.md) · [ChatGitty Cast Hangout](handoff/CHATGITTY_CAST_HANGOUT.md)
-
-[Open the browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/)
-· [Installation choices](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md)
 
 ## Shipped modular components
 
@@ -18,7 +75,6 @@ component’s documented prerequisites. Combined MPLPB demonstrates the full
 system being used to build and maintain MPLPB under human direction.
 Names and illustrations are memory aids; every named entry is paired with
 its literal function. [User Comfort Map and engineering choices](docs/USER_COMFORT_MAP.md).
-
 
 ## Choose a route
 
@@ -87,63 +143,6 @@ This project-navigation workflow is separate from Strict Ask’s finite answer
 rules. Finding or reconsidering an idea grants no source support or execution
 authority. [Pruning and recovery guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/pruning/)
 · [Papers with pinned evidence and offline reproduction](docs/papers/README.md)
-
-## Try it in 30 seconds
-
-1. [Open the browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/), choose **Chat logic · synthetic facts**, then open **Ask**.
-2. Select **Strict: only supported source statements**. Type **What is Dungeons and Dragons?** and submit it with **Ask**.
-3. Choose **Read source and sealed metadata** under the answer. The passage identifies it as a tabletop RPG. Close the source and ask **What time does the museum close?** to see **No supported answer**.
-
-The app initially needs internet access to load. Its bundled example pages are
-synthetic demonstration material. [Browser and offline options](docs/INSTALLATION.md)
-
-**Your documents.** Select **Use my documents**, then [create a collection and review your own text](docs/MPLPB.md#how-to-add-documents).
-
-## Try it from the terminal
-
-In a new, empty directory on macOS or Linux, use Python 3 with `venv` and pip:
-
-<!-- quickstart:start -->
-```sh
-python3 -m venv .venv
-. .venv/bin/activate
-python -c "import urllib.request; urllib.request.urlretrieve('https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/downloads/mplpb-native.zip', 'mplpb-native.zip')"
-python -m zipfile -e mplpb-native.zip mplpb-native
-python -m pip install --no-index mplpb-native/combined_mplpb-2.1.0rc1-py3-none-any.whl
-mplpb-combined write demo-ledger --title "Museum hours" --scope "museum hours" --body "Name: Riverside Museum
-
-Opening time: 09:00."
-mplpb-combined ask demo-ledger "What time does Riverside Museum open?"
-mplpb-combined ask demo-ledger "When does Riverside Museum close?" --record-id DOC-0001 --field "Closing time"
-```
-<!-- quickstart:end -->
-
-`--body` takes plain text. A blank line keeps the name and opening time in
-separate paragraphs so the reader can verify both fields. `--title` and
-`--scope` supply metadata. The closing-time command checks a specific field
-with `--record-id` and `--field`.
-
-Expected answer lines (the command also prints diagnostic and source-scope notes):
-
-```text
-SUPPORTED ANSWER
-Museum hours
-
-  Name: Riverside Museum
-  Opening time: 09:00.
-```
-
-The final command instead begins:
-
-```text
-NO SUPPORTED ANSWER
-Not in the corpus.
-```
-
-That refusal exits with code **3**; the supported answer exits with **0**.
-The write command reports `wrote DOC-0001` plus its file and content hash.
-[Exact clean-install transcript and verification](evaluation/newcomer-navigation/README.md)
-· [Windows and other installation options](docs/INSTALLATION.md)
 
 ## Follow an answer to its source
 

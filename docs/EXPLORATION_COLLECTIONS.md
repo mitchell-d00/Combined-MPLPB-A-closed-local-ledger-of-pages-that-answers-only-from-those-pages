@@ -1,6 +1,6 @@
 # Browser exploration collections
 
-Last reviewed: 2026-11-25. See [current status and result-to-test index](CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
+Last reviewed: 2026-12-08. See [current status and result-to-test index](CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
 
 Package role: [how this part fits Combined MPLPB](PACKAGE_GUIDE.md#connections-and-acquisition). Collection capture/import precedes eligibility and does not authenticate testimony.
 
@@ -74,6 +74,10 @@ confirmation lists the affected collections. Bundled corpora and the separate
 legacy imported-topics collection are excluded. The chosen collections and their
 chats leave active state; prior source files and session snapshots stay in local
 archives. This is a workspace clear, not a browser-storage purge. No archive
-restore UI is provided yet. Failed registry writes roll moved collections back.
+restore of those reset archives is provided yet. The separate portable source-collection v1 backup is described below. Failed registry writes roll moved collections back.
+
+## Portable source-collection backup and restore
+
+Under Build and search, open **Back up or restore one source collection**. Download the selected collection, keep that JSON file, then explicitly choose it and select **Validate and restore backup** in the destination. Existing IDs or exact names refuse without overwriting. Original captured bytes, pages/revisions and required source history are preserved. Global saved chats/session notes, credentials, other collections, specialist databases and browser profiles are excluded; this is not a workspace backup or reset-archive restore. Native source/delivery checks remain. See [format/API limits](../JAVASCRIPT-API.md#portable-source-collection-backup-v1) and [first results and separate retest](../handoff/betty/casting-9b-01/RESULTS.md). The original ordinary-color-question refusal remains; backup does not expand question understanding.
 
 > Update 2026-11-16: The [public 52-case evidence suite](PUBLIC_EVIDENCE_TESTS.md) and [bounded expert relation path](HISTORICAL_EXPERT_PATH.md) document the current update. Prior dated measurements and preserved historical sources retain their original scope; this note does not rerun or revise them.

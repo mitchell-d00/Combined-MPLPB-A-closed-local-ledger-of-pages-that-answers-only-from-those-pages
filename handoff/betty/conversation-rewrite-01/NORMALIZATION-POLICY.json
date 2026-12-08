@@ -1,0 +1,106 @@
+{
+  "version": "declared-conversation-rewrite-v1",
+  "authority": "interpretation proposal only; native gates and field verification unchanged",
+  "preserve_success": "Run original native query first; do not rewrite supported/partial/conflict, assisted, explicit selectors, historical serving, graph or hop modes.",
+  "tokens": "casefold, Unicode apostrophe normalization, finite filler prefixes, articles; no dropping other words or generic fuzzy entity matching",
+  "typos": {
+    "waht": "what",
+    "musem": "museum",
+    "libary": "library",
+    "clsoe": "close",
+    "clsoes": "closes",
+    "whats": "what is"
+  },
+  "fields": {
+    "opening time": [
+      "what time does {entity} open",
+      "when does {entity} open",
+      "when {entity} opens",
+      "what time {entity} opens",
+      "what time does {entity} start",
+      "what time can i get in to {entity}",
+      "what time can i get into {entity}",
+      "{entity} opening time",
+      "opening time of {entity}",
+      "what is opening time of {entity}"
+    ],
+    "closing time": [
+      "what time does {entity} close",
+      "when does {entity} close",
+      "when {entity} closes",
+      "what time {entity} closes",
+      "what time does {entity} shut",
+      "{entity} closing time",
+      "closing time of {entity}",
+      "what is closing time of {entity}",
+      "what is closing time at {entity}"
+    ],
+    "director": [
+      "who is director of {entity}",
+      "who is {entity} director",
+      "who directs {entity}",
+      "who runs {entity}",
+      "who is director"
+    ],
+    "adult ticket price": [
+      "how much is adult ticket",
+      "how much is adult ticket at {entity}",
+      "what is price of adult ticket",
+      "what is adult ticket price",
+      "adult ticket price"
+    ],
+    "child ticket price": [
+      "how much is child ticket",
+      "how much is child ticket at {entity}",
+      "what is price of child ticket",
+      "child ticket price"
+    ],
+    "late fee": [
+      "what is late fee at {entity}",
+      "what is late fee",
+      "how much is late fee",
+      "late fee"
+    ]
+  },
+  "field_sets": {
+    "opening hours": [
+      "opening time",
+      "closing time"
+    ]
+  },
+  "set_templates": [
+    "what are opening hours of {entity}",
+    "what are hours of {entity}",
+    "{entity} opening hours",
+    "{entity} hours",
+    "opening hours for {entity}",
+    "what time does {entity} open and close",
+    "when does {entity} open and close"
+  ],
+  "qualifiers": {
+    "on sunday": "sunday",
+    "on sundays": "sunday"
+  },
+  "filler_prefixes": [
+    "hey",
+    "hi",
+    "hello",
+    "please",
+    "ok",
+    "so",
+    "can you tell me",
+    "could you tell me",
+    "tell me",
+    "quick question"
+  ],
+  "aliases": "Full Name field first. Single-token suffix aliases for eligible entity names only when unique across all current eligible entities; no title-only authority.",
+  "limits": {
+    "sources": 64,
+    "body_bytes": 2097152,
+    "declarations": 1024,
+    "question_characters": 4000,
+    "template_attempts": 512
+  },
+  "verification": "Native original and rewritten question keep complete original meaning and entity/field binding metadata; snapshot recheck and source subset enforcement. No wrapper-value comparison or conflict fabrication.",
+  "multiple_records": "For one field retain every eligible bound record; native explicit-field verifier judges conflict/identical values. For multi-field/compound requests require one bound record and use existing native composer; otherwise withhold interpretation."
+}
