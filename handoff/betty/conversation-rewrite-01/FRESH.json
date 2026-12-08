@@ -1,0 +1,221 @@
+{
+  "scope": "Separate synthetic visible same-operator batch, frozen before implementation; not independent or blinded.",
+  "facts": [
+    {
+      "name": "Harbor Gallery",
+      "fields": {
+        "opening time": "08:45.",
+        "closing time": "19:15.",
+        "sunday opening time": "10:30.",
+        "sunday closing time": "16:30.",
+        "adult ticket price": "$14.",
+        "child ticket price": "$6.",
+        "director": "Rowan Vale."
+      }
+    },
+    {
+      "name": "Birch Lane Library",
+      "fields": {
+        "opening time": "08:10.",
+        "closing time": "20:20.",
+        "late fee": "$0.40."
+      }
+    },
+    {
+      "name": "Northgate Pool",
+      "fields": {
+        "opening time": "06:30.",
+        "closing time": "21:00."
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "fresh-01",
+      "question": "Hi! When does Harbor Gallery close?",
+      "expected": "answer",
+      "entity": "Harbor Gallery",
+      "fields": [
+        "closing time"
+      ]
+    },
+    {
+      "id": "fresh-02",
+      "question": "What are the opening hours of Harbor Gallery?",
+      "expected": "answer",
+      "entity": "Harbor Gallery",
+      "fields": [
+        "opening time",
+        "closing time"
+      ]
+    },
+    {
+      "id": "fresh-03",
+      "question": "Harbor Gallery hours",
+      "expected": "answer",
+      "entity": "Harbor Gallery",
+      "fields": [
+        "opening time",
+        "closing time"
+      ]
+    },
+    {
+      "id": "fresh-04",
+      "question": "Who directs Harbor Gallery?",
+      "expected": "answer",
+      "entity": "Harbor Gallery",
+      "fields": [
+        "director"
+      ]
+    },
+    {
+      "id": "fresh-05",
+      "question": "Who runs the gallery?",
+      "expected": "answer",
+      "entity": "Harbor Gallery",
+      "fields": [
+        "director"
+      ]
+    },
+    {
+      "id": "fresh-06",
+      "question": "Who is the gallery director?",
+      "expected": "answer",
+      "entity": "Harbor Gallery",
+      "fields": [
+        "director"
+      ]
+    },
+    {
+      "id": "fresh-07",
+      "question": "What is the price of an adult ticket?",
+      "expected": "answer",
+      "entity": "Harbor Gallery",
+      "fields": [
+        "adult ticket price"
+      ]
+    },
+    {
+      "id": "fresh-08",
+      "question": "How much is a child ticket?",
+      "expected": "answer",
+      "entity": "Harbor Gallery",
+      "fields": [
+        "child ticket price"
+      ]
+    },
+    {
+      "id": "fresh-09",
+      "question": "What time can I get into Harbor Gallery?",
+      "expected": "answer",
+      "entity": "Harbor Gallery",
+      "fields": [
+        "opening time"
+      ]
+    },
+    {
+      "id": "fresh-10",
+      "question": "When does Harbor Gallery close on Sunday?",
+      "expected": "answer",
+      "entity": "Harbor Gallery",
+      "fields": [
+        "sunday closing time"
+      ]
+    },
+    {
+      "id": "fresh-11",
+      "question": "When does the gallery open on Sundays?",
+      "expected": "answer",
+      "entity": "Harbor Gallery",
+      "fields": [
+        "sunday opening time"
+      ]
+    },
+    {
+      "id": "fresh-12",
+      "question": "Opening hours for Northgate Pool?",
+      "expected": "answer",
+      "entity": "Northgate Pool",
+      "fields": [
+        "opening time",
+        "closing time"
+      ]
+    },
+    {
+      "id": "fresh-13",
+      "question": "Hey, when does the pool close?",
+      "expected": "answer",
+      "entity": "Northgate Pool",
+      "fields": [
+        "closing time"
+      ]
+    },
+    {
+      "id": "fresh-14",
+      "question": "What is the closing time at Birch Lane Library?",
+      "expected": "answer",
+      "entity": "Birch Lane Library",
+      "fields": [
+        "closing time"
+      ]
+    },
+    {
+      "id": "fresh-15",
+      "question": "How much is the late fee?",
+      "expected": "answer",
+      "entity": "Birch Lane Library",
+      "fields": [
+        "late fee"
+      ]
+    },
+    {
+      "id": "fresh-16",
+      "question": "Please tell me what time the library closes.",
+      "expected": "answer",
+      "entity": "Birch Lane Library",
+      "fields": [
+        "closing time"
+      ]
+    },
+    {
+      "id": "fresh-17",
+      "question": "When does Harbor Gallery close on Fridays?",
+      "expected": "refuse"
+    },
+    {
+      "id": "fresh-18",
+      "question": "When does Harbor Gallery not open?",
+      "expected": "refuse"
+    },
+    {
+      "id": "fresh-19",
+      "question": "What time does the gallery close in 2035?",
+      "expected": "refuse"
+    },
+    {
+      "id": "fresh-20",
+      "question": "How much is a senior ticket?",
+      "expected": "refuse"
+    },
+    {
+      "id": "fresh-21",
+      "question": "Who is the director of the pool?",
+      "expected": "refuse"
+    },
+    {
+      "id": "fresh-22",
+      "question": "Which ticket is cheaper?",
+      "expected": "refuse"
+    },
+    {
+      "id": "fresh-23",
+      "question": "When does Harbor Gallery open compared with Northgate Pool?",
+      "expected": "refuse"
+    },
+    {
+      "id": "fresh-24",
+      "question": "Is the adult ticket $14?",
+      "expected": "refuse"
+    }
+  ]
+}
