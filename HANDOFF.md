@@ -4,8 +4,8 @@ Last reviewed: 2026-12-08.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `7775a3ffca81a75f7c85fef960a0540b02d5df2a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `1d6f2c283b9b462729c6eb7bd905edcc57910c994680c21767ee2c0044d92f01`.
+Base commit: `e580ab9369d617cd169cd494f73fca9022991042` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `e1a86fe3a48c4c5b3cb0367d8c511009478f4f3b2b5d2bef5170ea4316213474`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -31,16 +31,16 @@ Let’s do that — Note0085 / conversation-rewrite-01
 - Baseline external oracle14/36 and10/23 reproduced; structured13/36 and9/23; fresh8/24,development5/9,chat4/7.
 - Zero network calls; original source bytes unchanged.
 - New runtime files compile. No candidate qualification or new test execution yet.
+- First candidate extracted qualification35/36,23/23,fresh24/24,development8/9,chat7/7; combined unit51/53. Original results retained.
 
 ### Limitations and blocked checks
 
-- Candidate not yet qualified; same-operator, not independent or blinded.
-- No new implicit memory/prose/model inference, CLI verbosity, release/deploy/merge/Journey10. All holds remain.
+- Two diagnosed fixture/oracle errors and initial prepared-source retention limitation retained; separate correction/retest not yet executed.
+- No required hosted failure observed. All scope/hold limits unchanged.
 
 ### Next steps
 
-- Archive committed candidate and verify exact bytes/CRC/inventory before qualification.
-- Retain first outcomes and any setup error; final exact-head required CI and published readback required before acceptance.
+- Apply only declared fixture/retention corrections and explicit command guard, freeze a separate candidate, then rerun exposed developer material separately.
 
 ## Use this ZIP in your repository
 
