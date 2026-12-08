@@ -1,0 +1,40 @@
+{
+  "schema": "mplpb-source-collection-backup-v1",
+  "envelope": [
+    "schema",
+    "content",
+    "sha256"
+  ],
+  "content": [
+    "collection_id",
+    "entry",
+    "files"
+  ],
+  "file": [
+    "path",
+    "bytes",
+    "sha256",
+    "base64"
+  ],
+  "integrity": "sha256 is tools.chat_logic.digest(content); per-file SHA256 covers original decoded bytes. Not authentication or truth.",
+  "limits": {
+    "json_bytes": 24000000,
+    "decoded_bytes": 16000000,
+    "file_bytes": 8000000,
+    "files": 2048,
+    "path_characters": 240
+  },
+  "scope": "One original collection ID and index entry; pages, captures, topic history/bundles/archives, crawl record. combined is derived and rebuilt. Unknown stored forms refused, never dropped.",
+  "collision": "Reject existing ID, directory or exact name; never overwrite or remap identity.",
+  "commit": "Quiescent single App operation: validate in a temporary isolated store, reserve new directory exclusively, populate validated bytes, atomically replace registry last. Roll back owned directory on commit failure. No power-loss/external-writer guarantee.",
+  "excluded": [
+    "global saved chats and session notes",
+    "credentials",
+    "specialist work databases",
+    "other collections",
+    "browser profiles",
+    "bundled corpora"
+  ],
+  "paths": "Strict relative ASCII component whitelist; no dot components, backslashes, absolute names, symlinks, duplicate members or executable loading. Archived renderer.py retained as data only.",
+  "native_validation": "Verify record inventory/seals/logs, manual capture hashes, page provenance restrictions, all topic capture seals and bundles with confined references, crawl pin; reject inconsistent native state even with recomputed envelope hashes."
+}

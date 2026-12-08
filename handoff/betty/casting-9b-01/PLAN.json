@@ -1,0 +1,149 @@
+{
+  "run": "casting-9b-01",
+  "note": "0084",
+  "assignment": "45a771110a8dbf05c5ed5e41ff11e9cf76ebd189",
+  "product_base": "292e643b7dc1428fb25ed9fa46847205872c195e",
+  "frozen_before_execution": true,
+  "cases": [
+    {
+      "id": 1,
+      "case": "intact UTF-8 multi-source revision and read-only export",
+      "expected": "accept with exact evidence"
+    },
+    {
+      "id": 2,
+      "case": "fresh native restore exact inventory/answers/absent refusal",
+      "expected": "accept with exact evidence"
+    },
+    {
+      "id": 3,
+      "case": "prepared topic two-revision and crawl preservation",
+      "expected": "accept with exact evidence"
+    },
+    {
+      "id": 4,
+      "case": "changed bytes",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 5,
+      "case": "outer hash mismatch",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 6,
+      "case": "missing original capture",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 7,
+      "case": "extra unsupported member",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 8,
+      "case": "duplicate member",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 9,
+      "case": "malformed inventory",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 10,
+      "case": "unknown schema",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 11,
+      "case": "traversal path",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 12,
+      "case": "absolute path",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 13,
+      "case": "backslash path",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 14,
+      "case": "encoded JSON size limit",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 15,
+      "case": "member count limit",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 16,
+      "case": "per-file size limit",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 17,
+      "case": "total decoded-byte limit",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 18,
+      "case": "invalid base64",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 19,
+      "case": "existing ID collision",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 20,
+      "case": "same name collision",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 21,
+      "case": "registry commit failure rollback",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 22,
+      "case": "invalid native page seal",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 23,
+      "case": "forged source delivery metadata",
+      "expected": "refuse before activation; prior destination unchanged"
+    },
+    {
+      "id": 24,
+      "case": "unrelated collection and global chat preservation",
+      "expected": "accept with exact evidence"
+    }
+  ],
+  "browser_case": "Actual generated standalone in two separate Chromium browser contexts on one machine; create synthetic Café Orchid and Beacon source fields, retain revised remote-attributed source and raw bytes; UI download, close exporter; fresh context offline UI file restore, API export byte equality, exact cited answer, absent field and external-profile refusals; reopen destination and verify persistence. Record every network request and actual outputs. No model calls/live acquisition claim.",
+  "inputs": {
+    "source1": {
+      "title": "Café Orchid",
+      "url": "https://example.org/cafe",
+      "text": "Type: synthetic café\nLocation: Zürich\nColor: amber"
+    },
+    "source1_revision": "Type: synthetic café\nLocation: Zürich\nColor: violet",
+    "source2": {
+      "title": "Beacon",
+      "url": "https://example.org/beacon",
+      "text": "Type: synthetic beacon\nLocation: Oslo"
+    },
+    "positive_question": "What is the color of Café Orchid?",
+    "absent_question": "What is the population of Café Orchid?"
+  },
+  "execution": "Commit implementation/tests; scoped tracked candidate ZIP verified and freshly extracted before first qualification. python -B -m unittest tests.test_collection_backup -v. Retain original command stdout/stderr/exit and separate retests. Existing exploration/topic/policy/browser/API tests and generated WASM/browser checks afterward.",
+  "baseline": "No portable export/restore methods at product base. Original Journey9 STOPPED_BEFORE_EXECUTION is unchanged; this is new ordinary feature qualification.",
+  "environments": "Native Python standard library, desktop local JSON host, Pyodide314.0.7 generated standalone, installed Chromium. Two contexts, not devices.",
+  "holds": "Journey10 and Asclepius12-14 NOT_RUN; #241 held; #182 unchanged; no merge/release/deploy."
+}
