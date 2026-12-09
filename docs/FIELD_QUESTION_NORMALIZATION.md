@@ -1,6 +1,6 @@
 # Bounded field-question normalization
 
-Last reviewed: 2026-11-21.
+Last reviewed: 2026-12-09.
 
 The strict pipeline accepts additional whole-question structures for literal
 body fields. For example, `Tell me the custody location listed on record ARCH-91.`
@@ -24,6 +24,16 @@ Unsupported wording remains unresolved under the existing contract.
 The reader grammar and ownership, hash, delivery, retirement, conflict, correction,
 budget and final source-state checks remain intact. Syntax recognition only
 selects a field; source support still requires eligible source-body evidence.
+
+## Explicit-record status wording
+
+`Where do things stand with record DOC-0001?` selects a Current Status
+candidate only when one eligible literal declaration exists. Present Status
+alone does not qualify this idiom; competing labels or declarations stop.
+The whole-question match keeps temporal suffixes, stage questions and extra
+obligations outside this form. The original question remains the policy input,
+and native citation, delivery and final source-state checks remain required.
+See the [retained diagnostic and sandbox packet](../papers/nabu-map-first-run-2026-12-09/README.md).
 
 ## Reproduction
 

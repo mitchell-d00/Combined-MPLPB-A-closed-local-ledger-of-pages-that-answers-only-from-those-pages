@@ -65,6 +65,13 @@ Raw and resolved policy, current Name binding and fresh native proof
 control delivery. PR #276 merged at `13361738caeeb7f440c9c77b30e2beab8359b1b9` after all 13 checks passed on reviewed head `eba8ed47c67543268d629ad61558edd19e050307`. Historical qualification remains scoped to its tested pins. See the
 [bounded forms](CONVERSATION_REWRITE.md#complete-wording-for-hours-roles-and-prices).
 
+**Explicit-record status wording:** This source includes the bounded
+`Where do things stand with record DOC-0001?` form for one eligible literal
+Current Status declaration. The original cold miss, guided diagnosis and
+separate sandbox repair remain distinct in the [history packet](../papers/nabu-map-first-run-2026-12-09/README.md).
+Sandbox preservation checks passed; integrated CI and deployment are separate
+GitHub receipts, not implied by that local result.
+
 **Reader and conversation limits:** Strict Ask verifies supported question
 forms against eligible source bytes; unsupported phrasing can miss an existing
 fact. The supplied external conversation prototype reproduced 35/36 tuned and
