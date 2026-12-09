@@ -1,6 +1,6 @@
 # Bounded conversation rewriting and factual routing
 
-Last reviewed: 2026-12-08.
+Last reviewed: 2026-12-09.
 
 ## Current shipping status
 
@@ -10,7 +10,14 @@ The integrated source is present at corrected main commit
 `a324775e92325b18e35d6f5230a435af5518a12d`. The merge's [Pages workflow](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/48092127749)
 recorded a successful build and deployment.
 
-This runtime extends finite question interpretation and the native single-selected-collection chat path. It does not add an open-ended model, general prose understanding or new pronoun-follow-up memory. Existing browse/greeting and explicit context behavior remain separate.
+The rewrite and factual-chat work above is a retained shipping checkpoint.
+[#274](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/274)
+subsequently shipped bounded Sunday follow-ups at
+`9047b1faddfa7ba7eebebaf211505319faf51afb`; its [Pages deployment and live checks](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/48143786179)
+passed. This runtime extends finite interpretation and single-collection
+chat. It adds no open-ended model, general prose understanding or durable
+memory. The limited one-turn follow-up is described below; existing
+browse/greeting and explicit context behavior remain separate.
 
 Strict Ask first runs the existing native reader. Supported/partial answers and source-proved conflicts retain their current contracts. When a complete declared phrase can bind an eligible body Name and field request, the new layer proposes a canonical native field question. Full names and unique suffix aliases, finite fillers, explicit typo entries and Sunday qualifiers are bounded interpretation rules. The layer never chooses a source value or asserts a conflict. Every eligible same-name appearance remains for the native verifier; retired, changed and profile-withheld records cannot supply an alias or conflict. A source-state recheck discards stale proposals.
 
@@ -25,7 +32,8 @@ For a finite factual question in one selected local collection, native chat uses
 Ask “When does Riverside Museum open?” in one selected collection, then
 “And on Sundays?” in the same chat. The reply shows the expanded question.
 An explicit, eligible Sunday opening field must support the new answer. A
-missing Sunday field yields a refusal, and competing values stay visible.
+missing Sunday field yields a refusal. When the follow-up binding is valid,
+competing Sunday values retain the native conflict evidence.
 The same forms work for closing time. The previous answer never supplies the
 Sunday value or its evidence.
 
@@ -34,6 +42,30 @@ saved chat resume, collection or profile change, or a source-state change
 requires another full question. The feature uses no model and provides no
 durable memory or multi-collection inference. Strict Ask remains stateless.
 See the [API contract](../JAVASCRIPT-API.md#bounded-sunday-follow-ups-in-selected-chat).
+
+The origin must establish one eligible subject/field with the required source
+bindings. Mentioning the same place on multiple pages does not itself establish
+that binding. If matching Sunday records differ from the pinned origin, the
+fragment can withhold even when a full explicit Sunday question can expose a
+native conflict. Ask that full question; the follow-up never chooses a page to
+bypass an unresolved binding.
+
+## Delivery profiles and entry points
+
+Body-name interpretation requires a profile with prose admission. The normal
+native reader and human interface default to `internal`; the MCP server
+instead defaults to `external`. That default sets `prose=False`, disabling the
+finite body-Name rewrite and preventing a new Sunday follow-up anchor. A
+complete question can still be supported through an existing native route;
+external delivery does not disable every answer. Depth, sealed delivery flags
+and source eligibility apply separately.
+
+The [MCP host configuration](MCP_AGENT.md#profiles-and-conversation-coverage)
+shows how the owner can explicitly select `--profile internal` when that
+serving policy is intended. Tool requests cannot change it. Internal enables
+this interpretation path; it does not broaden the declared question grammar
+or authorize unsupported values. Record the profile when reporting coverage,
+so an internal chat example is not presented as an external-default guarantee.
 
 ## Historical qualification
 
