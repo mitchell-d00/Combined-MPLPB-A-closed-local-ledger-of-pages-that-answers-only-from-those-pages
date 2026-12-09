@@ -92,6 +92,13 @@ def resolve(root, question, profile, request, as_of=None):
 
     try:
         literal, contexts = probe(request['field'], literal_probe=True)
+        if request.get('question_normalization', {}).get('basis') == 'bounded_status_question_v1':
+            # The idiom proposes one literal Current Status declaration only.
+            # An alias alone or multiple declarations must not broaden it.
+            if not literal:
+                return blocked('blocked', 'exact_field_missing')
+            if len(literal) != 1:
+                return blocked('ambiguous', 'field_alias_ambiguous')
         if contexts and not literal:
             # Never route around a quoted/reported literal appearance.
             return request
