@@ -40,7 +40,7 @@ class AgentTests(unittest.TestCase):
         status = self.call('mplpb_status')
         self.assertFalse(status['network'])
         self.assertFalse(status['source_management'])
-        self.assertEqual([p['id'] for p in status['system_review']['required_paths']], ['shamash','enki','nabu','nisaba'])
+        self.assertEqual([p['id'] for p in status['system_review']['required_paths']], ['nabu','shamash','enki','nisaba'])
         self.assertIn('Before reviewing Combined MPLPB / Nabu', status['instructions'])
         with self.assertRaisesRegex(M.ToolError, 'not authorized'):
             self.call('mplpb_pages', corpus='logic')

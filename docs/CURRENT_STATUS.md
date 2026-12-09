@@ -14,6 +14,8 @@ README/status cleanup and retained publication/review records. Required checks a
 post-merge deployment are tied to their exact Git revision in GitHub, not inferred
 from this summary. Earlier first outcomes retain their own pins.
 
+**Review-entry documentation draft:** Catalog-first orientation distinguishes Nabu’s full catalog, the Combined MPLPB project within it and that project’s ledger/reader components. Human entry paths put Nabu first after the browser quickstart; API guidance requires declared intent, existing help/FAQ, path coverage and scoring criteria before an overall assessment. Review guidance also traces first failures, separate fixes, retests, regression checks, tested pins and shipping records. This changes discovery/documentation, not source-answer or permission rules.
+
 **Earlier published checkpoint:** [#264](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/264)
 merged at `292e643b7dc1428fb25ed9fa46847205872c195e` on December 6.
 It includes the reviewed cast batches and eight completed user journeys, plus

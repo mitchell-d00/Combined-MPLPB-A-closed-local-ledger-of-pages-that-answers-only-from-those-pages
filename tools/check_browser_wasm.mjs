@@ -27,7 +27,7 @@ const publicAPI=publicContext.MPLPB;
 assert.equal((await publicAPI.ready()).ok,true);
 const reviewHandshake=(await publicAPI.handshake()).data;
 assert.equal(reviewHandshake.system_review.schema,'mplpb-system-review-v1');
-assert.deepEqual(Array.from(reviewHandshake.system_review.required_paths,x=>x.id),['shamash','enki','nabu','nisaba']);
+assert.deepEqual(Array.from(reviewHandshake.system_review.required_paths,x=>x.id),['nabu','shamash','enki','nisaba']);
 const bettyResult=await publicAPI.betty();
 const alResult=await publicAPI.al();
 assert.equal(bettyResult.ok,true);
