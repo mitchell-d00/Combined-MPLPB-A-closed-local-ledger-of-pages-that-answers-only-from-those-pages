@@ -4,8 +4,8 @@ Last reviewed: 2026-12-09.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `1066960feaba9f79f3dd3e29af022e3fb08ea05c` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `f46611d39138c9584d5f3ff1094fa308b3ca89b18e93c76443950a7e22f0768c`.
+Base commit: `46edfdaf656c9d2aefa0afff0d0674d45ffebd9f` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `1ac2123a7cb3c4cfa08d94c9b0824be65d7d5585949a2c43f5bb26d4c7772db4`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,68 +15,35 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Me Run Betty — wording-coverage-01 / Note 0088
-
-PR URL: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/276
-ZIP URL: https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/7bc24bdc14aadb1ab964f9b381f1dd5834f53326/handoff/al-notes/packets/0088/wording-coverage-01-assignment.zip
-Full commit: 7bc24bdc14aadb1ab964f9b381f1dd5834f53326
-ZIP path: handoff/al-notes/packets/0088/wording-coverage-01-assignment.zip
-Expected SHA-256: 7b3c00c3717ec9499f77bcea63c1761f60c1f330618fc97177f58cbc569fe3f1
-Product base: 9047b1faddfa7ba7eebebaf211505319faf51afb
-
-Verify the archive, CRC, inventory, member hashes and all 16 source pins.
-Read NOTE-0088.md and HANDOFF-CONTRACT.md; acknowledge the exact note pin.
-Continue draft #276 on al/0088-wording-coverage. No duplicate PR.
-
-Improve ordinary complete-question wording for existing opening/closing
-hours, declared roles such as architect, and adult/child ticket prices.
-
-Preserve subjects, roles, categories, negation, dates and conditions.
-Never substitute adult for child or director/owner for architect/designer.
-Ambiguous interpretations must clarify/refuse. Only fresh native proof
-supplies values, conflicts and citations.
-
-Freeze the forms/field-label policy, unchanged baseline and a separate
-visible same-operator fresh batch before runtime edits. Retain first
-outcomes and separate corrections; grade complete structured contracts.
-
-Begin inspection and freezing now. Before editing runtime, verify #275
-is green and merged. Al/M handles that merge. Stop if main’s native
-source bytes diverge from the supplied pins.
-
-Preserve native/MCP profiles, raw/resolved policy, CLI/JSON/exit codes,
-Sunday behavior, session safeguards and existing acquisition tests.
-Exercise actual Ask/chat/MCP, both profiles and affected browser/API paths.
-
-No yes/no reasoning, comparisons, models, arbitrary prose, new memory,
-extra weekdays, multi-page follow-up repair or packaging work.
-
-Use Mitchell’s configured Git identity. Keep Bear active and all holds.
-Qualify a tracked extracted candidate, publish and verify the evidence
-ZIP, refresh docs/status/handoff and return exact-head CI to Al.
-Stop on required-check failure or technical blocker.
-No merge, release, deployment or next feature.
+Follow HANDOFF-CONTRACT.md. Review the evidence and exact-head CI, then return to Mitchell for a decision. No merge, release, deployment or next feature.
 
 ### Implemented scope
 
-- Add finite complete-question forms for opening/closing hours, declared architect/designer roles and explicit adult/child ticket prices.
-- Retain original-first native proof, both source policy checks and existing session, profile and CLI behavior.
-- Continue existing draft #276 after verified #275 merge and unchanged native pins.
+- Al review of Note0088 and pinned Betty return on draft #276; preserve source, first outcomes and all holds.
+- Append review evidence only; native/runtime/test sources unchanged from tested runtime1066960 and reporting head46edfdaf.
 
 ### Validation recorded
 
-- Froze policy and visible cases at 2fbebaadce75c4baa339de5af55c24f1fadf14ff and ran the unchanged baseline before runtime edits.
-- Tested committed archive 1066960feaba9f79f3dd3e29af022e3fb08ea05c; all 978 tracked member hashes matched before and after.
-- Passed 15 development cases, 26 visible cases, both native/MCP profile groups, 246 focused tests, real Chromium, bridge, and 15 CLI retest comparisons. First parser and CLI grader outcomes are separately retained.
+- Outer SHA256, CRC, exact 66-entry inventory and all 65 member checksums; assignment seal matches.
+- Reconstructed exact 978-file tracked candidate archive, tree, outer digest and source manifest; all source hashes unchanged after Al checks.
+- Fifteen unchanged native entry-point pins match; only the finite interpreter changed. Tested runtime native/test sources match the reporting head.
+- All 13 hosted checks succeeded on checked_reporting_head; Bear active on main, requiring archive-first and regression.
+- Al replay matched 15 development and 26 visible same-operator cases plus internal 4/4 and external 4/4 routes, with no grading errors.
+- Al reran 30 wording/rewrite/session-transition tests: passed.
+- Sixteen additional visible Al contrasts passed through native Ask and selected chat, checking exact source spans on supported results.
 
 ### Limitations and blocked checks
 
-- Visible wording cases are implementing-operator replay. Independent assessments and all existing holds remain.
-- No merge, release, deployment, packaging or follow-on feature.
+- Finite full-question forms and canonical field labels, not unrestricted conversational understanding.
+- Body-name rewriting requires a prose-admitting profile; external MCP remains restricted.
+- All case sets are exposed development/review material, not a blinded independent-user, Outside, BOA or onboarding evaluation.
+- No runtime changes in this review return. Its later evidence-only commit has separate hosted CI; 13/13 applies to checked_reporting_head.
+- All existing holds retained: #241, #182 first failure, original Journey9 stop/Journey10 NOT_RUN, Asclepius12-14 NOT_RUN, original closures/r1 stops and independent studies. #160/#163/#237 remain open.
 
 ### Next steps
 
-- Verify the public evidence on the existing draft and record both required exact-head CI results for Al.
+- Publish and read back Al review ZIP, record own UTC PR review and exact final-head CI separately.
+- Return to Mitchell for a decision; no merge, release, deployment or next feature.
 
 ## Use this ZIP in your repository
 
