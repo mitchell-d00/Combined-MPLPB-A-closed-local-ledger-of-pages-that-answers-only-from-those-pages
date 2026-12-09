@@ -30,8 +30,8 @@ def main(base, candidate, output):
     cases = [
         ("existing-open", "main", "What time does Juniper Hall open?", [], 0),
         ("existing-sunday", "main", "When does Juniper Hall open on Sundays?", [], 0),
-        ("stateless-fragment", "main", "And on Sundays?", [], 2),
-        ("unsupported-qualifier", "main", "When does Juniper Hall open tomorrow?", [], 2),
+        ("stateless-fragment", "main", "And on Sundays?", [], 3),
+        ("unsupported-qualifier", "main", "When does Juniper Hall open tomorrow?", [], 3),
         ("invalid", "main", "What time does Juniper Hall open?", ["--max-passages", "0"], 2),
     ]
     with TemporaryDirectory(prefix="wording-cli-") as tmp:

@@ -4,8 +4,8 @@ Last reviewed: 2026-12-09.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `edc78e578b2b81d598a8f4e8fa506645b746c290` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `2a42e18fb7d6c86f115fb0810f8d14de44833d92e58eadf62b3ec84bade26887`.
+Base commit: `1066960feaba9f79f3dd3e29af022e3fb08ea05c` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f46611d39138c9584d5f3ff1094fa308b3ca89b18e93c76443950a7e22f0768c`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,29 +15,68 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Set it up give me prompt
+Me Run Betty — wording-coverage-01 / Note 0088
+
+PR URL: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/276
+ZIP URL: https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/7bc24bdc14aadb1ab964f9b381f1dd5834f53326/handoff/al-notes/packets/0088/wording-coverage-01-assignment.zip
+Full commit: 7bc24bdc14aadb1ab964f9b381f1dd5834f53326
+ZIP path: handoff/al-notes/packets/0088/wording-coverage-01-assignment.zip
+Expected SHA-256: 7b3c00c3717ec9499f77bcea63c1761f60c1f330618fc97177f58cbc569fe3f1
+Product base: 9047b1faddfa7ba7eebebaf211505319faf51afb
+
+Verify the archive, CRC, inventory, member hashes and all 16 source pins.
+Read NOTE-0088.md and HANDOFF-CONTRACT.md; acknowledge the exact note pin.
+Continue draft #276 on al/0088-wording-coverage. No duplicate PR.
+
+Improve ordinary complete-question wording for existing opening/closing
+hours, declared roles such as architect, and adult/child ticket prices.
+
+Preserve subjects, roles, categories, negation, dates and conditions.
+Never substitute adult for child or director/owner for architect/designer.
+Ambiguous interpretations must clarify/refuse. Only fresh native proof
+supplies values, conflicts and citations.
+
+Freeze the forms/field-label policy, unchanged baseline and a separate
+visible same-operator fresh batch before runtime edits. Retain first
+outcomes and separate corrections; grade complete structured contracts.
+
+Begin inspection and freezing now. Before editing runtime, verify #275
+is green and merged. Al/M handles that merge. Stop if main’s native
+source bytes diverge from the supplied pins.
+
+Preserve native/MCP profiles, raw/resolved policy, CLI/JSON/exit codes,
+Sunday behavior, session safeguards and existing acquisition tests.
+Exercise actual Ask/chat/MCP, both profiles and affected browser/API paths.
+
+No yes/no reasoning, comparisons, models, arbitrary prose, new memory,
+extra weekdays, multi-page follow-up repair or packaging work.
+
+Use Mitchell’s configured Git identity. Keep Bear active and all holds.
+Qualify a tracked extracted candidate, publish and verify the evidence
+ZIP, refresh docs/status/handoff and return exact-head CI to Al.
+Stop on required-check failure or technical blocker.
+No merge, release, deployment or next feature.
 
 ### Implemented scope
 
-- Publish Note 0088 wording-coverage-01 assignment for Betty in one draft, with pinned native base and documentation dependency.
-- Freeze a checksum-sealed assignment packet with full note, starter, shared contract, return format and sixteen native entry-point source pins.
-- Update Al Notes and open coordination; no runtime implementation or new feature outcome.
+- Add finite complete-question forms for opening/closing hours, declared architect/designer roles and explicit adult/child ticket prices.
+- Retain original-first native proof, both source policy checks and existing session, profile and CLI behavior.
+- Continue existing draft #276 after verified #275 merge and unchanged native pins.
 
 ### Validation recorded
 
-- Reviewed current finite question forms, source/role/price binding, profile boundaries and prior Sunday/session preservation points.
-- New wording baseline, execution and qualification remain NOT_RUN by this assignment; publication validation is separate.
-- Assignment ZIP CRC/exact inventory/all five member hashes and sixteen source pins verified; documentation audit, infrastructure linkage and whitespace checks passed before index/handoff refresh.
+- Froze policy and visible cases at 2fbebaadce75c4baa339de5af55c24f1fadf14ff and ran the unchanged baseline before runtime edits.
+- Tested committed archive 1066960feaba9f79f3dd3e29af022e3fb08ea05c; all 978 tracked member hashes matched before and after.
+- Passed 15 development cases, 26 visible cases, both native/MCP profile groups, 246 focused tests, real Chromium, bridge, and 15 CLI retest comparisons. First parser and CLI grader outcomes are separately retained.
 
 ### Limitations and blocked checks
 
-- #275 has separate exact-head CI/merge status; require it green/merged before Betty runtime edits.
-- Visible prior examples are exposed development motivation, not independent or blind tests. All existing holds remain.
+- Visible wording cases are implementing-operator replay. Independent assessments and all existing holds remain.
+- No merge, release, deployment, packaging or follow-on feature.
 
 ### Next steps
 
-- Betty verifies exact note/packet/source pins and dependency, then freezes policy/baseline/fresh batch before scoped implementation.
-- Publish original outcomes and separate corrections in the assigned draft, qualify tracked source and return exact-head CI/evidence to Al. No merge/release/deployment or next feature.
+- Verify the public evidence on the existing draft and record both required exact-head CI results for Al.
 
 ## Use this ZIP in your repository
 
