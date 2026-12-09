@@ -1,0 +1,1229 @@
+﻿2026-12-09T14:10:46.8591300Z Current runner version: '2.338.2'
+2026-12-09T14:10:46.8616762Z ##[group]Runner Image Provisioner
+2026-12-09T14:10:46.8618186Z Hosted Compute Agent
+2026-12-09T14:10:46.8619116Z Version: 20261111.635
+2026-12-09T14:10:46.8620073Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-09T14:10:46.8621190Z Build Date: 2026-11-11T01:49:01Z
+2026-12-09T14:10:46.8622229Z Worker ID: {0b2e73af-cdf5-441b-af9f-bcef54412e00}
+2026-12-09T14:10:46.8623571Z Region: westus3
+2026-12-09T14:10:46.8624465Z Cloud: Azure
+2026-12-09T14:10:46.8625259Z ##[endgroup]
+2026-12-09T14:10:46.8627990Z ##[group]Operating System
+2026-12-09T14:10:46.8629000Z Ubuntu
+2026-12-09T14:10:46.8629889Z 26.04.1
+2026-12-09T14:10:46.8630668Z LTS
+2026-12-09T14:10:46.8631384Z ##[endgroup]
+2026-12-09T14:10:46.8632391Z ##[group]Runner Image
+2026-12-09T14:10:46.8633551Z Image: ubuntu-26.04
+2026-12-09T14:10:46.8634636Z Version: 20261129.15.1
+2026-12-09T14:10:46.8637385Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-09T14:10:46.8641180Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-09T14:10:46.8643649Z ##[endgroup]
+2026-12-09T14:10:46.8645775Z ##[group]GITHUB_TOKEN Permissions
+2026-12-09T14:10:46.8649316Z Contents: read
+2026-12-09T14:10:46.8650304Z Metadata: read
+2026-12-09T14:10:46.8651698Z ##[endgroup]
+2026-12-09T14:10:46.8655986Z Secret source: Actions
+2026-12-09T14:10:46.8658193Z Cache mode: write
+2026-12-09T14:10:46.8659681Z Prepare workflow directory
+2026-12-09T14:10:46.9035785Z Prepare all required actions
+2026-12-09T14:10:46.9105580Z Getting action download info
+2026-12-09T14:10:47.3010055Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-09T14:10:47.3783571Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-09T14:10:47.4237700Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-12-09T14:10:47.4751737Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-09T14:10:47.6603863Z Complete job name: regression
+2026-12-09T14:10:47.7456281Z ##[group]Run actions/checkout@v4
+2026-12-09T14:10:47.7457065Z with:
+2026-12-09T14:10:47.7457516Z   ref: 462f5739c81073efea1ab458b9adf88144220aa3
+2026-12-09T14:10:47.7458498Z   repository: mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-09T14:10:47.7462737Z   token: ***
+2026-12-09T14:10:47.7463273Z   ssh-strict: true
+2026-12-09T14:10:47.7463670Z   ssh-user: git
+2026-12-09T14:10:47.7464068Z   persist-credentials: true
+2026-12-09T14:10:47.7464511Z   clean: true
+2026-12-09T14:10:47.7464926Z   sparse-checkout-cone-mode: true
+2026-12-09T14:10:47.7465403Z   fetch-depth: 1
+2026-12-09T14:10:47.7465791Z   fetch-tags: false
+2026-12-09T14:10:47.7466199Z   show-progress: true
+2026-12-09T14:10:47.7466602Z   lfs: false
+2026-12-09T14:10:47.7467023Z   submodules: false
+2026-12-09T14:10:47.7467440Z   set-safe-directory: true
+2026-12-09T14:10:47.7467903Z   allow-unsafe-pr-checkout: false
+2026-12-09T14:10:47.7468624Z ##[endgroup]
+2026-12-09T14:10:48.0105212Z Syncing repository: mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-09T14:10:48.0108925Z ##[group]Getting Git version info
+2026-12-09T14:10:48.0111541Z Working directory is '/home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages'
+2026-12-09T14:10:48.0113772Z [command]/usr/bin/git version
+2026-12-09T14:10:48.0119335Z git version 2.56.1
+2026-12-09T14:10:48.0140206Z ##[endgroup]
+2026-12-09T14:10:48.0155621Z Temporarily overriding HOME='/home/runner/work/_temp/fc745189-179d-453b-bca5-553bb5034ad8' before making global git config changes
+2026-12-09T14:10:48.0158026Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-09T14:10:48.0162237Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-09T14:10:48.0225046Z Deleting the contents of '/home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages'
+2026-12-09T14:10:48.0232513Z ##[group]Initializing the repository
+2026-12-09T14:10:48.0239869Z [command]/usr/bin/git init /home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-09T14:10:48.0333124Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-09T14:10:48.0334332Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-09T14:10:48.0335287Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-09T14:10:48.0335989Z hint: call:
+2026-12-09T14:10:48.0336384Z hint:
+2026-12-09T14:10:48.0336882Z hint: 	git config --global init.defaultBranch <name>
+2026-12-09T14:10:48.0337453Z hint:
+2026-12-09T14:10:48.0337986Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-09T14:10:48.0338849Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-09T14:10:48.0339530Z hint:
+2026-12-09T14:10:48.0339913Z hint: 	git branch -m <name>
+2026-12-09T14:10:48.0340349Z hint:
+2026-12-09T14:10:48.0340929Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-09T14:10:48.0345486Z Initialized empty Git repository in /home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/.git/
+2026-12-09T14:10:48.0358544Z [command]/usr/bin/git remote add origin https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-09T14:10:48.0418351Z ##[endgroup]
+2026-12-09T14:10:48.0420226Z ##[group]Disabling automatic garbage collection
+2026-12-09T14:10:48.0423217Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-09T14:10:48.0456542Z ##[endgroup]
+2026-12-09T14:10:48.0457865Z ##[group]Setting up auth
+2026-12-09T14:10:48.0479750Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-09T14:10:48.0524575Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-09T14:10:48.0939318Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-09T14:10:48.0995563Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-09T14:10:48.1218423Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-09T14:10:48.1255822Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-09T14:10:48.1487537Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-09T14:10:48.1524466Z ##[endgroup]
+2026-12-09T14:10:48.1525244Z ##[group]Fetching the repository
+2026-12-09T14:10:48.1533191Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin 462f5739c81073efea1ab458b9adf88144220aa3
+2026-12-09T14:11:07.7563018Z From https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-09T14:11:07.7564467Z  * branch              462f5739c81073efea1ab458b9adf88144220aa3 -> FETCH_HEAD
+2026-12-09T14:11:07.7580828Z ##[endgroup]
+2026-12-09T14:11:07.7581690Z ##[group]Determining the checkout info
+2026-12-09T14:11:07.7582505Z ##[endgroup]
+2026-12-09T14:11:07.7583631Z [command]/usr/bin/git sparse-checkout disable
+2026-12-09T14:11:07.7624066Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-09T14:11:07.7648290Z ##[group]Checking out the ref
+2026-12-09T14:11:07.7651302Z [command]/usr/bin/git checkout --progress --force 462f5739c81073efea1ab458b9adf88144220aa3
+2026-12-09T14:11:08.8954255Z Updating files:  21% (17227/78862)
+2026-12-09T14:11:09.1374388Z Updating files:  22% (17350/78862)
+2026-12-09T14:11:09.3408402Z Updating files:  23% (18139/78862)
+2026-12-09T14:11:09.3566702Z Updating files:  24% (18927/78862)
+2026-12-09T14:11:09.3759383Z Updating files:  25% (19716/78862)
+2026-12-09T14:11:09.3932370Z Updating files:  26% (20505/78862)
+2026-12-09T14:11:09.4089085Z Updating files:  27% (21293/78862)
+2026-12-09T14:11:09.4321626Z Updating files:  28% (22082/78862)
+2026-12-09T14:11:09.4648150Z Updating files:  29% (22870/78862)
+2026-12-09T14:11:09.4908237Z Updating files:  30% (23659/78862)
+2026-12-09T14:11:09.5201287Z Updating files:  31% (24448/78862)
+2026-12-09T14:11:09.5439529Z Updating files:  32% (25236/78862)
+2026-12-09T14:11:09.5630798Z Updating files:  33% (26025/78862)
+2026-12-09T14:11:09.5795791Z Updating files:  34% (26814/78862)
+2026-12-09T14:11:09.5972370Z Updating files:  35% (27602/78862)
+2026-12-09T14:11:09.6251757Z Updating files:  36% (28391/78862)
+2026-12-09T14:11:09.6495633Z Updating files:  37% (29179/78862)
+2026-12-09T14:11:09.6744648Z Updating files:  38% (29968/78862)
+2026-12-09T14:11:09.6956388Z Updating files:  39% (30757/78862)
+2026-12-09T14:11:09.7241562Z Updating files:  40% (31545/78862)
+2026-12-09T14:11:09.7409007Z Updating files:  41% (32334/78862)
+2026-12-09T14:11:09.7579023Z Updating files:  42% (33123/78862)
+2026-12-09T14:11:09.7780066Z Updating files:  43% (33911/78862)
+2026-12-09T14:11:09.7974061Z Updating files:  44% (34700/78862)
+2026-12-09T14:11:09.8174181Z Updating files:  45% (35488/78862)
+2026-12-09T14:11:09.8245377Z Updating files:  46% (36277/78862)
+2026-12-09T14:11:09.9016609Z Updating files:  46% (36556/78862)
+2026-12-09T14:11:09.9264644Z Updating files:  47% (37066/78862)
+2026-12-09T14:11:09.9446055Z Updating files:  48% (37854/78862)
+2026-12-09T14:11:09.9662707Z Updating files:  49% (38643/78862)
+2026-12-09T14:11:09.9822172Z Updating files:  50% (39431/78862)
+2026-12-09T14:11:10.0045846Z Updating files:  51% (40220/78862)
+2026-12-09T14:11:10.0197993Z Updating files:  52% (41009/78862)
+2026-12-09T14:11:10.0425013Z Updating files:  53% (41797/78862)
+2026-12-09T14:11:10.0598071Z Updating files:  54% (42586/78862)
+2026-12-09T14:11:10.0758160Z Updating files:  55% (43375/78862)
+2026-12-09T14:11:10.0952143Z Updating files:  56% (44163/78862)
+2026-12-09T14:11:10.1213170Z Updating files:  57% (44952/78862)
+2026-12-09T14:11:10.1446590Z Updating files:  58% (45740/78862)
+2026-12-09T14:11:10.1614235Z Updating files:  59% (46529/78862)
+2026-12-09T14:11:10.1776830Z Updating files:  60% (47318/78862)
+2026-12-09T14:11:10.2188238Z Updating files:  61% (48106/78862)
+2026-12-09T14:11:10.2975573Z Updating files:  62% (48895/78862)
+2026-12-09T14:11:10.3680363Z Updating files:  63% (49684/78862)
+2026-12-09T14:11:10.4124345Z Updating files:  64% (50472/78862)
+2026-12-09T14:11:10.4302241Z Updating files:  65% (51261/78862)
+2026-12-09T14:11:10.4483567Z Updating files:  66% (52049/78862)
+2026-12-09T14:11:10.4651901Z Updating files:  67% (52838/78862)
+2026-12-09T14:11:10.4834832Z Updating files:  68% (53627/78862)
+2026-12-09T14:11:10.5204372Z Updating files:  69% (54415/78862)
+2026-12-09T14:11:10.6108835Z Updating files:  70% (55204/78862)
+2026-12-09T14:11:10.6342530Z Updating files:  71% (55993/78862)
+2026-12-09T14:11:10.6753991Z Updating files:  72% (56781/78862)
+2026-12-09T14:11:10.7091416Z Updating files:  73% (57570/78862)
+2026-12-09T14:11:10.7359579Z Updating files:  74% (58358/78862)
+2026-12-09T14:11:10.7550415Z Updating files:  75% (59147/78862)
+2026-12-09T14:11:10.7878970Z Updating files:  76% (59936/78862)
+2026-12-09T14:11:10.8244925Z Updating files:  77% (60724/78862)
+2026-12-09T14:11:10.8245672Z Updating files:  78% (61513/78862)
+2026-12-09T14:11:10.9183748Z Updating files:  78% (61515/78862)
+2026-12-09T14:11:10.9483467Z Updating files:  79% (62301/78862)
+2026-12-09T14:11:10.9650193Z Updating files:  80% (63090/78862)
+2026-12-09T14:11:10.9906513Z Updating files:  81% (63879/78862)
+2026-12-09T14:11:11.0074300Z Updating files:  82% (64667/78862)
+2026-12-09T14:11:11.0262112Z Updating files:  83% (65456/78862)
+2026-12-09T14:11:11.0422289Z Updating files:  84% (66245/78862)
+2026-12-09T14:11:11.0659544Z Updating files:  85% (67033/78862)
+2026-12-09T14:11:11.1332973Z Updating files:  86% (67822/78862)
+2026-12-09T14:11:11.2593566Z Updating files:  87% (68610/78862)
+2026-12-09T14:11:11.8284489Z Updating files:  88% (69399/78862)
+2026-12-09T14:11:12.8443073Z Updating files:  88% (69502/78862)
+2026-12-09T14:11:12.8558326Z Updating files:  88% (70012/78862)
+2026-12-09T14:11:12.9481332Z Updating files:  89% (70188/78862)
+2026-12-09T14:11:13.1381549Z Updating files:  90% (70976/78862)
+2026-12-09T14:11:13.7529072Z Updating files:  91% (71765/78862)
+2026-12-09T14:11:13.8245392Z Updating files:  92% (72554/78862)
+2026-12-09T14:11:14.2209255Z Updating files:  92% (72682/78862)
+2026-12-09T14:11:14.3253158Z Updating files:  93% (73342/78862)
+2026-12-09T14:11:14.3454094Z Updating files:  94% (74131/78862)
+2026-12-09T14:11:14.4320056Z Updating files:  95% (74919/78862)
+2026-12-09T14:11:14.5243666Z Updating files:  96% (75708/78862)
+2026-12-09T14:11:14.7997611Z Updating files:  97% (76497/78862)
+2026-12-09T14:11:14.8390743Z Updating files:  98% (77285/78862)
+2026-12-09T14:11:15.0187988Z Updating files:  98% (77328/78862)
+2026-12-09T14:11:15.0678923Z Updating files:  99% (78074/78862)
+2026-12-09T14:11:15.0679490Z Updating files: 100% (78862/78862)
+2026-12-09T14:11:15.0680037Z Updating files: 100% (78862/78862), done.
+2026-12-09T14:11:15.2592197Z Note: switching to '462f5739c81073efea1ab458b9adf88144220aa3'.
+2026-12-09T14:11:15.2592709Z 
+2026-12-09T14:11:15.2593632Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-09T14:11:15.2594597Z changes and commit them, and you can discard any commits you make in this
+2026-12-09T14:11:15.2595476Z state without impacting any branches by switching back to a branch.
+2026-12-09T14:11:15.2595975Z 
+2026-12-09T14:11:15.2596341Z If you want to create a new branch to retain commits you create, you may
+2026-12-09T14:11:15.2597170Z do so (now or later) by using -c with the switch command. Example:
+2026-12-09T14:11:15.2597640Z 
+2026-12-09T14:11:15.2597856Z   git switch -c <new-branch-name>
+2026-12-09T14:11:15.2598245Z 
+2026-12-09T14:11:15.2598437Z Or undo this operation with:
+2026-12-09T14:11:15.2598714Z 
+2026-12-09T14:11:15.2598865Z   git switch -
+2026-12-09T14:11:15.2599086Z 
+2026-12-09T14:11:15.2599437Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-09T14:11:15.2599918Z 
+2026-12-09T14:11:15.2600263Z HEAD is now at 462f5739 Recognize one explicit-record status question with frozen preservation controls
+2026-12-09T14:11:15.2749181Z ##[endgroup]
+2026-12-09T14:11:15.2784560Z [command]/usr/bin/git log -1 --format=%H
+2026-12-09T14:11:15.2809568Z 462f5739c81073efea1ab458b9adf88144220aa3
+2026-12-09T14:11:15.3654791Z ##[group]Run actual_source_sha="$(git rev-parse HEAD)"
+2026-12-09T14:11:15.3655314Z [36;1mactual_source_sha="$(git rev-parse HEAD)"[0m
+2026-12-09T14:11:15.3655720Z [36;1mecho "Tested candidate: $actual_source_sha"[0m
+2026-12-09T14:11:15.3656146Z [36;1mtest "$actual_source_sha" = "$EXPECTED_SOURCE_SHA"[0m
+2026-12-09T14:11:15.3679908Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:11:15.3680185Z env:
+2026-12-09T14:11:15.3680477Z   EXPECTED_SOURCE_SHA: 462f5739c81073efea1ab458b9adf88144220aa3
+2026-12-09T14:11:15.3680823Z ##[endgroup]
+2026-12-09T14:11:15.3761164Z Tested candidate: 462f5739c81073efea1ab458b9adf88144220aa3
+2026-12-09T14:11:15.3850608Z ##[group]Run actions/setup-python@v5
+2026-12-09T14:11:15.3850898Z with:
+2026-12-09T14:11:15.3851103Z   python-version: 3.12
+2026-12-09T14:11:15.3851343Z   check-latest: false
+2026-12-09T14:11:15.3854238Z   token: ***
+2026-12-09T14:11:15.3854462Z   update-environment: true
+2026-12-09T14:11:15.3854705Z   allow-prereleases: false
+2026-12-09T14:11:15.3854942Z   freethreaded: false
+2026-12-09T14:11:15.3855158Z ##[endgroup]
+2026-12-09T14:11:15.7531486Z ##[group]Installed versions
+2026-12-09T14:11:16.0504031Z (node:2423) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-09T14:11:16.0505124Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-09T14:11:16.0505747Z Successfully set up CPython (3.12.16)
+2026-12-09T14:11:16.0506589Z ##[endgroup]
+2026-12-09T14:11:16.1460527Z ##[group]Run actions/setup-node@v4
+2026-12-09T14:11:16.1460813Z with:
+2026-12-09T14:11:16.1461026Z   node-version: 24
+2026-12-09T14:11:16.1461254Z   always-auth: false
+2026-12-09T14:11:16.1461467Z   check-latest: false
+2026-12-09T14:11:16.1464263Z   token: ***
+2026-12-09T14:11:16.1464466Z env:
+2026-12-09T14:11:16.1464729Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:11:16.1465158Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:11:16.1465587Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:11:16.1465964Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:11:16.1466335Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:11:16.1466709Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:11:16.1467024Z ##[endgroup]
+2026-12-09T14:11:16.4636372Z Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+2026-12-09T14:11:16.4644333Z (node:2431) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-09T14:11:16.4645635Z ##[group]Environment details
+2026-12-09T14:11:16.4646715Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-09T14:11:17.9508214Z node: v24.22.3
+2026-12-09T14:11:17.9508579Z npm: 11.19.1
+2026-12-09T14:11:17.9508891Z yarn: 1.22.22
+2026-12-09T14:11:17.9509689Z ##[endgroup]
+2026-12-09T14:11:17.9608980Z ##[group]Run python tools/check_repository_infrastructure.py
+2026-12-09T14:11:17.9609451Z [36;1mpython tools/check_repository_infrastructure.py[0m
+2026-12-09T14:11:17.9609811Z [36;1mpython -m tools.audit_documentation[0m
+2026-12-09T14:11:17.9641063Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:11:17.9641332Z env:
+2026-12-09T14:11:17.9641618Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:11:17.9642045Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:11:17.9642468Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:11:17.9642954Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:11:17.9643447Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:11:17.9643834Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:11:17.9644162Z ##[endgroup]
+2026-12-09T14:11:18.7799616Z PASS infrastructure synchronization: desktop index.html, generated Pages runtime, JavaScript API, corpus staging, docs and workflows are linked
+2026-12-09T14:11:18.7801792Z NOTE static linkage is not runtime/deployment evidence; exact archive, Pyodide and real Chromium tests remain required
+2026-12-09T14:11:19.9473505Z {
+2026-12-09T14:11:19.9473981Z   "reviewed_on": "2026-12-02",
+2026-12-09T14:11:19.9474504Z   "inspected_revision": "914311ef873fc6a814dce6ead484b46dc960a4d6",
+2026-12-09T14:11:19.9474952Z   "documents": 1676,
+2026-12-09T14:11:19.9475258Z   "classifications": {
+2026-12-09T14:11:19.9475534Z     "historical": 1339,
+2026-12-09T14:11:19.9475804Z     "current": 324,
+2026-12-09T14:11:19.9476070Z     "vendor": 13
+2026-12-09T14:11:19.9476312Z   },
+2026-12-09T14:11:19.9476958Z   "evaluation_families": 72,
+2026-12-09T14:11:19.9477669Z   "meaning": "Inventory, preserved bytes and retained test/tool paths checked; historical metrics are not rerun by this check."
+2026-12-09T14:11:19.9478307Z }
+2026-12-09T14:11:19.9567071Z ##[group]Run mkdir -p "$RUNNER_TEMP/reference-corpus"
+2026-12-09T14:11:19.9567487Z [36;1mmkdir -p "$RUNNER_TEMP/reference-corpus"[0m
+2026-12-09T14:11:19.9567853Z [36;1mpython -m unittest tests.test_reference_corpus -v[0m
+2026-12-09T14:11:19.9568363Z [36;1mpython -m tools.build_reference_corpus --output "$RUNNER_TEMP/reference-corpus/release"[0m
+2026-12-09T14:11:19.9589044Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:11:19.9589299Z env:
+2026-12-09T14:11:19.9589572Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:11:19.9590002Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:11:19.9590420Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:11:19.9590799Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:11:19.9591184Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:11:19.9591557Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:11:19.9591925Z ##[endgroup]
+2026-12-09T14:11:44.8718042Z test_catalog_and_source_admission (tests.test_reference_corpus.ReferenceCorpusTests.test_catalog_and_source_admission) ... ok
+2026-12-09T14:11:45.3271238Z test_default_internal_and_external_do_not_promote_machine_drafts (tests.test_reference_corpus.ReferenceCorpusTests.test_default_internal_and_external_do_not_promote_machine_drafts) ... ok
+2026-12-09T14:11:45.3273812Z test_growth_tracks_real_refusals_to_supported (tests.test_reference_corpus.ReferenceCorpusTests.test_growth_tracks_real_refusals_to_supported) ... ok
+2026-12-09T14:11:45.5459185Z test_revision_is_new_id_and_prior_page_remains_in_history (tests.test_reference_corpus.ReferenceCorpusTests.test_revision_is_new_id_and_prior_page_remains_in_history) ... ok
+2026-12-09T14:11:45.5807855Z test_snapshot_has_pinned_deeper_lineage_and_seals (tests.test_reference_corpus.ReferenceCorpusTests.test_snapshot_has_pinned_deeper_lineage_and_seals) ... ok
+2026-12-09T14:11:45.5843527Z test_source_scope_duplicate_and_missing_citation_block_pre_admission (tests.test_reference_corpus.ReferenceCorpusTests.test_source_scope_duplicate_and_missing_citation_block_pre_admission) ... ok
+2026-12-09T14:11:46.0110093Z test_tampering_and_ambiguity_controls_on_separate_copies (tests.test_reference_corpus.ReferenceCorpusTests.test_tampering_and_ambiguity_controls_on_separate_copies) ... ok
+2026-12-09T14:11:46.0126564Z 
+2026-12-09T14:11:46.0127154Z ----------------------------------------------------------------------
+2026-12-09T14:11:46.0127960Z Ran 7 tests in 25.862s
+2026-12-09T14:11:46.0128203Z 
+2026-12-09T14:11:46.0128498Z OK
+2026-12-09T14:12:11.3583226Z [
+2026-12-09T14:12:11.3583716Z   {
+2026-12-09T14:12:11.3584071Z     "version": "0.0.0",
+2026-12-09T14:12:11.3584515Z     "supported": 0,
+2026-12-09T14:12:11.3584819Z     "ambiguous": 0,
+2026-12-09T14:12:11.3585135Z     "wrong": 0,
+2026-12-09T14:12:11.3585500Z     "closed_refusals": 0
+2026-12-09T14:12:11.3585970Z   },
+2026-12-09T14:12:11.3586265Z   {
+2026-12-09T14:12:11.3586606Z     "version": "0.1.0",
+2026-12-09T14:12:11.3586991Z     "supported": 23,
+2026-12-09T14:12:11.3587357Z     "ambiguous": 0,
+2026-12-09T14:12:11.3587689Z     "wrong": 0,
+2026-12-09T14:12:11.3588038Z     "closed_refusals": 23
+2026-12-09T14:12:11.3588416Z   },
+2026-12-09T14:12:11.3588694Z   {
+2026-12-09T14:12:11.3588992Z     "version": "0.2.0",
+2026-12-09T14:12:11.3589402Z     "supported": 48,
+2026-12-09T14:12:11.3589794Z     "ambiguous": 0,
+2026-12-09T14:12:11.3590156Z     "wrong": 0,
+2026-12-09T14:12:11.3590521Z     "closed_refusals": 25
+2026-12-09T14:12:11.3590918Z   },
+2026-12-09T14:12:11.3591226Z   {
+2026-12-09T14:12:11.3591566Z     "version": "0.3.0",
+2026-12-09T14:12:11.3591981Z     "supported": 73,
+2026-12-09T14:12:11.3592395Z     "ambiguous": 0,
+2026-12-09T14:12:11.3593433Z     "wrong": 0,
+2026-12-09T14:12:11.3593844Z     "closed_refusals": 25
+2026-12-09T14:12:11.3594293Z   }
+2026-12-09T14:12:11.3594683Z ]
+2026-12-09T14:12:11.3718336Z ##[group]Run python -m tools.verify_reference_evidence
+2026-12-09T14:12:11.3718738Z [36;1mpython -m tools.verify_reference_evidence[0m
+2026-12-09T14:12:11.3739773Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:12:11.3740067Z env:
+2026-12-09T14:12:11.3740342Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:11.3740771Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:12:11.3741195Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:11.3741576Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:11.3741950Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:11.3742326Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:12:11.3742642Z ##[endgroup]
+2026-12-09T14:12:35.6325777Z {
+2026-12-09T14:12:35.6327273Z   "role": "Authored development replay; not independent validation or external fact certification",
+2026-12-09T14:12:35.6329123Z   "evaluated_source_revision": "1fc908bdead1eb326427a84d8a0d7175a89fb9dd",
+2026-12-09T14:12:35.6329760Z   "versions": [
+2026-12-09T14:12:35.6330070Z     {
+2026-12-09T14:12:35.6330373Z       "version": "0.0.0",
+2026-12-09T14:12:35.6330779Z       "positive_supported": 0,
+2026-12-09T14:12:35.6331167Z       "positive_total": 73,
+2026-12-09T14:12:35.6331559Z       "negative_refusals": 20,
+2026-12-09T14:12:35.6331926Z       "negative_total": 20,
+2026-12-09T14:12:35.6332295Z       "wrong_returns": 0,
+2026-12-09T14:12:35.6332649Z       "ambiguities": 0
+2026-12-09T14:12:35.6333180Z     },
+2026-12-09T14:12:35.6333454Z     {
+2026-12-09T14:12:35.6333738Z       "version": "0.1.0",
+2026-12-09T14:12:35.6334121Z       "positive_supported": 23,
+2026-12-09T14:12:35.6334510Z       "positive_total": 73,
+2026-12-09T14:12:35.6334890Z       "negative_refusals": 20,
+2026-12-09T14:12:35.6335277Z       "negative_total": 20,
+2026-12-09T14:12:35.6335618Z       "wrong_returns": 0,
+2026-12-09T14:12:35.6335971Z       "ambiguities": 0
+2026-12-09T14:12:35.6336292Z     },
+2026-12-09T14:12:35.6336549Z     {
+2026-12-09T14:12:35.6336833Z       "version": "0.2.0",
+2026-12-09T14:12:35.6337211Z       "positive_supported": 48,
+2026-12-09T14:12:35.6337581Z       "positive_total": 73,
+2026-12-09T14:12:35.6337980Z       "negative_refusals": 20,
+2026-12-09T14:12:35.6338370Z       "negative_total": 20,
+2026-12-09T14:12:35.6338737Z       "wrong_returns": 0,
+2026-12-09T14:12:35.6341935Z       "ambiguities": 0
+2026-12-09T14:12:35.6342374Z     },
+2026-12-09T14:12:35.6342662Z     {
+2026-12-09T14:12:35.6343114Z       "version": "0.3.0",
+2026-12-09T14:12:35.6343540Z       "positive_supported": 73,
+2026-12-09T14:12:35.6343954Z       "positive_total": 73,
+2026-12-09T14:12:35.6344368Z       "negative_refusals": 20,
+2026-12-09T14:12:35.6344752Z       "negative_total": 20,
+2026-12-09T14:12:35.6345115Z       "wrong_returns": 0,
+2026-12-09T14:12:35.6345499Z       "ambiguities": 0
+2026-12-09T14:12:35.6345835Z     }
+2026-12-09T14:12:35.6346112Z   ],
+2026-12-09T14:12:35.6346489Z   "current_engine_matches_recorded": false
+2026-12-09T14:12:35.6346910Z }
+2026-12-09T14:12:35.6504893Z ##[group]Run actions/upload-artifact@v4
+2026-12-09T14:12:35.6505191Z with:
+2026-12-09T14:12:35.6505412Z   name: reference-corpus-48320693299
+2026-12-09T14:12:35.6505742Z   path: /home/runner/work/_temp/reference-corpus/release/
+2026-12-09T14:12:35.6506066Z   retention-days: 30
+2026-12-09T14:12:35.6506291Z   if-no-files-found: warn
+2026-12-09T14:12:35.6506536Z   compression-level: 6
+2026-12-09T14:12:35.6506752Z   overwrite: false
+2026-12-09T14:12:35.6506972Z   include-hidden-files: false
+2026-12-09T14:12:35.6507209Z env:
+2026-12-09T14:12:35.6507463Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:35.6507874Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:12:35.6508285Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:35.6508873Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:35.6509249Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:35.6509680Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:12:35.6510002Z ##[endgroup]
+2026-12-09T14:12:35.8268118Z (node:2492) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-09T14:12:35.8269661Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-09T14:12:35.8704429Z With the provided path, there will be 173 files uploaded
+2026-12-09T14:12:35.8706800Z Artifact name is valid!
+2026-12-09T14:12:35.8707378Z Root directory input is valid!
+2026-12-09T14:12:36.2706983Z Beginning upload of artifact content to blob storage
+2026-12-09T14:12:36.4260162Z (node:2492) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-09T14:12:36.7704362Z Uploaded bytes 153927
+2026-12-09T14:12:36.8334521Z Finished uploading artifact content to blob storage!
+2026-12-09T14:12:36.8335957Z SHA256 digest of uploaded artifact zip is a820860f92613746ecb836cbe4ab72cac5a851bbc9b779769125348cab13fac6
+2026-12-09T14:12:36.8337731Z Finalizing artifact upload
+2026-12-09T14:12:37.2340700Z Artifact reference-corpus-48320693299.zip successfully finalized. Artifact ID 16292169062
+2026-12-09T14:12:37.2341888Z Artifact reference-corpus-48320693299 has been successfully uploaded! Final size is 153927 bytes. Artifact ID is 16292169062
+2026-12-09T14:12:37.2348569Z Artifact download URL: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/48320693299/artifacts/16292169062
+2026-12-09T14:12:37.2496747Z ##[group]Run python -m unittest tests.test_integrity_hunt tests.test_record tests.test_ledger tests.test_literal_evidence tests.test_answer_reliability tests.test_answer_support -q
+2026-12-09T14:12:37.2498187Z [36;1mpython -m unittest tests.test_integrity_hunt tests.test_record tests.test_ledger tests.test_literal_evidence tests.test_answer_reliability tests.test_answer_support -q[0m
+2026-12-09T14:12:37.2519006Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:12:37.2519270Z env:
+2026-12-09T14:12:37.2519559Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:37.2520000Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:12:37.2520425Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:37.2520813Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:37.2521205Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:37.2521643Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:12:37.2521968Z ##[endgroup]
+2026-12-09T14:12:42.0981229Z ----------------------------------------------------------------------
+2026-12-09T14:12:42.0981906Z Ran 78 tests in 4.502s
+2026-12-09T14:12:42.0982124Z 
+2026-12-09T14:12:42.0982254Z OK
+2026-12-09T14:12:42.1305466Z ##[group]Run mkdir -p "$RUNNER_TEMP/graph-evaluation"
+2026-12-09T14:12:42.1305990Z [36;1mmkdir -p "$RUNNER_TEMP/graph-evaluation"[0m
+2026-12-09T14:12:42.1306848Z [36;1mpython -m unittest tests.test_relation_graph tests.test_relation_graph_synthetic_users tests.test_relation_graph_generated tests.test_operational_evidence -v[0m
+2026-12-09T14:12:42.1307955Z [36;1mpython -m tools.simulate_relation_graph_users --output "$RUNNER_TEMP/graph-evaluation/synthetic-users.json"[0m
+2026-12-09T14:12:42.1308864Z [36;1mpython -m tools.benchmark_relation_graph --output "$RUNNER_TEMP/graph-evaluation/diverse-benchmark.json"[0m
+2026-12-09T14:12:42.1309724Z [36;1mpython -m tools.evaluate_relation_graph --output "$RUNNER_TEMP/graph-evaluation/frozen-retest.json"[0m
+2026-12-09T14:12:42.1333721Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:12:42.1334221Z env:
+2026-12-09T14:12:42.1334555Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:42.1335147Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:12:42.1335654Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:42.1336105Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:42.1336562Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:42.1337010Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:12:42.1337391Z ##[endgroup]
+2026-12-09T14:12:42.2421900Z test_browser_capture_manifest_is_only_metadata_and_must_be_pinned (tests.test_relation_graph.RelationGraphTests.test_browser_capture_manifest_is_only_metadata_and_must_be_pinned) ... ok
+2026-12-09T14:12:42.2802553Z test_changed_codes_quantities_and_durations (tests.test_relation_graph.RelationGraphTests.test_changed_codes_quantities_and_durations) ... ok
+2026-12-09T14:12:42.2883498Z test_competing_sources_ambiguity_without_top_one (tests.test_relation_graph.RelationGraphTests.test_competing_sources_ambiguity_without_top_one) ... ok
+2026-12-09T14:12:42.3299032Z test_cross_domain_storage_owner_date_status_location_contents_and_schedule (tests.test_relation_graph.RelationGraphTests.test_cross_domain_storage_owner_date_status_location_contents_and_schedule) ... ok
+2026-12-09T14:12:42.3633913Z test_cross_domain_unsupported_qualifiers_and_dates_abstain (tests.test_relation_graph.RelationGraphTests.test_cross_domain_unsupported_qualifiers_and_dates_abstain) ... ok
+2026-12-09T14:12:42.6914211Z test_existing_studio_source_without_changing_frozen_files (tests.test_relation_graph.RelationGraphTests.test_existing_studio_source_without_changing_frozen_files) ... ok
+2026-12-09T14:12:42.7223944Z test_near_miss_denials_and_unsafe_suffixes_do_not_return (tests.test_relation_graph.RelationGraphTests.test_near_miss_denials_and_unsafe_suffixes_do_not_return) ... ok
+2026-12-09T14:12:42.7296914Z test_provenance_seals_not_for_external (tests.test_relation_graph.RelationGraphTests.test_provenance_seals_not_for_external) ... ok
+2026-12-09T14:12:42.7323432Z test_source_diagnostics_distinguish_graph_from_truth (tests.test_relation_graph.RelationGraphTests.test_source_diagnostics_distinguish_graph_from_truth) ... ok
+2026-12-09T14:12:42.8848539Z test_all_six_personas_preserve_expected_evidence_and_refusal (tests.test_relation_graph_synthetic_users.SyntheticUserGraphTests.test_all_six_personas_preserve_expected_evidence_and_refusal) ... ok
+2026-12-09T14:12:43.0350315Z test_condition_and_relation_graph_have_pinned_source_quotes (tests.test_relation_graph_synthetic_users.SyntheticUserGraphTests.test_condition_and_relation_graph_have_pinned_source_quotes) ... ok
+2026-12-09T14:12:44.6353525Z test_all_relationships_expected_results_and_abstentions (tests.test_relation_graph_generated.DiverseSmokeBenchTests.test_all_relationships_expected_results_and_abstentions) ... ok
+2026-12-09T14:12:44.6356219Z test_source_mutations_and_duplicate_owner_ambiguity (tests.test_relation_graph_generated.DiverseSmokeBenchTests.test_source_mutations_and_duplicate_owner_ambiguity) ... ok
+2026-12-09T14:12:44.6359090Z test_unique_fixed_seed_and_twelve_independent_domains (tests.test_relation_graph_generated.DiverseSmokeBenchTests.test_unique_fixed_seed_and_twelve_independent_domains) ... ok
+2026-12-09T14:12:44.6438250Z test_changed_conditional_entities_outcomes_and_full_quotes (tests.test_operational_evidence.OperationalEvidenceTests.test_changed_conditional_entities_outcomes_and_full_quotes) ... ok
+2026-12-09T14:12:44.7924275Z test_existing_adjacent_unanswerable_stays_unanswered (tests.test_operational_evidence.OperationalEvidenceTests.test_existing_adjacent_unanswerable_stays_unanswered) ... ok
+2026-12-09T14:12:44.8904024Z test_existing_frozen_studio_cases_without_rewriting_probes (tests.test_operational_evidence.OperationalEvidenceTests.test_existing_frozen_studio_cases_without_rewriting_probes) ... ok
+2026-12-09T14:12:44.8986671Z test_multiple_eligible_sources_are_ambiguous (tests.test_operational_evidence.OperationalEvidenceTests.test_multiple_eligible_sources_are_ambiguous) ... ok
+2026-12-09T14:12:44.9057501Z test_no_rewrite_of_conditional_or_qualified_question (tests.test_operational_evidence.OperationalEvidenceTests.test_no_rewrite_of_conditional_or_qualified_question) ... ok
+2026-12-09T14:12:44.9205317Z test_no_subject_or_antecedent_substitution (tests.test_operational_evidence.OperationalEvidenceTests.test_no_subject_or_antecedent_substitution) ... ok
+2026-12-09T14:12:44.9354165Z test_page_context_and_heading_are_not_evidence (tests.test_operational_evidence.OperationalEvidenceTests.test_page_context_and_heading_are_not_evidence) ... ok
+2026-12-09T14:12:44.9356451Z test_parsed_frames_do_not_claim_world_truth (tests.test_operational_evidence.OperationalEvidenceTests.test_parsed_frames_do_not_claim_world_truth) ... ok
+2026-12-09T14:12:44.9428258Z test_sealed_delivery_and_exclusions_remain_authoritative (tests.test_operational_evidence.OperationalEvidenceTests.test_sealed_delivery_and_exclusions_remain_authoritative) ... ok
+2026-12-09T14:12:44.9509030Z test_separation_lists_generalize_without_inferred_composition (tests.test_operational_evidence.OperationalEvidenceTests.test_separation_lists_generalize_without_inferred_composition) ... ok
+2026-12-09T14:12:44.9511663Z 
+2026-12-09T14:12:44.9512318Z ----------------------------------------------------------------------
+2026-12-09T14:12:44.9513107Z Ran 24 tests in 2.734s
+2026-12-09T14:12:44.9513347Z 
+2026-12-09T14:12:44.9513474Z OK
+2026-12-09T14:12:53.1967883Z ##[group]Run actions/upload-artifact@v4
+2026-12-09T14:12:53.1968347Z with:
+2026-12-09T14:12:53.1968745Z   name: source-evidence-graph-48320693299
+2026-12-09T14:12:53.1969240Z   path: /home/runner/work/_temp/graph-evaluation/
+2026-12-09T14:12:53.1969751Z   if-no-files-found: warn
+2026-12-09T14:12:53.1970097Z   compression-level: 6
+2026-12-09T14:12:53.1970460Z   overwrite: false
+2026-12-09T14:12:53.1970802Z   include-hidden-files: false
+2026-12-09T14:12:53.1971198Z env:
+2026-12-09T14:12:53.1971592Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:53.1972241Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:12:53.1973085Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:53.1973687Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:53.1974288Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:53.1974981Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:12:53.1975516Z ##[endgroup]
+2026-12-09T14:12:53.3685541Z (node:2529) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-09T14:12:53.3686402Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-09T14:12:53.3735482Z With the provided path, there will be 3 files uploaded
+2026-12-09T14:12:53.3741237Z Artifact name is valid!
+2026-12-09T14:12:53.3741849Z Root directory input is valid!
+2026-12-09T14:12:53.7260780Z Beginning upload of artifact content to blob storage
+2026-12-09T14:12:53.7530508Z (node:2529) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-09T14:12:54.0051286Z Uploaded bytes 37731
+2026-12-09T14:12:54.0653608Z Finished uploading artifact content to blob storage!
+2026-12-09T14:12:54.0655712Z SHA256 digest of uploaded artifact zip is e79839cff9ddca5d5f9f648cc5893d7b993e4ce92548a2f54537046c716549cb
+2026-12-09T14:12:54.0657534Z Finalizing artifact upload
+2026-12-09T14:12:54.4341009Z Artifact source-evidence-graph-48320693299.zip successfully finalized. Artifact ID 16292484064
+2026-12-09T14:12:54.4341957Z Artifact source-evidence-graph-48320693299 has been successfully uploaded! Final size is 37731 bytes. Artifact ID is 16292484064
+2026-12-09T14:12:54.4348186Z Artifact download URL: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/48320693299/artifacts/16292484064
+2026-12-09T14:12:54.4459221Z ##[group]Run python -m unittest discover -s tests -q
+2026-12-09T14:12:54.4459642Z [36;1mpython -m unittest discover -s tests -q[0m
+2026-12-09T14:12:54.4479954Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:12:54.4480225Z env:
+2026-12-09T14:12:54.4480504Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:54.4480956Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:12:54.4481388Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:54.4481776Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:54.4482169Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:12:54.4482553Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:12:54.4483074Z ##[endgroup]
+2026-12-09T14:13:16.5816558Z Executing <Task finished name='Task-5' coro=<BrowserBridgeTests.test_automatic_lookup_can_be_disabled_and_failure_preserves_chain() done, defined at /home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tests/test_browser_bridge.py:124> result=None created at /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/asyncio/runners.py:100> took 11.878 seconds
+2026-12-09T14:13:19.6519996Z Executing <Task finished name='Task-10' coro=<BrowserBridgeTests.test_automatic_topic_lookup_captures_wiki_and_preserves_mode() done, defined at /home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tests/test_browser_bridge.py:102> result=None created at /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/asyncio/runners.py:100> took 3.068 seconds
+2026-12-09T14:13:20.2860966Z Executing <Task finished name='Task-30' coro=<BrowserBridgeTests.test_exhausted_local_text_expands_once_without_skipping_new_source() done, defined at /home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tests/test_browser_bridge.py:136> result=None created at /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/asyncio/runners.py:100> took 0.623 seconds
+2026-12-09T14:13:20.8896697Z Executing <Task finished name='Task-85' coro=<BrowserBridgeTests.test_search_crawls_wiki_builds_and_preserves_previous_session() done, defined at /home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tests/test_browser_bridge.py:78> result=None created at /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/asyncio/runners.py:100> took 0.194 seconds
+2026-12-09T14:14:41.6930985Z wrote /tmp/mplpb-efhnmpmu/corpus/output/index.html
+2026-12-09T14:14:56.1509342Z Who surveyed West Reach?
+2026-12-09T14:14:56.1511655Z supported_answer — supported_documentary_assertion
+2026-12-09T14:14:56.1513674Z Source assertion: Ada Rose surveyed West Reach. Source-attributed statement; event/person identity and historical truth are not independently verified.
+2026-12-09T14:14:56.1514820Z 
+2026-12-09T14:14:56.1515100Z Who wrote the berth ledger?
+2026-12-09T14:14:56.1515916Z clarify — documentary_scope_ambiguous
+2026-12-09T14:14:56.1517570Z Source assertion: Tomas Venn wrote the berth ledger. Source-attributed statement; event/person identity and historical truth are not independently verified.
+2026-12-09T14:14:56.1518938Z Source assertion: Elin Ward wrote the berth ledger. Source-attributed statement; event/person identity and historical truth are not independently verified.
+2026-12-09T14:14:56.1520281Z Unresolved: Who wrote the berth ledger: Exact requested argument, reference, qualification, or complete contrary-evidence search is not established.
+2026-12-09T14:14:56.1521246Z 
+2026-12-09T14:14:56.1521717Z Did surveying West Reach cause the bombardment of South Cove?
+2026-12-09T14:14:56.1522298Z abstain — interpretation_unsupported
+2026-12-09T14:14:56.1523239Z Eligible passages exist, but the strict reader cannot establish an answer to this question.
+2026-12-09T14:14:56.1523662Z 
+2026-12-09T14:14:56.1524378Z Distinguish the bombardment, surrender, evacuation and telegram dates in the South Cove record, without treating the webpage review date as an event date.
+2026-12-09T14:14:56.1525321Z supported_answer — supported_documentary_assertion
+2026-12-09T14:14:56.1535048Z The source states these separate date relationships. telegram: July 23, 1884 [source_catalogue_document_date; year 1884]. Source statement: “Citation: Telegram from Captain Vale announcing withdrawal from South Cove; July 23, 1884; Archive collection.”. bombardment: July 18 [source_reported_action_date; year unstated]. Source statement: “On July 18, the coastal artillery opened fire on the harbour.”. surrender: July 19 at 4:15 p.m. [source_reported_action_date; year unstated]. Source statement: “At 4:15 p.m., July 19, Captain Vale surrendered South Cove, evacuating the garrison on the following day.”. evacuation: the following day (calendar day: July 20) [explicit_same_clause_relative_date; year unstated]. Source statement: “At 4:15 p.m., July 19, Captain Vale surrendered South Cove, evacuating the garrison on the following day.”. Webpage review: March 2, 2021; not an event date. Only the complete cited wording is checked; historical truth and event/person identity are not independently verified. Date relationships are source-attributed; catalogue dates do not prove dispatch or receipt. Artillery firing is a literal action category, not resolved historical event identity. No year is inherited from another date role. Calendar display arithmetic uses the proleptic Gregorian convention; the source calendar is not authenticated.
+2026-12-09T14:14:56.1540325Z 
+2026-12-09T14:14:56.1540465Z DP00001 completed
+2026-12-09T14:17:01.8443974Z 127.0.0.1 - - [09/Dec/2026 14:17:01] "GET / HTTP/1.1" 200 -
+2026-12-09T14:17:01.8453019Z 127.0.0.1 - - [09/Dec/2026 14:17:01] "GET /index.html HTTP/1.1" 200 -
+2026-12-09T14:17:01.8465412Z 127.0.0.1 - - [09/Dec/2026 14:17:01] "GET /api/experiment HTTP/1.1" 200 -
+2026-12-09T14:17:01.8473160Z 127.0.0.1 - - [09/Dec/2026 14:17:01] "GET /missing HTTP/1.1" 404 -
+2026-12-09T14:17:01.8480722Z 127.0.0.1 - - [09/Dec/2026 14:17:01] "GET / HTTP/1.1" 200 -
+2026-12-09T14:17:01.8799919Z 127.0.0.1 - - [09/Dec/2026 14:17:01] "POST /api/query HTTP/1.1" 200 -
+2026-12-09T14:17:01.8956793Z 127.0.0.1 - - [09/Dec/2026 14:17:01] "POST /api/query HTTP/1.1" 200 -
+2026-12-09T14:17:01.9073648Z 127.0.0.1 - - [09/Dec/2026 14:17:01] "POST /api/query HTTP/1.1" 200 -
+2026-12-09T14:17:01.9381747Z 127.0.0.1 - - [09/Dec/2026 14:17:01] "POST /api/chat HTTP/1.1" 200 -
+2026-12-09T14:17:01.9845323Z 127.0.0.1 - - [09/Dec/2026 14:17:01] "POST /api/chat HTTP/1.1" 200 -
+2026-12-09T14:17:01.9870967Z 127.0.0.1 - - [09/Dec/2026 14:17:01] "POST /api/chat/export HTTP/1.1" 200 -
+2026-12-09T14:17:01.9908239Z 127.0.0.1 - - [09/Dec/2026 14:17:01] "POST /api/chat/resume HTTP/1.1" 200 -
+2026-12-09T14:17:01.9929228Z 127.0.0.1 - - [09/Dec/2026 14:17:01] "POST /api/chat/reset HTTP/1.1" 200 -
+2026-12-09T14:17:01.9937413Z 127.0.0.1 - - [09/Dec/2026 14:17:01] "POST /api/chat/export HTTP/1.1" 400 -
+2026-12-09T14:17:02.0179430Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "POST /api/chat HTTP/1.1" 200 -
+2026-12-09T14:17:02.0413069Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "POST /api/chat HTTP/1.1" 200 -
+2026-12-09T14:17:02.0837631Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "POST /api/chat HTTP/1.1" 200 -
+2026-12-09T14:17:02.0963722Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "POST /api/query HTTP/1.1" 200 -
+2026-12-09T14:17:02.0990451Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "GET /api/page?corpus=canned&path=canned-0001.html&profile=external HTTP/1.1" 400 -
+2026-12-09T14:17:02.1015149Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "GET /api/page?corpus=canned&path=canned-0001.html&profile=internal HTTP/1.1" 200 -
+2026-12-09T14:17:02.1022720Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "GET /api/state HTTP/1.1" 403 -
+2026-12-09T14:17:02.1030882Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "POST /api/query HTTP/1.1" 403 -
+2026-12-09T14:17:02.1176699Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "GET /api/history HTTP/1.1" 200 -
+2026-12-09T14:17:02.1192930Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "POST /api/query HTTP/1.1" 400 -
+2026-12-09T14:17:02.1201047Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "POST /api/query HTTP/1.1" 400 -
+2026-12-09T14:17:02.1210407Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "POST /api/query HTTP/1.1" 400 -
+2026-12-09T14:17:02.1218069Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "POST /api/query HTTP/1.1" 400 -
+2026-12-09T14:17:02.1225716Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "POST /api/query HTTP/1.1" 415 -
+2026-12-09T14:17:02.1379301Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "GET /api/inventory?corpus=studio&profile=internal HTTP/1.1" 200 -
+2026-12-09T14:17:02.1528825Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "GET /api/page?corpus=studio&path=derived%2Fstudio-0024.html HTTP/1.1" 400 -
+2026-12-09T14:17:02.1559693Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "GET /api/inventory?corpus=canned&profile=external HTTP/1.1" 200 -
+2026-12-09T14:17:02.1612370Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "GET /api/page?corpus=canned&path=..%2F..%2FREADME.md HTTP/1.1" 400 -
+2026-12-09T14:17:02.1625799Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "POST /api/query HTTP/1.1" 400 -
+2026-12-09T14:17:02.1639100Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "GET /api/team-building?role=betty HTTP/1.1" 200 -
+2026-12-09T14:17:02.1652317Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "GET /api/team-building?role=al HTTP/1.1" 200 -
+2026-12-09T14:17:02.1661629Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "GET /api/team-building?role=unknown HTTP/1.1" 400 -
+2026-12-09T14:17:02.1785020Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "POST /api/query HTTP/1.1" 200 -
+2026-12-09T14:17:02.1941172Z 127.0.0.1 - - [09/Dec/2026 14:17:02] "POST /api/query HTTP/1.1" 200 -
+2026-12-09T14:17:09.0696271Z Executing <Task finished name='Task-126' coro=<LiveAcquisitionRegressionTests.test_dictionary_stays_local_with_enabled_wiki_for_prefixed_apple() done, defined at /home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tests/test_live_acquisition.py:11> result=None created at /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/asyncio/runners.py:100> took 6.020 seconds
+2026-12-09T14:17:15.0224248Z Executing <Task finished name='Task-131' coro=<LiveAcquisitionRegressionTests.test_failed_automatic_lookup_backs_off_without_changing_evidence() done, defined at /home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tests/test_live_acquisition.py:36> result=None created at /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/asyncio/runners.py:100> took 5.951 seconds
+2026-12-09T14:20:55.9976438Z 127.0.0.1 - - [09/Dec/2026 14:20:55] "POST /api/work HTTP/1.1" 400 -
+2026-12-09T14:20:55.9986578Z 127.0.0.1 - - [09/Dec/2026 14:20:55] "POST /api/work HTTP/1.1" 400 -
+2026-12-09T14:20:56.0020458Z 127.0.0.1 - - [09/Dec/2026 14:20:56] "POST /api/work HTTP/1.1" 200 -
+2026-12-09T14:20:56.0030424Z 127.0.0.1 - - [09/Dec/2026 14:20:56] "GET /api/query HTTP/1.1" 404 -
+2026-12-09T14:20:56.0039367Z 127.0.0.1 - - [09/Dec/2026 14:20:56] "GET /api/page?corpus=studio&path=kiln/studio-0004.html HTTP/1.1" 404 -
+2026-12-09T14:20:56.0047738Z 127.0.0.1 - - [09/Dec/2026 14:20:56] "GET /api/state HTTP/1.1" 404 -
+2026-12-09T14:20:56.0054940Z 127.0.0.1 - - [09/Dec/2026 14:20:56] "GET / HTTP/1.1" 404 -
+2026-12-09T14:20:56.0061924Z 127.0.0.1 - - [09/Dec/2026 14:20:56] "POST /api/query HTTP/1.1" 404 -
+2026-12-09T14:21:56.6819604Z ----------------------------------------------------------------------
+2026-12-09T14:21:56.6821289Z Ran 2022 tests in 541.189s
+2026-12-09T14:21:56.6821786Z 
+2026-12-09T14:21:56.6822095Z OK (skipped=1)
+2026-12-09T14:21:57.2245728Z ##[group]Run python -m venv "$RUNNER_TEMP/mcp-sdk"
+2026-12-09T14:21:57.2246268Z [36;1mpython -m venv "$RUNNER_TEMP/mcp-sdk"[0m
+2026-12-09T14:21:57.2246752Z [36;1m"$RUNNER_TEMP/mcp-sdk/bin/python" -m pip install "mcp==1.26.0"[0m
+2026-12-09T14:21:57.2247461Z [36;1m"$RUNNER_TEMP/mcp-sdk/bin/python" tools/check_mcp_client.py --output "$RUNNER_TEMP/mcp-client.json"[0m
+2026-12-09T14:21:57.2270803Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:21:57.2271143Z env:
+2026-12-09T14:21:57.2271490Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:21:57.2272028Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:21:57.2272564Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:21:57.2273272Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:21:57.2273753Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:21:57.2274233Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:21:57.2274571Z ##[endgroup]
+2026-12-09T14:22:00.0382331Z Collecting mcp==1.26.0
+2026-12-09T14:22:00.0765494Z   Downloading mcp-1.26.0-py3-none-any.whl.metadata (89 kB)
+2026-12-09T14:22:00.1138014Z Collecting anyio>=4.5 (from mcp==1.26.0)
+2026-12-09T14:22:00.1242960Z   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+2026-12-09T14:22:00.1345430Z Collecting httpx-sse>=0.4 (from mcp==1.26.0)
+2026-12-09T14:22:00.1447744Z   Downloading httpx_sse-0.4.3-py3-none-any.whl.metadata (9.7 kB)
+2026-12-09T14:22:00.1621104Z Collecting httpx>=0.27.1 (from mcp==1.26.0)
+2026-12-09T14:22:00.1724058Z   Downloading httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+2026-12-09T14:22:00.1950018Z Collecting jsonschema>=4.20.0 (from mcp==1.26.0)
+2026-12-09T14:22:00.2053111Z   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+2026-12-09T14:22:00.2227516Z Collecting pydantic-settings>=2.5.2 (from mcp==1.26.0)
+2026-12-09T14:22:00.2333666Z   Downloading pydantic_settings-2.16.4-py3-none-any.whl.metadata (4.0 kB)
+2026-12-09T14:22:00.3376930Z Collecting pydantic<3.0.0,>=2.11.0 (from mcp==1.26.0)
+2026-12-09T14:22:00.3477366Z   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+2026-12-09T14:22:00.3758437Z Collecting pyjwt>=2.10.1 (from pyjwt[crypto]>=2.10.1->mcp==1.26.0)
+2026-12-09T14:22:00.3864124Z   Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+2026-12-09T14:22:00.4005942Z Collecting python-multipart>=0.0.9 (from mcp==1.26.0)
+2026-12-09T14:22:00.4106428Z   Downloading python_multipart-0.0.34-py3-none-any.whl.metadata (6.3 kB)
+2026-12-09T14:22:00.4302464Z Collecting sse-starlette>=1.6.1 (from mcp==1.26.0)
+2026-12-09T14:22:00.4404906Z   Downloading sse_starlette-3.7.1-py3-none-any.whl.metadata (15 kB)
+2026-12-09T14:22:00.4705909Z Collecting starlette>=0.27 (from mcp==1.26.0)
+2026-12-09T14:22:00.4806060Z   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+2026-12-09T14:22:00.4973350Z Collecting typing-extensions>=4.9.0 (from mcp==1.26.0)
+2026-12-09T14:22:00.5075528Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-09T14:22:00.5178024Z Collecting typing-inspection>=0.4.1 (from mcp==1.26.0)
+2026-12-09T14:22:00.5293282Z   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+2026-12-09T14:22:00.5559450Z Collecting uvicorn>=0.31.1 (from mcp==1.26.0)
+2026-12-09T14:22:00.5659288Z   Downloading uvicorn-0.56.0-py3-none-any.whl.metadata (6.8 kB)
+2026-12-09T14:22:00.5821826Z Collecting idna>=2.8 (from anyio>=4.5->mcp==1.26.0)
+2026-12-09T14:22:00.5924608Z   Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+2026-12-09T14:22:00.6134351Z Collecting certifi (from httpx>=0.27.1->mcp==1.26.0)
+2026-12-09T14:22:00.6236669Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+2026-12-09T14:22:00.6404188Z Collecting httpcore==1.* (from httpx>=0.27.1->mcp==1.26.0)
+2026-12-09T14:22:00.6506517Z   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+2026-12-09T14:22:00.6643937Z Collecting h11>=0.16 (from httpcore==1.*->httpx>=0.27.1->mcp==1.26.0)
+2026-12-09T14:22:00.6746225Z   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+2026-12-09T14:22:00.6901550Z Collecting attrs>=22.2.0 (from jsonschema>=4.20.0->mcp==1.26.0)
+2026-12-09T14:22:00.7002782Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+2026-12-09T14:22:00.7130062Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=4.20.0->mcp==1.26.0)
+2026-12-09T14:22:00.7255860Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+2026-12-09T14:22:00.7496499Z Collecting referencing>=0.28.4 (from jsonschema>=4.20.0->mcp==1.26.0)
+2026-12-09T14:22:00.7600073Z   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+2026-12-09T14:22:00.9569840Z Collecting rpds-py>=0.25.0 (from jsonschema>=4.20.0->mcp==1.26.0)
+2026-12-09T14:22:00.9675138Z   Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+2026-12-09T14:22:00.9795530Z Collecting annotated-types>=0.6.0 (from pydantic<3.0.0,>=2.11.0->mcp==1.26.0)
+2026-12-09T14:22:00.9897098Z   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+2026-12-09T14:22:01.5279882Z Collecting pydantic-core==2.50.5 (from pydantic<3.0.0,>=2.11.0->mcp==1.26.0)
+2026-12-09T14:22:01.5383596Z   Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+2026-12-09T14:22:01.5669702Z Collecting python-dotenv>=1.2.2 (from pydantic-settings>=2.5.2->mcp==1.26.0)
+2026-12-09T14:22:01.5772224Z   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+2026-12-09T14:22:01.7700554Z Collecting cryptography>=3.4.0 (from pyjwt[crypto]>=2.10.1->mcp==1.26.0)
+2026-12-09T14:22:01.7803963Z   Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.5 kB)
+2026-12-09T14:22:01.8285321Z Collecting click>=7.0 (from uvicorn>=0.31.1->mcp==1.26.0)
+2026-12-09T14:22:01.8387590Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+2026-12-09T14:22:01.9200022Z Collecting cffi>=2.0.0 (from cryptography>=3.4.0->pyjwt[crypto]>=2.10.1->mcp==1.26.0)
+2026-12-09T14:22:01.9304738Z   Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+2026-12-09T14:22:01.9609588Z Collecting pycparser (from cffi>=2.0.0->cryptography>=3.4.0->pyjwt[crypto]>=2.10.1->mcp==1.26.0)
+2026-12-09T14:22:01.9712276Z   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+2026-12-09T14:22:01.9871284Z Downloading mcp-1.26.0-py3-none-any.whl (233 kB)
+2026-12-09T14:22:02.0014405Z Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+2026-12-09T14:22:02.0136868Z Downloading httpx-0.29.0-py3-none-any.whl (73 kB)
+2026-12-09T14:22:02.0257009Z Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+2026-12-09T14:22:02.0380750Z Downloading httpx_sse-0.4.3-py3-none-any.whl (9.0 kB)
+2026-12-09T14:22:02.0501102Z Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+2026-12-09T14:22:02.0623391Z Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+2026-12-09T14:22:02.0842388Z Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+2026-12-09T14:22:02.1001417Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 157.2 MB/s eta 0:00:00
+2026-12-09T14:22:02.1106347Z Downloading pydantic_settings-2.16.4-py3-none-any.whl (85 kB)
+2026-12-09T14:22:02.1225885Z Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+2026-12-09T14:22:02.1344881Z Downloading python_multipart-0.0.34-py3-none-any.whl (32 kB)
+2026-12-09T14:22:02.1465774Z Downloading sse_starlette-3.7.1-py3-none-any.whl (18 kB)
+2026-12-09T14:22:02.1583470Z Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+2026-12-09T14:22:02.1703534Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-09T14:22:02.1821594Z Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+2026-12-09T14:22:02.1948099Z Downloading uvicorn-0.56.0-py3-none-any.whl (88 kB)
+2026-12-09T14:22:02.2069739Z Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+2026-12-09T14:22:02.2189368Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+2026-12-09T14:22:02.2309562Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+2026-12-09T14:22:02.2433526Z Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl (4.9 MB)
+2026-12-09T14:22:02.2628109Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 274.5 MB/s eta 0:00:00
+2026-12-09T14:22:02.2732256Z Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+2026-12-09T14:22:02.2850833Z Downloading idna-3.21-py3-none-any.whl (69 kB)
+2026-12-09T14:22:02.2973264Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+2026-12-09T14:22:02.3092493Z Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+2026-12-09T14:22:02.3210128Z Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+2026-12-09T14:22:02.3328988Z Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (371 kB)
+2026-12-09T14:22:02.3457331Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+2026-12-09T14:22:02.3578781Z Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+2026-12-09T14:22:02.3701667Z Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+2026-12-09T14:22:02.4458342Z Installing collected packages: typing-extensions, rpds-py, python-multipart, python-dotenv, pyjwt, pycparser, idna, httpx-sse, h11, click, certifi, attrs, annotated-types, uvicorn, typing-inspection, referencing, pydantic-core, httpcore, cffi, anyio, starlette, pydantic, jsonschema-specifications, httpx, cryptography, sse-starlette, pydantic-settings, jsonschema, mcp
+2026-12-09T14:22:03.9301968Z Successfully installed annotated-types-0.8.0 anyio-4.16.0 attrs-26.1.0 certifi-2026.11.20 cffi-2.1.1 click-8.5.1 cryptography-51.0.1 h11-0.16.0 httpcore-1.0.9 httpx-0.29.0 httpx-sse-0.4.3 idna-3.21 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 mcp-1.26.0 pycparser-3.12 pydantic-2.14.4 pydantic-core-2.50.5 pydantic-settings-2.16.4 pyjwt-2.15.1 python-dotenv-1.2.4 python-multipart-0.0.34 referencing-0.37.0 rpds-py-2026.9.1 sse-starlette-3.7.1 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.56.0
+2026-12-09T14:22:04.0044260Z 
+2026-12-09T14:22:04.0045389Z [notice] A new release of pip is available: 25.0.1 -> 26.3
+2026-12-09T14:22:04.0046058Z [notice] To update, run: python -m pip install --upgrade pip
+2026-12-09T14:22:05.2607076Z {
+2026-12-09T14:22:05.2624854Z   "role": "Authored MCP protocol and workflow acceptance; no model/provider or independent human validation",
+2026-12-09T14:22:05.2625634Z   "sdk": {
+2026-12-09T14:22:05.2625990Z     "package": "mcp",
+2026-12-09T14:22:05.2626415Z     "version": "1.26.0"
+2026-12-09T14:22:05.2626805Z   },
+2026-12-09T14:22:05.2627177Z   "implementation": {
+2026-12-09T14:22:05.2627593Z     "python": "3.12.16",
+2026-12-09T14:22:05.2628172Z     "adapter_sha256": "d821a37cbac3497c919654e4cf0d04e67455e410c86ecf2da8d2d09fc630e500",
+2026-12-09T14:22:05.2628804Z     "client_sha256": "65f55a0d13550794aef9c26679e9c3e473227f7ba74f7373b7f0cdfa5de089eb"
+2026-12-09T14:22:05.2629263Z   },
+2026-12-09T14:22:05.2629470Z   "checks": [
+2026-12-09T14:22:05.2629685Z     {
+2026-12-09T14:22:05.2629934Z       "check": "protocol negotiated",
+2026-12-09T14:22:05.2630229Z       "passed": true
+2026-12-09T14:22:05.2630466Z     },
+2026-12-09T14:22:05.2630662Z     {
+2026-12-09T14:22:05.2630916Z       "check": "all tools discoverable",
+2026-12-09T14:22:05.2631208Z       "passed": true
+2026-12-09T14:22:05.2631435Z     },
+2026-12-09T14:22:05.2631628Z     {
+2026-12-09T14:22:05.2631916Z       "check": "tool result is successful: mplpb_status",
+2026-12-09T14:22:05.2632250Z       "passed": true
+2026-12-09T14:22:05.2632470Z     },
+2026-12-09T14:22:05.2632674Z     {
+2026-12-09T14:22:05.2633375Z       "check": "legacy text preserves complete structured result: mplpb_status",
+2026-12-09T14:22:05.2634115Z       "passed": true
+2026-12-09T14:22:05.2634507Z     },
+2026-12-09T14:22:05.2634854Z     {
+2026-12-09T14:22:05.2636468Z       "check": "host-fixed profile and offline boundary",
+2026-12-09T14:22:05.2636921Z       "passed": true
+2026-12-09T14:22:05.2637150Z     },
+2026-12-09T14:22:05.2637348Z     {
+2026-12-09T14:22:05.2637665Z       "check": "tool result is successful: mplpb_collections",
+2026-12-09T14:22:05.2638002Z       "passed": true
+2026-12-09T14:22:05.2638236Z     },
+2026-12-09T14:22:05.2638435Z     {
+2026-12-09T14:22:05.2638827Z       "check": "legacy text preserves complete structured result: mplpb_collections",
+2026-12-09T14:22:05.2639234Z       "passed": true
+2026-12-09T14:22:05.2639466Z     },
+2026-12-09T14:22:05.2639662Z     {
+2026-12-09T14:22:05.2639929Z       "check": "only authorized collection visible",
+2026-12-09T14:22:05.2640247Z       "passed": true
+2026-12-09T14:22:05.2640464Z     },
+2026-12-09T14:22:05.2640667Z     {
+2026-12-09T14:22:05.2640941Z       "check": "tool result is successful: mplpb_ask",
+2026-12-09T14:22:05.2641262Z       "passed": true
+2026-12-09T14:22:05.2641489Z     },
+2026-12-09T14:22:05.2641702Z     {
+2026-12-09T14:22:05.2642054Z       "check": "legacy text preserves complete structured result: mplpb_ask",
+2026-12-09T14:22:05.2642445Z       "passed": true
+2026-12-09T14:22:05.2642684Z     },
+2026-12-09T14:22:05.2643116Z     {
+2026-12-09T14:22:05.2643481Z       "check": "strict supported answer with exact source value",
+2026-12-09T14:22:05.2643833Z       "passed": true
+2026-12-09T14:22:05.2644065Z     },
+2026-12-09T14:22:05.2644259Z     {
+2026-12-09T14:22:05.2644549Z       "check": "tool result is successful: mplpb_pages",
+2026-12-09T14:22:05.2644870Z       "passed": true
+2026-12-09T14:22:05.2645096Z     },
+2026-12-09T14:22:05.2645299Z     {
+2026-12-09T14:22:05.2645655Z       "check": "legacy text preserves complete structured result: mplpb_pages",
+2026-12-09T14:22:05.2646049Z       "passed": true
+2026-12-09T14:22:05.2646273Z     },
+2026-12-09T14:22:05.2646479Z     {
+2026-12-09T14:22:05.2646773Z       "check": "tool result is successful: mplpb_read_page",
+2026-12-09T14:22:05.2647119Z       "passed": true
+2026-12-09T14:22:05.2647342Z     },
+2026-12-09T14:22:05.2647539Z     {
+2026-12-09T14:22:05.2647918Z       "check": "legacy text preserves complete structured result: mplpb_read_page",
+2026-12-09T14:22:05.2648321Z       "passed": true
+2026-12-09T14:22:05.2648558Z     },
+2026-12-09T14:22:05.2648761Z     {
+2026-12-09T14:22:05.2649054Z       "check": "citation hash matches inspected source",
+2026-12-09T14:22:05.2649373Z       "passed": true
+2026-12-09T14:22:05.2649607Z     },
+2026-12-09T14:22:05.2649800Z     {
+2026-12-09T14:22:05.2650076Z       "check": "inspection is not answer support",
+2026-12-09T14:22:05.2650388Z       "passed": true
+2026-12-09T14:22:05.2650603Z     },
+2026-12-09T14:22:05.2650807Z     {
+2026-12-09T14:22:05.2651083Z       "check": "tool result is successful: mplpb_chat",
+2026-12-09T14:22:05.2651403Z       "passed": true
+2026-12-09T14:22:05.2651623Z     },
+2026-12-09T14:22:05.2651826Z     {
+2026-12-09T14:22:05.2652173Z       "check": "legacy text preserves complete structured result: mplpb_chat",
+2026-12-09T14:22:05.2652566Z       "passed": true
+2026-12-09T14:22:05.2652936Z     },
+2026-12-09T14:22:05.2653253Z     {
+2026-12-09T14:22:05.2653784Z       "check": "procedure source conditions and exact quotation survive",
+2026-12-09T14:22:05.2654156Z       "passed": true
+2026-12-09T14:22:05.2654380Z     },
+2026-12-09T14:22:05.2654574Z     {
+2026-12-09T14:22:05.2654861Z       "check": "tool result is successful: mplpb_chat",
+2026-12-09T14:22:05.2655171Z       "passed": true
+2026-12-09T14:22:05.2655409Z     },
+2026-12-09T14:22:05.2655604Z     {
+2026-12-09T14:22:05.2655952Z       "check": "legacy text preserves complete structured result: mplpb_chat",
+2026-12-09T14:22:05.2656460Z       "passed": true
+2026-12-09T14:22:05.2656791Z     },
+2026-12-09T14:22:05.2656992Z     {
+2026-12-09T14:22:05.2657262Z       "check": "focused clarification asks for step",
+2026-12-09T14:22:05.2657580Z       "passed": true
+2026-12-09T14:22:05.2657799Z     },
+2026-12-09T14:22:05.2658004Z     {
+2026-12-09T14:22:05.2658497Z       "check": "tool result is successful: mplpb_session",
+2026-12-09T14:22:05.2658993Z       "passed": true
+2026-12-09T14:22:05.2659226Z     },
+2026-12-09T14:22:05.2659423Z     {
+2026-12-09T14:22:05.2659792Z       "check": "legacy text preserves complete structured result: mplpb_session",
+2026-12-09T14:22:05.2660191Z       "passed": true
+2026-12-09T14:22:05.2660431Z     },
+2026-12-09T14:22:05.2660629Z     {
+2026-12-09T14:22:05.2660944Z       "check": "session resumes after a real process restart",
+2026-12-09T14:22:05.2661275Z       "passed": true
+2026-12-09T14:22:05.2661494Z     },
+2026-12-09T14:22:05.2661681Z     {
+2026-12-09T14:22:05.2661957Z       "check": "tool result is successful: mplpb_chat",
+2026-12-09T14:22:05.2662267Z       "passed": true
+2026-12-09T14:22:05.2662486Z     },
+2026-12-09T14:22:05.2662681Z     {
+2026-12-09T14:22:05.2663219Z       "check": "legacy text preserves complete structured result: mplpb_chat",
+2026-12-09T14:22:05.2663601Z       "passed": true
+2026-12-09T14:22:05.2663824Z     },
+2026-12-09T14:22:05.2664024Z     {
+2026-12-09T14:22:05.2664291Z       "check": "pending warning selection recovers",
+2026-12-09T14:22:05.2664604Z       "passed": true
+2026-12-09T14:22:05.2664826Z     },
+2026-12-09T14:22:05.2665023Z     {
+2026-12-09T14:22:05.2665462Z       "check": "tool result is successful: mplpb_chat",
+2026-12-09T14:22:05.2665810Z       "passed": true
+2026-12-09T14:22:05.2666032Z     },
+2026-12-09T14:22:05.2666238Z     {
+2026-12-09T14:22:05.2666583Z       "check": "legacy text preserves complete structured result: mplpb_chat",
+2026-12-09T14:22:05.2666976Z       "passed": true
+2026-12-09T14:22:05.2667194Z     },
+2026-12-09T14:22:05.2667426Z     {
+2026-12-09T14:22:05.2667717Z       "check": "explicit correction recovers intended step",
+2026-12-09T14:22:05.2668056Z       "passed": true
+2026-12-09T14:22:05.2668272Z     },
+2026-12-09T14:22:05.2668473Z     {
+2026-12-09T14:22:05.2668748Z       "check": "tool result is successful: mplpb_chat",
+2026-12-09T14:22:05.2669095Z       "passed": true
+2026-12-09T14:22:05.2669334Z     },
+2026-12-09T14:22:05.2669560Z     {
+2026-12-09T14:22:05.2669914Z       "check": "legacy text preserves complete structured result: mplpb_chat",
+2026-12-09T14:22:05.2670290Z       "passed": true
+2026-12-09T14:22:05.2670515Z     },
+2026-12-09T14:22:05.2670702Z     {
+2026-12-09T14:22:05.2670961Z       "check": "execution is not inferred",
+2026-12-09T14:22:05.2671251Z       "passed": true
+2026-12-09T14:22:05.2671477Z     },
+2026-12-09T14:22:05.2671666Z     {
+2026-12-09T14:22:05.2671927Z       "check": "client cannot replace host profile",
+2026-12-09T14:22:05.2672235Z       "passed": true
+2026-12-09T14:22:05.2672452Z     },
+2026-12-09T14:22:05.2672649Z     {
+2026-12-09T14:22:05.2673049Z       "check": "tool result is successful: mplpb_ask",
+2026-12-09T14:22:05.2673372Z       "passed": true
+2026-12-09T14:22:05.2673593Z     },
+2026-12-09T14:22:05.2673791Z     {
+2026-12-09T14:22:05.2674137Z       "check": "legacy text preserves complete structured result: mplpb_ask",
+2026-12-09T14:22:05.2674518Z       "passed": true
+2026-12-09T14:22:05.2674745Z     },
+2026-12-09T14:22:05.2674944Z     {
+2026-12-09T14:22:05.2675226Z       "check": "changed source value changes answer",
+2026-12-09T14:22:05.2675535Z       "passed": true
+2026-12-09T14:22:05.2675758Z     },
+2026-12-09T14:22:05.2675950Z     {
+2026-12-09T14:22:05.2676224Z       "check": "tool result is successful: mplpb_ask",
+2026-12-09T14:22:05.2676529Z       "passed": true
+2026-12-09T14:22:05.2676742Z     },
+2026-12-09T14:22:05.2676944Z     {
+2026-12-09T14:22:05.2677287Z       "check": "legacy text preserves complete structured result: mplpb_ask",
+2026-12-09T14:22:05.2677669Z       "passed": true
+2026-12-09T14:22:05.2677885Z     },
+2026-12-09T14:22:05.2678083Z     {
+2026-12-09T14:22:05.2678380Z       "check": "contradiction prevents unqualified answer",
+2026-12-09T14:22:05.2678713Z       "passed": true
+2026-12-09T14:22:05.2678937Z     },
+2026-12-09T14:22:05.2679134Z     {
+2026-12-09T14:22:05.2679412Z       "check": "tool result is successful: mplpb_ask",
+2026-12-09T14:22:05.2679909Z       "passed": true
+2026-12-09T14:22:05.2680238Z     },
+2026-12-09T14:22:05.2680440Z     {
+2026-12-09T14:22:05.2680788Z       "check": "legacy text preserves complete structured result: mplpb_ask",
+2026-12-09T14:22:05.2681166Z       "passed": true
+2026-12-09T14:22:05.2681391Z     },
+2026-12-09T14:22:05.2681584Z     {
+2026-12-09T14:22:05.2681847Z       "check": "missing relationship refuses",
+2026-12-09T14:22:05.2682163Z       "passed": true
+2026-12-09T14:22:05.2682378Z     }
+2026-12-09T14:22:05.2682587Z   ],
+2026-12-09T14:22:05.2682961Z   "passed": 45,
+2026-12-09T14:22:05.2683363Z   "limitations": [
+2026-12-09T14:22:05.2683847Z     "Tests the SDK as a protocol client, not a third-party AI application or model obedience.",
+2026-12-09T14:22:05.2684454Z     "Existing finite reader and trusted local operator scope remain in force."
+2026-12-09T14:22:05.2684831Z   ]
+2026-12-09T14:22:05.2685044Z }
+2026-12-09T14:22:05.3456480Z ##[group]Run python -m tools.evaluate_researcher_pilot --output "$RUNNER_TEMP/npc-pilot/native.json"
+2026-12-09T14:22:05.3457221Z [36;1mpython -m tools.evaluate_researcher_pilot --output "$RUNNER_TEMP/npc-pilot/native.json"[0m
+2026-12-09T14:22:05.3477284Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:22:05.3477566Z env:
+2026-12-09T14:22:05.3477856Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:05.3478301Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:22:05.3478734Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:05.3479130Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:05.3479518Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:05.3479917Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:22:05.3480244Z ##[endgroup]
+2026-12-09T14:22:13.9822560Z {"status": "synthetic_development_workflow_only", "summary": {"journeys": 6, "workflow_passes": 6, "checks": 109, "failed_checks": 0, "questions": 24, "answerable": 18, "returned": 13, "unexecuted_questions": 0, "literal_gold_supported": 13, "wrong_returns_under_literal_oracle": 0, "ungraded_model_returns": 0, "unnecessary_refusals": 5, "complete_answerable_coverage": 0.7222222222222222, "retrieval_gold_recall": 1.0, "valid_citations": 13, "citations": 13, "latency_ms_total": 439.196, "resume_ms_total": 1303.368, "semantic_accuracy_independently_measured": false, "human_usability_measured": false}, "report": "/home/runner/work/_temp/npc-pilot/native.json"}
+2026-12-09T14:22:14.0113614Z ##[group]Run python tools/check_ui_script.py
+2026-12-09T14:22:14.0114290Z [36;1mpython tools/check_ui_script.py[0m
+2026-12-09T14:22:14.0114831Z [36;1mnode tools/check_browser_transport.cjs[0m
+2026-12-09T14:22:14.0115387Z [36;1mnode tests/javascript-api.cjs[0m
+2026-12-09T14:22:14.0115861Z [36;1mnode tests/documentary-render.cjs[0m
+2026-12-09T14:22:14.0116320Z [36;1mnode tests/refusal-copy.cjs[0m
+2026-12-09T14:22:14.0116781Z [36;1mnode tests/browser-ai-helper.cjs[0m
+2026-12-09T14:22:14.0117308Z [36;1mnode tests/browser-model-loader.cjs[0m
+2026-12-09T14:22:14.0117850Z [36;1mnode tests/browser-webgpu-limits.cjs[0m
+2026-12-09T14:22:14.0118351Z [36;1mnode crawler/test_worker.mjs[0m
+2026-12-09T14:22:14.0118819Z [36;1mnode crawler/test_historical.mjs[0m
+2026-12-09T14:22:14.0140700Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:22:14.0140992Z env:
+2026-12-09T14:22:14.0141290Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:14.0141799Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:22:14.0142226Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:14.0142627Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:14.0143507Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:14.0143907Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:22:14.0144277Z ##[endgroup]
+2026-12-09T14:22:14.7157804Z PASS: script workflow, source controls, profile changes, clarification, history, experiment, chat/rule/creator rendering, escaping, preferences, stale responses and file-mode instructions. No browser rendering performed.
+2026-12-09T14:22:14.7803765Z PASS browser transport: serialized engine calls, save-before-success, conflict retention, quota stop, embedded hash rejection and client RPC. No browser layout/IndexedDB test.
+2026-12-09T14:22:16.6432271Z PASS JavaScript API: real engine parity, ambiguity/refusal, delivery profiles, offline default, opt-in Wikipedia fixtures, sessions, imports, validation, readiness and error recovery.
+2026-12-09T14:22:16.6984573Z PASS documentary rendering: checked/partial statements, missing scope, qualifiers, source inspection and escaping
+2026-12-09T14:22:16.6995540Z PASS exact-field source cards: cited owner, omitted lexical owner, pins and unchanged candidate inspection
+2026-12-09T14:22:16.7340613Z PASS: diagnostic-driven museum copy; native decisions unchanged; synthetic software fixture only.
+2026-12-09T14:22:17.1065550Z {
+2026-12-09T14:22:17.1066653Z   "role": "Authored browser-helper contract/real-engine checks; no live model inference or independent human validation",
+2026-12-09T14:22:17.1067490Z   "checks": 45,
+2026-12-09T14:22:17.1067727Z   "passed": true
+2026-12-09T14:22:17.1067952Z }
+2026-12-09T14:22:20.5130079Z {
+2026-12-09T14:22:20.5131304Z   "role": "Authored model-loader state/DOM tests with simulated runtime and GPU; not live neural inference or independent human validation",
+2026-12-09T14:22:20.5132406Z   "checks": 18,
+2026-12-09T14:22:20.5132905Z   "passed": true,
+2026-12-09T14:22:20.5133280Z   "cases": [
+2026-12-09T14:22:20.5133769Z     "no GPU reports preflight failure without fetching",
+2026-12-09T14:22:20.5134170Z     "missing f16 blocks before runtime download",
+2026-12-09T14:22:20.5134573Z     "unknown or inadequate buffer capacity is rejected",
+2026-12-09T14:22:20.5135087Z     "explicit choice uses its own identity, buffer minimum and runtime record",
+2026-12-09T14:22:20.5135639Z     "unknown selection never downloads the runtime or starts an engine",
+2026-12-09T14:22:20.5136272Z     "generation failure invalidates ready state and requires reload with retained initialization evidence",
+2026-12-09T14:22:20.5136839Z     "non-MIT model anywhere in catalog fails closed",
+2026-12-09T14:22:20.5137317Z     "duplicate identities and missing defaults fail before engine allocation",
+2026-12-09T14:22:20.5137891Z     "changed runtime bytes stop before import or initialization",
+2026-12-09T14:22:20.5138784Z     "100 percent followed by exit(1) retains runtime evidence and never becomes ready",
+2026-12-09T14:22:20.5139427Z     "100 percent remains loading until reload actually resolves; concurrency blocked",
+2026-12-09T14:22:20.5139975Z     "cleanup errors preserve original failure and recovery requirement",
+2026-12-09T14:22:20.5140454Z     "hanging cleanup is bounded without clearing source data",
+2026-12-09T14:22:20.5140916Z     "bounded events and snapshots cannot mutate the retained report",
+2026-12-09T14:22:20.5141418Z     "older preflight failures are bounded and omissions explicit",
+2026-12-09T14:22:20.5141864Z     "pinned runtime logger hook changes fail visibly",
+2026-12-09T14:22:20.5142349Z     "real helper UI exposes initialization failure without a ledger call",
+2026-12-09T14:22:20.5143241Z     "real pinned WebLLM constructor/logger/unload API works without loading weights"
+2026-12-09T14:22:20.5143690Z   ]
+2026-12-09T14:22:20.5143953Z }
+2026-12-09T14:22:20.8927683Z {
+2026-12-09T14:22:20.8930742Z   "role": "Actual pinned production functions, authored adapter/device values; not physical GPU or neural/human validation",
+2026-12-09T14:22:20.8931654Z   "checks": 12,
+2026-12-09T14:22:20.8931964Z   "passed": true,
+2026-12-09T14:22:20.8932314Z   "cases": [
+2026-12-09T14:22:20.8933070Z     "upstream reproduces insufficient negotiated capacity on 512 MiB adapter",
+2026-12-09T14:22:20.8933853Z     "bounded actual request for adapter 256/128 MiB",
+2026-12-09T14:22:20.8934848Z     "bounded actual request for adapter 384/384 MiB",
+2026-12-09T14:22:20.8935459Z     "bounded actual request for adapter 512/512 MiB",
+2026-12-09T14:22:20.8936021Z     "bounded actual request for adapter 768/512 MiB",
+2026-12-09T14:22:20.8936654Z     "bounded actual request for adapter 1024/1024 MiB",
+2026-12-09T14:22:20.8937241Z     "bounded actual request for adapter 2048/2048 MiB",
+2026-12-09T14:22:20.8937886Z     "actual negotiated 512 MiB device accepts declared tensor minimum",
+2026-12-09T14:22:20.8938695Z     "actual undersized device rejected even when adapter was sufficient",
+2026-12-09T14:22:20.8939456Z     "binding near miss rejected separately from buffer allocation",
+2026-12-09T14:22:20.8940309Z     "missing actual limits and invalid declared minimum fail closed",
+2026-12-09T14:22:20.8941155Z     "upstream callers without host minimum remain compatible"
+2026-12-09T14:22:20.8941787Z   ]
+2026-12-09T14:22:20.8942124Z }
+2026-12-09T14:22:20.9724230Z PASS general web crawler: bounded link following, robots, public URL guards, pins and secret isolation. Fixture network only.
+2026-12-09T14:22:21.0414668Z PASS direct historical crawl: unchanged bytes, pins, changed versions, identity scope, robots and restrictions
+2026-12-09T14:22:21.0490876Z ##[group]Run python -m tools.evaluate_literal_coverage
+2026-12-09T14:22:21.0491302Z [36;1mpython -m tools.evaluate_literal_coverage[0m
+2026-12-09T14:22:21.0511124Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:22:21.0511412Z env:
+2026-12-09T14:22:21.0511705Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:21.0512144Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:22:21.0512590Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:21.0513167Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:21.0513574Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:21.0513977Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:22:21.0514353Z ##[endgroup]
+2026-12-09T14:22:21.1879124Z {
+2026-12-09T14:22:21.1880117Z   "protocol": "inspected-squad-excerpt-development-only",
+2026-12-09T14:22:21.1881693Z   "claim": "Neither independent nor held-out system validation",
+2026-12-09T14:22:21.1882599Z   "sample_size": 20,
+2026-12-09T14:22:21.1883164Z   "answerable": 10,
+2026-12-09T14:22:21.1883524Z   "answered_correctly": 10,
+2026-12-09T14:22:21.1883944Z   "answerable_coverage": 1.0,
+2026-12-09T14:22:21.1884329Z   "unanswerable": 10,
+2026-12-09T14:22:21.1884735Z   "correctly_non_returned": 10,
+2026-12-09T14:22:21.1885129Z   "wrong_returns": 0
+2026-12-09T14:22:21.1885457Z }
+2026-12-09T14:22:21.2015513Z ##[group]Run curl --fail --location --retry 2 https://github.com/pyodide/pyodide/releases/download/314.0.7/pyodide-core-314.0.7.tar.bz2 --output "$RUNNER_TEMP/pyodide-core.tar.bz2"
+2026-12-09T14:22:21.2016719Z [36;1mcurl --fail --location --retry 2 https://github.com/pyodide/pyodide/releases/download/314.0.7/pyodide-core-314.0.7.tar.bz2 --output "$RUNNER_TEMP/pyodide-core.tar.bz2"[0m
+2026-12-09T14:22:21.2036868Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:22:21.2037156Z env:
+2026-12-09T14:22:21.2037444Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:21.2037902Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:22:21.2038334Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:21.2038727Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:21.2039111Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:21.2039546Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:22:21.2039876Z ##[endgroup]
+2026-12-09T14:22:21.2177533Z   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+2026-12-09T14:22:21.2178523Z                                  Dload  Upload  Total   Spent   Left   Speed
+2026-12-09T14:22:21.2178948Z 
+2026-12-09T14:22:21.4872015Z   0      0   0      0   0      0      0      0                              0
+2026-12-09T14:22:21.4873883Z   0      0   0      0   0      0      0      0                              0
+2026-12-09T14:22:21.4874752Z   0      0   0      0   0      0      0      0                              0
+2026-12-09T14:22:21.4875210Z 
+2026-12-09T14:22:21.6385925Z   0      0   0      0   0      0      0      0                              0
+2026-12-09T14:22:21.6386777Z 100  6.44M 100  6.44M   0      0 15.28M      0                              0
+2026-12-09T14:22:21.6387578Z 100  6.44M 100  6.44M   0      0 15.28M      0                              0
+2026-12-09T14:22:21.6388431Z 100  6.44M 100  6.44M   0      0 15.28M      0                              0
+2026-12-09T14:22:21.6458011Z ##[group]Run python tools/build_browser_runtime.py --core-archive "$RUNNER_TEMP/pyodide-core.tar.bz2" --output dist/index.html
+2026-12-09T14:22:21.6459542Z [36;1mpython tools/build_browser_runtime.py --core-archive "$RUNNER_TEMP/pyodide-core.tar.bz2" --output dist/index.html[0m
+2026-12-09T14:22:21.6490863Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:22:21.6491299Z env:
+2026-12-09T14:22:21.6491776Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:21.6492553Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:22:21.6493508Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:21.6494192Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:21.6494856Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:21.6495547Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:22:21.6496110Z ##[endgroup]
+2026-12-09T14:22:25.3360618Z {
+2026-12-09T14:22:25.3361419Z   "output": "dist/index.html",
+2026-12-09T14:22:25.3362185Z   "bytes": 40454833,
+2026-12-09T14:22:25.3363510Z   "sha256": "2eb99792fc68496c7b1c20b7f3714761df967d9abd2dbc672c4d0c7b42ab1b79",
+2026-12-09T14:22:25.3364748Z   "bundled_files": 662,
+2026-12-09T14:22:25.3365445Z   "pyodide": "314.0.7",
+2026-12-09T14:22:25.3366574Z   "core_release_sha256": "2abdcc2e35208af406e07724cffa85bc582ced97e9028383ecf5462541393f95"
+2026-12-09T14:22:25.3367283Z }
+2026-12-09T14:22:25.3605707Z ##[group]Run tar -xjf "$RUNNER_TEMP/pyodide-core.tar.bz2" -C "$RUNNER_TEMP"
+2026-12-09T14:22:25.3606821Z [36;1mtar -xjf "$RUNNER_TEMP/pyodide-core.tar.bz2" -C "$RUNNER_TEMP"[0m
+2026-12-09T14:22:25.3607913Z [36;1mnode tools/check_browser_wasm.mjs "$RUNNER_TEMP/pyodide" dist/index.html[0m
+2026-12-09T14:22:25.3631143Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:22:25.3631433Z env:
+2026-12-09T14:22:25.3631748Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:25.3632203Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:22:25.3632645Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:25.3633254Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:25.3633645Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:22:25.3634064Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:22:25.3634393Z ##[endgroup]
+2026-12-09T14:22:29.2105349Z PASS Betty and Al public roles in bundled WebAssembly
+2026-12-09T14:22:29.5224679Z PASS public JavaScript API on real WebAssembly
+2026-12-09T14:22:29.5876940Z corpora [
+2026-12-09T14:22:29.5877293Z   'canned',    'studio',
+2026-12-09T14:22:29.5877629Z   'gate',      'dogs',
+2026-12-09T14:22:29.5877940Z   'system',    'logic',
+2026-12-09T14:22:29.5878283Z   'reference', 'wiki'
+2026-12-09T14:22:29.5878655Z ]
+2026-12-09T14:22:30.3125473Z PASS WASM imported-source polarity conflict
+2026-12-09T14:22:30.4312129Z PASS WASM checked documentary assertions and partial composition
+2026-12-09T14:22:30.4804490Z PASS WASM collection conjunction distinguishes explicit no-cook
+2026-12-09T14:22:30.6734515Z PASS WASM source-framed complete comparison and unresolved motive
+2026-12-09T14:22:49.9505577Z PASS real WebAssembly: ownership, relation proof, summary, withholding, memory, saved relaunch, fixture imports, isolated collections, offline references, grounded follow-ups and social turn-taking.
+2026-12-09T14:23:07.1070936Z WASM dialogue scenarios passed
+2026-12-09T14:23:10.6254308Z WASM natural requests and adaptive guidance passed
+2026-12-09T14:23:10.6480472Z WASM off-record source and persistence boundaries passed
+2026-12-09T14:23:19.5869245Z WASM structured requests passed in Chat, Serious and free chat
+2026-12-09T14:23:20.1627617Z WASM library routing, scope clarification and return paths passed
+2026-12-09T14:23:22.8403245Z WASM deterministic generation and evidence boundaries passed in all three modes
+2026-12-09T14:24:16.9869527Z WASM natural self/content conversation, seed discussion and sense-specific nuance passed
+2026-12-09T14:24:17.0238509Z ##[group]Run python -m pip install "playwright==1.58.0"
+2026-12-09T14:24:17.0238938Z [36;1mpython -m pip install "playwright==1.58.0"[0m
+2026-12-09T14:24:17.0259310Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:24:17.0259617Z env:
+2026-12-09T14:24:17.0259911Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:24:17.0260374Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:24:17.0260807Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:24:17.0261218Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:24:17.0261602Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:24:17.0262005Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:24:17.0262340Z ##[endgroup]
+2026-12-09T14:24:17.5255794Z Collecting playwright==1.58.0
+2026-12-09T14:24:17.5748963Z   Downloading playwright-1.58.0-py3-none-manylinux1_x86_64.whl.metadata (3.5 kB)
+2026-12-09T14:24:17.5954114Z Collecting pyee<14,>=13 (from playwright==1.58.0)
+2026-12-09T14:24:17.5990368Z   Downloading pyee-13.0.1-py3-none-any.whl.metadata (3.0 kB)
+2026-12-09T14:24:17.7484314Z Collecting greenlet<4.0.0,>=3.1.1 (from playwright==1.58.0)
+2026-12-09T14:24:17.7519138Z   Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+2026-12-09T14:24:17.7634426Z Collecting typing-extensions (from pyee<14,>=13->playwright==1.58.0)
+2026-12-09T14:24:17.7647217Z   Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-09T14:24:17.7699799Z Downloading playwright-1.58.0-py3-none-manylinux1_x86_64.whl (46.2 MB)
+2026-12-09T14:24:17.9154936Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 46.2/46.2 MB 341.3 MB/s  0:00:00
+2026-12-09T14:24:17.9191325Z Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (621 kB)
+2026-12-09T14:24:17.9240544Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 621.4/621.4 kB 133.9 MB/s  0:00:00
+2026-12-09T14:24:17.9276448Z Downloading pyee-13.0.1-py3-none-any.whl (15 kB)
+2026-12-09T14:24:17.9304181Z Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-09T14:24:18.0210828Z Installing collected packages: typing-extensions, greenlet, pyee, playwright
+2026-12-09T14:24:18.8792726Z 
+2026-12-09T14:24:18.8804541Z Successfully installed greenlet-3.5.6 playwright-1.58.0 pyee-13.0.1 typing-extensions-4.16.0
+2026-12-09T14:24:18.9455511Z ##[group]Run python tools/browser_release_smoke.py --live-url https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/ --preview-dir dist --npc-report "/home/runner/work/_temp/npc-pilot/browser.json"
+2026-12-09T14:24:18.9459401Z [36;1mpython tools/browser_release_smoke.py --live-url https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/ --preview-dir dist --npc-report "/home/runner/work/_temp/npc-pilot/browser.json"[0m
+2026-12-09T14:24:18.9485013Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:24:18.9485313Z env:
+2026-12-09T14:24:18.9485603Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:24:18.9486054Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:24:18.9486675Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:24:18.9487125Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:24:18.9487515Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:24:18.9487916Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:24:18.9488257Z ##[endgroup]
+2026-12-09T14:24:20.2391253Z BROWSER LOAD published-live https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/
+2026-12-09T14:24:31.9221689Z BROWSER STRICT: NO SUPPORTED ANSWER
+2026-12-09T14:24:32.0075959Z BROWSER PASS published-live
+2026-12-09T14:24:32.1521409Z BROWSER LOAD candidate-preview http://127.0.0.1:37351/
+2026-12-09T14:24:32.1755499Z 127.0.0.1 - - [09/Dec/2026 14:24:32] "GET / HTTP/1.1" 200 -
+2026-12-09T14:24:32.7507734Z 127.0.0.1 - - [09/Dec/2026 14:24:32] "GET /ai/models.json HTTP/1.1" 200 -
+2026-12-09T14:24:40.8600221Z BROWSER STRICT: NO SUPPORTED ANSWER
+2026-12-09T14:24:41.0078598Z BROWSER INSPECT: AMBIGUOUS
+2026-12-09T14:24:41.1300728Z BROWSER SAMPLE: candidate inspection selected
+2026-12-09T14:24:41.4548479Z BROWSER CAPTIONS: supported and inspection notices separated
+2026-12-09T14:24:42.9771651Z 127.0.0.1 - - [09/Dec/2026 14:24:42] "GET / HTTP/1.1" 200 -
+2026-12-09T14:24:43.3808236Z 127.0.0.1 - - [09/Dec/2026 14:24:43] "GET /ai/models.json HTTP/1.1" 304 -
+2026-12-09T14:24:50.4858482Z NPC_BROWSER {"schema": "mplpb-researcher-browser-pilot-v1", "suite_sha256": "38b29eb6599f4484b5d7e7e654251aee54e6e25d9dd5d388b195c32c70e5d6d5", "persona": "mara", "actual_browser": "Chromium with running application engine", "checks_passed": ["create_collection_through_ui", "paste_import_through_ui", "ask_and_click_cited_source", "known_reader_limit_is_not_an_answer", "conflicting_bulletins_do_not_choose_a_winner", "save_multisentence_investigation_note", "indexeddb_reload_preserves_note_and_exact_transcript", "resume_rechecks_sources"], "status": "synthetic_ui_workflow_passed", "known_answerable_refusals": 1, "human_usability_measured": false, "product_backup_or_upgrade_tested": false, "notice": "One scripted persona, developer-inspected controls; not six browser users or a human pilot."}
+2026-12-09T14:24:51.4507939Z BROWSER LONG PARAGRAPH: 8050 characters and 24054 exact UTF-8 bytes
+2026-12-09T14:24:51.4838044Z BROWSER SORTER: excerpts, possible links, exact upload digests, download and explicit import path passed
+2026-12-09T14:24:54.1688696Z BROWSER DOCUMENT: pasted source and local file, cited answers, partial, and inspection passed
+2026-12-09T14:24:54.1691038Z BROWSER JOURNEY: http://127.0.0.1:37351/ · sorted Print room inventory.md, imported the same file, and opened its citation for Accession Date: 1895-04-18
+2026-12-09T14:24:54.2266643Z 127.0.0.1 - - [09/Dec/2026 14:24:54] "GET / HTTP/1.1" 200 -
+2026-12-09T14:24:54.6353921Z 127.0.0.1 - - [09/Dec/2026 14:24:54] "GET /ai/models.json HTTP/1.1" 304 -
+2026-12-09T14:25:01.7394204Z 127.0.0.1 - - [09/Dec/2026 14:25:01] "GET / HTTP/1.1" 200 -
+2026-12-09T14:25:02.1534486Z 127.0.0.1 - - [09/Dec/2026 14:25:02] "GET /ai/models.json HTTP/1.1" 304 -
+2026-12-09T14:25:09.1467435Z BROWSER PREFERENCES: automatic lookup off/on survives reload
+2026-12-09T14:25:09.2325568Z BROWSER PASS candidate-preview
+2026-12-09T14:25:09.7330178Z ##[group]Run python -m tools.browser_audit_20261021 --preview-dir dist --live-url https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/ --output audit-browser-results
+2026-12-09T14:25:09.7331841Z [36;1mpython -m tools.browser_audit_20261021 --preview-dir dist --live-url https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/ --output audit-browser-results[0m
+2026-12-09T14:25:09.7352486Z shell: /usr/bin/bash -e {0}
+2026-12-09T14:25:09.7352757Z env:
+2026-12-09T14:25:09.7353315Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:25:09.7354036Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:25:09.7354467Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:25:09.7354856Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:25:09.7355288Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:25:09.7355676Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:25:09.7356012Z ##[endgroup]
+2026-12-09T14:25:10.5542587Z 127.0.0.1 - - [09/Dec/2026 14:25:10] "GET / HTTP/1.1" 200 -
+2026-12-09T14:25:11.0978122Z 127.0.0.1 - - [09/Dec/2026 14:25:11] "GET /ai/models.json HTTP/1.1" 200 -
+2026-12-09T14:25:18.9251727Z 127.0.0.1 - - [09/Dec/2026 14:25:18] "GET / HTTP/1.1" 200 -
+2026-12-09T14:25:19.3549501Z 127.0.0.1 - - [09/Dec/2026 14:25:19] "GET /ai/models.json HTTP/1.1" 304 -
+2026-12-09T14:25:26.5174616Z 127.0.0.1 - - [09/Dec/2026 14:25:26] "GET / HTTP/1.1" 200 -
+2026-12-09T14:25:27.0028199Z 127.0.0.1 - - [09/Dec/2026 14:25:27] "GET /ai/models.json HTTP/1.1" 304 -
+2026-12-09T14:25:35.2674945Z 127.0.0.1 - - [09/Dec/2026 14:25:35] "GET / HTTP/1.1" 200 -
+2026-12-09T14:25:35.6701572Z 127.0.0.1 - - [09/Dec/2026 14:25:35] "GET /ai/models.json HTTP/1.1" 304 -
+2026-12-09T14:25:42.5821821Z AUDIT BROWSER PASS candidate
+2026-12-09T14:26:16.1931055Z AUDIT BROWSER PASS live
+2026-12-09T14:26:16.2995127Z ##[group]Run actions/upload-artifact@v4
+2026-12-09T14:26:16.2995453Z with:
+2026-12-09T14:26:16.2995681Z   name: browser-audit-48320693299
+2026-12-09T14:26:16.2996057Z   path: audit-browser-results/
+/home/runner/work/_temp/npc-pilot/
+
+2026-12-09T14:26:16.2996446Z   if-no-files-found: warn
+2026-12-09T14:26:16.2996698Z   compression-level: 6
+2026-12-09T14:26:16.2996943Z   overwrite: false
+2026-12-09T14:26:16.2997172Z   include-hidden-files: false
+2026-12-09T14:26:16.2997419Z env:
+2026-12-09T14:26:16.2997697Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:26:16.2998133Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-09T14:26:16.2998591Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:26:16.2998984Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:26:16.2999374Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-09T14:26:16.2999818Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-09T14:26:16.3000151Z ##[endgroup]
+2026-12-09T14:26:16.4689501Z (node:4325) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-09T14:26:16.4690291Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-09T14:26:16.4769182Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-09T14:26:16.4771268Z The least common ancestor is /home/runner/work. This will be the root directory of the artifact
+2026-12-09T14:26:16.4772350Z With the provided path, there will be 16 files uploaded
+2026-12-09T14:26:16.4776196Z Artifact name is valid!
+2026-12-09T14:26:16.4777081Z Root directory input is valid!
+2026-12-09T14:26:16.8583130Z Beginning upload of artifact content to blob storage
+2026-12-09T14:26:16.9518603Z (node:4325) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-09T14:26:17.5398585Z Uploaded bytes 1588872
+2026-12-09T14:26:17.6043324Z Finished uploading artifact content to blob storage!
+2026-12-09T14:26:17.6044434Z SHA256 digest of uploaded artifact zip is 552e37be2f5af625a933dbd05d958c928fe95b327f8a3f9a0e3fc1607d1a39ba
+2026-12-09T14:26:17.6046842Z Finalizing artifact upload
+2026-12-09T14:26:18.0391403Z Artifact browser-audit-48320693299.zip successfully finalized. Artifact ID 16295965736
+2026-12-09T14:26:18.0392623Z Artifact browser-audit-48320693299 has been successfully uploaded! Final size is 1588872 bytes. Artifact ID is 16295965736
+2026-12-09T14:26:18.0400221Z Artifact download URL: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/48320693299/artifacts/16295965736
+2026-12-09T14:26:18.0588718Z Post job cleanup.
+2026-12-09T14:26:18.1829395Z (node:4339) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-09T14:26:18.1830201Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-09T14:26:18.1962296Z Post job cleanup.
+2026-12-09T14:26:18.3210603Z (node:4347) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-09T14:26:18.3212529Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-09T14:26:18.3342221Z Post job cleanup.
+2026-12-09T14:26:18.4257791Z [command]/usr/bin/git version
+2026-12-09T14:26:18.4300989Z git version 2.56.1
+2026-12-09T14:26:18.4338199Z Temporarily overriding HOME='/home/runner/work/_temp/4b24e356-37d8-40f8-be62-7ed740668531' before making global git config changes
+2026-12-09T14:26:18.4339833Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-09T14:26:18.4345353Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-09T14:26:18.4387198Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-09T14:26:18.4425709Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-09T14:26:18.4872204Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-09T14:26:18.4895394Z http.https://github.com/.extraheader
+2026-12-09T14:26:18.4907883Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-09T14:26:18.4947669Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-09T14:26:18.5406504Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-09T14:26:18.5440674Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-09T14:26:18.5930486Z Cleaning up orphan processes
+2026-12-09T14:26:18.6240218Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+

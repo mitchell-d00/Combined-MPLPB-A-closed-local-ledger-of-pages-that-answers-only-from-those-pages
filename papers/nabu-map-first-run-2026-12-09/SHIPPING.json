@@ -1,0 +1,44 @@
+{
+  "schema": "nabu-worked-example-shipping-v1",
+  "recorded_utc": "2026-12-09T14:28:49.484737+00:00",
+  "fix_merged": true,
+  "fix_pr": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/283",
+  "tested_head": "462f5739c81073efea1ab458b9adf88144220aa3",
+  "all_checks_passed": 13,
+  "merge_commit": "c1ea47d632a667f9ba5a3ecef4e7df96f80bc31f",
+  "merged_at_utc": "2026-12-09T14:27:35Z",
+  "merged_tree_equals_tested_head": true,
+  "merged_candidate_source_sha256": {
+    "mplpb_answers/relation_graph.py": "236d59005f5d92b0fa5729e0e5f45fd0d858630df03b6508952bb70a72b0d01e",
+    "mplpb_answers/field_aliases.py": "ed8c9eb9e331699e0ec365bc82473018c55bf83995032e2d46eaec9290e28b5f"
+  },
+  "original_history_pin": "3cb37bbae083a878f9aa769ba953f9205b6a03e1",
+  "history_pin_status": "Input-archival commit, not runtime qualification; retained in the subsequent paper branch history.",
+  "protection_observation": {
+    "name": "Bear",
+    "enforcement": "active",
+    "ruleset_id": 24696697,
+    "required_status_checks": [
+      "archive-first",
+      "regression"
+    ],
+    "strict_up_to_date": true,
+    "bypass_used": false
+  },
+  "deployment": "Separate post-merge workflow; not implied by source merge or this receipt. See public Pages run for actual state.",
+  "diagnostic_success": "Observed in this worked case: public recovery -> runnable diagnosis -> frozen bounded repair -> preservation -> exact-head CI -> protected merge.",
+  "scope": "Only this bounded wording fix; original failures/other holds remain unchanged. Paper publication is a separate artifact change.",
+  "integration_logs": [
+    "integration/regression.log",
+    "integration/archive-first.log"
+  ],
+  "full_python_regression": {
+    "reported_tests": 2022,
+    "skipped": 1,
+    "failures": 0,
+    "status": "OK",
+    "python": "3.12.16",
+    "source": "integration/regression.log"
+  },
+  "pages_workflow": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/48324088544"
+}
