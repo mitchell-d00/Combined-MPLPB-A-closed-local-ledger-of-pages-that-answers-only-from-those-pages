@@ -4,8 +4,8 @@ Last reviewed: 2026-12-09.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `9047b1faddfa7ba7eebebaf211505319faf51afb` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `1d64df390ac2b3c0223afabc751a073726748194ae114169b410ddb40e5f6d13`.
+Base commit: `6c346a2ba7c810dee391b7afc6c8707687372895` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `e4a5b566ace845a6ab8c288c5f43c33a7f0b9dd4ce7c3a8598f23505c3261a8a`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,28 +15,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-docs/CURRENT_STATUS.md still calls #274 a "Bounded follow-up draft,"
+Make that explicit the ledger is just a part of not the product
 
 ### Implemented scope
 
-- Correct present #274 shipping status and link its exact merged Pages receipt; preserve historical outcomes.
-- Explain body-Name interpretation and Sunday-anchor restrictions under the external MCP default versus internal native/human delivery.
-- Retain a synthetic actual-MCP profile observation and clarify stricter fragment bindings versus a full native question; change no runtime, defaults or holds.
+- State Combined MPLPB / Nabu as the modular product of tools, methods, guides, roles and evidence workflows.
+- Describe Nabu as catalog and user guide; identify ledger and strict reader as components in human and machine discovery.
+- Publish matching Nabu copy and prepare repository documentation for review; preserve measured results, four paths and all holds.
 
 ### Validation recorded
 
-- Actual MCP Runtime/ScopedApp on one sealed human-origin depth-zero ledger: internal supports full/alias/Sunday; external supports the full native question but withholds body-name proposal, alias and Sunday anchor.
-- Documentation-only source edits; further documentation/infrastructure/status/handoff checks are recorded after execution in the PR receipt.
+- Nabu build and 14 existing Python tests passed; generated and live HTML, AI index and API scope checks passed.
+- Repository synchronization, documentation, status and handoff checks recorded separately after execution.
 
 ### Limitations and blocked checks
 
-- The synthetic profile observation is narrow same-operator documentation verification, not independent-user or general semantic coverage.
-- No additional language handling, profile policy change, merge, deployment, release or study execution authorized by this update.
+- Documentation and discovery update only: no new runtime qualification or study execution.
+- Repository copy remains a draft until reviewed; Nabu version 45 publication succeeded separately.
 
 ### Next steps
 
-- Publish and verify documentation evidence and draft PR; report actual checks and separate exact-head CI.
-- Return the documentation correction for maintainer review; leave further wording coverage to a separately scoped Betty assignment.
+- Publish and verify repository outbound evidence; return draft PR to Mitchell.
+- Keep Betty wording-coverage task #276 independent; all existing holds remain.
 
 ## Use this ZIP in your repository
 

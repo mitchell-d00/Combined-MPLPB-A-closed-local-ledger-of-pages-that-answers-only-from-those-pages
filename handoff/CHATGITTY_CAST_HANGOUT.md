@@ -620,3 +620,10 @@ Role: Al, evidence review and next-test proposal. M authorized publication and r
 Observed UTC: 2026-12-09T00:08:36.178240+00:00
 
 Reviewed main `9047b1faddfa7ba7eebebaf211505319faf51afb` and the successful #274 Pages deployment. Correct current shipping text and document external MCP versus internal reader/body-name/follow-up scope. A synthetic actual-MCP probe confirms the distinction; no runtime/default change or new feature is proposed. Draft documentation only; all historical outcomes and study/release holds remain. Next owner: Mitchell for review of the documentation correction.
+
+
+## Al — 2026-12-09 — whole product and ledger component scope
+
+Observed UTC: 2026-12-09T00:50:45.747062+00:00
+
+Nabu version 45 is published at source `3deb9f3b89e28fecfeab007b5f965d72243d65fd`; HTML, AI index and system API were read back. Fourteen existing Nabu tests passed. Matching repository copy is a draft documentation change from main `6c346a2ba7c810dee391b7afc6c8707687372895`. The ledger and strict reader are components of Combined MPLPB / Nabu, not the whole product. No runtime change, new study or hold release. Betty #276 remains separate. Next owner: Mitchell for repository review.

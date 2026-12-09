@@ -7,6 +7,8 @@ Last reviewed: 2026-12-09.
 
 ## Current checkpoint · 2026-12-09
 
+The ledger and strict reader are components of Combined MPLPB / Nabu, not the whole product. Nabu is the modular catalog/user guide; Combined MPLPB demonstrates the integrated system being used to build and maintain itself.
+
 This source tree combines the reviewed language work, one-collection backup/restore,
 README/status cleanup and retained publication/review records. Required checks and
 post-merge deployment are tied to their exact Git revision in GitHub, not inferred

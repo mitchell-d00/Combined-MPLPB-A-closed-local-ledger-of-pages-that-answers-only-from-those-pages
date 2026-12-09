@@ -1,8 +1,10 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-09.
 
 For an AI review of Combined MPLPB / Nabu, [inspect the full system through all four paths](SYSTEM_REVIEW.md) and report exact evidence, coverage gaps and scoped findings.
+
+**The ledger and strict reader are components of Combined MPLPB / Nabu, not the whole product.**
 
 **Combined MPLPB / Nabu** is the public name for the integrated local evidence
 and continuity system together with its modular discovery hub. Combined MPLPB
@@ -14,7 +16,7 @@ cohesive documentation connects a user’s goal to suitable modules, their
 interfaces, dependencies and retained evidence. Names and illustrations are
 memory aids paired with literal functions.
 
-Combined MPLPB provides a closed local ledger with source-bound answers, exact
+The ledger and strict-reader components provide source-bound answers, exact
 citations, and retained tests, failures, repairs and handoffs. Its documented
 page-local JavaScript interface lets authorized people, scripts and agents use
 the same engine. Supported answers and diagnostic refusals need no model call.
@@ -34,7 +36,8 @@ page's execution context; a starter or tool name alone executes no code.
 
 | Component | Literal function and entry | Conditions and scope |
 | --- | --- | --- |
-| Combined MPLPB | Keep eligible source pages, answer bounded queries and retain evidence/continuation. [Repository](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) · [browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/) | The complete generated standalone HTML runs its core engine locally after download, with local browser storage. The native desktop mode uses its local Python server. Optional acquisition/crawlers/model calls have their own setup and network requirements. |
+| Combined MPLPB — integrated system demonstration | Combine modular source handling, checking, coordination, recovery and evidence workflows to build and maintain MPLPB. [Repository](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) · [browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/) | The complete generated standalone HTML runs its core engine locally after download, with local browser storage. The native desktop mode uses its local Python server. Optional acquisition/crawlers/model calls have their own setup and network requirements. |
+| Ledger and strict reader — source records and bounded answers | Store/revise eligible pages and verify supported claims with exact citations. [Use guide](MPLPB.md) | One part of the product; finite question grammar, source/profile restrictions and native proof apply. Reader answer coverage is a component result. |
 | Nabu | Select catalog modules, understand prerequisites, and plan combinations or new tools with dated evidence. [Public hub](https://nabu-observation-index.games-inc-5395.chatgpt.site/) | Public HTTPS discovery and source links; it does not spawn agents or turn static metadata into a remote engine endpoint. Users choose what to adopt and what work is authorized. |
 | Mitchell Tech V120.2 | Scientific calculation, symbolic CAS, graphing, teaching and notebooks. [Repository](https://github.com/mitchell-d00/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-) · [calculator](https://mitchell-d00.github.io/Mitchell-Tech-V120.2-A-self-teaching-scientific-and-graphing-calculator-/) | Downloaded `index.html` bundles Nerdamer and needs a modern browser with Blob workers; documented local operations require no API key, account, server or runtime dependency download. Numerical approximation, symbolic conditions and solver completeness retain the calculator's stated limits. |
 

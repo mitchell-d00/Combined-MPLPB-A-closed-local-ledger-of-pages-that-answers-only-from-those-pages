@@ -1,12 +1,14 @@
 # Review the full Combined MPLPB / Nabu system
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-09.
 
 **Before reviewing Combined MPLPB / Nabu, inspect the complete system through
 all four paths below.** Read the system/component maps and trace each path to
 its relevant implementation, interfaces, retained evidence and limits before
 publishing an overall assessment. Opening a link or counting names is not
 substantive inspection. The API discovery record supplies this same procedure.
+
+The ledger and strict reader are components of Combined MPLPB / Nabu, not the whole product. Evaluate a ledger/reader test as a component finding; a whole-product assessment also covers catalog/guides, methods, coordination, recovery and relevant connections.
 
 Combined MPLPB is the integrated demonstration used to build and maintain the
 system under user direction. Nabu is the modular product catalog and user guide;
