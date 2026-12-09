@@ -9,7 +9,7 @@ import re
 from mplpb_combined import provenance_gate
 from mplpb_combined.ledger import field_name, serving_view
 from mplpb_combined.reader import PROFILES
-from .passage_admission import output_budget
+from .passage_admission import output_claims_fit
 from .pipeline import answer_query
 from .relation_graph import exact_request
 
@@ -290,7 +290,7 @@ def compile_plan(root, plan, profile=None, max_passages=12, max_chars=8000):
     except _SourceChanged:
         result = node('all', 'unresolved', 'The source or serving policy changed during the plan. Run it again.')
         run.evidence.clear()
-    if output_budget({'claims': [{'citations': run.evidence}], 'missing': [], 'verification': {}}, max_passages, max_chars):
+    if not output_claims_fit([{'citations': run.evidence}], max_passages, max_chars):
         result = node('all', 'unresolved', 'The combined evidence exceeds the plan budget.')
         run.evidence.clear()
     return {'schema': SCHEMA, 'answer_supported': result['status'] == 'resolved',

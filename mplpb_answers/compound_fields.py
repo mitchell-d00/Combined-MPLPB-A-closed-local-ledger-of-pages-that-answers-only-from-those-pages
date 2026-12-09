@@ -5,7 +5,7 @@ from mplpb_combined import provenance_gate as G
 from mplpb_combined.ledger import serving_view
 
 from . import field_aliases, relation_graph
-from .passage_admission import output_budget
+from .passage_admission import output_claims_fit
 
 _LABEL = r'[A-Za-z][A-Za-z0-9 _-]{0,79}?'
 _FIELDS = rf'(?:the )?(?P<first>{_LABEL}) and (?:the )?(?P<second>{_LABEL})'
@@ -116,8 +116,7 @@ def answer_named_fields(root, gate, entity, fields, max_passages, max_chars):
                          if span['field'] == label)
         claim = {'text': statement, 'citations': citations,
                  'qualifiers': ['Source-declared field; source truth is unverified.']}
-        if output_budget({'claims': [c for _, c in admitted] + [claim], 'missing': []},
-                         max_passages, max_chars):
+        if not output_claims_fit([c for _, c in admitted] + [claim], max_passages, max_chars):
             part['status'] = 'budget'
             continue
         admitted.append((pin, claim))
@@ -199,13 +198,13 @@ def answer_fields(root, question, profile, as_of, compound, max_passages, max_ch
         claims = checked[i]['claims']
         if across_records:
             claims = [dict(claim, text=f"{compound[i][0]}: {claim['text']}") for claim in claims]
-        candidate = {'claims': admitted + claims, 'missing': []}
-        if output_budget(candidate, max_passages, max_chars):
+        candidate = admitted + claims
+        if not output_claims_fit(candidate, max_passages, max_chars):
             parts[i]['diagnostic'] = _diagnostic('compound_field_budget', 'index_exhaustion',
                                                 'The field proof exceeds the shared evidence budget.',
                                                 'Increase the evidence budget or ask for one field.')
         else:
-            admitted = candidate['claims']
+            admitted = candidate
             parts[i]['status'] = 'verified'
 
     if across_records:
@@ -220,9 +219,9 @@ def answer_fields(root, question, profile, as_of, compound, max_passages, max_ch
                 'citations': [cite for claim in item['claims'] for cite in claim['citations']],
                 'qualifiers': ['Competing field passages. No unique value was selected.'],
             }
-            candidate = {'claims': admitted + [witness], 'missing': []}
-            if not output_budget(candidate, max_passages, max_chars):
-                admitted = candidate['claims']
+            candidate = admitted + [witness]
+            if output_claims_fit(candidate, max_passages, max_chars):
+                admitted = candidate
             else:
                 parts[i]['diagnostic'] = _diagnostic(
                     'contradictory_passages_pruned', 'known_source_conflict',

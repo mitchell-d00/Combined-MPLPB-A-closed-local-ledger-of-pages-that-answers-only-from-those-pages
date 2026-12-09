@@ -234,27 +234,46 @@ def admit_proposals(index,proposals,goals,relevant,budget,reserved=None):
     return admitted[:12]
 
 
+def _admit_output_claims(claims, max_passages, max_chars):
+    seen = {}
+    admitted = []
+    blocked = 0
+    characters = 0
+    for claim in claims:
+        unique = {}
+        for citation in claim.get('citations', []):
+            start = citation.get('body_start', citation.get('start'))
+            end = citation.get('body_end', citation.get('end'))
+            identity = (citation.get('source_id'), citation.get('path'), citation.get('hash'), start, end)
+            unique[identity] = citation.get('quote', '')
+        new = {key: quote for key, quote in unique.items() if key not in seen}
+        new_characters = sum(map(len, new.values()))
+        if len(seen) + len(new) > max_passages or characters + new_characters > max_chars:
+            blocked += 1
+            continue
+        seen.update(new)
+        characters += new_characters
+        admitted.append(claim)
+    return admitted, {'max_passages': max_passages, 'max_characters': max_chars,
+                      'distinct_citation_spans': len(seen), 'citation_characters': characters,
+                      'blocked_atomic_claims': blocked, 'deduplicated_before_charge': True}
+
+
+def output_claims_fit(claims, max_passages, max_chars):
+    """Check a prospective set of complete claims without modifying answer state."""
+    _, budget = _admit_output_claims(claims, max_passages, max_chars)
+    return not budget['blocked_atomic_claims']
+
+
 def output_budget(contract,max_passages,max_chars):
     """Final guard for every answer path, including non-documentary grammars.
 
     A claim is atomic: all its distinct source witnesses must fit. A repeated
     source span is charged once. This guard never certifies an assertion.
     """
-    seen={};admitted=[];blocked=0
-    for claim in contract.get('claims',[]):
-        unique={}
-        for citation in claim.get('citations',[]):
-            a=citation.get('body_start',citation.get('start'));b=citation.get('body_end',citation.get('end'))
-            identity=(citation.get('source_id'),citation.get('path'),citation.get('hash'),a,b)
-            unique[identity]=citation.get('quote','')
-        new={k:v for k,v in unique.items() if k not in seen}
-        if len(seen)+len(new)>max_passages or sum(map(len,seen.values()))+sum(map(len,new.values()))>max_chars:
-            blocked+=1;continue
-        seen.update(new);admitted.append(claim)
-    contract['passage_budget']={'max_passages':max_passages,'max_characters':max_chars,
-        'distinct_citation_spans':len(seen),'citation_characters':sum(map(len,seen.values())),
-        'blocked_atomic_claims':blocked,'deduplicated_before_charge':True}
-    if not blocked:return False
+    admitted, budget = _admit_output_claims(contract.get('claims', []), max_passages, max_chars)
+    contract['passage_budget'] = budget
+    if not budget['blocked_atomic_claims']:return False
     contract.update(claims=admitted,answer_supported=False,
         text='\n'.join(c['text'] for c in admitted),
         sources=list({(e.get('source_id'),e.get('path'),e.get('hash')):
