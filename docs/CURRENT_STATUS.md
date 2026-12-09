@@ -54,6 +54,13 @@ questions can still pass through existing native routes; this is not a ban
 on all external answers. The host selects a profile; a tool request cannot
 upgrade it. Compare results under the same profile and record that profile.
 
+**Complete field wording in draft:** [#276](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/276)
+extends complete questions for existing opening and closing hours, explicit
+architect and designer roles, and distinct adult or child ticket prices.
+Raw and resolved policy, current Name binding and fresh native proof
+control delivery. This is draft qualification. See the
+[bounded forms](CONVERSATION_REWRITE.md#complete-wording-for-hours-roles-and-prices).
+
 **Reader and conversation limits:** Strict Ask verifies supported question
 forms against eligible source bytes; unsupported phrasing can miss an existing
 fact. The supplied external conversation prototype reproduced 35/36 tuned and

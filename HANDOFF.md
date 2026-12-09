@@ -4,8 +4,8 @@ Last reviewed: 2026-12-09.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `9047b1faddfa7ba7eebebaf211505319faf51afb` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `1d64df390ac2b3c0223afabc751a073726748194ae114169b410ddb40e5f6d13`.
+Base commit: `46edfdaf656c9d2aefa0afff0d0674d45ffebd9f` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `1ac2123a7cb3c4cfa08d94c9b0824be65d7d5585949a2c43f5bb26d4c7772db4`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,28 +15,35 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-docs/CURRENT_STATUS.md still calls #274 a "Bounded follow-up draft,"
+Follow HANDOFF-CONTRACT.md. Review the evidence and exact-head CI, then return to Mitchell for a decision. No merge, release, deployment or next feature.
 
 ### Implemented scope
 
-- Correct present #274 shipping status and link its exact merged Pages receipt; preserve historical outcomes.
-- Explain body-Name interpretation and Sunday-anchor restrictions under the external MCP default versus internal native/human delivery.
-- Retain a synthetic actual-MCP profile observation and clarify stricter fragment bindings versus a full native question; change no runtime, defaults or holds.
+- Al review of Note0088 and pinned Betty return on draft #276; preserve source, first outcomes and all holds.
+- Append review evidence only; native/runtime/test sources unchanged from tested runtime1066960 and reporting head46edfdaf.
 
 ### Validation recorded
 
-- Actual MCP Runtime/ScopedApp on one sealed human-origin depth-zero ledger: internal supports full/alias/Sunday; external supports the full native question but withholds body-name proposal, alias and Sunday anchor.
-- Documentation-only source edits; further documentation/infrastructure/status/handoff checks are recorded after execution in the PR receipt.
+- Outer SHA256, CRC, exact 66-entry inventory and all 65 member checksums; assignment seal matches.
+- Reconstructed exact 978-file tracked candidate archive, tree, outer digest and source manifest; all source hashes unchanged after Al checks.
+- Fifteen unchanged native entry-point pins match; only the finite interpreter changed. Tested runtime native/test sources match the reporting head.
+- All 13 hosted checks succeeded on checked_reporting_head; Bear active on main, requiring archive-first and regression.
+- Al replay matched 15 development and 26 visible same-operator cases plus internal 4/4 and external 4/4 routes, with no grading errors.
+- Al reran 30 wording/rewrite/session-transition tests: passed.
+- Sixteen additional visible Al contrasts passed through native Ask and selected chat, checking exact source spans on supported results.
 
 ### Limitations and blocked checks
 
-- The synthetic profile observation is narrow same-operator documentation verification, not independent-user or general semantic coverage.
-- No additional language handling, profile policy change, merge, deployment, release or study execution authorized by this update.
+- Finite full-question forms and canonical field labels, not unrestricted conversational understanding.
+- Body-name rewriting requires a prose-admitting profile; external MCP remains restricted.
+- All case sets are exposed development/review material, not a blinded independent-user, Outside, BOA or onboarding evaluation.
+- No runtime changes in this review return. Its later evidence-only commit has separate hosted CI; 13/13 applies to checked_reporting_head.
+- All existing holds retained: #241, #182 first failure, original Journey9 stop/Journey10 NOT_RUN, Asclepius12-14 NOT_RUN, original closures/r1 stops and independent studies. #160/#163/#237 remain open.
 
 ### Next steps
 
-- Publish and verify documentation evidence and draft PR; report actual checks and separate exact-head CI.
-- Return the documentation correction for maintainer review; leave further wording coverage to a separately scoped Betty assignment.
+- Publish and read back Al review ZIP, record own UTC PR review and exact final-head CI separately.
+- Return to Mitchell for a decision; no merge, release, deployment or next feature.
 
 ## Use this ZIP in your repository
 

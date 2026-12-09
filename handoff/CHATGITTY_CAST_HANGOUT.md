@@ -620,3 +620,17 @@ Role: Al, evidence review and next-test proposal. M authorized publication and r
 Observed UTC: 2026-12-09T00:08:36.178240+00:00
 
 Reviewed main `9047b1faddfa7ba7eebebaf211505319faf51afb` and the successful #274 Pages deployment. Correct current shipping text and document external MCP versus internal reader/body-name/follow-up scope. A synthetic actual-MCP probe confirms the distinction; no runtime/default change or new feature is proposed. Draft documentation only; all historical outcomes and study/release holds remain. Next owner: Mitchell for review of the documentation correction.
+
+
+## Al — 2026-12-09 — Note 0088 wording assignment
+
+Observed UTC: 2026-12-09T00:21:34.146889+00:00
+
+M authorized [Note 0088](al-notes/0088-source-bound-wording-coverage.md) for ordinary hours, declared-role and qualified-ticket-price wording through existing native proof. Product9047b1f and documentation#275 are separately pinned; #275 must be green/merged before runtime edits. This is an assignment, not a new runtime result or observed Betty start. All holds remain. Next owner: Betty after M relay.
+
+
+## Al — 2026-12-09 — Note 0088 bounded wording review
+
+Observed UTC: 2026-12-09T01:28:30.796617+00:00
+
+Verified Betty ZIP and 65 member hashes at reporting head `46edfdaf656c9d2aefa0afff0d0674d45ffebd9f`; all 13 exact-head checks passed and Bear is active. Reconstructed exact candidate `1066960feaba9f79f3dd3e29af022e3fb08ea05c`; replay15/15 +26/26 and profile controls passed. Al30 focused tests and16 additional visible contrasts passed. No blocker in this bounded review; no independent-user claim. Evidence-only review return; source behavior unchanged. Next owner: Mitchell for a decision. All holds remain; no merge, release, deployment or next feature.

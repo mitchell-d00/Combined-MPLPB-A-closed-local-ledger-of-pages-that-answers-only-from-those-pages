@@ -350,6 +350,17 @@ explicit context remain separate. See [bounded wording guide](docs/CONVERSATION_
 and the [#271 development record](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/271)
 for historical qualification. #271 merged through #272.
 
+### Complete field questions in draft #276
+
+`MPLPB.query` or `MPLPB.relay` in query mode uses the same complete-question
+rules as `MPLPB.chat` with one selected collection. Examples include “At what
+hour does Alder Hall open?”, “Who was the architect of Alder Hall?” and “How
+much for kids at Alder Hall?”. Inspect `decision.answer_contract` on query
+relay, `reader.answer_contract` on direct query and
+`response.reader.answer_contract` in chat. The normalization and source proof
+remain separate. A prose-admitting profile is required for these rewrites.
+See the [field and qualifier rules](docs/CONVERSATION_REWRITE.md#complete-wording-for-hours-roles-and-prices).
+
 ### Bounded Sunday follow-ups in selected chat
 
 Use the same session, corpus and profile for a verified opening or closing
