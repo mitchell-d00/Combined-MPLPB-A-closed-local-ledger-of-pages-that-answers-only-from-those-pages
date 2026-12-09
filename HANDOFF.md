@@ -4,8 +4,8 @@ Last reviewed: 2026-12-09.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `1f48daed9740e0d38e2af555b3b4061d435a5fbf` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `db8de1387532f751c3ffe301149b4cf5b1bf12a4fa20c0a225fe77d91344b9d7`.
+Base commit: `c1e54cbe2593a2bb5b3cb495379a5e7a26cd623c` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f2c7b675c51e02a675a9d4ea531c654189ae8949a64cb547513591b73c411785`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,37 +15,32 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-I don’t need to rebuild it I need to make it blaring to an ai reviewer. Also remember humans read it too. And make Nabu first path and put paths after quick start. Test it as an ai coming in an ai reviewer should see full Nabu and then MPLPB as a project in Nabu. We need to make clear stuff we patch fix pin for regress etc so humans know and understand as well as machines.
+Make a M note “
+In a system built for checkable continuity, failure is not the opposite of progress. It is the retained material. The first miss, the wrong return, the CI failure that still expected the old order, the held-out questions that still break; those stay. They become the pins, the FIXLOG entries, the ZIPs that later heads sit beside.
+
+Without that, you only have claims that something improved. With it, you have a stack of exact earlier states. Someone else can see what failed, what was changed, what was retested, and what still fails. That stack is what lets the next layer be built on something solid instead of on a cleaned-up story.
+
+The “mountains of poop” are the retained failures. The height to touch sky comes from not burying them.”
 
 ### Implemented scope
 
-- Preserve the established product description, paths, names/functions and help/FAQ; promote clear review guidance in README, AGENTS, review guide, AI index and mirrored discovery records.
-- Move Nabu-first README paths after the browser quickstart and before terminal instructions.
-- Make explicit the entry order: full Nabu catalog, then Combined MPLPB as one catalog project, then repository/component evidence. Publish matching Nabu copy.
-- Retain first hosted infrastructure failure and synchronize JavaScript/WASM exact four-path order expectations with the requested Nabu-first review order.
-- Explain the first-failure -> separate fix -> retest -> regression -> tested pin -> shipping chain in README, review guide and human/machine Nabu discovery, preserving residual limits.
+- Record Mitchell’s three-paragraph M—User statement verbatim, with an explicit author/date and source/evidence route.
+- Link the preserved note from the existing M section of the User Comfort Map; leave the already-merged #278 unchanged.
 
 ### Validation recorded
 
-- 31 existing MCP tests passed with the intentional Nabu-first review order; 14 Nabu tests and generated build passed.
-- Generated entry walk verifies75-project catalog -> MPLPB record -> repository; initial live walk46 exposed missing explicit sequence, retained separately.
-- Remaining local repository and publication checks are recorded after execution.
-- Nabu49 published at source047bbf560bcb71ca9f38b583af37d7469eecf1e8; live catalog-first entry replay and CSS readback passed.
-- Al local renders of matching published bytes passed at390/1280 after fixing dark review-link contrast and mobile-header clipping; direct Chromium TLS failure is retained, not called a live browser pass.
-- First hosted infrastructure failure at1f48daed9 is preserved; local JavaScript/UI/transport retests passed after the narrow expected-order correction. Full local WASM replay remains separately observed.
-- Full local WebAssembly replay passed; current handshake/native-answer retest verifies six-stage repair metadata. Nabu50 is published and public entry replay passed.
+- Quote reconstruction exactly matches the user-supplied UTF-8 statement; both source and statement hashes are retained.
+- Documentation and handoff checks are recorded after execution; no runtime or test changes.
 
 ### Limitations and blocked checks
 
-- Guidance is visible to AI clients but does not mechanically force their compliance or prescribe a favorable rating.
-- This is an Al same-operator public-entry walkthrough, not a fresh independent/blind model experiment or a released held study.
-- No source-answer, permission, model or pipeline feature changed.
-- First hosted failure is retained at1f48daed9; corrected-head hosted CI is separate and not yet claimed as passed.
+- The M note is a preserved method statement and metaphor, not an execution receipt or numerical progress measure.
+- All existing holds and historical outcomes remain; no new study or Betty feature.
 
 ### Next steps
 
-- Publish and verify the repository review-entry ZIP and draft PR; report exact-head CI separately.
-- Return to Mitchell with live Nabu and draft repository states; preserve all holds and do not start Betty.
+- Publish the note and verified outbound packet in a separate follow-up from merged main c1e54cbe2593a2bb5b3cb495379a5e7a26cd623c.
+- Record actual CI and source publication; return to Mitchell with exact note link.
 
 ## Use this ZIP in your repository
 
