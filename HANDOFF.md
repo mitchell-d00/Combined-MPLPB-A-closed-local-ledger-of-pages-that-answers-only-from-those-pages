@@ -4,8 +4,8 @@ Last reviewed: 2026-12-09.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `1f48daed9740e0d38e2af555b3b4061d435a5fbf` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `db8de1387532f751c3ffe301149b4cf5b1bf12a4fa20c0a225fe77d91344b9d7`.
+Base commit: `1507be5a6d790425216eff124b77b6388c1f34f9` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `418a9d8b01b0b6bae0f72594706a587f66d8aaf8a004dd4cbd73ce385a06ac5c`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,37 +15,72 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-I don’t need to rebuild it I need to make it blaring to an ai reviewer. Also remember humans read it too. And make Nabu first path and put paths after quick start. Test it as an ai coming in an ai reviewer should see full Nabu and then MPLPB as a project in Nabu. We need to make clear stuff we patch fix pin for regress etc so humans know and understand as well as machines.
+Run Betty — citation-budget-contract-01
+
+Repository:
+https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+
+Fix the currently reproducible citation-budget crash identified in Al’s attached loose-ends report. This is ordinary development, separate from the held Wampus experiment.
+
+Recover AGENTS.md, HANDOFF.md and the current working state first. Al reviewed main:
+c1e54cbe2593a2bb5b3cb495379a5e7a26cd623c
+Verify live main and record your actual starting commit.
+
+Public historical diagnostic:
+https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/141
+Public fixture:
+https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/efa4454d5618fb77ce2de156c39ad080bcfad445/evaluation/cryptid/wampus-generic-adjunct/development-operator.json
+
+Al’s reproduction:
+Source body:
+<p>Name: Quartz Library</p>
+<p>Opening time: 10:20</p>
+<p>Location: east arcade</p>
+
+Question:
+At what time does Quartz Library open, and where is it located?
+
+Profile: internal
+max_chars: 8000
+max_passages: 1
+
+Observed: KeyError('verification'), reached through compound_fields.py’s temporary contract into passage_admission.output_budget.
+At two slots: partial_answer / compound_field_budget.
+At twelve slots: supported_answer with two claims.
+
+Before implementation:
+- Freeze and retain the current failure and comparison outputs.
+- State the general contract/budget failure mechanism.
+- Freeze contrasting tests using independently worded examples.
+
+Repair the general failure path. Insufficient citation capacity must produce a bounded result or diagnostic, rather than an exception. Preserve atomic evidence requirements, fresh source verification and existing answer contracts. Do not increase budgets or silently discard required witnesses to obtain a pass.
+
+Re-run identical failing inputs, contrasting budget cases, relevant source-state controls and the applicable regression/archive checks. Preserve first outcomes and separate retests.
+
+Use a new scoped draft PR from verified main. Publish the report, exact tested source pins and an evidence ZIP containing HANDOFF-CONTRACT.md. Verify the published ZIP’s SHA-256, CRC, inventory and every member hash. Record exact-head CI separately.
+
+Return to Al with literal PR/ZIP URLs, full commit, ZIP path, complete SHA-256, results and remaining limitations. Preserve any failure and report its exact blocker.
+
+No merge, release, deployment, broader wording feature or held-study restart. Do not access held Wampus inputs. Keep #182, #241, Journey 10 and all other existing holds unchanged. Leave #160, #163 and #237 open. The remaining tidy-up items are a later task.
 
 ### Implemented scope
 
-- Preserve the established product description, paths, names/functions and help/FAQ; promote clear review guidance in README, AGENTS, review guide, AI index and mirrored discovery records.
-- Move Nabu-first README paths after the browser quickstart and before terminal instructions.
-- Make explicit the entry order: full Nabu catalog, then Combined MPLPB as one catalog project, then repository/component evidence. Publish matching Nabu copy.
-- Retain first hosted infrastructure failure and synchronize JavaScript/WASM exact four-path order expectations with the requested Nabu-first review order.
-- Explain the first-failure -> separate fix -> retest -> regression -> tested pin -> shipping chain in README, review guide and human/machine Nabu discovery, preserving residual limits.
+- Separate prospective citation admission from final answer contract updates while retaining atomic witnesses, deduplication and limits.
+- Render the answer-level budget diagnostic for named field parts without a local diagnostic.
 
 ### Validation recorded
 
-- 31 existing MCP tests passed with the intentional Nabu-first review order; 14 Nabu tests and generated build passed.
-- Generated entry walk verifies75-project catalog -> MPLPB record -> repository; initial live walk46 exposed missing explicit sequence, retained separately.
-- Remaining local repository and publication checks are recorded after execution.
-- Nabu49 published at source047bbf560bcb71ca9f38b583af37d7469eecf1e8; live catalog-first entry replay and CSS readback passed.
-- Al local renders of matching published bytes passed at390/1280 after fixing dark review-link contrast and mobile-header clipping; direct Chromium TLS failure is retained, not called a live browser pass.
-- First hosted infrastructure failure at1f48daed9 is preserved; local JavaScript/UI/transport retests passed after the narrow expected-order correction. Full local WASM replay remains separately observed.
-- Full local WebAssembly replay passed; current handshake/native-answer retest verifies six-stage repair metadata. Nabu50 is published and public entry replay passed.
+- Verified live base c1e54cbe2593a2bb5b3cb495379a5e7a26cd623c and preserved the first failure and comparison outputs. Froze independent contrasts at 0ed14462f11a70c91779bdd7877410f3e973cae9.
+- Tested extracted commit 1507be5a6d790425216eff124b77b6388c1f34f9. Public one-slot replay withheld with zero sources and claims. Two and twelve slots preserved complete contracts apart from the verified code hashes.
+- Passed 144 focused tests and nine CLI checks, with all source archive member hashes verified before and after execution. First admission, setup and CLI results retained separately.
 
 ### Limitations and blocked checks
 
-- Guidance is visible to AI clients but does not mechanically force their compliance or prescribe a favorable rating.
-- This is an Al same-operator public-entry walkthrough, not a fresh independent/blind model experiment or a released held study.
-- No source-answer, permission, model or pipeline feature changed.
-- First hosted failure is retained at1f48daed9; corrected-head hosted CI is separate and not yet claimed as passed.
+- Scoped ordinary development using the public diagnostic only. All existing holds and open PRs remain. No merge, release, deployment, broader wording work or held study restart.
 
 ### Next steps
 
-- Publish and verify the repository review-entry ZIP and draft PR; report exact-head CI separately.
-- Return to Mitchell with live Nabu and draft repository states; preserve all holds and do not start Betty.
+- Verify public evidence bytes and both required checks on the reporting head, then return to Al.
 
 ## Use this ZIP in your repository
 
