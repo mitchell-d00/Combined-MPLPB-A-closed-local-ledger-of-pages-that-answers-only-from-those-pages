@@ -63,14 +63,25 @@ def cmd_ask(args):
     elif result.contract.get('question_parts'):
         contract = result.contract
         print(contract['kind'].upper().replace('_', ' '))
+        show_answer_diagnostic = False
         for part in contract['question_parts']:
             label = f"{part['record_id']}: {part['field']}" if 'record_id' in part else part['field']
             print(label + ' [' + part['status'] + ']')
             if part['status'] != 'verified':
-                print(part['diagnostic']['message'])
+                diagnostic = part.get('diagnostic')
+                if diagnostic is None:
+                    show_answer_diagnostic = True
+                    continue
+                print(diagnostic['message'])
                 if verbose:
-                    for step in part['diagnostic']['next_steps']:
+                    for step in diagnostic['next_steps']:
                         print(step)
+        if show_answer_diagnostic:
+            diagnostic = contract['diagnostic']
+            print(f"Diagnostic: {diagnostic['code']} — {diagnostic['message']}")
+            if verbose:
+                for step in diagnostic['next_steps']:
+                    print(step)
         for claim in contract['claims']:
             for cite in claim['citations']:
                 print('[{source_id} {hash}] {quote}'.format(**cite))
