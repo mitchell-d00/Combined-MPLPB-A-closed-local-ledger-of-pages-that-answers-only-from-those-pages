@@ -14,7 +14,7 @@ README/status cleanup and retained publication/review records. Required checks a
 post-merge deployment are tied to their exact Git revision in GitHub, not inferred
 from this summary. Earlier first outcomes retain their own pins.
 
-**Review-entry documentation draft:** Catalog-first orientation distinguishes Nabu’s full catalog, the Combined MPLPB project within it and that project’s ledger/reader components. Human entry paths put Nabu first after the browser quickstart; API guidance requires declared intent, existing help/FAQ, path coverage and scoring criteria before an overall assessment. Review guidance also traces first failures, separate fixes, retests, regression checks, tested pins and shipping records. This changes discovery/documentation, not source-answer or permission rules.
+**Review-entry guidance shipped:** [#278](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/278) merged at `c1e54cbe2593a2bb5b3cb495379a5e7a26cd623c` after all 13 checks passed; its Pages run succeeded.  Catalog-first orientation distinguishes Nabu’s full catalog, the Combined MPLPB project within it and that project’s ledger/reader components. Human entry paths put Nabu first after the browser quickstart; API guidance requires declared intent, existing help/FAQ, path coverage and scoring criteria before an overall assessment. Review guidance also traces first failures, separate fixes, retests, regression checks, tested pins and shipping records. This changes discovery/documentation, not source-answer or permission rules.
 
 **Earlier published checkpoint:** [#264](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/264)
 merged at `292e643b7dc1428fb25ed9fa46847205872c195e` on December 6.
@@ -67,13 +67,17 @@ control delivery. PR #276 merged at `13361738caeeb7f440c9c77b30e2beab8359b1b9` a
 
 **Reader and conversation limits:** Strict Ask verifies supported question
 forms against eligible source bytes; unsupported phrasing can miss an existing
-fact. The supplied external conversation prototype reproduced 35/36 tuned and
-20/23 supplied held-out outcomes on main. A new withdrawn-page false-ambiguity
-case is retained in #269. That wrapper is not integrated, and those scores do
-not establish general conversation or independent semantic coverage.
+fact. The supplied external prototype and its original 35/36 tuned and 20/23
+supplied held-out results remain a separate retained record in #269. The
+original wrapper is not the shipping runtime. Native bounded rewriting and
+factual routing shipped through #272, with later follow-up and wording work
+through #274/#276; the prototype’s withdrawn-page false ambiguity was repaired
+in that native work. These scoped results do not establish general conversation
+or independent semantic coverage.
 
-**Public hub:** Nabu version 44 now derives its main turn card and footer from
-the same validated public Imp receipts. [Publication receipt #268](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/268)
+**Public hub:** Nabu version 52 was observed published on December 9. Its M Notes
+page pairs the modular-method and retained-failures notes. The turn card and footer
+derive from the same validated public Imp receipts, introduced in version 44. [Publication receipt #268](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/268)
 records live verification. The older curated checkpoint is dated history;
 receipts do not establish live sessions or infer the next owner.
 
@@ -96,6 +100,8 @@ remain in its evidence; final reporting-head CI is a separate PR receipt. This
 source tree contains the implementation; the exact merged-revision Pages receipt
 records deployment separately. No general conversation claim is made.
 [Interpretation and source boundaries](CONVERSATION_REWRITE.md)
+
+**Current maintenance scope:** [Loose-ends review and dispositions](maintenance/loose-ends-2026-12-09/README.md) track the corrected Python support claim, CED paper archive, comparison guide, proposal reconciliation and slim desktop candidate. These source changes have their own qualification and pending publication/CI receipts. Betty’s separate citation-budget repair is not integrated by this maintenance work.
 
 ## How this summary stays current
 

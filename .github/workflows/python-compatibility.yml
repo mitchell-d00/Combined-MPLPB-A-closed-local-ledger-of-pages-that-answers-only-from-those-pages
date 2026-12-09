@@ -1,0 +1,45 @@
+name: Python compatibility and slim desktop
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  python-compatibility:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Build the committed native wheel
+        run: python -m pip wheel --no-deps --wheel-dir "$RUNNER_TEMP/wheel" .
+      - name: Test the installed wheel outside the checkout
+        run: |
+          python -m venv "$RUNNER_TEMP/installed"
+          "$RUNNER_TEMP/installed/bin/python" -m pip install --no-deps "$RUNNER_TEMP"/wheel/*.whl
+          cd "$RUNNER_TEMP"
+          "$RUNNER_TEMP/installed/bin/mplpb-combined" --help
+          "$RUNNER_TEMP/installed/bin/mplpb-work" --help
+          "$RUNNER_TEMP/installed/bin/mplpb-library" --help
+          "$RUNNER_TEMP/installed/bin/python" -c 'from mplpb_answers.pipeline import answer_query; from mplpb_work import WorkStore'
+      - name: Qualify a selected desktop archive from this exact commit
+        run: |
+          python -B -m tools.build_desktop_package --output "$RUNNER_TEMP/mplpb-desktop.zip"
+          python -B -m tools.check_desktop_package "$RUNNER_TEMP/mplpb-desktop.zip" > "$RUNNER_TEMP/desktop-check.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: python-${{ matrix.python }}-desktop-${{ github.sha }}
+          path: |
+            ${{ runner.temp }}/desktop-check.json
+            ${{ runner.temp }}/mplpb-desktop.zip

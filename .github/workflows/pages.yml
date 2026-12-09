@@ -66,6 +66,9 @@ jobs:
           python tools/build_release_packages.py --native-wheel-dir "$WHEEL_DIR" --output dist/downloads
           cp "$WHEEL_DIR/"*.whl release/
           python -m zipfile -t dist/downloads/mplpb-native.zip
+          python -B -m tools.build_desktop_package --output dist/downloads/mplpb-desktop.zip
+          python -B -m tools.check_desktop_package dist/downloads/mplpb-desktop.zip > release/desktop-check.json
+          cp dist/downloads/mplpb-desktop.zip release/
           python tools/verify_readme_quickstart.py \
             --native-zip dist/downloads/mplpb-native.zip \
             --work "$RUNNER_TEMP/mplpb-native-quickstart" \

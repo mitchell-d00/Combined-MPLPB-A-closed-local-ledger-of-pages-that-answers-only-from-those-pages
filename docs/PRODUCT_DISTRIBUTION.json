@@ -9,7 +9,7 @@
       "mplpb_work"
     ],
     "metadata": "One wheel's .dist-info only",
-    "runtime_requirements": "Python and pip; no declared third-party application dependencies",
+    "runtime_requirements": "Python 3.10+ and pip; no declared third-party application dependencies",
     "module_suffix": ".py"
   },
   "standalone_browser": {
@@ -22,7 +22,8 @@
     "status": "Outer ZIP scoped; Wiki reports and study notes excluded from the embedded build; remaining shared inputs still need granular review"
   },
   "desktop": {
-    "status": "Runs from the full source distribution; no minimal desktop ZIP has been delivered",
+    "status": "Slim desktop builder and candidate qualification; published release status is recorded separately. Full source remains available.",
+    "archive": "mplpb-desktop.zip",
     "entry": [
       "launch.py",
       "Launch_MPLPB.sh",
@@ -30,7 +31,24 @@
       "tools/ledger_ui.py",
       "index.html"
     ],
-    "shared_requirements": "Core runtime packages, imported tools, configured demo/reference data and a browser"
+    "included_roots": [
+      "mplpb_answers",
+      "mplpb_combined",
+      "mplpb_work",
+      "tools",
+      "browser",
+      "resources",
+      "assets",
+      "examples",
+      ".well-known"
+    ],
+    "excluded": [
+      "evaluation",
+      "handoff",
+      "Git history",
+      "private/untracked local data"
+    ],
+    "shared_requirements": "Python 3.10+; local browser. Optional models/acquisition require separate setup."
   },
   "source": {
     "archive": "mplpb-monster.zip",

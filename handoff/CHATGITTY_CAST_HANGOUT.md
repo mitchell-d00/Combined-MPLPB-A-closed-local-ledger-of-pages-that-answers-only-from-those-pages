@@ -665,3 +665,24 @@ Final Nabu49 is public at047bbf560bcb71ca9f38b583af37d7469eecf1e8 after the entr
 Al repair-record clarification — 2026-12-09T11:29:26.311946+00:00
 
 M requested explicit first-failure, separate fix, retest, regression, tested-pin and shipping records for people and machines. Nabu50 is live at f11058075a5eb20888ec4ffb08180e61e622741a. First draft head1f48daed9 failed a JavaScript old-order expectation; retain its log and first ZIP. JavaScript/WASM expectations now strictly require the requested Nabu-first four paths. Local JS,31 MCP,14 Nabu,full WASM replay and current metadata/answer check passed; fresh hosted-head CI remains separate. No answer/permission implementation change or held-study exposure. Next: publish correction in draft278, then M review.
+
+
+## Al — 2026-12-09 — M note on retained failures
+
+Observed UTC: 2026-12-09T11:51:40.714909+00:00
+
+M directed a verbatim three-paragraph statement to be recorded as an M—User note. Its public discussion receipt is7549984407. #278 merged at c1e54cbe2593a2bb5b3cb495379a5e7a26cd623c after13/13 checks; this follow-up preserves the exact statement and links it from the existing user guide. It is author method/metaphor, not a new score or execution. All holds remain.
+
+
+## Al — 2026-12-09 — M note on the modular method
+
+Observed UTC: 2026-12-09T12:09:30.937699+00:00
+
+M requested a second note describing Combined MPLPB as the integrated method applied to itself and Nabu as the wider modular catalog. Preserve the supplied statement verbatim; attribute Al’s clarification separately. Append to draft #279 without altering the first note, packet or outcomes. This is documentation, not a new cross-repository execution claim. All holds remain.
+
+
+## Al — 2026-12-09 — actionable loose-end maintenance
+
+Observed UTC: 2026-12-09T12:48:44.591202+00:00
+
+M authorized actionable loose-end repair and version testing; Betty separately owns citation-budget-contract-01. Al retains Python3.8 import and first3.10 helper failures, corrects support metadata/streaming hashing, reconciles current status and source publications, and qualifies a selected desktop distribution. Superseded README proposals157/166/173 closed against shipped main; no old tree merged. All study/custody holds remain, and160/163/237 stay open. Return: maintenance candidate and exact-head CI for Mitchell; no merge yet.

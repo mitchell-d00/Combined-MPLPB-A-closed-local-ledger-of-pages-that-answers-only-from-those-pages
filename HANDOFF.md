@@ -4,8 +4,8 @@ Last reviewed: 2026-12-09.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `1f48daed9740e0d38e2af555b3b4061d435a5fbf` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `db8de1387532f751c3ffe301149b4cf5b1bf12a4fa20c0a225fe77d91344b9d7`.
+Base commit: `f33409cb9f1e5040d40a16250b779f50b2ebfe70` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f37eb770d0c21a94d6268d3e9f1bb95cc65810fe639f7ca327265eff3b633339`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,37 +15,38 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-I don’t need to rebuild it I need to make it blaring to an ai reviewer. Also remember humans read it too. And make Nabu first path and put paths after quick start. Test it as an ai coming in an ai reviewer should see full Nabu and then MPLPB as a project in Nabu. We need to make clear stuff we patch fix pin for regress etc so humans know and understand as well as machines.
+Can we fix all the parts on the list that need it test the python version etc all the loose ends
 
 ### Implemented scope
 
-- Preserve the established product description, paths, names/functions and help/FAQ; promote clear review guidance in README, AGENTS, review guide, AI index and mirrored discovery records.
-- Move Nabu-first README paths after the browser quickstart and before terminal instructions.
-- Make explicit the entry order: full Nabu catalog, then Combined MPLPB as one catalog project, then repository/component evidence. Publish matching Nabu copy.
-- Retain first hosted infrastructure failure and synchronize JavaScript/WASM exact four-path order expectations with the requested Nabu-first review order.
-- Explain the first-failure -> separate fix -> retest -> regression -> tested pin -> shipping chain in README, review guide and human/machine Nabu discovery, preserving residual limits.
+- Keep Betty’s citation-budget repair separate; no native reader edits here.
+- Correct the Python support claim to 3.10, fix the archive helper’s newer-only hashing call and add required minimum-version regression plus installed-wheel/desktop checks.
+- Reconcile current status, preserve both M notes, archive the exact CED PDF and comparison guide, and close three superseded README proposals without merging their old trees.
+- Add and qualify a selected desktop ZIP without removing research/evidence history.
 
 ### Validation recorded
 
-- 31 existing MCP tests passed with the intentional Nabu-first review order; 14 Nabu tests and generated build passed.
-- Generated entry walk verifies75-project catalog -> MPLPB record -> repository; initial live walk46 exposed missing explicit sequence, retained separately.
-- Remaining local repository and publication checks are recorded after execution.
-- Nabu49 published at source047bbf560bcb71ca9f38b583af37d7469eecf1e8; live catalog-first entry replay and CSS readback passed.
-- Al local renders of matching published bytes passed at390/1280 after fixing dark review-link contrast and mobile-header clipping; direct Chromium TLS failure is retained, not called a live browser pass.
-- First hosted infrastructure failure at1f48daed9 is preserved; local JavaScript/UI/transport retests passed after the narrow expected-order correction. Full local WASM replay remains separately observed.
-- Full local WebAssembly replay passed; current handshake/native-answer retest verifies six-stage repair metadata. Nabu50 is published and public entry replay passed.
+- Original CED PDF SHA-256 and 158981-byte length verified; title page read back. Comparison guide recovered byte-identically from its pin.
+- Retained Python3.8 import failure and first Python3.10 full suite (2021 tests, 3 errors in archive helper, 3 skipped).
+- After the streaming SHA-256 fix, six focused archive/desktop tests passed on Python3.10. Installed wheel import/CLI passed outside the checkout; Python3.8 installer rejects the corrected >=3.10 metadata.
+- First extracted desktop HTTP qualification passed after separately retained checker-envelope failures. Final committed candidate and full retest remain separate.
+- Committed desktop candidate735236400b9d268e8738f9812f9033023e8d47f6 verified CRC, exact inventory and all749 source hashes, then passed extracted-host HTTP checks on Python3.10.22 and3.12.14.
+- Desktop unit checks now use a complete isolated temporary Git fixture, preserving privacy/tamper assertions while running without source checkout Git metadata; incomplete-fixture failures and corrected3.10/3.12 results retained.
+- First-head hosted installed-wheel/desktop matrix passed on Python3.10 and3.12; final-head checks remain separate.
+- Full Python3.10 retest completed2024 tests with zero errors/failures and3 skips; only desktop test-fixture bytes changed during it, with final hermetic checks passed separately on both versions and without source Git metadata.
+- Final f33409cb9 desktop ZIP verified749 member hashes, CRC/exact inventory and extracted HTTP qualification on3.10.22/3.12.14. All original desktop archives reconstructed losslessly to their exact hashes.
+- Outbound44-entry packet passed local CRC, exact inventory and43 member hashes; public readback and final-head CI remain separate.
 
 ### Limitations and blocked checks
 
-- Guidance is visible to AI clients but does not mechanically force their compliance or prescribe a favorable rating.
-- This is an Al same-operator public-entry walkthrough, not a fresh independent/blind model experiment or a released held study.
-- No source-answer, permission, model or pipeline feature changed.
-- First hosted failure is retained at1f48daed9; corrected-head hosted CI is separate and not yet claimed as passed.
+- No merge or deployment claimed; final-head CI remains to run.
+- #106 historical exposure remains open under the existing private-custody/provider recovery plan; no destructive change or erasure claim.
+- All study/release holds and original outcomes remain; #160/#163/#237 stay open.
 
 ### Next steps
 
-- Publish and verify the repository review-entry ZIP and draft PR; report exact-head CI separately.
-- Return to Mitchell with live Nabu and draft repository states; preserve all holds and do not start Betty.
+- Publish the final evidence-only return on draft281 and verify its published ZIP.
+- Record final exact-head CI, keep Betty280 and its frozen-replacements failure separate, and return to Mitchell for review.
 
 ## Use this ZIP in your repository
 

@@ -1,6 +1,6 @@
 # Documentation index
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-09.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
@@ -72,6 +72,8 @@ are not rewritten to fit current package language.
 | [MPLPB browser front end](BROWSER_UI.md) | The interface connects the ledger, reader, collections and conversation without merging their authority. |
 | [Developer quickstart](DEVELOPER_QUICKSTART.md) | Source architecture and entry points |
 | [Installation and release packages](INSTALLATION.md) | Distribution contents, setup and optional dependencies |
+| [Comparison status by system and test type](COMPARISON_STATUS_GUIDE.md) | Executed public instruction trials and native MPLPB; unavailable native OOCC arm |
+| [December 9 loose-end reconciliation](maintenance/loose-ends-2026-12-09/README.md) | Compatibility, publication and current versus retained work |
 | [MPLPB tools](TOOL_DIRECTORY.md) | Application workflows, examples and tool outputs |
 | [Test tools](TEST_TOOLS.md) | Test commands, open-data seeds and release checks |
 | [Monster helper and Reason Mode](MONSTER_HELPER.md) | Delivery and packaging |

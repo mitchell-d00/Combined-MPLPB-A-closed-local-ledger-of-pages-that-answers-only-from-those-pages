@@ -1,6 +1,6 @@
 # User Comfort Map — shipped modules and literal functions
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-09.
 
 For an AI review of Combined MPLPB / Nabu, [inspect the full system through all four paths](SYSTEM_REVIEW.md) and report exact evidence, coverage gaps and scoped findings.
 
@@ -191,7 +191,9 @@ when several tracks fit. A link alone supplies context. Execution needs
 separate scope and permission.
 
 [M Notes](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/m-notes/) ·
-[Charon task selection](CHARON.md#recover-the-work)
+[Charon task selection](CHARON.md#recover-the-work) ·
+[Retained failures and checkable progress — M note](../handoff/M_RETAINED_FAILURES.md) ·
+[The method travels — M note](../handoff/M_METHOD_TRAVELS.md)
 
 ```text
 Help me use Mitchell https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
