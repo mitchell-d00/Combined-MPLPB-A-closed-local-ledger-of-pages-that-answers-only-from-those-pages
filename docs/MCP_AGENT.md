@@ -69,6 +69,14 @@ follow-up memory, or permission to serve restricted sources. Session recovery
 shows the retained transcript but expires a live Sunday binding; ask a full
 question again. [Conversation limits](CONVERSATION_REWRITE.md#delivery-profiles-and-entry-points).
 
+In #276, merged at `13361738caeeb7f440c9c77b30e2beab8359b1b9`, `mplpb_ask` and selected-collection `mplpb_chat` share finite
+opening, closing, architect, designer and adult or child ticket wording.
+The host still selects the profile. External callers may get complete
+native answers supported by that profile. The new body-Name proposals
+require prose admission. Inspect `decision.answer_contract` for Ask or
+`response.reader.answer_contract` for chat.
+[Admissible forms](CONVERSATION_REWRITE.md#complete-wording-for-hours-roles-and-prices).
+
 For your own sealed leaf ledger, replace `--corpus logic` with:
 
 ```text

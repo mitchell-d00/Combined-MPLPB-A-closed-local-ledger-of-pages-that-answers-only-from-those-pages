@@ -4,8 +4,8 @@ Last reviewed: 2026-12-09.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `6c346a2ba7c810dee391b7afc6c8707687372895` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `e4a5b566ace845a6ab8c288c5f43c33a7f0b9dd4ce7c3a8598f23505c3261a8a`.
+Base commit: `9c55592cb2ef21b75f660fdaefc0a27314b230be` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3540dd5ee5fea4ae4cf50389b88f42b40708af05207aad7757b0949da5efca6c`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,28 +15,29 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Make that explicit the ledger is just a part of not the product
+Merge what’s shipped we will spin Betty in morning
 
 ### Implemented scope
 
-- State Combined MPLPB / Nabu as the modular product of tools, methods, guides, roles and evidence workflows.
-- Describe Nabu as catalog and user guide; identify ledger and strict reader as components in human and machine discovery.
-- Publish matching Nabu copy and prepare repository documentation for review; preserve measured results, four paths and all holds.
+- M authorized merge of reviewed wording #276 and product-scope documentation #277; no new Betty task.
+- #276 merged after all 13 exact-head checks passed; integrate its unchanged native code with the explicit whole-product descriptions from #277.
+- Correct current draft/shipping descriptions and retain historical pins, first failures and all study/release holds.
 
 ### Validation recorded
 
-- Nabu build and 14 existing Python tests passed; generated and live HTML, AI index and API scope checks passed.
-- Repository synchronization, documentation, status and handoff checks recorded separately after execution.
+- #276 reviewed head eba8ed47c67543268d629ad61558edd19e050307 passed all 13 checks; merge 13361738caeeb7f440c9c77b30e2beab8359b1b9.
+- #277 original head 9c55592cb2ef21b75f660fdaefc0a27314b230be passed all 13 checks; its integrated head will receive separate checks.
+- Nabu version45 remains published; native code comparisons and documentation/handoff checks recorded in integration receipt.
 
 ### Limitations and blocked checks
 
-- Documentation and discovery update only: no new runtime qualification or study execution.
-- Repository copy remains a draft until reviewed; Nabu version 45 publication succeeded separately.
+- No new runtime feature or study; all existing holds remain.
+- Original 276/277 evidence and first failures remain pinned; old CI is not transferred to the integrated head.
 
 ### Next steps
 
-- Publish and verify repository outbound evidence; return draft PR to Mitchell.
-- Keep Betty wording-coverage task #276 independent; all existing holds remain.
+- Publish integrated #277, verify exact-head checks, merge under M authorization, and verify resulting Pages publication.
+- Record a recovery checkpoint for morning; do not start Betty or a new task.
 
 ## Use this ZIP in your repository
 

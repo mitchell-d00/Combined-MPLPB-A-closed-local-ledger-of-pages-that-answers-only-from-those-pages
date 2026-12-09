@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-12-08.
+Last reviewed: 2026-12-09.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -105,10 +105,16 @@ copy imports public coordination only, not Betty's lab code or experiments.
 
 [Note 0084](0084-portable-collection-backup-restore.md) assigns ordinary portable source-collection backup/restore development to Betty. #241 stays held, #182 keeps its first failure and Journey10 stays NOT_RUN. Follow the pinned packet and existing shared handoff contract.
 
-## Current Betty development assignment — 2026-12-08
+## Retained Betty assignment — 2026-12-08
 
 9B, finite conversation rewriting and onboarding updates merged through #272. Concise CLI output and the documentation correction merged through #273 at `e6c9ab9d1813741a819e48c877549ffe3c8d5d44`. Historical first outcomes and separate retests remain unchanged.
 
 [Note 0087: bounded factual follow-ups](0087-bounded-factual-followups.md) assigns one selected collection, one session and one verified subject/field to Betty under Mitchell's direction. Context interprets a request; fresh native proof alone supports its answer. Freeze the prospective policy, baseline and visible same-operator fresh batch before implementation. New feature execution remains NOT_RUN at assignment publication; no acknowledgement or running session is inferred.
 
 [Assignment packet](packets/0087/bounded-followups-01-assignment.zip). Al remains reviewer; Betty implements and reports; Mitchell directs and relays. All existing holds remain.
+
+## Current Betty assignment — 2026-12-09
+
+[Note 0088: broader source-bound field wording](0088-source-bound-wording-coverage.md) assigns finite hours, declared-role and qualified adult/child-price phrasing. #274's one-turn Sunday behavior and compatibility repair shipped at `9047b1faddfa7ba7eebebaf211505319faf51afb`. #275 is the separate status/profile documentation correction and must be green/merged before runtime edits. The source pins in the [packet](packets/0088/wording-coverage-01-assignment.zip) bind the native base and same-code documentation parent.
+
+Freeze policy, baseline and a separate visible same-operator fresh batch before implementation. Preserve source/profile boundaries, all original outcomes and all study/release holds. New wording execution and qualification remain NOT_RUN at this assignment. Next actor is Betty after M relays the exact card; no acknowledgment or live session is inferred.
