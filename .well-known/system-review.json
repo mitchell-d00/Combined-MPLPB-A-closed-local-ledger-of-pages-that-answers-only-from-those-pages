@@ -2,11 +2,18 @@
   "schema": "mplpb-system-review-v1",
   "system_name": "Combined MPLPB / Nabu",
   "reviewed_on": "2026-12-09",
-  "requirement": "The ledger and strict reader are components of Combined MPLPB / Nabu, not the whole product. Before reviewing Combined MPLPB / Nabu, orient to the complete system through all four paths and inspect the relevant implementation, contracts, tests, retained evidence and limits. Do not turn a single component observation into a whole-system verdict.",
+  "requirement": "Before reviewing Combined MPLPB / Nabu as a whole or giving an overall rating, first inspect Nabu’s full catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/, then Combined MPLPB as a project in that catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/, then its repository and evidence; read the review guide and declared research/product goals, then inspect all four paths, their intended audiences, existing help/FAQ, relevant implementations and retained evidence. The ledger and strict reader are components, not the whole product. State the exact revision, review scope, per-path coverage, actual checks and scoring criteria before an overall score. If coverage is incomplete, label the review partial and limit conclusions or scores to the inspected component.",
   "guide": "docs/SYSTEM_REVIEW.md",
   "system_map": "docs/COMBINED_MPLPB.md",
   "component_map": "docs/COMPONENT_MAP.md",
   "required_paths": [
+    {
+      "id": "nabu",
+      "mnemonic": "Nabu",
+      "literal_function": "Look — modular product catalog and record discovery",
+      "repository_guide": "docs/PUBLIC_DESCRIPTION.md",
+      "inspection": "Inspect component selection, dependencies, interfaces, continuity and public evidence routes; distinguish the hub, individual modules and the integrated demonstration."
+    },
     {
       "id": "shamash",
       "mnemonic": "Shamash",
@@ -22,13 +29,6 @@
       "inspection": "Inspect implementation, executed tests, first failures, separate repairs/retests, exact commits and CI; distinguish laboratory demonstrations and released behavior."
     },
     {
-      "id": "nabu",
-      "mnemonic": "Nabu",
-      "literal_function": "Look — modular product catalog and record discovery",
-      "repository_guide": "docs/PUBLIC_DESCRIPTION.md",
-      "inspection": "Inspect component selection, dependencies, interfaces, continuity and public evidence routes; distinguish the hub, individual modules and the integrated demonstration."
-    },
-    {
       "id": "nisaba",
       "mnemonic": "Nisaba",
       "literal_function": "Method — guide to the method",
@@ -37,6 +37,7 @@
     }
   ],
   "review_record": [
+    "catalog_project_component_hierarchy_and_review_target",
     "review_scope_and_target",
     "exact_source_commits_and_dates",
     "four_path_inspection_with_evidence_links",
@@ -44,7 +45,11 @@
     "actual_checks_and_first_outcomes_separate_from_retests",
     "native_enforcement_vs_prompt_or_helper_guidance",
     "access_gaps_and_unexecuted_checks",
-    "evidence_bounded_findings_and_next_discriminating_check"
+    "evidence_bounded_findings_and_next_discriminating_check",
+    "declared_intent_and_intended_audiences",
+    "existing_path_guides_help_and_FAQ_inspected",
+    "scoring_criteria_weights_and_component_or_system_scope",
+    "prior_rating_revision_rubric_and_evidenced_changes_if_comparing"
   ],
   "path_statuses": [
     "INSPECTED",
@@ -57,8 +62,34 @@
     "A source-bound reader, calculator, game, role definition, laboratory protocol and catalog have different contracts.",
     "Prompt-level instructions, executable enforcement, publication, deployment, native execution, independent evaluation and outside-world truth must be assessed separately.",
     "Preserve first failures, later corrections and diagnostic NOT_RUN dispositions; a later pass does not erase an earlier outcome.",
-    "Follow only public or otherwise authorized sources. This procedure does not release held material or authorize new tests, agents, writes or deployment."
+    "Follow only public or otherwise authorized sources. This procedure does not release held material or authorize new tests, agents, writes or deployment.",
+    "Evaluate each component against its declared function and prerequisites; do not substitute a general-purpose chatbot task for the whole modular product.",
+    "The existing paths serve different audiences and link help/FAQ. Inspect those aids before concluding that navigation or guidance is absent; distinguish missing, inaccessible, confusing and uninspected guidance.",
+    "If adoption or popularity is scored, identify it as a separate criterion rather than evidence of correctness or a regression. Compare ratings only with an explicit revision, rubric and measured changes."
   ],
   "verdict_rule": "Critical, favorable and mixed findings are equally permitted. Support each with retained evidence and scope; this procedure prescribes coverage, not a favorable conclusion.",
-  "execution_boundary": "Review guidance advertised to clients; it does not mechanically force external AI compliance, grant access or change native answer/permission rules."
+  "execution_boundary": "Review guidance advertised to clients; it does not mechanically force external AI compliance, grant access or change native answer/permission rules.",
+  "entry_sequence": [
+    {
+      "step": 1,
+      "target": "Nabu — full modular catalog and user guide",
+      "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/",
+      "api": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/projects.json",
+      "purpose": "Identify the full catalog and intended audiences before narrowing the review to a project."
+    },
+    {
+      "step": 2,
+      "target": "Combined MPLPB — project within the Nabu catalog",
+      "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/",
+      "api": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/projects/mplpb.json",
+      "purpose": "Read this project as an integrated demonstration with its own tools, methods and boundaries; it is not the entire catalog."
+    },
+    {
+      "step": 3,
+      "target": "Combined MPLPB repository and its component evidence",
+      "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "guide": "docs/SYSTEM_REVIEW.md",
+      "purpose": "Inspect the four paths, code, help and retained evidence at exact pins; the ledger and strict reader are components within this project."
+    }
+  ]
 }

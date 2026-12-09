@@ -648,3 +648,15 @@ Nabu version 45 is published at source `3deb9f3b89e28fecfeab007b5f965d72243d65fd
 Observed UTC: 2026-12-09T02:19:13.049468+00:00
 
 M authorized merging reviewed shipped work, leaving Betty for morning. #276 passed all13 checks at eba8ed47c and merged at `13361738caeeb7f440c9c77b30e2beab8359b1b9`. Integrate #277 product-scope descriptions and current shipping text, preserve tested native bytes and all holds, then run exact integrated-head checks before its merge. Nabu45 is already public. No next feature or new study.
+
+
+## Al — 2026-12-09 — catalog-first review orientation
+
+Observed UTC: 2026-12-09T11:05:28.906280+00:00
+
+M requested prominent AI review orientation while preserving human readability and existing paths, with Nabu first after the browser quickstart. Nabu48 is published at c1d85dbf772576b32534c7f02ef179368f0c63d1. A same-operator live entry walkthrough identifies the75-project catalog, Combined MPLPB as one project and the ledger as a component; first46 missing explicit sequence is retained. Repository changes are a documentation/discovery draft;31 MCP and14 Nabu checks passed. This is not independent/blind model evidence. No answer/permission change or held-study release. Next owner: Mitchell for review.
+
+
+Al publication correction — 2026-12-09T11:10:56.347101+00:00
+
+Final Nabu49 is public at047bbf560bcb71ca9f38b583af37d7469eecf1e8 after the entry sequence and narrow mobile readability corrections. Earlier46 missing explicit sequence, first48 successful link walk, and mobile/browser setup failures are retained separately. Repository copy remains a draft pending publication/review. No new held study or native permission change.

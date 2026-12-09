@@ -90,8 +90,8 @@ def audit(root=ROOT):
         if pattern not in text:
             problems.append("Missing linkage in "+name+": "+pattern)
     review = json.loads((root / '.well-known/system-review.json').read_text())
-    if [p['id'] for p in review['required_paths']] != ['shamash', 'enki', 'nabu', 'nisaba']:
-        problems.append('Full-system review must cover all four paths')
+    if [p['id'] for p in review['required_paths']] != ['nabu', 'shamash', 'enki', 'nisaba']:
+        problems.append('Full-system review must list Nabu first and cover all four paths')
     if json.loads((root / '.well-known/mplpb.json').read_text()).get('system_review') != review:
         problems.append('Agent handshake review contract differs from canonical review guidance')
     if '.well-known/system-review.json' not in builder:

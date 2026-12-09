@@ -4,8 +4,9 @@ Last reviewed: 2026-12-09.
 
 Combined MPLPB / Nabu is a modular system of tools, methods, guides and evidence workflows.
 Nabu is the catalog and user guide; the ledger and strict reader are individual components.
-Adopt one component or combine tools to build, test, coordinate and recover work.
-Combined MPLPB demonstrates the system building itself, retaining claims, evidence, first failures and repairs.
+Adopt one component or combine tools to build, test, coordinate and recover work. Combined MPLPB demonstrates the system building itself, retaining claims, evidence, first failures and repairs.
+
+> **Reviewing the whole system?** Start with [Nabu’s full catalog](https://nabu-observation-index.games-inc-5395.chatgpt.site/), then [MPLPB’s project entry](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/) and the [review guide](docs/SYSTEM_REVIEW.md). Nabu is the catalog; MPLPB is one project in it; the ledger is one MPLPB component. Report intent, path/help coverage and scoring criteria. Ordinary use needs only your chosen path.
 
 ## Try it in 30 seconds
 
@@ -17,6 +18,13 @@ The app initially needs internet access to load. Its bundled example pages are
 synthetic demonstration material. [Browser and offline options](docs/INSTALLATION.md)
 
 **Your documents.** Select **Use my documents**, then [create a collection and review your own text](docs/MPLPB.md#how-to-add-documents).
+
+## Choose a route
+
+- [Nabu — Explore the Record](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, see what happened, and follow its evidence.
+- [Shamash — Read the Ledger](docs/MPLPB.md) for installation, importing documents and checking citations.
+- [Enki — Build the Ledger](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling.
+- [Nisaba — Guide to the Method](docs/research/mcphetridge-method/README.md) for constraints, retained failures and research scope.
 
 ## Try it from the terminal
 
@@ -75,14 +83,6 @@ component’s documented prerequisites. Combined MPLPB demonstrates the full
 system being used to build and maintain MPLPB under human direction.
 Names and illustrations are memory aids; every named entry is paired with
 its literal function. [User Comfort Map and engineering choices](docs/USER_COMFORT_MAP.md).
-
-## Choose a route
-
-- [Shamash — Read the Ledger](docs/MPLPB.md) for installation, importing documents and checking citations.
-- [Enki — Build the Ledger](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling.
-- [Nabu — Explore the Record](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, see what happened, and follow its evidence.
-- [Nisaba — Guide to the Method](docs/research/mcphetridge-method/README.md) for constraints, retained failures and research scope.
-**AI review:** [inspect the full system through all four paths](docs/SYSTEM_REVIEW.md), then state exact pins, actual evidence, coverage gaps and scoped conclusions.
 
 <a href="https://nabu-observation-index.games-inc-5395.chatgpt.site/"><img src="docs/assets/nabu-tablet.webp" alt="Cuneiform tablet illustration for Nabu" width="440"></a>
 
