@@ -1,6 +1,6 @@
 # Supporting-infrastructure synchronization gate
 
-Last reviewed: 2026-12-08. See [current status and result-to-test index](CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
+Last reviewed: 2026-12-09. See [current status and result-to-test index](CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
 
 Package role: [how this part fits Combined MPLPB](PACKAGE_GUIDE.md#evidence-and-limits). This guide covers evidence or operation limits; dated results keep the revision and scope they measured.
 
@@ -86,3 +86,15 @@ change, a live GitHub monitor or evidence of runtime behavior.
 Helper-only changes in `tools/chat_logic.py`, `tools/factual_chat.py` and
 `tools/response_validation.py` are also bound to the current-status review.
 The integration adds a regression for each helper changing without a package edit.
+
+
+## Python minimum and selected desktop qualification
+
+The required `regression` job runs the full native suite on Python 3.10 and
+3.12. The separately reported Python compatibility workflow builds and installs
+the native wheel outside the checkout and verifies an extracted selected desktop
+archive on both versions. A desktop check validates CRC, exact inventory and all
+source-member hashes, then serves the extracted local host and checks supported
+and refused requests. It is not a graphical browser or human-onboarding trial.
+The prior Python 3.8 import failure remains in the maintenance evidence; metadata
+now declares the tested 3.10 minimum.

@@ -1,6 +1,16 @@
 # Unfinished work and dated dispositions
 
-Last reviewed: 2026-11-29.
+Last reviewed: 2026-12-09.
+
+## Current routing and dispositions
+
+The November 29 register below is retained as dated history. Current maintenance
+findings and per-PR dispositions are in the [December 9 reconciliation](maintenance/loose-ends-2026-12-09/README.md). #278’s failed first head was separately corrected, passed 13/13 checks and shipped. The one-citation-budget crash was reproduced on main and is assigned to Betty as `citation-budget-contract-01`; the held Wampus study is not restarted. The Python 3.8 support claim failed an actual import check; the maintenance candidate declares 3.10 and adds ongoing minimum-version coverage. The CED paper and detailed comparison guide are integrated as source candidates, with publication/CI tracked separately.
+
+#241, #182, original Journey 9/10 and the other study holds remain. #160, #163 and #237 stay open. The #106 historical exposure incident remains open under its [existing scoped recovery plan](recovery/THOTH_CLEAN_RELEASE.md#separate-publication-incident); no erasure, private recovery or destructive history change is claimed.
+
+## Historical register — November 29
+
 
 Reviewed main `fc3c6550c3accc7ba1391295c180a33d5182abe4` and the pinned
 open PRs linked below. The

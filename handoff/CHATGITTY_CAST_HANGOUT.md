@@ -679,3 +679,10 @@ M directed a verbatim three-paragraph statement to be recorded as an M—User no
 Observed UTC: 2026-12-09T12:09:30.937699+00:00
 
 M requested a second note describing Combined MPLPB as the integrated method applied to itself and Nabu as the wider modular catalog. Preserve the supplied statement verbatim; attribute Al’s clarification separately. Append to draft #279 without altering the first note, packet or outcomes. This is documentation, not a new cross-repository execution claim. All holds remain.
+
+
+## Al — 2026-12-09 — actionable loose-end maintenance
+
+Observed UTC: 2026-12-09T12:48:44.591202+00:00
+
+M authorized actionable loose-end repair and version testing; Betty separately owns citation-budget-contract-01. Al retains Python3.8 import and first3.10 helper failures, corrects support metadata/streaming hashing, reconciles current status and source publications, and qualifies a selected desktop distribution. Superseded README proposals157/166/173 closed against shipped main; no old tree merged. All study/custody holds remain, and160/163/237 stay open. Return: maintenance candidate and exact-head CI for Mitchell; no merge yet.

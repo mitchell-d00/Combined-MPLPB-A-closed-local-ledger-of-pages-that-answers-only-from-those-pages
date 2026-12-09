@@ -1,6 +1,6 @@
 # Installation and release packages
 
-Last reviewed: 2026-11-27.
+Last reviewed: 2026-12-09.
 
 [Package guide](PACKAGE_GUIDE.md#delivery-and-packaging) · [Documentation index](README.md)
 
@@ -16,13 +16,27 @@ All retain the same distinction between source inspection and strict answer supp
 |---|---|---|
 | [Hosted application](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/) | Browser source inspection, collections and bounded conversation | Modern browser, WebAssembly/workers, WebCrypto, IndexedDB and storage permissions |
 | `mplpb-monster-browser.zip` | Downloaded standalone core application | Extract and open `MPLPB_Browser.html`, or serve it over static HTTPS; optional site sidecars/model weights are separate |
-| `mplpb-monster.zip` / source checkout | Desktop App, sorter, native source tools, MCP and full retained repository | Python 3.8+ declared; CI exercises Python 3.12; core runtime uses standard library |
+| `mplpb-monster.zip` / source checkout | Desktop App, sorter, native source tools, MCP and full retained repository | Python 3.10+; minimum-version and Python 3.12 checks are separate; core runtime uses standard library |
 | [Small native ZIP](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/downloads/mplpb-native.zip) | Installed ledger, answer and work commands, library tools, and sorter | Python and pip. The ZIP contains the wheel only. |
 
 The successful main-branch **Publish MPLPB browser runtime** Actions run provides
 an artifact named `mplpb-monster`. It includes the two ZIPs, wheel and
 `SHA256.json`. A running Pages site does not mean that an optional general-web
 crawler or remote model service has been configured.
+
+## Slim desktop and full source
+
+The optional `mplpb-desktop.zip` bundles the local desktop runtime, tools,
+examples and licensed reference assets, with a per-file checksum manifest. It
+excludes the research evaluation archive and public handoff history; those remain
+in the repository at their original pins. Extract it and run `python launch.py`.
+This is a selected desktop distribution, not a full development/research checkout.
+The compact native wheel above remains the smallest CLI-only installation.
+
+Build a candidate from a committed revision with
+`python -m tools.build_desktop_package --output NEW_ZIP`. Publication status is
+recorded in the task receipt; the existence of the builder does not mean a new
+Pages download has been deployed.
 
 ## Full source and desktop application
 
@@ -69,6 +83,9 @@ runtime itself declares no application dependencies.
 inspection, not strict answers. A retrieved page and a supported answer are not
 the same result. [Result contracts](PAGE_RETRIEVAL.md).
 
+The supported Python minimum is 3.10. Python 3.8 fails during reader import
+on the retained baseline; the previous 3.8 metadata claim was inaccurate. See
+[compatibility and cleanup evidence](maintenance/loose-ends-2026-12-09/README.md).
 The package version is 2.1.0rc1. Legacy core 1.0.0, JavaScript API 1.0.0, paper
 versions and content-derived browser build IDs are separately scoped identifiers.
 

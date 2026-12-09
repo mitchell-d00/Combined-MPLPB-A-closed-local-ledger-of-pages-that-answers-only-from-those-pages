@@ -4,8 +4,8 @@ Last reviewed: 2026-12-09.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `dbbe2e009d70ac24c382b9216a17f69588c50c4f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b090b8cd87216b68c752bdb5f6768efb19fd61eb67cf165719bd964e4b410f18`.
+Base commit: `91e8472f053aab414283ef84edcb763fb56bb161` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b729c12046b3f405fc55c17db94f4032bf27fd99625212998412a71e5ad2e1cf`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,30 +15,32 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Make that a M note as well
+Can we fix all the parts on the list that need it test the python version etc all the loose ends
 
 ### Implemented scope
 
-- Preserve Mitchell’s three-paragraph modular-method statement verbatim as a second M—User note.
-- Keep Al’s accompanying clarification separately attributed; link the note from the existing user guide and Nabu’s M Notes card.
-- Preserve the first M note, earlier packet and all held outcomes.
+- Keep Betty’s citation-budget repair separate; no native reader edits here.
+- Correct the Python support claim to 3.10, fix the archive helper’s newer-only hashing call and add required minimum-version regression plus installed-wheel/desktop checks.
+- Reconcile current status, preserve both M notes, archive the exact CED PDF and comparison guide, and close three superseded README proposals without merging their old trees.
+- Add and qualify a selected desktop ZIP without removing research/evidence history.
 
 ### Validation recorded
 
-- Exact UTF-8 quotation reconstruction passed; source/statement hashes are recorded in the new packet.
-- Documentation audit passed after staging the new tracked note; the earlier pre-staging inventory check reported it as unclassified/removed.
-- Infrastructure synchronization and Chronos refresh passed; no unresolved Chronos items.
-- Gremlin refreshed the staged inventory: 78,863 paths.
+- Original CED PDF SHA-256 and 158981-byte length verified; title page read back. Comparison guide recovered byte-identically from its pin.
+- Retained Python3.8 import failure and first Python3.10 full suite (2021 tests, 3 errors in archive helper, 3 skipped).
+- After the streaming SHA-256 fix, six focused archive/desktop tests passed on Python3.10. Installed wheel import/CLI passed outside the checkout; Python3.8 installer rejects the corrected >=3.10 metadata.
+- First extracted desktop HTTP qualification passed after separately retained checker-envelope failures. Final committed candidate and full retest remain separate.
 
 ### Limitations and blocked checks
 
-- The note explains modular intent; it does not newly execute or independently validate the cross-repository examples.
-- No runtime behavior or existing study/release hold changes.
+- No merge or deployment claimed; final-head CI remains to run.
+- #106 historical exposure remains open under the existing private-custody/provider recovery plan; no destructive change or erasure claim.
+- All study/release holds and original outcomes remain; #160/#163/#237 stay open.
 
 ### Next steps
 
-- Publish the second note and verified packet on existing draft #279.
-- Update the public Nabu M Notes link and return the exact published source to Mitchell.
+- Freeze the maintenance candidate, qualify its extracted desktop/native wheel and rerun the Python3.10 suite.
+- Publish a verified outbound evidence ZIP and draft PR; inspect exact-head CI and return to Mitchell.
 
 ## Use this ZIP in your repository
 
