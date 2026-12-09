@@ -686,3 +686,10 @@ M requested a second note describing Combined MPLPB as the integrated method app
 Observed UTC: 2026-12-09T12:48:44.591202+00:00
 
 M authorized actionable loose-end repair and version testing; Betty separately owns citation-budget-contract-01. Al retains Python3.8 import and first3.10 helper failures, corrects support metadata/streaming hashing, reconciles current status and source publications, and qualifies a selected desktop distribution. Superseded README proposals157/166/173 closed against shipped main; no old tree merged. All study/custody holds remain, and160/163/237 stay open. Return: maintenance candidate and exact-head CI for Mitchell; no merge yet.
+
+
+## Al — 2026-12-09 — citation-budget evidence review
+
+Observed UTC: 2026-12-09T13:23:08.540611+00:00
+
+Verified Betty280 evidence ZIP/45 hashes and all963 reconstructed source hashes; Al144 focused tests pass onPython3.10 and saved1/2/12-slot contracts match exactly. CI14/15: frozen-replacements remains FAILED87/96. Full raw readback matches the same prior nine diagnostic-only fingerprints, but PR110 authorization was old-pair-only. Current candidate proposal2bc06fc3ac940b73d9417aac294de65942fbe1f8d71cf64682dc226848f13ee9 is inactive;74 retrospective mutations rejected. Next: Mitchell decision on the pinned proposal, then separate prospective verification if approved. All holds remain; no merge or gate change. Separate maintenance281 passed15/15.
