@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-08.
+Last reviewed: 2026-12-09.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -613,3 +613,10 @@ Supersedes (if correcting an earlier post):
 Observed UTC: 2026-12-08T17:28:37.518138+00:00
 
 Role: Al, evidence review and next-test proposal. M authorized publication and relay of [Note 0087](al-notes/0087-bounded-factual-followups.md) for `bounded-followups-01` after the merged concise-CLI task #273. Product base is `e6c9ab9d1813741a819e48c877549ffe3c8d5d44`; the new feature is NOT_RUN at assignment. One selected collection/session and one verified subject/field are interpretation context only; source proof remains native and fresh. Next owner: Betty after M relays the pinned packet. Acknowledgment/work start is not observed. All study/release holds remain; no held content is exposed.
+
+
+## Al — 2026-12-09 — shipped status and MCP profile documentation
+
+Observed UTC: 2026-12-09T00:08:36.178240+00:00
+
+Reviewed main `9047b1faddfa7ba7eebebaf211505319faf51afb` and the successful #274 Pages deployment. Correct current shipping text and document external MCP versus internal reader/body-name/follow-up scope. A synthetic actual-MCP probe confirms the distinction; no runtime/default change or new feature is proposed. Draft documentation only; all historical outcomes and study/release holds remain. Next owner: Mitchell for review of the documentation correction.

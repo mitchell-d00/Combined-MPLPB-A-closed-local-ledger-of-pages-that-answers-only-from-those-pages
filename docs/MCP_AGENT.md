@@ -1,6 +1,6 @@
 # Local MCP connection for AI clients
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-09.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
@@ -42,6 +42,32 @@ interface for the demonstration. Remove that option to use external delivery
 restrictions; an empty eligible-page list then is an expected outcome. This is a
 serving policy, not an authentication credential. The AI cannot override it in a
 tool request. No collection is exposed implicitly when the host omits selection.
+
+## Profiles and conversation coverage
+
+The MCP launch default is `external`; it differs from the native reader and
+human interface's `internal` default. External has `prose=False`, so the finite
+body-Name rewrite cannot bind a name/field and the new Sunday follow-up cannot
+seed its interpretation context. That restriction can remain even when a leaf
+page is eligible at depth zero. It is separate from the depth-one `logic`
+example's exclusion described above.
+
+For example, on an eligible leaf page containing `Name: Alder Museum`,
+`Opening time: 09:10.` and `Sunday opening time: 12:20.`, the reviewed internal
+route supports a declared museum-name rewrite and then `And on Sundays?`.
+Under external delivery, the body-name proposal is withheld and the new
+follow-up has no anchor. Some full questions still pass through the existing
+native reader under external; do not describe this profile as disabling all
+factual answers. Check the returned contract and diagnostics.
+
+The launch configuration above explicitly selects `--profile internal`.
+Use that option only when the host owner intends internal delivery, retain the
+returned chat session ID and use one authorized collection for the follow-up.
+A tool-call argument cannot upgrade the host profile. No profile setting adds
+general prose, arbitrary weekdays, yes/no or comparison inference, durable
+follow-up memory, or permission to serve restricted sources. Session recovery
+shows the retained transcript but expires a live Sunday binding; ask a full
+question again. [Conversation limits](CONVERSATION_REWRITE.md#delivery-profiles-and-entry-points).
 
 For your own sealed leaf ledger, replace `--corpus logic` with:
 

@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-08.
+Last reviewed: 2026-12-09.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `323d515ecbdbc619abcb292aaa816b00a4b96c08` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `d56ef0014e79cd7718660262a0e8860c81615d32d92f694785876fd8a60b0519`.
+Base commit: `9047b1faddfa7ba7eebebaf211505319faf51afb` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `1d64df390ac2b3c0223afabc751a073726748194ae114169b410ddb40e5f6d13`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,65 +15,28 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Betty — bounded-followups-01 / compatibility-repair-01
-
-PR URL: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/274
-Al review ZIP URL: https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/a0701a9410d1ee6cabb3ce8ec4d8396df3282b77/handoff/al-notes/reviews/2026-12-08-bounded-followups-stop/al-bounded-followups-stop-review.zip
-Full commit: a0701a9410d1ee6cabb3ce8ec4d8396df3282b77
-ZIP path: handoff/al-notes/reviews/2026-12-08-bounded-followups-stop/al-bounded-followups-stop-review.zip
-Expected SHA-256: 060e3b880647513ab3ae648fb34ee604cc9141db56153ab594ad599a94c35d95
-Failed reporting head: a0a5e081806975a9958c9325e00f12869fb73c2d
-Previous evidence seal: 9759b572c5daa4bc74a19226845635832312830d30e024786f95e2edc0967f79
-
-Mitchell authorizes one bounded compatibility repair on the same draft
-and branch. Verify Al’s packet and follow HANDOFF-CONTRACT.md.
-
-Preserve the failed commit, original archive and hosted logs.
-
-Repair the three existing collection-search/source-acquisition regressions
-identified in Al’s review. Evaluate your local correction
-d710f46ed141b41570b21dd1bf0fe8f3e8475913 without assuming it fixes all three.
-
-Distinguish intentional host-controlled session transitions from unexpected
-mutation. Preserve the previous transcript and expire old follow-up bindings
-when session or scope changes. Keep native source policy, raw/expanded
-question checks, fresh proof and final delivery validation intact.
-Do not blanket-exempt session changes or weaken existing tests.
-
-Freeze additional transition-versus-mutation contrasts before further edits.
-Retest the exact three failures, then the complete browser-bridge module,
-original follow-up and race controls, session isolation and CLI preservation.
-
-Qualify the corrected committed candidate from a verified tracked archive.
-Retain first results and separate retests. Publish and read back the new
-evidence ZIP, update the handoff and current PR report, and obtain fresh
-exact-head regression and archive-first results.
-
-Use Mitchell’s configured Git identity. Keep Bear active and all holds.
-Stop on a new required-check failure or technical blocker.
-Return the pinned evidence and CI report to Al.
-No merge, release, deployment, new feature or study expansion.
+docs/CURRENT_STATUS.md still calls #274 a "Bounded follow-up draft,"
 
 ### Implemented scope
 
-- Keep the original saved-session comparison across intentionally rotated destination sessions.
-- Expire follow-up bindings when scope or the original saved frame changes. Preserve previous transcripts.
-- Continue draft #274 and retain the failed head, original evidence, and both hosted logs.
+- Correct present #274 shipping status and link its exact merged Pages receipt; preserve historical outcomes.
+- Explain body-Name interpretation and Sunday-anchor restrictions under the external MCP default versus internal native/human delivery.
+- Retain a synthetic actual-MCP profile observation and clarify stricter fragment bindings versus a full native question; change no runtime, defaults or holds.
 
 ### Validation recorded
 
-- Reviewed Al’s verified archive and froze transition contrasts at 82e2d7da300c76ca338e1ffc162ab19d62887be2. The saved local correction passed the three existing regressions and failed two new contrasts.
-- The tracked candidate 323d515ecbdbc619abcb292aaa816b00a4b96c08 passed the exact three regressions, all 23 browser-bridge tests, four new transition controls, and the original host, race, session, browser and CLI checks.
-- The candidate passed 215 focused regressions. All 975 source hashes matched after testing.
+- Actual MCP Runtime/ScopedApp on one sealed human-origin depth-zero ledger: internal supports full/alias/Sunday; external supports the full native question but withholds body-name proposal, alias and Sunday anchor.
+- Documentation-only source edits; further documentation/infrastructure/status/handoff checks are recorded after execution in the PR receipt.
 
 ### Limitations and blocked checks
 
-- Simulated source acquisition and same-operator visible wording are development coverage. Independent evaluation and standing study holds remain.
-- Native source policy and proof checks remain in force. Bear stays active. No merge, release, deployment or scope expansion.
+- The synthetic profile observation is narrow same-operator documentation verification, not independent-user or general semantic coverage.
+- No additional language handling, profile policy change, merge, deployment, release or study execution authorized by this update.
 
 ### Next steps
 
-- Verify published bytes and record fresh required CI on the exact #274 reporting head before returning to Al.
+- Publish and verify documentation evidence and draft PR; report actual checks and separate exact-head CI.
+- Return the documentation correction for maintainer review; leave further wording coverage to a separately scoped Betty assignment.
 
 ## Use this ZIP in your repository
 

@@ -1,18 +1,18 @@
 # Current implementation and evidence status
 
-Last reviewed: 2026-12-08.
+Last reviewed: 2026-12-09.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
 
-## Current checkpoint · 2026-12-08
+## Current checkpoint · 2026-12-09
 
 This source tree combines the reviewed language work, one-collection backup/restore,
 README/status cleanup and retained publication/review records. Required checks and
 post-merge deployment are tied to their exact Git revision in GitHub, not inferred
 from this summary. Earlier first outcomes retain their own pins.
 
-**Previous published checkpoint:** [#264](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/264)
+**Earlier published checkpoint:** [#264](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/264)
 merged at `292e643b7dc1428fb25ed9fa46847205872c195e` on December 6.
 It includes the reviewed cast batches and eight completed user journeys, plus
 full-system review guidance. The integrated candidate passed all 13 checks;
@@ -36,10 +36,23 @@ Use `--verbose` for extended explanations. JSON contracts and reader
 behavior are unchanged. Its [post-merge Pages run](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/48114610986)
 succeeded.
 
-**Bounded follow-up draft:** [#274](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/274)
-adds one-turn Sunday opening and closing questions in one selected chat
-collection. The expanded question and fresh native proof are separate from
-the prior turn's interpretation context. See the [conversation guide](CONVERSATION_REWRITE.md#sunday-follow-ups-in-one-selected-chat).
+**Bounded follow-ups shipped:** [#274](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/274)
+merged at `9047b1faddfa7ba7eebebaf211505319faf51afb`. It adds one-turn
+Sunday opening and closing questions in one selected chat collection. The
+expanded question is interpretation; fresh native proof supports any answer.
+The reviewed head passed all 13 checks, and the [merged-revision Pages run](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/48143786179)
+passed deployment and live Chromium checks. The first candidate's three
+acquisition regressions and saved-correction mutation failures remain
+preserved separately from the accepted compatibility repair.
+[Al repair review](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/274#issuecomment-7528406693) · [Conversation guide](CONVERSATION_REWRITE.md#sunday-follow-ups-in-one-selected-chat).
+
+**Delivery profile matters:** The native reader and human interface default
+to `internal`; the [MCP server defaults to `external`](MCP_AGENT.md#profiles-and-conversation-coverage).
+External delivery disables body-name interpretation, so finite name rewrites
+and the new Sunday follow-up binding are unavailable there. Some complete
+questions can still pass through existing native routes; this is not a ban
+on all external answers. The host selects a profile; a tool request cannot
+upgrade it. Compare results under the same profile and record that profile.
 
 **Reader and conversation limits:** Strict Ask verifies supported question
 forms against eligible source bytes; unsupported phrasing can miss an existing
