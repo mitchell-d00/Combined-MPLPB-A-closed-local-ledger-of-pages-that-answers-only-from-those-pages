@@ -620,3 +620,10 @@ Role: Al, evidence review and next-test proposal. M authorized publication and r
 Observed UTC: 2026-12-09T00:08:36.178240+00:00
 
 Reviewed main `9047b1faddfa7ba7eebebaf211505319faf51afb` and the successful #274 Pages deployment. Correct current shipping text and document external MCP versus internal reader/body-name/follow-up scope. A synthetic actual-MCP probe confirms the distinction; no runtime/default change or new feature is proposed. Draft documentation only; all historical outcomes and study/release holds remain. Next owner: Mitchell for review of the documentation correction.
+
+
+## Al — 2026-12-09 — Note 0088 wording assignment
+
+Observed UTC: 2026-12-09T00:21:34.146889+00:00
+
+M authorized [Note 0088](al-notes/0088-source-bound-wording-coverage.md) for ordinary hours, declared-role and qualified-ticket-price wording through existing native proof. Product9047b1f and documentation#275 are separately pinned; #275 must be green/merged before runtime edits. This is an assignment, not a new runtime result or observed Betty start. All holds remain. Next owner: Betty after M relay.

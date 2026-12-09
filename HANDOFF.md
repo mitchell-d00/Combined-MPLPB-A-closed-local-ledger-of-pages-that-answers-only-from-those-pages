@@ -4,8 +4,8 @@ Last reviewed: 2026-12-09.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `9047b1faddfa7ba7eebebaf211505319faf51afb` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `1d64df390ac2b3c0223afabc751a073726748194ae114169b410ddb40e5f6d13`.
+Base commit: `edc78e578b2b81d598a8f4e8fa506645b746c290` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `2a42e18fb7d6c86f115fb0810f8d14de44833d92e58eadf62b3ec84bade26887`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,28 +15,29 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-docs/CURRENT_STATUS.md still calls #274 a "Bounded follow-up draft,"
+Set it up give me prompt
 
 ### Implemented scope
 
-- Correct present #274 shipping status and link its exact merged Pages receipt; preserve historical outcomes.
-- Explain body-Name interpretation and Sunday-anchor restrictions under the external MCP default versus internal native/human delivery.
-- Retain a synthetic actual-MCP profile observation and clarify stricter fragment bindings versus a full native question; change no runtime, defaults or holds.
+- Publish Note 0088 wording-coverage-01 assignment for Betty in one draft, with pinned native base and documentation dependency.
+- Freeze a checksum-sealed assignment packet with full note, starter, shared contract, return format and sixteen native entry-point source pins.
+- Update Al Notes and open coordination; no runtime implementation or new feature outcome.
 
 ### Validation recorded
 
-- Actual MCP Runtime/ScopedApp on one sealed human-origin depth-zero ledger: internal supports full/alias/Sunday; external supports the full native question but withholds body-name proposal, alias and Sunday anchor.
-- Documentation-only source edits; further documentation/infrastructure/status/handoff checks are recorded after execution in the PR receipt.
+- Reviewed current finite question forms, source/role/price binding, profile boundaries and prior Sunday/session preservation points.
+- New wording baseline, execution and qualification remain NOT_RUN by this assignment; publication validation is separate.
+- Assignment ZIP CRC/exact inventory/all five member hashes and sixteen source pins verified; documentation audit, infrastructure linkage and whitespace checks passed before index/handoff refresh.
 
 ### Limitations and blocked checks
 
-- The synthetic profile observation is narrow same-operator documentation verification, not independent-user or general semantic coverage.
-- No additional language handling, profile policy change, merge, deployment, release or study execution authorized by this update.
+- #275 has separate exact-head CI/merge status; require it green/merged before Betty runtime edits.
+- Visible prior examples are exposed development motivation, not independent or blind tests. All existing holds remain.
 
 ### Next steps
 
-- Publish and verify documentation evidence and draft PR; report actual checks and separate exact-head CI.
-- Return the documentation correction for maintainer review; leave further wording coverage to a separately scoped Betty assignment.
+- Betty verifies exact note/packet/source pins and dependency, then freezes policy/baseline/fresh batch before scoped implementation.
+- Publish original outcomes and separate corrections in the assigned draft, qualify tracked source and return exact-head CI/evidence to Al. No merge/release/deployment or next feature.
 
 ## Use this ZIP in your repository
 
