@@ -1,6 +1,8 @@
 # Papers and runnable evidence
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-09.
+
+[Nabu Is a Map, Not a Courtroom — worked use case](../../papers/nabu-map-first-run-2026-12-09/README.md): original cold recovery, guided reader diagnosis, frozen sandbox repair, preservation, exact-head CI and merged fix. Structured claim/proof/teaching paper, original ZIPs and offline replay; mirrored in B-Tests.
 
 The [December 5 file set](reproduction-set-2026-12-05/README.md) places the
 four supplied papers, two retained OOCC reviews, pinned public source/evidence

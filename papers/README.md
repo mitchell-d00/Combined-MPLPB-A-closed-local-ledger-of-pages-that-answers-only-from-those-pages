@@ -1,11 +1,12 @@
 # Papers
 
-Last reviewed: 2026-11-27.
+Last reviewed: 2026-12-09.
 
-Ten supplied papers are preserved in twelve files. The PDF and Markdown versions of Combined MPLPB and MPLPB Image are retained separately. Original bytes are unchanged; filenames have been simplified.
+Supplied papers and later dated research packets are preserved with their original editions, source pins and evidence. Historical bytes remain unchanged; later revisions are separate files.
 
 | Paper | Preserved files | Source |
 |---|---|---|
+| Nabu Is a Map, Not a Courtroom v1.1 | [PDF](nabu-map-first-run-2026-12-09/Nabu_Is_a_Map_Not_a_Courtroom_v1.1.pdf) · [Original, history and offline replay](nabu-map-first-run-2026-12-09/README.md) | Author-approved worked example: public introduction through diagnostic repair and merge; claim, proof and teaching |
 | MPLPB Swarm Scale | [PDF](MPLPB_Swarm_Scale.pdf) | Direct attachment |
 | Continuation Must Preserve Revisability | [PDF](Continuation_Must_Preserve_Revisability.pdf) | Direct attachment |
 | Networked MPLPB | [PDF](Networked_MPLPB.pdf) | Direct attachment |
