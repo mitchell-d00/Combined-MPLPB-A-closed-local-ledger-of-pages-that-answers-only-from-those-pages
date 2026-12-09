@@ -4,8 +4,8 @@ Last reviewed: 2026-12-09.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `46edfdaf656c9d2aefa0afff0d0674d45ffebd9f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `1ac2123a7cb3c4cfa08d94c9b0824be65d7d5585949a2c43f5bb26d4c7772db4`.
+Base commit: `9c55592cb2ef21b75f660fdaefc0a27314b230be` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3540dd5ee5fea4ae4cf50389b88f42b40708af05207aad7757b0949da5efca6c`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,35 +15,29 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Follow HANDOFF-CONTRACT.md. Review the evidence and exact-head CI, then return to Mitchell for a decision. No merge, release, deployment or next feature.
+Merge what’s shipped we will spin Betty in morning
 
 ### Implemented scope
 
-- Al review of Note0088 and pinned Betty return on draft #276; preserve source, first outcomes and all holds.
-- Append review evidence only; native/runtime/test sources unchanged from tested runtime1066960 and reporting head46edfdaf.
+- M authorized merge of reviewed wording #276 and product-scope documentation #277; no new Betty task.
+- #276 merged after all 13 exact-head checks passed; integrate its unchanged native code with the explicit whole-product descriptions from #277.
+- Correct current draft/shipping descriptions and retain historical pins, first failures and all study/release holds.
 
 ### Validation recorded
 
-- Outer SHA256, CRC, exact 66-entry inventory and all 65 member checksums; assignment seal matches.
-- Reconstructed exact 978-file tracked candidate archive, tree, outer digest and source manifest; all source hashes unchanged after Al checks.
-- Fifteen unchanged native entry-point pins match; only the finite interpreter changed. Tested runtime native/test sources match the reporting head.
-- All 13 hosted checks succeeded on checked_reporting_head; Bear active on main, requiring archive-first and regression.
-- Al replay matched 15 development and 26 visible same-operator cases plus internal 4/4 and external 4/4 routes, with no grading errors.
-- Al reran 30 wording/rewrite/session-transition tests: passed.
-- Sixteen additional visible Al contrasts passed through native Ask and selected chat, checking exact source spans on supported results.
+- #276 reviewed head eba8ed47c67543268d629ad61558edd19e050307 passed all 13 checks; merge 13361738caeeb7f440c9c77b30e2beab8359b1b9.
+- #277 original head 9c55592cb2ef21b75f660fdaefc0a27314b230be passed all 13 checks; its integrated head will receive separate checks.
+- Nabu version45 remains published; native code comparisons and documentation/handoff checks recorded in integration receipt.
 
 ### Limitations and blocked checks
 
-- Finite full-question forms and canonical field labels, not unrestricted conversational understanding.
-- Body-name rewriting requires a prose-admitting profile; external MCP remains restricted.
-- All case sets are exposed development/review material, not a blinded independent-user, Outside, BOA or onboarding evaluation.
-- No runtime changes in this review return. Its later evidence-only commit has separate hosted CI; 13/13 applies to checked_reporting_head.
-- All existing holds retained: #241, #182 first failure, original Journey9 stop/Journey10 NOT_RUN, Asclepius12-14 NOT_RUN, original closures/r1 stops and independent studies. #160/#163/#237 remain open.
+- No new runtime feature or study; all existing holds remain.
+- Original 276/277 evidence and first failures remain pinned; old CI is not transferred to the integrated head.
 
 ### Next steps
 
-- Publish and read back Al review ZIP, record own UTC PR review and exact final-head CI separately.
-- Return to Mitchell for a decision; no merge, release, deployment or next feature.
+- Publish integrated #277, verify exact-head checks, merge under M authorization, and verify resulting Pages publication.
+- Record a recovery checkpoint for morning; do not start Betty or a new task.
 
 ## Use this ZIP in your repository
 

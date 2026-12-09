@@ -29,8 +29,8 @@ For a finite factual question in one selected local collection, native chat uses
 
 ## Complete wording for hours, roles and prices
 
-The [#276 draft](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/276)
-adds complete forms for eligible body fields. “At what hour does Alder Hall
+[Shipped #276](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/276)
+merged at `13361738caeeb7f440c9c77b30e2beab8359b1b9` and adds complete forms for eligible body fields. “At what hour does Alder Hall
 open?” requests its explicit opening time. “When can I visit Alder Hall?”
 requires both listed opening and closing times on one eligible page. Competing
 admission, visiting, public, service, telephone, staff or booking schedules

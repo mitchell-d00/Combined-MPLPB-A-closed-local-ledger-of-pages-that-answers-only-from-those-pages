@@ -1,10 +1,10 @@
 # Combined MPLPB — how the pieces connect
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-09.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
-Combined MPLPB is a local evidence and work system. Its deterministic core checks what eligible source text supports. Other modules preserve originals, propose relationships for review, keep conversation and work history, and authorize covered actions. Optional acquisition and model assistance have their own dependencies.
+Combined MPLPB / Nabu is the modular system of tools, methods, guides, roles and evidence workflows. The ledger and strict reader are components of Combined MPLPB / Nabu, not the whole product. Nabu is the catalog and user guide; Combined MPLPB is the integrated working demonstration. Users may adopt a single component or combine modules with their documented prerequisites. The ledger/reader checks eligible-source support; other modules preserve originals, propose relationships, maintain work history, guide recovery and authorize covered actions. Optional acquisition and model assistance have separate dependencies.
 
 The installed native ledger, sorter, strict reader, and local work coordinator can run offline on the standard Python runtime. A downloaded browser build runs its bundled engine on the device. Online source acquisition, the optional web crawler, and model downloads each require their own connection or setup. [Installation and optional dependencies](INSTALLATION.md)
 

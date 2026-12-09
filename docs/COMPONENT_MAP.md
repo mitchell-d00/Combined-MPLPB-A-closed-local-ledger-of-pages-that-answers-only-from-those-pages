@@ -1,9 +1,11 @@
 # Components and their homes
 
-Last reviewed: 2026-12-05.
+Last reviewed: 2026-12-09.
 
 [MPLPB](MPLPB.md) · [Experimental Lab](EXPERIMENTAL_LAB.md)
 · [Testing apparatus and evidence](TESTING_APPARATUS.md)
+
+Combined MPLPB / Nabu is the modular system of tools, methods, guides, roles and evidence workflows. The ledger and strict reader are components of Combined MPLPB / Nabu, not the whole product.
 
 These are navigation homes, not file moves. A released component can also carry
 experimental work on a candidate branch. Exact versions and measurements remain

@@ -1,13 +1,16 @@
 # Combined MPLPB / Nabu — the ledger, laboratory and continuity environment
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-09.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
-**Combined MPLPB is a closed local ledger of pages that answers only from
-those pages, extended into a full research and continuity environment.**
-It combines source-bound answering with the laboratory, maps, timelines,
-permission checks and handoffs used to build and maintain that answering system.
+**Combined MPLPB / Nabu is the modular system of tools, methods, guides, roles and evidence workflows.**
+**The ledger and strict reader are components of Combined MPLPB / Nabu, not the whole product.**
+Nabu is the catalog and user guide for selecting and combining modules.
+Combined MPLPB is the integrated demonstration of the full system being used
+to build and maintain itself under user direction. The system includes
+source-bound answering, laboratory work, maps, timelines, permission checks,
+recovery and evidence-bearing handoffs.
 [Clio maps its evolution from PR #1](clio/README.md).
 
 [Public description and source pins](PUBLIC_DESCRIPTION.md) name the combined

@@ -7,6 +7,8 @@ Last reviewed: 2026-12-09.
 
 ## Current checkpoint · 2026-12-09
 
+The ledger and strict reader are components of Combined MPLPB / Nabu, not the whole product. Nabu is the modular catalog/user guide; Combined MPLPB demonstrates the integrated system being used to build and maintain itself.
+
 This source tree combines the reviewed language work, one-collection backup/restore,
 README/status cleanup and retained publication/review records. Required checks and
 post-merge deployment are tied to their exact Git revision in GitHub, not inferred
@@ -54,11 +56,11 @@ questions can still pass through existing native routes; this is not a ban
 on all external answers. The host selects a profile; a tool request cannot
 upgrade it. Compare results under the same profile and record that profile.
 
-**Complete field wording in draft:** [#276](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/276)
+**Complete field wording shipped:** [#276](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/276)
 extends complete questions for existing opening and closing hours, explicit
 architect and designer roles, and distinct adult or child ticket prices.
 Raw and resolved policy, current Name binding and fresh native proof
-control delivery. This is draft qualification. See the
+control delivery. PR #276 merged at `13361738caeeb7f440c9c77b30e2beab8359b1b9` after all 13 checks passed on reviewed head `eba8ed47c67543268d629ad61558edd19e050307`. Historical qualification remains scoped to its tested pins. See the
 [bounded forms](CONVERSATION_REWRITE.md#complete-wording-for-hours-roles-and-prices).
 
 **Reader and conversation limits:** Strict Ask verifies supported question

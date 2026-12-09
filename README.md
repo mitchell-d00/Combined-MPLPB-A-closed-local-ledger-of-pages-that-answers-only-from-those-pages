@@ -1,11 +1,11 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-08.
+Last reviewed: 2026-12-09.
 
-Keep a local, checkable record of documents and work.
-Ask supported questions and inspect exact source citations; ordinary wording can still be refused.
-Keep tests, first failures, changes and handoffs so someone else can check what happened.
-Use individual tools or the integrated system; the catalog and guides help you choose what you need.
+Combined MPLPB / Nabu is a modular system of tools, methods, guides and evidence workflows.
+Nabu is the catalog and user guide; the ledger and strict reader are individual components.
+Adopt one component or combine tools to build, test, coordinate and recover work.
+Combined MPLPB demonstrates the system building itself, retaining claims, evidence, first failures and repairs.
 
 ## Try it in 30 seconds
 

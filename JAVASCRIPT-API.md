@@ -1,6 +1,6 @@
 # MPLPB local JavaScript API · v1.0.0
 
-Last reviewed: 2026-12-08.
+Last reviewed: 2026-12-09.
 
 [Full-system AI review procedure](docs/SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
@@ -350,7 +350,7 @@ explicit context remain separate. See [bounded wording guide](docs/CONVERSATION_
 and the [#271 development record](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/271)
 for historical qualification. #271 merged through #272.
 
-### Complete field questions in draft #276
+### Complete field questions shipped in #276
 
 `MPLPB.query` or `MPLPB.relay` in query mode uses the same complete-question
 rules as `MPLPB.chat` with one selected collection. Examples include “At what
