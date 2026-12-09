@@ -1,10 +1,13 @@
 """Citation budgets keep complete witnesses and preserve native source rechecks."""
+from contextlib import redirect_stdout
+from io import StringIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
 from mplpb_answers import compound_fields
+from mplpb_answers.__main__ import main
 from mplpb_answers.body_text import body_text
 from mplpb_answers.passage_admission import output_budget
 from mplpb_answers.pipeline import answer_query
@@ -64,6 +67,19 @@ class CitationBudgetContractTests(unittest.TestCase):
         self.assertEqual(result['missing'], ['location'])
         self.assertEqual(result['passage_budget']['distinct_citation_spans'], 1)
         self.assertFalse(result['answer_supported'])
+
+    def test_cli_renders_named_field_budget_with_the_existing_strict_exit(self):
+        for slots, label, admitted in ((1, 'ABSTAIN', False), (2, 'PARTIAL ANSWER', True)):
+            for extra in ([], ['--verbose']):
+                with self.subTest(slots=slots, flags=extra), redirect_stdout(StringIO()) as output:
+                    code = main(['ask', str(self.root), self.question, '--max-passages', str(slots), *extra])
+                    rendered = output.getvalue()
+                    self.assertEqual(code, 3)
+                    self.assertEqual(rendered.splitlines()[0], label)
+                    self.assertIn('location [budget]', rendered)
+                    self.assertEqual(rendered.count('compound_field_budget'), 1)
+                    self.assertEqual('Opening time: 08:45' in rendered, admitted)
+                    self.assertNotIn('Location: west gallery', rendered)
 
     def test_source_withdrawal_during_budgeted_query_discards_the_partial(self):
         native = compound_fields.answer_named_fields
