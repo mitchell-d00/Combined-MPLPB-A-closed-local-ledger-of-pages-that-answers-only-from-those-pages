@@ -27,6 +27,32 @@ Ambiguous entity/field binding, extra unrecognized conditions, exhausted inspect
 
 For a finite factual question in one selected local collection, native chat uses the same strict pipeline before unrelated reference skills. It reruns the complete native proof at final response validation. Zero-loaded Just chat does not silently gain a collection scope; multi-collection routing retains its existing separate paths. Refusals distinguish unbound wording, missing explicit fields and native source conflicts. Navigation is not relabeled as a supported fact.
 
+## Complete wording for hours, roles and prices
+
+The [#276 draft](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/276)
+adds complete forms for eligible body fields. “At what hour does Alder Hall
+open?” requests its explicit opening time. “When can I visit Alder Hall?”
+requires both listed opening and closing times on one eligible page. Competing
+admission, visiting, public, service, telephone, staff or booking schedules
+can prevent a rewrite. The listed times convey no admission permission.
+
+“Who was the architect of Alder Hall?” requires an explicit Architect field.
+“Who designed Alder Hall?” may use that field when there is no other plausible
+declared design or construction role. Explicit Designer questions require an
+explicit Designer field. Director, owner and operator never substitute for
+these roles. “How much for kids at Alder Hall?” requests Child ticket price.
+“How much are adult tickets at Alder Hall?” requests Adult ticket price.
+Competing declared prices for the same age category can prevent a rewrite.
+Family, student, residence, membership, date and sale conditions do not become
+ordinary child or adult prices. Exact native citations decide what can be
+returned. Missing proof yields withholding or ambiguity, as appropriate.
+
+The new forms use finite syntax and the current eligible Name binding. They
+require a prose-admitting profile and do not enable further Sunday spellings.
+A complete single opening or closing answer can use the same existing Sunday
+anchor policy. A role, price or two-field hours answer cannot seed it.
+See the [declared forms and proof policy](../handoff/betty/wording-coverage-01/POLICY.md).
+
 ## Sunday follow-ups in one selected chat
 
 Ask “When does Riverside Museum open?” in one selected collection, then

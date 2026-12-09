@@ -38,6 +38,69 @@ HOURS = ('what are opening hours of {entity}', 'what are hours of {entity}',
          'what time does {entity} open and close', 'when does {entity} open and close')
 
 
+# These forms require exact body-field labels. Keep them out of the older
+# filler, typo and Sunday paths so extra obligations cannot disappear.
+WORDING_FORMS = (
+    (('opening time',), 'schedule', 'at what hour does {entity} open'),
+    (('closing time',), 'schedule', 'at what hour does {entity} close'),
+    (('opening time', 'closing time'), 'schedule', 'when can i visit {entity}'),
+    (('opening time', 'closing time'), 'schedule', 'when is {entity} open to visitors'),
+    (('architect',), 'explicit_role', 'who was the architect of {entity}'),
+    (('architect',), 'explicit_role', 'who is the architect for {entity}'),
+    (('designer',), 'explicit_role', 'who was the designer of {entity}'),
+    (('architect',), 'design', 'who designed {entity}'),
+    (('child ticket price',), 'child_price', 'how much for kids at {entity}'),
+    (('child ticket price',), 'child_price', "how much are children's tickets at {entity}"),
+    (('adult ticket price',), 'adult_price', 'how much are adult tickets at {entity}'),
+    (('adult ticket price',), 'adult_price', 'how much for adults at {entity}'),
+)
+SCHEDULE_SCOPES = {'visiting', 'visit', 'visitor', 'visitors', 'public', 'admission',
+                   'service', 'telephone', 'phone', 'staff', 'booking'}
+SCHEDULE_TERMS = {'hours', 'hour', 'time', 'times', 'opening', 'closing', 'schedule'}
+DESIGN_TERMS = {'architect', 'designer', 'design', 'builder', 'construction', 'contractor'}
+PRICE_TERMS = {'price', 'cost', 'fee', 'fare', 'rate', 'ticket', 'tickets'}
+PRICE_AUDIENCES = {'child_price': {'child', 'children', 'kid', 'kids'},
+                   'adult_price': {'adult', 'adults'}}
+QUALIFIED_SUBJECT = re.compile(
+    r'\b(?:no|not|never|without|unless|except|if|before|after|today|tomorrow|yesterday'
+    r'|weekdays?|weekends?|holidays?|mondays?|tuesdays?|wednesdays?|thursdays?|fridays?'
+    r'|saturdays?|sundays?)\b|\b(?:on|in) (?:[0-9]+|january|february|march|april|may'
+    r'|june|july|august|september|october|november|december)\b'
+)
+
+
+def wording_shapes(question):
+    surface = question.strip().replace('’', "'")
+    if not re.fullmatch(r"[A-Za-z0-9' 	]+\??", surface):
+        return []
+    wording = ' '.join(surface.removesuffix('?').lower().split())
+    matches = []
+    for fields, rule, template in WORDING_FORMS:
+        pattern = re.escape(template).replace(re.escape('{entity}'), r'([a-z0-9 ]{1,240}?)')
+        match = re.fullmatch(pattern, wording)
+        if match:
+            words = ' '.join(tokens(match[1]))
+            # For these new forms a qualifier cannot become part of a name
+            # just because its surface fits the subject position.
+            if words and not QUALIFIED_SUBJECT.search(words):
+                matches.append({'entity_words': words, 'fields': fields, 'wording_rule': rule,
+                                'rules': ['declared_field_wording:' + rule, 'whole_question:' + template]})
+    return matches
+
+
+def competing_labels(rule, labels):
+    if rule == 'schedule':
+        return any(set(label.split()) & SCHEDULE_SCOPES and set(label.split()) & SCHEDULE_TERMS
+                   for label in labels)
+    if rule == 'design':
+        return any(label != 'architect' and set(label.split()) & DESIGN_TERMS for label in labels)
+    if rule in PRICE_AUDIENCES:
+        allowed = 'child ticket price' if rule == 'child_price' else 'adult ticket price'
+        return any(label != allowed and set(label.split()) & PRICE_AUDIENCES[rule]
+                   and set(label.split()) & PRICE_TERMS for label in labels)
+    return False
+
+
 def tokens(value):
     value = re.sub(r"\bwhat['’]s\b", 'whats', value.casefold())
     value = re.sub(r"['’]s\b", '', value)
@@ -76,7 +139,7 @@ def shapes(question):
                     out.append({'entity_words': match.groupdict().get('entity'),
                                 'fields': tuple(prefix + label for label in labels),
                                 'rules': list(applied) + ['whole_question:' + template]})
-    return out
+    return out + wording_shapes(question)
 
 
 def recognizes(question):
@@ -144,6 +207,10 @@ def propose(root, question, profile=None):
             continue
         bound = [item for item in lexicon if item['name'] == name]
         bound_labels = set().union(*(item['fields'] for item in bound))
+        rule = shape.get('wording_rule')
+        if rule and (not all(label_set <= item['fields'] for item in bound)
+                     or competing_labels(rule, bound_labels)):
+            continue
         if ('whole_question:who runs {entity}' in shape['rules']
                 and bound_labels & {'operator', 'manager', 'owner', 'operating organization'}):
             continue
@@ -182,7 +249,7 @@ def propose(root, question, profile=None):
         field = None
     elif len(ids) == 1:
         canonical = 'What is the ' + labels[0] + ' for record ' + ids[0] + '?'
-        field = None
+        field = labels[0] if rules[0].startswith('declared_field_wording:') else None
     else:
         canonical = 'Report ' + labels[0] + ' for records ' + ' and '.join(ids) + '.'
         field = labels[0]
