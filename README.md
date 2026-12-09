@@ -92,7 +92,7 @@ its literal function. [User Comfort Map and engineering choices](docs/USER_COMFO
 
 ## Method note
 
-MPLPB freezes the test inputs, expected outcomes, and code revision. It verifies exact citations and reads back effects separately. First failures stay visible alongside repairs and reruns.
+Keep the first failure with its tested version. Make the fix separately, repeat the failed check, then run regression checks: repeat earlier checks to catch behavior the change might break. Pin the tested code, inputs and receipts, and record what was published, merged or deployed. Read old failures with their linked fixes and remaining limits; a pass covers its tested conditions. [Follow a fix and its regression record](docs/SYSTEM_REVIEW.md#follow-a-fix-and-its-regression-record).
 
 [Nisaba’s reader guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/) · [McPhetridge Method](docs/research/mcphetridge-method/README.md) · [Research arc, 2024–2026](docs/research/arc-2024-2026/README.md) · [B-Tests harness and papers](https://github.com/mitchell-d00/B-Tests)
 

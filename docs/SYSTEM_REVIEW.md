@@ -94,6 +94,27 @@ is not evidence of product regression. Adoption, visibility and engineering
 correctness are separate dimensions; explain any use of stars or forks in a
 rating. This procedure does not prescribe a minimum or favorable score.
 
+## Follow a fix and its regression record
+
+A retained failure starts an inspectable history. Read the whole change chain:
+
+1. **First result:** identify the original code version, input, conditions and observed failure. Keep that result even after a repair.
+2. **Separate fix:** identify what changed and the revision containing it. An explanation or patch by itself is not a passed test.
+3. **Retest:** repeat the failed check on the patched version and retain that new result separately.
+4. **Regression checks:** repeat earlier checks to catch behavior the change might break, including relevant refusals, conflicts and boundary cases. State which contracts were covered.
+5. **Tested pin:** link the exact tested code/archive, input and receipt hashes, and CI on that exact head. A pin identifies the bytes; the recorded run supplies the outcome.
+6. **Shipping status:** distinguish a proposed patch, a tested candidate, a published artifact, a merged change and an observed deployment. Record remaining misses and unrun checks.
+
+Read an old failure alongside its linked fix, retest and current results. Keeping
+a failure visible does not alone mean it remains a defect in the current
+version. A later pass does not erase the first outcome or prove every adjacent
+question. Missing repair or regression evidence remains unverified.
+
+This is how the public code and retained artifacts support inspection and
+continuation without relying on the builder's recollection. Regression checks
+protect measured behavior under tested conditions; they do not guarantee that
+all future changes or new constraints will be safe.
+
 ## Access and execution
 
 This is a review procedure advertised through discovery/help/handshake surfaces.

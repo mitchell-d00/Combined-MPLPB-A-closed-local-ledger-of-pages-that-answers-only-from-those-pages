@@ -1,0 +1,24 @@
+{
+  "observed_utc": "2026-12-09T11:28:51.944545+00:00",
+  "first_head": "1f48daed9740e0d38e2af555b3b4061d435a5fbf",
+  "first_job": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/48289637323/job/148253385497",
+  "failure": "tests/javascript-api.cjs:141 expected the previous Shamash,Enki,Nabu,Nisaba order; actual was the requested Nabu,Shamash,Enki,Nisaba.",
+  "correction": "Update exactly the ordered four-path expectations in the JavaScript and real WebAssembly checks. Keep strict deep-equality and all four members; no engine or permission change.",
+  "local_completed": [
+    "JavaScript API suite passed",
+    "UI-script check passed",
+    "browser-transport check passed",
+    "Full real-WebAssembly replay completed with exit0 before the repair-record copy addition.",
+    "31 MCP tests and JavaScript API suite passed after the repair-record addition.",
+    "Current WebAssembly handshake/answer check passed with the catalog entry sequence and six-stage repair metadata."
+  ],
+  "local_pending": [],
+  "preservation": "First commit, first ZIP and hosted log remain intact; correction is a separate commit/packet.",
+  "additional_user_scope": "Make first failure -> separate fix -> retest -> regressions -> tested pins -> actual shipping record understandable to humans and machines.",
+  "site": {
+    "version": 50,
+    "source_commit": "f11058075a5eb20888ec4ffb08180e61e622741a",
+    "status": "published",
+    "public_entry_walk": "Passed after publishing; includes six-stage change_review metadata."
+  }
+}

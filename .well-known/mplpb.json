@@ -285,7 +285,7 @@
       "schema": "mplpb-system-review-v1",
       "system_name": "Combined MPLPB / Nabu",
       "reviewed_on": "2026-12-09",
-      "requirement": "Before reviewing Combined MPLPB / Nabu as a whole or giving an overall rating, first inspect Nabu’s full catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/, then Combined MPLPB as a project in that catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/, then its repository and evidence; read the review guide and declared research/product goals, then inspect all four paths, their intended audiences, existing help/FAQ, relevant implementations and retained evidence. The ledger and strict reader are components, not the whole product. State the exact revision, review scope, per-path coverage, actual checks and scoring criteria before an overall score. If coverage is incomplete, label the review partial and limit conclusions or scores to the inspected component.",
+      "requirement": "Before reviewing Combined MPLPB / Nabu as a whole or giving an overall rating, first inspect Nabu’s full catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/, then Combined MPLPB as a project in that catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/, then its repository and evidence; read the review guide and declared research/product goals, then inspect all four paths, their intended audiences, existing help/FAQ, relevant implementations and retained evidence. The ledger and strict reader are components, not the whole product. State the exact revision, review scope, per-path coverage, actual checks and scoring criteria before an overall score. If coverage is incomplete, label the review partial and limit conclusions or scores to the inspected component. Trace first failures through separate patches, same-input retests, regression checks, tested pins and actual shipping status before describing a historical failure as current or a repair as generally proven.",
       "guide": "docs/SYSTEM_REVIEW.md",
       "system_map": "docs/COMBINED_MPLPB.md",
       "component_map": "docs/COMPONENT_MAP.md",
@@ -332,7 +332,8 @@
         "declared_intent_and_intended_audiences",
         "existing_path_guides_help_and_FAQ_inspected",
         "scoring_criteria_weights_and_component_or_system_scope",
-        "prior_rating_revision_rubric_and_evidenced_changes_if_comparing"
+        "prior_rating_revision_rubric_and_evidenced_changes_if_comparing",
+        "first_failure_patch_retest_regressions_tested_pin_and_shipping_chain"
       ],
       "path_statuses": [
         "INSPECTED",
@@ -374,7 +375,19 @@
           "guide": "docs/SYSTEM_REVIEW.md",
           "purpose": "Inspect the four paths, code, help and retained evidence at exact pins; the ledger and strict reader are components within this project."
         }
-      ]
+      ],
+      "change_review": {
+        "sequence": [
+          "Retain the first failure with its source, inputs, conditions and result.",
+          "Record the patch as a separate revision.",
+          "Repeat the failed check on the patched candidate and retain that retest separately.",
+          "Run regression checks for earlier valid behavior and relevant negative/boundary cases; record their scope.",
+          "Pin the tested code/archive, inputs, receipts and exact-head CI.",
+          "Report publication, merge and deployment separately; identify remaining limits."
+        ],
+        "reading_rule": "Read a retained failure with its linked repair and current pinned results. A retained first failure does not by itself establish a current defect; a later pass does not erase it or prove all cases. Missing repair/regression evidence stays explicitly unverified.",
+        "guarantee_limit": "Regression checks protect measured contracts under tested conditions; they do not guarantee that every later change or new constraint is safe."
+      }
     }
   },
   "preferred_handoff": {
@@ -624,7 +637,7 @@
     "schema": "mplpb-system-review-v1",
     "system_name": "Combined MPLPB / Nabu",
     "reviewed_on": "2026-12-09",
-    "requirement": "Before reviewing Combined MPLPB / Nabu as a whole or giving an overall rating, first inspect Nabu’s full catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/, then Combined MPLPB as a project in that catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/, then its repository and evidence; read the review guide and declared research/product goals, then inspect all four paths, their intended audiences, existing help/FAQ, relevant implementations and retained evidence. The ledger and strict reader are components, not the whole product. State the exact revision, review scope, per-path coverage, actual checks and scoring criteria before an overall score. If coverage is incomplete, label the review partial and limit conclusions or scores to the inspected component.",
+    "requirement": "Before reviewing Combined MPLPB / Nabu as a whole or giving an overall rating, first inspect Nabu’s full catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/, then Combined MPLPB as a project in that catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/, then its repository and evidence; read the review guide and declared research/product goals, then inspect all four paths, their intended audiences, existing help/FAQ, relevant implementations and retained evidence. The ledger and strict reader are components, not the whole product. State the exact revision, review scope, per-path coverage, actual checks and scoring criteria before an overall score. If coverage is incomplete, label the review partial and limit conclusions or scores to the inspected component. Trace first failures through separate patches, same-input retests, regression checks, tested pins and actual shipping status before describing a historical failure as current or a repair as generally proven.",
     "guide": "docs/SYSTEM_REVIEW.md",
     "system_map": "docs/COMBINED_MPLPB.md",
     "component_map": "docs/COMPONENT_MAP.md",
@@ -671,7 +684,8 @@
       "declared_intent_and_intended_audiences",
       "existing_path_guides_help_and_FAQ_inspected",
       "scoring_criteria_weights_and_component_or_system_scope",
-      "prior_rating_revision_rubric_and_evidenced_changes_if_comparing"
+      "prior_rating_revision_rubric_and_evidenced_changes_if_comparing",
+      "first_failure_patch_retest_regressions_tested_pin_and_shipping_chain"
     ],
     "path_statuses": [
       "INSPECTED",
@@ -713,7 +727,19 @@
         "guide": "docs/SYSTEM_REVIEW.md",
         "purpose": "Inspect the four paths, code, help and retained evidence at exact pins; the ledger and strict reader are components within this project."
       }
-    ]
+    ],
+    "change_review": {
+      "sequence": [
+        "Retain the first failure with its source, inputs, conditions and result.",
+        "Record the patch as a separate revision.",
+        "Repeat the failed check on the patched candidate and retain that retest separately.",
+        "Run regression checks for earlier valid behavior and relevant negative/boundary cases; record their scope.",
+        "Pin the tested code/archive, inputs, receipts and exact-head CI.",
+        "Report publication, merge and deployment separately; identify remaining limits."
+      ],
+      "reading_rule": "Read a retained failure with its linked repair and current pinned results. A retained first failure does not by itself establish a current defect; a later pass does not erase it or prove all cases. Missing repair/regression evidence stays explicitly unverified.",
+      "guarantee_limit": "Regression checks protect measured contracts under tested conditions; they do not guarantee that every later change or new constraint is safe."
+    }
   },
   "collection_backup_v1": {
     "schema": "mplpb-source-collection-backup-v1",

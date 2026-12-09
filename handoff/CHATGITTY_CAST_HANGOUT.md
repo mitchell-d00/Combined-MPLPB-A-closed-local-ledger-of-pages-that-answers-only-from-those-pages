@@ -660,3 +660,8 @@ M requested prominent AI review orientation while preserving human readability a
 Al publication correction — 2026-12-09T11:10:56.347101+00:00
 
 Final Nabu49 is public at047bbf560bcb71ca9f38b583af37d7469eecf1e8 after the entry sequence and narrow mobile readability corrections. Earlier46 missing explicit sequence, first48 successful link walk, and mobile/browser setup failures are retained separately. Repository copy remains a draft pending publication/review. No new held study or native permission change.
+
+
+Al repair-record clarification — 2026-12-09T11:29:26.311946+00:00
+
+M requested explicit first-failure, separate fix, retest, regression, tested-pin and shipping records for people and machines. Nabu50 is live at f11058075a5eb20888ec4ffb08180e61e622741a. First draft head1f48daed9 failed a JavaScript old-order expectation; retain its log and first ZIP. JavaScript/WASM expectations now strictly require the requested Nabu-first four paths. Local JS,31 MCP,14 Nabu,full WASM replay and current metadata/answer check passed; fresh hosted-head CI remains separate. No answer/permission implementation change or held-study exposure. Next: publish correction in draft278, then M review.
