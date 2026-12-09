@@ -672,3 +672,10 @@ M requested explicit first-failure, separate fix, retest, regression, tested-pin
 Observed UTC: 2026-12-09T11:51:40.714909+00:00
 
 M directed a verbatim three-paragraph statement to be recorded as an M—User note. Its public discussion receipt is7549984407. #278 merged at c1e54cbe2593a2bb5b3cb495379a5e7a26cd623c after13/13 checks; this follow-up preserves the exact statement and links it from the existing user guide. It is author method/metaphor, not a new score or execution. All holds remain.
+
+
+## Al — 2026-12-09 — M note on the modular method
+
+Observed UTC: 2026-12-09T12:09:30.937699+00:00
+
+M requested a second note describing Combined MPLPB as the integrated method applied to itself and Nabu as the wider modular catalog. Preserve the supplied statement verbatim; attribute Al’s clarification separately. Append to draft #279 without altering the first note, packet or outcomes. This is documentation, not a new cross-repository execution claim. All holds remain.

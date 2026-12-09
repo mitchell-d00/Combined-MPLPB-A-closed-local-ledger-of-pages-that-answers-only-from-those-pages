@@ -192,7 +192,8 @@ separate scope and permission.
 
 [M Notes](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/m-notes/) ·
 [Charon task selection](CHARON.md#recover-the-work) ·
-[Retained failures and checkable progress — M note](../handoff/M_RETAINED_FAILURES.md)
+[Retained failures and checkable progress — M note](../handoff/M_RETAINED_FAILURES.md) ·
+[The method travels — M note](../handoff/M_METHOD_TRAVELS.md)
 
 ```text
 Help me use Mitchell https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
