@@ -18,6 +18,7 @@ All retain the same distinction between source inspection and strict answer supp
 | `mplpb-monster-browser.zip` | Downloaded standalone core application | Extract and open `MPLPB_Browser.html`, or serve it over static HTTPS; optional site sidecars/model weights are separate |
 | `mplpb-monster.zip` / source checkout | Desktop App, sorter, native source tools, MCP and full retained repository | Python 3.10+; minimum-version and Python 3.12 checks are separate; core runtime uses standard library |
 | [Small native ZIP](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/downloads/mplpb-native.zip) | Installed ledger, answer and work commands, library tools, and sorter | Python and pip. The ZIP contains the wheel only. |
+| `mplpb-desktop.zip` | Selected desktop runtime, examples and licensed reference assets without the full evaluation/history archive | Python 3.10+ and a local browser; qualified candidate/publication receipt required |
 
 The successful main-branch **Publish MPLPB browser runtime** Actions run provides
 an artifact named `mplpb-monster`. It includes the two ZIPs, wheel and

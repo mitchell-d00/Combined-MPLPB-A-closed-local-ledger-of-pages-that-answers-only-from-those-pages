@@ -4,8 +4,8 @@ Last reviewed: 2026-12-09.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `91e8472f053aab414283ef84edcb763fb56bb161` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b729c12046b3f405fc55c17db94f4032bf27fd99625212998412a71e5ad2e1cf`.
+Base commit: `735236400b9d268e8738f9812f9033023e8d47f6` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `3e5597495fad009773f4af48d38071a8ace09f4ed696e956e927ae129a45c3fb`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -30,6 +30,9 @@ Can we fix all the parts on the list that need it test the python version etc al
 - Retained Python3.8 import failure and first Python3.10 full suite (2021 tests, 3 errors in archive helper, 3 skipped).
 - After the streaming SHA-256 fix, six focused archive/desktop tests passed on Python3.10. Installed wheel import/CLI passed outside the checkout; Python3.8 installer rejects the corrected >=3.10 metadata.
 - First extracted desktop HTTP qualification passed after separately retained checker-envelope failures. Final committed candidate and full retest remain separate.
+- Committed desktop candidate735236400b9d268e8738f9812f9033023e8d47f6 verified CRC, exact inventory and all749 source hashes, then passed extracted-host HTTP checks on Python3.10.22 and3.12.14.
+- Desktop unit checks now use a complete isolated temporary Git fixture, preserving privacy/tamper assertions while running without source checkout Git metadata; incomplete-fixture failures and corrected3.10/3.12 results retained.
+- First-head hosted installed-wheel/desktop matrix passed on Python3.10 and3.12; final-head checks remain separate.
 
 ### Limitations and blocked checks
 
@@ -39,8 +42,8 @@ Can we fix all the parts on the list that need it test the python version etc al
 
 ### Next steps
 
-- Freeze the maintenance candidate, qualify its extracted desktop/native wheel and rerun the Python3.10 suite.
-- Publish a verified outbound evidence ZIP and draft PR; inspect exact-head CI and return to Mitchell.
+- Publish the corrected hermetic tests and Pages desktop-download packaging with the final evidence packet.
+- Record the full3.10 retest and final exact-head CI; return both maintenance and Betty repair status to Mitchell.
 
 ## Use this ZIP in your repository
 

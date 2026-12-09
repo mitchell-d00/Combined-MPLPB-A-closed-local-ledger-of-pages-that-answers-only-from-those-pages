@@ -48,7 +48,10 @@ user study. Normal/extracted-ZIP/Pages CI remains required for the integrated he
 The original Python3.8 import failure remains in the evidence packet. The first
 desktop checker incorrectly expected a different response envelope; its failed
 runs are retained alongside the separate corrected-checker result. The product
-API did not change to satisfy that checker. Qualification of the final committed
+API did not change to satisfy that checker. Desktop integrity tests use a
+self-contained temporary Git fixture, so they also run from extracted archives
+without the source repository’s Git directory. The first incomplete temporary
+fixture and corrected fixture results remain separate. Qualification of the final committed
 archive and exact-head CI are recorded separately from this preparation.
 
 ## Holds
