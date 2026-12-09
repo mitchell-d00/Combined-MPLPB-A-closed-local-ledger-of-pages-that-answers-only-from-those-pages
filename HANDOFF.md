@@ -4,8 +4,8 @@ Last reviewed: 2026-12-09.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `735236400b9d268e8738f9812f9033023e8d47f6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `3e5597495fad009773f4af48d38071a8ace09f4ed696e956e927ae129a45c3fb`.
+Base commit: `f33409cb9f1e5040d40a16250b779f50b2ebfe70` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f37eb770d0c21a94d6268d3e9f1bb95cc65810fe639f7ca327265eff3b633339`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -33,6 +33,9 @@ Can we fix all the parts on the list that need it test the python version etc al
 - Committed desktop candidate735236400b9d268e8738f9812f9033023e8d47f6 verified CRC, exact inventory and all749 source hashes, then passed extracted-host HTTP checks on Python3.10.22 and3.12.14.
 - Desktop unit checks now use a complete isolated temporary Git fixture, preserving privacy/tamper assertions while running without source checkout Git metadata; incomplete-fixture failures and corrected3.10/3.12 results retained.
 - First-head hosted installed-wheel/desktop matrix passed on Python3.10 and3.12; final-head checks remain separate.
+- Full Python3.10 retest completed2024 tests with zero errors/failures and3 skips; only desktop test-fixture bytes changed during it, with final hermetic checks passed separately on both versions and without source Git metadata.
+- Final f33409cb9 desktop ZIP verified749 member hashes, CRC/exact inventory and extracted HTTP qualification on3.10.22/3.12.14. All original desktop archives reconstructed losslessly to their exact hashes.
+- Outbound44-entry packet passed local CRC, exact inventory and43 member hashes; public readback and final-head CI remain separate.
 
 ### Limitations and blocked checks
 
@@ -42,8 +45,8 @@ Can we fix all the parts on the list that need it test the python version etc al
 
 ### Next steps
 
-- Publish the corrected hermetic tests and Pages desktop-download packaging with the final evidence packet.
-- Record the full3.10 retest and final exact-head CI; return both maintenance and Betty repair status to Mitchell.
+- Publish the final evidence-only return on draft281 and verify its published ZIP.
+- Record final exact-head CI, keep Betty280 and its frozen-replacements failure separate, and return to Mitchell for review.
 
 ## Use this ZIP in your repository
 

@@ -61,3 +61,26 @@ STOPPED_BEFORE_EXECUTION and Journey10 NOT_RUN; original Mnemosyne/Charon closur
 r1 stops and Asclepius12–14 NOT_RUN; independent/Outside/BOA/onboarding studies.
 No registry release, blind study, grade change or next Betty feature is authorized
 by this maintenance report.
+
+
+## Qualified candidate and outbound packet
+
+The full Python3.10 retest ran **2,024 tests, zero errors/failures, three
+skipped**. Its runtime/tool inputs are hashed in the packet. The desktop-test
+fixture changed during that run; the final hermetic tests passed separately
+on3.10/3.12 and without source Git metadata. Final-head hosted CI tests the
+actual committed test tree and remains a separate conclusion.
+
+Selected desktop source `f33409cb9f1e5040d40a16250b779f50b2ebfe70` produced
+a 15,645,660-byte ZIP with749 source members. Both3.10.22 and3.12.14 passed
+CRC, exact inventory, every source hash and extracted-host HTTP qualification.
+SHA-256: `3afcac822706aecf698c56dbfe0de21e6a7e91a9702a8566f778e4b812f291d4`.
+The earlier full archives are also retained losslessly in the packet as a
+verified base plus deltas; each reconstructed original hash was checked.
+
+[Outbound evidence ZIP](loose-ends-evidence.zip),44 entries, SHA-256
+`c7d25afacfd0764f59294aed7e32d9b335004adfd064419aa03c3844cc7117e0`.
+It includes first failures, separate retests, input hashes, the qualified desktop
+ZIP, installed wheel and shared HANDOFF-CONTRACT.md. Repository publication
+and exact reporting-head CI have their own PR receipts; this paragraph does not
+claim merge or deployment.
