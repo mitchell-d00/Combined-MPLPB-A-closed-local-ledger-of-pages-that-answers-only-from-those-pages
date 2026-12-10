@@ -1,0 +1,167 @@
+test_atomic_witness_budget_and_changed_source (tests.test_arachne.ArachneTests.test_atomic_witness_budget_and_changed_source) ... ok
+test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) ... 
+  test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='. ', length=0) ... FAIL
+  test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='. ', length=1300) ... FAIL
+  test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='. ', length=19000) ... FAIL
+  test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='.', length=0) ... FAIL
+  test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='.', length=1300) ... FAIL
+  test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='.', length=19000) ... FAIL
+  test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='; ', length=0) ... FAIL
+  test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='; ', length=1300) ... FAIL
+  test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='; ', length=19000) ... FAIL
+  test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator=';\t', length=0) ... FAIL
+  test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator=';\t', length=1300) ... FAIL
+  test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator=';\t', length=19000) ... FAIL
+  test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='.\n', length=1300) ... FAIL
+  test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='.\n', length=19000) ... FAIL
+test_map_is_proposal_only_and_freshness_bound (tests.test_arachne.ArachneTests.test_map_is_proposal_only_and_freshness_bound) ... ERROR
+test_no_whitespace_only_boundary_or_qualification_laundering (tests.test_arachne.ArachneTests.test_no_whitespace_only_boundary_or_qualification_laundering) ... ok
+test_profile_and_date_parser_bounds (tests.test_arachne.ArachneTests.test_profile_and_date_parser_bounds) ... ERROR
+test_quoted_inline_fields_withhold (tests.test_arachne.ArachneTests.test_quoted_inline_fields_withhold) ... ok
+
+======================================================================
+ERROR: test_map_is_proposal_only_and_freshness_bound (tests.test_arachne.ArachneTests.test_map_is_proposal_only_and_freshness_bound)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 49, in test_map_is_proposal_only_and_freshness_bound
+    from mplpb_answers.arachne import question_map,check_map
+ModuleNotFoundError: No module named 'mplpb_answers.arachne'
+
+======================================================================
+ERROR: test_profile_and_date_parser_bounds (tests.test_arachne.ArachneTests.test_profile_and_date_parser_bounds)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 61, in test_profile_and_date_parser_bounds
+    from mplpb_answers.arachne import question_map
+ModuleNotFoundError: No module named 'mplpb_answers.arachne'
+
+======================================================================
+FAIL: test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='. ', length=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 21, in test_delimiters_and_long_inspection_preserve_source_spans
+    self.assertTrue(a['answer_supported'],a['diagnostic']);self.assertIn('06:45',a['text']);self.assertEqual(before,path.read_bytes())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'code': 'evidence_not_established', 'stage': 'strict', 'message': 'Eligible passages exist, but the strict reader cannot establish an answer to this question.', 'category': 'insufficient_evidence', 'corpus_answerability': 'not_established', 'next_steps': ['Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent.']}
+
+======================================================================
+FAIL: test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='. ', length=1300)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 21, in test_delimiters_and_long_inspection_preserve_source_spans
+    self.assertTrue(a['answer_supported'],a['diagnostic']);self.assertIn('06:45',a['text']);self.assertEqual(before,path.read_bytes())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'code': 'evidence_not_established', 'stage': 'strict', 'message': 'Eligible passages exist, but the strict reader cannot establish an answer to this question.', 'category': 'insufficient_evidence', 'corpus_answerability': 'not_established', 'next_steps': ['Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent.']}
+
+======================================================================
+FAIL: test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='. ', length=19000)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 21, in test_delimiters_and_long_inspection_preserve_source_spans
+    self.assertTrue(a['answer_supported'],a['diagnostic']);self.assertIn('06:45',a['text']);self.assertEqual(before,path.read_bytes())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'code': 'evidence_not_established', 'stage': 'strict', 'message': 'Eligible passages exist, but the strict reader cannot establish an answer to this question.', 'category': 'insufficient_evidence', 'corpus_answerability': 'not_established', 'next_steps': ['Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent.']}
+
+======================================================================
+FAIL: test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='.', length=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 21, in test_delimiters_and_long_inspection_preserve_source_spans
+    self.assertTrue(a['answer_supported'],a['diagnostic']);self.assertIn('06:45',a['text']);self.assertEqual(before,path.read_bytes())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'code': 'evidence_not_established', 'stage': 'strict', 'message': 'Eligible passages exist, but the strict reader cannot establish an answer to this question.', 'category': 'insufficient_evidence', 'corpus_answerability': 'not_established', 'next_steps': ['Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent.']}
+
+======================================================================
+FAIL: test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='.', length=1300)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 21, in test_delimiters_and_long_inspection_preserve_source_spans
+    self.assertTrue(a['answer_supported'],a['diagnostic']);self.assertIn('06:45',a['text']);self.assertEqual(before,path.read_bytes())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'code': 'evidence_not_established', 'stage': 'strict', 'message': 'Eligible passages exist, but the strict reader cannot establish an answer to this question.', 'category': 'insufficient_evidence', 'corpus_answerability': 'not_established', 'next_steps': ['Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent.']}
+
+======================================================================
+FAIL: test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='.', length=19000)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 21, in test_delimiters_and_long_inspection_preserve_source_spans
+    self.assertTrue(a['answer_supported'],a['diagnostic']);self.assertIn('06:45',a['text']);self.assertEqual(before,path.read_bytes())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'code': 'evidence_not_established', 'stage': 'strict', 'message': 'Eligible passages exist, but the strict reader cannot establish an answer to this question.', 'category': 'insufficient_evidence', 'corpus_answerability': 'not_established', 'next_steps': ['Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent.']}
+
+======================================================================
+FAIL: test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='; ', length=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 21, in test_delimiters_and_long_inspection_preserve_source_spans
+    self.assertTrue(a['answer_supported'],a['diagnostic']);self.assertIn('06:45',a['text']);self.assertEqual(before,path.read_bytes())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'code': 'evidence_not_established', 'stage': 'strict', 'message': 'Eligible passages exist, but the strict reader cannot establish an answer to this question.', 'category': 'insufficient_evidence', 'corpus_answerability': 'not_established', 'next_steps': ['Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent.']}
+
+======================================================================
+FAIL: test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='; ', length=1300)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 21, in test_delimiters_and_long_inspection_preserve_source_spans
+    self.assertTrue(a['answer_supported'],a['diagnostic']);self.assertIn('06:45',a['text']);self.assertEqual(before,path.read_bytes())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'code': 'evidence_not_established', 'stage': 'strict', 'message': 'Eligible passages exist, but the strict reader cannot establish an answer to this question.', 'category': 'insufficient_evidence', 'corpus_answerability': 'not_established', 'next_steps': ['Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent.']}
+
+======================================================================
+FAIL: test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='; ', length=19000)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 21, in test_delimiters_and_long_inspection_preserve_source_spans
+    self.assertTrue(a['answer_supported'],a['diagnostic']);self.assertIn('06:45',a['text']);self.assertEqual(before,path.read_bytes())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'code': 'evidence_not_established', 'stage': 'strict', 'message': 'Eligible passages exist, but the strict reader cannot establish an answer to this question.', 'category': 'insufficient_evidence', 'corpus_answerability': 'not_established', 'next_steps': ['Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent.']}
+
+======================================================================
+FAIL: test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator=';\t', length=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 21, in test_delimiters_and_long_inspection_preserve_source_spans
+    self.assertTrue(a['answer_supported'],a['diagnostic']);self.assertIn('06:45',a['text']);self.assertEqual(before,path.read_bytes())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'code': 'evidence_not_established', 'stage': 'strict', 'message': 'Eligible passages exist, but the strict reader cannot establish an answer to this question.', 'category': 'insufficient_evidence', 'corpus_answerability': 'not_established', 'next_steps': ['Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent.']}
+
+======================================================================
+FAIL: test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator=';\t', length=1300)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 21, in test_delimiters_and_long_inspection_preserve_source_spans
+    self.assertTrue(a['answer_supported'],a['diagnostic']);self.assertIn('06:45',a['text']);self.assertEqual(before,path.read_bytes())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'code': 'evidence_not_established', 'stage': 'strict', 'message': 'Eligible passages exist, but the strict reader cannot establish an answer to this question.', 'category': 'insufficient_evidence', 'corpus_answerability': 'not_established', 'next_steps': ['Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent.']}
+
+======================================================================
+FAIL: test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator=';\t', length=19000)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 21, in test_delimiters_and_long_inspection_preserve_source_spans
+    self.assertTrue(a['answer_supported'],a['diagnostic']);self.assertIn('06:45',a['text']);self.assertEqual(before,path.read_bytes())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'code': 'evidence_not_established', 'stage': 'strict', 'message': 'Eligible passages exist, but the strict reader cannot establish an answer to this question.', 'category': 'insufficient_evidence', 'corpus_answerability': 'not_established', 'next_steps': ['Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent.']}
+
+======================================================================
+FAIL: test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='.\n', length=1300)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 21, in test_delimiters_and_long_inspection_preserve_source_spans
+    self.assertTrue(a['answer_supported'],a['diagnostic']);self.assertIn('06:45',a['text']);self.assertEqual(before,path.read_bytes())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'code': 'exact_field_missing', 'stage': 'strict', 'message': 'The exact eligible record has no explicit body evidence for the requested field.', 'category': 'insufficient_evidence', 'corpus_answerability': 'not_established', 'next_steps': ['Inspect the exact record and supply an explicit source body field; an identifier alone is not field support.']}
+
+======================================================================
+FAIL: test_delimiters_and_long_inspection_preserve_source_spans (tests.test_arachne.ArachneTests.test_delimiters_and_long_inspection_preserve_source_spans) (separator='.\n', length=19000)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne.py", line 21, in test_delimiters_and_long_inspection_preserve_source_spans
+    self.assertTrue(a['answer_supported'],a['diagnostic']);self.assertIn('06:45',a['text']);self.assertEqual(before,path.read_bytes())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {'code': 'exact_field_missing', 'stage': 'strict', 'message': 'The exact eligible record has no explicit body evidence for the requested field.', 'category': 'insufficient_evidence', 'corpus_answerability': 'not_established', 'next_steps': ['Inspect the exact record and supply an explicit source body field; an identifier alone is not field support.']}
+
+----------------------------------------------------------------------
+Ran 6 tests in 4.025s
+
+FAILED (failures=14, errors=2)

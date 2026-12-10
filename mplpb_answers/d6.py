@@ -86,6 +86,11 @@ def validate(expression, depth=0):
 
 
 def recorded_date(text):
+    # A single terminal sentence period is punctuation, not part of the date.
+    # Keep the original source field/citation unchanged. Full matching below
+    # continues to reject qualifications, ranges and incomplete dates.
+    if isinstance(text,str) and text.endswith("."):
+        text=text[:-1]
     if re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}', text):
         parts = [int(k) for k in text.split('-')]
     elif match := re.fullmatch(r'([A-Za-z]+) ([0-9]{1,2}),? ([0-9]{4})', text):

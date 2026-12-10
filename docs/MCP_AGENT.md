@@ -1,6 +1,6 @@
 # Local MCP connection for AI clients
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-10.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
@@ -111,6 +111,7 @@ filesystem path. This is not a browser backup/restore implementation.
 | `mplpb_collections` | Discover authorized collection keys | Inventory, not factual support |
 | `mplpb_pages` | Inspect paginated page eligibility and reasons | Inventory, not an answer |
 | `mplpb_read_page` | Read an eligible current source and its hash | Source inspection; `answer_supported:false` |
+| `mplpb_question_map` | Arachne: inspect source-bound question families and proposed typed plans | Read-only proposals; no answer support or execution authority |
 | `mplpb_ask` | Ask a complete strict question in one collection | Original reader contract, gate, citation and verbatim reply |
 | `mplpb_chat` | Discuss, clarify and correct using a returned session ID | Existing conversation engine; may save context/notes, never source facts |
 | `mplpb_session` | Recover a session and page through exact retained turns | Hash continuity, not authenticated authorship or truth |
@@ -202,3 +203,5 @@ acceptance scenarios are in [evaluation/mcp-agent](../evaluation/mcp-agent/READM
 Platform verification for this update is Linux/Python 3.12. Windows/macOS and individual AI application configurations are not verified by these tests.
 
 > Update 2026-11-16: The [public 52-case evidence suite](PUBLIC_EVIDENCE_TESTS.md) and [bounded expert relation path](HISTORICAL_EXPERT_PATH.md) document the current update. Prior dated measurements and preserved historical sources retain their original scope; this note does not rerun or revise them.
+
+Arachne mappings retain source pins and exact body coordinates and expire on source changes. The host profile and collection scope apply to the mapper too. An external profile without body interpretation returns no body-derived fields. Inspect proposed roles and use the native reader or calendar verifier for any answer; see [Arachne](ARACHNE.md).

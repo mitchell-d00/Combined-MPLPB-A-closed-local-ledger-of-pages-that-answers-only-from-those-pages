@@ -1,7 +1,7 @@
 {
   "schema": "gremlin-registry-v1",
   "reviewed_on": "2026-12-10",
-  "inspected_revision": "22a976d9ae47598da280f4c697768ccc466a638a",
+  "inspected_revision": "c8cdb454f4da7cc2c9e33b5885a14ab045c127f9",
   "departments": {
     "reader": {
       "label": "Deterministic reader",
@@ -507,7 +507,7 @@
     },
     {
       "id": "shamash",
-      "label": "Shamash · Read the Ledger",
+      "label": "Shamash \u00b7 Read the Ledger",
       "scopes": [
         "product",
         "project"
@@ -581,6 +581,71 @@
         "handoff/IMP_TICKER.json"
       ],
       "note": "Separate append-only public feed publishes explicit turn receipts. Browser refresh lag and unreported sessions remain distinct. Blind input is excluded before preparation."
+    },
+    {
+      "id": "arachne-question-map",
+      "label": "Arachne source-to-question mapper",
+      "scopes": [
+        "product",
+        "project"
+      ],
+      "status": "native component in this source; exact CI/merge receipts separate",
+      "paths": [
+        "mplpb_answers/arachne.py",
+        "docs/ARACHNE.md",
+        ".well-known/arachne.json",
+        "tests/test_arachne.py",
+        "tests/test_arachne_boundaries.py",
+        "handoff/al/arachne-question-map-01",
+        "tests/test_arachne_notices.py",
+        "handoff/al/arachne-held-notices-01"
+      ],
+      "evidence": [
+        "docs/ARACHNE.md",
+        "handoff/al/arachne-question-map-01/REPORT.md",
+        "handoff/al/arachne-held-notices-01/REPORT.md"
+      ],
+      "note": "Finite source-location and question proposals; no answer support, truth, source mutation or execution authority. Original automatic-retirement diagnostic remains failed."
+    },
+    {
+      "id": "switch-test-api",
+      "label": "Switch frozen replay and independent readback",
+      "scopes": [
+        "product",
+        "project"
+      ],
+      "status": "native source included; follow exact CI/merge receipts",
+      "paths": [
+        "tools/switch_test.py",
+        "tests/test_switch_test.py",
+        "docs/SWITCH_TEST.md",
+        ".well-known/switch-test.json"
+      ],
+      "evidence": [
+        "docs/SWITCH_TEST.md",
+        "handoff/al/arachne-held-notices-01/REPORT.md"
+      ],
+      "note": "Separate module, entry point and prerequisites; no authority inferred from a catalog label. Original-v1 and held-candidate-v2 remain distinct."
+    },
+    {
+      "id": "calendar-calculator",
+      "label": "Calendar Calculator source-bound native date arithmetic",
+      "scopes": [
+        "product",
+        "project"
+      ],
+      "status": "native source included; follow exact CI/merge receipts",
+      "paths": [
+        "docs/CALENDAR_CALCULATOR.md",
+        ".well-known/calendar-calculator.json",
+        "mplpb_answers/d6.py",
+        "tests/test_d6_calendar.py"
+      ],
+      "evidence": [
+        "docs/CALENDAR_CALCULATOR.md",
+        "handoff/al/arachne-held-notices-01/REPORT.md"
+      ],
+      "note": "Separate module, entry point and prerequisites; no authority inferred from a catalog label. Original-v1 and held-candidate-v2 remain distinct."
     }
   ],
   "relations": [

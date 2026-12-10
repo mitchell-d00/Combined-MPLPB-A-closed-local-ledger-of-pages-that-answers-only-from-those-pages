@@ -1,0 +1,69 @@
+{
+  "schema": "mplpb-d6-v1",
+  "answer_supported": true,
+  "compiled": {
+    "operation": "all",
+    "status": "resolved",
+    "why": "Every required step resolved.",
+    "steps": [
+      {
+        "operation": "day_difference",
+        "status": "resolved",
+        "why": "2026-12-09 minus 2026-12-01 gives 8 elapsed days in the proleptic Gregorian calendar.",
+        "value": 8,
+        "unit": "days",
+        "calendar": "proleptic_gregorian",
+        "mode": "elapsed",
+        "steps": [
+          {
+            "operation": "read",
+            "status": "resolved",
+            "why": "Decision date on DOC-0001 is declared as '2026-12-01.'.",
+            "value": "2026-12-01.",
+            "evidence": [
+              1
+            ]
+          },
+          {
+            "operation": "read",
+            "status": "resolved",
+            "why": "Decision date on DOC-0002 is declared as '2026-12-09.'.",
+            "value": "2026-12-09.",
+            "evidence": [
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "field": "decision date",
+      "value": "2026-12-01.",
+      "quote": "Decision date: 2026-12-01.",
+      "source_id": "DOC-0001",
+      "path": "doc-0001.html",
+      "hash": "sha256:527f26e02228b00da45a5921d4aec5639c295cd9dc2fba16252d4878bd90d1da",
+      "body_start": 51,
+      "body_end": 77,
+      "start": 51,
+      "end": 77,
+      "stacked_field_suspected": false
+    },
+    {
+      "field": "decision date",
+      "value": "2026-12-09.",
+      "quote": "Decision date: 2026-12-09.",
+      "source_id": "DOC-0002",
+      "path": "doc-0002.html",
+      "hash": "sha256:2abb4c8a1f12bb50d1f03c67272d372417816b5e06607ac7d8395468b5c96c46",
+      "body_start": 47,
+      "body_end": 73,
+      "start": 47,
+      "end": 73,
+      "stacked_field_suspected": false
+    }
+  ],
+  "truth_verified": false
+}

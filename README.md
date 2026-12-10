@@ -82,7 +82,7 @@ tool, game or method and adopt as much or as little as needed, with each
 component’s documented prerequisites. Combined MPLPB demonstrates the full
 system being used to build and maintain MPLPB under human direction.
 Names and illustrations are memory aids; every named entry is paired with
-its literal function. [User Comfort Map and engineering choices](docs/USER_COMFORT_MAP.md). [What is the product?](handoff/M_MODULARITY_IS_THE_PRODUCT.md) · [Product definition JSON](.well-known/product.json).
+its literal function. [User Comfort Map and engineering choices](docs/USER_COMFORT_MAP.md). [Arachne: source-to-question mapping](docs/ARACHNE.md). [What is the product?](handoff/M_MODULARITY_IS_THE_PRODUCT.md) · [Product definition JSON](.well-known/product.json).
 
 <a href="https://nabu-observation-index.games-inc-5395.chatgpt.site/"><img src="docs/assets/nabu-tablet.webp" alt="Cuneiform tablet illustration for Nabu" width="440"></a>
 

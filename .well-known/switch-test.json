@@ -1,0 +1,29 @@
+{
+  "schema": "switch-component-v1",
+  "name": "Switch Test/API",
+  "literal_function": "Frozen replay and independent state readback",
+  "artifact_type": "local native-compatible benchmark runner and JSON-lines API",
+  "entry_points": {
+    "cli": "python tools/switch_test.py --source CHECKOUT --output NEW_DIRECTORY --contract CONTRACT",
+    "python": "tools.switch_test.run",
+    "local_json_lines": "python tools/switch_test.py --stdio"
+  },
+  "contracts": {
+    "original-v1": "10/11; original automatic-retirement failure retained",
+    "held-candidate-v2": "11/11 authored replay; review-notice requirement, not retirement"
+  },
+  "prerequisites": [
+    "Complete pinned source checkout",
+    "Python",
+    "Native-compatible CLI and local WorkStore interface",
+    "New output directory outside source"
+  ],
+  "limits": [
+    "Public authored fixtures, no independent or air-gap qualification",
+    "No arbitrary vendor REST/container adapter",
+    "No remote listener or grant of execution authority"
+  ],
+  "documentation": "docs/SWITCH_TEST.md",
+  "status": "implemented_in_this_source_revision",
+  "publication": "Follow exact tested source, CI and merge receipts separately."
+}

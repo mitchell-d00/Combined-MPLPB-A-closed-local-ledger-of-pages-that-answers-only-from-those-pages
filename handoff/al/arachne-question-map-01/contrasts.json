@@ -1,0 +1,10 @@
+{
+  "question": "What time does Copper Signal Tower open?",
+  "name": "Copper Signal Tower",
+  "expected": "06:45",
+  "positive_separators": [". ", ".", "; ", ";\t", ".\n"],
+  "positive_body_lengths": [0, 1300, 19000],
+  "negative_cases": ["different entity", "two named entities", "conflicting clocks", "negated clock", "conditional clock", "quoted source", "reported source", "no explicit delimiters", "missing clock", "source changed", "restricted profile", "one witness slot"],
+  "date_positives": ["2024-02-28.", "March 1, 2024.", "2026-12-01."],
+  "date_negatives": ["2026-02-29.", "about 2026-12-01.", "2026-12-01. 2026-12-09.", "2026.", "2026-12-01T09:00:00."]
+}
