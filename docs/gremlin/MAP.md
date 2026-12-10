@@ -17,7 +17,7 @@ Tracks 79080 paths; components can overlap. File counts are not test counts.
 | `al-notes` | project | coordination only | 162 |
 | `apollo-01` | project, data, experiment | lab-only | 19 |
 | `applications` | product, project | released interfaces | 563 |
-| `arachne-question-map` | product, project | implemented candidate; CI and release separate | 159 |
+| `arachne-question-map` | product, project | native component in this source; exact CI/merge receipts separate | 159 |
 | `ares-01` | project, data, experiment | lab-only | 19 |
 | `argus-pr-watch` | project, experiment | lab-only | 7 |
 | `browser-runtime` | product, project | released shared build | 11 |
