@@ -4,8 +4,8 @@ Last reviewed: 2026-12-10.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `54d42a2c180310b6e7856fe961a63fb670b3b104` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `d0ba7c6ce5e9b0cc683222d7037e0e8ecfecebefbd9b7caf925edc483ac14771`.
+Base commit: `6f6589562f72b5ac28252cae60603d944a0ee121` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `9867903d8d541c3d729249ffa2708c9d47a3f6ea0a08e9e9aa4d553b38475ba5`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,38 +15,34 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Pass the test and ship I meant to say. Once Arachne passes as a shipped product and mplpb passes the test I built offer it as a test for others to run on their stuff if they want or to test mplpb with pins to see how it passes each bench. Give Arachne, Switch Test/API and Calendar Calculator a space in nabu once they ship. Mitchell then directed: approved vs held should be checked vs held and why then noted on approved as a held candidate. Test it see if we get11/11 note errors note fixes once done push merge put all3on Nabu with clay tablets.
+The34 in B-Tests I want to pass all34; Combined MPLPB/Nabu/B-Tests answer in code to each. Clarified target:34 native-code acceptance contracts, with original research requirements and unrun studies reported separately.
 
 ### Implemented scope
 
-- Implement bounded byte-preserving Arachne mapping through CLI, Python and local MCP; reuse native source and authority checks.
-- Repair finite inline fields and complete date sentence punctuation without source reformatting or budget increases.
-- Retain prospective freezes, initial errors, wrong partial-name outputs, corrections and original benchmark oracle.
-- Reserve three separate Nabu entries after actual individual ship receipts; no premature release listing.
-- Add native-verified Approved/Held review-candidate annotations with both pins, stated/missing reason and explicit chronology.
-- Expose Switch native-compatible replay through CLI, Python and local JSON-lines API; retain original10/11 beside revised11/11.
-- Add standalone Calendar Calculator guide/discovery, and prepare three Nabu cards/tablets for post-merge publication.
-- Preserve initial hosted status-snapshot failure; explicitly record the reviewed current snapshot.
+- Freeze neutral34-family native matrix before runtime repair; preserve original catalogue and supplied baseline archive.
+- Repair streaming hashing, coarse-timestamp artifact stability and declared Python3.8 compatibility without case-specific runtime rules.
+- Add bounded numerical/reference cost and local-byte edition audit; execute real reader/work/graph controls.
+- Publish native code, frozen results and repeatable driver in scoped draft PRs in Combined and B-Tests.
 
 ### Validation recorded
 
-- Original-v1 remains10/11; separately versioned owner-directed held-candidate-v2 passes11/11 with independent raw-file readback.
-- Notice9/9 controls; final61focused tests and48official SDK checks passed.
-- Local2044-test suite passed with2skips before subsequent CLI exit-code correction; final exact-head full CI remains separate.
-- Switch first CLI failure exited0 despite a FAIL. Corrected CLI exits1 on any failed case; all4replay/API tests pass.
-- Nabu14tests and78/78artwork/profile checks pass locally; release pins and publication follow repository qualification.
+- First native matrix29/34; first repaired3.8matrix33/34 retained.
+- Development3.10/3.12 matrices34/34 (127 invocations with overlap); final committed replay separate.
+- Installed-wheel corrected smokes pass on3.8,3.10,3.12; harness input mistakes preserved.
+- 11 audit/runner controls pass; repaired graph17/17 on3.8.
 
 ### Limitations and blocked checks
 
-- Original automatic-retirement requirement remains failed; a held candidate is not a retirement or execution grant.
-- Switch reference requires a native-compatible CLI/WorkStore source; no arbitrary vendor REST/container adapter, independent blinding or air-gap qualification.
-- Exact final hosted CI, merge and site publication have separate receipts. All previous holds remain.
+- Original research protocols not executed; no independent/model/human/device trials.
+- T33 native inspection graph does not implement canonical typed-edge synchronization across three independent views.
+- Two artifact reads are bounded observations, not a lock or permanent truth guarantee.
+- Exact committed qualification and hosted CI remain pending at this candidate; existing holds unchanged.
 
 ### Next steps
 
-- Verify supplemental archive and corrected exact-head required CI.
-- Merge only after qualifying checks; deploy and verify live receipt separately.
-- Publish the three separate Nabu cards/tablets with merged source pins, both benchmark scores, entry points and limits.
+- Freeze candidate source, replay from extracted tracked runtime ZIP and run final native34 matrix.
+- Review final full regressions, exact-head CI and evidence integrity.
+- Return scoped draft links and verified evidence; no merge/release/deploy or held-study restart.
 
 ## Use this ZIP in your repository
 

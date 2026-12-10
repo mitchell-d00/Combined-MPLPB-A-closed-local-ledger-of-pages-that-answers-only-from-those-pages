@@ -7,6 +7,11 @@ Last reviewed: 2026-12-10.
 
 ## Current checkpoint · 2026-12-10
 
+**Native acceptance draft:** [34 native-code contracts](NATIVE_ACCEPTANCE_34.md)
+now map the B-Tests families to executable production controls. Development
+retests and first failures remain separate from final pinned qualification.
+Original research studies and existing holds are unchanged; this is not shipped.
+
 **Arachne, Switch Test/API and Calendar Calculator:** [Source-to-question mapping](ARACHNE.md) preserves original
 bytes, proposes finite question families/calendar plans and attaches native-verified
 Approved/Held review notices. [Switch Test/API](SWITCH_TEST.md) retains the original

@@ -20,7 +20,7 @@ _NO_COOK = {"no cook", "no cooking", "no-cook"}
 
 def parse(question):
     """Fully consume a bounded request. Aliases select fields, never evidence."""
-    text = " ".join(question.strip().removesuffix("?").split())
+    text = " ".join((question.strip()[:-1] if question.strip().endswith("?") else question.strip()).split())
     if len(text) > 420:
         return None
     match = re.fullmatch(r"(?:which|list) records (?:where|match) (.+)", text, re.I)

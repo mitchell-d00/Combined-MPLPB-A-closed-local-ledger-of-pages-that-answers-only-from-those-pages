@@ -135,7 +135,7 @@ def prove(index, repository):
     if len(earlier) != 1:
         return 'erratum_earlier_source_unresolved', None
     old, version = earlier[0]
-    wording = withdrawn['wording'].removesuffix('.')
+    wording = (withdrawn['wording'][:-1] if withdrawn['wording'].endswith('.') else withdrawn['wording'])
     wording_pattern = re.compile(r'(?<!\w)' + re.escape(wording) + r'(?!\w)')
     wording_match = _unique(wording_pattern, old.body)
     limits = [match for match in _LIMIT.finditer(old.body)

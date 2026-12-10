@@ -153,7 +153,7 @@ def calendar_result(expression, children):
                     value=value, unit='days', calendar=_CALENDAR, mode=mode, steps=children)
     if op == 'relative_date':
         same_record = expression['anchor']['record_id'] == expression['relative']['record_id']
-        relative_label = labels[0].removesuffix('date') + 'relative date'
+        relative_label = (labels[0][:-4] if labels[0].endswith('date') else labels[0]) + 'relative date'
         days = _RELATIVE_DAYS.get(values[1].casefold())
         if not same_record or labels[1] != relative_label or days is None:
             return unresolved('The relative wording needs a supported literal and a matching declared date role on the same record.')

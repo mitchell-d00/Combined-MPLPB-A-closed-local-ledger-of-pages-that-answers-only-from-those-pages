@@ -1,4 +1,5 @@
 """One response policy for strict compatibility and opt-in model-assisted reading."""
+from __future__ import annotations
 import copy
 import re
 from pathlib import Path

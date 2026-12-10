@@ -1,10 +1,10 @@
 {
   "schema": "gremlin-map-v1",
   "reviewed_on": "2026-12-10",
-  "inspected_revision": "c8cdb454f4da7cc2c9e33b5885a14ab045c127f9",
+  "inspected_revision": "6f6589562f72b5ac28252cae60603d944a0ee121",
   "meaning": "Maintenance index. Links and impact hints confer no evidence, release status or authority.",
-  "tracked_paths": 79080,
-  "pathset_sha256": "2fbc94ec67e0b4480ea7ead61858c65da64e2a849a8fbe63d6516b6d2fc0bf0c",
+  "tracked_paths": 79319,
+  "pathset_sha256": "7381e93f816ca2a176cc8d6d6ca56f4bf7bcc2112d3b538fc6ae6ec04554272f",
   "ownership_index": "docs/departments/components.json",
   "evidence_index": "docs/results.json",
   "content_exclusions": [
@@ -224,7 +224,7 @@
       "note": "Separate module, entry point and prerequisites; no authority inferred from a catalog label. Original-v1 and held-candidate-v2 remain distinct.",
       "kind": "component",
       "tracked_files": 4,
-      "content_sha256": "e5cf5091ab4308a850df529c12150fa9625e5f9397ee9978059908683234722b"
+      "content_sha256": "cd1a5179608a44f8cf5e78d4f00f6e218a3240405a04ce80948dccf7621ff0d1"
     },
     {
       "id": "chatgitty-cast-hangout",
@@ -342,8 +342,8 @@
       "status": "mixed distribution and coordination",
       "note": "Ownership is not a minimal runtime/package manifest.",
       "paths": [],
-      "tracked_files": 1387,
-      "content_sha256": "62e036d7d9dd9218e09e0f9b0eeed4a89b678dcb280086c1af7e6509a070e1a2",
+      "tracked_files": 1390,
+      "content_sha256": "d60714dec7ff698fda184ea5afefbb9f11cabcb5b0c977dca1d47bbc1fdd5c73",
       "evidence": [
         {
           "path": "docs/departments/delivery-operations.md",
@@ -467,7 +467,7 @@
       "note": "Maintenance graph and change-review hints; no effect authority or exhaustive dependency claim.",
       "kind": "component",
       "tracked_files": 8,
-      "content_sha256": "f4185b19cb2edb2dbe185895d60fe5c6bcdec6717b431e52ec88735e06e9521b"
+      "content_sha256": "afed50227680c069f4e59e4c84454e0f039065b41a5540df803bf26d6c42f64c"
     },
     {
       "id": "handoff",
@@ -618,7 +618,7 @@
       "note": "Sorter interfaces and proposals share ownership; proposal links do not establish support.",
       "paths": [],
       "tracked_files": 123,
-      "content_sha256": "adacc786cc3e3aabab7297c1b95b9ff27442ae44fa24dcb382b73e6986e0781a",
+      "content_sha256": "63bdec13cebd69a685e1491f811ba1fb10a5131cecbdcae21e7d87f772bc584e",
       "evidence": [
         {
           "path": "docs/departments/intake-research.md",
@@ -645,6 +645,39 @@
           "sha256": "716e93f9cd6f6d68a5cbfdedcfe95aca1a3b06b7ff6ad6e40f578ed450e361ca"
         }
       ]
+    },
+    {
+      "id": "native-contracts-34",
+      "label": "34 native acceptance contracts and bounded byte audit",
+      "scopes": [
+        "product",
+        "project",
+        "experiment"
+      ],
+      "status": "draft native source; final pinned qualification separate",
+      "paths": [
+        "tools/native_contracts_34.py",
+        "mplpb_work/byte_audit.py",
+        "tests/test_native_acceptance.py",
+        "tests/test_native_contract_runner.py",
+        "evaluation/native-contracts-34",
+        "docs/NATIVE_ACCEPTANCE_34.md",
+        ".github/workflows/native-contracts-34.yml"
+      ],
+      "evidence": [
+        {
+          "path": "evaluation/native-contracts-34/RESULTS.md",
+          "sha256": "05114e9f144da7317b69785bff1daf5feab6b363a8d424fea6640640aa80a43e"
+        },
+        {
+          "path": "evaluation/native-contracts-34/contracts.json",
+          "sha256": "280fd0dd43eed1fc97ba7a5219f7e1297a01560bd5b69c387689c70f294c82d0"
+        }
+      ],
+      "note": "Native contracts only. Original research prerequisites, missing multi-view mechanism and all holds remain separate.",
+      "kind": "component",
+      "tracked_files": 239,
+      "content_sha256": "6eea3b5a256ece89b18f5b1a937b2ba5102ff12a7c0d4eb2b80cfd8b4a20671a"
     },
     {
       "id": "native-distribution",
@@ -727,7 +760,7 @@
       "note": "Interpretation, source proof, citations, checked partials and withholding.",
       "paths": [],
       "tracked_files": 68,
-      "content_sha256": "5df068c35cd7b983226bcec27ad5b527416f4d790a5987b50d3132080003107b",
+      "content_sha256": "5c11e13abe4c3060ca9685219f2f70fcfe95dc42608c3558a629bbfeaadfcbf7",
       "evidence": [
         {
           "path": "docs/departments/reader.md",
@@ -836,7 +869,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -873,7 +906,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -939,7 +972,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -974,7 +1007,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1005,7 +1038,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1047,7 +1080,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1078,7 +1111,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1110,7 +1143,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1143,7 +1176,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1177,7 +1210,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1220,7 +1253,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1252,7 +1285,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1285,7 +1318,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1315,7 +1348,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1398,7 +1431,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1429,11 +1462,11 @@
       "scope_from_index": "Project-maintenance map for components, typed links, data, experiments and revisit conditions; no reader or effect-support claim.",
       "status_from_index": "Nine local maintenance boundary tests passed after correcting a fixture-only missing department entry. Repository-scale and extracted-candidate checks recorded in the Gremlin PR report. Independent assessment and relay benefit NOT_RUN. Chronos first slice passed 12/12 frozen software controls and both clean-checkout bidirectional routes, with 49 focused preservation tests. Independent and human assessments remain NOT_RUN.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "680a3297559e562877263dda08300209c5f625467cbe7dac46145c47ec69ccc7",
+      "content_sha256": "c893fdb62ea9ae85b16892fa65bfcb305a7dfa7d6bc748c181f1e1a320edcbf5",
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1465,7 +1498,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1498,7 +1531,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1531,7 +1564,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1590,7 +1623,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1621,7 +1654,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1655,7 +1688,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1690,7 +1723,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1721,7 +1754,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1754,7 +1787,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1784,7 +1817,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1818,7 +1851,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1851,7 +1884,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1884,7 +1917,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1918,7 +1951,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1956,7 +1989,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -1990,7 +2023,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2022,7 +2055,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2064,7 +2097,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2097,7 +2130,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2130,7 +2163,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2161,7 +2194,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2199,7 +2232,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2236,7 +2269,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2270,7 +2303,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2303,7 +2336,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2341,7 +2374,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2384,7 +2417,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2414,7 +2447,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2445,7 +2478,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2486,7 +2519,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2517,7 +2550,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2552,7 +2585,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2584,7 +2617,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2614,7 +2647,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2625,6 +2658,40 @@
         "tools/browser_model_selection.py",
         "tools/browser_free_helper.py",
         "tools/build_ai_assets.py"
+      ]
+    },
+    {
+      "id": "study:native-contracts-34",
+      "kind": "study",
+      "label": "native-contracts-34",
+      "scopes": [
+        "data",
+        "experiment"
+      ],
+      "status": "indexed-evidence",
+      "paths": [
+        "evaluation/native-contracts-34"
+      ],
+      "tracked_files": 233,
+      "scope_from_index": "34 authored native acceptance adaptations with frozen selectors and separate original research prerequisites; no model/human/device study.",
+      "status_from_index": "First29/34 and Python3.8 first33/34 retained; repaired development3.10/3.12 34/34; final committed qualification separate.",
+      "status_authority": "docs/results.json; may describe a historical pin",
+      "content_sha256": "37bc759c91327c02ced431da5e2cc3f31ef7327670e2c6967cc103565d1b1fd1",
+      "evidence": [
+        {
+          "path": "docs/results.json",
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
+        }
+      ],
+      "tests": [
+        "tests/test_native_acceptance.py",
+        "tests/test_native_contract_runner.py",
+        "tests/test_source_archive_delta.py",
+        "tests/test_solo_research.py"
+      ],
+      "runners": [
+        "tools/native_contracts_34.py",
+        "mplpb_work/byte_audit.py"
       ]
     },
     {
@@ -2647,7 +2714,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2678,7 +2745,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2714,7 +2781,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2749,7 +2816,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2780,7 +2847,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2813,7 +2880,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2868,7 +2935,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2899,7 +2966,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2934,7 +3001,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -2967,7 +3034,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3004,7 +3071,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3036,7 +3103,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3070,7 +3137,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3104,7 +3171,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3135,7 +3202,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3166,7 +3233,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3188,15 +3255,15 @@
       "paths": [
         "evaluation"
       ],
-      "tracked_files": 76356,
+      "tracked_files": 76589,
       "scope_from_index": "Original frozen root benchmarks retain their labels and revision. The Primary Book Test generates separate quote controls and runs user-authored questions over pinned book excerpts.",
       "status_from_index": "Frozen benchmark results retain their scope. Primary Book Test batches have their own seeds, source receipts and case outcomes.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "b2d7d7a398eb869bcb23a2480a05e79ea9caa633a30a1d8f28695b9ff9cf66ed",
+      "content_sha256": "bbf0377d46de7a6228172c6f3a4d171e71e89df68febcf199287c3f476fb9646",
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3230,7 +3297,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3266,7 +3333,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3301,7 +3368,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3337,7 +3404,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3371,7 +3438,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3402,7 +3469,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3433,7 +3500,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3464,7 +3531,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3506,7 +3573,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3540,7 +3607,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "tests": [
@@ -3685,8 +3752,8 @@
       "status": "apparatus and historical evidence",
       "note": "A test path is not a passing or independent measurement.",
       "paths": [],
-      "tracked_files": 76921,
-      "content_sha256": "4517dfbc97cbc6ee302a4fc23efae8d1ee41ab9944f27fdcba03f9cdf9a06684",
+      "tracked_files": 77156,
+      "content_sha256": "8ed2206d793eb4eb644b61b87a84bd7ea21661108e3312881050eba41220845a",
       "evidence": [
         {
           "path": "docs/departments/testing-evaluation.md",
@@ -3705,8 +3772,8 @@
       "status": "mixed shipped interfaces",
       "note": "Covered dispatch, tasks, continuity and receipts; not universal control over writers.",
       "paths": [],
-      "tracked_files": 8,
-      "content_sha256": "2c34cffb7d7594c68d07979d408c62985e24fa8de93d8d1112cd7fcb45cb1d17",
+      "tracked_files": 9,
+      "content_sha256": "0671216a23fb5b57ade3823fa87a2bfa7824c2b833ba1c9c9d5f4824c3141fc8",
       "evidence": [
         {
           "path": "docs/departments/work-coordination.md",
@@ -3760,7 +3827,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -3773,7 +3840,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -3786,7 +3853,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -3799,7 +3866,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -3812,7 +3879,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -3825,7 +3892,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -3838,7 +3905,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -3851,7 +3918,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -3864,7 +3931,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -3877,7 +3944,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -3890,7 +3957,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -3903,7 +3970,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -3916,7 +3983,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -3929,7 +3996,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4174,7 +4241,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4187,7 +4254,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4200,7 +4267,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4213,7 +4280,20 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
+        }
+      ]
+    },
+    {
+      "from": "delivery-operations",
+      "to": "study:native-contracts-34",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "note": "Indexed coverage link, not a passed check.",
+      "evidence": [
+        {
+          "path": "docs/results.json",
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4226,7 +4306,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4239,7 +4319,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4252,7 +4332,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4512,7 +4592,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4525,7 +4605,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4538,7 +4618,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4551,7 +4631,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4564,7 +4644,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4577,7 +4657,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4590,7 +4670,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4603,7 +4683,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4616,7 +4696,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4629,7 +4709,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4642,7 +4722,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4655,7 +4735,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4668,7 +4748,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4681,7 +4761,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4694,7 +4774,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4707,7 +4787,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4720,7 +4800,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4733,7 +4813,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4746,7 +4826,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4759,7 +4839,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4783,6 +4863,19 @@
         }
       ],
       "note": "PR #1 fixes which successor can retire a predecessor. Preserve the invalid, unpinned and withdrawn source controls when extending eligibility-dependent lookup."
+    },
+    {
+      "from": "native-contracts-34",
+      "to": "testing-evaluation",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        {
+          "path": "docs/NATIVE_ACCEPTANCE_34.md",
+          "sha256": "5b9b7713e5b3b3cd48738047747ff1b83f030e2dca6cc6f9a6799174f2499635"
+        }
+      ],
+      "note": "Authored acceptance replay, not independent research qualification."
     },
     {
       "from": "native-distribution",
@@ -4831,7 +4924,7 @@
       "evidence": [
         {
           "path": "mplpb_answers/pipeline.py",
-          "sha256": "2741488254513f16d6106b06b9b1b9ceb7e3032a1ca03466f20d0fa010f69a8f"
+          "sha256": "809c9c99088d03fda0985a8af963943719153a371e811944e8f1742e74d9f579"
         }
       ],
       "note": "Reader obtains ledger state and provenance gates through existing imports."
@@ -4844,7 +4937,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "note": "Reader preservation and wording studies; retain original runtime pins and failures."
@@ -4857,7 +4950,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ],
       "note": "Attribution/scope studies and end-to-end answer contracts; fresh and consumed remain separate."
@@ -4871,7 +4964,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4884,7 +4977,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4897,7 +4990,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4910,7 +5003,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4923,7 +5016,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4936,7 +5029,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4949,7 +5042,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4962,7 +5055,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4975,7 +5068,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -4988,7 +5081,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5001,7 +5094,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5014,7 +5107,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5027,7 +5120,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5040,7 +5133,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5053,7 +5146,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5066,7 +5159,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5079,7 +5172,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5092,7 +5185,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5105,7 +5198,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5118,7 +5211,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5131,7 +5224,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5144,7 +5237,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5157,7 +5250,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5170,7 +5263,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5183,7 +5276,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5196,7 +5289,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5209,7 +5302,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5222,7 +5315,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5235,7 +5328,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5248,7 +5341,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5261,7 +5354,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5274,7 +5367,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5287,7 +5380,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5300,7 +5393,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5313,7 +5406,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5326,7 +5419,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5339,7 +5432,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5352,7 +5445,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5365,7 +5458,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5378,7 +5471,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5391,7 +5484,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5404,7 +5497,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5417,7 +5510,20 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
+        }
+      ]
+    },
+    {
+      "from": "reader",
+      "to": "study:native-contracts-34",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "note": "Indexed coverage link, not a passed check.",
+      "evidence": [
+        {
+          "path": "docs/results.json",
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5430,7 +5536,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5443,7 +5549,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5456,7 +5562,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5469,7 +5575,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5482,7 +5588,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5495,7 +5601,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5508,7 +5614,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5521,7 +5627,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5534,7 +5640,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5568,7 +5674,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5581,7 +5687,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5594,7 +5700,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5607,7 +5713,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5620,7 +5726,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5633,7 +5739,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5646,7 +5752,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5680,7 +5786,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5693,7 +5799,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5706,7 +5812,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5719,7 +5825,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5732,7 +5838,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -5745,7 +5851,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -6243,7 +6349,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -6256,7 +6362,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -6269,7 +6375,20 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
+        }
+      ]
+    },
+    {
+      "from": "work-coordination",
+      "to": "study:native-contracts-34",
+      "kind": "tested_by",
+      "basis": "documentation",
+      "note": "Indexed coverage link, not a passed check.",
+      "evidence": [
+        {
+          "path": "docs/results.json",
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -6282,7 +6401,7 @@
       "evidence": [
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         }
       ]
     },
@@ -6622,7 +6741,7 @@
         },
         {
           "path": "docs/results.json",
-          "sha256": "fe802b63dd04f48b58651f21e4c17fe2599c2dade4cc71e854c857293b888d7b"
+          "sha256": "ab25ff3f69553d756ce7a293856d5803045bb954c4f4761d129a51f57a745624"
         },
         {
           "path": "evaluation/archival-inspection/frus-correspondence-01/PROTOCOL.md",

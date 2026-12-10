@@ -73,7 +73,7 @@ def wording_shapes(question):
     surface = question.strip().replace('’', "'")
     if not re.fullmatch(r"[A-Za-z0-9' 	]+\??", surface):
         return []
-    wording = ' '.join(surface.removesuffix('?').lower().split())
+    wording = ' '.join((surface[:-1] if surface.endswith('?') else surface).lower().split())
     matches = []
     for fields, rule, template in WORDING_FORMS:
         pattern = re.escape(template).replace(re.escape('{entity}'), r'([a-z0-9 ]{1,240}?)')

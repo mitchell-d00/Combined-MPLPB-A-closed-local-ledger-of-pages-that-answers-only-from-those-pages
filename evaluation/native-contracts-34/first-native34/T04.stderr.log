@@ -1,0 +1,14 @@
+test_reference_whole_cost (tests.test_native_acceptance.NativeAcceptanceTests.test_reference_whole_cost) ... ERROR
+
+======================================================================
+ERROR: test_reference_whole_cost (tests.test_native_acceptance.NativeAcceptanceTests.test_reference_whole_cost)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_native_acceptance.py", line 65, in test_reference_whole_cost
+    from mplpb_work.byte_audit import reference_cost, AuditError
+ModuleNotFoundError: No module named 'mplpb_work.byte_audit'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

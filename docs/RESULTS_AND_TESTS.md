@@ -2,6 +2,11 @@
 
 Last reviewed: 2026-12-10.
 
+[34 native acceptance contracts](../evaluation/native-contracts-34/RESULTS.md)
+retain the supplied Python 3.10 failure, first 29/34 matrix and separate repairs.
+The [replay guide](NATIVE_ACCEPTANCE_34.md) states the native contracts and original
+unrun research requirements separately. Exact committed qualification follows.
+
 [Approved/Held notice supplement](../handoff/al/arachne-held-notices-01/REPORT.md):
 original-v1 remains10/11; separately versioned held-candidate-v2 passes11/11.
 Nine notice controls and four replay/API controls pass. Local2044-test suite

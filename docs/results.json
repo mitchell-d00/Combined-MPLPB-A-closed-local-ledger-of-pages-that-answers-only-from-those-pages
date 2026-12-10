@@ -4717,6 +4717,31 @@
         "reader",
         "applications"
       ]
+    },
+    {
+      "family": "native-contracts-34",
+      "artifacts": "evaluation/native-contracts-34",
+      "tests": [
+        "tests/test_native_acceptance.py",
+        "tests/test_native_contract_runner.py",
+        "tests/test_source_archive_delta.py",
+        "tests/test_solo_research.py"
+      ],
+      "runners": [
+        "tools/native_contracts_34.py",
+        "mplpb_work/byte_audit.py"
+      ],
+      "reports": [
+        "evaluation/native-contracts-34/RESULTS.md"
+      ],
+      "scope": "34 authored native acceptance adaptations with frozen selectors and separate original research prerequisites; no model/human/device study.",
+      "measurement_status": "First29/34 and Python3.8 first33/34 retained; repaired development3.10/3.12 34/34; final committed qualification separate.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "work-coordination",
+        "delivery-operations"
+      ]
     }
   ],
   "experimental_track": {

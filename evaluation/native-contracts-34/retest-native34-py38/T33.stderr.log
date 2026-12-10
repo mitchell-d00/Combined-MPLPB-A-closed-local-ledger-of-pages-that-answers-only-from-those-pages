@@ -1,0 +1,64 @@
+test_read_after_write_advances_existing_lookup_to_investigate (tests.test_experience_graph.ExperienceGraphTests) ... ERROR
+test_sqlite_serializes_concurrent_passes (tests.test_experience_graph.ExperienceGraphTests) ... ERROR
+test_concurrent_strict_queries_share_one_current_version (tests.test_experience_graph.ExperienceGraphTests) ... FAIL
+test_fabricated_graph_text_cannot_become_proof (tests.test_experience_graph.ExperienceGraphTests) ... ERROR
+test_changed_source_prevents_reuse_even_if_strict_outcome_matches (tests.test_experience_graph.ExperienceGraphTests) ... ERROR
+
+======================================================================
+ERROR: test_read_after_write_advances_existing_lookup_to_investigate (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 40, in test_read_after_write_advances_existing_lookup_to_investigate
+    self.assertEqual(first['inspection']['path'], 'lookup')
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+ERROR: test_sqlite_serializes_concurrent_passes (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 184, in test_sqlite_serializes_concurrent_passes
+    ids = list(pool.map(record, range(8)))
+  File "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/concurrent/futures/_base.py", line 619, in result_iterator
+    yield fs.pop().result()
+  File "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/concurrent/futures/_base.py", line 437, in result
+    return self.__get_result()
+  File "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/concurrent/futures/_base.py", line 389, in __get_result
+    raise self._exception
+  File "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/concurrent/futures/thread.py", line 57, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 182, in record
+    return append(self.graph, 'scope', 'state', None, [], None, {'nodes': [], 'edges': []})
+  File "/workspace/al-9b-conversation-review/mplpb_answers/experience_graph.py", line 159, in append
+    flag_sets = [component.get('flags') for component in _components(graph).values()]
+  File "/workspace/al-9b-conversation-review/mplpb_answers/experience_graph.py", line 235, in _components
+    return nodes | edges
+TypeError: unsupported operand type(s) for |: 'dict' and 'dict'
+
+======================================================================
+ERROR: test_fabricated_graph_text_cannot_become_proof (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 106, in test_fabricated_graph_text_cannot_become_proof
+    (json.dumps({'proof': 'The operation happened.'}), first['flag_sync']['pass_id']))
+KeyError: 'pass_id'
+
+======================================================================
+ERROR: test_changed_source_prevents_reuse_even_if_strict_outcome_matches (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 66, in test_changed_source_prevents_reuse_even_if_strict_outcome_matches
+    self.assertEqual(second['inspection']['path'], 'lookup')
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+FAIL: test_concurrent_strict_queries_share_one_current_version (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 193, in test_concurrent_strict_queries_share_one_current_version
+    self.assertTrue(all(result.contract['answer_supported'] for result in results))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.207s
+
+FAILED (failures=1, errors=4)
