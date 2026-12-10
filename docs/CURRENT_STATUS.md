@@ -1,11 +1,22 @@
 # Current implementation and evidence status
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-10.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
 
-## Current checkpoint · 2026-12-09
+## Current checkpoint · 2026-12-10
+
+**Arachne candidate:** [Source-to-question mapping](ARACHNE.md) is implemented in this
+branch, not a release receipt. It preserves original bytes, proposes finite question
+families and calendar plans, and leaves support/authority to native verification.
+The [qualification report](../handoff/al/arachne-question-map-01/REPORT.md) retains
+all first failures, a final local suite of 2,032 tests (two skipped), and the unchanged
+four-gate diagnostic's **10/11**, with automatic retirement still failed. Hosted
+exact-head CI, merge and deployment are separate. The [Nabu ship queue](NABU_SHIP_QUEUE.json)
+reserves distinct entries for Arachne, Switch Test/API and Calendar Calculator
+only after their individual release evidence exists. The external benchmark offer
+also waits for the unchanged required benchmark to pass.
 
 The ledger and strict reader are components of Combined MPLPB / Nabu, not the whole product. Nabu is the modular catalog/user guide; Combined MPLPB demonstrates the integrated system being used to build and maintain itself.
 

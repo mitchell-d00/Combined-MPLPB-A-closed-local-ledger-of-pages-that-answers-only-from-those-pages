@@ -1,6 +1,13 @@
 # Results and their tests
 
-Last reviewed: 2026-12-08.
+Last reviewed: 2026-12-10.
+
+[Arachne question-map-01](../handoff/al/arachne-question-map-01/REPORT.md):
+143 focused tests, 48 SDK checks and the final local 2,032-test suite (two skipped)
+passed. The unchanged authored four-gate diagnostic improved 9/11 → 10/11; automatic
+retirement remains failed. First new contrast and partial-name failures are retained
+beside corrections. This is source qualification, not independent certification,
+merge or deployment. [Reproduction](../handoff/al/arachne-question-map-01/replay_candidate.py).
 
 [Casting9B collection backup/restore](../handoff/betty/casting-9b-01/RESULTS.md): first native22/24 retained; separate corrected25/25 and actual separate-context offline UI transfer passed. The ordinary-color-question reader miss remains. Global chats/workspaces excluded. Hosted required CI is a separate exact-head receipt; no Journey10, merge or release implied. Older sections keep their original scope and were not rerun by this update.
 

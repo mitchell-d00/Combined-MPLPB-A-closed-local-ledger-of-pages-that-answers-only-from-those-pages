@@ -1,7 +1,7 @@
 {
   "schema": "gremlin-registry-v1",
   "reviewed_on": "2026-12-10",
-  "inspected_revision": "22a976d9ae47598da280f4c697768ccc466a638a",
+  "inspected_revision": "c8cdb454f4da7cc2c9e33b5885a14ab045c127f9",
   "departments": {
     "reader": {
       "label": "Deterministic reader",
@@ -507,7 +507,7 @@
     },
     {
       "id": "shamash",
-      "label": "Shamash · Read the Ledger",
+      "label": "Shamash \u00b7 Read the Ledger",
       "scopes": [
         "product",
         "project"
@@ -581,6 +581,28 @@
         "handoff/IMP_TICKER.json"
       ],
       "note": "Separate append-only public feed publishes explicit turn receipts. Browser refresh lag and unreported sessions remain distinct. Blind input is excluded before preparation."
+    },
+    {
+      "id": "arachne-question-map",
+      "label": "Arachne source-to-question mapper",
+      "scopes": [
+        "product",
+        "project"
+      ],
+      "status": "implemented candidate; CI and release separate",
+      "paths": [
+        "mplpb_answers/arachne.py",
+        "docs/ARACHNE.md",
+        ".well-known/arachne.json",
+        "tests/test_arachne.py",
+        "tests/test_arachne_boundaries.py",
+        "handoff/al/arachne-question-map-01"
+      ],
+      "evidence": [
+        "docs/ARACHNE.md",
+        "handoff/al/arachne-question-map-01/REPORT.md"
+      ],
+      "note": "Finite source-location and question proposals; no answer support, truth, source mutation or execution authority. Original automatic-retirement diagnostic remains failed."
     }
   ],
   "relations": [

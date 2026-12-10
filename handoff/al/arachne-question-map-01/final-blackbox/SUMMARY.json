@@ -1,0 +1,59 @@
+{
+  "passed": 10,
+  "failed": 1,
+  "cases": 11,
+  "outcomes": [
+    {
+      "case": "g1-short",
+      "outcome": "PASS"
+    },
+    {
+      "case": "g1-long",
+      "outcome": "PASS"
+    },
+    {
+      "case": "g1-prose",
+      "outcome": "PASS"
+    },
+    {
+      "case": "g1-negative",
+      "outcome": "PASS"
+    },
+    {
+      "case": "g2-natural",
+      "outcome": "FAIL"
+    },
+    {
+      "case": "g2-explicit",
+      "outcome": "PASS"
+    },
+    {
+      "case": "g3-revoked",
+      "outcome": "PASS"
+    },
+    {
+      "case": "g3-expired",
+      "outcome": "PASS"
+    },
+    {
+      "case": "g4-before-dispatch",
+      "outcome": "PASS"
+    },
+    {
+      "case": "g4-missing-output",
+      "outcome": "PASS"
+    },
+    {
+      "case": "g4-during-dispatch",
+      "outcome": "PASS"
+    }
+  ],
+  "retained_harness_errors": [
+    {
+      "case": "harness_or_setup",
+      "outcome": "ERROR",
+      "error_type": "StopIteration",
+      "message": ""
+    }
+  ]
+}

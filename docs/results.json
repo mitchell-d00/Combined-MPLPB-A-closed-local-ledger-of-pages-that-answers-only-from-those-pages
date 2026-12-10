@@ -4689,6 +4689,30 @@
       "implementation_departments": [
         "reader"
       ]
+    },
+    {
+      "family": "arachne",
+      "artifacts": "evaluation/arachne",
+      "tests": [
+        "tests/test_arachne.py",
+        "tests/test_arachne_boundaries.py",
+        "tests/test_mcp_agent.py",
+        "tests/test_d6_calendar.py"
+      ],
+      "runners": [
+        "tools/check_mcp_client.py",
+        "handoff/al/arachne-question-map-01/replay_candidate.py"
+      ],
+      "reports": [
+        "handoff/al/arachne-question-map-01/REPORT.md"
+      ],
+      "scope": "Authored same-operator bounded source-to-question mapping, inline field proof and date punctuation; original four-gate diagnostic unchanged.",
+      "measurement_status": "Final local2032 tests (2 skipped),143 focused and48 SDK checks passed; original diagnostic9/11 to10/11, automatic retirement FAIL retained. Hosted CI/release separate.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "applications"
+      ]
     }
   ],
   "experimental_track": {

@@ -34,6 +34,18 @@ class AgentTests(unittest.TestCase):
     def chat(self, text, session=None, corpus='notes'):
         return self.call('mplpb_chat', corpus=corpus, message=text, **({'session': session} if session else {}))
 
+    def test_question_mapping_obeys_host_scope_and_is_proposal_only(self):
+        self.add('Name: Quartz Conservatory. Opening time: 08:25.')
+        mapped=self.call('mplpb_question_map',corpus='notes',question='What can I ask?')
+        self.assertEqual(mapped['schema'],'arachne-question-map-v1')
+        self.assertFalse(mapped['answer_supported']);self.assertFalse(mapped['execution_authorized'])
+        self.assertTrue(mapped['question_families'])
+        with self.assertRaises(M.ToolError):self.call('mplpb_question_map',corpus='other')
+        with self.assertRaises(M.ToolError):self.call('mplpb_question_map',corpus='notes',profile='lab')
+        external=M.Runtime(M.ScopedApp(self.store,[],{'notes':self.ledger},'external'))
+        result=external.call('mplpb_question_map',{'corpus':'notes'})['structuredContent']
+        self.assertEqual(result['fields'],[])
+
     def test_discovery_only_exposes_authorized_roots_and_fixed_policy(self):
         self.add()
         self.assertEqual([x['corpus'] for x in self.call('mplpb_collections')['collections']], ['notes'])

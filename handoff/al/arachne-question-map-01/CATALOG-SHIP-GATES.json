@@ -1,0 +1,22 @@
+{
+  "instruction": "Give Arachne, Switch Test/API and Calendar Calculator a space in Nabu once they ship.",
+  "entries": [
+    {
+      "name": "Arachne",
+      "function": "Source-to-question mapper",
+      "status": "implementation and qualification in progress; no published release claim"
+    },
+    {
+      "name": "Switch Test/API",
+      "function": "Frozen tests and independent state readback",
+      "status": "local diagnostic prototype; generic adapter/API qualification not yet shipped"
+    },
+    {
+      "name": "Calendar Calculator",
+      "function": "Source-bound date arithmetic",
+      "status": "existing native D6 component; separate catalog entry follows its release/evidence reconciliation"
+    }
+  ],
+  "publication_rule": "List each component after its actual ship receipt with independent entry point, prerequisites, evidence pins and limits. Do not conflate a candidate with release.",
+  "external_benchmark_offer_rule": "Wait until Arachne qualifies as shipped and MPLPB passes the unchanged required benchmark; preserve earlier failures and retests."
+}

@@ -85,10 +85,11 @@ def named_fields(frame, record, label, *, exact_offsets=False):
     # Explicit body fields need not be the document's initial header. Inspect
     # every occurrence so a narrative prefix cannot hide competing evidence.
     # This does not grant later fields global record-identity/header authority.
-    fields=[{'field':field_name(m[1]),'value':m[2].strip(),'quote':m[0],
-             'body_start':m.start(),'body_end':m.end(),
-             'stacked_field_suspected':bool(STACKED_LABEL.search(m[2]))}
-            for m in FIELD_LINE.finditer(body)]
+    from .arachne import source_fields
+    try:
+        fields=source_fields(body)
+    except ValueError:
+        return None
     names = [f for f in fields if f['field'] == 'name']
     if label == 'admission hours':
         values_for_field = [
@@ -113,6 +114,7 @@ def named_fields(frame, record, label, *, exact_offsets=False):
                 'reason': f'Relevant {label.replace("opening time", "opening-time")} fields have unresolved entity binding, scope or value.'}
     if ({normalize(f['value']) for f in names}!={frame.entity}
         or any(f.get('stacked_field_suspected') for f in chosen)
+        or any(not f.get('complete',True) for f in chosen)
         or any(not unscoped(record,body,f['body_start'],f['body_end']) for f in chosen)):
         return unresolved_fields()
     if label == 'admission hours' and any(f['denial'] for f in values_for_field):

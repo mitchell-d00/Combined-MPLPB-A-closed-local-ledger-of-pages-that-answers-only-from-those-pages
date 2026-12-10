@@ -53,7 +53,8 @@
     "eleos": "docs/eleos/README.md",
     "system_review": ".well-known/system-review.json",
     "review_guide": "docs/SYSTEM_REVIEW.md",
-    "product": ".well-known/product.json"
+    "product": ".well-known/product.json",
+    "arachne": ".well-known/arachne.json"
   },
   "charon": {
     "label": "Charon — Orient a new session / recover role and working state",
@@ -775,5 +776,42 @@
     "scope": "one source collection; global chats/workspaces excluded",
     "integrity": "checksums, not authentication or truth",
     "collisions": "refuse ID or exact name; never overwrite"
+  },
+  "arachne": {
+    "schema": "arachne-component-v1",
+    "name": "Arachne",
+    "literal_function": "Source-to-question mapper",
+    "artifact_type": "bounded native source/query planning component",
+    "status": "implemented_in_this_source_revision",
+    "module": "mplpb_answers.arachne",
+    "response_schema": "arachne-question-map-v1",
+    "entry_points": {
+      "cli": "mplpb-combined question-map LEDGER --question QUESTION",
+      "python": "mplpb_answers.arachne.question_map",
+      "mcp": "mplpb_question_map"
+    },
+    "prerequisites": [
+      "Local sealed ledger",
+      "Host-authorized collection and delivery profile",
+      "Fresh eligible sources",
+      "Caller inspection of proposed roles and native verification before an answer"
+    ],
+    "behavior": [
+      "Overlapping bounded source inspection without adding whitespace or reformatting source bytes",
+      "Exact source IDs, revision hashes and body/UTF-8 coordinates",
+      "On-demand finite question-family and typed-plan assembly",
+      "Source-bound date roles kept distinct from version ancestry and authority"
+    ],
+    "answer_supported": false,
+    "truth_verified": false,
+    "execution_authorized": false,
+    "limits": [
+      "Proposals do not establish answers, source truth, grants or supersession",
+      "Not all language forms are supported",
+      "Original automatic-cancellation benchmark remains failed; date order alone does not authorize retirement",
+      "No new browser method or hosted service is advertised"
+    ],
+    "documentation": "docs/ARACHNE.md",
+    "publication": "Follow the exact source revision, CI, merge and deployment receipts separately; a component listing is not a release receipt."
   }
 }

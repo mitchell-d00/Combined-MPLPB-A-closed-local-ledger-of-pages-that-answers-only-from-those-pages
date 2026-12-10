@@ -1,0 +1,53 @@
+test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities (tests.test_arachne_boundaries.ArachneBoundaryTests.test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities) ... 
+  test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities (tests.test_arachne_boundaries.ArachneBoundaryTests.test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities) (declared='Dr. River Lantern Hall') ... FAIL
+  test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities (tests.test_arachne_boundaries.ArachneBoundaryTests.test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities) (declared='River St. Lantern Hall') ... FAIL
+  test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities (tests.test_arachne_boundaries.ArachneBoundaryTests.test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities) (declared='A. River Lantern Hall') ... FAIL
+  test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities (tests.test_arachne_boundaries.ArachneBoundaryTests.test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities) (declared='Node.js Archive') ... FAIL
+  test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities (tests.test_arachne_boundaries.ArachneBoundaryTests.test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities) (declared='Sector 3.2 Signal Hall') ... FAIL
+test_long_counter_field_is_not_silently_dropped (tests.test_arachne_boundaries.ArachneBoundaryTests.test_long_counter_field_is_not_silently_dropped) ... ok
+test_unmatched_inspection_question_still_maps_eligible_sources (tests.test_arachne_boundaries.ArachneBoundaryTests.test_unmatched_inspection_question_still_maps_eligible_sources) ... ok
+
+======================================================================
+FAIL: test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities (tests.test_arachne_boundaries.ArachneBoundaryTests.test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities) (declared='Dr. River Lantern Hall')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne_boundaries.py", line 26, in test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities
+    self.assertFalse(answer_query(root,'What time does '+fragment+' open?').contract['answer_supported'])
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities (tests.test_arachne_boundaries.ArachneBoundaryTests.test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities) (declared='River St. Lantern Hall')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne_boundaries.py", line 26, in test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities
+    self.assertFalse(answer_query(root,'What time does '+fragment+' open?').contract['answer_supported'])
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities (tests.test_arachne_boundaries.ArachneBoundaryTests.test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities) (declared='A. River Lantern Hall')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne_boundaries.py", line 26, in test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities
+    self.assertFalse(answer_query(root,'What time does '+fragment+' open?').contract['answer_supported'])
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities (tests.test_arachne_boundaries.ArachneBoundaryTests.test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities) (declared='Node.js Archive')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne_boundaries.py", line 26, in test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities
+    self.assertFalse(answer_query(root,'What time does '+fragment+' open?').contract['answer_supported'])
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities (tests.test_arachne_boundaries.ArachneBoundaryTests.test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities) (declared='Sector 3.2 Signal Hall')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne_boundaries.py", line 26, in test_inline_name_abbreviations_and_decimal_fragments_do_not_become_entities
+    self.assertFalse(answer_query(root,'What time does '+fragment+' open?').contract['answer_supported'])
+AssertionError: True is not false
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.130s
+
+FAILED (failures=5)
