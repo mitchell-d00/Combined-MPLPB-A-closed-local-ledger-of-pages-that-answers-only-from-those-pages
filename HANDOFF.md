@@ -4,8 +4,8 @@ Last reviewed: 2026-12-10.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c4e1d19e5bdd8bd4667a1d8b3e8063256cdf6e9a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `0ed9f6e8839412cf373c00b59970a126e375e7b2b6af765cbbae4351d961dda6`.
+Base commit: `22a976d9ae47598da280f4c697768ccc466a638a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `ed4a6dedc61e380edc7d74bacdfee6c6e619fee72e7b15339cfc65bc48584d96`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -27,6 +27,7 @@ The only optional refinement would be a single short field in the machine-readab
 - Put the product statement before research-specific wording in README and the AI index without changing the executable quickstart.
 - Add canonical .well-known/product.json and matching short product and complete product_definition fields in the repository agent manifest.
 - Nabu Site has a separate matching human card, product endpoint, system discovery and Nabu.product() accessor; publication is tracked separately.
+- Refresh the reviewed Gremlin map after the first exact-head CI freshness failure; preserve its hosted log and first evidence ZIP.
 
 ### Validation recorded
 
@@ -36,6 +37,8 @@ The only optional refinement would be a single short field in the machine-readab
 - Documentation audit passed:1696 classified documents and72 evaluation families; historical/vendor hashes preserved.
 - Evidence ZIP passed CRC, exact11-member inventory and all10 payload-member SHA-256 checks.
 - Nabu Site version56 deployed successfully from source a0546c234f8980f7393debfd0af50dc3e87f732d; native Sites deployment receipt is separate from repository CI.
+- First full-source archive passed CRC and extraction; extracted handoff, documentation audit and10 unit checks passed. The first unsupported --root invocation is recorded separately.
+- Gremlin9/9 boundary tests passed locally; first hosted freshness failure is preserved at head22a976d9ae47598da280f4c697768ccc466a638a and workflow48508518265.
 
 ### Limitations and blocked checks
 
