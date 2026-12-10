@@ -153,7 +153,8 @@ def make_questions(seed, sources):
 
 
 def prepare(inputs, custody, seed, count):
-    if inputs.resolve().is_relative_to(custody.resolve()) or custody.resolve().is_relative_to(inputs.resolve()):
+    source, held = inputs.resolve(), custody.resolve()
+    if held in (source, *source.parents) or source in (held, *held.parents):
         raise ValueError('Input and custodian directories must be separate')
     if inputs.exists() or custody.exists():
         raise ValueError('Use two fresh directories')

@@ -1,4 +1,5 @@
 """Trace corpus-scoped planning, graph discovery, admission, and cited output."""
+from mplpb_combined.compat import strict_zip
 import argparse
 from collections import Counter
 import gzip
@@ -42,7 +43,7 @@ def run(replay):
         raise ValueError('Replay the original 22 on this exact runtime first')
     archive = (replay / 'packets.json.gz').read_bytes()
     answers = {ident: answer for packet in json.loads(gzip.decompress(archive))
-               for ident, answer in zip(packet['ids'], packet['standalone'], strict=True)}
+               for ident, answer in strict_zip(packet['ids'], packet['standalone'])}
     catalog = DATA / 'catalog.json'
     results = []
     with TemporaryDirectory(prefix='mplpb-historical-seams-') as scratch:

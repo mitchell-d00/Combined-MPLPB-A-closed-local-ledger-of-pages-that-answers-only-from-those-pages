@@ -25,7 +25,7 @@ class PoleTests(unittest.TestCase):
             self.assertEqual(D.files(root / 'one'), D.files(root / 'two'))
             self.assertEqual(D.files(root / 'key-one'), D.files(root / 'key-two'))
             selected = next(iter(first))
-            mixed = pole.prepare(root / 'mixed', root / 'key-mixed', **(options | {'seed': 8}),
+            mixed = pole.prepare(root / 'mixed', root / 'key-mixed', **({**options, 'seed': 8}),
                                  pinned=(root / 'one', root / 'key-one', [selected]))
             self.assertEqual(len(mixed), 3)
             self.assertEqual(mixed[selected]['cohort'], 'pinned')

@@ -31,7 +31,8 @@ the frozen matrix, rather than silently replacing its original protocols.
 
 Each family executes actual unittest controls in a fresh process. Logs, process
 IDs, source inventory hashes, interpreter, commands, return codes and durations
-are retained. A nonzero exit, zero tests or timeout fails the family. A skip
+are retained. A nonzero exit, zero tests or timeout fails the family. Source, matrix and runner
+bytes are compared again after execution; a changed-source run cannot qualify. A skip
 makes the family `NOT_RUN`; it cannot produce a pass. All 34 must pass for the
 runner to exit zero. Some controls are shared between families; the number of
 test invocations is not a count of independent studies or independent examples.
@@ -53,9 +54,12 @@ snapshot or guarantee against every possible concurrent writer. Receipts still
 do not prove delivery, a person's reading, completion or outside-world truth.
 
 Python 3.8 compatibility repairs preserve exact prefix/suffix removal semantics,
-defer the optional union annotation, and merge graph dictionaries without a
-Python 3.9-only operation. The declared minimum is checked by installed-wheel
-smokes and native-contract CI, not by importing from a source checkout alone.
+defer the optional union annotation, merge dictionaries without a
+Python 3.9-only operation, supply explicit sequence-match bounds and retain strict
+witness pairing on Python 3.8. Acquisition/evaluation helpers and test-fixture
+syntax keep equivalent path, prefix and input semantics. The declared minimum is checked by installed-wheel
+smokes, native-contract CI and a full minimum-interpreter regression job,
+not by importing from a source checkout alone.
 
 `mplpb_work.byte_audit` is a separately usable local audit component:
 

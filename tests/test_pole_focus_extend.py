@@ -24,6 +24,6 @@ class FrusProjectionTests(unittest.TestCase):
 
     def test_ambiguous_or_unclosed_envelope_withholds_projection(self):
         one = b'<div class="tei-div3" id="d7">document</div>'
-        for page in (one + one, one.removesuffix(b'</div>'), b'<p>other page</p>'):
+        for page in (one + one, (one[:-6] if one.endswith(b'</div>') else one), b'<p>other page</p>'):
             with self.subTest(page=page), self.assertRaises(ValueError):
                 frus_rendered(page, self.source)

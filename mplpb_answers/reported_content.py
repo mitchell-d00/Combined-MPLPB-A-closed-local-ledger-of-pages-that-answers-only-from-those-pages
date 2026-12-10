@@ -52,7 +52,7 @@ def request(question):
     from .ordinary_questions import request as ordinary_request
     ordinary=ordinary_request(question)
     if ordinary and ordinary['kind']=='reported':
-        return {k:ordinary[k] for k in ('reporter','author','object','required_outer_negative')} | {'conditional':False,'form':None}
+        return {**{k:ordinary[k] for k in ('reporter','author','object','required_outer_negative')}, 'conditional':False,'form':None}
     patterns = [
         (rf'What does (?P<reporter>{_PERSON}) report about the writer of (?P<object>{_OBJECT}), without independently verifying the event\?', False),
         (rf'What does (?P<reporter>{_PERSON}) report about whether (?P<author>{_PERSON}) wrote (?P<object>{_OBJECT})\?', False),

@@ -1,4 +1,5 @@
 """J/Opass: diagnostic observation, deterministic boundaries, and model layout."""
+from mplpb_combined.compat import strict_zip
 import argparse
 from html import escape
 from pathlib import Path
@@ -72,7 +73,7 @@ def evaluate(config=None):
             coverage = None
             if ident in CONTROLS:
                 question, bodies = CONTROLS[ident]
-                for suffix, body in zip('ABC', bodies, strict=False):
+                for suffix, body in zip('ABC', bodies):
                     write(ledger, doc_id='R-' + suffix, title='Documentary record',
                           scope='documentary records', body_html='<pre>' + escape(body) + '</pre>',
                           when='2026-11-24T00:00Z')
@@ -86,8 +87,8 @@ def evaluate(config=None):
                     'matched_spans': [
                         {'source_id': anchor['source'], 'quote': anchor['quote'],
                          'under_budget': narrow, 'with_wider_search': wide}
-                        for anchor, narrow, wide in zip(item['find']['anchors'], item['find']['first_3'],
-                                                       item['find']['first_12'], strict=True)
+                        for anchor, narrow, wide in strict_zip(item['find']['anchors'], item['find']['first_3'],
+                                                       item['find']['first_12'])
                     ],
                     'split_quote_failures': split_quote_failures(item['check']['exact_quote_controls']),
                 }

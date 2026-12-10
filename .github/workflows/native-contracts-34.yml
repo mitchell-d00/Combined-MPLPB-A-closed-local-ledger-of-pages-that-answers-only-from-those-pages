@@ -11,8 +11,8 @@ jobs:
       fail-fast: false
       matrix:
         python: ['3.8', '3.10', '3.12']
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,9 +26,12 @@ jobs:
         run: test "$(git rev-parse HEAD)" = "$EXPECTED_SOURCE_SHA"
       - name: Build and install declared native package
         run: |
-          python -m pip wheel . --no-deps --wheel-dir "$RUNNER_TEMP/wheel"
+          mkdir "$RUNNER_TEMP/package-source"
+          git archive HEAD pyproject.toml README.md LICENSE mplpb_combined mplpb_answers mplpb_work | tar -x -C "$RUNNER_TEMP/package-source"
+          python -m pip wheel "$RUNNER_TEMP/package-source" --no-deps --wheel-dir "$RUNNER_TEMP/wheel"
           python -m venv "$RUNNER_TEMP/installed"
           "$RUNNER_TEMP/installed/bin/python" -m pip install --no-index "$RUNNER_TEMP/wheel/"*.whl
+          "$RUNNER_TEMP/installed/bin/python" -I tools/check_native_minimum_install.py
           cd "$RUNNER_TEMP"
           "$RUNNER_TEMP/installed/bin/python" -I -m mplpb_answers --help
           "$RUNNER_TEMP/installed/bin/python" -I -m mplpb_work.byte_audit integer '10**20' '100000000000000000000'
@@ -36,6 +39,9 @@ jobs:
         run: >-
           python tools/native_contracts_34.py --source .
           --output "$RUNNER_TEMP/native34"
+      - name: Full regression on the declared minimum interpreter
+        if: matrix.python == '3.8'
+        run: python -m unittest discover -s tests -q
       - name: Preserve per-contract receipts even on failure
         if: always()
         uses: actions/upload-artifact@v4

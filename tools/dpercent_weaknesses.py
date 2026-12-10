@@ -88,7 +88,7 @@ def material(number, family, dice):
         target = [f'{field}: {value}']
         expected = 'answer' if positive else 'refuse'
     else:
-        kind = family.removeprefix('sorter_')
+        kind = (family[7:] if family.startswith('sorter_') else family)
         real = f'Message-ID: {ident}\nSubject: Depot notice\n\nTwelve crates arrived. {note}\n'
         second = ident+'-NEXT'
         add(real)

@@ -49,11 +49,11 @@ def main():
                         return data
                     def byte_read(path,*args,**kwargs):
                         value=rb(path,*args,**kwargs)
-                        if path.resolve().is_relative_to(ledger):counts['native_original_bytes_read']+=len(value);counts['source_read_calls']+=1
+                        if ledger in (path.resolve(), *path.resolve().parents):counts['native_original_bytes_read']+=len(value);counts['source_read_calls']+=1
                         return value
                     def text_read(path,*args,**kwargs):
                         value=rt(path,*args,**kwargs)
-                        if path.resolve().is_relative_to(ledger):counts['native_original_bytes_read']+=len(value.encode('utf-8'));counts['source_read_calls']+=1
+                        if ledger in (path.resolve(), *path.resolve().parents):counts['native_original_bytes_read']+=len(value.encode('utf-8'));counts['source_read_calls']+=1
                         return value
                     start=time.perf_counter();cpu=time.process_time()
                     with patch.object(sorter,'_read',processed_read),patch.object(Path,'read_bytes',byte_read),patch.object(Path,'read_text',text_read):

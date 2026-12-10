@@ -49,3 +49,22 @@ class NativeRunnerTests(unittest.TestCase):
         with patch('tools.native_contracts_34.subprocess.check_output',side_effect=git),patch('tools.native_contracts_34.subprocess.Popen',return_value=Skipped()),redirect_stdout(io.StringIO()):
             result=run(self.source,self.matrix,self.root/'skipped')
         self.assertEqual(result['passed'],0);self.assertEqual(len(result['not_run']),34)
+
+    def test_source_change_invalidates_an_otherwise_passing_run(self):
+        from contextlib import redirect_stdout
+        import io
+        changed=[]
+        class Child:
+            pid=123;returncode=0
+            def communicate(self,timeout):
+                changed.append(True)
+                return b'',b'Ran 1 test in 0.0s\nOK\n'
+        def git(command,**kwargs):
+            if '-z' in command:return b''
+            if 'rev-parse' in command:return 'HEAD'
+            return ' M source' if changed else ''
+        with patch('tools.native_contracts_34.subprocess.check_output',side_effect=git),patch('tools.native_contracts_34.subprocess.Popen',return_value=Child()),redirect_stdout(io.StringIO()):
+            result=run(self.source,self.matrix,self.output)
+        self.assertEqual(result['passed'],34)
+        self.assertFalse(result['source_stable_after_run'])
+        self.assertEqual(result['qualifying_passed'],0)

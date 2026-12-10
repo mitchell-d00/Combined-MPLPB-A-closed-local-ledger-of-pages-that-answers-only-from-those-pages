@@ -3,8 +3,8 @@
   "reviewed_on": "2026-12-10",
   "inspected_revision": "6f6589562f72b5ac28252cae60603d944a0ee121",
   "meaning": "Maintenance index. Links and impact hints confer no evidence, release status or authority.",
-  "tracked_paths": 79319,
-  "pathset_sha256": "7381e93f816ca2a176cc8d6d6ca56f4bf7bcc2112d3b538fc6ae6ec04554272f",
+  "tracked_paths": 79337,
+  "pathset_sha256": "8c0be1c782e7d827e38b4b65faec9ffef1a7f8f01ef6c1909adf695c07b6fb38",
   "ownership_index": "docs/departments/components.json",
   "evidence_index": "docs/results.json",
   "content_exclusions": [
@@ -76,7 +76,7 @@
       "note": "Browser, CLI, desktop and API; their packaging boundaries differ.",
       "paths": [],
       "tracked_files": 563,
-      "content_sha256": "2866f018ba7b1792a7d780e5b3cc61a110e7d1393e16d7cacffefa41c8a0cfa0",
+      "content_sha256": "a847b2e8ce967987aecf2fb99022163ffce0726075f11b9efb671484de09dc1c",
       "evidence": [
         {
           "path": "docs/departments/applications.md",
@@ -343,7 +343,7 @@
       "note": "Ownership is not a minimal runtime/package manifest.",
       "paths": [],
       "tracked_files": 1390,
-      "content_sha256": "d60714dec7ff698fda184ea5afefbb9f11cabcb5b0c977dca1d47bbc1fdd5c73",
+      "content_sha256": "cbe4765636226965c53e5acf88136285872983f0ce0e58ecce67a04061eda5a8",
       "evidence": [
         {
           "path": "docs/departments/delivery-operations.md",
@@ -467,7 +467,7 @@
       "note": "Maintenance graph and change-review hints; no effect authority or exhaustive dependency claim.",
       "kind": "component",
       "tracked_files": 8,
-      "content_sha256": "afed50227680c069f4e59e4c84454e0f039065b41a5540df803bf26d6c42f64c"
+      "content_sha256": "32a4266193cb289ecdee1dc6ffa739eed572b2d6992e7cb604bf8ad9866ec87d"
     },
     {
       "id": "handoff",
@@ -637,8 +637,8 @@
       "status": "released",
       "note": "Records, eligibility, revisions and provenance; source assertion and truth remain separate.",
       "paths": [],
-      "tracked_files": 10,
-      "content_sha256": "3923aa6fe72880d133ed98afbb967025e3d49d4cd9742a276ce2254dc215f303",
+      "tracked_files": 11,
+      "content_sha256": "ec7945b3df7c292158f1f1e77ef620b31e631f267cfe6a7b1730f6c82b4c6ad8",
       "evidence": [
         {
           "path": "docs/departments/ledger.md",
@@ -662,7 +662,10 @@
         "tests/test_native_contract_runner.py",
         "evaluation/native-contracts-34",
         "docs/NATIVE_ACCEPTANCE_34.md",
-        ".github/workflows/native-contracts-34.yml"
+        ".github/workflows/native-contracts-34.yml",
+        "mplpb_combined/compat.py",
+        "tests/test_compatibility.py",
+        "tools/check_native_minimum_install.py"
       ],
       "evidence": [
         {
@@ -676,8 +679,8 @@
       ],
       "note": "Native contracts only. Original research prerequisites, missing multi-view mechanism and all holds remain separate.",
       "kind": "component",
-      "tracked_files": 239,
-      "content_sha256": "6eea3b5a256ece89b18f5b1a937b2ba5102ff12a7c0d4eb2b80cfd8b4a20671a"
+      "tracked_files": 257,
+      "content_sha256": "738bb8ec9248ed3d04d6c9693c05576ca8cc1450e1e8a704de3f305ccbaa1f9c"
     },
     {
       "id": "native-distribution",
@@ -760,7 +763,7 @@
       "note": "Interpretation, source proof, citations, checked partials and withholding.",
       "paths": [],
       "tracked_files": 68,
-      "content_sha256": "5c11e13abe4c3060ca9685219f2f70fcfe95dc42608c3558a629bbfeaadfcbf7",
+      "content_sha256": "19039f992f171368f5ed3d87e942d329bb24218ba7c87e0767ca9544aa06c515",
       "evidence": [
         {
           "path": "docs/departments/reader.md",
@@ -847,7 +850,7 @@
       "note": "User route for local review, explicit import and cited answers. Shamash links to the released browser and native tools.",
       "kind": "component",
       "tracked_files": 6,
-      "content_sha256": "42cccc5811040fbb6d65835554694d8fc6845d088a89b9826e8d37f359081eae"
+      "content_sha256": "aaf6e499117702c1005d8adc74c114c39be020eb10a8c9f57c10220ca4d6cee3"
     },
     {
       "id": "study:arachne",
@@ -1462,7 +1465,7 @@
       "scope_from_index": "Project-maintenance map for components, typed links, data, experiments and revisit conditions; no reader or effect-support claim.",
       "status_from_index": "Nine local maintenance boundary tests passed after correcting a fixture-only missing department entry. Repository-scale and extracted-candidate checks recorded in the Gremlin PR report. Independent assessment and relay benefit NOT_RUN. Chronos first slice passed 12/12 frozen software controls and both clean-checkout bidirectional routes, with 49 focused preservation tests. Independent and human assessments remain NOT_RUN.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "c893fdb62ea9ae85b16892fa65bfcb305a7dfa7d6bc748c181f1e1a320edcbf5",
+      "content_sha256": "f2543e7f45391e3a3611b8b87f9868d6254b2132001c2a210df0f61052d093c0",
       "evidence": [
         {
           "path": "docs/results.json",
@@ -2672,11 +2675,11 @@
       "paths": [
         "evaluation/native-contracts-34"
       ],
-      "tracked_files": 233,
+      "tracked_files": 248,
       "scope_from_index": "34 authored native acceptance adaptations with frozen selectors and separate original research prerequisites; no model/human/device study.",
       "status_from_index": "First29/34 and Python3.8 first33/34 retained; repaired development3.10/3.12 34/34; final committed qualification separate.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "37bc759c91327c02ced431da5e2cc3f31ef7327670e2c6967cc103565d1b1fd1",
+      "content_sha256": "483841acbec170db683028d2f02c22c8ede534af3b89085745842ed2184d1581",
       "evidence": [
         {
           "path": "docs/results.json",
@@ -3255,11 +3258,11 @@
       "paths": [
         "evaluation"
       ],
-      "tracked_files": 76589,
+      "tracked_files": 76604,
       "scope_from_index": "Original frozen root benchmarks retain their labels and revision. The Primary Book Test generates separate quote controls and runs user-authored questions over pinned book excerpts.",
       "status_from_index": "Frozen benchmark results retain their scope. Primary Book Test batches have their own seeds, source receipts and case outcomes.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "bbf0377d46de7a6228172c6f3a4d171e71e89df68febcf199287c3f476fb9646",
+      "content_sha256": "75c709dc97584cae65ca6a1276f6256d5786d193c02cfaa2c60c655a412bfaa9",
       "evidence": [
         {
           "path": "docs/results.json",
@@ -3752,8 +3755,8 @@
       "status": "apparatus and historical evidence",
       "note": "A test path is not a passing or independent measurement.",
       "paths": [],
-      "tracked_files": 77156,
-      "content_sha256": "8ed2206d793eb4eb644b61b87a84bd7ea21661108e3312881050eba41220845a",
+      "tracked_files": 77173,
+      "content_sha256": "2edf3f89f36162c5e39ac9cc7c2cf3b2b4e449ed7f6003a9853fc7b9f38eea48",
       "evidence": [
         {
           "path": "docs/departments/testing-evaluation.md",
@@ -4872,7 +4875,7 @@
       "evidence": [
         {
           "path": "docs/NATIVE_ACCEPTANCE_34.md",
-          "sha256": "5b9b7713e5b3b3cd48738047747ff1b83f030e2dca6cc6f9a6799174f2499635"
+          "sha256": "29f52e95ba1f9f23808dbd298f105dce5927b05291e09e1e352d81570c66b8a8"
         }
       ],
       "note": "Authored acceptance replay, not independent research qualification."
@@ -5918,7 +5921,7 @@
       "evidence": [
         {
           "path": "tools/ledger_ui.py",
-          "sha256": "62115d96e091c3bc195a043d2cf00f7db61cb7b145e9454b1a819174f1ed762c"
+          "sha256": "8182239a35a106e4446bb27de3ef855ca645ee88e15c4dc50d6de7dc6174fc41"
         },
         {
           "path": "mplpb_work/sorter.py",
@@ -6069,7 +6072,7 @@
         },
         {
           "path": "test_tools/historical_seams.py",
-          "sha256": "f7d8e81813f34310d66695662a9b5eec9d5bdf25bb22e05c07d768ae41ff369a"
+          "sha256": "5dcf50f4bd1067c7a0a1ad04603a8b908069297d629f4fcb4f3d6000ac31332b"
         },
         {
           "path": "evaluation/unprepared-originals/2026-11-16/freeze-v2.json",
@@ -6118,7 +6121,7 @@
         },
         {
           "path": "test_tools/historical_seams.py",
-          "sha256": "f7d8e81813f34310d66695662a9b5eec9d5bdf25bb22e05c07d768ae41ff369a"
+          "sha256": "5dcf50f4bd1067c7a0a1ad04603a8b908069297d629f4fcb4f3d6000ac31332b"
         },
         {
           "path": "evaluation/archival-inspection/pantheon-03/RESULTS.md",
@@ -6126,7 +6129,7 @@
         },
         {
           "path": "mplpb_answers/documentary_reference_index.py",
-          "sha256": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798"
+          "sha256": "23b582880a35c17bf864005476977fbf3e1d84da40e8ab4c54565bd207d92f75"
         },
         {
           "path": "evaluation/archival-inspection/eshu-01/BETTY_NOTE.md",

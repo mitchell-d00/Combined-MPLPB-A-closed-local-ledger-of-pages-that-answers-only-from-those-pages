@@ -74,7 +74,20 @@ def run(source, contracts, output, timeout=180):
         results.append(result)
         output.joinpath('progress.json').write_text(json.dumps(results,indent=2)+'\n')
         print(row['id'],status,count,'native tests',flush=True)
-    summary=dict(schema='mplpb-nabu-native34-result-v1',native_contracts=len(rows),passed=sum(r['status']=='PASS' for r in results),
+    # A passing transcript from changed source is not a qualifying replay.
+    ending_files = subprocess.check_output(['git','-C',str(source),'ls-files','-z','--cached','--others','--exclude-standard']).split(b'\0')
+    ending_inventory = {}
+    for name in sorted(set(ending_files)):
+        if not name:continue
+        path=source/os.fsdecode(name)
+        if path.is_file() and not path.is_symlink():ending_inventory[os.fsdecode(name)] = sha(path.read_bytes())
+    ending_head=git('rev-parse','HEAD'); ending_dirty=bool(git('status','--porcelain'))
+    stable=(ending_inventory==inventory and ending_head==frozen['head'] and ending_dirty==frozen['dirty']
+            and sha(contracts.read_bytes())==frozen['matrix_sha256'] and sha(Path(__file__).read_bytes())==frozen['runner_sha256'])
+    native_passes=sum(r['status']=='PASS' for r in results)
+    summary=dict(schema='mplpb-nabu-native34-result-v1',native_contracts=len(rows),passed=native_passes,
+                 source_stable_after_run=stable,qualifying_passed=native_passes if stable else 0,
+                 ending_head=ending_head,ending_dirty=ending_dirty,
                  failures=[r['id'] for r in results if r['status']=='FAIL'],not_run=[r['id'] for r in results if r['status']=='NOT_RUN'],
                  original_research_protocols_executed=0,independent_qualification=False,results=results)
     output.joinpath('summary.json').write_text(json.dumps(summary,indent=2)+'\n')
@@ -89,7 +102,7 @@ def main():
     args=parser.parse_args()
     if args.contracts is None:parser.error('Supply --contracts with a frozen native matrix')
     result=run(args.source,args.contracts,args.output,args.timeout)
-    return int(result['passed']!=34)
+    return int(result['qualifying_passed']!=34)
 
 
 if __name__=='__main__':raise SystemExit(main())

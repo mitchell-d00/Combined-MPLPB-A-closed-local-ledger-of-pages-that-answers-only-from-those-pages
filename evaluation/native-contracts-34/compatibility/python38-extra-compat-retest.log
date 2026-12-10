@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+  File "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/unittest/loader.py", line 220, in loadTestsFromNames
+    suites = [self.loadTestsFromName(name, module) for name in names]
+  File "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/unittest/loader.py", line 220, in <listcomp>
+    suites = [self.loadTestsFromName(name, module) for name in names]
+  File "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/unittest/loader.py", line 205, in loadTestsFromName
+    test = obj()
+  File "/workspace/al-9b-conversation-review/tests/test_j_opass.py", line 16, in setUpClass
+    cls.rows = {row['case']: row for row in evaluate()['rows']}
+  File "/workspace/al-9b-conversation-review/test_tools/j_opass.py", line 89, in evaluate
+    for anchor, narrow, wide in zip(item['find']['anchors'], item['find']['first_3'],
+TypeError: zip() takes no keyword arguments

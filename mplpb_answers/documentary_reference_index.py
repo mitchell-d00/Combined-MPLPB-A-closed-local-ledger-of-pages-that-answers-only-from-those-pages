@@ -1,4 +1,5 @@
 """Bound references to possible native memoranda within the full eligible snapshot."""
+from mplpb_combined.compat import strict_zip
 
 from dataclasses import dataclass
 
@@ -62,7 +63,7 @@ def reread(index, could_be_document, max_chars, max_lines):
         return 'index_coverage', (), report
 
     bodies = []
-    for record, (_, candidate) in zip(index.records, census.records, strict=True):
+    for record, (_, candidate) in strict_zip(index.records, census.records):
         if not candidate:
             continue
         body = body_text(record.body_html)

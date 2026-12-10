@@ -63,7 +63,9 @@ def sentences(text):
 
 def evidence(text, title, attribute):
     """Require a named subject, declarative grammar and an explicit unit."""
-    t = re.escape(title.removeprefix('The ').removeprefix('the '))
+    subject = title[4:] if title.startswith('The ') else title
+    subject = subject[4:] if subject.startswith('the ') else subject
+    t = re.escape(subject)
     subj = rf'(?:The\s+)?{t}'
     a, unit = ATTRIBUTES[attribute]
     value = rf'{APPROX}(?P<value>{NUMBER}{SCALE}\s*{unit})'
