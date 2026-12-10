@@ -1,10 +1,10 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-10.
 
-Combined MPLPB / Nabu is a modular system of tools, methods, guides and evidence workflows.
-Nabu is the catalog and user guide; the ledger and strict reader are individual components.
-Adopt one component or combine tools to build, test, coordinate and recover work. Combined MPLPB demonstrates the system building itself, retaining claims, evidence, first failures and repairs.
+Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries.
+Each entry keeps its own literal description, retained evidence, and independent entry point.
+You direct which pieces to include; the original research system is one instance, not a requirement.
 
 > **Reviewing the whole system?** Start with [Nabu’s full catalog](https://nabu-observation-index.games-inc-5395.chatgpt.site/), then [MPLPB’s project entry](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/) and the [review guide](docs/SYSTEM_REVIEW.md). Nabu is the catalog; MPLPB is one project in it; the ledger is one MPLPB component. Report intent, path/help coverage and scoring criteria. Ordinary use needs only your chosen path.
 
@@ -82,7 +82,7 @@ tool, game or method and adopt as much or as little as needed, with each
 component’s documented prerequisites. Combined MPLPB demonstrates the full
 system being used to build and maintain MPLPB under human direction.
 Names and illustrations are memory aids; every named entry is paired with
-its literal function. [User Comfort Map and engineering choices](docs/USER_COMFORT_MAP.md).
+its literal function. [User Comfort Map and engineering choices](docs/USER_COMFORT_MAP.md). [What is the product?](handoff/M_MODULARITY_IS_THE_PRODUCT.md) · [Product definition JSON](.well-known/product.json).
 
 <a href="https://nabu-observation-index.games-inc-5395.chatgpt.site/"><img src="docs/assets/nabu-tablet.webp" alt="Cuneiform tablet illustration for Nabu" width="440"></a>
 
