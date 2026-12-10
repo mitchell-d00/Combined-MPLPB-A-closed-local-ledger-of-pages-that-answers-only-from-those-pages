@@ -1,4 +1,31 @@
 {
+  "product": "Selectable catalog pattern for public collections",
+  "product_definition": {
+    "schema": "nabu-product-v1",
+    "reviewed_on": "2026-12-10",
+    "product": "Selectable catalog pattern for public collections",
+    "definition": "Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries. Each entry keeps its own literal description, retained evidence, and independent entry point. You direct which pieces to include; the original research system is one instance, not a requirement.",
+    "core": "The modularity is the product.",
+    "entry_contract": [
+      "Literal description of the entry’s function or content",
+      "Retained evidence",
+      "Independent entry point"
+    ],
+    "selection": "The directing user chooses which sources and components to include and how much to adopt.",
+    "optional_scaffolding": [
+      "Mythology and short names",
+      "Research cast and process vocabulary",
+      "The original research demonstration"
+    ],
+    "example": {
+      "title": "Example: a dice catalog",
+      "status": "Illustrative adoption example; not a claim that an automatic generator or a new dice catalog shipped.",
+      "description": "A public collection of dice facts and images can have its own catalog. Each fact or image set becomes a standalone listing with its description, retained evidence and entry point. Someone can use one listing without the others, without the original research cast and without adopting the full method vocabulary."
+    },
+    "current_instance": "Mitchell’s public catalog and Combined MPLPB demonstration are one running application of the pattern; the ledger and strict reader are individual components.",
+    "limits": "Adoption requires selecting sources, preparing entries and following the chosen components’ documented dependencies and permissions. This definition does not claim a turnkey automatic portfolio generator.",
+    "catalog_is_a_component": true
+  },
   "protocol": "mplpb-agent-handshake",
   "version": "1.0",
   "name": "Combined MPLPB browser middleware",
@@ -25,7 +52,8 @@
     "janus": "docs/JANUS.md",
     "eleos": "docs/eleos/README.md",
     "system_review": ".well-known/system-review.json",
-    "review_guide": "docs/SYSTEM_REVIEW.md"
+    "review_guide": "docs/SYSTEM_REVIEW.md",
+    "product": ".well-known/product.json"
   },
   "charon": {
     "label": "Charon — Orient a new session / recover role and working state",
