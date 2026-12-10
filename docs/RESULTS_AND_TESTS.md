@@ -2,6 +2,12 @@
 
 Last reviewed: 2026-12-10.
 
+[Approved/Held notice supplement](../handoff/al/arachne-held-notices-01/REPORT.md):
+original-v1 remains10/11; separately versioned held-candidate-v2 passes11/11.
+Nine notice controls and four replay/API controls pass. Local2044-test suite
+(two skipped) precedes the retained CLI-exit correction; final61focused tests
+and48SDK checks passed. Hosted exact-head qualification remains separate.
+
 [Arachne question-map-01](../handoff/al/arachne-question-map-01/REPORT.md):
 143 focused tests, 48 SDK checks and the final local 2,032-test suite (two skipped)
 passed. The unchanged authored four-gate diagnostic improved 9/11 → 10/11; automatic

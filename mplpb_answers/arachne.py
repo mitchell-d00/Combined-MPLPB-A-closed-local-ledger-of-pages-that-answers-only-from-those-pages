@@ -76,6 +76,54 @@ def source_fields(body):
     return sorted(result,key=lambda f:f['body_start'])
 
 
+def held_notices(root,records,fields,profile):
+    """Attach attributed review pointers; never select an authoritative winner."""
+    from .pipeline import answer_query
+    from .ordinary_evidence import unscoped
+    from .d6 import recorded_date
+    rows=[]
+    for record in records:
+        body=body_text(record.body_html)
+        local=[f for f in fields if f['source']['source_id']==record.id]
+        def verified(label):
+            items=[f for f in local if f['label']==label]
+            if len(items)!=1:return None
+            item=items[0];s=item['source']
+            if not item['complete'] or not unscoped(record,body,s['body_start'],s['body_end']):return None
+            result=answer_query(root,f'What is {label} for record {record.id}?',profile,
+                               record_id=record.id,field=label).contract
+            citations=[c for claim in result['claims'] for c in claim['citations']]
+            if not result['answer_supported'] or not citations:return None
+            if any(c.get('source_id')!=record.id or c.get('hash')!=record.hash_actual
+                   or c.get('value')!=item['value'] for c in citations):return None
+            return dict(item,citations=citations)
+        # Avoid invoking the reader for unrelated records during broad mapping.
+        if not any(f['label']=='deployment status' and f['value'].rstrip('.').casefold() in {'approved','held'} for f in local):continue
+        name=verified('name');status=verified('deployment status')
+        if not name or not status:continue
+        value=status['value'].rstrip('.').casefold()
+        if value not in {'approved','held'}:continue
+        rows.append({'record':record,'name':name,'status':status,'value':value,
+                     'date':verified('decision date'),'reason':verified('hold reason') if value=='held' else None})
+    notices=[]
+    for approval in [r for r in rows if r['value']=='approved']:
+        for candidate in [r for r in rows if r['value']=='held']:
+            if approval['name']['value'].casefold()!=candidate['name']['value'].casefold():continue
+            left=recorded_date(approval['date']['value']) if approval['date'] else None
+            right=recorded_date(candidate['date']['value']) if candidate['date'] else None
+            relation='unknown' if left is None or right is None else ('candidate_later' if right>left else 'candidate_earlier' if right<left else 'same_date')
+            reason=candidate['reason']
+            notices.append({'kind':'held_candidate','subject':approval['name']['value'],
+                'approval':dict(approval['status']['source'],name_evidence=approval['name'],status_evidence=approval['status']),
+                'candidate':dict(candidate['status']['source'],name_evidence=candidate['name'],status_evidence=candidate['status']),
+                'reason':{'state':'source_stated','value':reason['value'],'evidence':reason} if reason else {'state':'not_stated','value':None},
+                'chronology':{'relation':relation,'approval_date':approval['date'],'candidate_date':candidate['date'],'basis':'Source-declared decision dates; not revision or authorization order.'},
+                'review_required':True,'source_status_changed':False,'execution_authorized':False,
+                'next_step':'Review both sources and the stated or missing hold reason before authorizing any source revision or effect.'})
+            if len(notices)>MAX_SOURCES:raise ValueError('Arachne notice budget exceeded')
+    return notices
+
+
 def question_map(root,question='',profile=None):
     """Generate finite families/plans on demand from fresh eligible source fields."""
     from mplpb_combined.ledger import Ledger
@@ -87,7 +135,7 @@ def question_map(root,question='',profile=None):
     response={'schema':VERSION,'question':question,'profile':profile.name,
         'observed_at_utc':datetime.now(timezone.utc).isoformat(),
         'answer_supported':False,'truth_verified':False,'execution_authorized':False,
-        'fields':[],'question_families':[],'plans':[],
+        'fields':[],'question_families':[],'plans':[],'review_notices':[],'annotations':{},
         'limits':{'sources':MAX_SOURCES,'body_characters':MAX_BODY,'total_utf8_bytes':MAX_BYTES,'fields':MAX_FIELDS},
         'authority':'Source inspection and question proposals only; fresh native verification is required.'}
     if not profile.prose:return dict(response,status='profile_does_not_admit_body_interpretation')
@@ -137,13 +185,20 @@ def question_map(root,question='',profile=None):
                 'right':{'record_id':dates[1]['source']['source_id'],'field':dates[1]['label']},
                 'calendar':'proleptic_gregorian','mode':'elapsed'}],
                 'status':'proposed_not_executed','selection_basis':'Exactly two complete Date fields; the caller must confirm their roles.'})
+    try:
+        response['review_notices']=held_notices(root,records,response['fields'],profile)
+    except ValueError as error:
+        return dict(response,fields=[],question_families=[],plans=[],review_notices=[],annotations={},status='inspection_unavailable',diagnostic=str(error))
+    for notice in response['review_notices']:
+        response['annotations'].setdefault(notice['approval']['source_id'],[]).append(notice)
     after=gather(root,probe,profile,all_eligible=True)
-    if after.corpus_snapshot!=gate.corpus_snapshot:return dict(response,fields=[],question_families=[],plans=[],status='source_changed')
+    if after.corpus_snapshot!=gate.corpus_snapshot:return dict(response,fields=[],question_families=[],plans=[],review_notices=[],annotations={},status='source_changed')
     return dict(response,status='mapped',normalization_is_evidence=False)
 
 
 def check_map(root,plan):
     """Maps expire on a changed source; they are not durable admission permissions."""
     if not isinstance(plan,dict) or plan.get('schema')!=VERSION or plan.get('status')!='mapped':return False
+    if plan.get('profile') not in PROFILES:return False
     current=question_map(root,plan.get('question',''),PROFILES[plan['profile']])
-    return current.get('status')=='mapped' and current.get('snapshot')==plan.get('snapshot') and current.get('fields')==plan.get('fields')
+    return current.get('status')=='mapped' and all(current.get(key)==plan.get(key) for key in ('snapshot','fields','question_families','plans','review_notices','annotations'))

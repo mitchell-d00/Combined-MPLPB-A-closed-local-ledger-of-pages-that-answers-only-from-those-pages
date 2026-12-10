@@ -4697,17 +4697,21 @@
         "tests/test_arachne.py",
         "tests/test_arachne_boundaries.py",
         "tests/test_mcp_agent.py",
-        "tests/test_d6_calendar.py"
+        "tests/test_d6_calendar.py",
+        "tests/test_arachne_notices.py",
+        "tests/test_switch_test.py"
       ],
       "runners": [
         "tools/check_mcp_client.py",
-        "handoff/al/arachne-question-map-01/replay_candidate.py"
+        "handoff/al/arachne-question-map-01/replay_candidate.py",
+        "tools/switch_test.py"
       ],
       "reports": [
-        "handoff/al/arachne-question-map-01/REPORT.md"
+        "handoff/al/arachne-question-map-01/REPORT.md",
+        "handoff/al/arachne-held-notices-01/REPORT.md"
       ],
-      "scope": "Authored same-operator bounded source-to-question mapping, inline field proof and date punctuation; original four-gate diagnostic unchanged.",
-      "measurement_status": "Final local2032 tests (2 skipped),143 focused and48 SDK checks passed; original diagnostic9/11 to10/11, automatic retirement FAIL retained. Hosted CI/release separate.",
+      "scope": "Authored native-compatible frozen replay, bounded source-to-question mapping, native-verified held-candidate notices and source calendar proof. Original and revised contracts separate.",
+      "measurement_status": "Original-v1 remains10/11. Held-candidate-v2 passes11/11; local suite2044 tests(2skipped) before CLI-exit fix, final61focused and48SDK pass after applicable changes. Exact final hosted CI separate.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "reader",

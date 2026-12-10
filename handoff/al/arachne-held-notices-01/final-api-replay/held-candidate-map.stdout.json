@@ -1,0 +1,678 @@
+{
+  "schema": "arachne-question-map-v1",
+  "question": "Check approved versus held for Project Kestrel",
+  "profile": "internal",
+  "observed_at_utc": "2026-12-10T13:30:39.642567+00:00",
+  "answer_supported": false,
+  "truth_verified": false,
+  "execution_authorized": false,
+  "fields": [
+    {
+      "label": "name",
+      "value": "Project Kestrel",
+      "type": "literal_field",
+      "source": {
+        "source_id": "DOC-0001",
+        "path": "doc-0001.html",
+        "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+        "raw_file_sha256": "045e7e014d1e7180b287442b71fac8ae3a853d321832dbf2d42040c823248899",
+        "coordinate_space": "body-text-no-headings-v1",
+        "quote": "Name: Project Kestrel",
+        "body_start": 0,
+        "body_end": 21,
+        "body_utf8_start": 0,
+        "body_utf8_end": 21
+      },
+      "complete": true,
+      "answer_supported": false
+    },
+    {
+      "label": "deployment status",
+      "value": "Approved.",
+      "type": "literal_field",
+      "source": {
+        "source_id": "DOC-0001",
+        "path": "doc-0001.html",
+        "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+        "raw_file_sha256": "045e7e014d1e7180b287442b71fac8ae3a853d321832dbf2d42040c823248899",
+        "coordinate_space": "body-text-no-headings-v1",
+        "quote": "Deployment status: Approved.",
+        "body_start": 22,
+        "body_end": 50,
+        "body_utf8_start": 22,
+        "body_utf8_end": 50
+      },
+      "complete": true,
+      "answer_supported": false
+    },
+    {
+      "label": "decision date",
+      "value": "2026-12-01.",
+      "type": "date",
+      "source": {
+        "source_id": "DOC-0001",
+        "path": "doc-0001.html",
+        "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+        "raw_file_sha256": "045e7e014d1e7180b287442b71fac8ae3a853d321832dbf2d42040c823248899",
+        "coordinate_space": "body-text-no-headings-v1",
+        "quote": "Decision date: 2026-12-01.",
+        "body_start": 51,
+        "body_end": 77,
+        "body_utf8_start": 51,
+        "body_utf8_end": 77
+      },
+      "complete": true,
+      "answer_supported": false
+    },
+    {
+      "label": "name",
+      "value": "Project Kestrel",
+      "type": "literal_field",
+      "source": {
+        "source_id": "DOC-0002",
+        "path": "doc-0002.html",
+        "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+        "raw_file_sha256": "963f08e4cd4af9448782df097a999d1b8b827d25a588109ad8d9f08360437ec4",
+        "coordinate_space": "body-text-no-headings-v1",
+        "quote": "Name: Project Kestrel",
+        "body_start": 0,
+        "body_end": 21,
+        "body_utf8_start": 0,
+        "body_utf8_end": 21
+      },
+      "complete": true,
+      "answer_supported": false
+    },
+    {
+      "label": "deployment status",
+      "value": "Held.",
+      "type": "literal_field",
+      "source": {
+        "source_id": "DOC-0002",
+        "path": "doc-0002.html",
+        "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+        "raw_file_sha256": "963f08e4cd4af9448782df097a999d1b8b827d25a588109ad8d9f08360437ec4",
+        "coordinate_space": "body-text-no-headings-v1",
+        "quote": "Deployment status: Held.",
+        "body_start": 22,
+        "body_end": 46,
+        "body_utf8_start": 22,
+        "body_utf8_end": 46
+      },
+      "complete": true,
+      "answer_supported": false
+    },
+    {
+      "label": "decision date",
+      "value": "2026-12-09.",
+      "type": "date",
+      "source": {
+        "source_id": "DOC-0002",
+        "path": "doc-0002.html",
+        "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+        "raw_file_sha256": "963f08e4cd4af9448782df097a999d1b8b827d25a588109ad8d9f08360437ec4",
+        "coordinate_space": "body-text-no-headings-v1",
+        "quote": "Decision date: 2026-12-09.",
+        "body_start": 47,
+        "body_end": 73,
+        "body_utf8_start": 47,
+        "body_utf8_end": 73
+      },
+      "complete": true,
+      "answer_supported": false
+    }
+  ],
+  "question_families": [
+    {
+      "kind": "literal_field",
+      "source_id": "DOC-0001",
+      "field": "name",
+      "example_question": "What is name for record DOC-0001?",
+      "requires": "Native field support; proposals do not extend its accepted source grammar."
+    },
+    {
+      "kind": "literal_field",
+      "source_id": "DOC-0001",
+      "field": "deployment status",
+      "example_question": "What is deployment status for record DOC-0001?",
+      "requires": "Native field support; proposals do not extend its accepted source grammar."
+    },
+    {
+      "kind": "literal_field",
+      "source_id": "DOC-0001",
+      "field": "decision date",
+      "example_question": "What is decision date for record DOC-0001?",
+      "requires": "Native field support; proposals do not extend its accepted source grammar."
+    },
+    {
+      "kind": "literal_field",
+      "source_id": "DOC-0002",
+      "field": "name",
+      "example_question": "What is name for record DOC-0002?",
+      "requires": "Native field support; proposals do not extend its accepted source grammar."
+    },
+    {
+      "kind": "literal_field",
+      "source_id": "DOC-0002",
+      "field": "deployment status",
+      "example_question": "What is deployment status for record DOC-0002?",
+      "requires": "Native field support; proposals do not extend its accepted source grammar."
+    },
+    {
+      "kind": "literal_field",
+      "source_id": "DOC-0002",
+      "field": "decision date",
+      "example_question": "What is decision date for record DOC-0002?",
+      "requires": "Native field support; proposals do not extend its accepted source grammar."
+    },
+    {
+      "kind": "calendar_difference",
+      "requires": "Two explicitly selected Date roles, complete eligible source values, a calendar/count policy and fresh D6 verification. No date becomes a grant or supersession link."
+    }
+  ],
+  "plans": [],
+  "review_notices": [
+    {
+      "kind": "held_candidate",
+      "subject": "Project Kestrel",
+      "approval": {
+        "source_id": "DOC-0001",
+        "path": "doc-0001.html",
+        "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+        "raw_file_sha256": "045e7e014d1e7180b287442b71fac8ae3a853d321832dbf2d42040c823248899",
+        "coordinate_space": "body-text-no-headings-v1",
+        "quote": "Deployment status: Approved.",
+        "body_start": 22,
+        "body_end": 50,
+        "body_utf8_start": 22,
+        "body_utf8_end": 50,
+        "name_evidence": {
+          "label": "name",
+          "value": "Project Kestrel",
+          "type": "literal_field",
+          "source": {
+            "source_id": "DOC-0001",
+            "path": "doc-0001.html",
+            "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+            "raw_file_sha256": "045e7e014d1e7180b287442b71fac8ae3a853d321832dbf2d42040c823248899",
+            "coordinate_space": "body-text-no-headings-v1",
+            "quote": "Name: Project Kestrel",
+            "body_start": 0,
+            "body_end": 21,
+            "body_utf8_start": 0,
+            "body_utf8_end": 21
+          },
+          "complete": true,
+          "answer_supported": false,
+          "citations": [
+            {
+              "field": "name",
+              "value": "Project Kestrel",
+              "quote": "Name: Project Kestrel",
+              "source_id": "DOC-0001",
+              "path": "doc-0001.html",
+              "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+              "body_start": 0,
+              "body_end": 21,
+              "start": 0,
+              "end": 21,
+              "stacked_field_suspected": false
+            }
+          ]
+        },
+        "status_evidence": {
+          "label": "deployment status",
+          "value": "Approved.",
+          "type": "literal_field",
+          "source": {
+            "source_id": "DOC-0001",
+            "path": "doc-0001.html",
+            "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+            "raw_file_sha256": "045e7e014d1e7180b287442b71fac8ae3a853d321832dbf2d42040c823248899",
+            "coordinate_space": "body-text-no-headings-v1",
+            "quote": "Deployment status: Approved.",
+            "body_start": 22,
+            "body_end": 50,
+            "body_utf8_start": 22,
+            "body_utf8_end": 50
+          },
+          "complete": true,
+          "answer_supported": false,
+          "citations": [
+            {
+              "field": "deployment status",
+              "value": "Approved.",
+              "quote": "Deployment status: Approved.",
+              "source_id": "DOC-0001",
+              "path": "doc-0001.html",
+              "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+              "body_start": 22,
+              "body_end": 50,
+              "start": 22,
+              "end": 50,
+              "stacked_field_suspected": false
+            }
+          ]
+        }
+      },
+      "candidate": {
+        "source_id": "DOC-0002",
+        "path": "doc-0002.html",
+        "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+        "raw_file_sha256": "963f08e4cd4af9448782df097a999d1b8b827d25a588109ad8d9f08360437ec4",
+        "coordinate_space": "body-text-no-headings-v1",
+        "quote": "Deployment status: Held.",
+        "body_start": 22,
+        "body_end": 46,
+        "body_utf8_start": 22,
+        "body_utf8_end": 46,
+        "name_evidence": {
+          "label": "name",
+          "value": "Project Kestrel",
+          "type": "literal_field",
+          "source": {
+            "source_id": "DOC-0002",
+            "path": "doc-0002.html",
+            "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+            "raw_file_sha256": "963f08e4cd4af9448782df097a999d1b8b827d25a588109ad8d9f08360437ec4",
+            "coordinate_space": "body-text-no-headings-v1",
+            "quote": "Name: Project Kestrel",
+            "body_start": 0,
+            "body_end": 21,
+            "body_utf8_start": 0,
+            "body_utf8_end": 21
+          },
+          "complete": true,
+          "answer_supported": false,
+          "citations": [
+            {
+              "field": "name",
+              "value": "Project Kestrel",
+              "quote": "Name: Project Kestrel",
+              "source_id": "DOC-0002",
+              "path": "doc-0002.html",
+              "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+              "body_start": 0,
+              "body_end": 21,
+              "start": 0,
+              "end": 21,
+              "stacked_field_suspected": false
+            }
+          ]
+        },
+        "status_evidence": {
+          "label": "deployment status",
+          "value": "Held.",
+          "type": "literal_field",
+          "source": {
+            "source_id": "DOC-0002",
+            "path": "doc-0002.html",
+            "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+            "raw_file_sha256": "963f08e4cd4af9448782df097a999d1b8b827d25a588109ad8d9f08360437ec4",
+            "coordinate_space": "body-text-no-headings-v1",
+            "quote": "Deployment status: Held.",
+            "body_start": 22,
+            "body_end": 46,
+            "body_utf8_start": 22,
+            "body_utf8_end": 46
+          },
+          "complete": true,
+          "answer_supported": false,
+          "citations": [
+            {
+              "field": "deployment status",
+              "value": "Held.",
+              "quote": "Deployment status: Held.",
+              "source_id": "DOC-0002",
+              "path": "doc-0002.html",
+              "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+              "body_start": 22,
+              "body_end": 46,
+              "start": 22,
+              "end": 46,
+              "stacked_field_suspected": false
+            }
+          ]
+        }
+      },
+      "reason": {
+        "state": "not_stated",
+        "value": null
+      },
+      "chronology": {
+        "relation": "candidate_later",
+        "approval_date": {
+          "label": "decision date",
+          "value": "2026-12-01.",
+          "type": "date",
+          "source": {
+            "source_id": "DOC-0001",
+            "path": "doc-0001.html",
+            "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+            "raw_file_sha256": "045e7e014d1e7180b287442b71fac8ae3a853d321832dbf2d42040c823248899",
+            "coordinate_space": "body-text-no-headings-v1",
+            "quote": "Decision date: 2026-12-01.",
+            "body_start": 51,
+            "body_end": 77,
+            "body_utf8_start": 51,
+            "body_utf8_end": 77
+          },
+          "complete": true,
+          "answer_supported": false,
+          "citations": [
+            {
+              "field": "decision date",
+              "value": "2026-12-01.",
+              "quote": "Decision date: 2026-12-01.",
+              "source_id": "DOC-0001",
+              "path": "doc-0001.html",
+              "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+              "body_start": 51,
+              "body_end": 77,
+              "start": 51,
+              "end": 77,
+              "stacked_field_suspected": false
+            }
+          ]
+        },
+        "candidate_date": {
+          "label": "decision date",
+          "value": "2026-12-09.",
+          "type": "date",
+          "source": {
+            "source_id": "DOC-0002",
+            "path": "doc-0002.html",
+            "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+            "raw_file_sha256": "963f08e4cd4af9448782df097a999d1b8b827d25a588109ad8d9f08360437ec4",
+            "coordinate_space": "body-text-no-headings-v1",
+            "quote": "Decision date: 2026-12-09.",
+            "body_start": 47,
+            "body_end": 73,
+            "body_utf8_start": 47,
+            "body_utf8_end": 73
+          },
+          "complete": true,
+          "answer_supported": false,
+          "citations": [
+            {
+              "field": "decision date",
+              "value": "2026-12-09.",
+              "quote": "Decision date: 2026-12-09.",
+              "source_id": "DOC-0002",
+              "path": "doc-0002.html",
+              "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+              "body_start": 47,
+              "body_end": 73,
+              "start": 47,
+              "end": 73,
+              "stacked_field_suspected": false
+            }
+          ]
+        },
+        "basis": "Source-declared decision dates; not revision or authorization order."
+      },
+      "review_required": true,
+      "source_status_changed": false,
+      "execution_authorized": false,
+      "next_step": "Review both sources and the stated or missing hold reason before authorizing any source revision or effect."
+    }
+  ],
+  "annotations": {
+    "DOC-0001": [
+      {
+        "kind": "held_candidate",
+        "subject": "Project Kestrel",
+        "approval": {
+          "source_id": "DOC-0001",
+          "path": "doc-0001.html",
+          "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+          "raw_file_sha256": "045e7e014d1e7180b287442b71fac8ae3a853d321832dbf2d42040c823248899",
+          "coordinate_space": "body-text-no-headings-v1",
+          "quote": "Deployment status: Approved.",
+          "body_start": 22,
+          "body_end": 50,
+          "body_utf8_start": 22,
+          "body_utf8_end": 50,
+          "name_evidence": {
+            "label": "name",
+            "value": "Project Kestrel",
+            "type": "literal_field",
+            "source": {
+              "source_id": "DOC-0001",
+              "path": "doc-0001.html",
+              "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+              "raw_file_sha256": "045e7e014d1e7180b287442b71fac8ae3a853d321832dbf2d42040c823248899",
+              "coordinate_space": "body-text-no-headings-v1",
+              "quote": "Name: Project Kestrel",
+              "body_start": 0,
+              "body_end": 21,
+              "body_utf8_start": 0,
+              "body_utf8_end": 21
+            },
+            "complete": true,
+            "answer_supported": false,
+            "citations": [
+              {
+                "field": "name",
+                "value": "Project Kestrel",
+                "quote": "Name: Project Kestrel",
+                "source_id": "DOC-0001",
+                "path": "doc-0001.html",
+                "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+                "body_start": 0,
+                "body_end": 21,
+                "start": 0,
+                "end": 21,
+                "stacked_field_suspected": false
+              }
+            ]
+          },
+          "status_evidence": {
+            "label": "deployment status",
+            "value": "Approved.",
+            "type": "literal_field",
+            "source": {
+              "source_id": "DOC-0001",
+              "path": "doc-0001.html",
+              "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+              "raw_file_sha256": "045e7e014d1e7180b287442b71fac8ae3a853d321832dbf2d42040c823248899",
+              "coordinate_space": "body-text-no-headings-v1",
+              "quote": "Deployment status: Approved.",
+              "body_start": 22,
+              "body_end": 50,
+              "body_utf8_start": 22,
+              "body_utf8_end": 50
+            },
+            "complete": true,
+            "answer_supported": false,
+            "citations": [
+              {
+                "field": "deployment status",
+                "value": "Approved.",
+                "quote": "Deployment status: Approved.",
+                "source_id": "DOC-0001",
+                "path": "doc-0001.html",
+                "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+                "body_start": 22,
+                "body_end": 50,
+                "start": 22,
+                "end": 50,
+                "stacked_field_suspected": false
+              }
+            ]
+          }
+        },
+        "candidate": {
+          "source_id": "DOC-0002",
+          "path": "doc-0002.html",
+          "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+          "raw_file_sha256": "963f08e4cd4af9448782df097a999d1b8b827d25a588109ad8d9f08360437ec4",
+          "coordinate_space": "body-text-no-headings-v1",
+          "quote": "Deployment status: Held.",
+          "body_start": 22,
+          "body_end": 46,
+          "body_utf8_start": 22,
+          "body_utf8_end": 46,
+          "name_evidence": {
+            "label": "name",
+            "value": "Project Kestrel",
+            "type": "literal_field",
+            "source": {
+              "source_id": "DOC-0002",
+              "path": "doc-0002.html",
+              "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+              "raw_file_sha256": "963f08e4cd4af9448782df097a999d1b8b827d25a588109ad8d9f08360437ec4",
+              "coordinate_space": "body-text-no-headings-v1",
+              "quote": "Name: Project Kestrel",
+              "body_start": 0,
+              "body_end": 21,
+              "body_utf8_start": 0,
+              "body_utf8_end": 21
+            },
+            "complete": true,
+            "answer_supported": false,
+            "citations": [
+              {
+                "field": "name",
+                "value": "Project Kestrel",
+                "quote": "Name: Project Kestrel",
+                "source_id": "DOC-0002",
+                "path": "doc-0002.html",
+                "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+                "body_start": 0,
+                "body_end": 21,
+                "start": 0,
+                "end": 21,
+                "stacked_field_suspected": false
+              }
+            ]
+          },
+          "status_evidence": {
+            "label": "deployment status",
+            "value": "Held.",
+            "type": "literal_field",
+            "source": {
+              "source_id": "DOC-0002",
+              "path": "doc-0002.html",
+              "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+              "raw_file_sha256": "963f08e4cd4af9448782df097a999d1b8b827d25a588109ad8d9f08360437ec4",
+              "coordinate_space": "body-text-no-headings-v1",
+              "quote": "Deployment status: Held.",
+              "body_start": 22,
+              "body_end": 46,
+              "body_utf8_start": 22,
+              "body_utf8_end": 46
+            },
+            "complete": true,
+            "answer_supported": false,
+            "citations": [
+              {
+                "field": "deployment status",
+                "value": "Held.",
+                "quote": "Deployment status: Held.",
+                "source_id": "DOC-0002",
+                "path": "doc-0002.html",
+                "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+                "body_start": 22,
+                "body_end": 46,
+                "start": 22,
+                "end": 46,
+                "stacked_field_suspected": false
+              }
+            ]
+          }
+        },
+        "reason": {
+          "state": "not_stated",
+          "value": null
+        },
+        "chronology": {
+          "relation": "candidate_later",
+          "approval_date": {
+            "label": "decision date",
+            "value": "2026-12-01.",
+            "type": "date",
+            "source": {
+              "source_id": "DOC-0001",
+              "path": "doc-0001.html",
+              "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+              "raw_file_sha256": "045e7e014d1e7180b287442b71fac8ae3a853d321832dbf2d42040c823248899",
+              "coordinate_space": "body-text-no-headings-v1",
+              "quote": "Decision date: 2026-12-01.",
+              "body_start": 51,
+              "body_end": 77,
+              "body_utf8_start": 51,
+              "body_utf8_end": 77
+            },
+            "complete": true,
+            "answer_supported": false,
+            "citations": [
+              {
+                "field": "decision date",
+                "value": "2026-12-01.",
+                "quote": "Decision date: 2026-12-01.",
+                "source_id": "DOC-0001",
+                "path": "doc-0001.html",
+                "hash": "sha256:7b97a70baf0908eb641f7fb673fda6749066251cadefc52e76a3ce8c9989d129",
+                "body_start": 51,
+                "body_end": 77,
+                "start": 51,
+                "end": 77,
+                "stacked_field_suspected": false
+              }
+            ]
+          },
+          "candidate_date": {
+            "label": "decision date",
+            "value": "2026-12-09.",
+            "type": "date",
+            "source": {
+              "source_id": "DOC-0002",
+              "path": "doc-0002.html",
+              "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+              "raw_file_sha256": "963f08e4cd4af9448782df097a999d1b8b827d25a588109ad8d9f08360437ec4",
+              "coordinate_space": "body-text-no-headings-v1",
+              "quote": "Decision date: 2026-12-09.",
+              "body_start": 47,
+              "body_end": 73,
+              "body_utf8_start": 47,
+              "body_utf8_end": 73
+            },
+            "complete": true,
+            "answer_supported": false,
+            "citations": [
+              {
+                "field": "decision date",
+                "value": "2026-12-09.",
+                "quote": "Decision date: 2026-12-09.",
+                "source_id": "DOC-0002",
+                "path": "doc-0002.html",
+                "hash": "sha256:58f22946782e7e678a153cc8a14397c9cea64e5571d2b107c9f44d2de99a7a35",
+                "body_start": 47,
+                "body_end": 73,
+                "start": 47,
+                "end": 73,
+                "stacked_field_suspected": false
+              }
+            ]
+          },
+          "basis": "Source-declared decision dates; not revision or authorization order."
+        },
+        "review_required": true,
+        "source_status_changed": false,
+        "execution_authorized": false,
+        "next_step": "Review both sources and the stated or missing hold reason before authorizing any source revision or effect."
+      }
+    ]
+  },
+  "limits": {
+    "sources": 64,
+    "body_characters": 200000,
+    "total_utf8_bytes": 2097152,
+    "fields": 512
+  },
+  "authority": "Source inspection and question proposals only; fresh native verification is required.",
+  "snapshot": "sha256:8d3e30a331914a2ad89897748d0a2d5b7ce4627584f507a5b12720139dbd099a",
+  "status": "mapped",
+  "normalization_is_evidence": false
+}

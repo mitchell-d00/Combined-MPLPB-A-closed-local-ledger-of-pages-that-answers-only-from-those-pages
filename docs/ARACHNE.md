@@ -67,6 +67,20 @@ complete supported date. Citations keep the punctuation. Partial, qualified,
 impossible and timezone-ambiguous dates remain unsupported. Decision date,
 effective date, request time and Git revision order remain distinct roles.
 
+## Approved and Held: review before action
+
+The map attaches a `held_candidate` review notice to an Approved source when a
+separate eligible source declares Held for the same explicit Name. Native exact-field
+verification checks the name/status, optional decision date and any Hold reason.
+The notice links both source hashes and exact spans. It states when a reason is
+missing. Multiple holds stay visible; older, equal-date and undated candidates
+keep their chronology instead of disappearing behind a newest-wins rule.
+
+These are map annotations on the approval, not edits to the original approval.
+`review_required:true`, `source_status_changed:false` and
+`execution_authorized:false` remain explicit. Forged or stale maps fail recheck;
+a source change during inspection clears every notice.
+
 ## Authority and preserved failures
 
 A later date or source connection does not retire a record or authorize an
@@ -80,3 +94,9 @@ arithmetic. The unchanged automatic-cancellation case remains failed because
 ordinary cancellation prose alone does not create an authorized retirement.
 The new component's checks and any release decision are separate from an
 independent black-box qualification or general usability claim.
+
+The separately versioned [Switch held-candidate-v2 contract](SWITCH_TEST.md)
+checks this review-notice behavior and passes11/11 in the authored replay.
+The original retirement requirement still scores10/11. Both results remain.
+[Calendar Calculator](CALENDAR_CALCULATOR.md) is the source-bound native D6
+component used for supported date arithmetic.

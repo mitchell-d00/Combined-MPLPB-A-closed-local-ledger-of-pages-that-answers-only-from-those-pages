@@ -596,13 +596,56 @@
         ".well-known/arachne.json",
         "tests/test_arachne.py",
         "tests/test_arachne_boundaries.py",
-        "handoff/al/arachne-question-map-01"
+        "handoff/al/arachne-question-map-01",
+        "tests/test_arachne_notices.py",
+        "handoff/al/arachne-held-notices-01"
       ],
       "evidence": [
         "docs/ARACHNE.md",
-        "handoff/al/arachne-question-map-01/REPORT.md"
+        "handoff/al/arachne-question-map-01/REPORT.md",
+        "handoff/al/arachne-held-notices-01/REPORT.md"
       ],
       "note": "Finite source-location and question proposals; no answer support, truth, source mutation or execution authority. Original automatic-retirement diagnostic remains failed."
+    },
+    {
+      "id": "switch-test-api",
+      "label": "Switch frozen replay and independent readback",
+      "scopes": [
+        "product",
+        "project"
+      ],
+      "status": "native source included; follow exact CI/merge receipts",
+      "paths": [
+        "tools/switch_test.py",
+        "tests/test_switch_test.py",
+        "docs/SWITCH_TEST.md",
+        ".well-known/switch-test.json"
+      ],
+      "evidence": [
+        "docs/SWITCH_TEST.md",
+        "handoff/al/arachne-held-notices-01/REPORT.md"
+      ],
+      "note": "Separate module, entry point and prerequisites; no authority inferred from a catalog label. Original-v1 and held-candidate-v2 remain distinct."
+    },
+    {
+      "id": "calendar-calculator",
+      "label": "Calendar Calculator source-bound native date arithmetic",
+      "scopes": [
+        "product",
+        "project"
+      ],
+      "status": "native source included; follow exact CI/merge receipts",
+      "paths": [
+        "docs/CALENDAR_CALCULATOR.md",
+        ".well-known/calendar-calculator.json",
+        "mplpb_answers/d6.py",
+        "tests/test_d6_calendar.py"
+      ],
+      "evidence": [
+        "docs/CALENDAR_CALCULATOR.md",
+        "handoff/al/arachne-held-notices-01/REPORT.md"
+      ],
+      "note": "Separate module, entry point and prerequisites; no authority inferred from a catalog label. Original-v1 and held-candidate-v2 remain distinct."
     }
   ],
   "relations": [

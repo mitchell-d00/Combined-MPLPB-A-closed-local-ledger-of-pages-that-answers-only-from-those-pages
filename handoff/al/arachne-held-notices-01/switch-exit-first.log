@@ -1,0 +1,15 @@
+test_failed_original_contract_is_a_failing_cli_exit (tests.test_switch_test.SwitchTests.test_failed_original_contract_is_a_failing_cli_exit) ... FAIL
+
+======================================================================
+FAIL: test_failed_original_contract_is_a_failing_cli_exit (tests.test_switch_test.SwitchTests.test_failed_original_contract_is_a_failing_cli_exit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_switch_test.py", line 28, in test_failed_original_contract_is_a_failing_cli_exit
+    self.assertEqual(p.returncode,1);self.assertEqual(json.loads(p.stdout)['failed'],1)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 1
+
+----------------------------------------------------------------------
+Ran 1 test in 6.023s
+
+FAILED (failures=1)

@@ -7,16 +7,22 @@ Last reviewed: 2026-12-10.
 
 ## Current checkpoint · 2026-12-10
 
-**Arachne candidate:** [Source-to-question mapping](ARACHNE.md) is implemented in this
-branch, not a release receipt. It preserves original bytes, proposes finite question
-families and calendar plans, and leaves support/authority to native verification.
-The [qualification report](../handoff/al/arachne-question-map-01/REPORT.md) retains
-all first failures, a final local suite of 2,032 tests (two skipped), and the unchanged
-four-gate diagnostic's **10/11**, with automatic retirement still failed. Hosted
-exact-head CI, merge and deployment are separate. The [Nabu ship queue](NABU_SHIP_QUEUE.json)
-reserves distinct entries for Arachne, Switch Test/API and Calendar Calculator
-only after their individual release evidence exists. The external benchmark offer
-also waits for the unchanged required benchmark to pass.
+**Arachne, Switch Test/API and Calendar Calculator:** [Source-to-question mapping](ARACHNE.md) preserves original
+bytes, proposes finite question families/calendar plans and attaches native-verified
+Approved/Held review notices. [Switch Test/API](SWITCH_TEST.md) retains the original
+four-gate diagnostic at **10/11** and separately scores the user-directed held-candidate
+contract at **11/11**. A notice does not satisfy the original automatic-retirement
+requirement. [Calendar Calculator](CALENDAR_CALCULATOR.md) is the existing native D6
+source-date component with explicit roles and counting policies.
+
+The [first qualification](../handoff/al/arachne-question-map-01/REPORT.md) and
+[notice/replay supplement](../handoff/al/arachne-held-notices-01/REPORT.md) keep
+first errors, corrections and source pins. The initial hosted stop at
+`fe9b232c1b38b772d69bcdf3e083c2ef42898a06` caught an unrefreshed status-review
+record. Its failure stays public. [PR #286](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/286) carries exact-head CI and merge; deployment
+is a separate receipt. The [Nabu queue](NABU_SHIP_QUEUE.json) reserves separate
+cards/tablets for all three after their individual ship evidence exists.
+No independent black-box or universal pass is claimed.
 
 The ledger and strict reader are components of Combined MPLPB / Nabu, not the whole product. Nabu is the modular catalog/user guide; Combined MPLPB demonstrates the integrated system being used to build and maintain itself.
 
