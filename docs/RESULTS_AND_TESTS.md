@@ -1,6 +1,6 @@
 # Results and their tests
 
-Last reviewed: 2026-12-10.
+Last reviewed: 2026-12-11.
 
 [34 native acceptance contracts](../evaluation/native-contracts-34/RESULTS.md)
 retain the supplied Python 3.10 failure, first 29/34 matrix and separate repairs.

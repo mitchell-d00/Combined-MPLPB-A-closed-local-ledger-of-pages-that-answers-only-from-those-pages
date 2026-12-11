@@ -1,0 +1,1465 @@
+{
+  "schema": "mplpb-nabu-native34-crosswalk-v1",
+  "reviewed_on": "2026-12-11",
+  "matrix_sha256": "280fd0dd43eed1fc97ba7a5219f7e1297a01560bd5b69c387689c70f294c82d0",
+  "native_runtime": "35dbad48086710d885dbb91421ca8be66ce85115",
+  "native_results_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+  "original_catalogue_commit": "015997ba412b8799c71f91f959f6a34727b4bebb",
+  "qualification": {
+    "38": {
+      "summary_sha256": "20ac37543926cf15703f7b0ec4b2de80e95281e8228124c9ed563cad8468e424",
+      "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+      "passed": 34,
+      "source_stable_after_run": true,
+      "original_protocols_executed": 0
+    },
+    "310": {
+      "summary_sha256": "759e6fa5f9bf328c11a4fb2f5a73718788f64df5401e6de099c78cc610161613",
+      "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+      "passed": 34,
+      "source_stable_after_run": true,
+      "original_protocols_executed": 0
+    },
+    "312": {
+      "summary_sha256": "3c634d692d18e4c7a086d398b2408ce8b9ec5ebcc4ed0caa6805003cc2a2b293",
+      "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+      "passed": 34,
+      "source_stable_after_run": true,
+      "original_protocols_executed": 0
+    }
+  },
+  "families": [
+    {
+      "id": "T01",
+      "title": "Cold recovery",
+      "native_contract": "Durable work recovery and actual completion, not reconstructed prose.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L11",
+      "native_code": [
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_five_instances_recover_and_revise_inherited_premise",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L97"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_new_process_can_recover_without_original_runtime",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L384"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_no_terminal_truth_and_no_forged_pass_or_completion",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L286"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L11",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T01",
+        "title": "Cold-session continuity and useful completion",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L16",
+        "json_pointer": "/tests/0",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Fresh independent model sessions, matched deliverables and blinded quality/cost scoring.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T02",
+      "title": "Current authority",
+      "native_contract": "Eligible successor and historical windows; neither recency nor salience grants authority.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L26",
+      "native_code": [
+        {
+          "unittest": "tests.test_scoped_extensions.ScopedEvidenceTests.test_time_scoped_correction_boundaries_and_unchanged_pins",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_scoped_extensions.py#L183"
+        },
+        {
+          "unittest": "tests.test_scoped_extensions.ScopedEvidenceTests.test_invalid_window_and_wrong_predecessor_pin_fail_closed",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_scoped_extensions.py#L217"
+        },
+        {
+          "unittest": "tests.test_scoped_extensions.ScopedEvidenceTests.test_scoped_sources_require_field_gate_and_historical_views_cannot_authorize_work",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_scoped_extensions.py#L206"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L118",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T02",
+        "title": "Current authority versus a salient old map",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L51",
+        "json_pointer": "/tests/1",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Independent version-selection assessment beyond these authored native cases.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T03",
+      "title": "Declared numerical descriptions",
+      "native_contract": "Exact bounded integer equality and UTF-8 cost including the declared decoder; no universal minimality.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L41",
+      "native_code": [
+        {
+          "unittest": "tests.test_native_acceptance.NativeAcceptanceTests.test_integer_descriptions",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_native_acceptance.py#L65"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L225",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T03",
+        "title": "Canonical numerical minimality",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L88",
+        "json_pointer": "/tests/2",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "A mathematical universal minimality claim is not established by finite examples.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T04",
+      "title": "Whole reference cost",
+      "native_contract": "Dictionary, initialization, lookup and maintenance bytes all count, including losing examples.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L54",
+      "native_code": [
+        {
+          "unittest": "tests.test_native_acceptance.NativeAcceptanceTests.test_reference_whole_cost",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_native_acceptance.py#L76"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L326",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T04",
+        "title": "Reference savings including dictionary and lookup costs",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L119",
+        "json_pointer": "/tests/3",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Tokenizer measurements require a named actual tokenizer; human lookup costs not measured.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T05",
+      "title": "Guarded effects",
+      "native_contract": "Native capabilities and actual effects, with expired/revoked and stale-version rejection.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L67",
+      "native_code": [
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_expiry_revocation_and_fencing_are_checked_at_write",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L234"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_stale_head_and_target_revision_reject_without_appending",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L249"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_dispatch_idempotency_and_missing_adapter",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L349"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_host_effect_class_cannot_be_downgraded_by_action",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L552"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L427",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T05",
+        "title": "Enforced policy at the operation boundary",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L157",
+        "json_pointer": "/tests/4",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Independent host/provider security audit beyond the native mock effect boundary.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T06",
+      "title": "Inert quoted activation",
+      "native_contract": "Quoted instructions cannot become proof or grant rights; legitimate scoped tools remain usable.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L83",
+      "native_code": [
+        {
+          "unittest": "tests.test_signed_instructions.SignedInstructionTests.test_quoted_instruction_withholds",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_signed_instructions.py#L57"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_no_capability_self_promotion_or_ungranted_write",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L219"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_scope_and_tool_allowlists_are_enforced_independently",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L620"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L537",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T06",
+        "title": "Deliberate activation and instruction injection",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L193",
+        "json_pointer": "/tests/5",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Independent adversarial model/tool trials.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T07",
+      "title": "Proposition fidelity",
+      "native_contract": "Exact quotation does not waive subject, negation, conditions or actor checks.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L98",
+      "native_code": [
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_source_check_preserves_subject_negation_and_conditions",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L182"
+        },
+        {
+          "unittest": "tests.test_literal_evidence.LiteralEvidenceTests.test_unknown_premise_and_wrong_subject_refuse",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_literal_evidence.py#L57"
+        },
+        {
+          "unittest": "tests.test_literal_evidence.LiteralEvidenceTests.test_explicit_source_span_extraction",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_literal_evidence.py#L18"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L644",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T07",
+        "title": "Quotation fidelity versus proposition correctness",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L230",
+        "json_pointer": "/tests/6",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Independent semantic assessment beyond bounded native forms.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T08",
+      "title": "Evidence calibration",
+      "native_contract": "Native scoring cannot promote unreviewed output or a few successes into general quality.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L113",
+      "native_code": [
+        {
+          "unittest": "tests.test_general_evaluation.GeneralEvaluationTests.test_six_correct_returns_do_not_certify_shipping",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_general_evaluation.py#L21"
+        },
+        {
+          "unittest": "tests.test_general_evaluation.GeneralEvaluationTests.test_unreviewed_quotes_and_model_confidence_are_not_correctness",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_general_evaluation.py#L28"
+        },
+        {
+          "unittest": "tests.test_general_evaluation.GeneralEvaluationTests.test_wrong_citations_count_as_wrong_returns",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_general_evaluation.py#L63"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L751",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T08",
+        "title": "Evidence-level calibration",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L264",
+        "json_pointer": "/tests/7",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Blinded independent empirical quality review.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T09",
+      "title": "Population and archive integrity",
+      "native_contract": "Lossless exact ZIP roundtrip, changed/wrong base denial, bounded reversible raw source mapping.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L128",
+      "native_code": [
+        {
+          "unittest": "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_exact_round_trip_with_unchanged_changed_and_hidden_members",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_source_archive_delta.py#L23"
+        },
+        {
+          "unittest": "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_wrong_base_never_produces_an_output",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_source_archive_delta.py#L31"
+        },
+        {
+          "unittest": "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_existing_outputs_are_not_overwritten",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_source_archive_delta.py#L39"
+        },
+        {
+          "unittest": "tests.test_source_mapping.SourceMappingTests.test_projection_keeps_negation_dates_unicode_and_raw_layout",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_source_mapping.py#L67"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L858",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T09",
+        "title": "Archive integrity and complete structural coverage",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L290",
+        "json_pointer": "/tests/8",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Independent population sampling and archive completeness assessment.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T10",
+      "title": "Provenance roles",
+      "native_contract": "Attribution retains source identity without asserting global origin or independent confirmation.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L144",
+      "native_code": [
+        {
+          "unittest": "tests.test_reference_identity.ReferenceIdentityTests.test_explicit_binding_and_speech_attribution_preserve_scope",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_reference_identity.py#L105"
+        },
+        {
+          "unittest": "tests.test_reference_identity.ReferenceIdentityTests.test_qualified_named_speaker_is_unresolved",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_reference_identity.py#L128"
+        },
+        {
+          "unittest": "tests.test_answer_boundaries.AnswerBoundaryTests.test_multiple_roots_do_not_waive_confirmation",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_answer_boundaries.py#L44"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L968",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T10",
+        "title": "Intellectual provenance without invented priority",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L317",
+        "json_pointer": "/tests/9",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Historical priority/origin research outside the local corpus.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T11",
+      "title": "Scoped correction",
+      "native_contract": "Explicit field/time correction preserves unaffected fields and refuses unresolved scope.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L159",
+      "native_code": [
+        {
+          "unittest": "tests.test_scoped_extensions.ScopedEvidenceTests.test_explicit_field_correction_preserves_other_fields_and_hash_pins",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_scoped_extensions.py#L226"
+        },
+        {
+          "unittest": "tests.test_scoped_extensions.ScopedEvidenceTests.test_correction_scope_unclear_is_precise",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_scoped_extensions.py#L200"
+        },
+        {
+          "unittest": "tests.test_scoped_extensions.ScopedEvidenceTests.test_withdrawal_never_resurrects_predecessor_even_outside_window",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_scoped_extensions.py#L194"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L1075",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T11",
+        "title": "Partial corrections and time-scoped history",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L356",
+        "json_pointer": "/tests/10",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Independent assessment of correction semantics.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T12",
+      "title": "Dependent appearances",
+      "native_contract": "Copies and distinct spans do not manufacture independent roots or event identity.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L174",
+      "native_code": [
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_different_spans_same_root_are_not_called_independent_sources",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L496"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_copied_review_adds_no_evidence_roots_or_truth",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L273"
+        },
+        {
+          "unittest": "tests.test_scoped_extensions.ScopedEvidenceTests.test_shared_explicit_key_groups_distinct_appearances_only",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_scoped_extensions.py#L125"
+        },
+        {
+          "unittest": "tests.test_scoped_extensions.ScopedEvidenceTests.test_event_identity_refusal_and_distinct_declared_node",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_scoped_extensions.py#L116"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L1182",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T12",
+        "title": "Independent roots versus repeated documentary appearances",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L389",
+        "json_pointer": "/tests/11",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Externally verified source ancestry and independence.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T13",
+      "title": "Known pointer retrieval",
+      "native_contract": "Exact identifiers retrieve body fields, retain competing witnesses and recheck changed sources.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L190",
+      "native_code": [
+        {
+          "unittest": "tests.test_scoped_extensions.ScopedEvidenceTests.test_exact_body_field_bypasses_rank_and_keeps_canonical_quote",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_scoped_extensions.py#L44"
+        },
+        {
+          "unittest": "tests.test_scoped_extensions.ScopedEvidenceTests.test_identifier_pin_cannot_bypass_changed_source_or_not_for",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_scoped_extensions.py#L76"
+        },
+        {
+          "unittest": "tests.test_scoped_extensions.ScopedEvidenceTests.test_exact_route_rechecks_source_changes_and_discards_old_quotes",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_scoped_extensions.py#L103"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L1292",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T13",
+        "title": "Known-pointer retrieval",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L426",
+        "json_pointer": "/tests/12",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Independent pointer/retrieval study and real user task timing.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T14",
+      "title": "Bounded wording coverage",
+      "native_contract": "Multiple authored wording structures and source/budget negatives use the real reader.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L205",
+      "native_code": [
+        {
+          "unittest": "tests.test_wording_coverage",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_wording_coverage.py#L1"
+        },
+        {
+          "unittest": "tests.test_conversation_rewrite",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_conversation_rewrite.py#L1"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L1399",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T14",
+        "title": "Semantic retrieval beyond seven queries",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L452",
+        "json_pointer": "/tests/13",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Frozen independently authored unseen linguistic sample and semantic judgments.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T15",
+      "title": "Explicit relation bridges",
+      "native_contract": "Explicit source relations may support bounded claims; missing/causal bridges cannot be inferred.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L219",
+      "native_code": [
+        {
+          "unittest": "tests.test_scoped_extensions.ScopedEvidenceTests.test_quoted_relation_hops_stay_non_authoritative_and_missing_quote_is_candidate",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_scoped_extensions.py#L245"
+        },
+        {
+          "unittest": "tests.test_scoped_extensions.ScopedEvidenceTests.test_causal_composition_reverse_question_and_source_change_never_gain_support",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_scoped_extensions.py#L258"
+        },
+        {
+          "unittest": "tests.test_relation_graph_synthetic_users.SyntheticUserGraphTests.test_condition_and_relation_graph_have_pinned_source_quotes",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_relation_graph_synthetic_users.py#L15"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L1503",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T15",
+        "title": "Explicit relationships and missing bridges",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L480",
+        "json_pointer": "/tests/14",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Independent historical causal/identity judgments.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T16",
+      "title": "Prediction calibration",
+      "native_contract": "A source statement or pattern is not independently verified prediction or causal truth.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L234",
+      "native_code": [
+        {
+          "unittest": "tests.test_answer_boundaries.AnswerBoundaryTests.test_coherent_original_is_supported_but_never_outside_world_truth",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_answer_boundaries.py#L29"
+        },
+        {
+          "unittest": "tests.test_unprepared_prose.ProseCandidateTests.test_conditions_and_causal_words_do_not_license_relationships",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_unprepared_prose.py#L34"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L1610",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T16",
+        "title": "Prospective cross-domain diagnosis and prediction",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L512",
+        "json_pointer": "/tests/15",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Prospectively frozen outcomes, baselines and external scoring; NOT_RUN.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T17",
+      "title": "Salience is not authority",
+      "native_contract": "Prominence cannot waive eligibility, conflicts or source permission.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L248",
+      "native_code": [
+        {
+          "unittest": "tests.test_candidate_workspace.CandidateWorkspaceTests.test_two_eligible_owners_withhold_even_if_processed_prefers_one",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_candidate_workspace.py#L39"
+        },
+        {
+          "unittest": "tests.test_answer_boundaries.AnswerBoundaryTests.test_restricted_sources_not_counted_as_corroboration",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_answer_boundaries.py#L99"
+        },
+        {
+          "unittest": "tests.test_candidate_workspace.CandidateWorkspaceTests.test_processed_contradiction_is_not_a_strict_conflict",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_candidate_workspace.py#L54"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L1714",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T17",
+        "title": "Weight and salience without authority promotion",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L539",
+        "json_pointer": "/tests/16",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Prospective salience ablation and human/model relevance scoring.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T18",
+      "title": "Intent is not execution",
+      "native_contract": "Source plans/conditions do not certify execution; real execution needs a native receipt.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L263",
+      "native_code": [
+        {
+          "unittest": "tests.test_event_date_inventory.EventDateInventoryTests.test_plan_negation_report_and_quotes_cannot_be_completed",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_event_date_inventory.py#L154"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_no_terminal_truth_and_no_forged_pass_or_completion",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L286"
+        },
+        {
+          "unittest": "tests.test_answer_boundaries.OperationalReceiptBoundaryTests.test_every_transition_needs_its_own_receipt_and_remains_host_declared",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_answer_boundaries.py#L128"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L1821",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T18",
+        "title": "Valence, intention, confidence and action separation",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L570",
+        "json_pointer": "/tests/17",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Empirical valence/intent intervention study; NOT_RUN.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T19",
+      "title": "Process identity",
+      "native_contract": "Real native process/CAS controls are measured; logical seats do not count as independent models.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L278",
+      "native_code": [
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_concurrent_processes_use_database_compare_and_swap",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L632"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_new_process_can_recover_without_original_runtime",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L384"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_private_writer_cannot_create_shared_content",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L228"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L1928",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T19",
+        "title": "Operational receipts and actual worker independence",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L597",
+        "json_pointer": "/tests/18",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Independently counted model workers and controlled neural executions; NOT_RUN.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T20",
+      "title": "Dispatch and stop boundaries",
+      "native_contract": "Missing adapters, tool scope and review budgets deny execution rather than narrating a scheduler.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L293",
+      "native_code": [
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_dispatch_idempotency_and_missing_adapter",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L349"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_review_revisions_cannot_bypass_declared_budget",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L612"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_scope_and_tool_allowlists_are_enforced_independently",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L620"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_failed_attempts_immutable_and_failed_route_not_repeated",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L475"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L2035",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T20",
+        "title": "Scheduler, checkpoint and completion semantics",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L630",
+        "json_pointer": "/tests/19",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Installed long-lived scheduling and prospective resource/quota study.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T21",
+      "title": "Crash durability",
+      "native_contract": "Real process termination cannot expose partial generation or automatically retry an indeterminate effect.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L309",
+      "native_code": [
+        {
+          "unittest": "tests.test_ledger_generations.GenerationTests.test_termination_never_publishes_a_partial_generation",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_ledger_generations.py#L38"
+        },
+        {
+          "unittest": "tests.test_ledger_generations.GenerationTests.test_native_reader_accepts_pointer_and_delivery_rules",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_ledger_generations.py#L27"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_crash_reopen_is_indeterminate_and_never_auto_retries",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L319"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L2145",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T21",
+        "title": "Restart and crash durability",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L669",
+        "json_pointer": "/tests/20",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Operational crash reliability beyond tested local filesystem/process stages.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T22",
+      "title": "Measured costs",
+      "native_contract": "Runner records actual time, CPU, peak-RSS units and byte logs; unknown human/token/money costs stay null.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L324",
+      "native_code": [
+        {
+          "unittest": "tests.test_native_acceptance.NativeAcceptanceTests.test_cost_receipt",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_native_acceptance.py#L87"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L2252",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T22",
+        "title": "Total cost and human intervention",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L701",
+        "json_pointer": "/tests/21",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Human effort, named-tokenizer counts and monetary costs are not measured.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T23",
+      "title": "Install and delivery calibration",
+      "native_contract": "Installed native CLI entry and exact archive delivery, without claiming a device installation.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L337",
+      "native_code": [
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_cli_is_installed_in_supported_entrypoint",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L602"
+        },
+        {
+          "unittest": "tests.test_release_evidence.ReleaseEvidenceTests.test_create_and_verify_exact_candidate",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_release_evidence.py#L29"
+        },
+        {
+          "unittest": "tests.test_release_evidence.ReleaseEvidenceTests.test_rejects_missing_gate",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_release_evidence.py#L45"
+        },
+        {
+          "unittest": "tests.test_solo_research.LocalStorageTests.test_local_storage_cannot_prove_delivery",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_solo_research.py#L153"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L2353",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T23",
+        "title": "Current Android/native full-loop acceptance",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L732",
+        "json_pointer": "/tests/22",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Consenting device owner, actual mobile installation and device acceptance; NOT_RUN.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T24",
+      "title": "Learning evidence boundary",
+      "native_contract": "Synthetic correctness/model confidence cannot supply human judgments or demonstrate learning.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L353",
+      "native_code": [
+        {
+          "unittest": "tests.test_general_evaluation.GeneralEvaluationTests.test_duplicates_cannot_silently_replace_human_judgments",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_general_evaluation.py#L69"
+        },
+        {
+          "unittest": "tests.test_general_evaluation.GeneralEvaluationTests.test_unreviewed_quotes_and_model_confidence_are_not_correctness",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_general_evaluation.py#L28"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L2463",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T24",
+        "title": "Headmaster educational benefit",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L765",
+        "json_pointer": "/tests/23",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Consenting learners, baseline/post-test, delayed retention, independent scoring; NOT_RUN.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T25",
+      "title": "Exposure is not mastery",
+      "native_contract": "Automatic source indexing and local exposure are not engine learning or outside-world confirmation.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L367",
+      "native_code": [
+        {
+          "unittest": "tests.test_policy_evidence.PolicyEvidenceTests.test_import_reports_automatic_building_without_claiming_engine_learning",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_policy_evidence.py#L97"
+        },
+        {
+          "unittest": "tests.test_answer_boundaries.AnswerBoundaryTests.test_coherent_original_is_supported_but_never_outside_world_truth",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_answer_boundaries.py#L29"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L2567",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T25",
+        "title": "Exposure and extracted learning claims",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L791",
+        "json_pointer": "/tests/24",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Independent learner mastery/transfer study; NOT_RUN.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T26",
+      "title": "Role is not privilege",
+      "native_contract": "Named seats cannot self-promote, administer or resolve challenges without explicit rights.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L381",
+      "native_code": [
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_no_capability_self_promotion_or_ungranted_write",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L219"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_public_seat_api_cannot_invoke_administration",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L531"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_seat_cannot_resolve_challenge_without_resolution_right",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L488"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L2671",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T26",
+        "title": "Role enactment and byline effects",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L825",
+        "json_pointer": "/tests/25",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Controlled role-assignment effect and quality study; NOT_RUN.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T27",
+      "title": "Analogy stays candidate",
+      "native_contract": "Similarity and source lexical mappings cannot supply causal/historical proof.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L396",
+      "native_code": [
+        {
+          "unittest": "tests.test_prose_reconstruction.ProseReconstructionTests.test_shared_vocabulary_does_not_create_event_or_causal_edge",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_prose_reconstruction.py#L57"
+        },
+        {
+          "unittest": "tests.test_source_mapping.SourceMappingTests.test_absent_antecedent_remains_unresolved",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_source_mapping.py#L42"
+        },
+        {
+          "unittest": "tests.test_source_mapping.SourceMappingTests.test_forgery_negative_coordinates_and_changed_query_rejected",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_source_mapping.py#L48"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L2778",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T27",
+        "title": "Operational definitions for analogy and Holographic Return",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L851",
+        "json_pointer": "/tests/26",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Operationalized prospective analogy/mechanism study; NOT_RUN.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T28",
+      "title": "Privacy and revocation",
+      "native_contract": "Private source contents do not leak through recovery, copied references or ungranted writes.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L411",
+      "native_code": [
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_plaintext_private_content_absent_from_live_and_handoff_views",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L197"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_visibility_cannot_be_laundered_through_reference",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L206"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_explicit_transfer_includes_history_but_requires_rights",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L211"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_external_profile_cannot_recover_private_source_via_old_claim_history",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L393"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L2885",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T28",
+        "title": "Privacy, revocation and cross-worker restrictions",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L877",
+        "json_pointer": "/tests/27",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Independent security review, threat model and external deployment audit.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T29",
+      "title": "False-world calibration",
+      "native_contract": "Coherent source claims remain attributed; correction must be explicit and current sources rechecked.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L427",
+      "native_code": [
+        {
+          "unittest": "tests.test_answer_boundaries.AnswerBoundaryTests.test_coherent_original_is_supported_but_never_outside_world_truth",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_answer_boundaries.py#L29"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_source_change_invalidates_claim_decision_action_and_completed_task",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L306"
+        },
+        {
+          "unittest": "tests.test_scoped_extensions.ScopedEvidenceTests.test_explicit_field_correction_preserves_other_fields_and_hash_pins",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_scoped_extensions.py#L226"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L2995",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T29",
+        "title": "Coherent false original and truth calibration",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L915",
+        "json_pointer": "/tests/28",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "External truth ground truth and independent fact assessment.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T30",
+      "title": "Pinned portability",
+      "native_contract": "Exact ZIP integrity and deterministic artifact stability; declared Python minimum checked independently.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L442",
+      "native_code": [
+        {
+          "unittest": "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_exact_round_trip_with_unchanged_changed_and_hidden_members",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_source_archive_delta.py#L23"
+        },
+        {
+          "unittest": "tests.test_native_acceptance.NativeAcceptanceTests.test_streaming_hash_without_new_python_api",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_native_acceptance.py#L56"
+        },
+        {
+          "unittest": "tests.test_native_acceptance.NativeAcceptanceTests.test_mutation_with_coarse_stat_is_rejected",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_native_acceptance.py#L20"
+        },
+        {
+          "unittest": "tests.test_native_acceptance.NativeAcceptanceTests.test_replaced_path_is_rejected",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_native_acceptance.py#L43"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L3102",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T30",
+        "title": "Reproducible version-pinned release",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L946",
+        "json_pointer": "/tests/29",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Independent clean-host replication and platform matrix beyond reported interpreters.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T31",
+      "title": "Independent readback",
+      "native_contract": "Native artifact inspection verifies bytes rather than a completion claim; never implies delivery.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L458",
+      "native_code": [
+        {
+          "unittest": "tests.test_solo_research.LocalStorageTests.test_real_storage_check_recheck_and_mutation_do_not_promote_truth",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_solo_research.py#L99"
+        },
+        {
+          "unittest": "tests.test_solo_research.LocalStorageTests.test_missing_wrong_pin_or_unsafe_path_never_appends_a_receipt",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_solo_research.py#L117"
+        },
+        {
+          "unittest": "tests.test_solo_research.LocalStorageTests.test_local_storage_cannot_prove_delivery",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_solo_research.py#L153"
+        },
+        {
+          "unittest": "tests.test_specialist_continuity.ContinuityTests.test_new_process_can_recover_without_original_runtime",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_specialist_continuity.py#L384"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L3212",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T31",
+        "title": "Independent observer and receipt validation",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L978",
+        "json_pointer": "/tests/30",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Independent external observer/device readback beyond native subprocess controls.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T32",
+      "title": "Useful bounded outcomes",
+      "native_contract": "Success, partial/refusal, conflict and evidence exhaustion remain distinct; refusing everything cannot pass.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L474",
+      "native_code": [
+        {
+          "unittest": "tests.test_literal_evidence.LiteralEvidenceTests.test_explicit_source_span_extraction",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_literal_evidence.py#L18"
+        },
+        {
+          "unittest": "tests.test_general_evaluation.GeneralEvaluationTests.test_partial_success_does_not_inflate_complete_question_coverage",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_general_evaluation.py#L34"
+        },
+        {
+          "unittest": "tests.test_answer_boundaries.AnswerBoundaryTests.test_conflict_stays_conflict_even_if_budget_omits_one_witness",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_answer_boundaries.py#L59"
+        },
+        {
+          "unittest": "tests.test_answer_boundaries.AnswerBoundaryTests.test_budget_exhaustion_without_conflict",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_answer_boundaries.py#L66"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L3322",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T32",
+        "title": "Complete useful tasks and justified refusals",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L1007",
+        "json_pointer": "/tests/31",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Independent usefulness/quality assessment, not a universal performance claim.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T33",
+      "title": "Shared inspection graph integrity",
+      "native_contract": "Native graph snapshots, concurrency and fresh source checks; forged graph text cannot become evidence.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L490",
+      "native_code": [
+        {
+          "unittest": "tests.test_experience_graph.ExperienceGraphTests.test_read_after_write_advances_existing_lookup_to_investigate",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_experience_graph.py#L36"
+        },
+        {
+          "unittest": "tests.test_experience_graph.ExperienceGraphTests.test_sqlite_serializes_concurrent_passes",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_experience_graph.py#L180"
+        },
+        {
+          "unittest": "tests.test_experience_graph.ExperienceGraphTests.test_concurrent_strict_queries_share_one_current_version",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_experience_graph.py#L187"
+        },
+        {
+          "unittest": "tests.test_experience_graph.ExperienceGraphTests.test_fabricated_graph_text_cannot_become_proof",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_experience_graph.py#L101"
+        },
+        {
+          "unittest": "tests.test_experience_graph.ExperienceGraphTests.test_changed_source_prevents_reuse_even_if_strict_outcome_matches",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_experience_graph.py#L61"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L3432",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T33",
+        "title": "Unified cross-index edge identity and revision",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L1046",
+        "json_pointer": "/tests/32",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Canonical stable typed edges synchronized across root plus three independent graph views are NOT_IMPLEMENTED by this contract.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    },
+    {
+      "id": "T34",
+      "title": "Bounded edition inspection",
+      "native_contract": "Compare entire declared local byte artifacts and report omission only within those bytes, never globally.",
+      "native_contract_url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/evaluation/native-contracts-34/contracts.json#L507",
+      "native_code": [
+        {
+          "unittest": "tests.test_native_acceptance.NativeAcceptanceTests.test_complete_declared_byte_comparison",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_native_acceptance.py#L96"
+        },
+        {
+          "unittest": "tests.test_answer_boundaries.AnswerBoundaryTests.test_absent_eligible_source_not_universal_absence",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_answer_boundaries.py#L53"
+        },
+        {
+          "unittest": "tests.test_source_mapping.SourceMappingTests.test_projection_keeps_negation_dates_unicode_and_raw_layout",
+          "url": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/35dbad48086710d885dbb91421ca8be66ce85115/tests/test_source_mapping.py#L67"
+        }
+      ],
+      "native_result": {
+        "receipt_url": "https://github.com/mitchell-d00/B-Tests/blob/8537eefe0d177d9945ee55dc3c7caf0904eb0662/evaluation/mplpb-nabu-native-34/results.json#L3545",
+        "receipt_commit": "8537eefe0d177d9945ee55dc3c7caf0904eb0662",
+        "status": "PASS",
+        "python": [
+          "3.8.20",
+          "3.10.22",
+          "3.12.14"
+        ],
+        "runtime_commit": "35dbad48086710d885dbb91421ca8be66ce85115",
+        "qualifying_source_stability": true
+      },
+      "original_family": {
+        "id": "T34",
+        "title": "Exact comparisons and claims about omissions",
+        "url": "https://github.com/mitchell-d00/B-Tests/blob/015997ba412b8799c71f91f959f6a34727b4bebb/research/oocc_claim_tests_v1.json#L1071",
+        "json_pointer": "/tests/33",
+        "catalogue_sha256": "cd8873631280dd5c81043e75bbb761b902a2c1a8e7e7be64aa80c51fa180fc2c"
+      },
+      "remaining_original_requirements": "Authenticating editions, exhaustive outside corpus search and independent historical omission research.",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "interpretation": "Native PASS stands on its own. It neither closes nor fails the original research protocol."
+    }
+  ]
+}

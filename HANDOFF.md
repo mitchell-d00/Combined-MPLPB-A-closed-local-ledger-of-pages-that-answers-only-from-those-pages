@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-10.
+Last reviewed: 2026-12-11.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `01a66b7b5bd6a7d2e6fa6ef74627f71610800023` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `e6fb63de3ffae188c5202160c87d2903922bc16ac2bfa35ce47c332c2c9e264d`.
+Base commit: `35dbad48086710d885dbb91421ca8be66ce85115` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5e8308440fa32d53ffe15c7ff9a60e3c2e6e9479a3450a564ac42f795114bf2f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,7 +15,7 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-The34 in B-Tests I want to pass all34; Combined MPLPB/Nabu/B-Tests answer in code to each. Clarified target:34 native-code acceptance contracts, with original research requirements and unrun studies reported separately.
+The34 in B-Tests I want to pass all34; Combined MPLPB/Nabu/B-Tests answer in code to each. Clarified target:34 native-code acceptance contracts, with original research requirements and unrun studies reported separately. Mitchell: The native-code acceptance contracts are independently runnable. Once the34 are passed and set, push and merge the complete standalone set to both Combined MPLPB and B-Tests, separately from comparative studies. Link native contracts to the original34 so people and AI can explore evidence and understand what passed while human studies remain open.
 
 ### Implemented scope
 
@@ -24,6 +24,8 @@ The34 in B-Tests I want to pass all34; Combined MPLPB/Nabu/B-Tests answer in cod
 - Add bounded numerical/reference cost and local-byte edition audit; execute real reader/work/graph controls.
 - Publish native code, frozen results and repeatable driver in scoped draft PRs in Combined and B-Tests.
 - Repair additional minimum-Python library calls in native comparison, strict pairing, application and source/evaluation helpers; identical questions and denial rules.
+- Add direct T01–T34 crosswalks linking original families, exact executable controls, pinned native receipts and open original research requirements.
+- Expose the standalone set in current docs, README and machine discovery; add an external-pin archive verifier.
 
 ### Validation recorded
 
@@ -36,19 +38,23 @@ The34 in B-Tests I want to pass all34; Combined MPLPB/Nabu/B-Tests answer in cod
 - Seven strict-pairing/runner controls pass; changed-source output cannot qualify.
 - First extracted runtime bundle missed a fixture; corrected bundle passes127 tests and first bundle is retained losslessly.
 - Initial hosted3.8 provisioning failed on Ubuntu26.04; native matrix runners now pinned22.04 with full3.8 regression added.
+- Clean35dbad480 source native34/34 on3.8/3.10/3.12, unchanged after each run; extracted bundle134 checks pass.
+- Full minimum3.8 run on35dbad480:2060 tests,one allowed-import-surface failure,three skips. Preserve failure; replace helper import with builtin iterator recipe, leaving import allowlist unchanged.
+- 29 strict-pairing/dependency controls pass on3.8 and3.12 after import-boundary correction.
+- External-pin verifier4 controls pass; transport integrity never claims behavior or research execution.
 
 ### Limitations and blocked checks
 
 - Original research protocols not executed; no independent/model/human/device trials.
 - T33 native inspection graph does not implement canonical typed-edge synchronization across three independent views.
 - Two artifact reads are bounded observations, not a lock or permanent truth guarantee.
-- Final compatibility source qualification, full3.8 regression and exact-head CI are separate pending gates.
+- Final corrected source replays and exact-head CI remain separate gates.
 
 ### Next steps
 
-- Freeze candidate source, replay from extracted tracked runtime ZIP and run final native34 matrix.
-- Review final full regressions, exact-head CI and evidence integrity.
-- Return scoped draft links and verified evidence; no merge/release/deploy or held-study restart.
+- Freeze corrected candidate and verify source-stable native34 replays, installed wheels and bundle replay.
+- Publish verified evidence in both repositories; wait for exact-head CI and merge both when qualifying checks pass, as Mitchell authorized.
+- Keep every original research requirement, study hold and first failure separate from standalone native results.
 
 ## Use this ZIP in your repository
 

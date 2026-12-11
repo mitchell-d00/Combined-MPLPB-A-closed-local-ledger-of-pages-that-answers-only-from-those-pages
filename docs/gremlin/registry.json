@@ -1,6 +1,6 @@
 {
   "schema": "gremlin-registry-v1",
-  "reviewed_on": "2026-12-10",
+  "reviewed_on": "2026-12-11",
   "inspected_revision": "6f6589562f72b5ac28252cae60603d944a0ee121",
   "departments": {
     "reader": {
@@ -666,7 +666,10 @@
         ".github/workflows/native-contracts-34.yml",
         "mplpb_combined/compat.py",
         "tests/test_compatibility.py",
-        "tools/check_native_minimum_install.py"
+        "tools/check_native_minimum_install.py",
+        "docs/NATIVE_ACCEPTANCE_34_CROSSWALK.md",
+        "tools/verify_native_contract_evidence.py",
+        "tests/test_native_contract_evidence.py"
       ],
       "evidence": [
         "evaluation/native-contracts-34/RESULTS.md",

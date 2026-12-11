@@ -1,6 +1,6 @@
 # Combined MPLPB / Nabu: 34 native acceptance contracts
 
-Last reviewed: 2026-12-10.
+Last reviewed: 2026-12-11.
 
 These are **34 executable native-code acceptance contracts**, adapted from the
 34 B-Tests families under Mitchell's explicit direction. They run production
@@ -13,6 +13,10 @@ for each T01–T34. Human learning, independent judges, prospective prediction a
 device trials remain unrun here. T33 tests existing inspection-graph integrity;
 it does not implement or certify canonical typed edges across three independent
 views. No model is called. Existing held studies remain held.
+
+## Explore the families
+
+[Explore T01–T34, native receipts and open original requirements](NATIVE_ACCEPTANCE_34_CROSSWALK.md). Each entry links the original family, exact native controls and a pinned result. No human study is required to run this code.
 
 ## Replay
 

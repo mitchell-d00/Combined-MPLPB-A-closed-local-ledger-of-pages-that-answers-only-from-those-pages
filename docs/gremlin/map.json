@@ -1,10 +1,10 @@
 {
   "schema": "gremlin-map-v1",
-  "reviewed_on": "2026-12-10",
+  "reviewed_on": "2026-12-11",
   "inspected_revision": "6f6589562f72b5ac28252cae60603d944a0ee121",
   "meaning": "Maintenance index. Links and impact hints confer no evidence, release status or authority.",
-  "tracked_paths": 79337,
-  "pathset_sha256": "8c0be1c782e7d827e38b4b65faec9ffef1a7f8f01ef6c1909adf695c07b6fb38",
+  "tracked_paths": 79346,
+  "pathset_sha256": "d09aaad4bb46a459fdcea76f24c5e34833d0c9855e8bbca90d635d1761120965",
   "ownership_index": "docs/departments/components.json",
   "evidence_index": "docs/results.json",
   "content_exclusions": [
@@ -342,8 +342,8 @@
       "status": "mixed distribution and coordination",
       "note": "Ownership is not a minimal runtime/package manifest.",
       "paths": [],
-      "tracked_files": 1390,
-      "content_sha256": "cbe4765636226965c53e5acf88136285872983f0ce0e58ecce67a04061eda5a8",
+      "tracked_files": 1391,
+      "content_sha256": "6238c63353ae6233ca4ec22d2949c348776d9d754420f4c4be11ff634b0f4266",
       "evidence": [
         {
           "path": "docs/departments/delivery-operations.md",
@@ -467,7 +467,7 @@
       "note": "Maintenance graph and change-review hints; no effect authority or exhaustive dependency claim.",
       "kind": "component",
       "tracked_files": 8,
-      "content_sha256": "32a4266193cb289ecdee1dc6ffa739eed572b2d6992e7cb604bf8ad9866ec87d"
+      "content_sha256": "9ada8622ff2264f1056a206692b56ccdf3de227a1d777d178b79b7f104a9ba09"
     },
     {
       "id": "handoff",
@@ -638,7 +638,7 @@
       "note": "Records, eligibility, revisions and provenance; source assertion and truth remain separate.",
       "paths": [],
       "tracked_files": 11,
-      "content_sha256": "ec7945b3df7c292158f1f1e77ef620b31e631f267cfe6a7b1730f6c82b4c6ad8",
+      "content_sha256": "c219e431d260b74d4316e839a0e72fbc55818b19e55264fd51cb0963d75b6409",
       "evidence": [
         {
           "path": "docs/departments/ledger.md",
@@ -665,7 +665,10 @@
         ".github/workflows/native-contracts-34.yml",
         "mplpb_combined/compat.py",
         "tests/test_compatibility.py",
-        "tools/check_native_minimum_install.py"
+        "tools/check_native_minimum_install.py",
+        "docs/NATIVE_ACCEPTANCE_34_CROSSWALK.md",
+        "tools/verify_native_contract_evidence.py",
+        "tests/test_native_contract_evidence.py"
       ],
       "evidence": [
         {
@@ -679,8 +682,8 @@
       ],
       "note": "Native contracts only. Original research prerequisites, missing multi-view mechanism and all holds remain separate.",
       "kind": "component",
-      "tracked_files": 257,
-      "content_sha256": "738bb8ec9248ed3d04d6c9693c05576ca8cc1450e1e8a704de3f305ccbaa1f9c"
+      "tracked_files": 266,
+      "content_sha256": "cc684f3c069ff3e3ad6514476bece5f4a351715c7a142c8fc3e19603abbedbfd"
     },
     {
       "id": "native-distribution",
@@ -1465,7 +1468,7 @@
       "scope_from_index": "Project-maintenance map for components, typed links, data, experiments and revisit conditions; no reader or effect-support claim.",
       "status_from_index": "Nine local maintenance boundary tests passed after correcting a fixture-only missing department entry. Repository-scale and extracted-candidate checks recorded in the Gremlin PR report. Independent assessment and relay benefit NOT_RUN. Chronos first slice passed 12/12 frozen software controls and both clean-checkout bidirectional routes, with 49 focused preservation tests. Independent and human assessments remain NOT_RUN.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "f2543e7f45391e3a3611b8b87f9868d6254b2132001c2a210df0f61052d093c0",
+      "content_sha256": "56f39282b4eda8150cecb5d48c8d366794ee0739035ce23ee810e354e2ea6462",
       "evidence": [
         {
           "path": "docs/results.json",
@@ -2675,11 +2678,11 @@
       "paths": [
         "evaluation/native-contracts-34"
       ],
-      "tracked_files": 248,
+      "tracked_files": 254,
       "scope_from_index": "34 authored native acceptance adaptations with frozen selectors and separate original research prerequisites; no model/human/device study.",
       "status_from_index": "First29/34 and Python3.8 first33/34 retained; repaired development3.10/3.12 34/34; final committed qualification separate.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "483841acbec170db683028d2f02c22c8ede534af3b89085745842ed2184d1581",
+      "content_sha256": "356c7780743e9567d1348c0283413052b0973b5977bafab78497e469e6a25882",
       "evidence": [
         {
           "path": "docs/results.json",
@@ -3258,11 +3261,11 @@
       "paths": [
         "evaluation"
       ],
-      "tracked_files": 76604,
+      "tracked_files": 76610,
       "scope_from_index": "Original frozen root benchmarks retain their labels and revision. The Primary Book Test generates separate quote controls and runs user-authored questions over pinned book excerpts.",
       "status_from_index": "Frozen benchmark results retain their scope. Primary Book Test batches have their own seeds, source receipts and case outcomes.",
       "status_authority": "docs/results.json; may describe a historical pin",
-      "content_sha256": "75c709dc97584cae65ca6a1276f6256d5786d193c02cfaa2c60c655a412bfaa9",
+      "content_sha256": "098279d11ca5d24403bbd01439a57c4520ef0a33975fbd85fd37b54661e52bf0",
       "evidence": [
         {
           "path": "docs/results.json",
@@ -3755,8 +3758,8 @@
       "status": "apparatus and historical evidence",
       "note": "A test path is not a passing or independent measurement.",
       "paths": [],
-      "tracked_files": 77173,
-      "content_sha256": "2edf3f89f36162c5e39ac9cc7c2cf3b2b4e449ed7f6003a9853fc7b9f38eea48",
+      "tracked_files": 77181,
+      "content_sha256": "13edda67f0ffec293287257f6a5d78a7d7313b45a8ed8f6205bc29340882f934",
       "evidence": [
         {
           "path": "docs/departments/testing-evaluation.md",
@@ -4875,7 +4878,7 @@
       "evidence": [
         {
           "path": "docs/NATIVE_ACCEPTANCE_34.md",
-          "sha256": "29f52e95ba1f9f23808dbd298f105dce5927b05291e09e1e352d81570c66b8a8"
+          "sha256": "ed7180acdc3188e42f571138b4b2f774ffe5373a88da61ec792a4ec6dc75bfac"
         }
       ],
       "note": "Authored acceptance replay, not independent research qualification."
