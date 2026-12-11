@@ -1,6 +1,6 @@
 # Combined MPLPB — how the pieces connect
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-11.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
@@ -381,6 +381,8 @@ be assessed against the actual deployment and storage mode.
 · [Rollback](ROLLBACK.md) · [Threat model](PRODUCTION_THREAT_MODEL.md).
 
 ## Delivery and packaging
+
+The native wheel, application-only source ZIP and full research source are separate deliveries from this repository. Native installation does not fetch `evaluation/`, handoff packets or papers. Each compact build publishes file sizes, hashes and its source commit/tree in `downloads/native-delivery.json`; see [direct installation and reproduction](INSTALLATION.md#wheel-and-command-line-tools). The browser and desktop/MCP hosts retain their own requirements.
 
 | Distribution | Includes | Does not imply |
 |---|---|---|

@@ -76,6 +76,18 @@ jobs:
           "$RUNNER_TEMP/mplpb-workspace-installed/bin/mplpb-synonym-graph" query --db synonyms.sqlite --collection coelacanth 'What catalogue number belongs to the coelacanth display specimen?' > "$RUNNER_TEMP/mplpb-zipped/synonym-wheel-smoke.json"
           python -c 'import json, sys; hit = json.load(open(sys.argv[1])); assert hit["status"] == "candidate" and set(hit["records"]) == {"LOT-88"} and set(hit["fields"]) == {"Catalog Number"}' "$RUNNER_TEMP/mplpb-zipped/synonym-wheel-smoke.json"
           sha256sum "$RUNNER_TEMP/mplpb-zipped/workspace-wheel/"*.whl > "$RUNNER_TEMP/mplpb-zipped/workspace-wheel.sha256"
+      - name: Build and install compact application delivery FROM ZIP
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/mplpb-unpacked"
+          python -m pip install "setuptools==75.3.2" "wheel==0.45.1"
+          python -m tools.build_native_delivery --wheel-dir "$RUNNER_TEMP/mplpb-zipped/workspace-wheel" \
+            --source-commit "$(cat "$RUNNER_TEMP/mplpb-zipped/commit.sha")" \
+            --source-tree "$(cat "$RUNNER_TEMP/mplpb-zipped/tree.sha")" \
+            --output "$RUNNER_TEMP/mplpb-zipped/native-downloads"
+          python -m tools.check_native_delivery_install --directory "$RUNNER_TEMP/mplpb-zipped/native-downloads" \
+            --output "$RUNNER_TEMP/mplpb-zipped/native-install.json"
       - name: Replay committed reference evidence FROM ZIP
         shell: bash
         run: |

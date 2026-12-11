@@ -4,8 +4,8 @@ Last reviewed: 2026-12-11.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f62bf6ced82dd4860018aa7c62f0fa5576d39b21` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `15e6df0f506e8c089ad39d320d27b3237cf3d6718bf744ec80ef6ae85f69401b`.
+Base commit: `6446eb566782ed691a349c2def2d5b8fbd3861f8` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `dadc40df86f7baa77bcbbe04db6c179313a0027268cdf20b7839a1ce0224512a`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,39 +15,40 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Would readme description change has documentation kept up with what mplpb nabu cast is in Fri dec11-2026. We should note repo size and what parts are what so the paths have a file count.78k+files is a hit on the repo unless we keep it clean and separated.
+Can we do separating archive delivery would be the next size-reduction task. In same repo installation should already be small and fast
 
 ### Implemented scope
 
-- Publish a pinned repository map with physical directory file/byte totals and explicit overlapping four-path scopes.
-- Link scope counts from README and discovery without expanding its quickstart or changing runtime.
-- Refresh product/cast descriptions and correct shipped280status; preserve historical failures and all holds.
-- Align Nabu live discovery/cards with the same snapshot through a separate Sites publication.
-- Preserve first hosted Gremlin stale-map rejection and refresh the existing generated map without weakening its rule.
+- Keep retained research evidence and old pins in the same repository; separate native application downloads from archive delivery.
+- Publish the existing native ZIP, a direct wheel, application-only source ZIP and per-build size/hash/source-pin manifest.
+- Reject stale wheels and unexpected archive contents; test isolated wheel installation and compact-source rebuild on supported Python versions.
+- Keep full-source, desktop/MCP/browser and human research requirements separately scoped.
 
 ### Validation recorded
 
-- Counter fixture tests pass on3.8.20 and3.12; pinned metadata and physical sums verified.
-- Measured main8ac7b5:79372tracked files,3663963791bytes; evaluation76610files; core108files.
-- README179lines and quickstart unchanged; infrastructure/status/docs checks pass.
-- Nabu local static build18tests pass; counts visible across four cards/API/client and historical turns unchanged.
-- Evidence ZIP SHA 5834d8013c35c17e7389a4c4b594dce1691797b39f11f696bc62e04f737697bd passedCRC,inventory and every member hash.
-- Nabu Site version58published;6changed public entry points match committed build; archive-identity assumption failure retained separately.
-- Correction packet hash 864ff5f8a0d791b3342e0479991280a8cfe592a7c1ffb74824e3c276d425e8a4 passedCRC,inventory and allmember hashes.
-- Corrected local Gremlin and Chronos checks and11metadata/map controls pass; final fresh hosted CI remains separate.
+- Observed current public native ZIP: 452030 bytes; wheel expanded payload 1397782 bytes, only three runtime packages and metadata.
+- Eight focused controls pass after preserving the first 6/7 test result; tampered wheel was refused with an earlier equivalent diagnostic. Exact committed-candidate qualification is next.
+- Frozen candidate 8ebf2f27b107a693f18dab85ba790797cc6a72f6: native ZIP 452313 bytes, direct wheel 459939 bytes, source ZIP 458715 bytes / 111 source files.
+- Python 3.8.20 and 3.12.14 both rebuild compact source, install both wheels offline in isolated environments and pass runtime/source-state/workspace controls.
+- First map freshness check failed after the discovery update; preserve that pin/log, then separately refresh and recheck.
+- Ten focused controls pass on Python 3.8 and 3.12, including oversized source/wheel and unsafe manifest paths; HTTP download replay also passed.
+- Real-wheel qualification at 8449b6e4698ae1731c98309088758934d044f2ab rejected a valid nested dist-info/licenses/LICENSE layout. Retain this first failure; allow safe metadata nesting while keeping package modules flat, then separately requalify.
+- Corrected helpers at 6446eb566782ed691a349c2def2d5b8fbd3861f8 pass real-wheel and compact-source rebuild/install qualification on Python 3.8 and 3.12; archive SHA-256 5f49774678fb0c2ff698333f52d4a6a99d38cb27674022280d168d86fc2927b9 passed CRC/inventory/all member hashes.
+- First local full suite ran 2068 tests: 11 loopback PermissionErrors and 3 researcher-journey failures, 2 skips; retain failure. New final evidence ZIP SHA-256 f0628cadaafaea6bc6af8bfac5a0427af39e792e8fa73f9471fb668ef3da0489 includes the original artifact qualification packet unchanged.
+- All 95 affected local server/journey checks passed with loopback access; final packet 988bb6f5354d7fa5dff452f3adc0536bf20d6d3ce65be0d923e485188188d67a retains prior packets and first full failure unchanged.
 
 ### Limitations and blocked checks
 
-- This is a pinned metadata inventory, not a live file count, benchmark or clone-size promise.
-- Audience scopes overlap; other Nabu projects and Site source are outside repository totals.
-- No evidence migration/deletion, history rewrite or reduction in full clone size.
-- Managed Site browser QA unavailable; exact-headCI and deployed publication remain separate receipts.
-- First Gremlin check remains failed at f62bf6; fresh corrected-head checks are separate.
+- Full clone size and historical archive storage remain unchanged.
+- No PyPI publication, minimal desktop/MCP bundle or human study result is claimed.
+- Timing observations describe one machine/network, not a performance guarantee.
+- Pre-freeze diagnostic manifest is not pinned evidence; final qualification must use committed source.
+- Restricted local regression failed; network-enabled contrasts, exact-head hosted CI and actual Pages publication are separate gates.
 
 ### Next steps
 
-- Verify public evidence bytes and required exact-head checks, then publish this documentation update.
-- Publish and verify Nabu Site path/count consistency, preserving its audience.
+- Finish full regression and generated-map check, preserve original failures, publish evidence and exact-head CI.
+- Ship compact downloads through the existing Pages pipeline only after required checks; verify actual published artifacts separately.
 
 ## Use this ZIP in your repository
 
