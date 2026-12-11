@@ -4,8 +4,7 @@ Last reviewed: 2026-12-11.
 
 [34 native acceptance contracts](../evaluation/native-contracts-34/RESULTS.md)
 retain the supplied Python 3.10 failure, first 29/34 matrix and separate repairs.
-The [replay guide](NATIVE_ACCEPTANCE_34.md) states the native contracts and original
-unrun research requirements separately. Exact committed qualification follows.
+The [replay guide](NATIVE_ACCEPTANCE_34.md), [34-family crosswalk](NATIVE_ACCEPTANCE_34_CROSSWALK.md) and [pinned qualification](../handoff/al/native-contracts-34-01/QUALIFICATION.md) record34/34 on3.8/3.10/3.12 at `f39325c8d17b487c9648e9d82673cb8a938e315d`,138 extracted checks and156 B-Tests checks. Original protocols remain open; exact-head CI and integration have separate public receipts.
 
 [Approved/Held notice supplement](../handoff/al/arachne-held-notices-01/REPORT.md):
 original-v1 remains10/11; separately versioned held-candidate-v2 passes11/11.

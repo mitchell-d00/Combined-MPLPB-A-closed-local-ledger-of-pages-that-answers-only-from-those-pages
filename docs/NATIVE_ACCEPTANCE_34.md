@@ -18,6 +18,26 @@ views. No model is called. Existing held studies remain held.
 
 [Explore T01–T34, native receipts and open original requirements](NATIVE_ACCEPTANCE_34_CROSSWALK.md). Each entry links the original family, exact native controls and a pinned result. No human study is required to run this code.
 
+## Download a smaller standalone replay
+
+[Download the evidence ZIP](../handoff/al/native-contracts-34-01/mplpb-nabu-native-34-evidence.zip)
+and [inspect its qualification](../handoff/al/native-contracts-34-01/QUALIFICATION.md).
+Its SHA-256 is `f3a5e0ebcfbb833df42e50e4808888333d06d2a72fff2c65c763b2406f1ec940`.
+It contains the tracked native runtime/test subset, original failures, source pins,
+per-family logs, crosswalk, verifier and replay script. It is not a full repository
+archive. The packaged replay passes138 checks without cloning the full history.
+
+```sh
+python -m zipfile -e mplpb-nabu-native-34-evidence.zip native34-evidence
+python native34-evidence/verify_evidence.py mplpb-nabu-native-34-evidence.zip --sha256 f3a5e0ebcfbb833df42e50e4808888333d06d2a72fff2c65c763b2406f1ec940
+python native34-evidence/replay_bundle.py --output /tmp/new-native34-replay
+```
+
+The [B-Tests integration](https://github.com/mitchell-d00/B-Tests/pull/17) mirrors
+the same bytes. [Combined integration](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/287)
+records exact-head CI and merge status. Native tests and open original research
+requirements remain separate in both human and machine entry points.
+
 ## Replay
 
 From a Combined MPLPB checkout, using Python 3.8 or later on Linux:

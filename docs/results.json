@@ -4729,13 +4729,15 @@
       ],
       "runners": [
         "tools/native_contracts_34.py",
-        "mplpb_work/byte_audit.py"
+        "mplpb_work/byte_audit.py",
+        "tools/verify_native_contract_evidence.py"
       ],
       "reports": [
-        "evaluation/native-contracts-34/RESULTS.md"
+        "evaluation/native-contracts-34/RESULTS.md",
+        "handoff/al/native-contracts-34-01/QUALIFICATION.md"
       ],
       "scope": "34 authored native acceptance adaptations with frozen selectors and separate original research prerequisites; no model/human/device study.",
-      "measurement_status": "First29/34 and Python3.8 first33/34 retained; repaired development3.10/3.12 34/34; final committed qualification separate.",
+      "measurement_status": "Pinned f39325c8d native34/34 onPython3.8/3.10/3.12,127 overlapping invocations perrun,zero skips,source stable;138 extracted guard checks and156 B-Tests unit tests. First29/34 and all portability/packaging failures retained; original protocolsexecuted0. Hosted exact-head CI/integration separate.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "reader",

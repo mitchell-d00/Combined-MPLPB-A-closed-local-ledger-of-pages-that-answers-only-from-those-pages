@@ -655,7 +655,7 @@
         "project",
         "experiment"
       ],
-      "status": "draft native source; final pinned qualification separate",
+      "status": "native source included; pinned acceptance receipts; integration status inPR287",
       "paths": [
         "tools/native_contracts_34.py",
         "mplpb_work/byte_audit.py",
@@ -669,11 +669,13 @@
         "tools/check_native_minimum_install.py",
         "docs/NATIVE_ACCEPTANCE_34_CROSSWALK.md",
         "tools/verify_native_contract_evidence.py",
-        "tests/test_native_contract_evidence.py"
+        "tests/test_native_contract_evidence.py",
+        "handoff/al/native-contracts-34-01"
       ],
       "evidence": [
         "evaluation/native-contracts-34/RESULTS.md",
-        "evaluation/native-contracts-34/contracts.json"
+        "evaluation/native-contracts-34/contracts.json",
+        "handoff/al/native-contracts-34-01/QUALIFICATION.md"
       ],
       "note": "Native contracts only. Original research prerequisites, missing multi-view mechanism and all holds remain separate."
     }

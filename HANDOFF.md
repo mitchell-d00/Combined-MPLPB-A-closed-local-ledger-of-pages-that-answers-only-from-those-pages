@@ -4,8 +4,8 @@ Last reviewed: 2026-12-11.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `35dbad48086710d885dbb91421ca8be66ce85115` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `5e8308440fa32d53ffe15c7ff9a60e3c2e6e9479a3450a564ac42f795114bf2f`.
+Base commit: `f39325c8d17b487c9648e9d82673cb8a938e315d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `ae86a046c2ac5f4eed74b215841a7d90d550438a2fe09fd9b39bfa4b23f9d39f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -42,19 +42,24 @@ The34 in B-Tests I want to pass all34; Combined MPLPB/Nabu/B-Tests answer in cod
 - Full minimum3.8 run on35dbad480:2060 tests,one allowed-import-surface failure,three skips. Preserve failure; replace helper import with builtin iterator recipe, leaving import allowlist unchanged.
 - 29 strict-pairing/dependency controls pass on3.8 and3.12 after import-boundary correction.
 - External-pin verifier4 controls pass; transport integrity never claims behavior or research execution.
+- Final corrected source f39325c8d:34 qualifying native contracts on3.8.20/3.10.22/3.12.14,127 invocations each,zero skips; source/matrix/runner unchanged aftereach.
+- Final corrected extracted bundle138 checks pass; isolated corrected wheels pass onall3interpreters.
+- B-Tests156 tests pass; all34 original-family, native-code and immutable native-result links checked.
+- Evidence f3a5e0... verified forouterSHA,CRC,complete inventory andeverymember hash; B-Tests mirror published and readback verification separate.
 
 ### Limitations and blocked checks
 
 - Original research protocols not executed; no independent/model/human/device trials.
 - T33 native inspection graph does not implement canonical typed-edge synchronization across three independent views.
 - Two artifact reads are bounded observations, not a lock or permanent truth guarantee.
-- Final corrected source replays and exact-head CI remain separate gates.
+- Native acceptance does not implement wider original mechanisms or execute original research protocols; T33 multi-view graph requirement remains explicit.
+- Final exact-head CI and merge receipts are authoritative forintegration; transport integrity alone is not behavioral proof.
 
 ### Next steps
 
-- Freeze corrected candidate and verify source-stable native34 replays, installed wheels and bundle replay.
-- Publish verified evidence in both repositories; wait for exact-head CI and merge both when qualifying checks pass, as Mitchell authorized.
-- Keep every original research requirement, study hold and first failure separate from standalone native results.
+- Complete required exact-head CI and both authorized merges; report actual merge and deployment receipts separately.
+- Use public PR287 and B-TestsPR17 integration records, then recover actual main before new work.
+- Public operators can independently replay the native set; all original study requirements, held inputs and first failures stay separate.
 
 ## Use this ZIP in your repository
 
