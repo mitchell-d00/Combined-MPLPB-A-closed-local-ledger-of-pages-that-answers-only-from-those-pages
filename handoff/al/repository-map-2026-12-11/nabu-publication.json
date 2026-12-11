@@ -1,0 +1,53 @@
+{
+  "site": "Nabu",
+  "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site",
+  "version": 58,
+  "source_commit": "9df334ad0679f9f791c8a16601a1e9051d0ca88d",
+  "deployment_id": "appgdep_6b1c0c801c588191bb4eadb36ac74cf2",
+  "deployment_status": "succeeded",
+  "observed_at": "2026-12-11T14:46:13.374909+00:00",
+  "live_payload_checks": [
+    {
+      "path": "/api/v1/paths.json",
+      "bytes": 8806,
+      "sha256": "d999967aa367fc51268e8b8277586259f9cfd757ecd77dae8fac03b996131c61",
+      "matches_committed_build": true
+    },
+    {
+      "path": "/api/v1/repository-map.json",
+      "bytes": 13356,
+      "sha256": "88917ccb452f7d2c7897bcc330fdd55e91efa3fce98b5f554a61d70d7b631975",
+      "matches_committed_build": true
+    },
+    {
+      "path": "/api/v1/nabu.js",
+      "bytes": 416691,
+      "sha256": "cf759f7a0e4699cc2016c096caa6176d4a46b9f61ae69e37b5777a66e7898d48",
+      "matches_committed_build": true
+    },
+    {
+      "path": "/repository-map/",
+      "bytes": 6554,
+      "sha256": "c9e2c54038777cb11afc541cc48eb79fee59c01c542690c31a75ffce45a18d35",
+      "matches_committed_build": true
+    },
+    {
+      "path": "/",
+      "bytes": 61914,
+      "sha256": "ea3fa9637cb5845e79e5d546ac0af2642df3c9eb4ab4ab014c9ac7aaa9224384",
+      "matches_committed_build": true
+    },
+    {
+      "path": "/api/v1/cast.json",
+      "bytes": 104096,
+      "sha256": "57a584af5d982b66060204c7a4eb36902fc8337dede8453437e1cf9b01dbbf27",
+      "matches_committed_build": true
+    }
+  ],
+  "local_archive_payload_files": 238,
+  "service_archive_files": 238,
+  "raw_uploaded_tar_sha256": "14a5a2081cb069f62a08ec9479838ba6f9ec8ef631fe6c1a3091df5e912720bd",
+  "service_archive_sha256": "13c74bbf59b795f4059d30db06dd340e382471a623cf1bcb86e2fa42a6f3b049",
+  "archive_identity_limit": "An attempted equality check against the service storage tar digest failed. No raw-archive byte identity is claimed; file counts agree, native deployment succeeded and the six changed live entry points match committed build bytes.",
+  "browser_qa": "NOT_RUN; static/native publication and HTTP readback only."
+}

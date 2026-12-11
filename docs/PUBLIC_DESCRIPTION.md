@@ -1,10 +1,12 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-11.
 
 For an AI review of Combined MPLPB / Nabu, [inspect the full system through all four paths](SYSTEM_REVIEW.md) and report exact evidence, coverage gaps and scoped findings.
 
 **The ledger and strict reader are components of Combined MPLPB / Nabu, not the whole product.**
+
+Nabu is a reusable pattern for turning public sources into selectable, evidence-linked catalog entries. Mitchell’s live catalog and Combined MPLPB are one instance; the directing user chooses the entries, components and optional vocabulary. [Product definition](../.well-known/product.json) · [Repository parts, file counts and reading scopes](REPOSITORY_MAP.md).
 
 **Combined MPLPB / Nabu** is the public name for the integrated local evidence
 and continuity system together with its modular discovery hub. Combined MPLPB
@@ -49,6 +51,12 @@ rules, while outside-world truth and interpretation require further evidence.
 
 For a small combination, use the [cited-count calculator example](../examples/reader_calculator/README.md)
 to check source quotations and add two counts with the same unit.
+
+## December 11 product and cast checkpoint
+
+The cast provides selectable functions: M is the directing user, Betty is the implementation/testing step, and Al is the evidence-review step. Those role definitions require an actual assistant session and its authorized tools. Executable components and gates keep their own code, interface and tested boundaries; a role prompt is not an enforcement mechanism. [TeamBuilding](TEAMBUILDING.md).
+
+The [standalone34 native acceptance set](NATIVE_ACCEPTANCE_34.md) passes its declared code contracts on Python3.8/3.10/3.12. The citation-budget repair shipped through [#280](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/280). Original human/judge/device studies and other holds remain separately open. File counts and native passes do not rate the whole catalog or complete those studies.
 
 ## Public, timestamped source record
 

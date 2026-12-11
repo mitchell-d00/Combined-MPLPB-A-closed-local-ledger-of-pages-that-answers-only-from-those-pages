@@ -1,6 +1,6 @@
 # Documentation index
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-11.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
@@ -52,6 +52,8 @@ connects the seven departments without moving their files.
 | Connect a script or local agent | [JavaScript API](../JAVASCRIPT-API.md) / [MCP](MCP_AGENT.md) |
 | Preserve specialist work and host observations | [Work API](SPECIALIST_CONTINUITY_API.md) |
 | Check claims, limitations and experiment status | [Current evidence](CURRENT_STATUS.md) / [result-test index](RESULTS_AND_TESTS.md) |
+
+[Repository map: parts, sizes and path file counts](REPOSITORY_MAP.md).
 
 ## All current guides and coordination entry points
 

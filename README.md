@@ -21,10 +21,10 @@ synthetic demonstration material. [Browser and offline options](docs/INSTALLATIO
 
 ## Choose a route
 
-- [Nabu — Explore the Record](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, see what happened, and follow its evidence.
-- [Shamash — Read the Ledger](docs/MPLPB.md) for installation, importing documents and checking citations.
-- [Enki — Build the Ledger](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling.
-- [Nisaba — Guide to the Method](docs/research/mcphetridge-method/README.md) for constraints, retained failures and research scope.
+- [Nabu — Explore the Record](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, see what happened, and follow its evidence. [Scope: 890 files](docs/REPOSITORY_MAP.md#four-paths).
+- [Shamash — Read the Ledger](docs/MPLPB.md) for installation, importing documents and checking citations. [Scope: 221 files](docs/REPOSITORY_MAP.md#four-paths).
+- [Enki — Build the Ledger](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling. [Scope: 77,425 files](docs/REPOSITORY_MAP.md#four-paths).
+- [Nisaba — Guide to the Method](docs/research/mcphetridge-method/README.md) for constraints, retained failures and research scope. [Scope: 213 files](docs/REPOSITORY_MAP.md#four-paths).
 
 ## Try it from the terminal
 
@@ -72,7 +72,7 @@ The write command reports `wrote DOC-0001` plus its file and content hash.
 [Exact clean-install transcript and verification](evaluation/newcomer-navigation/README.md)
 · [Windows and other installation options](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md)
 
-**Central engineering idea: make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.** [Research overview and goals](docs/RESEARCH_OVERVIEW.md).
+**Central engineering idea: make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.** [Research overview and goals](docs/RESEARCH_OVERVIEW.md). [Repository parts, sizes and file counts](docs/REPOSITORY_MAP.md).
 [Public description and operating boundaries](docs/PUBLIC_DESCRIPTION.md) · [Full environment](docs/COMBINED_MPLPB.md) · [Clio history](docs/clio/README.md) · [ChatGitty Cast Hangout](handoff/CHATGITTY_CAST_HANGOUT.md)
 
 ## Shipped modular components

@@ -1,6 +1,6 @@
 # Review the full Combined MPLPB / Nabu system
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-11.
 
 ## Reviewing the whole system? Start here
 
@@ -51,6 +51,8 @@ Start with [the full system](COMBINED_MPLPB.md), [component map](COMPONENT_MAP.m
 and [result/test index](RESULTS_AND_TESTS.md). Then follow each path's original
 sources at the revision actually assessed. A catalog date, publication date,
 execution time and source commit have different meanings.
+
+[Repository size and four-path scopes](REPOSITORY_MAP.md) explain the large retained evidence archive. File counts locate material; they are not required reading totals, correctness scores or a measure of catalog adoption. The explicit route scopes overlap and refer only to this repository.
 
 ## Required review record
 

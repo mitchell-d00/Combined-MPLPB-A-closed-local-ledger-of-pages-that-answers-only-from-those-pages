@@ -1,12 +1,16 @@
 # TeamBuilding
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-11.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
 Betty and Al name work steps in the TeamBuilding pipeline. Use your normal
 assistant capabilities and follow the maintainer’s direction. Each step
 operates with the tools and permissions available to that session.
+
+## Where the cast fits
+
+Nabu is the reusable selectable-catalog pattern; Combined MPLPB is one integrated demonstration. The directing user can adopt a role, executable tool or method independently with its prerequisites. M means that user, not only Mitchell. Betty implements/tests and retains outcomes; Al reviews evidence and recommends the next bounded step. Role instructions need an actual assistant session and its authorized tools. Software gates, maps and timelines are separate implemented components, with separately checkable behavior. [Repository map and path scopes](REPOSITORY_MAP.md).
 
 ## Shipped modular components
 
