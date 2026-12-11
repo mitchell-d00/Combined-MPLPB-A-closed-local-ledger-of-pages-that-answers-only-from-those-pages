@@ -63,7 +63,12 @@ jobs:
           python tools/build_release_packages.py
           WHEEL_DIR="$(mktemp -d "$RUNNER_TEMP/mplpb-wheels.XXXXXX")"
           python -m pip wheel --no-deps --wheel-dir "$WHEEL_DIR" .
-          python tools/build_release_packages.py --native-wheel-dir "$WHEEL_DIR" --output dist/downloads
+          python -m tools.build_native_delivery --wheel-dir "$WHEEL_DIR" --output dist/downloads \
+            --source-commit "$GITHUB_SHA" --source-tree "$(git rev-parse 'HEAD^{tree}')"
+          python -m pip install "setuptools==75.3.2" "wheel==0.45.1"
+          python -m tools.check_native_delivery_install --directory dist/downloads \
+            --output release/native-delivery-install.json
+          cp dist/downloads/native-delivery.json dist/downloads/mplpb-native-source.zip release/
           cp "$WHEEL_DIR/"*.whl release/
           python -m zipfile -t dist/downloads/mplpb-native.zip
           python tools/verify_readme_quickstart.py \
@@ -115,6 +120,14 @@ jobs:
             "${MPLPB_PAGES_URL%/}/downloads/mplpb-native.zip?revision=$GITHUB_SHA" \
             --output "$RUNNER_TEMP/mplpb-native.zip"
           python -m zipfile -t "$RUNNER_TEMP/mplpb-native.zip"
+      - name: Verify and install the newly published compact artifacts
+        run: |
+          python -m pip install "setuptools==75.3.2" "wheel==0.45.1"
+          python -m tools.check_native_delivery_install \
+            --download-url "${{ steps.deployment.outputs.page_url }}downloads" \
+            --directory "$RUNNER_TEMP/published-native" \
+            --output "$RUNNER_TEMP/published-native-install.json"
+          python -c 'import json, os; from pathlib import Path; assert json.loads((Path(os.environ["RUNNER_TEMP"])/"published-native"/"native-delivery.json").read_text())["source_commit"] == os.environ["GITHUB_SHA"]'
       - name: Install headless Chromium testing harness
         run: python -m pip install "playwright==1.58.0"
       - name: Smoke test newly published site in real Chromium

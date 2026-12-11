@@ -54,7 +54,7 @@ Enki’s large scope includes the retained evaluation archive. It does not make 
 
 ## Choose a smaller delivery
 
-- **Use the application:** follow the [native/browser installation guide](INSTALLATION.md). The existing native package download avoids cloning the whole research repository.
+- **Use the application:** follow the [native/browser installation guide](INSTALLATION.md). The compact native wheel and application-only source ZIP exclude the research archive; each build publishes exact sizes and hashes. No full clone is needed.
 - **Repeat the 34 code contracts:** use the [standalone evidence/replay bundle](NATIVE_ACCEPTANCE_34.md), which includes the required tracked subset and its manifest. It does not require joining a human study.
 - **Inspect a particular failure or repair:** download its pinned evidence packet and follow its source/test pins. Keep the first result beside the later fix and retest.
 - **Inspect the complete record:** use the full repository and its exact revision. The storage cost remains real; this map does not remove files or rewrite history.

@@ -10,7 +10,13 @@
     ],
     "metadata": "One wheel's .dist-info only",
     "runtime_requirements": "Python and pip; no declared third-party application dependencies",
-    "module_suffix": ".py"
+    "module_suffix": ".py",
+    "delivery_manifest": "downloads/native-delivery.json",
+    "direct_wheel": "downloads/combined_mplpb-2.1.0rc1-py3-none-any.whl",
+    "application_source": "downloads/mplpb-native-source.zip",
+    "expanded_budget_bytes": 8388608,
+    "research_archive_required": false,
+    "verification": "Every wheel module matches frozen source; isolated wheel and compact-source rebuild installation; exact hashes and sizes per build."
   },
   "standalone_browser": {
     "archive": "mplpb-monster-browser.zip",
@@ -36,5 +42,18 @@
     "archive": "mplpb-monster.zip",
     "purpose": "Full committed repository for development, review and recovery",
     "excluded": "Untracked local state, held custody, and Git history"
+  },
+  "application_source": {
+    "archive": "mplpb-native-source.zip",
+    "includes": [
+      "pyproject.toml",
+      "README.md",
+      "LICENSE",
+      "mplpb_answers/*.py",
+      "mplpb_combined/*.py",
+      "mplpb_work/*.py"
+    ],
+    "research_archive_required": false,
+    "purpose": "Build or inspect the native CLI packages without the research archive"
   }
 }

@@ -70,7 +70,7 @@ Not in the corpus.
 That refusal exits with code **3**; the supported answer exits with **0**.
 The write command reports `wrote DOC-0001` plus its file and content hash.
 [Exact clean-install transcript and verification](evaluation/newcomer-navigation/README.md)
-· [Windows and other installation options](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md)
+· [Direct wheel, small source ZIP and other installation options](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md)
 
 **Central engineering idea: make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.** [Research overview and goals](docs/RESEARCH_OVERVIEW.md). [Repository parts, sizes and file counts](docs/REPOSITORY_MAP.md).
 [Public description and operating boundaries](docs/PUBLIC_DESCRIPTION.md) · [Full environment](docs/COMBINED_MPLPB.md) · [Clio history](docs/clio/README.md) · [ChatGitty Cast Hangout](handoff/CHATGITTY_CAST_HANGOUT.md)
