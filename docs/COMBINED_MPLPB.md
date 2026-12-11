@@ -1,12 +1,12 @@
 # Combined MPLPB / Nabu — the ledger, laboratory and continuity environment
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-11.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
 **Combined MPLPB / Nabu is the modular system of tools, methods, guides, roles and evidence workflows.**
 **The ledger and strict reader are components of Combined MPLPB / Nabu, not the whole product.**
-Nabu is the catalog and user guide for selecting and combining modules.
+Nabu is the reusable pattern for turning public sources into a selectable catalog; its catalog and guide are modular products within that catalog. The current research demonstration is one instance. [Repository parts, sizes and path scopes](REPOSITORY_MAP.md).
 Combined MPLPB is the integrated demonstration of the full system being used
 to build and maintain itself under user direction. The system includes
 source-bound answering, laboratory work, maps, timelines, permission checks,
