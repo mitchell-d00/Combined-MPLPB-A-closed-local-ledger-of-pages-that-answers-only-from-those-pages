@@ -4,8 +4,8 @@ Last reviewed: 2026-12-11.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `cc72cccef9cc02211ddea75b2dcd61b350e7d7ab` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `aac01f9e1c2f363ad9f24323768b4df4ce3dceab1b5f0aa1a1db5460594475eb`.
+Base commit: `bae686de2ac66d22a119ea0837cb459b97f346c9` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5979caa03f651efcb5c445b348c1cdcb315ae811cef4f0b0b602a6c5e283f083`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -51,6 +51,10 @@ The34 in B-Tests I want to pass all34; Combined MPLPB/Nabu/B-Tests answer in cod
 - Restored both frozen files exactly from6f6589562; every original seal now matches.
 - Exact historical22 CSV transitions and citation audit pass unchanged:12abstentions,4support,3conflicts,3partial.
 - Restoration43controls pass on3.12 and49 on3.8. New guard checks frozen source identities.
+- Repaired runtime bae686de2 native34/34 on3.8/3.10/3.12,127 invocations each,zero skips and unchanged source.
+- Repair standalone packet141 checks passes; all3 installed wheels pass.
+- Exact original historical22 CSV/citation acceptance passes again on pinned bae686de2; every original harness/importer seal matches.
+- Repair packet069c5a... has245members; CRC,inventory andeverymember SHA verified. Previous f3a5e0... packet remains unchanged.
 
 ### Limitations and blocked checks
 
@@ -60,6 +64,7 @@ The34 in B-Tests I want to pass all34; Combined MPLPB/Nabu/B-Tests answer in cod
 - Native acceptance does not implement wider original mechanisms or execute original research protocols; T33 multi-view graph requirement remains explicit.
 - Final exact-head CI and merge receipts are authoritative forintegration; transport integrity alone is not behavioral proof.
 - A native34 pass is not release qualification: all original required historical gates must pass on the final head too.
+- Final release requires fresh exact-head CI after this repair; a previously passing native contract set never substitutes for the original historical gate.
 
 ### Next steps
 

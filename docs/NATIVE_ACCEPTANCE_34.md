@@ -20,16 +20,16 @@ views. No model is called. Existing held studies remain held.
 
 ## Download a smaller standalone replay
 
-[Download the evidence ZIP](../handoff/al/native-contracts-34-01/mplpb-nabu-native-34-evidence.zip)
-and [inspect its qualification](../handoff/al/native-contracts-34-01/QUALIFICATION.md).
-Its SHA-256 is `f3a5e0ebcfbb833df42e50e4808888333d06d2a72fff2c65c763b2406f1ec940`.
+[Download the evidence ZIP](../handoff/al/native-contracts-34-01/mplpb-nabu-native-34-repair-01-evidence.zip)
+and [inspect its qualification](../handoff/al/native-contracts-34-01/REPAIR-QUALIFICATION.md).
+Its SHA-256 is `069c5a597b7316a078af1abddb579e95851bf567947eee48204a4d2d6023b44d`.
 It contains the tracked native runtime/test subset, original failures, source pins,
 per-family logs, crosswalk, verifier and replay script. It is not a full repository
-archive. The packaged replay passes138 checks without cloning the full history.
+archive. The packaged replay passes141 checks without cloning the full history.
 
 ```sh
-python -m zipfile -e mplpb-nabu-native-34-evidence.zip native34-evidence
-python native34-evidence/verify_evidence.py mplpb-nabu-native-34-evidence.zip --sha256 f3a5e0ebcfbb833df42e50e4808888333d06d2a72fff2c65c763b2406f1ec940
+python -m zipfile -e mplpb-nabu-native-34-repair-01-evidence.zip native34-evidence
+python native34-evidence/verify_evidence.py mplpb-nabu-native-34-repair-01-evidence.zip --sha256 069c5a597b7316a078af1abddb579e95851bf567947eee48204a4d2d6023b44d
 python native34-evidence/replay_bundle.py --output /tmp/new-native34-replay
 ```
 
@@ -109,3 +109,5 @@ archive, first 29/34 run, portability failures, separate repairs and retests.
 Later passes do not overwrite earlier misses. Runtime/source pins, extracted
 candidate checks and hosted exact-head CI have separate receipts. A local pass
 is not deployment, release or independent certification.
+
+The [retained initial packet](../handoff/al/native-contracts-34-01/mplpb-nabu-native-34-evidence.zip) is unchanged. [The frozen repair](../handoff/al/native-contracts-34-01/FROZEN-REPAIR.md) explains the first hosted seal rejection. Both original frozen files and every old seal are preserved; the separately pinned native runtime supplies the missing3.8Path predicate only when absent.
