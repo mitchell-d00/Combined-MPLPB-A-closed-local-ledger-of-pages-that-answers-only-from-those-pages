@@ -4,8 +4,8 @@ Last reviewed: 2026-12-11.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `8ac7b5e9e2ba0efffbda977455f95b0335cb6748` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `fa3d3ed8cce97bbdcc28cd26a579ba208ce77228a6d9cf1209de34c533ab2627`.
+Base commit: `f62bf6ced82dd4860018aa7c62f0fa5576d39b21` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `15e6df0f506e8c089ad39d320d27b3237cf3d6718bf744ec80ef6ae85f69401b`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -23,6 +23,7 @@ Would readme description change has documentation kept up with what mplpb nabu c
 - Link scope counts from README and discovery without expanding its quickstart or changing runtime.
 - Refresh product/cast descriptions and correct shipped280status; preserve historical failures and all holds.
 - Align Nabu live discovery/cards with the same snapshot through a separate Sites publication.
+- Preserve first hosted Gremlin stale-map rejection and refresh the existing generated map without weakening its rule.
 
 ### Validation recorded
 
@@ -31,6 +32,9 @@ Would readme description change has documentation kept up with what mplpb nabu c
 - README179lines and quickstart unchanged; infrastructure/status/docs checks pass.
 - Nabu local static build18tests pass; counts visible across four cards/API/client and historical turns unchanged.
 - Evidence ZIP SHA 5834d8013c35c17e7389a4c4b594dce1691797b39f11f696bc62e04f737697bd passedCRC,inventory and every member hash.
+- Nabu Site version58published;6changed public entry points match committed build; archive-identity assumption failure retained separately.
+- Correction packet hash 864ff5f8a0d791b3342e0479991280a8cfe592a7c1ffb74824e3c276d425e8a4 passedCRC,inventory and allmember hashes.
+- Corrected local Gremlin and Chronos checks and11metadata/map controls pass; final fresh hosted CI remains separate.
 
 ### Limitations and blocked checks
 
@@ -38,6 +42,7 @@ Would readme description change has documentation kept up with what mplpb nabu c
 - Audience scopes overlap; other Nabu projects and Site source are outside repository totals.
 - No evidence migration/deletion, history rewrite or reduction in full clone size.
 - Managed Site browser QA unavailable; exact-headCI and deployed publication remain separate receipts.
+- First Gremlin check remains failed at f62bf6; fresh corrected-head checks are separate.
 
 ### Next steps
 
