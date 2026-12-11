@@ -30,3 +30,22 @@ class CompatibilityTests(unittest.TestCase):
             except ValueError:
                 with self.assertRaises(ValueError):list(strict_zip(*values))
             else:self.assertEqual(list(strict_zip(*values)),expected)
+
+    def test_path_predicate_preserves_boundaries_and_type_errors(self):
+        from pathlib import Path
+        from mplpb_combined.compat import path_is_relative_to
+        cases=[('/root/a','/root',True),('/root','/root',True),('/rooted/a','/root',False),
+               ('relative/a','relative',True),('relative','/relative',False),('/other','/root',False)]
+        for value,parent,expected in cases:
+            with self.subTest(value=value,parent=parent):
+                path=Path(value)
+                self.assertEqual(path_is_relative_to(path,parent),expected)
+                self.assertEqual(path.is_relative_to(parent),expected)
+        with self.assertRaises(TypeError):path_is_relative_to(Path('/root'),None)
+
+    def test_existing_path_method_is_never_replaced(self):
+        from pathlib import Path
+        from mplpb_combined.compat import install_path_compatibility
+        original=Path.is_relative_to
+        install_path_compatibility()
+        self.assertIs(Path.is_relative_to,original)

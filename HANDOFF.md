@@ -4,8 +4,8 @@ Last reviewed: 2026-12-11.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f39325c8d17b487c9648e9d82673cb8a938e315d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `ae86a046c2ac5f4eed74b215841a7d90d550438a2fe09fd9b39bfa4b23f9d39f`.
+Base commit: `cc72cccef9cc02211ddea75b2dcd61b350e7d7ab` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `aac01f9e1c2f363ad9f24323768b4df4ce3dceab1b5f0aa1a1db5460594475eb`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -26,6 +26,7 @@ The34 in B-Tests I want to pass all34; Combined MPLPB/Nabu/B-Tests answer in cod
 - Repair additional minimum-Python library calls in native comparison, strict pairing, application and source/evaluation helpers; identical questions and denial rules.
 - Add direct T01–T34 crosswalks linking original families, exact executable controls, pinned native receipts and open original research requirements.
 - Expose the standalone set in current docs, README and machine discovery; add an external-pin archive verifier.
+- Restore original frozen harness/importer bytes and put the missing Python3.8 Path predicate in a separately pinned runtime compatibility layer, without modifying old seals or acceptance rules.
 
 ### Validation recorded
 
@@ -46,6 +47,10 @@ The34 in B-Tests I want to pass all34; Combined MPLPB/Nabu/B-Tests answer in cod
 - Final corrected extracted bundle138 checks pass; isolated corrected wheels pass onall3interpreters.
 - B-Tests156 tests pass; all34 original-family, native-code and immutable native-result links checked.
 - Evidence f3a5e0... verified forouterSHA,CRC,complete inventory andeverymember hash; B-Tests mirror published and readback verification separate.
+- Publication headcc72: historical CI correctly rejected a modified frozen harness before questions. First failure retained.
+- Restored both frozen files exactly from6f6589562; every original seal now matches.
+- Exact historical22 CSV transitions and citation audit pass unchanged:12abstentions,4support,3conflicts,3partial.
+- Restoration43controls pass on3.12 and49 on3.8. New guard checks frozen source identities.
 
 ### Limitations and blocked checks
 
@@ -54,6 +59,7 @@ The34 in B-Tests I want to pass all34; Combined MPLPB/Nabu/B-Tests answer in cod
 - Two artifact reads are bounded observations, not a lock or permanent truth guarantee.
 - Native acceptance does not implement wider original mechanisms or execute original research protocols; T33 multi-view graph requirement remains explicit.
 - Final exact-head CI and merge receipts are authoritative forintegration; transport integrity alone is not behavioral proof.
+- A native34 pass is not release qualification: all original required historical gates must pass on the final head too.
 
 ### Next steps
 

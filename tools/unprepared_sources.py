@@ -33,7 +33,7 @@ def save(path,value):
 
 def inside(root,relative):
     path=(Path(root)/relative).resolve()
-    if Path(root).resolve() not in (path, *path.parents):raise ValueError('Path escapes source package')
+    if not path.is_relative_to(Path(root).resolve()):raise ValueError('Path escapes source package')
     return path
 
 

@@ -81,7 +81,7 @@ def source_reads(ledger):
     root=Path(ledger).resolve()
     def wrapped(path,*args,**kwargs):
         text=original(path,*args,**kwargs)
-        if path.suffix=='.html' and root in (path.resolve(), *path.resolve().parents):
+        if path.suffix=='.html' and path.resolve().is_relative_to(root):
             counts['source_html_bytes_read']+=len(text.encode());counts['source_read_calls']+=1;counts['documents'].add(path.name)
         return text
     Path.read_text=wrapped
@@ -97,7 +97,7 @@ def worker(implementation,ledger,case_path,output,mode):
     from mplpb_work.investigation import investigate
     from mplpb_combined.reader import terms,PROFILES
     import mplpb_answers.pipeline as pipeline
-    if implementation not in (Path(pipeline.__file__).resolve(), *Path(pipeline.__file__).resolve().parents):raise ValueError('Wrong implementation imported')
+    if not Path(pipeline.__file__).resolve().is_relative_to(implementation):raise ValueError('Wrong implementation imported')
     case=read(case_path);before=code_pins(implementation)
     start=time.perf_counter();cpu=time.process_time()
     result={'case_id':case['id'],'question':case['question'],'arm':mode,'implementation_sha256':before}
