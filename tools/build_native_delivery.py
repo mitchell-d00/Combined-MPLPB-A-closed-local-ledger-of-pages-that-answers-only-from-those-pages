@@ -84,6 +84,8 @@ def verify(directory):
     """Check artifact bytes, CRC and source membership against the public receipt."""
     directory = Path(directory)
     result = json.loads((directory / MANIFEST).read_text())
+    if Path(result['wheel']).name != result['wheel'] or not result['wheel'].endswith('.whl'):
+        raise ValueError('Invalid wheel path')
     expected = {'mplpb-native.zip', SOURCE, result['wheel']}
     if len(result['artifacts']) != 3 or {a['name'] for a in result['artifacts']} != expected:
         raise ValueError('Unexpected delivery inventory')
@@ -95,7 +97,9 @@ def verify(directory):
         if len(data) != artifact['bytes'] or digest(data) != artifact['sha256']:
             raise ValueError('Artifact checksum mismatch: ' + name)
         with zipfile.ZipFile(directory / name) as z:
-            if z.testzip() or len(z.infolist()) != artifact['files']:
+            if sum(i.file_size for i in z.infolist()) > MAX_BYTES:
+                raise ValueError('Expanded download exceeds budget')
+            if len(z.namelist()) != len(set(z.namelist())) or z.testzip() or len(z.infolist()) != artifact['files']:
                 raise ValueError('Artifact CRC/inventory mismatch')
             if sum(i.file_size for i in z.infolist()) != artifact['expanded_bytes']:
                 raise ValueError('Artifact expanded size mismatch')
@@ -115,6 +119,16 @@ def verify(directory):
             elif name == 'mplpb-native.zip':
                 if z.namelist() != [result['wheel']] or z.read(result['wheel']) != (directory / result['wheel']).read_bytes():
                     raise ValueError('Native ZIP differs from direct wheel')
+            elif name == result['wheel']:
+                for member in z.namelist():
+                    path = Path(member)
+                    if path.is_absolute() or '..' in path.parts or len(path.parts) != 2:
+                        raise ValueError('Invalid wheel member')
+                    if path.parts[0] in PACKAGES:
+                        if result['source_members'].get(member) != digest(z.read(member)):
+                            raise ValueError('Downloaded wheel differs from source')
+                    elif not path.parts[0].endswith('.dist-info'):
+                        raise ValueError('Unexpected wheel member')
     return result
 
 

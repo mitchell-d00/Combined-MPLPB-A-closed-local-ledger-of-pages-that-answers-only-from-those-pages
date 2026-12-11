@@ -4,8 +4,8 @@ Last reviewed: 2026-12-11.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `91ad5475d04e6c6a8971210842c8f98e182c9f0f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b394b8a4848073e4f969f80118930d0852bd3dfb168d04fe5d47ca30e16ceab4`.
+Base commit: `8ebf2f27b107a693f18dab85ba790797cc6a72f6` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `2df51a7dd021079e43e1c2a66e8eb798bfa6d068fdda7959d58267f2ab17e323`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -28,6 +28,10 @@ Can we do separating archive delivery would be the next size-reduction task. In 
 
 - Observed current public native ZIP: 452030 bytes; wheel expanded payload 1397782 bytes, only three runtime packages and metadata.
 - Eight focused controls pass after preserving the first 6/7 test result; tampered wheel was refused with an earlier equivalent diagnostic. Exact committed-candidate qualification is next.
+- Frozen candidate 8ebf2f27b107a693f18dab85ba790797cc6a72f6: native ZIP 452313 bytes, direct wheel 459939 bytes, source ZIP 458715 bytes / 111 source files.
+- Python 3.8.20 and 3.12.14 both rebuild compact source, install both wheels offline in isolated environments and pass runtime/source-state/workspace controls.
+- First map freshness check failed after the discovery update; preserve that pin/log, then separately refresh and recheck.
+- Ten focused controls pass on Python 3.8 and 3.12, including oversized source/wheel and unsafe manifest paths; HTTP download replay also passed.
 
 ### Limitations and blocked checks
 
@@ -38,8 +42,8 @@ Can we do separating archive delivery would be the next size-reduction task. In 
 
 ### Next steps
 
-- Freeze candidate; test delivery artifacts and isolated installs on Python 3.8 and 3.12.
-- Publish evidence and draft PR; verify public bytes and exact-head CI before merge/deployment.
+- Finish full regression and generated-map check, preserve original failures, publish evidence and exact-head CI.
+- Ship compact downloads through the existing Pages pipeline only after required checks; verify actual published artifacts separately.
 
 ## Use this ZIP in your repository
 

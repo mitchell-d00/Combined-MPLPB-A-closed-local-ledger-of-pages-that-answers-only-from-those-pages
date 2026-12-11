@@ -80,6 +80,25 @@ class NativeDeliveryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'pins differ'):
             self.run_build()
 
+    def test_rejects_oversized_source_and_wheel(self):
+        from unittest.mock import patch
+        with patch('tools.build_native_delivery.MAX_BYTES', 20):
+            with self.assertRaisesRegex(ValueError, 'wheel exceeds'):
+                self.run_build()
+        (self.root / 'README.md').write_text('large source content' * 20)
+        with patch('tools.build_native_delivery.MAX_BYTES', 100):
+            with self.assertRaisesRegex(ValueError, 'source exceeds'):
+                self.run_build()
+
+    def test_download_verification_rejects_unsafe_wheel_path(self):
+        self.run_build()
+        path = self.output / 'native-delivery.json'
+        receipt = json.loads(path.read_text())
+        receipt['wheel'] = '../escape.whl'
+        path.write_text(json.dumps(receipt))
+        with self.assertRaisesRegex(ValueError, 'wheel path'):
+            verify(self.output)
+
     def test_rejects_missing_pin(self):
         with self.assertRaisesRegex(ValueError, 'pins'):
             build(self.output, self.wheels, 'HEAD', 'b' * 40, root=self.root)
