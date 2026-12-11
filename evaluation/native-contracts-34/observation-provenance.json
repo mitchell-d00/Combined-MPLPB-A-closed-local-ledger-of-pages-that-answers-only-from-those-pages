@@ -1,0 +1,27 @@
+{
+  "schema": "native34-observation-provenance-v1",
+  "baseline": {
+    "directory": "first-native34",
+    "passed": 29,
+    "failed": [
+      "T03",
+      "T04",
+      "T22",
+      "T30",
+      "T34"
+    ]
+  },
+  "python38_first_retest": {
+    "directory": "retest-native34-py38",
+    "passed": 33,
+    "failed": [
+      "T33"
+    ]
+  },
+  "python38_intermediate_retest": {
+    "directory": "retest2-native34-py38",
+    "qualification": "NOT_QUALIFYING: graph source was corrected while the run was in progress; preserve outputs but use final committed replay instead."
+  },
+  "initial_python38_graph_repair": "python38-graph-repair.log retains an incorrect tuple-key dictionary merge attempt, corrected separately.",
+  "holds": "No held study restarted; no original research protocol executed."
+}

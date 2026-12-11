@@ -15,6 +15,7 @@ WATCH = ('mplpb_answers/', 'mplpb_combined/', 'mplpb_work/', 'browser/',
          'index.html', 'pyproject.toml', 'tools/ledger_ui.py',
          'tools/exploration_store.py', 'tools/collection_backup.py',
          'tools/chat_logic.py', 'tools/factual_chat.py', 'tools/factual_followup.py', 'tools/response_validation.py',
+         'tools/switch_test.py',
          'docs/results.json')
 ROOT = Path(__file__).resolve().parents[1]
 SUMMARY = 'docs/CURRENT_STATUS.md'

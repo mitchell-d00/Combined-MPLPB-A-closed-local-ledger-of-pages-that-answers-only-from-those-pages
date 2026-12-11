@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/workspace/al-9b-conversation-review/mplpb_answers/__main__.py", line 472, in <module>
+    raise SystemExit(main())
+  File "/workspace/al-9b-conversation-review/mplpb_answers/__main__.py", line 467, in main
+    parser=build_parser();args=parser.parse_args(argv)
+  File "/workspace/al-9b-conversation-review/mplpb_answers/__main__.py", line 387, in build_parser
+    from .advanced import PATHS
+  File "/workspace/al-9b-conversation-review/mplpb_answers/advanced.py", line 4, in <module>
+    from .pipeline import answer_query, _graph_withhold
+  File "/workspace/al-9b-conversation-review/mplpb_answers/pipeline.py", line 104, in <module>
+    class QueryResult:
+  File "/workspace/al-9b-conversation-review/mplpb_answers/pipeline.py", line 108, in QueryResult
+    sync: dict | None = None
+TypeError: unsupported operand type(s) for |: 'type' and 'NoneType'

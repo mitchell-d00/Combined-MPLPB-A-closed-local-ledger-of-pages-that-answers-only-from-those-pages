@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-11.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `1507be5a6d790425216eff124b77b6388c1f34f9` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `418a9d8b01b0b6bae0f72594706a587f66d8aaf8a004dd4cbd73ce385a06ac5c`.
+Base commit: `ee8b71fc2b2da16d83bdd4a75d9dd2fff4101ae4` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b117d951e90e2e04ec7fc9a063cf2589fa413d02e4087c335aade2e84bc7f659`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,72 +15,54 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Betty — citation-budget-contract-01
+Run Betty — citation-budget-integration-01
 
-Repository:
-https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+Finish the existing citation-budget work on PR #280:
+https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/280
 
-Fix the currently reproducible citation-budget crash identified in Al’s attached loose-ends report. This is ordinary development, separate from the held Wampus experiment.
+Recover AGENTS.md, HANDOFF.md, current main and the complete discussions on #280 and #282 before editing.
 
-Recover AGENTS.md, HANDOFF.md and the current working state first. Al reviewed main:
-c1e54cbe2593a2bb5b3cb495379a5e7a26cd623c
-Verify live main and record your actual starting commit.
+Important: Mitchell already approved the original pinned diagnostic-transition proposal. Al’s separate verification accepted 96/96 recorded contracts and rejected 74 mutation probes. Do not ask for that approval again or describe it as unfinished. This was verification of existing records, not a fresh engine run. The original strict 87/96 failure remains preserved.
 
-Public historical diagnostic:
-https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/141
-Public fixture:
-https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/efa4454d5618fb77ce2de156c39ad080bcfad445/evaluation/cryptid/wampus-generic-adjunct/development-operator.json
+Approved follow-up:
+PR URL: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/282
+Full commit: f86e94ed041a33a609bb32477335c4f178ba473d
+ZIP path: handoff/al-notes/reviews/2026-12-09-citation-budget/approved-verification-evidence.zip
+ZIP URL: https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/f86e94ed041a33a609bb32477335c4f178ba473d/handoff/al-notes/reviews/2026-12-09-citation-budget/approved-verification-evidence.zip
+SHA-256: ba610688ee41133844a00cdab9d8a5c42dd0b1620355080a4f684d761aac6616
 
-Al’s reproduction:
-Source body:
-<p>Name: Quartz Library</p>
-<p>Opening time: 10:20</p>
-<p>Location: east arcade</p>
+Continue #280 without force-pushing. Preserve its original head, evidence and failures. Bring verified current main into the branch and resolve conflicts within the citation-budget scope, preserving newer shipped behavior.
 
-Question:
-At what time does Quartz Library open, and where is it located?
+Freeze current-main comparison results before repairs. Re-run the original one-, two- and twelve-slot inputs, independent budget contrasts, atomic witness/source-state controls, and applicable preservation checks. Verify Python 3.8 compatibility and the shipped native34 contracts remain intact.
 
-Profile: internal
-max_chars: 8000
-max_passages: 1
+The old approval covers its exact original pair only. Report the new candidate separately. Do not rewrite frozen files, seals, expected results or comparators to obtain a pass. Retain and explain any unexpected differences.
 
-Observed: KeyError('verification'), reached through compound_fields.py’s temporary contract into passage_admission.output_budget.
-At two slots: partial_answer / compound_field_budget.
-At twelve slots: supported_answer with two claims.
+Update documentation and generated handoff. Publish a fresh evidence ZIP containing HANDOFF-CONTRACT.md; verify downloaded bytes, SHA-256, CRC, inventory and every member hash. Record exact-head CI separately.
 
-Before implementation:
-- Freeze and retain the current failure and comparison outputs.
-- State the general contract/budget failure mechanism.
-- Freeze contrasting tests using independently worded examples.
+Return to Al with the current PR, full source/runtime pins, literal ZIP URL/path/hash, results and remaining blockers. Keep the PR description current so this work cannot disappear behind an old status.
 
-Repair the general failure path. Insufficient citation capacity must produce a bounded result or diagnostic, rather than an exception. Preserve atomic evidence requirements, fresh source verification and existing answer contracts. Do not increase budgets or silently discard required witnesses to obtain a pass.
-
-Re-run identical failing inputs, contrasting budget cases, relevant source-state controls and the applicable regression/archive checks. Preserve first outcomes and separate retests.
-
-Use a new scoped draft PR from verified main. Publish the report, exact tested source pins and an evidence ZIP containing HANDOFF-CONTRACT.md. Verify the published ZIP’s SHA-256, CRC, inventory and every member hash. Record exact-head CI separately.
-
-Return to Al with literal PR/ZIP URLs, full commit, ZIP path, complete SHA-256, results and remaining limitations. Preserve any failure and report its exact blocker.
-
-No merge, release, deployment, broader wording feature or held-study restart. Do not access held Wampus inputs. Keep #182, #241, Journey 10 and all other existing holds unchanged. Leave #160, #163 and #237 open. The remaining tidy-up items are a later task.
+No merge, deployment, new feature or held-study restart. All existing holds remain unchanged.
 
 ### Implemented scope
 
-- Separate prospective citation admission from final answer contract updates while retaining atomic witnesses, deduplication and limits.
-- Render the answer-level budget diagnostic for named field parts without a local diagnostic.
+- Integrate verified main 8a0e23b4987dfdd66c5084198c0e76f073a12c0a into draft #280 and preserve its original commits and reports.
+- Keep the existing bounded atomic citation-budget fix and named-field CLI diagnostic with current-main native behavior.
+- Use current-main versions of generated coordination files to resolve conflicts, then regenerate them for this draft.
 
 ### Validation recorded
 
-- Verified live base c1e54cbe2593a2bb5b3cb495379a5e7a26cd623c and preserved the first failure and comparison outputs. Froze independent contrasts at 0ed14462f11a70c91779bdd7877410f3e973cae9.
-- Tested extracted commit 1507be5a6d790425216eff124b77b6388c1f34f9. Public one-slot replay withheld with zero sources and claims. Two and twelve slots preserved complete contracts apart from the verified code hashes.
-- Passed 144 focused tests and nine CLI checks, with all source archive member hashes verified before and after execution. First admission, setup and CLI results retained separately.
+- Verified the approved #282 ZIP, its CRC, its complete inventory and all eight member hashes. Al accepted 96/96 previously recorded contracts and rejected 74 mutation probes for the original pair. The original strict 87/96 failure remains retained.
+- Before integration, froze the public 1/2/12-slot input, independent contrasts and CLI output on current main. One slot raised KeyError('verification'); two returned a partial answer, twelve a supported two-claim answer.
+- Current-main native34 passed all 34 contracts on Python 3.8.20.
 
 ### Limitations and blocked checks
 
-- Scoped ordinary development using the public diagnostic only. All existing holds and open PRs remain. No merge, release, deployment, broader wording work or held study restart.
+- The earlier approval applies to the original pair. New candidate validation and exact-head CI are separate.
+- No merge to main, deployment or held-study action is authorized.
 
 ### Next steps
 
-- Verify public evidence bytes and both required checks on the reporting head, then return to Al.
+- Qualify the integrated tracked candidate, publish readback evidence in #280 and return it to Al.
 
 ## Use this ZIP in your repository
 

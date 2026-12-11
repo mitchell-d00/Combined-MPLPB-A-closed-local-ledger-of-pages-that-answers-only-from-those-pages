@@ -453,6 +453,10 @@ def field_question(question):
     owner = re.fullmatch(_OWNER_REQUEST, q, re.I)
     if owner:
         return {'field': 'Owner', 'record_id': owner['record']}
+    status = re.fullmatch(rf'where do things stand with record {_REQUEST_ID}', q, re.I)
+    if status:
+        return {'field': 'Current Status', 'record_id': status['record'],
+                'basis': 'bounded_status_question_v1'}
     return None
 
 
@@ -484,7 +488,7 @@ def exact_request(question, record_id=None, field=None, exact_value=None):
             'version': 'literal-field-question-v1', 'record_id': record_id,
             'field': result['field'], 'canonical_question': f'What is the {field} for record {record_id}?',
             'unresolved_obligations': [], 'normalization_is_evidence': False,
-            'basis': 'whole_question_finite_syntax_literal_field_no_aliases'}
+            'basis': normalized.get('basis', 'whole_question_finite_syntax_literal_field_no_aliases')}
     return result
 
 

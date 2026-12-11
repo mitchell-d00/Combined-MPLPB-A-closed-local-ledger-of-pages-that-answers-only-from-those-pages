@@ -1,0 +1,16 @@
+test_complete_declared_byte_comparison (tests.test_native_acceptance.NativeAcceptanceTests.test_complete_declared_byte_comparison) ... ERROR
+test_absent_eligible_source_not_universal_absence (tests.test_answer_boundaries.AnswerBoundaryTests.test_absent_eligible_source_not_universal_absence) ... ok
+test_projection_keeps_negation_dates_unicode_and_raw_layout (tests.test_source_mapping.SourceMappingTests.test_projection_keeps_negation_dates_unicode_and_raw_layout) ... ok
+
+======================================================================
+ERROR: test_complete_declared_byte_comparison (tests.test_native_acceptance.NativeAcceptanceTests.test_complete_declared_byte_comparison)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_native_acceptance.py", line 85, in test_complete_declared_byte_comparison
+    from mplpb_work.byte_audit import compare_bytes, AuditError
+ModuleNotFoundError: No module named 'mplpb_work.byte_audit'
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.031s
+
+FAILED (errors=1)

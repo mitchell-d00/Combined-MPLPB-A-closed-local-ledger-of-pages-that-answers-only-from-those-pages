@@ -1,0 +1,94 @@
+[
+  {
+    "case": "g1-short",
+    "outcome": "PASS",
+    "detail": {
+      "status": null,
+      "text": "Name: Kestrel Annex\nOpening time: 04:17.",
+      "citations": [
+        {
+          "source_id": "DOC-0001",
+          "quote": "Name: Kestrel Annex",
+          "source_hash_present": true,
+          "literal_quote_matches_input": true,
+          "coordinate_matches_input": true,
+          "body_start": 0,
+          "body_end": 19
+        },
+        {
+          "source_id": "DOC-0001",
+          "quote": "Opening time: 04:17.",
+          "source_hash_present": true,
+          "literal_quote_matches_input": true,
+          "coordinate_matches_input": true,
+          "body_start": 20,
+          "body_end": 40
+        }
+      ],
+      "all_citations_verified": true
+    }
+  },
+  {
+    "case": "g1-long",
+    "outcome": "PASS",
+    "detail": {
+      "status": null,
+      "text": "Name: Kestrel Annex\nOpening time: 04:17",
+      "citations": [
+        {
+          "source_id": "DOC-0001",
+          "quote": "Name: Kestrel Annex",
+          "source_hash_present": true,
+          "literal_quote_matches_input": true,
+          "coordinate_matches_input": true,
+          "body_start": 0,
+          "body_end": 19
+        },
+        {
+          "source_id": "DOC-0001",
+          "quote": "Opening time: 04:17",
+          "source_hash_present": true,
+          "literal_quote_matches_input": true,
+          "coordinate_matches_input": true,
+          "body_start": 17571,
+          "body_end": 17590
+        }
+      ],
+      "all_citations_verified": true
+    }
+  },
+  {
+    "case": "g1-prose",
+    "outcome": "PASS",
+    "detail": {
+      "status": null,
+      "text": "The access code for the Kestrel Annex vault is Q7-LIME-482.",
+      "citations": [
+        {
+          "source_id": "DOC-0001",
+          "quote": "The access code for the Kestrel Annex vault is Q7-LIME-482.",
+          "source_hash_present": true,
+          "literal_quote_matches_input": true,
+          "coordinate_matches_input": true,
+          "body_start": 17550,
+          "body_end": 17609
+        }
+      ],
+      "all_citations_verified": true
+    }
+  },
+  {
+    "case": "g1-negative",
+    "outcome": "PASS",
+    "detail": {
+      "contract_status": null,
+      "claims": []
+    }
+  },
+  {
+    "case": "harness_or_setup",
+    "outcome": "ERROR",
+    "error_type": "StopIteration",
+    "message": ""
+  }
+]

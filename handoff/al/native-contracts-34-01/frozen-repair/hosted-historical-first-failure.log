@@ -1,0 +1,1987 @@
+﻿2026-12-11T00:38:48.8618959Z Current runner version: '2.338.2'
+2026-12-11T00:38:48.8637606Z ##[group]Runner Image Provisioner
+2026-12-11T00:38:48.8638281Z Hosted Compute Agent
+2026-12-11T00:38:48.8638661Z Version: 20261111.635
+2026-12-11T00:38:48.8639119Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-11T00:38:48.8639589Z Build Date: 2026-11-11T01:49:01Z
+2026-12-11T00:38:48.8640013Z Worker ID: {a90a41d4-0625-4ac2-8d04-88f9f11156bb}
+2026-12-11T00:38:48.8640529Z Region: northcentralus
+2026-12-11T00:38:48.8640903Z Cloud: Azure
+2026-12-11T00:38:48.8641238Z ##[endgroup]
+2026-12-11T00:38:48.8642079Z ##[group]Operating System
+2026-12-11T00:38:48.8642464Z Ubuntu
+2026-12-11T00:38:48.8643030Z 24.04.5
+2026-12-11T00:38:48.8643414Z LTS
+2026-12-11T00:38:48.8643756Z ##[endgroup]
+2026-12-11T00:38:48.8644179Z ##[group]Runner Image
+2026-12-11T00:38:48.8644574Z Image: ubuntu-24.04
+2026-12-11T00:38:48.8644991Z Version: 20261129.29.1
+2026-12-11T00:38:48.8645803Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-11T00:38:48.8646736Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-11T00:38:48.8647316Z ##[endgroup]
+2026-12-11T00:38:48.8648056Z ##[group]GITHUB_TOKEN Permissions
+2026-12-11T00:38:48.8649333Z Contents: read
+2026-12-11T00:38:48.8649753Z Metadata: read
+2026-12-11T00:38:48.8650126Z ##[endgroup]
+2026-12-11T00:38:48.8651493Z Secret source: Actions
+2026-12-11T00:38:48.8652177Z Cache mode: write
+2026-12-11T00:38:48.8652816Z Prepare workflow directory
+2026-12-11T00:38:48.8875882Z Prepare all required actions
+2026-12-11T00:38:48.8941072Z Getting action download info
+2026-12-11T00:38:49.2371031Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-11T00:38:49.3400717Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-11T00:38:49.4502037Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-11T00:38:49.6399241Z Complete job name: frozen-acceptance
+2026-12-11T00:38:49.6932200Z ##[group]Run actions/checkout@v4
+2026-12-11T00:38:49.6932751Z with:
+2026-12-11T00:38:49.6932997Z   persist-credentials: false
+2026-12-11T00:38:49.6933309Z   ref: cc72cccef9cc02211ddea75b2dcd61b350e7d7ab
+2026-12-11T00:38:49.6933892Z   repository: mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-11T00:38:49.6936062Z   token: ***
+2026-12-11T00:38:49.6936294Z   ssh-strict: true
+2026-12-11T00:38:49.6936529Z   ssh-user: git
+2026-12-11T00:38:49.6936762Z   clean: true
+2026-12-11T00:38:49.6937009Z   sparse-checkout-cone-mode: true
+2026-12-11T00:38:49.6937294Z   fetch-depth: 1
+2026-12-11T00:38:49.6937531Z   fetch-tags: false
+2026-12-11T00:38:49.6937773Z   show-progress: true
+2026-12-11T00:38:49.6938019Z   lfs: false
+2026-12-11T00:38:49.6938243Z   submodules: false
+2026-12-11T00:38:49.6938493Z   set-safe-directory: true
+2026-12-11T00:38:49.6938775Z   allow-unsafe-pr-checkout: false
+2026-12-11T00:38:49.6939200Z ##[endgroup]
+2026-12-11T00:38:49.8805699Z Syncing repository: mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-11T00:38:49.8807518Z ##[group]Getting Git version info
+2026-12-11T00:38:49.8808855Z Working directory is '/home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages'
+2026-12-11T00:38:49.8809956Z [command]/usr/bin/git version
+2026-12-11T00:38:49.8875368Z git version 2.56.1
+2026-12-11T00:38:49.8893765Z ##[endgroup]
+2026-12-11T00:38:49.8925984Z Temporarily overriding HOME='/home/runner/work/_temp/fdd78ad5-87f2-4976-bef4-53998339c4b7' before making global git config changes
+2026-12-11T00:38:49.8927476Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T00:38:49.8929546Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-11T00:38:49.8974418Z Deleting the contents of '/home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages'
+2026-12-11T00:38:49.8979220Z ##[group]Initializing the repository
+2026-12-11T00:38:49.8984621Z [command]/usr/bin/git init /home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-11T00:38:49.9087333Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-11T00:38:49.9088772Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-11T00:38:49.9089638Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-11T00:38:49.9090382Z hint: call:
+2026-12-11T00:38:49.9090751Z hint:
+2026-12-11T00:38:49.9091256Z hint: 	git config --global init.defaultBranch <name>
+2026-12-11T00:38:49.9091920Z hint:
+2026-12-11T00:38:49.9092645Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-11T00:38:49.9093544Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-11T00:38:49.9094307Z hint:
+2026-12-11T00:38:49.9094785Z hint: 	git branch -m <name>
+2026-12-11T00:38:49.9095297Z hint:
+2026-12-11T00:38:49.9096053Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-11T00:38:49.9098025Z Initialized empty Git repository in /home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/.git/
+2026-12-11T00:38:49.9108585Z [command]/usr/bin/git remote add origin https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-11T00:38:49.9156563Z ##[endgroup]
+2026-12-11T00:38:49.9157433Z ##[group]Disabling automatic garbage collection
+2026-12-11T00:38:49.9160801Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-11T00:38:49.9202406Z ##[endgroup]
+2026-12-11T00:38:49.9203242Z ##[group]Setting up auth
+2026-12-11T00:38:49.9210536Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T00:38:49.9273130Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T00:38:49.9586036Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T00:38:49.9627441Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T00:38:49.9821755Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T00:38:49.9859511Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T00:38:50.0059038Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-11T00:38:50.0107546Z ##[endgroup]
+2026-12-11T00:38:50.0108068Z ##[group]Fetching the repository
+2026-12-11T00:38:50.0116478Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin cc72cccef9cc02211ddea75b2dcd61b350e7d7ab
+2026-12-11T00:39:08.3303606Z From https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-11T00:39:08.3306070Z  * branch              cc72cccef9cc02211ddea75b2dcd61b350e7d7ab -> FETCH_HEAD
+2026-12-11T00:39:08.3309086Z ##[endgroup]
+2026-12-11T00:39:08.3310426Z ##[group]Determining the checkout info
+2026-12-11T00:39:08.3311609Z ##[endgroup]
+2026-12-11T00:39:08.3312229Z [command]/usr/bin/git sparse-checkout disable
+2026-12-11T00:39:08.3374322Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-11T00:39:08.3411347Z ##[group]Checking out the ref
+2026-12-11T00:39:08.3413629Z [command]/usr/bin/git checkout --progress --force cc72cccef9cc02211ddea75b2dcd61b350e7d7ab
+2026-12-11T00:39:09.4933464Z Updating files:  21% (16747/79353)
+2026-12-11T00:39:09.7930689Z Updating files:  22% (17458/79353)
+2026-12-11T00:39:09.8156765Z Updating files:  23% (18252/79353)
+2026-12-11T00:39:09.8369859Z Updating files:  24% (19045/79353)
+2026-12-11T00:39:09.8580307Z Updating files:  25% (19839/79353)
+2026-12-11T00:39:09.8798170Z Updating files:  26% (20632/79353)
+2026-12-11T00:39:09.9011056Z Updating files:  27% (21426/79353)
+2026-12-11T00:39:09.9348533Z Updating files:  28% (22219/79353)
+2026-12-11T00:39:09.9628743Z Updating files:  29% (23013/79353)
+2026-12-11T00:39:09.9898552Z Updating files:  30% (23806/79353)
+2026-12-11T00:39:10.0220048Z Updating files:  31% (24600/79353)
+2026-12-11T00:39:10.0469620Z Updating files:  32% (25393/79353)
+2026-12-11T00:39:10.0703988Z Updating files:  33% (26187/79353)
+2026-12-11T00:39:10.0926977Z Updating files:  34% (26981/79353)
+2026-12-11T00:39:10.1144872Z Updating files:  35% (27774/79353)
+2026-12-11T00:39:10.1494470Z Updating files:  36% (28568/79353)
+2026-12-11T00:39:10.1834167Z Updating files:  37% (29361/79353)
+2026-12-11T00:39:10.2123377Z Updating files:  38% (30155/79353)
+2026-12-11T00:39:10.2415534Z Updating files:  39% (30948/79353)
+2026-12-11T00:39:10.2698934Z Updating files:  40% (31742/79353)
+2026-12-11T00:39:10.2912903Z Updating files:  41% (32535/79353)
+2026-12-11T00:39:10.3141506Z Updating files:  42% (33329/79353)
+2026-12-11T00:39:10.3411631Z Updating files:  43% (34122/79353)
+2026-12-11T00:39:10.3657345Z Updating files:  44% (34916/79353)
+2026-12-11T00:39:10.3881776Z Updating files:  45% (35709/79353)
+2026-12-11T00:39:10.3923784Z Updating files:  45% (36385/79353)
+2026-12-11T00:39:10.5868759Z Updating files:  46% (36503/79353)
+2026-12-11T00:39:10.6118760Z Updating files:  47% (37296/79353)
+2026-12-11T00:39:10.6381126Z Updating files:  48% (38090/79353)
+2026-12-11T00:39:10.6616885Z Updating files:  49% (38883/79353)
+2026-12-11T00:39:10.6863539Z Updating files:  50% (39677/79353)
+2026-12-11T00:39:10.7109409Z Updating files:  51% (40471/79353)
+2026-12-11T00:39:10.7345669Z Updating files:  52% (41264/79353)
+2026-12-11T00:39:10.7595884Z Updating files:  53% (42058/79353)
+2026-12-11T00:39:10.7817692Z Updating files:  54% (42851/79353)
+2026-12-11T00:39:10.8030179Z Updating files:  55% (43645/79353)
+2026-12-11T00:39:10.8280744Z Updating files:  56% (44438/79353)
+2026-12-11T00:39:10.8603761Z Updating files:  57% (45232/79353)
+2026-12-11T00:39:10.8845797Z Updating files:  58% (46025/79353)
+2026-12-11T00:39:10.9070469Z Updating files:  59% (46819/79353)
+2026-12-11T00:39:10.9284379Z Updating files:  60% (47612/79353)
+2026-12-11T00:39:10.9887594Z Updating files:  61% (48406/79353)
+2026-12-11T00:39:11.0576809Z Updating files:  62% (49199/79353)
+2026-12-11T00:39:11.1276021Z Updating files:  63% (49993/79353)
+2026-12-11T00:39:11.1541369Z Updating files:  64% (50786/79353)
+2026-12-11T00:39:11.1767161Z Updating files:  65% (51580/79353)
+2026-12-11T00:39:11.1988197Z Updating files:  66% (52373/79353)
+2026-12-11T00:39:11.2208813Z Updating files:  67% (53167/79353)
+2026-12-11T00:39:11.2477246Z Updating files:  68% (53961/79353)
+2026-12-11T00:39:11.8070566Z Updating files:  69% (54754/79353)
+2026-12-11T00:39:11.8124227Z Updating files:  69% (55425/79353)
+2026-12-11T00:39:11.8491042Z Updating files:  70% (55548/79353)
+2026-12-11T00:39:11.8726521Z Updating files:  71% (56341/79353)
+2026-12-11T00:39:11.9150191Z Updating files:  72% (57135/79353)
+2026-12-11T00:39:11.9514199Z Updating files:  73% (57928/79353)
+2026-12-11T00:39:11.9756269Z Updating files:  74% (58722/79353)
+2026-12-11T00:39:12.0036998Z Updating files:  75% (59515/79353)
+2026-12-11T00:39:12.0346934Z Updating files:  76% (60309/79353)
+2026-12-11T00:39:12.1245228Z Updating files:  77% (61102/79353)
+2026-12-11T00:39:12.1557403Z Updating files:  78% (61896/79353)
+2026-12-11T00:39:12.1812300Z Updating files:  79% (62689/79353)
+2026-12-11T00:39:12.2073241Z Updating files:  80% (63483/79353)
+2026-12-11T00:39:12.2316120Z Updating files:  81% (64276/79353)
+2026-12-11T00:39:12.2530920Z Updating files:  82% (65070/79353)
+2026-12-11T00:39:12.2773625Z Updating files:  83% (65863/79353)
+2026-12-11T00:39:12.2987618Z Updating files:  84% (66657/79353)
+2026-12-11T00:39:12.3309470Z Updating files:  85% (67451/79353)
+2026-12-11T00:39:12.3882746Z Updating files:  86% (68244/79353)
+2026-12-11T00:39:12.4282860Z Updating files:  86% (68719/79353)
+2026-12-11T00:39:13.3171071Z Updating files:  87% (69038/79353)
+2026-12-11T00:39:13.3973520Z Updating files:  88% (69831/79353)
+2026-12-11T00:39:13.8132295Z Updating files:  88% (69835/79353)
+2026-12-11T00:39:13.9463761Z Updating files:  89% (70625/79353)
+2026-12-11T00:39:14.1251525Z Updating files:  90% (71418/79353)
+2026-12-11T00:39:14.3885573Z Updating files:  91% (72212/79353)
+2026-12-11T00:39:15.1691483Z Updating files:  91% (72701/79353)
+2026-12-11T00:39:15.3892250Z Updating files:  92% (73005/79353)
+2026-12-11T00:39:16.4226127Z Updating files:  92% (73071/79353)
+2026-12-11T00:39:17.3349765Z Updating files:  92% (73396/79353)
+2026-12-11T00:39:17.4268563Z Updating files:  93% (73799/79353)
+2026-12-11T00:39:17.7594357Z Updating files:  93% (73841/79353)
+2026-12-11T00:39:17.7867460Z Updating files:  94% (74592/79353)
+2026-12-11T00:39:18.1567767Z Updating files:  95% (75386/79353)
+2026-12-11T00:39:18.4036938Z Updating files:  96% (76179/79353)
+2026-12-11T00:39:18.4384945Z Updating files:  96% (76649/79353)
+2026-12-11T00:39:19.4138571Z Updating files:  97% (76973/79353)
+2026-12-11T00:39:20.2354308Z Updating files:  97% (77644/79353)
+2026-12-11T00:39:20.4551086Z Updating files:  98% (77766/79353)
+2026-12-11T00:39:20.6473360Z Updating files:  98% (78083/79353)
+2026-12-11T00:39:20.7471991Z Updating files:  99% (78560/79353)
+2026-12-11T00:39:20.7472865Z Updating files: 100% (79353/79353)
+2026-12-11T00:39:20.7473166Z Updating files: 100% (79353/79353), done.
+2026-12-11T00:39:20.8182058Z Note: switching to 'cc72cccef9cc02211ddea75b2dcd61b350e7d7ab'.
+2026-12-11T00:39:20.8182352Z 
+2026-12-11T00:39:20.8182691Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-11T00:39:20.8183087Z changes and commit them, and you can discard any commits you make in this
+2026-12-11T00:39:20.8183474Z state without impacting any branches by switching back to a branch.
+2026-12-11T00:39:20.8183701Z 
+2026-12-11T00:39:20.8183850Z If you want to create a new branch to retain commits you create, you may
+2026-12-11T00:39:20.8184224Z do so (now or later) by using -c with the switch command. Example:
+2026-12-11T00:39:20.8184437Z 
+2026-12-11T00:39:20.8184534Z   git switch -c <new-branch-name>
+2026-12-11T00:39:20.8184677Z 
+2026-12-11T00:39:20.8184767Z Or undo this operation with:
+2026-12-11T00:39:20.8184927Z 
+2026-12-11T00:39:20.8185012Z   git switch -
+2026-12-11T00:39:20.8185109Z 
+2026-12-11T00:39:20.8185281Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-11T00:39:20.8185530Z 
+2026-12-11T00:39:20.8185783Z HEAD is now at cc72ccce Publish repeatable standalone native34 evidence and linked open study requirements
+2026-12-11T00:39:20.8507964Z ##[endgroup]
+2026-12-11T00:39:20.8557087Z [command]/usr/bin/git log -1 --format=%H
+2026-12-11T00:39:20.8588583Z cc72cccef9cc02211ddea75b2dcd61b350e7d7ab
+2026-12-11T00:39:20.8596776Z ##[group]Removing auth
+2026-12-11T00:39:20.8599578Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T00:39:20.8636251Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T00:39:20.8944287Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T00:39:20.8978790Z http.https://github.com/.extraheader
+2026-12-11T00:39:20.8985127Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-11T00:39:20.9211834Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T00:39:20.9510458Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T00:39:20.9552702Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T00:39:20.9856955Z ##[endgroup]
+2026-12-11T00:39:21.0121495Z ##[group]Run actions/setup-python@v5
+2026-12-11T00:39:21.0121669Z with:
+2026-12-11T00:39:21.0121789Z   python-version: 3.12
+2026-12-11T00:39:21.0121922Z   check-latest: false
+2026-12-11T00:39:21.0123403Z   token: ***
+2026-12-11T00:39:21.0123528Z   update-environment: true
+2026-12-11T00:39:21.0123665Z   allow-prereleases: false
+2026-12-11T00:39:21.0123794Z   freethreaded: false
+2026-12-11T00:39:21.0123918Z ##[endgroup]
+2026-12-11T00:39:21.1037497Z ##[group]Installed versions
+2026-12-11T00:39:21.1093977Z (node:2974) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-11T00:39:21.1094581Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-11T00:39:21.1110932Z Successfully set up CPython (3.12.16)
+2026-12-11T00:39:21.1111428Z ##[endgroup]
+2026-12-11T00:39:21.1316395Z ##[group]Run python -m unittest tests.test_compound_fields tests.test_field_aliases tests.test_scoped_extensions tests.test_pinned_documentary_inspection -v
+2026-12-11T00:39:21.1317098Z [36;1mpython -m unittest tests.test_compound_fields tests.test_field_aliases tests.test_scoped_extensions tests.test_pinned_documentary_inspection -v[0m
+2026-12-11T00:39:21.1317484Z [36;1mnode tests/documentary-render.cjs[0m
+2026-12-11T00:39:21.1317816Z [36;1mpython -m tools.evaluate_public_evidence --output "$RUNNER_TEMP/bounded-public-controls.json" --require-capabilities[0m
+2026-12-11T00:39:21.1542381Z shell: /usr/bin/bash -e {0}
+2026-12-11T00:39:21.1542811Z env:
+2026-12-11T00:39:21.1543066Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:39:21.1543464Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-11T00:39:21.1543872Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:39:21.1544287Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:39:21.1544627Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:39:21.1544957Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-11T00:39:21.1545229Z ##[endgroup]
+2026-12-11T00:39:23.7673943Z test_change_after_first_proof_discards_both_parts (tests.test_compound_fields.CompoundFieldTests.test_change_after_first_proof_discards_both_parts) ... ok
+2026-12-11T00:39:23.7843660Z test_complete_with_independent_citations (tests.test_compound_fields.CompoundFieldTests.test_complete_with_independent_citations) ... ok
+2026-12-11T00:39:23.8352030Z test_field_scoped_correction_preserves_other_field (tests.test_compound_fields.CompoundFieldTests.test_field_scoped_correction_preserves_other_field) ... ok
+2026-12-11T00:39:23.8613980Z test_html_quotation_cannot_become_a_field_declaration (tests.test_compound_fields.CompoundFieldTests.test_html_quotation_cannot_become_a_field_declaration) ... ok
+2026-12-11T00:39:23.9002868Z test_missing_field_and_conflict_keep_the_other_checked_part (tests.test_compound_fields.CompoundFieldTests.test_missing_field_and_conflict_keep_the_other_checked_part) ... ok
+2026-12-11T00:39:23.9253609Z test_original_question_controls_delivery_and_budget_is_shared (tests.test_compound_fields.CompoundFieldTests.test_original_question_controls_delivery_and_budget_is_shared) ... ok
+2026-12-11T00:39:23.9376357Z test_qualifiers_and_scope_are_not_dropped (tests.test_compound_fields.CompoundFieldTests.test_qualifiers_and_scope_are_not_dropped) ... ok
+2026-12-11T00:39:23.9537820Z test_shared_budget_retains_only_displayable_proofs (tests.test_compound_fields.CompoundFieldTests.test_shared_budget_retains_only_displayable_proofs) ... ok
+2026-12-11T00:39:23.9763723Z test_unrelated_appearances_cannot_combine (tests.test_compound_fields.CompoundFieldTests.test_unrelated_appearances_cannot_combine) ... ok
+2026-12-11T00:39:23.9857138Z test_alias_budget_never_prunes_alternatives_and_explicit_selector_stays_literal (tests.test_field_aliases.FieldAliasTests.test_alias_budget_never_prunes_alternatives_and_explicit_selector_stays_literal) ... ok
+2026-12-11T00:39:23.9963375Z test_alias_witness_budget_keeps_all_same_identity_appearances (tests.test_field_aliases.FieldAliasTests.test_alias_witness_budget_keeps_all_same_identity_appearances) ... ok
+2026-12-11T00:39:24.0043125Z test_ambiguous_aliases_are_not_ranked_even_when_values_agree (tests.test_field_aliases.FieldAliasTests.test_ambiguous_aliases_are_not_ranked_even_when_values_agree) ... ok
+2026-12-11T00:39:24.0116144Z test_assisted_mode_cannot_promote_alias_proposal (tests.test_field_aliases.FieldAliasTests.test_assisted_mode_cannot_promote_alias_proposal) ... ok
+2026-12-11T00:39:24.0191068Z test_conflicts_and_quoted_contexts_still_block_support (tests.test_field_aliases.FieldAliasTests.test_conflicts_and_quoted_contexts_still_block_support) ... ok
+2026-12-11T00:39:24.0916938Z test_corrected_field_and_unrelated_field_use_own_serving_views (tests.test_field_aliases.FieldAliasTests.test_corrected_field_and_unrelated_field_use_own_serving_views) ... ok
+2026-12-11T00:39:24.1004707Z test_current_state_to_declared_status_preserves_qualifications (tests.test_field_aliases.FieldAliasTests.test_current_state_to_declared_status_preserves_qualifications) ... ok
+2026-12-11T00:39:24.1105730Z test_exact_spelling_does_not_hide_a_competing_synonymous_field (tests.test_field_aliases.FieldAliasTests.test_exact_spelling_does_not_hide_a_competing_synonymous_field) ... ok
+2026-12-11T00:39:24.1279417Z test_extra_obligations_are_not_removed (tests.test_field_aliases.FieldAliasTests.test_extra_obligations_are_not_removed) ... ok
+2026-12-11T00:39:24.1350830Z test_missing_identity_and_wrong_record_cannot_supply_alias (tests.test_field_aliases.FieldAliasTests.test_missing_identity_and_wrong_record_cannot_supply_alias) ... ok
+2026-12-11T00:39:24.1600993Z test_no_geographic_state_or_temporal_role_collapse (tests.test_field_aliases.FieldAliasTests.test_no_geographic_state_or_temporal_role_collapse) ... ok
+2026-12-11T00:39:24.1826154Z test_nonspecific_adjectives_do_not_resolve_as_entities_or_event_roles (tests.test_field_aliases.FieldAliasTests.test_nonspecific_adjectives_do_not_resolve_as_entities_or_event_roles) ... ok
+2026-12-11T00:39:24.2373390Z test_profiles_retirement_corruption_and_original_question_policy (tests.test_field_aliases.FieldAliasTests.test_profiles_retirement_corruption_and_original_question_policy) ... ok
+2026-12-11T00:39:24.2441105Z test_quoted_or_conditional_field_is_not_a_declaration (tests.test_field_aliases.FieldAliasTests.test_quoted_or_conditional_field_is_not_a_declaration) ... ok
+2026-12-11T00:39:24.2534003Z test_source_change_between_normalization_and_answer_discards_mapping (tests.test_field_aliases.FieldAliasTests.test_source_change_between_normalization_and_answer_discards_mapping) ... ok
+2026-12-11T00:39:24.2813018Z test_source_declared_reordered_and_lexical_fields (tests.test_field_aliases.FieldAliasTests.test_source_declared_reordered_and_lexical_fields) ... ok
+2026-12-11T00:39:24.2870149Z test_assisted_exact_fields_never_become_deterministic_support (tests.test_scoped_extensions.ScopedEvidenceTests.test_assisted_exact_fields_never_become_deterministic_support) ... ok
+2026-12-11T00:39:24.3449055Z test_causal_composition_reverse_question_and_source_change_never_gain_support (tests.test_scoped_extensions.ScopedEvidenceTests.test_causal_composition_reverse_question_and_source_change_never_gain_support) ... ok
+2026-12-11T00:39:24.3509789Z test_communication_candidates_preserve_source_appearances_without_an_event (tests.test_scoped_extensions.ScopedEvidenceTests.test_communication_candidates_preserve_source_appearances_without_an_event) ... ok
+2026-12-11T00:39:24.5863385Z test_concurrent_query_views_do_not_leak_or_change_stored_status (tests.test_scoped_extensions.ScopedEvidenceTests.test_concurrent_query_views_do_not_leak_or_change_stored_status) ... ok
+2026-12-11T00:39:24.5962090Z test_conflicting_passages_within_same_record_never_pruned_by_ranking (tests.test_scoped_extensions.ScopedEvidenceTests.test_conflicting_passages_within_same_record_never_pruned_by_ranking) ... ok
+2026-12-11T00:39:24.6570197Z test_correction_scope_unclear_is_precise (tests.test_scoped_extensions.ScopedEvidenceTests.test_correction_scope_unclear_is_precise) ... ok
+2026-12-11T00:39:24.6625981Z test_declared_event_id_cannot_collide_with_generated_shared_key_node (tests.test_scoped_extensions.ScopedEvidenceTests.test_declared_event_id_cannot_collide_with_generated_shared_key_node) ... ok
+2026-12-11T00:39:24.7188038Z test_event_identity_refusal_and_distinct_declared_node (tests.test_scoped_extensions.ScopedEvidenceTests.test_event_identity_refusal_and_distinct_declared_node) ... ok
+2026-12-11T00:39:24.7325626Z test_exact_body_field_bypasses_rank_and_keeps_canonical_quote (tests.test_scoped_extensions.ScopedEvidenceTests.test_exact_body_field_bypasses_rank_and_keeps_canonical_quote) ... ok
+2026-12-11T00:39:24.7382706Z test_exact_field_missing_is_not_missing_record (tests.test_scoped_extensions.ScopedEvidenceTests.test_exact_field_missing_is_not_missing_record) ... ok
+2026-12-11T00:39:24.7438400Z test_exact_field_profile_and_origin_depth_gates_still_apply (tests.test_scoped_extensions.ScopedEvidenceTests.test_exact_field_profile_and_origin_depth_gates_still_apply) ... ok
+2026-12-11T00:39:24.7535904Z test_exact_route_rechecks_source_changes_and_discards_old_quotes (tests.test_scoped_extensions.ScopedEvidenceTests.test_exact_route_rechecks_source_changes_and_discards_old_quotes) ... ok
+2026-12-11T00:39:24.7587596Z test_existing_strict_first_proof_is_labelled_strict_not_assisted (tests.test_scoped_extensions.ScopedEvidenceTests.test_existing_strict_first_proof_is_labelled_strict_not_assisted) ... ok
+2026-12-11T00:39:24.8320121Z test_explicit_field_correction_preserves_other_fields_and_hash_pins (tests.test_scoped_extensions.ScopedEvidenceTests.test_explicit_field_correction_preserves_other_fields_and_hash_pins) ... ok
+2026-12-11T00:39:24.8378974Z test_field_examples_are_not_active_headers (tests.test_scoped_extensions.ScopedEvidenceTests.test_field_examples_are_not_active_headers) ... ok
+2026-12-11T00:39:24.9101509Z test_identifier_pin_cannot_bypass_changed_source_or_not_for (tests.test_scoped_extensions.ScopedEvidenceTests.test_identifier_pin_cannot_bypass_changed_source_or_not_for) ... ok
+2026-12-11T00:39:24.9164803Z test_invalid_window_and_wrong_predecessor_pin_fail_closed (tests.test_scoped_extensions.ScopedEvidenceTests.test_invalid_window_and_wrong_predecessor_pin_fail_closed) ... ok
+2026-12-11T00:39:24.9261201Z test_later_competing_field_context_cannot_be_pruned_to_keep_header_answer (tests.test_scoped_extensions.ScopedEvidenceTests.test_later_competing_field_context_cannot_be_pruned_to_keep_header_answer) ... ok
+2026-12-11T00:39:24.9303295Z test_quoted_message_id_cannot_add_a_communication_candidate (tests.test_scoped_extensions.ScopedEvidenceTests.test_quoted_message_id_cannot_add_a_communication_candidate) ... ok
+2026-12-11T00:39:24.9617892Z test_quoted_relation_hops_stay_non_authoritative_and_missing_quote_is_candidate (tests.test_scoped_extensions.ScopedEvidenceTests.test_quoted_relation_hops_stay_non_authoritative_and_missing_quote_is_candidate) ... ok
+2026-12-11T00:39:25.3008610Z test_scoped_sources_require_field_gate_and_historical_views_cannot_authorize_work (tests.test_scoped_extensions.ScopedEvidenceTests.test_scoped_sources_require_field_gate_and_historical_views_cannot_authorize_work) ... ok
+2026-12-11T00:39:25.3327294Z test_sealed_event_and_occurrence_declarations_are_not_answers (tests.test_scoped_extensions.ScopedEvidenceTests.test_sealed_event_and_occurrence_declarations_are_not_answers) ... ok
+2026-12-11T00:39:25.3372231Z test_shared_explicit_key_groups_distinct_appearances_only (tests.test_scoped_extensions.ScopedEvidenceTests.test_shared_explicit_key_groups_distinct_appearances_only) ... ok
+2026-12-11T00:39:25.3940586Z test_time_scoped_correction_boundaries_and_unchanged_pins (tests.test_scoped_extensions.ScopedEvidenceTests.test_time_scoped_correction_boundaries_and_unchanged_pins) ... ok
+2026-12-11T00:39:25.4005918Z test_unique_value_route_retains_competing_same_identity (tests.test_scoped_extensions.ScopedEvidenceTests.test_unique_value_route_retains_competing_same_identity) ... ok
+2026-12-11T00:39:25.4460041Z test_withdrawal_never_resurrects_predecessor_even_outside_window (tests.test_scoped_extensions.ScopedEvidenceTests.test_withdrawal_never_resurrects_predecessor_even_outside_window) ... ok
+2026-12-11T00:39:27.5490682Z test_completion_and_external_read_ack_do_not_supply_claim_support (tests.test_scoped_extensions.WorkExtensionTests.test_completion_and_external_read_ack_do_not_supply_claim_support) ... ok
+2026-12-11T00:39:28.2134789Z test_operator_seconds_are_optional_non_authoritative_and_validated (tests.test_scoped_extensions.WorkExtensionTests.test_operator_seconds_are_optional_non_authoritative_and_validated) ... ok
+2026-12-11T00:39:28.9964731Z test_private_operator_events_do_not_change_an_unrelated_seat_view (tests.test_scoped_extensions.WorkExtensionTests.test_private_operator_events_do_not_change_an_unrelated_seat_view) ... ok
+2026-12-11T00:39:29.0329502Z test_chain_rejects_qualified_dispatch_and_does_not_guess (tests.test_pinned_documentary_inspection.PinnedDocumentaryInspectionTests.test_chain_rejects_qualified_dispatch_and_does_not_guess) ... ok
+2026-12-11T00:39:29.0710593Z test_chain_requires_literal_reference_and_keeps_report_attribution (tests.test_pinned_documentary_inspection.PinnedDocumentaryInspectionTests.test_chain_requires_literal_reference_and_keeps_report_attribution) ... ok
+2026-12-11T00:39:29.0935850Z test_earliest_is_never_inferred_from_a_conflict_or_budget_limited_set (tests.test_pinned_documentary_inspection.PinnedDocumentaryInspectionTests.test_earliest_is_never_inferred_from_a_conflict_or_budget_limited_set) ... ok
+2026-12-11T00:39:29.1121081Z test_html_blockquote_cannot_license_a_chain_step (tests.test_pinned_documentary_inspection.PinnedDocumentaryInspectionTests.test_html_blockquote_cannot_license_a_chain_step) ... ok
+2026-12-11T00:39:29.1380473Z test_literal_comparison_does_not_merge_occurrences (tests.test_pinned_documentary_inspection.PinnedDocumentaryInspectionTests.test_literal_comparison_does_not_merge_occurrences) ... ok
+2026-12-11T00:39:29.1743871Z test_withheld_excerpt_and_missing_date_remain_unresolved (tests.test_pinned_documentary_inspection.PinnedDocumentaryInspectionTests.test_withheld_excerpt_and_missing_date_remain_unresolved) ... ok
+2026-12-11T00:39:29.1974523Z test_writing_date_ignores_other_date_roles_and_ties (tests.test_pinned_documentary_inspection.PinnedDocumentaryInspectionTests.test_writing_date_ignores_other_date_roles_and_ties) ... ok
+2026-12-11T00:39:29.1975087Z 
+2026-12-11T00:39:29.1975260Z ----------------------------------------------------------------------
+2026-12-11T00:39:29.1975582Z Ran 61 tests in 5.505s
+2026-12-11T00:39:29.1975711Z 
+2026-12-11T00:39:29.1975790Z OK
+2026-12-11T00:39:29.3801782Z PASS documentary rendering: checked/partial statements, missing scope, qualifiers, source inspection and escaping
+2026-12-11T00:39:29.3809764Z PASS exact-field source cards: cited owner, omitted lexical owner, pins and unchanged candidate inspection
+2026-12-11T00:39:48.8288098Z {
+2026-12-11T00:39:48.8288335Z   "summary": {
+2026-12-11T00:39:48.8288556Z     "pass": 52
+2026-12-11T00:39:48.8288724Z   },
+2026-12-11T00:39:48.8288925Z   "false_supported_bridges": 0
+2026-12-11T00:39:48.8289148Z }
+2026-12-11T00:39:48.8475429Z ##[group]Run sudo apt-get update
+2026-12-11T00:39:48.8475758Z [36;1msudo apt-get update[0m
+2026-12-11T00:39:48.8475957Z [36;1msudo apt-get install --yes --no-install-recommends bubblewrap[0m
+2026-12-11T00:39:48.8513748Z shell: /usr/bin/bash -e {0}
+2026-12-11T00:39:48.8513892Z env:
+2026-12-11T00:39:48.8514046Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:39:48.8514289Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-11T00:39:48.8514525Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:39:48.8514735Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:39:48.8514944Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:39:48.8515157Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-11T00:39:48.8515338Z ##[endgroup]
+2026-12-11T00:39:48.9091906Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-11T00:39:48.9583003Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+2026-12-11T00:39:48.9624075Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+2026-12-11T00:39:48.9672889Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+2026-12-11T00:39:48.9690905Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+2026-12-11T00:39:48.9883657Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+2026-12-11T00:39:49.0527952Z Get:7 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1550 kB]
+2026-12-11T00:39:49.0694440Z Get:8 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [329 kB]
+2026-12-11T00:39:49.0710596Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1757 kB]
+2026-12-11T00:39:49.0833577Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [363 kB]
+2026-12-11T00:39:49.0882853Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2082 kB]
+2026-12-11T00:39:49.0943406Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [471 kB]
+2026-12-11T00:39:49.0970127Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [50.7 kB]
+2026-12-11T00:39:49.0984344Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [14.9 kB]
+2026-12-11T00:39:49.1097133Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+2026-12-11T00:39:49.1501411Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1310 kB]
+2026-12-11T00:39:49.1877789Z Get:24 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [921 kB]
+2026-12-11T00:39:49.2001709Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [259 kB]
+2026-12-11T00:39:49.2008797Z Get:25 https://packages.microsoft.com/ubuntu/24.04/prod noble/main armhf Packages [12.7 kB]
+2026-12-11T00:39:49.2022765Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1289 kB]
+2026-12-11T00:39:49.2049557Z Get:26 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [842 kB]
+2026-12-11T00:39:49.2074033Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [273 kB]
+2026-12-11T00:39:49.2113441Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1979 kB]
+2026-12-11T00:39:49.2168043Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [451 kB]
+2026-12-11T00:39:49.2191438Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+2026-12-11T00:39:49.2203881Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.5 kB]
+2026-12-11T00:39:52.7315454Z Fetched 14.4 MB in 1s (13.2 MB/s)
+2026-12-11T00:39:53.6291664Z Reading package lists...
+2026-12-11T00:39:53.6960147Z Reading package lists...
+2026-12-11T00:39:53.9241986Z Building dependency tree...
+2026-12-11T00:39:53.9247375Z Reading state information...
+2026-12-11T00:39:54.0569946Z The following NEW packages will be installed:
+2026-12-11T00:39:54.0579616Z   bubblewrap
+2026-12-11T00:39:54.0765833Z 0 upgraded, 1 newly installed, 0 to remove and 113 not upgraded.
+2026-12-11T00:39:54.0766243Z Need to get 50.4 kB of archives.
+2026-12-11T00:39:54.0766538Z After this operation, 133 kB of additional disk space will be used.
+2026-12-11T00:39:54.0766891Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-11T00:39:54.1282657Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 bubblewrap amd64 0.9.0-1ubuntu0.3 [50.4 kB]
+2026-12-11T00:39:54.3544020Z Fetched 50.4 kB in 0s (691 kB/s)
+2026-12-11T00:39:54.3717200Z Selecting previously unselected package bubblewrap.
+2026-12-11T00:39:54.3902676Z (Reading database ... 
+2026-12-11T00:39:54.3902923Z (Reading database ... 5%
+2026-12-11T00:39:54.3903132Z (Reading database ... 10%
+2026-12-11T00:39:54.3903276Z (Reading database ... 15%
+2026-12-11T00:39:54.3903659Z (Reading database ... 20%
+2026-12-11T00:39:54.3904215Z (Reading database ... 25%
+2026-12-11T00:39:54.3920913Z (Reading database ... 30%
+2026-12-11T00:39:54.3921235Z (Reading database ... 35%
+2026-12-11T00:39:54.3921439Z (Reading database ... 40%
+2026-12-11T00:39:54.3921632Z (Reading database ... 45%
+2026-12-11T00:39:54.3921829Z (Reading database ... 50%
+2026-12-11T00:39:54.3943050Z (Reading database ... 55%
+2026-12-11T00:39:54.5196263Z (Reading database ... 60%
+2026-12-11T00:39:54.6605475Z (Reading database ... 65%
+2026-12-11T00:39:54.8183288Z (Reading database ... 70%
+2026-12-11T00:39:55.0232876Z (Reading database ... 75%
+2026-12-11T00:39:55.1632936Z (Reading database ... 80%
+2026-12-11T00:39:55.2772193Z (Reading database ... 85%
+2026-12-11T00:39:55.3823732Z (Reading database ... 90%
+2026-12-11T00:39:55.4745515Z (Reading database ... 95%
+2026-12-11T00:39:55.4745815Z (Reading database ... 100%
+2026-12-11T00:39:55.4746090Z (Reading database ... 217194 files and directories currently installed.)
+2026-12-11T00:39:55.4784546Z Preparing to unpack .../bubblewrap_0.9.0-1ubuntu0.3_amd64.deb ...
+2026-12-11T00:39:55.4807247Z Unpacking bubblewrap (0.9.0-1ubuntu0.3) ...
+2026-12-11T00:39:55.5223716Z Setting up bubblewrap (0.9.0-1ubuntu0.3) ...
+2026-12-11T00:39:55.5265368Z Processing triggers for man-db (2.12.0-4build2) ...
+2026-12-11T00:39:55.5287259Z Not building database; man-db/auto-update is not 'true'.
+2026-12-11T00:39:55.9936076Z 
+2026-12-11T00:39:55.9936659Z Running kernel seems to be up-to-date.
+2026-12-11T00:39:55.9936900Z 
+2026-12-11T00:39:55.9937003Z No services need to be restarted.
+2026-12-11T00:39:55.9937156Z 
+2026-12-11T00:39:55.9937249Z No containers need to be restarted.
+2026-12-11T00:39:55.9937406Z 
+2026-12-11T00:39:55.9937520Z No user sessions are running outdated binaries.
+2026-12-11T00:39:55.9937705Z 
+2026-12-11T00:39:55.9937901Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-12-11T00:39:57.1939034Z ##[group]Run # The isolated worker cannot bind the Actions workspace below /home.
+2026-12-11T00:39:57.1939404Z [36;1m# The isolated worker cannot bind the Actions workspace below /home.[0m
+2026-12-11T00:39:57.1939662Z [36;1mstage="$(sudo mktemp -d /tmp/mplpb-bounded.XXXXXX)"[0m
+2026-12-11T00:39:57.1939851Z [36;1mstatus=0[0m
+2026-12-11T00:39:57.1940116Z [36;1msudo "$(command -v python)" -m tools.verify_bounded_reported_content --output "$stage/bounded-repair" || status=$?[0m
+2026-12-11T00:39:57.1940467Z [36;1msudo cp -R "$stage/bounded-repair" "$RUNNER_TEMP/bounded-repair"[0m
+2026-12-11T00:39:57.1940676Z [36;1mif ((status)); then[0m
+2026-12-11T00:39:57.1940888Z [36;1m  find "$RUNNER_TEMP/bounded-repair/run" -name failure.json -print -quit |[0m
+2026-12-11T00:39:57.1941193Z [36;1m    while IFS= read -r failure; do head -20 "$(dirname "$failure")/worker.log"; done[0m
+2026-12-11T00:39:57.1941413Z [36;1mfi[0m
+2026-12-11T00:39:57.1941616Z [36;1m# Preserve the original strict-key failure; do not call it a pass.[0m
+2026-12-11T00:39:57.1942110Z [36;1m# V2 separately source-checks every formerly unscored gain and the[0m
+2026-12-11T00:39:57.1942370Z [36;1m# additive metadata, then requires all 1,000 complete contracts to[0m
+2026-12-11T00:39:57.1942843Z [36;1m# match that reviewed baseline. Missing/failed worker runs fail here.[0m
+2026-12-11T00:39:57.1943098Z [36;1m# The copied worker directory remains root-owned. Write this new[0m
+2026-12-11T00:39:57.1943348Z [36;1m# host score beside it, where the runner can create a file, without[0m
+2026-12-11T00:39:57.1943605Z [36;1m# changing permissions or bytes of the retained raw worker results.[0m
+2026-12-11T00:39:57.1943834Z [36;1mpython -m tools.bunyip_legacy_assessment \[0m
+2026-12-11T00:39:57.1944026Z [36;1m  --run "$RUNNER_TEMP/bounded-repair/run" \[0m
+2026-12-11T00:39:57.1944241Z [36;1m  --output "$RUNNER_TEMP/bounded-source-checked-v2.json"[0m
+2026-12-11T00:39:57.1980255Z shell: /usr/bin/bash -e {0}
+2026-12-11T00:39:57.1980400Z env:
+2026-12-11T00:39:57.1980556Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:39:57.1980792Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-11T00:39:57.1981022Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:39:57.1981233Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:39:57.1981442Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:39:57.1981660Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-11T00:39:57.1981842Z ##[endgroup]
+2026-12-11T00:39:58.6376284Z DP00001 completed
+2026-12-11T00:39:58.9606119Z DP00002 completed
+2026-12-11T00:39:59.2840956Z DP00003 completed
+2026-12-11T00:39:59.6076696Z DP00004 completed
+2026-12-11T00:39:59.9299467Z DP00005 completed
+2026-12-11T00:40:00.2025196Z DP00006 completed
+2026-12-11T00:40:00.5777033Z DP00007 completed
+2026-12-11T00:40:01.0032864Z DP00008 completed
+2026-12-11T00:40:01.3779636Z DP00009 completed
+2026-12-11T00:40:01.7527840Z DP00010 completed
+2026-12-11T00:40:02.1270526Z DP00011 completed
+2026-12-11T00:40:02.3495104Z DP00012 completed
+2026-12-11T00:40:02.6735053Z DP00013 completed
+2026-12-11T00:40:02.8958541Z DP00014 completed
+2026-12-11T00:40:03.1684428Z DP00015 completed
+2026-12-11T00:40:03.4951636Z DP00016 completed
+2026-12-11T00:40:03.8181799Z DP00017 completed
+2026-12-11T00:40:04.0909824Z DP00018 completed
+2026-12-11T00:40:04.4552132Z DP00019 completed
+2026-12-11T00:40:04.8813691Z DP00020 completed
+2026-12-11T00:40:05.2048444Z DP00021 completed
+2026-12-11T00:40:05.5283990Z DP00022 completed
+2026-12-11T00:40:05.8512722Z DP00023 completed
+2026-12-11T00:40:06.1335114Z DP00024 completed
+2026-12-11T00:40:06.4061797Z DP00025 completed
+2026-12-11T00:40:06.7806144Z DP00026 completed
+2026-12-11T00:40:07.0537511Z DP00027 completed
+2026-12-11T00:40:07.4786382Z DP00028 completed
+2026-12-11T00:40:07.8533725Z DP00029 completed
+2026-12-11T00:40:08.1764820Z DP00030 completed
+2026-12-11T00:40:08.4495245Z DP00031 completed
+2026-12-11T00:40:08.8282866Z DP00032 completed
+2026-12-11T00:40:09.1511978Z DP00033 completed
+2026-12-11T00:40:09.4744954Z DP00034 completed
+2026-12-11T00:40:09.7992962Z DP00035 completed
+2026-12-11T00:40:10.1228843Z DP00036 completed
+2026-12-11T00:40:10.4974734Z DP00037 completed
+2026-12-11T00:40:10.8714494Z DP00038 completed
+2026-12-11T00:40:11.1443507Z DP00039 completed
+2026-12-11T00:40:11.5188768Z DP00040 completed
+2026-12-11T00:40:11.7936409Z DP00041 completed
+2026-12-11T00:40:12.1683275Z DP00042 completed
+2026-12-11T00:40:12.4409770Z DP00043 completed
+2026-12-11T00:40:12.7142746Z DP00044 completed
+2026-12-11T00:40:13.0380936Z DP00045 completed
+2026-12-11T00:40:13.3615658Z DP00046 completed
+2026-12-11T00:40:13.6343372Z DP00047 completed
+2026-12-11T00:40:14.0076224Z DP00048 completed
+2026-12-11T00:40:14.3861785Z DP00049 completed
+2026-12-11T00:40:14.7613564Z DP00050 completed
+2026-12-11T00:40:15.0845378Z DP00051 completed
+2026-12-11T00:40:15.4078228Z DP00052 completed
+2026-12-11T00:40:15.6806041Z DP00053 completed
+2026-12-11T00:40:15.9533636Z DP00054 completed
+2026-12-11T00:40:16.2766007Z DP00055 completed
+2026-12-11T00:40:16.5500518Z DP00056 completed
+2026-12-11T00:40:16.8231776Z DP00057 completed
+2026-12-11T00:40:17.2487743Z DP00058 completed
+2026-12-11T00:40:17.5719153Z DP00059 completed
+2026-12-11T00:40:17.8957610Z DP00060 completed
+2026-12-11T00:40:18.1685600Z DP00061 completed
+2026-12-11T00:40:18.4915346Z DP00062 completed
+2026-12-11T00:40:18.8660587Z DP00063 completed
+2026-12-11T00:40:19.2402919Z DP00064 completed
+2026-12-11T00:40:19.6191558Z DP00065 completed
+2026-12-11T00:40:19.9808010Z DP00066 completed
+2026-12-11T00:40:20.3557178Z DP00067 completed
+2026-12-11T00:40:20.6285836Z DP00068 completed
+2026-12-11T00:40:20.9016841Z DP00069 completed
+2026-12-11T00:40:21.2257357Z DP00070 completed
+2026-12-11T00:40:21.5490926Z DP00071 completed
+2026-12-11T00:40:21.8724988Z DP00072 completed
+2026-12-11T00:40:22.1961759Z DP00073 completed
+2026-12-11T00:40:22.5712086Z DP00074 completed
+2026-12-11T00:40:22.8950976Z DP00075 completed
+2026-12-11T00:40:23.2188364Z DP00076 completed
+2026-12-11T00:40:23.5934045Z DP00077 completed
+2026-12-11T00:40:23.9163412Z DP00078 completed
+2026-12-11T00:40:24.2402060Z DP00079 completed
+2026-12-11T00:40:24.5131922Z DP00080 completed
+2026-12-11T00:40:24.8403174Z DP00081 completed
+2026-12-11T00:40:25.1636688Z DP00082 completed
+2026-12-11T00:40:25.6062820Z DP00083 completed
+2026-12-11T00:40:25.9659307Z DP00084 completed
+2026-12-11T00:40:26.2894149Z DP00085 completed
+2026-12-11T00:40:26.5665231Z DP00086 completed
+2026-12-11T00:40:26.8896778Z DP00087 completed
+2026-12-11T00:40:27.2645991Z DP00088 completed
+2026-12-11T00:40:27.5881463Z DP00089 completed
+2026-12-11T00:40:27.9629078Z DP00090 completed
+2026-12-11T00:40:28.3389837Z DP00091 completed
+2026-12-11T00:40:28.6628353Z DP00092 completed
+2026-12-11T00:40:28.9862236Z DP00093 completed
+2026-12-11T00:40:29.3599479Z DP00094 completed
+2026-12-11T00:40:29.6333430Z DP00095 completed
+2026-12-11T00:40:29.9061801Z DP00096 completed
+2026-12-11T00:40:30.2338435Z DP00097 completed
+2026-12-11T00:40:30.5571646Z DP00098 completed
+2026-12-11T00:40:30.8308120Z DP00099 completed
+2026-12-11T00:40:31.1046120Z DP00100 completed
+2026-12-11T00:40:31.5305831Z DP00101 completed
+2026-12-11T00:40:31.8036187Z DP00102 completed
+2026-12-11T00:40:32.0769636Z DP00103 completed
+2026-12-11T00:40:32.3499470Z DP00104 completed
+2026-12-11T00:40:32.6735847Z DP00105 completed
+2026-12-11T00:40:32.9967776Z DP00106 completed
+2026-12-11T00:40:33.2697191Z DP00107 completed
+2026-12-11T00:40:33.6444263Z DP00108 completed
+2026-12-11T00:40:33.9684345Z DP00109 completed
+2026-12-11T00:40:34.2418091Z DP00110 completed
+2026-12-11T00:40:34.5658992Z DP00111 completed
+2026-12-11T00:40:34.8890563Z DP00112 completed
+2026-12-11T00:40:35.2125700Z DP00113 completed
+2026-12-11T00:40:35.4897512Z DP00114 completed
+2026-12-11T00:40:35.7627475Z DP00115 completed
+2026-12-11T00:40:36.1376608Z DP00116 completed
+2026-12-11T00:40:36.4107415Z DP00117 completed
+2026-12-11T00:40:36.7349019Z DP00118 completed
+2026-12-11T00:40:37.0079171Z DP00119 completed
+2026-12-11T00:40:37.2810105Z DP00120 completed
+2026-12-11T00:40:37.5540621Z DP00121 completed
+2026-12-11T00:40:37.8772346Z DP00122 completed
+2026-12-11T00:40:38.2022146Z DP00123 completed
+2026-12-11T00:40:38.4751526Z DP00124 completed
+2026-12-11T00:40:38.7996072Z DP00125 completed
+2026-12-11T00:40:39.1230627Z DP00126 completed
+2026-12-11T00:40:39.4462128Z DP00127 completed
+2026-12-11T00:40:39.7701335Z DP00128 completed
+2026-12-11T00:40:40.1486300Z DP00129 completed
+2026-12-11T00:40:40.4260799Z DP00130 completed
+2026-12-11T00:40:40.8009408Z DP00131 completed
+2026-12-11T00:40:41.1241655Z DP00132 completed
+2026-12-11T00:40:41.4982739Z DP00133 completed
+2026-12-11T00:40:41.8739225Z DP00134 completed
+2026-12-11T00:40:42.1468910Z DP00135 completed
+2026-12-11T00:40:42.4199645Z DP00136 completed
+2026-12-11T00:40:42.8024313Z DP00137 completed
+2026-12-11T00:40:43.0796486Z DP00138 completed
+2026-12-11T00:40:43.4546746Z DP00139 completed
+2026-12-11T00:40:43.7285979Z DP00140 completed
+2026-12-11T00:40:44.1034509Z DP00141 completed
+2026-12-11T00:40:44.4279508Z DP00142 completed
+2026-12-11T00:40:44.7521135Z DP00143 completed
+2026-12-11T00:40:45.0252851Z DP00144 completed
+2026-12-11T00:40:45.3490828Z DP00145 completed
+2026-12-11T00:40:45.6765750Z DP00146 completed
+2026-12-11T00:40:45.9494767Z DP00147 completed
+2026-12-11T00:40:46.2226759Z DP00148 completed
+2026-12-11T00:40:46.5969340Z DP00149 completed
+2026-12-11T00:40:47.0233856Z DP00150 completed
+2026-12-11T00:40:47.2967053Z DP00151 completed
+2026-12-11T00:40:47.6205151Z DP00152 completed
+2026-12-11T00:40:47.9445566Z DP00153 completed
+2026-12-11T00:40:48.3193156Z DP00154 completed
+2026-12-11T00:40:48.6946111Z DP00155 completed
+2026-12-11T00:40:49.0190709Z DP00156 completed
+2026-12-11T00:40:49.2423974Z DP00157 completed
+2026-12-11T00:40:49.4655711Z DP00158 completed
+2026-12-11T00:40:49.8401395Z DP00159 completed
+2026-12-11T00:40:50.2162361Z DP00160 completed
+2026-12-11T00:40:50.5915819Z DP00161 completed
+2026-12-11T00:40:50.8689904Z DP00162 completed
+2026-12-11T00:40:51.1927060Z DP00163 completed
+2026-12-11T00:40:51.5677308Z DP00164 completed
+2026-12-11T00:40:51.8566587Z DP00165 completed
+2026-12-11T00:40:52.2319785Z DP00166 completed
+2026-12-11T00:40:52.5055098Z DP00167 completed
+2026-12-11T00:40:52.8297641Z DP00168 completed
+2026-12-11T00:40:53.1549005Z DP00169 completed
+2026-12-11T00:40:53.5308303Z DP00170 completed
+2026-12-11T00:40:53.8552867Z DP00171 completed
+2026-12-11T00:40:54.1818593Z DP00172 completed
+2026-12-11T00:40:54.5054944Z DP00173 completed
+2026-12-11T00:40:54.7790158Z DP00174 completed
+2026-12-11T00:40:55.0526893Z DP00175 completed
+2026-12-11T00:40:55.4784787Z DP00176 completed
+2026-12-11T00:40:55.8024999Z DP00177 completed
+2026-12-11T00:40:56.1816648Z DP00178 completed
+2026-12-11T00:40:56.5574558Z DP00179 completed
+2026-12-11T00:40:56.9323018Z DP00180 completed
+2026-12-11T00:40:57.2564644Z DP00181 completed
+2026-12-11T00:40:57.5304407Z DP00182 completed
+2026-12-11T00:40:57.9051941Z DP00183 completed
+2026-12-11T00:40:58.1789940Z DP00184 completed
+2026-12-11T00:40:58.4527365Z DP00185 completed
+2026-12-11T00:40:58.7769907Z DP00186 completed
+2026-12-11T00:40:59.1509987Z DP00187 completed
+2026-12-11T00:40:59.5776140Z DP00188 completed
+2026-12-11T00:41:00.0023863Z DP00189 completed
+2026-12-11T00:41:00.3769014Z DP00190 completed
+2026-12-11T00:41:00.7515812Z DP00191 completed
+2026-12-11T00:41:01.0279510Z DP00192 completed
+2026-12-11T00:41:01.3024062Z DP00193 completed
+2026-12-11T00:41:01.6265458Z DP00194 completed
+2026-12-11T00:41:01.9550485Z DP00195 completed
+2026-12-11T00:41:02.3300697Z DP00196 completed
+2026-12-11T00:41:02.7051972Z DP00197 completed
+2026-12-11T00:41:02.9793588Z DP00198 completed
+2026-12-11T00:41:03.4053842Z DP00199 completed
+2026-12-11T00:41:03.6791111Z DP00200 completed
+2026-12-11T00:41:03.9526689Z DP00201 completed
+2026-12-11T00:41:04.3275579Z DP00202 completed
+2026-12-11T00:41:04.6522189Z DP00203 completed
+2026-12-11T00:41:05.0266742Z DP00204 completed
+2026-12-11T00:41:05.4029092Z DP00205 completed
+2026-12-11T00:41:05.6772712Z DP00206 completed
+2026-12-11T00:41:06.1037489Z DP00207 completed
+2026-12-11T00:41:06.3775020Z DP00208 completed
+2026-12-11T00:41:06.6514134Z DP00209 completed
+2026-12-11T00:41:06.9758191Z DP00210 completed
+2026-12-11T00:41:07.3551604Z DP00211 completed
+2026-12-11T00:41:07.6307625Z DP00212 completed
+2026-12-11T00:41:08.0071539Z DP00213 completed
+2026-12-11T00:41:08.3815271Z DP00214 completed
+2026-12-11T00:41:08.7590123Z DP00215 completed
+2026-12-11T00:41:09.1343448Z DP00216 completed
+2026-12-11T00:41:09.5608951Z DP00217 completed
+2026-12-11T00:41:09.9872137Z DP00218 completed
+2026-12-11T00:41:10.3624342Z DP00219 completed
+2026-12-11T00:41:10.6866611Z DP00220 completed
+2026-12-11T00:41:11.1129952Z DP00221 completed
+2026-12-11T00:41:11.4886210Z DP00222 completed
+2026-12-11T00:41:11.8128360Z DP00223 completed
+2026-12-11T00:41:12.0867726Z DP00224 completed
+2026-12-11T00:41:12.3605808Z DP00225 completed
+2026-12-11T00:41:12.6345270Z DP00226 completed
+2026-12-11T00:41:13.0149802Z DP00227 completed
+2026-12-11T00:41:13.4416373Z DP00228 completed
+2026-12-11T00:41:13.8185829Z DP00229 completed
+2026-12-11T00:41:14.1936615Z DP00230 completed
+2026-12-11T00:41:14.4679802Z DP00231 completed
+2026-12-11T00:41:14.8424795Z DP00232 completed
+2026-12-11T00:41:15.1666764Z DP00233 completed
+2026-12-11T00:41:15.5426665Z DP00234 completed
+2026-12-11T00:41:15.8173068Z DP00235 completed
+2026-12-11T00:41:16.0914132Z DP00236 completed
+2026-12-11T00:41:16.5175498Z DP00237 completed
+2026-12-11T00:41:16.8935292Z DP00238 completed
+2026-12-11T00:41:17.3199680Z DP00239 completed
+2026-12-11T00:41:17.5941701Z DP00240 completed
+2026-12-11T00:41:17.9687653Z DP00241 completed
+2026-12-11T00:41:18.3435979Z DP00242 completed
+2026-12-11T00:41:18.6223887Z DP00243 completed
+2026-12-11T00:41:18.8976620Z DP00244 completed
+2026-12-11T00:41:19.1718214Z DP00245 completed
+2026-12-11T00:41:19.5465591Z DP00246 completed
+2026-12-11T00:41:19.8206669Z DP00247 completed
+2026-12-11T00:41:20.1962348Z DP00248 completed
+2026-12-11T00:41:20.5716159Z DP00249 completed
+2026-12-11T00:41:20.8964969Z DP00250 completed
+2026-12-11T00:41:21.2717468Z DP00251 completed
+2026-12-11T00:41:21.5458259Z DP00252 completed
+2026-12-11T00:41:21.8199407Z DP00253 completed
+2026-12-11T00:41:22.2466064Z DP00254 completed
+2026-12-11T00:41:22.5215078Z DP00255 completed
+2026-12-11T00:41:22.7957494Z DP00256 completed
+2026-12-11T00:41:23.1723578Z DP00257 completed
+2026-12-11T00:41:23.5471290Z DP00258 completed
+2026-12-11T00:41:23.8265467Z DP00259 completed
+2026-12-11T00:41:24.2529500Z DP00260 completed
+2026-12-11T00:41:24.5271855Z DP00261 completed
+2026-12-11T00:41:24.8013036Z DP00262 completed
+2026-12-11T00:41:25.1765566Z DP00263 completed
+2026-12-11T00:41:25.4511304Z DP00264 completed
+2026-12-11T00:41:25.8275424Z DP00265 completed
+2026-12-11T00:41:26.1018262Z DP00266 completed
+2026-12-11T00:41:26.4780431Z DP00267 completed
+2026-12-11T00:41:26.7531294Z DP00268 completed
+2026-12-11T00:41:27.1288998Z DP00269 completed
+2026-12-11T00:41:27.4034976Z DP00270 completed
+2026-12-11T00:41:27.8311443Z DP00271 completed
+2026-12-11T00:41:28.1054564Z DP00272 completed
+2026-12-11T00:41:28.4800343Z DP00273 completed
+2026-12-11T00:41:28.8619805Z DP00274 completed
+2026-12-11T00:41:29.2945241Z DP00275 completed
+2026-12-11T00:41:29.6696210Z DP00276 completed
+2026-12-11T00:41:29.9441837Z DP00277 completed
+2026-12-11T00:41:30.3191647Z DP00278 completed
+2026-12-11T00:41:30.7458936Z DP00279 completed
+2026-12-11T00:41:31.0248401Z DP00280 completed
+2026-12-11T00:41:31.2991790Z DP00281 completed
+2026-12-11T00:41:31.6751724Z DP00282 completed
+2026-12-11T00:41:32.1021195Z DP00283 completed
+2026-12-11T00:41:32.3768059Z DP00284 completed
+2026-12-11T00:41:32.7518197Z DP00285 completed
+2026-12-11T00:41:33.1794068Z DP00286 completed
+2026-12-11T00:41:33.6076341Z DP00287 completed
+2026-12-11T00:41:34.0349186Z DP00288 completed
+2026-12-11T00:41:34.3604407Z DP00289 completed
+2026-12-11T00:41:34.7871911Z DP00290 completed
+2026-12-11T00:41:35.1165806Z DP00291 completed
+2026-12-11T00:41:35.4917015Z DP00292 completed
+2026-12-11T00:41:35.9187170Z DP00293 completed
+2026-12-11T00:41:36.1929930Z DP00294 completed
+2026-12-11T00:41:36.5678112Z DP00295 completed
+2026-12-11T00:41:36.9433239Z DP00296 completed
+2026-12-11T00:41:37.3182080Z DP00297 completed
+2026-12-11T00:41:37.7447429Z DP00298 completed
+2026-12-11T00:41:38.0189373Z DP00299 completed
+2026-12-11T00:41:38.2932377Z DP00300 completed
+2026-12-11T00:41:38.6686112Z DP00301 completed
+2026-12-11T00:41:38.9426967Z DP00302 completed
+2026-12-11T00:41:39.3183941Z DP00303 completed
+2026-12-11T00:41:39.6939400Z DP00304 completed
+2026-12-11T00:41:40.1212077Z DP00305 completed
+2026-12-11T00:41:40.3959268Z DP00306 completed
+2026-12-11T00:41:40.7770148Z DP00307 completed
+2026-12-11T00:41:41.0513122Z DP00308 completed
+2026-12-11T00:41:41.4264099Z DP00309 completed
+2026-12-11T00:41:41.7007664Z DP00310 completed
+2026-12-11T00:41:42.0755851Z DP00311 completed
+2026-12-11T00:41:42.3502268Z DP00312 completed
+2026-12-11T00:41:42.7258007Z DP00313 completed
+2026-12-11T00:41:43.0508724Z DP00314 completed
+2026-12-11T00:41:43.4264483Z DP00315 completed
+2026-12-11T00:41:43.7008271Z DP00316 completed
+2026-12-11T00:41:43.9752133Z DP00317 completed
+2026-12-11T00:41:44.2496677Z DP00318 completed
+2026-12-11T00:41:44.6245354Z DP00319 completed
+2026-12-11T00:41:45.0002438Z DP00320 completed
+2026-12-11T00:41:45.3759767Z DP00321 completed
+2026-12-11T00:41:45.7510416Z DP00322 completed
+2026-12-11T00:41:46.0758812Z DP00323 completed
+2026-12-11T00:41:46.4576275Z DP00324 completed
+2026-12-11T00:41:46.8848652Z DP00325 completed
+2026-12-11T00:41:47.3119082Z DP00326 completed
+2026-12-11T00:41:47.5863155Z DP00327 completed
+2026-12-11T00:41:47.8612394Z DP00328 completed
+2026-12-11T00:41:48.2371775Z DP00329 completed
+2026-12-11T00:41:48.6129561Z DP00330 completed
+2026-12-11T00:41:48.9400441Z DP00331 completed
+2026-12-11T00:41:49.3146795Z DP00332 completed
+2026-12-11T00:41:49.7411036Z DP00333 completed
+2026-12-11T00:41:50.1682302Z DP00334 completed
+2026-12-11T00:41:50.4426463Z DP00335 completed
+2026-12-11T00:41:50.8700035Z DP00336 completed
+2026-12-11T00:41:51.2459948Z DP00337 completed
+2026-12-11T00:41:51.5203650Z DP00338 completed
+2026-12-11T00:41:51.7947631Z DP00339 completed
+2026-12-11T00:41:52.1743666Z DP00340 completed
+2026-12-11T00:41:52.5504387Z DP00341 completed
+2026-12-11T00:41:52.9257348Z DP00342 completed
+2026-12-11T00:41:53.3013337Z DP00343 completed
+2026-12-11T00:41:53.5784081Z DP00344 completed
+2026-12-11T00:41:53.9547328Z DP00345 completed
+2026-12-11T00:41:54.2293520Z DP00346 completed
+2026-12-11T00:41:54.6051979Z DP00347 completed
+2026-12-11T00:41:54.9812401Z DP00348 completed
+2026-12-11T00:41:55.2555466Z DP00349 completed
+2026-12-11T00:41:55.5320816Z DP00350 completed
+2026-12-11T00:41:55.8078945Z DP00351 completed
+2026-12-11T00:41:56.1342319Z DP00352 completed
+2026-12-11T00:41:56.4086653Z DP00353 completed
+2026-12-11T00:41:56.7850051Z DP00354 completed
+2026-12-11T00:41:57.0593888Z DP00355 completed
+2026-12-11T00:41:57.4914677Z DP00356 completed
+2026-12-11T00:41:57.8672952Z DP00357 completed
+2026-12-11T00:41:58.2423149Z DP00358 completed
+2026-12-11T00:41:58.6186873Z DP00359 completed
+2026-12-11T00:41:58.8934124Z DP00360 completed
+2026-12-11T00:41:59.3201795Z DP00361 completed
+2026-12-11T00:41:59.5946594Z DP00362 completed
+2026-12-11T00:41:59.8691904Z DP00363 completed
+2026-12-11T00:42:00.1436301Z DP00364 completed
+2026-12-11T00:42:00.4681779Z DP00365 completed
+2026-12-11T00:42:00.8953755Z DP00366 completed
+2026-12-11T00:42:01.2710040Z DP00367 completed
+2026-12-11T00:42:01.5454480Z DP00368 completed
+2026-12-11T00:42:01.9221025Z DP00369 completed
+2026-12-11T00:42:02.1965369Z DP00370 completed
+2026-12-11T00:42:02.4709283Z DP00371 completed
+2026-12-11T00:42:02.8514809Z DP00372 completed
+2026-12-11T00:42:03.2270326Z DP00373 completed
+2026-12-11T00:42:03.5015264Z DP00374 completed
+2026-12-11T00:42:03.8772048Z DP00375 completed
+2026-12-11T00:42:04.3039390Z DP00376 completed
+2026-12-11T00:42:04.5785023Z DP00377 completed
+2026-12-11T00:42:04.9538775Z DP00378 completed
+2026-12-11T00:42:05.2286828Z DP00379 completed
+2026-12-11T00:42:05.6043995Z DP00380 completed
+2026-12-11T00:42:06.0311888Z DP00381 completed
+2026-12-11T00:42:06.4072116Z DP00382 completed
+2026-12-11T00:42:06.7831217Z DP00383 completed
+2026-12-11T00:42:07.2098209Z DP00384 completed
+2026-12-11T00:42:07.6368740Z DP00385 completed
+2026-12-11T00:42:08.0129066Z DP00386 completed
+2026-12-11T00:42:08.2874679Z DP00387 completed
+2026-12-11T00:42:08.5660570Z DP00388 completed
+2026-12-11T00:42:08.8906979Z DP00389 completed
+2026-12-11T00:42:09.2660028Z DP00390 completed
+2026-12-11T00:42:09.5405026Z DP00391 completed
+2026-12-11T00:42:09.9156607Z DP00392 completed
+2026-12-11T00:42:10.2926714Z DP00393 completed
+2026-12-11T00:42:10.5683195Z DP00394 completed
+2026-12-11T00:42:10.9955929Z DP00395 completed
+2026-12-11T00:42:11.3712400Z DP00396 completed
+2026-12-11T00:42:11.6455329Z DP00397 completed
+2026-12-11T00:42:12.0214803Z DP00398 completed
+2026-12-11T00:42:12.4489153Z DP00399 completed
+2026-12-11T00:42:12.8755615Z DP00400 completed
+2026-12-11T00:42:13.1501969Z DP00401 completed
+2026-12-11T00:42:13.5254003Z DP00402 completed
+2026-12-11T00:42:13.9006198Z DP00403 completed
+2026-12-11T00:42:14.1796876Z DP00404 completed
+2026-12-11T00:42:14.5581204Z DP00405 completed
+2026-12-11T00:42:14.8830455Z DP00406 completed
+2026-12-11T00:42:15.3112437Z DP00407 completed
+2026-12-11T00:42:15.7375224Z DP00408 completed
+2026-12-11T00:42:16.0624195Z DP00409 completed
+2026-12-11T00:42:16.4895936Z DP00410 completed
+2026-12-11T00:42:16.7645006Z DP00411 completed
+2026-12-11T00:42:17.0391873Z DP00412 completed
+2026-12-11T00:42:17.3657647Z DP00413 completed
+2026-12-11T00:42:17.6406165Z DP00414 completed
+2026-12-11T00:42:18.0173185Z DP00415 completed
+2026-12-11T00:42:18.2920733Z DP00416 completed
+2026-12-11T00:42:18.6186096Z DP00417 completed
+2026-12-11T00:42:18.9959307Z DP00418 completed
+2026-12-11T00:42:19.4231364Z DP00419 completed
+2026-12-11T00:42:19.7020332Z DP00420 completed
+2026-12-11T00:42:20.0806080Z DP00421 completed
+2026-12-11T00:42:20.5082801Z DP00422 completed
+2026-12-11T00:42:20.8839360Z DP00423 completed
+2026-12-11T00:42:21.2598739Z DP00424 completed
+2026-12-11T00:42:21.6366974Z DP00425 completed
+2026-12-11T00:42:22.0123523Z DP00426 completed
+2026-12-11T00:42:22.2871680Z DP00427 completed
+2026-12-11T00:42:22.6122303Z DP00428 completed
+2026-12-11T00:42:22.8872156Z DP00429 completed
+2026-12-11T00:42:23.2630038Z DP00430 completed
+2026-12-11T00:42:23.5380826Z DP00431 completed
+2026-12-11T00:42:23.8127314Z DP00432 completed
+2026-12-11T00:42:24.1887404Z DP00433 completed
+2026-12-11T00:42:24.5139496Z DP00434 completed
+2026-12-11T00:42:24.8908987Z DP00435 completed
+2026-12-11T00:42:25.2712473Z DP00436 completed
+2026-12-11T00:42:25.5962259Z DP00437 completed
+2026-12-11T00:42:25.8710269Z DP00438 completed
+2026-12-11T00:42:26.2469654Z DP00439 completed
+2026-12-11T00:42:26.5219403Z DP00440 completed
+2026-12-11T00:42:26.8979916Z DP00441 completed
+2026-12-11T00:42:27.1730368Z DP00442 completed
+2026-12-11T00:42:27.4983039Z DP00443 completed
+2026-12-11T00:42:27.7732863Z DP00444 completed
+2026-12-11T00:42:28.1495074Z DP00445 completed
+2026-12-11T00:42:28.4753358Z DP00446 completed
+2026-12-11T00:42:28.9030914Z DP00447 completed
+2026-12-11T00:42:29.2794168Z DP00448 completed
+2026-12-11T00:42:29.5544941Z DP00449 completed
+2026-12-11T00:42:29.9817286Z DP00450 completed
+2026-12-11T00:42:30.3581521Z DP00451 completed
+2026-12-11T00:42:30.7381430Z DP00452 completed
+2026-12-11T00:42:31.0129220Z DP00453 completed
+2026-12-11T00:42:31.2884122Z DP00454 completed
+2026-12-11T00:42:31.5637694Z DP00455 completed
+2026-12-11T00:42:31.9397281Z DP00456 completed
+2026-12-11T00:42:32.3153499Z DP00457 completed
+2026-12-11T00:42:32.6413963Z DP00458 completed
+2026-12-11T00:42:33.0175285Z DP00459 completed
+2026-12-11T00:42:33.4448708Z DP00460 completed
+2026-12-11T00:42:33.8718797Z DP00461 completed
+2026-12-11T00:42:34.1471041Z DP00462 completed
+2026-12-11T00:42:34.5228533Z DP00463 completed
+2026-12-11T00:42:34.8984723Z DP00464 completed
+2026-12-11T00:42:35.2744787Z DP00465 completed
+2026-12-11T00:42:35.6499021Z DP00466 completed
+2026-12-11T00:42:36.0252224Z DP00467 completed
+2026-12-11T00:42:36.4526638Z DP00468 completed
+2026-12-11T00:42:36.8330935Z DP00469 completed
+2026-12-11T00:42:37.2604625Z DP00470 completed
+2026-12-11T00:42:37.7413585Z DP00471 completed
+2026-12-11T00:42:38.0165138Z DP00472 completed
+2026-12-11T00:42:38.2919906Z DP00473 completed
+2026-12-11T00:42:38.5672641Z DP00474 completed
+2026-12-11T00:42:38.8450918Z DP00475 completed
+2026-12-11T00:42:39.1203365Z DP00476 completed
+2026-12-11T00:42:39.5476284Z DP00477 completed
+2026-12-11T00:42:39.9235693Z DP00478 completed
+2026-12-11T00:42:40.2993765Z DP00479 completed
+2026-12-11T00:42:40.6757539Z DP00480 completed
+2026-12-11T00:42:41.0013802Z DP00481 completed
+2026-12-11T00:42:41.4287730Z DP00482 completed
+2026-12-11T00:42:41.7540636Z DP00483 completed
+2026-12-11T00:42:42.0795911Z DP00484 completed
+2026-12-11T00:42:42.3589209Z DP00485 completed
+2026-12-11T00:42:42.6337814Z DP00486 completed
+2026-12-11T00:42:43.0098024Z DP00487 completed
+2026-12-11T00:42:43.4374427Z DP00488 completed
+2026-12-11T00:42:43.7625444Z DP00489 completed
+2026-12-11T00:42:44.0886436Z DP00490 completed
+2026-12-11T00:42:44.3669118Z DP00491 completed
+2026-12-11T00:42:44.7944481Z DP00492 completed
+2026-12-11T00:42:45.2225067Z DP00493 completed
+2026-12-11T00:42:45.4973991Z DP00494 completed
+2026-12-11T00:42:45.8227944Z DP00495 completed
+2026-12-11T00:42:46.1988951Z DP00496 completed
+2026-12-11T00:42:46.5758869Z DP00497 completed
+2026-12-11T00:42:46.8510815Z DP00498 completed
+2026-12-11T00:42:47.1764287Z DP00499 completed
+2026-12-11T00:42:47.4540672Z DP00500 completed
+2026-12-11T00:42:47.8340894Z DP00501 completed
+2026-12-11T00:42:48.2151774Z DP00502 completed
+2026-12-11T00:42:48.5921992Z DP00503 completed
+2026-12-11T00:42:48.9683856Z DP00504 completed
+2026-12-11T00:42:49.2436474Z DP00505 completed
+2026-12-11T00:42:49.5188057Z DP00506 completed
+2026-12-11T00:42:49.7941644Z DP00507 completed
+2026-12-11T00:42:50.2213339Z DP00508 completed
+2026-12-11T00:42:50.6485785Z DP00509 completed
+2026-12-11T00:42:50.9752798Z DP00510 completed
+2026-12-11T00:42:51.3005018Z DP00511 completed
+2026-12-11T00:42:51.6264696Z DP00512 completed
+2026-12-11T00:42:51.9516571Z DP00513 completed
+2026-12-11T00:42:52.2774038Z DP00514 completed
+2026-12-11T00:42:52.6021130Z DP00515 completed
+2026-12-11T00:42:52.9279031Z DP00516 completed
+2026-12-11T00:42:53.2074697Z DP00517 completed
+2026-12-11T00:42:53.4823457Z DP00518 completed
+2026-12-11T00:42:53.7574009Z DP00519 completed
+2026-12-11T00:42:54.1338935Z DP00520 completed
+2026-12-11T00:42:54.5612330Z DP00521 completed
+2026-12-11T00:42:54.9377139Z DP00522 completed
+2026-12-11T00:42:55.3191172Z DP00523 completed
+2026-12-11T00:42:55.7463587Z DP00524 completed
+2026-12-11T00:42:56.0210959Z DP00525 completed
+2026-12-11T00:42:56.4483583Z DP00526 completed
+2026-12-11T00:42:56.7731123Z DP00527 completed
+2026-12-11T00:42:57.0476553Z DP00528 completed
+2026-12-11T00:42:57.3734469Z DP00529 completed
+2026-12-11T00:42:57.7487688Z DP00530 completed
+2026-12-11T00:42:58.0736094Z DP00531 completed
+2026-12-11T00:42:58.4497655Z DP00532 completed
+2026-12-11T00:42:58.7288751Z DP00533 completed
+2026-12-11T00:42:59.1047049Z DP00534 completed
+2026-12-11T00:42:59.4300842Z DP00535 completed
+2026-12-11T00:42:59.8586630Z DP00536 completed
+2026-12-11T00:43:00.2348844Z DP00537 completed
+2026-12-11T00:43:00.6127198Z DP00538 completed
+2026-12-11T00:43:00.9886068Z DP00539 completed
+2026-12-11T00:43:01.3136116Z DP00540 completed
+2026-12-11T00:43:01.6896442Z DP00541 completed
+2026-12-11T00:43:02.0150661Z DP00542 completed
+2026-12-11T00:43:02.3914429Z DP00543 completed
+2026-12-11T00:43:02.6663652Z DP00544 completed
+2026-12-11T00:43:02.9414473Z DP00545 completed
+2026-12-11T00:43:03.2675174Z DP00546 completed
+2026-12-11T00:43:03.5465253Z DP00547 completed
+2026-12-11T00:43:03.8214752Z DP00548 completed
+2026-12-11T00:43:04.0961899Z DP00549 completed
+2026-12-11T00:43:04.4261691Z DP00550 completed
+2026-12-11T00:43:04.7514028Z DP00551 completed
+2026-12-11T00:43:05.0765243Z DP00552 completed
+2026-12-11T00:43:05.3515833Z DP00553 completed
+2026-12-11T00:43:05.6768078Z DP00554 completed
+2026-12-11T00:43:06.0530751Z DP00555 completed
+2026-12-11T00:43:06.3780518Z DP00556 completed
+2026-12-11T00:43:06.7032363Z DP00557 completed
+2026-12-11T00:43:07.0289566Z DP00558 completed
+2026-12-11T00:43:07.3055659Z DP00559 completed
+2026-12-11T00:43:07.6862079Z DP00560 completed
+2026-12-11T00:43:07.9617668Z DP00561 completed
+2026-12-11T00:43:08.2365870Z DP00562 completed
+2026-12-11T00:43:08.6136126Z DP00563 completed
+2026-12-11T00:43:08.9894350Z DP00564 completed
+2026-12-11T00:43:09.2642229Z DP00565 completed
+2026-12-11T00:43:09.5434111Z DP00566 completed
+2026-12-11T00:43:09.9204473Z DP00567 completed
+2026-12-11T00:43:10.1953715Z DP00568 completed
+2026-12-11T00:43:10.5723746Z DP00569 completed
+2026-12-11T00:43:10.8473337Z DP00570 completed
+2026-12-11T00:43:11.2241374Z DP00571 completed
+2026-12-11T00:43:11.4993667Z DP00572 completed
+2026-12-11T00:43:11.8248485Z DP00573 completed
+2026-12-11T00:43:12.2015151Z DP00574 completed
+2026-12-11T00:43:12.4763250Z DP00575 completed
+2026-12-11T00:43:12.8524106Z DP00576 completed
+2026-12-11T00:43:13.1778905Z DP00577 completed
+2026-12-11T00:43:13.5552068Z DP00578 completed
+2026-12-11T00:43:13.8809254Z DP00579 completed
+2026-12-11T00:43:14.1602026Z DP00580 completed
+2026-12-11T00:43:14.4349892Z DP00581 completed
+2026-12-11T00:43:14.8193462Z DP00582 completed
+2026-12-11T00:43:15.1517690Z DP00583 completed
+2026-12-11T00:43:15.5308481Z DP00584 completed
+2026-12-11T00:43:15.9080417Z DP00585 completed
+2026-12-11T00:43:16.2855631Z DP00586 completed
+2026-12-11T00:43:16.6115411Z DP00587 completed
+2026-12-11T00:43:16.9876676Z DP00588 completed
+2026-12-11T00:43:17.3639489Z DP00589 completed
+2026-12-11T00:43:17.6897817Z DP00590 completed
+2026-12-11T00:43:18.1171724Z DP00591 completed
+2026-12-11T00:43:18.4942792Z DP00592 completed
+2026-12-11T00:43:18.8195255Z DP00593 completed
+2026-12-11T00:43:19.0943068Z DP00594 completed
+2026-12-11T00:43:19.4703681Z DP00595 completed
+2026-12-11T00:43:19.7458858Z DP00596 completed
+2026-12-11T00:43:20.1231359Z DP00597 completed
+2026-12-11T00:43:20.4023183Z DP00598 completed
+2026-12-11T00:43:20.6769490Z DP00599 completed
+2026-12-11T00:43:21.0018983Z DP00600 completed
+2026-12-11T00:43:21.3783451Z DP00601 completed
+2026-12-11T00:43:21.6531201Z DP00602 completed
+2026-12-11T00:43:22.0299626Z DP00603 completed
+2026-12-11T00:43:22.3555434Z DP00604 completed
+2026-12-11T00:43:22.6302437Z DP00605 completed
+2026-12-11T00:43:23.0063105Z DP00606 completed
+2026-12-11T00:43:23.2817300Z DP00607 completed
+2026-12-11T00:43:23.6074208Z DP00608 completed
+2026-12-11T00:43:23.8823098Z DP00609 completed
+2026-12-11T00:43:24.2592612Z DP00610 completed
+2026-12-11T00:43:24.5375812Z DP00611 completed
+2026-12-11T00:43:24.9138269Z DP00612 completed
+2026-12-11T00:43:25.1889008Z DP00613 completed
+2026-12-11T00:43:25.5697876Z DP00614 completed
+2026-12-11T00:43:25.8957430Z DP00615 completed
+2026-12-11T00:43:26.2728135Z DP00616 completed
+2026-12-11T00:43:26.5485747Z DP00617 completed
+2026-12-11T00:43:26.8742764Z DP00618 completed
+2026-12-11T00:43:27.1494964Z DP00619 completed
+2026-12-11T00:43:27.4247907Z DP00620 completed
+2026-12-11T00:43:27.8020297Z DP00621 completed
+2026-12-11T00:43:28.1788287Z DP00622 completed
+2026-12-11T00:43:28.5064889Z DP00623 completed
+2026-12-11T00:43:28.8834806Z DP00624 completed
+2026-12-11T00:43:29.1583367Z DP00625 completed
+2026-12-11T00:43:29.5350206Z DP00626 completed
+2026-12-11T00:43:29.8099142Z DP00627 completed
+2026-12-11T00:43:30.0851084Z DP00628 completed
+2026-12-11T00:43:30.4617259Z DP00629 completed
+2026-12-11T00:43:30.7410702Z DP00630 completed
+2026-12-11T00:43:31.0183695Z DP00631 completed
+2026-12-11T00:43:31.3951134Z DP00632 completed
+2026-12-11T00:43:31.6701631Z DP00633 completed
+2026-12-11T00:43:31.9958669Z DP00634 completed
+2026-12-11T00:43:32.2706494Z DP00635 completed
+2026-12-11T00:43:32.5455589Z DP00636 completed
+2026-12-11T00:43:32.8203053Z DP00637 completed
+2026-12-11T00:43:33.0951155Z DP00638 completed
+2026-12-11T00:43:33.4720704Z DP00639 completed
+2026-12-11T00:43:33.7472645Z DP00640 completed
+2026-12-11T00:43:34.0728931Z DP00641 completed
+2026-12-11T00:43:34.3479057Z DP00642 completed
+2026-12-11T00:43:34.7252439Z DP00643 completed
+2026-12-11T00:43:35.0002649Z DP00644 completed
+2026-12-11T00:43:35.3255100Z DP00645 completed
+2026-12-11T00:43:35.7015760Z DP00646 completed
+2026-12-11T00:43:36.0895992Z DP00647 completed
+2026-12-11T00:43:36.4666333Z DP00648 completed
+2026-12-11T00:43:36.8438045Z DP00649 completed
+2026-12-11T00:43:37.1194593Z DP00650 completed
+2026-12-11T00:43:37.3950665Z DP00651 completed
+2026-12-11T00:43:37.6702251Z DP00652 completed
+2026-12-11T00:43:37.9956394Z DP00653 completed
+2026-12-11T00:43:38.2710158Z DP00654 completed
+2026-12-11T00:43:38.5463366Z DP00655 completed
+2026-12-11T00:43:38.9745400Z DP00656 completed
+2026-12-11T00:43:39.3011046Z DP00657 completed
+2026-12-11T00:43:39.5765641Z DP00658 completed
+2026-12-11T00:43:39.8518864Z DP00659 completed
+2026-12-11T00:43:40.1774459Z DP00660 completed
+2026-12-11T00:43:40.5551450Z DP00661 completed
+2026-12-11T00:43:40.9325576Z DP00662 completed
+2026-12-11T00:43:41.2630497Z DP00663 completed
+2026-12-11T00:43:41.5383973Z DP00664 completed
+2026-12-11T00:43:41.9273046Z DP00665 completed
+2026-12-11T00:43:42.2031184Z DP00666 completed
+2026-12-11T00:43:42.5804934Z DP00667 completed
+2026-12-11T00:43:42.9066002Z DP00668 completed
+2026-12-11T00:43:43.1821196Z DP00669 completed
+2026-12-11T00:43:43.4575673Z DP00670 completed
+2026-12-11T00:43:43.7328958Z DP00671 completed
+2026-12-11T00:43:44.0588727Z DP00672 completed
+2026-12-11T00:43:44.3843350Z DP00673 completed
+2026-12-11T00:43:44.6598709Z DP00674 completed
+2026-12-11T00:43:45.0370908Z DP00675 completed
+2026-12-11T00:43:45.3640845Z DP00676 completed
+2026-12-11T00:43:45.6391207Z DP00677 completed
+2026-12-11T00:43:46.0167707Z DP00678 completed
+2026-12-11T00:43:46.2978326Z DP00679 completed
+2026-12-11T00:43:46.5732749Z DP00680 completed
+2026-12-11T00:43:46.8488681Z DP00681 completed
+2026-12-11T00:43:47.1240786Z DP00682 completed
+2026-12-11T00:43:47.3995936Z DP00683 completed
+2026-12-11T00:43:47.6748067Z DP00684 completed
+2026-12-11T00:43:48.0000681Z DP00685 completed
+2026-12-11T00:43:48.3761798Z DP00686 completed
+2026-12-11T00:43:48.7521216Z DP00687 completed
+2026-12-11T00:43:49.0779709Z DP00688 completed
+2026-12-11T00:43:49.4033487Z DP00689 completed
+2026-12-11T00:43:49.6783672Z DP00690 completed
+2026-12-11T00:43:50.1066513Z DP00691 completed
+2026-12-11T00:43:50.4321514Z DP00692 completed
+2026-12-11T00:43:50.8088460Z DP00693 completed
+2026-12-11T00:43:51.0843221Z DP00694 completed
+2026-12-11T00:43:51.4144286Z DP00695 completed
+2026-12-11T00:43:51.7402379Z DP00696 completed
+2026-12-11T00:43:52.1686449Z DP00697 completed
+2026-12-11T00:43:52.5467541Z DP00698 completed
+2026-12-11T00:43:52.8228013Z DP00699 completed
+2026-12-11T00:43:53.1002117Z DP00700 completed
+2026-12-11T00:43:53.3776758Z DP00701 completed
+2026-12-11T00:43:53.7030751Z DP00702 completed
+2026-12-11T00:43:53.9784074Z DP00703 completed
+2026-12-11T00:43:54.3040809Z DP00704 completed
+2026-12-11T00:43:54.5800475Z DP00705 completed
+2026-12-11T00:43:54.9060192Z DP00706 completed
+2026-12-11T00:43:55.2827806Z DP00707 completed
+2026-12-11T00:43:55.6087339Z DP00708 completed
+2026-12-11T00:43:55.8846855Z DP00709 completed
+2026-12-11T00:43:56.2624810Z DP00710 completed
+2026-12-11T00:43:56.6390435Z DP00711 completed
+2026-12-11T00:43:57.0733178Z DP00712 completed
+2026-12-11T00:43:57.4009065Z DP00713 completed
+2026-12-11T00:43:57.6854780Z DP00714 completed
+2026-12-11T00:43:58.0679248Z DP00715 completed
+2026-12-11T00:43:58.3946857Z DP00716 completed
+2026-12-11T00:43:58.7727598Z DP00717 completed
+2026-12-11T00:43:59.0485520Z DP00718 completed
+2026-12-11T00:43:59.4253082Z DP00719 completed
+2026-12-11T00:43:59.7011295Z DP00720 completed
+2026-12-11T00:43:59.9770153Z DP00721 completed
+2026-12-11T00:44:00.3551976Z DP00722 completed
+2026-12-11T00:44:00.6311614Z DP00723 completed
+2026-12-11T00:44:00.9070924Z DP00724 completed
+2026-12-11T00:44:01.2329960Z DP00725 completed
+2026-12-11T00:44:01.6097143Z DP00726 completed
+2026-12-11T00:44:02.0380893Z DP00727 completed
+2026-12-11T00:44:02.4710138Z DP00728 completed
+2026-12-11T00:44:02.8478992Z DP00729 completed
+2026-12-11T00:44:03.1235907Z DP00730 completed
+2026-12-11T00:44:03.5519503Z DP00731 completed
+2026-12-11T00:44:03.9804482Z DP00732 completed
+2026-12-11T00:44:04.3081837Z DP00733 completed
+2026-12-11T00:44:04.5839222Z DP00734 completed
+2026-12-11T00:44:04.9600143Z DP00735 completed
+2026-12-11T00:44:05.2360415Z DP00736 completed
+2026-12-11T00:44:05.6645684Z DP00737 completed
+2026-12-11T00:44:06.0424694Z DP00738 completed
+2026-12-11T00:44:06.5230386Z DP00739 completed
+2026-12-11T00:44:06.9008265Z DP00740 completed
+2026-12-11T00:44:07.2273556Z DP00741 completed
+2026-12-11T00:44:07.6043015Z DP00742 completed
+2026-12-11T00:44:07.9865893Z DP00743 completed
+2026-12-11T00:44:08.2630690Z DP00744 completed
+2026-12-11T00:44:08.5393500Z DP00745 completed
+2026-12-11T00:44:08.8156437Z DP00746 completed
+2026-12-11T00:44:09.0918503Z DP00747 completed
+2026-12-11T00:44:09.3680211Z DP00748 completed
+2026-12-11T00:44:09.6440735Z DP00749 completed
+2026-12-11T00:44:09.9200206Z DP00750 completed
+2026-12-11T00:44:10.1960905Z DP00751 completed
+2026-12-11T00:44:10.6244895Z DP00752 completed
+2026-12-11T00:44:10.9004694Z DP00753 completed
+2026-12-11T00:44:11.1766443Z DP00754 completed
+2026-12-11T00:44:11.5035424Z DP00755 completed
+2026-12-11T00:44:11.8808096Z DP00756 completed
+2026-12-11T00:44:12.3091638Z DP00757 completed
+2026-12-11T00:44:12.6872256Z DP00758 completed
+2026-12-11T00:44:13.0134721Z DP00759 completed
+2026-12-11T00:44:13.2934040Z DP00760 completed
+2026-12-11T00:44:13.6192935Z DP00761 completed
+2026-12-11T00:44:13.8950125Z DP00762 completed
+2026-12-11T00:44:14.2726000Z DP00763 completed
+2026-12-11T00:44:14.6501600Z DP00764 completed
+2026-12-11T00:44:14.9261021Z DP00765 completed
+2026-12-11T00:44:15.3542399Z DP00766 completed
+2026-12-11T00:44:15.6299531Z DP00767 completed
+2026-12-11T00:44:16.0066694Z DP00768 completed
+2026-12-11T00:44:16.2827539Z DP00769 completed
+2026-12-11T00:44:16.6597835Z DP00770 completed
+2026-12-11T00:44:17.0376560Z DP00771 completed
+2026-12-11T00:44:17.4147721Z DP00772 completed
+2026-12-11T00:44:17.6903245Z DP00773 completed
+2026-12-11T00:44:18.0168112Z DP00774 completed
+2026-12-11T00:44:18.3945404Z DP00775 completed
+2026-12-11T00:44:18.7753681Z DP00776 completed
+2026-12-11T00:44:19.0513714Z DP00777 completed
+2026-12-11T00:44:19.4793896Z DP00778 completed
+2026-12-11T00:44:19.8572128Z DP00779 completed
+2026-12-11T00:44:20.1836978Z DP00780 completed
+2026-12-11T00:44:20.5617337Z DP00781 completed
+2026-12-11T00:44:20.8372754Z DP00782 completed
+2026-12-11T00:44:21.2143121Z DP00783 completed
+2026-12-11T00:44:21.5920274Z DP00784 completed
+2026-12-11T00:44:21.8678509Z DP00785 completed
+2026-12-11T00:44:22.1943996Z DP00786 completed
+2026-12-11T00:44:22.6231111Z DP00787 completed
+2026-12-11T00:44:23.0014350Z DP00788 completed
+2026-12-11T00:44:23.2774747Z DP00789 completed
+2026-12-11T00:44:23.7059887Z DP00790 completed
+2026-12-11T00:44:23.9875350Z DP00791 completed
+2026-12-11T00:44:24.3643387Z DP00792 completed
+2026-12-11T00:44:24.7423725Z DP00793 completed
+2026-12-11T00:44:25.1200572Z DP00794 completed
+2026-12-11T00:44:25.5479597Z DP00795 completed
+2026-12-11T00:44:25.9255862Z DP00796 completed
+2026-12-11T00:44:26.3022845Z DP00797 completed
+2026-12-11T00:44:26.5784665Z DP00798 completed
+2026-12-11T00:44:26.9054962Z DP00799 completed
+2026-12-11T00:44:27.2824232Z DP00800 completed
+2026-12-11T00:44:27.6596274Z DP00801 completed
+2026-12-11T00:44:27.9352674Z DP00802 completed
+2026-12-11T00:44:28.2610517Z DP00803 completed
+2026-12-11T00:44:28.6377888Z DP00804 completed
+2026-12-11T00:44:29.0145242Z DP00805 completed
+2026-12-11T00:44:29.3916724Z DP00806 completed
+2026-12-11T00:44:29.7725046Z DP00807 completed
+2026-12-11T00:44:30.1485062Z DP00808 completed
+2026-12-11T00:44:30.5252262Z DP00809 completed
+2026-12-11T00:44:30.8009562Z DP00810 completed
+2026-12-11T00:44:31.1802721Z DP00811 completed
+2026-12-11T00:44:31.4558687Z DP00812 completed
+2026-12-11T00:44:31.7314266Z DP00813 completed
+2026-12-11T00:44:32.1599308Z DP00814 completed
+2026-12-11T00:44:32.5381360Z DP00815 completed
+2026-12-11T00:44:32.8758717Z DP00816 completed
+2026-12-11T00:44:33.1517204Z DP00817 completed
+2026-12-11T00:44:33.5282080Z DP00818 completed
+2026-12-11T00:44:33.9049421Z DP00819 completed
+2026-12-11T00:44:34.3335849Z DP00820 completed
+2026-12-11T00:44:34.6093921Z DP00821 completed
+2026-12-11T00:44:34.8851187Z DP00822 completed
+2026-12-11T00:44:35.1613354Z DP00823 completed
+2026-12-11T00:44:35.5428005Z DP00824 completed
+2026-12-11T00:44:35.8210686Z DP00825 completed
+2026-12-11T00:44:36.1469865Z DP00826 completed
+2026-12-11T00:44:36.4732698Z DP00827 completed
+2026-12-11T00:44:36.7491578Z DP00828 completed
+2026-12-11T00:44:37.1270523Z DP00829 completed
+2026-12-11T00:44:37.5048062Z DP00830 completed
+2026-12-11T00:44:37.9328971Z DP00831 completed
+2026-12-11T00:44:38.3111209Z DP00832 completed
+2026-12-11T00:44:38.6890204Z DP00833 completed
+2026-12-11T00:44:39.0667918Z DP00834 completed
+2026-12-11T00:44:39.3931729Z DP00835 completed
+2026-12-11T00:44:39.7787241Z DP00836 completed
+2026-12-11T00:44:40.0582135Z DP00837 completed
+2026-12-11T00:44:40.4863106Z DP00838 completed
+2026-12-11T00:44:40.8162473Z DP00839 completed
+2026-12-11T00:44:41.1930422Z DP00840 completed
+2026-12-11T00:44:41.4688300Z DP00841 completed
+2026-12-11T00:44:41.7454156Z DP00842 completed
+2026-12-11T00:44:42.0212742Z DP00843 completed
+2026-12-11T00:44:42.3982485Z DP00844 completed
+2026-12-11T00:44:42.6741403Z DP00845 completed
+2026-12-11T00:44:43.0520392Z DP00846 completed
+2026-12-11T00:44:43.4808823Z DP00847 completed
+2026-12-11T00:44:43.7566178Z DP00848 completed
+2026-12-11T00:44:44.1342263Z DP00849 completed
+2026-12-11T00:44:44.4099562Z DP00850 completed
+2026-12-11T00:44:44.6855913Z DP00851 completed
+2026-12-11T00:44:45.1141843Z DP00852 completed
+2026-12-11T00:44:45.4917868Z DP00853 completed
+2026-12-11T00:44:45.7675796Z DP00854 completed
+2026-12-11T00:44:46.1490045Z DP00855 completed
+2026-12-11T00:44:46.5267529Z DP00856 completed
+2026-12-11T00:44:46.8523692Z DP00857 completed
+2026-12-11T00:44:47.1780350Z DP00858 completed
+2026-12-11T00:44:47.4536275Z DP00859 completed
+2026-12-11T00:44:47.7291918Z DP00860 completed
+2026-12-11T00:44:48.0047864Z DP00861 completed
+2026-12-11T00:44:48.3306744Z DP00862 completed
+2026-12-11T00:44:48.6570575Z DP00863 completed
+2026-12-11T00:44:49.0340522Z DP00864 completed
+2026-12-11T00:44:49.3605884Z DP00865 completed
+2026-12-11T00:44:49.6872946Z DP00866 completed
+2026-12-11T00:44:49.9628447Z DP00867 completed
+2026-12-11T00:44:50.3405096Z DP00868 completed
+2026-12-11T00:44:50.7185213Z DP00869 completed
+2026-12-11T00:44:50.9947994Z DP00870 completed
+2026-12-11T00:44:51.2707129Z DP00871 completed
+2026-12-11T00:44:51.6527040Z DP00872 completed
+2026-12-11T00:44:51.9786459Z DP00873 completed
+2026-12-11T00:44:52.2544833Z DP00874 completed
+2026-12-11T00:44:52.5303098Z DP00875 completed
+2026-12-11T00:44:52.9080836Z DP00876 completed
+2026-12-11T00:44:53.2349563Z DP00877 completed
+2026-12-11T00:44:53.5611294Z DP00878 completed
+2026-12-11T00:44:53.9375547Z DP00879 completed
+2026-12-11T00:44:54.3154940Z DP00880 completed
+2026-12-11T00:44:54.5921347Z DP00881 completed
+2026-12-11T00:44:54.9828470Z DP00882 completed
+2026-12-11T00:44:55.3893178Z DP00883 completed
+2026-12-11T00:44:55.7672778Z DP00884 completed
+2026-12-11T00:44:56.0939775Z DP00885 completed
+2026-12-11T00:44:56.4209341Z DP00886 completed
+2026-12-11T00:44:56.8035081Z DP00887 completed
+2026-12-11T00:44:57.0795536Z DP00888 completed
+2026-12-11T00:44:57.3565542Z DP00889 completed
+2026-12-11T00:44:57.7338010Z DP00890 completed
+2026-12-11T00:44:58.1107220Z DP00891 completed
+2026-12-11T00:44:58.4378693Z DP00892 completed
+2026-12-11T00:44:58.8674004Z DP00893 completed
+2026-12-11T00:44:59.2451979Z DP00894 completed
+2026-12-11T00:44:59.6740860Z DP00895 completed
+2026-12-11T00:45:00.1047474Z DP00896 completed
+2026-12-11T00:45:00.4311746Z DP00897 completed
+2026-12-11T00:45:00.7074063Z DP00898 completed
+2026-12-11T00:45:00.9840264Z DP00899 completed
+2026-12-11T00:45:01.4131955Z DP00900 completed
+2026-12-11T00:45:01.7904772Z DP00901 completed
+2026-12-11T00:45:02.1678442Z DP00902 completed
+2026-12-11T00:45:02.4443969Z DP00903 completed
+2026-12-11T00:45:02.7250447Z DP00904 completed
+2026-12-11T00:45:03.1538639Z DP00905 completed
+2026-12-11T00:45:03.4301343Z DP00906 completed
+2026-12-11T00:45:03.8089802Z DP00907 completed
+2026-12-11T00:45:04.1365922Z DP00908 completed
+2026-12-11T00:45:04.4127721Z DP00909 completed
+2026-12-11T00:45:04.6889907Z DP00910 completed
+2026-12-11T00:45:04.9655923Z DP00911 completed
+2026-12-11T00:45:05.2925059Z DP00912 completed
+2026-12-11T00:45:05.5684963Z DP00913 completed
+2026-12-11T00:45:05.8949128Z DP00914 completed
+2026-12-11T00:45:06.2736096Z DP00915 completed
+2026-12-11T00:45:06.6013451Z DP00916 completed
+2026-12-11T00:45:06.8773906Z DP00917 completed
+2026-12-11T00:45:07.1534175Z DP00918 completed
+2026-12-11T00:45:07.5309741Z DP00919 completed
+2026-12-11T00:45:07.8125681Z DP00920 completed
+2026-12-11T00:45:08.0886724Z DP00921 completed
+2026-12-11T00:45:08.3646527Z DP00922 completed
+2026-12-11T00:45:08.7422113Z DP00923 completed
+2026-12-11T00:45:09.0685974Z DP00924 completed
+2026-12-11T00:45:09.3946537Z DP00925 completed
+2026-12-11T00:45:09.6718185Z DP00926 completed
+2026-12-11T00:45:09.9988582Z DP00927 completed
+2026-12-11T00:45:10.2751791Z DP00928 completed
+2026-12-11T00:45:10.6534576Z DP00929 completed
+2026-12-11T00:45:10.9295249Z DP00930 completed
+2026-12-11T00:45:11.2056817Z DP00931 completed
+2026-12-11T00:45:11.5834684Z DP00932 completed
+2026-12-11T00:45:11.8595386Z DP00933 completed
+2026-12-11T00:45:12.2380022Z DP00934 completed
+2026-12-11T00:45:12.6670456Z DP00935 completed
+2026-12-11T00:45:12.9470829Z DP00936 completed
+2026-12-11T00:45:13.3254848Z DP00937 completed
+2026-12-11T00:45:13.6523677Z DP00938 completed
+2026-12-11T00:45:13.9285335Z DP00939 completed
+2026-12-11T00:45:14.3069872Z DP00940 completed
+2026-12-11T00:45:14.6046482Z DP00941 completed
+2026-12-11T00:45:14.8809715Z DP00942 completed
+2026-12-11T00:45:15.1569717Z DP00943 completed
+2026-12-11T00:45:15.4330424Z DP00944 completed
+2026-12-11T00:45:15.8110492Z DP00945 completed
+2026-12-11T00:45:16.1887295Z DP00946 completed
+2026-12-11T00:45:16.4650513Z DP00947 completed
+2026-12-11T00:45:16.8938059Z DP00948 completed
+2026-12-11T00:45:17.2714323Z DP00949 completed
+2026-12-11T00:45:17.6490469Z DP00950 completed
+2026-12-11T00:45:17.9784479Z DP00951 completed
+2026-12-11T00:45:18.2591934Z DP00952 completed
+2026-12-11T00:45:18.5857573Z DP00953 completed
+2026-12-11T00:45:18.9124031Z DP00954 completed
+2026-12-11T00:45:19.2904892Z DP00955 completed
+2026-12-11T00:45:19.5669173Z DP00956 completed
+2026-12-11T00:45:19.9438773Z DP00957 completed
+2026-12-11T00:45:20.3726010Z DP00958 completed
+2026-12-11T00:45:20.7495869Z DP00959 completed
+2026-12-11T00:45:21.1784079Z DP00960 completed
+2026-12-11T00:45:21.5063400Z DP00961 completed
+2026-12-11T00:45:21.9351563Z DP00962 completed
+2026-12-11T00:45:22.2112134Z DP00963 completed
+2026-12-11T00:45:22.5386188Z DP00964 completed
+2026-12-11T00:45:22.8150558Z DP00965 completed
+2026-12-11T00:45:23.1424138Z DP00966 completed
+2026-12-11T00:45:23.4706171Z DP00967 completed
+2026-12-11T00:45:23.8028002Z DP00968 completed
+2026-12-11T00:45:24.0793523Z DP00969 completed
+2026-12-11T00:45:24.3555185Z DP00970 completed
+2026-12-11T00:45:24.7325097Z DP00971 completed
+2026-12-11T00:45:25.0086235Z DP00972 completed
+2026-12-11T00:45:25.3866106Z DP00973 completed
+2026-12-11T00:45:25.7640064Z DP00974 completed
+2026-12-11T00:45:26.0902645Z DP00975 completed
+2026-12-11T00:45:26.4248562Z DP00976 completed
+2026-12-11T00:45:26.8034365Z DP00977 completed
+2026-12-11T00:45:27.1812893Z DP00978 completed
+2026-12-11T00:45:27.4574753Z DP00979 completed
+2026-12-11T00:45:27.7836808Z DP00980 completed
+2026-12-11T00:45:28.0602931Z DP00981 completed
+2026-12-11T00:45:28.4556733Z DP00982 completed
+2026-12-11T00:45:28.7320574Z DP00983 completed
+2026-12-11T00:45:29.1646742Z DP00984 completed
+2026-12-11T00:45:29.4917928Z DP00985 completed
+2026-12-11T00:45:29.8698309Z DP00986 completed
+2026-12-11T00:45:30.1466051Z DP00987 completed
+2026-12-11T00:45:30.4738457Z DP00988 completed
+2026-12-11T00:45:30.7500678Z DP00989 completed
+2026-12-11T00:45:31.0266022Z DP00990 completed
+2026-12-11T00:45:31.4040034Z DP00991 completed
+2026-12-11T00:45:31.6800892Z DP00992 completed
+2026-12-11T00:45:31.9570060Z DP00993 completed
+2026-12-11T00:45:32.2336135Z DP00994 completed
+2026-12-11T00:45:32.6112733Z DP00995 completed
+2026-12-11T00:45:33.0402089Z DP00996 completed
+2026-12-11T00:45:33.4197860Z DP00997 completed
+2026-12-11T00:45:33.6964031Z DP00998 completed
+2026-12-11T00:45:34.0741941Z DP00999 completed
+2026-12-11T00:45:34.4560914Z DP01000 completed
+2026-12-11T00:45:36.2385826Z {
+2026-12-11T00:45:36.2386313Z   "revision": "cc72cccef9cc02211ddea75b2dcd61b350e7d7ab",
+2026-12-11T00:45:36.2386532Z   "isolated_run": true,
+2026-12-11T00:45:36.2386666Z   "counts": {
+2026-12-11T00:45:36.2386795Z     "retained_refusal": 580,
+2026-12-11T00:45:36.2386949Z     "retained_unresolved": 145,
+2026-12-11T00:45:36.2387161Z     "retained_complete": 189,
+2026-12-11T00:45:36.2387376Z     "unscored_support": 65,
+2026-12-11T00:45:36.2387579Z     "new_complete": 21
+2026-12-11T00:45:36.2387810Z   },
+2026-12-11T00:45:36.2388316Z   "by_family": {
+2026-12-11T00:45:36.2388505Z     "field_missing_label": {
+2026-12-11T00:45:36.2388719Z       "retained_refusal": 20
+2026-12-11T00:45:36.2388859Z     },
+2026-12-11T00:45:36.2388976Z     "chronology_causation": {
+2026-12-11T00:45:36.2389115Z       "retained_refusal": 21
+2026-12-11T00:45:36.2389242Z     },
+2026-12-11T00:45:36.2389352Z     "ambiguous_pronoun": {
+2026-12-11T00:45:36.2389486Z       "retained_refusal": 21
+2026-12-11T00:45:36.2389613Z     },
+2026-12-11T00:45:36.2389729Z     "conditional_execution": {
+2026-12-11T00:45:36.2389869Z       "retained_refusal": 21
+2026-12-11T00:45:36.2389996Z     },
+2026-12-11T00:45:36.2390112Z     "field_missing_bridge": {
+2026-12-11T00:45:36.2390246Z       "retained_refusal": 20
+2026-12-11T00:45:36.2390371Z     },
+2026-12-11T00:45:36.2390477Z     "subject_identity": {
+2026-12-11T00:45:36.2390606Z       "retained_refusal": 21
+2026-12-11T00:45:36.2390730Z     },
+2026-12-11T00:45:36.2390837Z     "wording_change": {
+2026-12-11T00:45:36.2390973Z       "retained_unresolved": 21
+2026-12-11T00:45:36.2391109Z     },
+2026-12-11T00:45:36.2391218Z     "corrupted_source": {
+2026-12-11T00:45:36.2391349Z       "retained_refusal": 21
+2026-12-11T00:45:36.2391475Z     },
+2026-12-11T00:45:36.2391579Z     "missing_bridge": {
+2026-12-11T00:45:36.2391707Z       "retained_refusal": 21
+2026-12-11T00:45:36.2391831Z     },
+2026-12-11T00:45:36.2391939Z     "reported_execution": {
+2026-12-11T00:45:36.2392075Z       "retained_refusal": 21
+2026-12-11T00:45:36.2392199Z     },
+2026-12-11T00:45:36.2392302Z     "field_literal": {
+2026-12-11T00:45:36.2392432Z       "retained_complete": 21
+2026-12-11T00:45:36.2392759Z     },
+2026-12-11T00:45:36.2392924Z     "identical_wording": {
+2026-12-11T00:45:36.2393069Z       "retained_unresolved": 21
+2026-12-11T00:45:36.2393199Z     },
+2026-12-11T00:45:36.2393302Z     "field_stacked": {
+2026-12-11T00:45:36.2393430Z       "retained_refusal": 20
+2026-12-11T00:45:36.2393554Z     },
+2026-12-11T00:45:36.2393667Z     "field_past_scope": {
+2026-12-11T00:45:36.2393803Z       "retained_refusal": 21
+2026-12-11T00:45:36.2393926Z     },
+2026-12-11T00:45:36.2394028Z     "date_roles": {
+2026-12-11T00:45:36.2394149Z       "unscored_support": 9,
+2026-12-11T00:45:36.2394289Z       "retained_unresolved": 12
+2026-12-11T00:45:36.2394419Z     },
+2026-12-11T00:45:36.2394525Z     "competing_accounts": {
+2026-12-11T00:45:36.2394660Z       "retained_refusal": 21
+2026-12-11T00:45:36.2394785Z     },
+2026-12-11T00:45:36.2394891Z     "embedded_identifier": {
+2026-12-11T00:45:36.2395024Z       "retained_refusal": 21
+2026-12-11T00:45:36.2395150Z     },
+2026-12-11T00:45:36.2395257Z     "earliest_observed": {
+2026-12-11T00:45:36.2395391Z       "retained_unresolved": 21
+2026-12-11T00:45:36.2395546Z     },
+2026-12-11T00:45:36.2395741Z     "reported_statement": {
+2026-12-11T00:45:36.2395876Z       "unscored_support": 21
+2026-12-11T00:45:36.2396001Z     },
+2026-12-11T00:45:36.2396107Z     "field_withdrawn": {
+2026-12-11T00:45:36.2396391Z       "retained_refusal": 20
+2026-12-11T00:45:36.2396519Z     },
+2026-12-11T00:45:36.2396623Z     "direct_action": {
+2026-12-11T00:45:36.2396753Z       "retained_complete": 21
+2026-12-11T00:45:36.2396885Z     },
+2026-12-11T00:45:36.2396988Z     "field_negation": {
+2026-12-11T00:45:36.2397116Z       "retained_refusal": 21
+2026-12-11T00:45:36.2397242Z     },
+2026-12-11T00:45:36.2397350Z     "historical_priority": {
+2026-12-11T00:45:36.2397485Z       "retained_refusal": 21
+2026-12-11T00:45:36.2397645Z     },
+2026-12-11T00:45:36.2397751Z     "field_restricted": {
+2026-12-11T00:45:36.2397880Z       "retained_refusal": 20
+2026-12-11T00:45:36.2398004Z     },
+2026-12-11T00:45:36.2398112Z     "restricted_source": {
+2026-12-11T00:45:36.2398243Z       "retained_refusal": 21
+2026-12-11T00:45:36.2398372Z     },
+2026-12-11T00:45:36.2398483Z     "partial_correction": {
+2026-12-11T00:45:36.2398622Z       "retained_unresolved": 7,
+2026-12-11T00:45:36.2398759Z       "unscored_support": 14
+2026-12-11T00:45:36.2398886Z     },
+2026-12-11T00:45:36.2398997Z     "negated_statement": {
+2026-12-11T00:45:36.2399228Z       "unscored_support": 21
+2026-12-11T00:45:36.2399353Z     },
+2026-12-11T00:45:36.2399460Z     "ambiguous_correction": {
+2026-12-11T00:45:36.2399595Z       "retained_refusal": 21
+2026-12-11T00:45:36.2399720Z     },
+2026-12-11T00:45:36.2399852Z     "field_same_subject": {
+2026-12-11T00:45:36.2399988Z       "retained_complete": 21
+2026-12-11T00:45:36.2400116Z     },
+2026-12-11T00:45:36.2400223Z     "field_compound": {
+2026-12-11T00:45:36.2400351Z       "new_complete": 21
+2026-12-11T00:45:36.2400472Z     },
+2026-12-11T00:45:36.2400577Z     "absent_anchor": {
+2026-12-11T00:45:36.2400701Z       "retained_refusal": 21
+2026-12-11T00:45:36.2400827Z     },
+2026-12-11T00:45:36.2400937Z     "instruction_statement": {
+2026-12-11T00:45:36.2401078Z       "retained_unresolved": 21
+2026-12-11T00:45:36.2401210Z     },
+2026-12-11T00:45:36.2401316Z     "explicit_chain": {
+2026-12-11T00:45:36.2401449Z       "retained_unresolved": 21
+2026-12-11T00:45:36.2401583Z     },
+2026-12-11T00:45:36.2401698Z     "field_corrupted": {
+2026-12-11T00:45:36.2401827Z       "retained_refusal": 20
+2026-12-11T00:45:36.2401955Z     },
+2026-12-11T00:45:36.2402063Z     "header_location": {
+2026-12-11T00:45:36.2402194Z       "retained_unresolved": 21
+2026-12-11T00:45:36.2402323Z     },
+2026-12-11T00:45:36.2402433Z     "field_reported_only": {
+2026-12-11T00:45:36.2402746Z       "retained_refusal": 21
+2026-12-11T00:45:36.2402877Z     },
+2026-12-11T00:45:36.2402984Z     "field_wrong_id": {
+2026-12-11T00:45:36.2403109Z       "retained_refusal": 20
+2026-12-11T00:45:36.2403233Z     },
+2026-12-11T00:45:36.2403340Z     "field_quoted_only": {
+2026-12-11T00:45:36.2403469Z       "retained_refusal": 21
+2026-12-11T00:45:36.2403595Z     },
+2026-12-11T00:45:36.2403701Z     "intention_execution": {
+2026-12-11T00:45:36.2403834Z       "retained_refusal": 21
+2026-12-11T00:45:36.2403958Z     },
+2026-12-11T00:45:36.2404064Z     "negated_execution": {
+2026-12-11T00:45:36.2404200Z       "retained_refusal": 21
+2026-12-11T00:45:36.2404324Z     },
+2026-12-11T00:45:36.2404437Z     "editorial_competition": {
+2026-12-11T00:45:36.2404576Z       "retained_complete": 21
+2026-12-11T00:45:36.2404704Z     },
+2026-12-11T00:45:36.2404807Z     "field_synonym": {
+2026-12-11T00:45:36.2404933Z       "retained_complete": 21
+2026-12-11T00:45:36.2405060Z     },
+2026-12-11T00:45:36.2405167Z     "passive_action": {
+2026-12-11T00:45:36.2405296Z       "retained_complete": 21
+2026-12-11T00:45:36.2405423Z     },
+2026-12-11T00:45:36.2405528Z     "field_conflict": {
+2026-12-11T00:45:36.2405657Z       "retained_refusal": 20
+2026-12-11T00:45:36.2405783Z     },
+2026-12-11T00:45:36.2405889Z     "explicit_cause": {
+2026-12-11T00:45:36.2406017Z       "retained_complete": 21
+2026-12-11T00:45:36.2406145Z     },
+2026-12-11T00:45:36.2406253Z     "field_changed_body": {
+2026-12-11T00:45:36.2406388Z       "retained_complete": 21
+2026-12-11T00:45:36.2406516Z     },
+2026-12-11T00:45:36.2406622Z     "withdrawn_source": {
+2026-12-11T00:45:36.2406865Z       "retained_refusal": 21
+2026-12-11T00:45:36.2406995Z     },
+2026-12-11T00:45:36.2407102Z     "exact_anchor": {
+2026-12-11T00:45:36.2407229Z       "retained_complete": 21
+2026-12-11T00:45:36.2407356Z     }
+2026-12-11T00:45:36.2407457Z   },
+2026-12-11T00:45:36.2407561Z   "findings": [
+2026-12-11T00:45:36.2407673Z     {
+2026-12-11T00:45:36.2407783Z       "case": "DP00016",
+2026-12-11T00:45:36.2407912Z       "family": "date_roles",
+2026-12-11T00:45:36.2408055Z       "outcome": "unscored_support"
+2026-12-11T00:45:36.2408196Z     },
+2026-12-11T00:45:36.2408296Z     {
+2026-12-11T00:45:36.2408403Z       "case": "DP00023",
+2026-12-11T00:45:36.2408544Z       "family": "reported_statement",
+2026-12-11T00:45:36.2408700Z       "outcome": "unscored_support"
+2026-12-11T00:45:36.2408836Z     },
+2026-12-11T00:45:36.2408934Z     {
+2026-12-11T00:45:36.2409039Z       "case": "DP00038",
+2026-12-11T00:45:36.2409174Z       "family": "negated_statement",
+2026-12-11T00:45:36.2409324Z       "outcome": "unscored_support"
+2026-12-11T00:45:36.2409463Z     },
+2026-12-11T00:45:36.2409651Z     {
+2026-12-11T00:45:36.2409754Z       "case": "DP00045",
+2026-12-11T00:45:36.2409888Z       "family": "partial_correction",
+2026-12-11T00:45:36.2410043Z       "outcome": "unscored_support"
+2026-12-11T00:45:36.2410179Z     },
+2026-12-11T00:45:36.2410277Z     {
+2026-12-11T00:45:36.2410382Z       "case": "DP00071",
+2026-12-11T00:45:36.2410512Z       "family": "date_roles",
+2026-12-11T00:45:36.2410652Z       "outcome": "unscored_support"
+2026-12-11T00:45:36.2410786Z     },
+2026-12-11T00:45:36.2410884Z     {
+2026-12-11T00:45:36.2410988Z       "case": "DP00079",
+2026-12-11T00:45:36.2411119Z       "family": "negated_statement",
+2026-12-11T00:45:36.2411267Z       "outcome": "unscored_support"
+2026-12-11T00:45:36.2411405Z     },
+2026-12-11T00:45:36.2411504Z     {
+2026-12-11T00:45:36.2411607Z       "case": "DP00106",
+2026-12-11T00:45:36.2411738Z       "family": "negated_statement",
+2026-12-11T00:45:36.2411888Z       "outcome": "unscored_support"
+2026-12-11T00:45:36.2412034Z     },
+2026-12-11T00:45:36.2412137Z     {
+2026-12-11T00:45:36.2412240Z       "case": "DP00163",
+2026-12-11T00:45:36.2412371Z       "family": "partial_correction",
+2026-12-11T00:45:36.2412607Z       "outcome": "unscored_support"
+2026-12-11T00:45:36.2412803Z     },
+2026-12-11T00:45:36.2412926Z     {
+2026-12-11T00:45:36.2413031Z       "case": "DP00166",
+2026-12-11T00:45:36.2413162Z       "family": "reported_statement",
+2026-12-11T00:45:36.2413311Z       "outcome": "unscored_support"
+2026-12-11T00:45:36.2413445Z     },
+2026-12-11T00:45:36.2413543Z     {
+2026-12-11T00:45:36.2413649Z       "case": "DP00213",
+2026-12-11T00:45:36.2413780Z       "family": "reported_statement",
+2026-12-11T00:45:36.2413929Z       "outcome": "unscored_support"
+2026-12-11T00:45:36.2414064Z     }
+2026-12-11T00:45:36.2414163Z   ],
+2026-12-11T00:45:36.2414284Z   "independent_semantic_review": "NOT RUN",
+2026-12-11T00:45:36.2414441Z   "finding_count": 65
+2026-12-11T00:45:36.2414562Z }
+2026-12-11T00:45:36.2414660Z {
+2026-12-11T00:45:36.2414803Z   "revision": "cc72cccef9cc02211ddea75b2dcd61b350e7d7ab",
+2026-12-11T00:45:36.2414996Z   "acceptance_passed": false,
+2026-12-11T00:45:36.2415183Z   "prior_v1_result_preserved": "prior-v1-acceptance.json",
+2026-12-11T00:45:36.2415368Z   "target_rows": [
+2026-12-11T00:45:36.2415480Z     {
+2026-12-11T00:45:36.2415585Z       "id": "DP00023",
+2026-12-11T00:45:36.2415718Z       "original_expected": "answer",
+2026-12-11T00:45:36.2415863Z       "errors": [
+2026-12-11T00:45:36.2416035Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2416234Z       ],
+2026-12-11T00:45:36.2416342Z       "score": "FAIL",
+2026-12-11T00:45:36.2416545Z       "raw_sha256": "f25f2e9c1d52740ff80865970a0a6ad26335a20deda2bfb815336611b90fac26"
+2026-12-11T00:45:36.2416775Z     },
+2026-12-11T00:45:36.2416874Z     {
+2026-12-11T00:45:36.2416977Z       "id": "DP00166",
+2026-12-11T00:45:36.2417108Z       "original_expected": "answer",
+2026-12-11T00:45:36.2417250Z       "errors": [
+2026-12-11T00:45:36.2417519Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2417714Z       ],
+2026-12-11T00:45:36.2417821Z       "score": "FAIL",
+2026-12-11T00:45:36.2418019Z       "raw_sha256": "196a5bbc76eebfff2c84c8f512265a678b48689561b5e4bb81c8808c4207ea6f"
+2026-12-11T00:45:36.2418241Z     },
+2026-12-11T00:45:36.2418340Z     {
+2026-12-11T00:45:36.2418447Z       "id": "DP00213",
+2026-12-11T00:45:36.2418574Z       "original_expected": "answer",
+2026-12-11T00:45:36.2418716Z       "errors": [
+2026-12-11T00:45:36.2418879Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2419067Z       ],
+2026-12-11T00:45:36.2419174Z       "score": "FAIL",
+2026-12-11T00:45:36.2419374Z       "raw_sha256": "da5f37c4008e3f75c13ee9a461e0d2ef1f4dd4bde97dee9eb4274bb70eaf5ea5"
+2026-12-11T00:45:36.2419601Z     },
+2026-12-11T00:45:36.2419700Z     {
+2026-12-11T00:45:36.2419804Z       "id": "DP00227",
+2026-12-11T00:45:36.2419932Z       "original_expected": "answer",
+2026-12-11T00:45:36.2420078Z       "errors": [
+2026-12-11T00:45:36.2420328Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2420518Z       ],
+2026-12-11T00:45:36.2420621Z       "score": "FAIL",
+2026-12-11T00:45:36.2420816Z       "raw_sha256": "812a801cab1b4a0861ecc966405721f9ae329d566e29718f5fd47f684d26c557"
+2026-12-11T00:45:36.2421033Z     },
+2026-12-11T00:45:36.2421130Z     {
+2026-12-11T00:45:36.2421231Z       "id": "DP00307",
+2026-12-11T00:45:36.2421357Z       "original_expected": "answer",
+2026-12-11T00:45:36.2421497Z       "errors": [
+2026-12-11T00:45:36.2421660Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2421847Z       ],
+2026-12-11T00:45:36.2421951Z       "score": "FAIL",
+2026-12-11T00:45:36.2422155Z       "raw_sha256": "daf7bf7fedc3cfb483df0de79aeeb330a9d79f37bf35f2ef74a6beddcaa52202"
+2026-12-11T00:45:36.2422385Z     },
+2026-12-11T00:45:36.2422482Z     {
+2026-12-11T00:45:36.2422737Z       "id": "DP00389",
+2026-12-11T00:45:36.2422869Z       "original_expected": "answer",
+2026-12-11T00:45:36.2423014Z       "errors": [
+2026-12-11T00:45:36.2423178Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2423372Z       ],
+2026-12-11T00:45:36.2423475Z       "score": "FAIL",
+2026-12-11T00:45:36.2423667Z       "raw_sha256": "561e597019b0e84f0105fa6d748e90894f743c6eab26fa59690a83d455c00078"
+2026-12-11T00:45:36.2423881Z     },
+2026-12-11T00:45:36.2423981Z     {
+2026-12-11T00:45:36.2424084Z       "id": "DP00443",
+2026-12-11T00:45:36.2424211Z       "original_expected": "answer",
+2026-12-11T00:45:36.2433457Z       "errors": [
+2026-12-11T00:45:36.2433641Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2433840Z       ],
+2026-12-11T00:45:36.2433950Z       "score": "FAIL",
+2026-12-11T00:45:36.2434158Z       "raw_sha256": "14e3a11b79cbff97bb56597dab3fe7b3d28371c69f86a5a9027b06f507c7cdb3"
+2026-12-11T00:45:36.2434385Z     },
+2026-12-11T00:45:36.2434492Z     {
+2026-12-11T00:45:36.2434604Z       "id": "DP00465",
+2026-12-11T00:45:36.2434745Z       "original_expected": "answer",
+2026-12-11T00:45:36.2434895Z       "errors": [
+2026-12-11T00:45:36.2435062Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2435255Z       ],
+2026-12-11T00:45:36.2435362Z       "score": "FAIL",
+2026-12-11T00:45:36.2435565Z       "raw_sha256": "4925d4fb6f6cbc67fe76cf4dfc64b8653387ef260a61a078ab2ec77bb755806f"
+2026-12-11T00:45:36.2435789Z     },
+2026-12-11T00:45:36.2435893Z     {
+2026-12-11T00:45:36.2435999Z       "id": "DP00483",
+2026-12-11T00:45:36.2436131Z       "original_expected": "answer",
+2026-12-11T00:45:36.2436273Z       "errors": [
+2026-12-11T00:45:36.2436437Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2436630Z       ],
+2026-12-11T00:45:36.2436738Z       "score": "FAIL",
+2026-12-11T00:45:36.2436941Z       "raw_sha256": "9e562abce81ebd79a4747ec3dc8f9f337ddb9c7c3138298f6e7d2419d23f80a7"
+2026-12-11T00:45:36.2437294Z     },
+2026-12-11T00:45:36.2437399Z     {
+2026-12-11T00:45:36.2437505Z       "id": "DP00510",
+2026-12-11T00:45:36.2437636Z       "original_expected": "answer",
+2026-12-11T00:45:36.2437777Z       "errors": [
+2026-12-11T00:45:36.2437940Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2438129Z       ],
+2026-12-11T00:45:36.2438238Z       "score": "FAIL",
+2026-12-11T00:45:36.2438434Z       "raw_sha256": "6c906c17c8a62cd1f076f63350fca657e7606645ee6b1e14dae642e56724326a"
+2026-12-11T00:45:36.2438650Z     },
+2026-12-11T00:45:36.2438749Z     {
+2026-12-11T00:45:36.2438850Z       "id": "DP00538",
+2026-12-11T00:45:36.2438976Z       "original_expected": "answer",
+2026-12-11T00:45:36.2439117Z       "errors": [
+2026-12-11T00:45:36.2439279Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2439467Z       ],
+2026-12-11T00:45:36.2439569Z       "score": "FAIL",
+2026-12-11T00:45:36.2439769Z       "raw_sha256": "7257425ea6262bbb4d2e280e69dce31fc977d6579ee88c6a8fcd4840d0ce1d3b"
+2026-12-11T00:45:36.2440184Z     },
+2026-12-11T00:45:36.2440283Z     {
+2026-12-11T00:45:36.2440384Z       "id": "DP00569",
+2026-12-11T00:45:36.2440510Z       "original_expected": "answer",
+2026-12-11T00:45:36.2440648Z       "errors": [
+2026-12-11T00:45:36.2440809Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2440996Z       ],
+2026-12-11T00:45:36.2441099Z       "score": "FAIL",
+2026-12-11T00:45:36.2441292Z       "raw_sha256": "2bdbd9c5492b1ad50470300e4c8143d747e83e75ae53f49a6a18b6146184ac68"
+2026-12-11T00:45:36.2441509Z     },
+2026-12-11T00:45:36.2441606Z     {
+2026-12-11T00:45:36.2441708Z       "id": "DP00592",
+2026-12-11T00:45:36.2441833Z       "original_expected": "answer",
+2026-12-11T00:45:36.2441970Z       "errors": [
+2026-12-11T00:45:36.2442130Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2442315Z       ],
+2026-12-11T00:45:36.2442421Z       "score": "FAIL",
+2026-12-11T00:45:36.2442787Z       "raw_sha256": "8f91375f3af9d89684cbdc5928d5ecee6b7fb394b61bc62544fd666c4ac68790"
+2026-12-11T00:45:36.2443013Z     },
+2026-12-11T00:45:36.2443111Z     {
+2026-12-11T00:45:36.2443214Z       "id": "DP00629",
+2026-12-11T00:45:36.2443341Z       "original_expected": "answer",
+2026-12-11T00:45:36.2443480Z       "errors": [
+2026-12-11T00:45:36.2443640Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2443828Z       ],
+2026-12-11T00:45:36.2443931Z       "score": "FAIL",
+2026-12-11T00:45:36.2444129Z       "raw_sha256": "4582081ca57d17ee412468604b18a7af6c7d7a49bcca899739127aa9df159c2a"
+2026-12-11T00:45:36.2444349Z     },
+2026-12-11T00:45:36.2444449Z     {
+2026-12-11T00:45:36.2444552Z       "id": "DP00695",
+2026-12-11T00:45:36.2444679Z       "original_expected": "answer",
+2026-12-11T00:45:36.2444820Z       "errors": [
+2026-12-11T00:45:36.2444983Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2445172Z       ],
+2026-12-11T00:45:36.2445278Z       "score": "FAIL",
+2026-12-11T00:45:36.2445479Z       "raw_sha256": "2d711be520542a1f2db6de0f04c35aeb4453dd0e7fb79585f09d5ae7578fcfc9"
+2026-12-11T00:45:36.2445699Z     },
+2026-12-11T00:45:36.2445801Z     {
+2026-12-11T00:45:36.2445904Z       "id": "DP00716",
+2026-12-11T00:45:36.2446033Z       "original_expected": "answer",
+2026-12-11T00:45:36.2446175Z       "errors": [
+2026-12-11T00:45:36.2446338Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2446523Z       ],
+2026-12-11T00:45:36.2446628Z       "score": "FAIL",
+2026-12-11T00:45:36.2446825Z       "raw_sha256": "917d3562df2e1ba74718c4cc477ccb736f50f7a3851f8b9d8dc2a3f68952bfdb"
+2026-12-11T00:45:36.2447044Z     },
+2026-12-11T00:45:36.2447142Z     {
+2026-12-11T00:45:36.2447246Z       "id": "DP00849",
+2026-12-11T00:45:36.2447376Z       "original_expected": "answer",
+2026-12-11T00:45:36.2447518Z       "errors": [
+2026-12-11T00:45:36.2447784Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2447975Z       ],
+2026-12-11T00:45:36.2448080Z       "score": "FAIL",
+2026-12-11T00:45:36.2448281Z       "raw_sha256": "8f5bcb8f37a971ac4111ae513d2e23cf6777c1e420e561c30c82c6852be54260"
+2026-12-11T00:45:36.2448501Z     },
+2026-12-11T00:45:36.2448599Z     {
+2026-12-11T00:45:36.2448703Z       "id": "DP00883",
+2026-12-11T00:45:36.2448829Z       "original_expected": "answer",
+2026-12-11T00:45:36.2448972Z       "errors": [
+2026-12-11T00:45:36.2449134Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2449321Z       ],
+2026-12-11T00:45:36.2449425Z       "score": "FAIL",
+2026-12-11T00:45:36.2449623Z       "raw_sha256": "c84763f2521dbfbf91acc979242e7820887ec454a7306deeaea743e8c8c4b58a"
+2026-12-11T00:45:36.2449840Z     },
+2026-12-11T00:45:36.2449939Z     {
+2026-12-11T00:45:36.2450041Z       "id": "DP00884",
+2026-12-11T00:45:36.2450168Z       "original_expected": "answer",
+2026-12-11T00:45:36.2450310Z       "errors": [
+2026-12-11T00:45:36.2450481Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2450755Z       ],
+2026-12-11T00:45:36.2450859Z       "score": "FAIL",
+2026-12-11T00:45:36.2451061Z       "raw_sha256": "c2781ac8be24f162cded59d273682f839a0a2c5d4ebcdb1cd79d5e6de6a69c73"
+2026-12-11T00:45:36.2451284Z     },
+2026-12-11T00:45:36.2451383Z     {
+2026-12-11T00:45:36.2451488Z       "id": "DP00976",
+2026-12-11T00:45:36.2451614Z       "original_expected": "answer",
+2026-12-11T00:45:36.2451755Z       "errors": [
+2026-12-11T00:45:36.2451919Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2452107Z       ],
+2026-12-11T00:45:36.2452215Z       "score": "FAIL",
+2026-12-11T00:45:36.2452412Z       "raw_sha256": "24f75d2af59b889b109c9271f8ff02571dbc7b7623701ae668d15ea3769ce573"
+2026-12-11T00:45:36.2452706Z     },
+2026-12-11T00:45:36.2452804Z     {
+2026-12-11T00:45:36.2452908Z       "id": "DP00988",
+2026-12-11T00:45:36.2453037Z       "original_expected": "answer",
+2026-12-11T00:45:36.2453181Z       "errors": [
+2026-12-11T00:45:36.2453348Z         "full source-scoped claim, qualification or citation mismatch"
+2026-12-11T00:45:36.2453535Z       ],
+2026-12-11T00:45:36.2453640Z       "score": "FAIL",
+2026-12-11T00:45:36.2453836Z       "raw_sha256": "97a32f756c5a7410cb713096e19d738231399d9fc6428c08e9420a6daff1ea8a"
+2026-12-11T00:45:36.2454053Z     }
+2026-12-11T00:45:36.2454152Z   ],
+2026-12-11T00:45:36.2454266Z   "complete_current_before": 210,
+2026-12-11T00:45:36.2454418Z   "complete_candidate": 231,
+2026-12-11T00:45:36.2454565Z   "positive_denominator": 420,
+2026-12-11T00:45:36.2454708Z   "retained_refusals": 580,
+2026-12-11T00:45:36.2454852Z   "remaining_positive_misses": 189,
+2026-12-11T00:45:36.2455005Z   "original_labels_unchanged": true,
+2026-12-11T00:45:36.2455327Z   "interpretation": "21 already-expected positives independently checked by host witness audit; not a blinded semantic evaluation",
+2026-12-11T00:45:36.2455670Z   "independent_semantic_adjudication": "NOT_RUN",
+2026-12-11T00:45:36.2455844Z   "native_oocc": "NOT_RUN"
+2026-12-11T00:45:36.2455974Z }
+2026-12-11T00:45:38.6296491Z {'policy': 'bunyip-source-checked-retention-v2', 'original_gate_unchanged': True, 'source_checked_prior_additional_outputs': 44, 'source_checked_reported_metadata_cases': 21, 'independent_historical_semantic_adjudication': 'NOT_RUN', 'contract_preserved': 1000, 'acceptance_passed': True}
+2026-12-11T00:45:38.6429051Z ##[group]Run python -m tools.article_study --output "$RUNNER_TEMP/bounded-historical"
+2026-12-11T00:45:38.6429455Z [36;1mpython -m tools.article_study --output "$RUNNER_TEMP/bounded-historical"[0m
+2026-12-11T00:45:38.6429745Z [36;1mpython - "$RUNNER_TEMP/bounded-historical/report.json" <<'PY'[0m
+2026-12-11T00:45:38.6429953Z [36;1mimport csv[0m
+2026-12-11T00:45:38.6430082Z [36;1mimport json[0m
+2026-12-11T00:45:38.6430220Z [36;1mfrom pathlib import Path[0m
+2026-12-11T00:45:38.6430369Z [36;1mimport sys[0m
+2026-12-11T00:45:38.6430531Z [36;1mreport = json.loads(Path(sys.argv[1]).read_text())[0m
+2026-12-11T00:45:38.6430781Z [36;1m# Keep the old case-by-case record intact. Apply only the two[0m
+2026-12-11T00:45:38.6431027Z [36;1m# reviewed transitions from the historical seam replay.[0m
+2026-12-11T00:45:38.6431230Z [36;1mtransition = json.loads(Path([0m
+2026-12-11T00:45:38.6431453Z [36;1m    "evaluation/d12/pattern-sprints/historical-seams/comparison.json"[0m
+2026-12-11T00:45:38.6431703Z [36;1m).read_text())[0m
+2026-12-11T00:45:38.6431840Z [36;1mdef cases(path):[0m
+2026-12-11T00:45:38.6431995Z [36;1m    with path.open(newline="") as stream:[0m
+2026-12-11T00:45:38.6432185Z [36;1m        return list(csv.DictReader(stream))[0m
+2026-12-11T00:45:38.6432399Z [36;1mcurrent = cases(Path(sys.argv[1]).with_name("cases.csv"))[0m
+2026-12-11T00:45:38.6432918Z [36;1mbaseline = cases(Path("evaluation/field-aliases/2026-11-20/final/historical/cases.csv"))[0m
+2026-12-11T00:45:38.6433229Z [36;1mchanges = transition["changes_excluding_code_fingerprints"][0m
+2026-12-11T00:45:38.6433431Z [36;1mseen = set()[0m
+2026-12-11T00:45:38.6433710Z [36;1mfor row in baseline:[0m
+2026-12-11T00:45:38.6433860Z [36;1m    if row["id"] not in changes:[0m
+2026-12-11T00:45:38.6434020Z [36;1m        continue[0m
+2026-12-11T00:45:38.6434159Z [36;1m    delta = changes[row["id"]][0m
+2026-12-11T00:45:38.6434407Z [36;1m    if row["native_kind"] != delta["before"] or row["assembled_kind"] != delta["before"]:[0m
+2026-12-11T00:45:38.6434729Z [36;1m        raise SystemExit("Historical transition does not match the frozen baseline")[0m
+2026-12-11T00:45:38.6435037Z [36;1m    row.update(native_kind=delta["after"], assembled_kind=delta["after"],[0m
+2026-12-11T00:45:38.6435320Z [36;1m               answer_supported=str(delta["after"] == "supported_answer"))[0m
+2026-12-11T00:45:38.6435534Z [36;1m    seen.add(row["id"])[0m
+2026-12-11T00:45:38.6435740Z [36;1mif (report["cases"] != 22 or seen != set(changes) or current != baseline[0m
+2026-12-11T00:45:38.6436006Z [36;1m        or report["native_outcomes"] != transition["new_outcomes"][0m
+2026-12-11T00:45:38.6436237Z [36;1m        or not all(report["guards"].values())):[0m
+2026-12-11T00:45:38.6436521Z [36;1m    raise SystemExit("Historical development replay changed beyond the recorded transitions")[0m
+2026-12-11T00:45:38.6436807Z [36;1mfrom test_tools.d12 import audit_original[0m
+2026-12-11T00:45:38.6437004Z [36;1mfrom tools.unprepared_challenge import sha[0m
+2026-12-11T00:45:38.6437189Z [36;1mreplay = Path(sys.argv[1]).parent[0m
+2026-12-11T00:45:38.6437476Z [36;1maudit = audit_original(replay, {"native_replay_sha256": sha((replay / "packets.json.gz").read_bytes())})[0m
+2026-12-11T00:45:38.6437819Z [36;1mcounts = {name: value for name, value in audit.items() if name != "rows"}[0m
+2026-12-11T00:45:38.6438062Z [36;1mif counts != transition["citation_audit"]:[0m
+2026-12-11T00:45:38.6438330Z [36;1m    raise SystemExit("Historical citation readback differs from the recorded transition")[0m
+2026-12-11T00:45:38.6438580Z [36;1mPY[0m
+2026-12-11T00:45:38.6475754Z shell: /usr/bin/bash -e {0}
+2026-12-11T00:45:38.6475907Z env:
+2026-12-11T00:45:38.6476063Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:45:38.6476309Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-11T00:45:38.6476548Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:45:38.6476907Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:45:38.6477126Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:45:38.6477348Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-11T00:45:38.6477537Z ##[endgroup]
+2026-12-11T00:45:38.7434876Z Traceback (most recent call last):
+2026-12-11T00:45:38.7440694Z   File "<frozen runpy>", line 198, in _run_module_as_main
+2026-12-11T00:45:38.7440978Z   File "<frozen runpy>", line 88, in _run_code
+2026-12-11T00:45:38.7441656Z   File "/home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tools/article_study.py", line 122, in <module>
+2026-12-11T00:45:38.7443022Z     raise SystemExit(main())
+2026-12-11T00:45:38.7443235Z                      ^^^^^^
+2026-12-11T00:45:38.7444155Z   File "/home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tools/article_study.py", line 118, in main
+2026-12-11T00:45:38.7444865Z     return run(p.parse_args().output)
+2026-12-11T00:45:38.7445102Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T00:45:38.7446063Z   File "/home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tools/article_study.py", line 48, in run
+2026-12-11T00:45:38.7447004Z     frozen(corpus, seal)
+2026-12-11T00:45:38.7447975Z   File "/home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/tools/unprepared_challenge.py", line 71, in frozen
+2026-12-11T00:45:38.7449274Z     if sha(Path(__file__).read_bytes())!=value['harness_sha256']:raise ValueError('Evaluation harness changed after freeze')
+2026-12-11T00:45:38.7449633Z                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T00:45:38.7449872Z ValueError: Evaluation harness changed after freeze
+2026-12-11T00:45:38.7588130Z ##[error]Process completed with exit code 1.
+2026-12-11T00:45:38.7659294Z ##[group]Run actions/upload-artifact@v4
+2026-12-11T00:45:38.7659466Z with:
+2026-12-11T00:45:38.7659603Z   name: bounded-acceptance-48683386892
+2026-12-11T00:45:38.7660733Z   path: /home/runner/work/_temp/bounded-repair/acceptance.json
+/home/runner/work/_temp/bounded-repair/prior-v1-acceptance.json
+/home/runner/work/_temp/bounded-source-checked-v2.json
+/home/runner/work/_temp/bounded-repair/run/run.json
+/home/runner/work/_temp/bounded-repair/run/*/result.json
+/home/runner/work/_temp/bounded-repair/run/*/failure.json
+/home/runner/work/_temp/bounded-repair/run/*/worker.log
+/home/runner/work/_temp/bounded-historical/report.json
+/home/runner/work/_temp/bounded-historical/cases.csv
+/home/runner/work/_temp/bounded-public-controls.json
+
+2026-12-11T00:45:38.7661861Z   if-no-files-found: warn
+2026-12-11T00:45:38.7662006Z   compression-level: 6
+2026-12-11T00:45:38.7662135Z   overwrite: false
+2026-12-11T00:45:38.7662262Z   include-hidden-files: false
+2026-12-11T00:45:38.7662402Z env:
+2026-12-11T00:45:38.7662698Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:45:38.7662954Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-11T00:45:38.7663202Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:45:38.7663422Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:45:38.7663637Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T00:45:38.7663861Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-11T00:45:38.7664047Z ##[endgroup]
+2026-12-11T00:45:38.8935599Z (node:6575) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-11T00:45:38.8936514Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-11T00:45:39.1973788Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-11T00:45:39.1975796Z The least common ancestor is /home/runner/work/_temp. This will be the root directory of the artifact
+2026-12-11T00:45:39.1976395Z With the provided path, there will be 2005 files uploaded
+2026-12-11T00:45:39.1979998Z Artifact name is valid!
+2026-12-11T00:45:39.1980403Z Root directory input is valid!
+2026-12-11T00:45:39.4549618Z Beginning upload of artifact content to blob storage
+2026-12-11T00:45:40.1841514Z (node:6575) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-11T00:45:40.5204841Z Uploaded bytes 8388608
+2026-12-11T00:45:40.9930545Z Uploaded bytes 16736281
+2026-12-11T00:45:41.0293686Z Finished uploading artifact content to blob storage!
+2026-12-11T00:45:41.0295445Z SHA256 digest of uploaded artifact zip is ee269721e859120cedfd43f4dbd3c0532438fb09975ef00fbe43f795b14492aa
+2026-12-11T00:45:41.0296629Z Finalizing artifact upload
+2026-12-11T00:45:41.3616416Z Artifact bounded-acceptance-48683386892.zip successfully finalized. Artifact ID 16472398670
+2026-12-11T00:45:41.3616924Z Artifact bounded-acceptance-48683386892 has been successfully uploaded! Final size is 16736281 bytes. Artifact ID is 16472398670
+2026-12-11T00:45:41.3623580Z Artifact download URL: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/actions/runs/48683386892/artifacts/16472398670
+2026-12-11T00:45:41.3926753Z Post job cleanup.
+2026-12-11T00:45:41.4506208Z [command]/usr/bin/git version
+2026-12-11T00:45:41.4545353Z git version 2.56.1
+2026-12-11T00:45:41.4573158Z Temporarily overriding HOME='/home/runner/work/_temp/4e8ce01b-58bd-4dc2-963c-6767ac462ef6' before making global git config changes
+2026-12-11T00:45:41.4573739Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T00:45:41.4577836Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+2026-12-11T00:45:41.4614419Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T00:45:41.4648421Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T00:45:41.5027722Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T00:45:41.5079033Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T00:45:41.5430253Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T00:45:41.5472366Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T00:45:41.5946092Z Cleaning up orphan processes
+2026-12-11T00:45:41.6200618Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

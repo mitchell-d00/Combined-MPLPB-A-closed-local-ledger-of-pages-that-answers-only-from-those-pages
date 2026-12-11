@@ -1,0 +1,33 @@
+{
+  "log_entries": 111,
+  "by_task": {
+    "T1": 32,
+    "T2": 26,
+    "T3": 30,
+    "Shared": 23
+  },
+  "distinct_requested_urls": 108,
+  "search_request_entries": 28,
+  "other_request_entries": 83,
+  "result_labels": {
+    "Connection failed before a page loaded": 3,
+    "HTTP 200, JavaScript gate, no results read": 6,
+    "HTTP 200, unrelated results": 6,
+    "HTTP 429, rate limited": 3,
+    "HTTP 202, challenge": 3,
+    "HTTP 200": 85,
+    "HTTP 200, led to repository via #264": 1,
+    "HTTP 403, secondary rate limit": 4
+  },
+  "first_relevant_commit_query": [
+    {
+      "number": 25,
+      "task": "T2",
+      "query": "\"backup restore\" \"NOT_RUN\"",
+      "url": "https://api.github.com/search/commits?per_page=20&q=%22backup%20restore%22%20%22NOT_RUN%22",
+      "result": "HTTP 200, led to repository via #264"
+    }
+  ],
+  "source_file_sha256": "b301cac945275975595737045696f24d218dfa1d0e63d20a1a3f81ac2671056e",
+  "measurement_scope": "Counts of operator-provided request log rows; not an independently observed browser trace, elapsed-task budget or human pilot score."
+}

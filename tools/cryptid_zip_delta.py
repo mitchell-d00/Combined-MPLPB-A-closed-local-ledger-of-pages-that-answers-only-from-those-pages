@@ -19,8 +19,11 @@ CHUNK = 1024 * 1024
 
 
 def sha(path):
+    digest = hashlib.sha256()
     with Path(path).open('rb') as stream:
-        return hashlib.file_digest(stream, 'sha256').digest()
+        for chunk in iter(lambda: stream.read(CHUNK), b''):
+            digest.update(chunk)
+    return digest.digest()
 
 
 def read_exact(stream, length):

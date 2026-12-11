@@ -17,7 +17,7 @@ def prepare(directory,private_directory,n=12,seed_file=None):
     if type(n) is not int or not 1<=n<=12:raise ValueError('Choose 1–12 fictional rare-topic domains')
     directory=Path(directory);directory.mkdir(exist_ok=False,parents=True);(directory/'originals').mkdir()
     private=Path(private_directory).resolve()
-    if private.is_relative_to(Path(__file__).resolve().parents[1]):raise ValueError('Private seed must remain outside repository')
+    if Path(__file__).resolve().parents[1] in (private, *private.parents):raise ValueError('Private seed must remain outside repository')
     private.mkdir(mode=0o700,exist_ok=False,parents=True)
     material=read(seed_file) if seed_file else {'seed':secrets.token_hex(32),'salt':secrets.token_hex(32)}
     seed=material['seed'];salt=material['salt'];rng=random.Random(seed)

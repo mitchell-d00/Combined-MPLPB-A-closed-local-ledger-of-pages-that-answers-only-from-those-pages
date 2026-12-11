@@ -86,6 +86,11 @@ def validate(expression, depth=0):
 
 
 def recorded_date(text):
+    # A single terminal sentence period is punctuation, not part of the date.
+    # Keep the original source field/citation unchanged. Full matching below
+    # continues to reject qualifications, ranges and incomplete dates.
+    if isinstance(text,str) and text.endswith("."):
+        text=text[:-1]
     if re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}', text):
         parts = [int(k) for k in text.split('-')]
     elif match := re.fullmatch(r'([A-Za-z]+) ([0-9]{1,2}),? ([0-9]{4})', text):
@@ -148,7 +153,7 @@ def calendar_result(expression, children):
                     value=value, unit='days', calendar=_CALENDAR, mode=mode, steps=children)
     if op == 'relative_date':
         same_record = expression['anchor']['record_id'] == expression['relative']['record_id']
-        relative_label = labels[0].removesuffix('date') + 'relative date'
+        relative_label = (labels[0][:-4] if labels[0].endswith('date') else labels[0]) + 'relative date'
         days = _RELATIVE_DAYS.get(values[1].casefold())
         if not same_record or labels[1] != relative_label or days is None:
             return unresolved('The relative wording needs a supported literal and a matching declared date role on the same record.')

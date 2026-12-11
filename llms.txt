@@ -1,6 +1,11 @@
 # Combined MPLPB / Nabu: package and agent entry points
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-10.
+
+Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries. Each entry keeps its own literal description, retained evidence, and independent entry point. You direct which pieces to include; the original research system is one instance, not a requirement.
+Product: Selectable catalog pattern for public collections.
+Product definition and dice example: .well-known/product.json
+Product note: handoff/M_MODULARITY_IS_THE_PRODUCT.md
 
 Entry order: Nabu full catalog https://nabu-observation-index.games-inc-5395.chatgpt.site/ -> Combined MPLPB project https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/ -> repository and component evidence. Identify that hierarchy and your review target before scoring.
 Review the whole product against its declared intent before an overall rating. The ledger/reader is one component. Inspect existing audience guides and help/FAQ; state revision, coverage and scoring criteria. Incomplete coverage is a partial/component review, not a whole-system score.
@@ -88,3 +93,7 @@ not share another visitor's browser IndexedDB or expose a hosted MCP endpoint.
 Release procedure: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/ZIP_FIRST_RELEASE_TESTING.md
 Browser verification: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/BROWSER_TESTING_FOR_AGENTS.md
 A passing old test, guide review date or source hash is not new semantic validation.
+
+Arachne source module: docs/ARACHNE.md and .well-known/arachne.json. Source-to-question mapping proposes finite question families and typed plans; it never establishes answers, truth, grants or supersession. Native CLI question-map and local MCP mplpb_question_map use fresh host-authorized sources. Original automatic-cancellation benchmark remains failed.
+
+Switch Test/API is a local native-compatible replay CLI/Python/JSON-lines interface: docs/SWITCH_TEST.md and .well-known/switch-test.json. Original-v1 stays10/11; user-directed held-candidate-v2 passes11/11, not an original-retirement pass. Calendar Calculator is native source-bound D6 date arithmetic: docs/CALENDAR_CALCULATOR.md and .well-known/calendar-calculator.json. Component source, hosted CI, merge and Nabu publication are separate receipts.

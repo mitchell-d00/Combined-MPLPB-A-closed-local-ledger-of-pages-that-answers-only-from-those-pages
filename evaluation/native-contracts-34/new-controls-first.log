@@ -1,0 +1,38 @@
+test_mutation_with_coarse_stat_is_rejected (tests.test_native_acceptance.NativeAcceptanceTests.test_mutation_with_coarse_stat_is_rejected) ... FAIL
+test_replaced_path_is_rejected (tests.test_native_acceptance.NativeAcceptanceTests.test_replaced_path_is_rejected) ... FAIL
+test_streaming_hash_without_new_python_api (tests.test_native_acceptance.NativeAcceptanceTests.test_streaming_hash_without_new_python_api) ... ERROR
+
+======================================================================
+ERROR: test_streaming_hash_without_new_python_api (tests.test_native_acceptance.NativeAcceptanceTests.test_streaming_hash_without_new_python_api)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_native_acceptance.py", line 51, in test_streaming_hash_without_new_python_api
+    self.assertEqual(sha(path), hashlib.sha256(data).digest())
+                     ^^^^^^^^^
+  File "/workspace/al-9b-conversation-review/tools/cryptid_zip_delta.py", line 23, in sha
+    return hashlib.file_digest(stream, 'sha256').digest()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not callable
+
+======================================================================
+FAIL: test_mutation_with_coarse_stat_is_rejected (tests.test_native_acceptance.NativeAcceptanceTests.test_mutation_with_coarse_stat_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_native_acceptance.py", line 29, in test_mutation_with_coarse_stat_is_rejected
+    with self.assertRaises(WorkError):local_artifacts.inspect(root, path.name, pin)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: WorkError not raised
+
+======================================================================
+FAIL: test_replaced_path_is_rejected (tests.test_native_acceptance.NativeAcceptanceTests.test_replaced_path_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_native_acceptance.py", line 42, in test_replaced_path_is_rejected
+    with self.assertRaises(WorkError):local_artifacts.inspect(root, path.name, pin)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: WorkError not raised
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.013s
+
+FAILED (failures=2, errors=1)

@@ -1,0 +1,65 @@
+test_approval_has_pinned_held_candidate_and_reason_without_rewrite (tests.test_arachne_notices.HeldNoticeTests.test_approval_has_pinned_held_candidate_and_reason_without_rewrite) ... ERROR
+test_different_subject_or_conditional_status_does_not_attach (tests.test_arachne_notices.HeldNoticeTests.test_different_subject_or_conditional_status_does_not_attach) ... ERROR
+test_forged_notice_is_not_a_current_map (tests.test_arachne_notices.HeldNoticeTests.test_forged_notice_is_not_a_current_map) ... ERROR
+test_missing_reason_and_nonlater_dates_do_not_get_invented_or_hide_hold (tests.test_arachne_notices.HeldNoticeTests.test_missing_reason_and_nonlater_dates_do_not_get_invented_or_hide_hold) ... ERROR
+test_multiple_holds_stay_candidates_and_undated_is_unknown (tests.test_arachne_notices.HeldNoticeTests.test_multiple_holds_stay_candidates_and_undated_is_unknown) ... ERROR
+test_retired_changed_and_external_sources_do_not_attach (tests.test_arachne_notices.HeldNoticeTests.test_retired_changed_and_external_sources_do_not_attach) ... ERROR
+
+======================================================================
+ERROR: test_approval_has_pinned_held_candidate_and_reason_without_rewrite (tests.test_arachne_notices.HeldNoticeTests.test_approval_has_pinned_held_candidate_and_reason_without_rewrite)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne_notices.py", line 18, in test_approval_has_pinned_held_candidate_and_reason_without_rewrite
+    notices=m['review_notices'];self.assertEqual(len(notices),1);n=notices[0]
+            ~^^^^^^^^^^^^^^^^^^
+KeyError: 'review_notices'
+
+======================================================================
+ERROR: test_different_subject_or_conditional_status_does_not_attach (tests.test_arachne_notices.HeldNoticeTests.test_different_subject_or_conditional_status_does_not_attach)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne_notices.py", line 31, in test_different_subject_or_conditional_status_does_not_attach
+    self.assertEqual(question_map(self.root)['review_notices'],[])
+                     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+KeyError: 'review_notices'
+
+======================================================================
+ERROR: test_forged_notice_is_not_a_current_map (tests.test_arachne_notices.HeldNoticeTests.test_forged_notice_is_not_a_current_map)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne_notices.py", line 38, in test_forged_notice_is_not_a_current_map
+    self.record('APPROVAL');self.record('HOLD',status='Held');m=question_map(self.root);m['review_notices'][0]['execution_authorized']=True;self.assertFalse(check_map(self.root,m))
+                                                                                        ~^^^^^^^^^^^^^^^^^^
+KeyError: 'review_notices'
+
+======================================================================
+ERROR: test_missing_reason_and_nonlater_dates_do_not_get_invented_or_hide_hold (tests.test_arachne_notices.HeldNoticeTests.test_missing_reason_and_nonlater_dates_do_not_get_invented_or_hide_hold)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne_notices.py", line 25, in test_missing_reason_and_nonlater_dates_do_not_get_invented_or_hide_hold
+    n=question_map(self.root)['review_notices'][0];self.assertEqual(n['reason']['state'],'not_stated');self.assertEqual(n['chronology']['relation'],'candidate_earlier')
+      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+KeyError: 'review_notices'
+
+======================================================================
+ERROR: test_multiple_holds_stay_candidates_and_undated_is_unknown (tests.test_arachne_notices.HeldNoticeTests.test_multiple_holds_stay_candidates_and_undated_is_unknown)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne_notices.py", line 28, in test_multiple_holds_stay_candidates_and_undated_is_unknown
+    ns=question_map(self.root)['review_notices'];self.assertEqual(len(ns),2);self.assertEqual({n['chronology']['relation'] for n in ns},{'unknown','candidate_later'});self.assertTrue(all(n['review_required'] for n in ns))
+       ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+KeyError: 'review_notices'
+
+======================================================================
+ERROR: test_retired_changed_and_external_sources_do_not_attach (tests.test_arachne_notices.HeldNoticeTests.test_retired_changed_and_external_sources_do_not_attach)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_arachne_notices.py", line 34, in test_retired_changed_and_external_sources_do_not_attach
+    self.record('APPROVAL');held=self.record('HOLD',status='Held');m=question_map(self.root);self.assertEqual(len(m['review_notices']),1)
+                                                                                                                  ~^^^^^^^^^^^^^^^^^^
+KeyError: 'review_notices'
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.043s
+
+FAILED (errors=6)

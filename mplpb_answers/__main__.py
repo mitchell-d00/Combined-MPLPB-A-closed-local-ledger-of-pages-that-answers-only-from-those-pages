@@ -285,6 +285,12 @@ def cmd_tags(args):
     return 0
 
 
+def cmd_question_map(args):
+    from .arachne import question_map
+    print(json.dumps(question_map(args.root,args.question,R.PROFILES[args.profile]),ensure_ascii=False,indent=2))
+    return 0
+
+
 def cmd_work(args):
     from mplpb_work.__main__ import main as work_main
     return work_main(args.work_args)
@@ -376,6 +382,11 @@ def build_parser():
     ask.add_argument('--record-id', help='Exact record ID or ID@sha256 pin; routing never supplies field support')
     ask.add_argument('--field', help='Explicit source body field label')
     ask.add_argument('--as-of', help='ISO date or timezone-qualified timestamp for a declared correction window')
+    mapping = sub.add_parser('question-map', help='Arachne: inspect source-bound question families and proposed plans, never answers or authority')
+    mapping.add_argument('root')
+    mapping.add_argument('--question',default='')
+    mapping.add_argument('--profile',choices=R.PROFILES,default=R.DEFAULT_PROFILE)
+    mapping.set_defaults(fn=cmd_question_map)
     candidate = sub.add_parser('candidates', help='inspect legacy lexical candidates; not supported answers',
                                parents=[legacy_parser()._subparsers._group_actions[0].choices['ask']], add_help=False)
     candidate.set_defaults(fn=cmd_candidates)

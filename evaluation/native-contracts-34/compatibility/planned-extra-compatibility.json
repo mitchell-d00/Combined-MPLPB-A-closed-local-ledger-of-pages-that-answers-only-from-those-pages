@@ -1,0 +1,20 @@
+{
+  "reason": "Python3.8 supplementary diagnostic raised18 errors in43 tests on candidate01a66b7b5bd6a7d2e6fa6ef74627f71610800023.",
+  "mechanisms": [
+    "Path.is_relative_to introduced in3.9; retain exact resolved-root traversal denial using Path.relative_to.",
+    "str.removeprefix introduced in3.9; preserve exact one-prefix semantics in legacy grounded chat."
+  ],
+  "source_changes": [
+    "tools/unprepared_sources.py",
+    "tools/unprepared_challenge.py",
+    "tools/evaluate_candidate_workspace.py",
+    "tools/grounded_chat.py"
+  ],
+  "controls": [
+    "same43 tests retained unchanged",
+    "parent escape and source alteration remain rejected",
+    "semantic metrics without humans stay unknown",
+    "valid grounded-chat answers still require exact supported spans"
+  ],
+  "ci_change": "Pin native34 jobs to ubuntu-22.04; ubuntu-latest resolved26.04 and has no CPython3.8 binary."
+}

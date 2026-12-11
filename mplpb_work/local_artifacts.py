@@ -31,18 +31,29 @@ def inspect(directory, relative_path, expected_sha256):
         before = os.fstat(file_fd)
         if not stat.S_ISREG(before.st_mode) or before.st_size>MAX_ARTIFACT_BYTES:
             raise WorkError('Artifact must be a regular file of at most 8 MiB')
-        size = 0; digest = hashlib.sha256()
-        while True:
-            chunk = os.read(file_fd, min(65536, MAX_ARTIFACT_BYTES+1-size))
-            if not chunk:break
-            size += len(chunk)
-            if size>MAX_ARTIFACT_BYTES:raise WorkError('Artifact exceeded read budget')
-            digest.update(chunk)
+        def read_pin():
+            size = 0; digest = hashlib.sha256()
+            while True:
+                chunk = os.read(file_fd, min(65536, MAX_ARTIFACT_BYTES+1-size))
+                if not chunk:break
+                size += len(chunk)
+                if size>MAX_ARTIFACT_BYTES:raise WorkError('Artifact exceeded read budget')
+                digest.update(chunk)
+            return size, digest.hexdigest()
+        size, actual = read_pin()
         after = os.fstat(file_fd)
         pins = lambda s: (s.st_dev, s.st_ino, s.st_size, s.st_mtime_ns, s.st_ctime_ns)
         if pins(before)!=pins(after) or size!=after.st_size:
             raise WorkError('Artifact changed during inspection')
-        actual = digest.hexdigest()
+        # Timestamp identity alone misses same-size rewrites on coarse filesystems.
+        # Two bounded reads retain the 8 MiB admitted-file limit (at most 16 MiB I/O).
+        os.lseek(file_fd, 0, os.SEEK_SET)
+        repeated_size, repeated_pin = read_pin()
+        final = os.fstat(file_fd)
+        current = os.stat(parts[-1], dir_fd=fd, follow_symlinks=False)
+        if (pins(before)!=pins(final) or repeated_size!=size or repeated_pin!=actual
+                or not stat.S_ISREG(current.st_mode) or pins(current)!=pins(final)):
+            raise WorkError('Artifact changed during inspection')
         return {'relative_path':relative_path, 'raw_sha256':actual, 'bytes':size,
                 'matches_expected':actual==expected_sha256,
                 'basis':'bounded_local_file_read', 'observed_identity':'bytes_at_inspection_time',

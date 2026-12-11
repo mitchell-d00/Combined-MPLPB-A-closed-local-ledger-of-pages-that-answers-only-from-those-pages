@@ -4689,6 +4689,63 @@
       "implementation_departments": [
         "reader"
       ]
+    },
+    {
+      "family": "arachne",
+      "artifacts": "evaluation/arachne",
+      "tests": [
+        "tests/test_arachne.py",
+        "tests/test_arachne_boundaries.py",
+        "tests/test_mcp_agent.py",
+        "tests/test_d6_calendar.py",
+        "tests/test_arachne_notices.py",
+        "tests/test_switch_test.py"
+      ],
+      "runners": [
+        "tools/check_mcp_client.py",
+        "handoff/al/arachne-question-map-01/replay_candidate.py",
+        "tools/switch_test.py"
+      ],
+      "reports": [
+        "handoff/al/arachne-question-map-01/REPORT.md",
+        "handoff/al/arachne-held-notices-01/REPORT.md"
+      ],
+      "scope": "Authored native-compatible frozen replay, bounded source-to-question mapping, native-verified held-candidate notices and source calendar proof. Original and revised contracts separate.",
+      "measurement_status": "Original-v1 remains10/11. Held-candidate-v2 passes11/11; local suite2044 tests(2skipped) before CLI-exit fix, final61focused and48SDK pass after applicable changes. Exact final hosted CI separate.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "applications"
+      ]
+    },
+    {
+      "family": "native-contracts-34",
+      "artifacts": "evaluation/native-contracts-34",
+      "tests": [
+        "tests/test_native_acceptance.py",
+        "tests/test_native_contract_runner.py",
+        "tests/test_source_archive_delta.py",
+        "tests/test_solo_research.py"
+      ],
+      "runners": [
+        "tools/native_contracts_34.py",
+        "mplpb_work/byte_audit.py",
+        "tools/verify_native_contract_evidence.py"
+      ],
+      "reports": [
+        "evaluation/native-contracts-34/RESULTS.md",
+        "handoff/al/native-contracts-34-01/QUALIFICATION.md",
+        "handoff/al/native-contracts-34-01/FROZEN-REPAIR.md",
+        "handoff/al/native-contracts-34-01/REPAIR-QUALIFICATION.md"
+      ],
+      "scope": "34 authored native acceptance adaptations with frozen selectors and separate original research prerequisites; no model/human/device study.",
+      "measurement_status": "Pinned bae686de2 native34/34 onPython3.8/3.10/3.12,127 invocations each,zero skips,unchanged source;141 extracted guards and156 B-Tests units. Original frozen harness/importer restored without resealing; exact22 historical CSV/citation acceptance passes. First29/34 and later seal failure retained; original protocols remainopen. Final hosted CI/integration separate.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "work-coordination",
+        "delivery-operations"
+      ]
     }
   ],
   "experimental_track": {

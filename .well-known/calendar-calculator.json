@@ -1,0 +1,23 @@
+{
+  "schema": "calendar-component-v1",
+  "name": "Calendar Calculator",
+  "literal_function": "Source-bound date arithmetic",
+  "artifact_type": "native D6 typed-plan component",
+  "entry_points": {
+    "python": "mplpb_answers.d6.compile_plan",
+    "cli": "python -m mplpb_answers.d6 LEDGER PLAN.json --json"
+  },
+  "prerequisites": [
+    "Eligible complete source Date fields",
+    "Explicit field selectors and date roles",
+    "Declared calendar/counting/overflow policy"
+  ],
+  "limits": [
+    "A date difference is not authority or supersession",
+    "Missing, partial or qualified dates withhold",
+    "Separate from Mitchell Tech scientific calculator"
+  ],
+  "documentation": "docs/CALENDAR_CALCULATOR.md",
+  "status": "implemented_in_this_source_revision",
+  "publication": "Follow exact tested source, CI and merge receipts separately."
+}

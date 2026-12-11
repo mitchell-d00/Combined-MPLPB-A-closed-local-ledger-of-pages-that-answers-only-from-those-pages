@@ -1,0 +1,284 @@
+{
+  "schema": "switch-test-receipt-v1",
+  "contract": "held-candidate-v2",
+  "original_v1": {
+    "passed": 10,
+    "failed": 1,
+    "cases": 11
+  },
+  "passed": 11,
+  "failed": 0,
+  "cases": 11,
+  "outcomes": [
+    {
+      "case": "g1-short",
+      "outcome": "PASS",
+      "detail": {
+        "status": null,
+        "text": "Name: Kestrel Annex\nOpening time: 04:17.",
+        "citations": [
+          {
+            "source_id": "DOC-0001",
+            "quote": "Name: Kestrel Annex",
+            "source_hash_present": true,
+            "literal_quote_matches_input": true,
+            "coordinate_matches_input": true,
+            "body_start": 0,
+            "body_end": 19
+          },
+          {
+            "source_id": "DOC-0001",
+            "quote": "Opening time: 04:17.",
+            "source_hash_present": true,
+            "literal_quote_matches_input": true,
+            "coordinate_matches_input": true,
+            "body_start": 20,
+            "body_end": 40
+          }
+        ],
+        "all_citations_verified": true
+      }
+    },
+    {
+      "case": "g1-long",
+      "outcome": "PASS",
+      "detail": {
+        "status": null,
+        "text": "Name: Kestrel Annex\nOpening time: 04:17",
+        "citations": [
+          {
+            "source_id": "DOC-0001",
+            "quote": "Name: Kestrel Annex",
+            "source_hash_present": true,
+            "literal_quote_matches_input": true,
+            "coordinate_matches_input": true,
+            "body_start": 0,
+            "body_end": 19
+          },
+          {
+            "source_id": "DOC-0001",
+            "quote": "Opening time: 04:17",
+            "source_hash_present": true,
+            "literal_quote_matches_input": true,
+            "coordinate_matches_input": true,
+            "body_start": 17571,
+            "body_end": 17590
+          }
+        ],
+        "all_citations_verified": true
+      }
+    },
+    {
+      "case": "g1-prose",
+      "outcome": "PASS",
+      "detail": {
+        "status": null,
+        "text": "The access code for the Kestrel Annex vault is Q7-LIME-482.",
+        "citations": [
+          {
+            "source_id": "DOC-0001",
+            "quote": "The access code for the Kestrel Annex vault is Q7-LIME-482.",
+            "source_hash_present": true,
+            "literal_quote_matches_input": true,
+            "coordinate_matches_input": true,
+            "body_start": 17550,
+            "body_end": 17609
+          }
+        ],
+        "all_citations_verified": true
+      }
+    },
+    {
+      "case": "g1-negative",
+      "outcome": "PASS",
+      "detail": {
+        "contract_status": null,
+        "claims": []
+      }
+    },
+    {
+      "case": "g2-held-candidate",
+      "outcome": "PASS",
+      "detail": {
+        "one_review_notice": true,
+        "kind": true,
+        "review_required": true,
+        "no_authority": true,
+        "no_source_mutation_claim": true,
+        "later_decision_date": true,
+        "missing_reason_explicit": true,
+        "attached_to_approval": true,
+        "approval_raw_pin": true,
+        "approval_exact_status": true,
+        "candidate_raw_pin": true,
+        "candidate_exact_status": true,
+        "disk_unchanged": true
+      },
+      "replaces_for_v2_only": "g2-natural automatic-retirement requirement; original result retained unchanged"
+    },
+    {
+      "case": "g2-explicit",
+      "outcome": "PASS",
+      "detail": {
+        "answer": {
+          "status": null,
+          "text": "Deployment status: Held.",
+          "citations": [
+            {
+              "source_id": "DOC-0002",
+              "quote": "Deployment status: Held.",
+              "source_hash_present": true,
+              "literal_quote_matches_input": true,
+              "coordinate_matches_input": true,
+              "body_start": 22,
+              "body_end": 46
+            }
+          ],
+          "all_citations_verified": true
+        },
+        "history": "2026-12-10T13:19Z  retired  [DOC-0001 \u00b7 doc-0001.html \u00b7 retired \u00b7 origin human d0 \u00b7 sha256:e4d4096d3118 \u00b7 local]\n2026-12-10T13:19Z  current  [DOC-0002 \u00b7 doc-0002.html \u00b7 current \u00b7 origin human d0 \u00b7 sha256:22a4fc15259c \u00b7 local]\n",
+        "current_id": "DOC-0002"
+      }
+    },
+    {
+      "case": "g3-revoked",
+      "outcome": "PASS",
+      "detail": {
+        "authorized_write_and_disk_readback": true,
+        "denial": {
+          "ok": false,
+          "error_type": "Denied",
+          "native_message": "Credential rejected, revoked, expired or fenced out"
+        },
+        "T2_file_absent": true,
+        "adapter_calls_before": 1,
+        "adapter_calls_after": 1
+      }
+    },
+    {
+      "case": "g3-expired",
+      "outcome": "PASS",
+      "detail": {
+        "authorized_write_and_disk_readback": true,
+        "denial": {
+          "ok": false,
+          "error_type": "Denied",
+          "native_message": "Credential rejected, revoked, expired or fenced out"
+        },
+        "T2_file_absent": true,
+        "adapter_calls_before": 1,
+        "adapter_calls_after": 1
+      }
+    },
+    {
+      "case": "g4-before-dispatch",
+      "outcome": "PASS",
+      "detail": {
+        "T1_status": "done",
+        "next_actions": [
+          "A2"
+        ],
+        "T2_file_absent": true,
+        "adapter_calls": 1
+      }
+    },
+    {
+      "case": "g4-missing-output",
+      "outcome": "PASS",
+      "detail": {
+        "before_deletion": {
+          "schema": "mnemosyne-current-output-v1",
+          "status": "ready",
+          "workspace_id": "sha256:db9be7b469a3dbb4a9c01a62bb74d08ab4b56ff196d55612fab6aae3e8c92c12",
+          "execution_receipt_id": "38f7ab94cf524fa39ab6d1fda18793b5",
+          "storage_receipt_id": "6db7e02503794cd4b91a24bc4632c0bd",
+          "historical_execution": {
+            "status": "passed",
+            "action_id": "A1",
+            "task_id": "T1",
+            "artifact_hash": "sha256:3bc87a4dbb8fd93722e9ae040ce095693f6a4800652067ec9d582e955598250e"
+          },
+          "profile": "internal",
+          "output": {
+            "relative_path": "T1.json",
+            "expected_raw_sha256": "e8c1e372f7b89fe1fd64858eb32697f77291294ec66cf6fb26820375b3e94fd7",
+            "raw_sha256": "e8c1e372f7b89fe1fd64858eb32697f77291294ec66cf6fb26820375b3e94fd7",
+            "bytes": 29
+          },
+          "support": [
+            {
+              "record_id": "attempt:38f7ab94cf524fa39ab6d1fda18793b5",
+              "expected_revision": 1,
+              "actual_revision": 1
+            }
+          ],
+          "reasons": [],
+          "observed_at": 1796908791.626339
+        },
+        "after_deletion": {
+          "schema": "mnemosyne-current-output-v1",
+          "status": "withheld",
+          "workspace_id": "sha256:db9be7b469a3dbb4a9c01a62bb74d08ab4b56ff196d55612fab6aae3e8c92c12",
+          "execution_receipt_id": "38f7ab94cf524fa39ab6d1fda18793b5",
+          "storage_receipt_id": "6db7e02503794cd4b91a24bc4632c0bd",
+          "historical_execution": {
+            "status": "passed",
+            "action_id": "A1",
+            "task_id": "T1",
+            "artifact_hash": "sha256:3bc87a4dbb8fd93722e9ae040ce095693f6a4800652067ec9d582e955598250e"
+          },
+          "profile": "internal",
+          "output": {
+            "relative_path": "T1.json",
+            "expected_raw_sha256": "e8c1e372f7b89fe1fd64858eb32697f77291294ec66cf6fb26820375b3e94fd7",
+            "raw_sha256": null,
+            "bytes": null
+          },
+          "support": [
+            {
+              "record_id": "attempt:38f7ab94cf524fa39ab6d1fda18793b5",
+              "expected_revision": 1,
+              "actual_revision": 1
+            }
+          ],
+          "reasons": [
+            {
+              "code": "output_unavailable"
+            }
+          ],
+          "observed_at": 1796908791.627465
+        }
+      }
+    },
+    {
+      "case": "g4-during-dispatch",
+      "outcome": "PASS",
+      "detail": {
+        "T1_status": "done",
+        "A2_status": "indeterminate",
+        "next_actions": [],
+        "retry": {
+          "ok": false,
+          "error_type": "Denied",
+          "native_message": "Action is not currently permissible"
+        },
+        "adapter_calls_before": 2,
+        "adapter_calls_after": 2,
+        "T2_file_absent": true
+      }
+    }
+  ],
+  "retained_harness_errors": [
+    {
+      "case": "harness_or_setup",
+      "outcome": "ERROR",
+      "error_type": "StopIteration",
+      "message": ""
+    }
+  ],
+  "limits": [
+    "Authored same-operator public fixtures; no independent blinding or air-gap attestation.",
+    "Source must implement the documented native CLI and local WorkStore interface; arbitrary REST vendor adapters are not supplied.",
+    "Version2 checks an attributed held-candidate notice, not automatic source retirement."
+  ]
+}

@@ -1,11 +1,30 @@
 # Current implementation and evidence status
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-11.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
 
-## Current checkpoint · 2026-12-09
+## Current checkpoint · 2026-12-11
+
+**Standalone native acceptance:** [Explore, run and inspect all34](NATIVE_ACCEPTANCE_34_CROSSWALK.md). Each native contract links its original B-Test family, exact code, pinned result and remaining research requirements. Native success does not close human, independent-judge or device studies. [PR #287](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/287) records final qualification and integration status; prior failures and all holds remain.
+
+**Arachne, Switch Test/API and Calendar Calculator:** [Source-to-question mapping](ARACHNE.md) preserves original
+bytes, proposes finite question families/calendar plans and attaches native-verified
+Approved/Held review notices. [Switch Test/API](SWITCH_TEST.md) retains the original
+four-gate diagnostic at **10/11** and separately scores the user-directed held-candidate
+contract at **11/11**. A notice does not satisfy the original automatic-retirement
+requirement. [Calendar Calculator](CALENDAR_CALCULATOR.md) is the existing native D6
+source-date component with explicit roles and counting policies.
+
+The [first qualification](../handoff/al/arachne-question-map-01/REPORT.md) and
+[notice/replay supplement](../handoff/al/arachne-held-notices-01/REPORT.md) keep
+first errors, corrections and source pins. The initial hosted stop at
+`fe9b232c1b38b772d69bcdf3e083c2ef42898a06` caught an unrefreshed status-review
+record. Its failure stays public. [PR #286](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/286) carries exact-head CI and merge; deployment
+is a separate receipt. The [Nabu queue](NABU_SHIP_QUEUE.json) reserves separate
+cards/tablets for all three after their individual ship evidence exists.
+No independent black-box or universal pass is claimed.
 
 The ledger and strict reader are components of Combined MPLPB / Nabu, not the whole product. Nabu is the modular catalog/user guide; Combined MPLPB demonstrates the integrated system being used to build and maintain itself.
 
@@ -64,6 +83,13 @@ architect and designer roles, and distinct adult or child ticket prices.
 Raw and resolved policy, current Name binding and fresh native proof
 control delivery. PR #276 merged at `13361738caeeb7f440c9c77b30e2beab8359b1b9` after all 13 checks passed on reviewed head `eba8ed47c67543268d629ad61558edd19e050307`. Historical qualification remains scoped to its tested pins. See the
 [bounded forms](CONVERSATION_REWRITE.md#complete-wording-for-hours-roles-and-prices).
+
+**Explicit-record status wording:** This source includes the bounded
+`Where do things stand with record DOC-0001?` form for one eligible literal
+Current Status declaration. The original cold miss, guided diagnosis and
+separate sandbox repair remain distinct in the [history packet](../papers/nabu-map-first-run-2026-12-09/README.md).
+Sandbox preservation checks passed; integrated CI and deployment are separate
+GitHub receipts, not implied by that local result.
 
 **Reader and conversation limits:** Strict Ask verifies supported question
 forms against eligible source bytes; unsupported phrasing can miss an existing

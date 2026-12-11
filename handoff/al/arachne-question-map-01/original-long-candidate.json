@@ -1,0 +1,347 @@
+{
+  "kind": "return",
+  "question": "What time does Kestrel Annex open?",
+  "profile": "internal",
+  "root": "/workspace/blackbox-four-gates-2026-12-10/first/g1-long",
+  "reason": "Explicit body name and opening-time fields checked together; no closing time or timezone inferred.",
+  "id": "DOC-0001",
+  "path": "doc-0001.html",
+  "hash": "sha256:8eaab6f029744de2a7b8dc97e0f2a8daead237e85b8a79dc9eb621cdaa27503f",
+  "depth": 0,
+  "text": "Name: Kestrel Annex\nOpening time: 04:17",
+  "candidates": [],
+  "known": [
+    "annex",
+    "kestrel",
+    "open"
+  ],
+  "unknown": [],
+  "matched_on": "body statement",
+  "withheld": [],
+  "set_aside": [],
+  "quarantined": 0,
+  "route": [],
+  "answer_support": {
+    "status": "supported",
+    "version": "statement-support-v4",
+    "spans": [
+      {
+        "quote": "Name: Kestrel Annex",
+        "value": "04:17"
+      },
+      {
+        "quote": "Opening time: 04:17",
+        "value": "04:17"
+      }
+    ],
+    "frame": {
+      "relation": "opening_time",
+      "entity": "kestrel annex",
+      "canonical": "when does kestrel annex open",
+      "statement": "(?:the )?kestrel\\ annex opens at (?P<value>.+)",
+      "negative_statement": "(?:the )?kestrel\\ annex does not open at (?P<value>.+)",
+      "time_constraint": "",
+      "polarity": "affirmative",
+      "version": "support-frames-v1",
+      "normalization_is_evidence": false
+    },
+    "reason": "Explicit body name and opening-time fields checked together; no closing time or timezone inferred.",
+    "candidate_checks": [
+      {
+        "id": "DOC-0001",
+        "path": "doc-0001.html",
+        "hash": "sha256:8eaab6f029744de2a7b8dc97e0f2a8daead237e85b8a79dc9eb621cdaa27503f",
+        "status": "supported",
+        "spans": [
+          {
+            "quote": "Name: Kestrel Annex",
+            "value": "04:17"
+          },
+          {
+            "quote": "Opening time: 04:17",
+            "value": "04:17"
+          }
+        ],
+        "negative_spans": [],
+        "unresolved_spans": [],
+        "assertions": [
+          {
+            "subject": "kestrel annex",
+            "relation": "opening_time",
+            "value": "04:17",
+            "polarity": "positive",
+            "qualification": "",
+            "source_id": "DOC-0001",
+            "source_hash": "sha256:8eaab6f029744de2a7b8dc97e0f2a8daead237e85b8a79dc9eb621cdaa27503f",
+            "path": "doc-0001.html",
+            "quote": "Name: Kestrel Annex"
+          },
+          {
+            "subject": "kestrel annex",
+            "relation": "opening_time",
+            "value": "04:17",
+            "polarity": "positive",
+            "qualification": "",
+            "source_id": "DOC-0001",
+            "source_hash": "sha256:8eaab6f029744de2a7b8dc97e0f2a8daead237e85b8a79dc9eb621cdaa27503f",
+            "path": "doc-0001.html",
+            "quote": "Opening time: 04:17"
+          }
+        ]
+      }
+    ],
+    "statement_conflict": false,
+    "negative_spans": [],
+    "assertions": [
+      {
+        "subject": "kestrel annex",
+        "relation": "opening_time",
+        "value": "04:17",
+        "polarity": "positive",
+        "qualification": "",
+        "source_id": "DOC-0001",
+        "source_hash": "sha256:8eaab6f029744de2a7b8dc97e0f2a8daead237e85b8a79dc9eb621cdaa27503f",
+        "path": "doc-0001.html",
+        "quote": "Name: Kestrel Annex"
+      },
+      {
+        "subject": "kestrel annex",
+        "relation": "opening_time",
+        "value": "04:17",
+        "polarity": "positive",
+        "qualification": "",
+        "source_id": "DOC-0001",
+        "source_hash": "sha256:8eaab6f029744de2a7b8dc97e0f2a8daead237e85b8a79dc9eb621cdaa27503f",
+        "path": "doc-0001.html",
+        "quote": "Opening time: 04:17"
+      }
+    ],
+    "code_sha256": {
+      "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+      "__main__.py": "b798ddf92e79176cd1e4d3d3bca9c69650809ac8afdd79a293d1749c4bfcea82",
+      "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+      "arachne.py": "3770b1e71eb9b7fe853c06a2deea507ea4b4a3c38dd6e9b2e3e8ef3ce6381494",
+      "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+      "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+      "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+      "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+      "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+      "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+      "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+      "conversation_rewrite.py": "81c7be72d99027709e8314296fbec21ebd4afe19f7ae56abba2cfff960e11b6a",
+      "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+      "d6.py": "b4ad9690bb1501b1d4b3b21086f93488ecc29f404f52e69933f4359875731a1a",
+      "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+      "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+      "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+      "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+      "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+      "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+      "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+      "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+      "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+      "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+      "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+      "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+      "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+      "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+      "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+      "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+      "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+      "field_aliases.py": "ed8c9eb9e331699e0ec365bc82473018c55bf83995032e2d46eaec9290e28b5f",
+      "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+      "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+      "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+      "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+      "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+      "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+      "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+      "ordinary_evidence.py": "48a55b9775a20b7da04d9a019b078154b2d09ebc2f1346d7a9781143cebbe3a4",
+      "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+      "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+      "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+      "pipeline.py": "2741488254513f16d6106b06b9b1b9ceb7e3032a1ca03466f20d0fa010f69a8f",
+      "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+      "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+      "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+      "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+      "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+      "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+      "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+      "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+      "relation_graph.py": "236d59005f5d92b0fa5729e0e5f45fd0d858630df03b6508952bb70a72b0d01e",
+      "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+      "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+      "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+      "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+      "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+      "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+      "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+      "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+      "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+      "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+    }
+  },
+  "answer_contract": {
+    "schema": "answer-contract-v1",
+    "mode": "strict",
+    "question": "What time does Kestrel Annex open?",
+    "kind": "supported_answer",
+    "answer_supported": true,
+    "text": "Name: Kestrel Annex\nOpening time: 04:17",
+    "claims": [
+      {
+        "text": "Name: Kestrel Annex\nOpening time: 04:17",
+        "qualifiers": [],
+        "citations": [
+          {
+            "passage": "sha256:1ce7837d05725d74a171b1b7143c3310e8ee9cabd6de6bde3646f9b048f24222",
+            "start": 0,
+            "end": 19,
+            "quote": "Name: Kestrel Annex",
+            "source_id": "DOC-0001",
+            "path": "doc-0001.html",
+            "hash": "sha256:8eaab6f029744de2a7b8dc97e0f2a8daead237e85b8a79dc9eb621cdaa27503f",
+            "body_start": 0,
+            "body_end": 19
+          },
+          {
+            "passage": "sha256:1ce7837d05725d74a171b1b7143c3310e8ee9cabd6de6bde3646f9b048f24222",
+            "start": 17571,
+            "end": 17590,
+            "quote": "Opening time: 04:17",
+            "source_id": "DOC-0001",
+            "path": "doc-0001.html",
+            "hash": "sha256:8eaab6f029744de2a7b8dc97e0f2a8daead237e85b8a79dc9eb621cdaa27503f",
+            "body_start": 17571,
+            "body_end": 17590
+          }
+        ]
+      }
+    ],
+    "missing": [],
+    "clarification": "",
+    "confidence": null,
+    "confidence_calibrated": false,
+    "sources": [
+      {
+        "id": "DOC-0001",
+        "path": "doc-0001.html",
+        "hash": "sha256:8eaab6f029744de2a7b8dc97e0f2a8daead237e85b8a79dc9eb621cdaa27503f"
+      }
+    ],
+    "retrieval": {},
+    "verification": {
+      "structural": true,
+      "semantic": "bounded_deterministic_grammar",
+      "truth_verified": false,
+      "independence_verified": false
+    },
+    "reader": null,
+    "trace": [],
+    "diagnostic": {
+      "code": "supported",
+      "stage": "strict",
+      "message": "Explicit source statements satisfy the existing bounded grammar.",
+      "category": "source_support_established",
+      "corpus_answerability": "not_established",
+      "next_steps": [
+        "Open the cited source and check its conditions and revision."
+      ]
+    },
+    "code_sha256": {
+      "__init__.py": "d57d776eaaea962867814b5af3f0ac836fdd0c70ffbde910a801e6240697a095",
+      "__main__.py": "b798ddf92e79176cd1e4d3d3bca9c69650809ac8afdd79a293d1749c4bfcea82",
+      "advanced.py": "bc56efcaa8135a6647afd8c5957917979c170c504b9e22913b600aa95096997d",
+      "arachne.py": "3770b1e71eb9b7fe853c06a2deea507ea4b4a3c38dd6e9b2e3e8ef3ce6381494",
+      "assertions.py": "3cbea03f599b079c4acd3e13e3bc008fca2839a218e452e08d9e25e04fdac393",
+      "attributed_instruction.py": "4ef5e5fc1b4e4ecd00f3300cec4e7fde1c1f06a0baebfcef500f2c00f7bf5ddd",
+      "body_text.py": "f09d330007cd0cf396c1b1cec1d257eef58862247abde9205390b919b13bdbbc",
+      "bounded_records.py": "d3f2e150dcf66e6df6f5ad6f6ca71e906ed12621eea6c2ceb6568b1e7f5b38da",
+      "claim_frame.py": "e7c1b359daac7623f866d78b892e26d80c88554414c3cdc3de49c8b42dc632e2",
+      "collection_fields.py": "db25700f1e67c3b8b057577c2570e8bae916b501564d15626387dd8a3678220c",
+      "compound_fields.py": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+      "conversation_rewrite.py": "81c7be72d99027709e8314296fbec21ebd4afe19f7ae56abba2cfff960e11b6a",
+      "corrections.py": "4f9cccee9fdc8d0b8c6eb37caf66cac34da8d9aa21a4a66e04b268eb122e0b6a",
+      "d6.py": "b4ad9690bb1501b1d4b3b21086f93488ecc29f404f52e69933f4359875731a1a",
+      "documentary.py": "e0d03ab15dfdd4de468d5e91e5463be79cfd3c33e22b70b379d415a154f5d683",
+      "documentary_advice.py": "3e1080d80ca9c6139fc71f908689a682bb912d171ba7d5896b49eb513f55cd52",
+      "documentary_correction.py": "ff9b2b3c6679bf867ea28d77b65492bbabe326e7bb1cf318d56441cefff593db",
+      "documentary_editorial_pointer.py": "7216fb470504db6f9762863b7a4fcb87590d9e0e6ad7b59fe97bb4e246a1fb55",
+      "documentary_errata.py": "4c5e92a916af7d53c90890fc5018c497508d40fbe1b67f9cf6a5277d66f1dd96",
+      "documentary_instruction.py": "6fb8c13847486f7210eb964017e04b872799eca67b40b342d6a3a877b7a0365c",
+      "documentary_lease.py": "e98159e9ad0d0d73df02b9d507160ba4ca8e2dd9d5128466e983c4bdc045dc1c",
+      "documentary_links.py": "a10511e64ccddfb93e81bd534ab093121073e8fb3db2b7b75978a5350a63355a",
+      "documentary_presentation.py": "35ef2dfb2db6b0e76f67ad80a821175a74296476df7b1ba45c2fc97834420827",
+      "documentary_reference_index.py": "cd2a251f11fe19976c4823fb880b504a973b1578e3d815fe51a81bdb28d1d798",
+      "documentary_response.py": "e43f4244e690d946a855bf6d9a52694c3b15ea46c587273666081679a47b3c3d",
+      "documentary_subject.py": "5806eed34330d15ccfb5656c176930ea9c46a9a4dcba39cf7686312f5cbc9d2e",
+      "documentary_verify.py": "2cb1d804c7df3230fe5d02fb776f301cabfdf49d2dfd22473263dcf2a3ff7611",
+      "evaluate.py": "8c6e4444d661f5a2982338a45673ff594ae4cc4a86d3ec6e0bce6b7f77c90969",
+      "evaluation.py": "4d58e13a85f6edb1443bf156baaa48b1cdf72ce38e5e16a0ce53d195ac395715",
+      "evidence_contract.py": "5fb4226e9407d3432cdbaa518b10af9a5d5dc7bef0036e204848fbda3a3ffbe5",
+      "experience_graph.py": "843ce8df142819e3178fb3630978c4ff18ca7b8a8d835fcc7576cfe306903548",
+      "field_aliases.py": "ed8c9eb9e331699e0ec365bc82473018c55bf83995032e2d46eaec9290e28b5f",
+      "frames.py": "b869e4ac712ee780bf169ed9e92e3a5423f584d4b8a386b7c3773698e65e59f7",
+      "library.py": "7d1613c28f01453270c8a53bf0e3f015bf197dff25b43edc764802e1e1306e5b",
+      "linked_obligations.py": "3fe5b80c6a15163da31d285126893d0d837a3caa4040b11c95567c918568a19b",
+      "literal_evidence.py": "4dff854bea0a7ae453be35ee016be2533d9ed0b08b98b7ee4a28d2f10b5983fa",
+      "local_narrator.py": "198880340d70f29a8818588e30d5bdd2eee86336dba3c032f378d8928b084f3e",
+      "local_reader.py": "6e7a6702f8296b63dd8a2be292ef620c9e67ed6170770e1222cfee58e23ea815",
+      "operational_evidence.py": "ac4ac4c1b9df9f412323674083dbc1bdb83a6570b8576fde9969eddafd791580",
+      "ordinary_evidence.py": "48a55b9775a20b7da04d9a019b078154b2d09ebc2f1346d7a9781143cebbe3a4",
+      "ordinary_questions.py": "80f35d3b1de01106a15c628fa46b163abdf1d5e46b1c546757ede6b4b3269a43",
+      "passage_admission.py": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+      "passages.py": "953da46f391003cdb4ea4f8c8f759d117dde38d0bd38e1c26a1ddc6bb0610dcb",
+      "pipeline.py": "2741488254513f16d6106b06b9b1b9ceb7e3032a1ca03466f20d0fa010f69a8f",
+      "policy_evidence.py": "52399d6802dcebcf0817a3dbaafedf2b5c55e8898bef886bde9a4fca039b84b8",
+      "practical_evidence.py": "0ad115570d1a5c1f756f2931e331a083d6f9ca6f7512223b5160278f5cda33af",
+      "presentation.py": "c68979748753f48cefaca0ea1eb5ac2ddc20b797ef5d3d8181726667c81cc0aa",
+      "procedures.py": "90cc6108617b3e56e578039f793581687bb2862e448421d5e5c7f088d2dfac37",
+      "prose_retrieval.py": "5618c24d2394c384311cb022901d60f16d920203d7a427a495be422185d74f7d",
+      "publication_corrections.py": "6c72632858f4562d320cdcd8ed001eded095834e60c627175c8b0265e7f6d2e6",
+      "question_intent.py": "9baef407153bc69083ff52567da5cc84e69144920ec36b277b12e0314b67e711",
+      "reference_identity.py": "0bdfcade2a91e5f363c9d6ba7b1175c3af9b55027e3d2b236dd33e8f1b3ba5c9",
+      "relation_graph.py": "236d59005f5d92b0fa5729e0e5f45fd0d858630df03b6508952bb70a72b0d01e",
+      "report_sections.py": "6efaa14124e1a3079f798b07aba9c41fcf8a2fed182d589bcdfdcfb9baf3a5ea",
+      "reported_content.py": "2f6e9fff9973a226cb91ff2f065ad4122f5d4b371ddde7841b021ca5f4e0455b",
+      "source_attribution.py": "bf3d336e822a8e7cbd576b5ce14521ec65cd2b75f47b3e980f1f34811f49febe",
+      "source_claims.py": "ca20d430ed28d39f6464e5c8e88eca4bc71e44c62ba75d1a86b711ccb6c0eca3",
+      "source_projection.py": "bf5d84912616e75c3fe3deb038325348f2f2ccb2ae210315cd8605798cf48c16",
+      "source_structure.py": "a1e639f0e36506c906301421e1c326618b9e4451b4f4c34b24f0ce8edddbb8ae",
+      "source_tags.py": "db10acddc57e53e094eb59266e024e9c46ab4ebced3410a1b79535c48ec99cc7",
+      "source_units.py": "d65cfd675e79186929396f1f912d617e0fb3b397b95334222f08ce99550b01b5",
+      "support.py": "99c442bdcfa44576ebc662e538fdb6d852b2ac65179ee83b0086b556db0a600a",
+      "synonym_graph.py": "4d339ae3307ee10d106b3eec49e038c5c9d50cc48417f8e01970d9b0373ceabb"
+    },
+    "passage_budget": {
+      "max_passages": 12,
+      "max_characters": 8000,
+      "distinct_citation_spans": 2,
+      "citation_characters": 38,
+      "blocked_atomic_claims": 0,
+      "deduplicated_before_charge": true
+    },
+    "source_assurance": {
+      "basis": "source_attributed_only",
+      "outside_world_confirmation_required": true,
+      "outside_world_truth": "not_established",
+      "authorship_authenticated": false,
+      "independence_verified": false,
+      "declared_evidence_root_count": 1,
+      "single_declared_root": true,
+      "notice": "Source support establishes what eligible ledger pages state. Outside-world confirmation is required before treating those statements as historical truth. MPLPB cannot detect a coherent false original without contrary evidence, authenticate arbitrary testimony, or establish general historical reconstruction from source integrity alone."
+    }
+  },
+  "answer_diagnostics": {
+    "code": "supported",
+    "stage": "strict",
+    "message": "Explicit source statements satisfy the existing bounded grammar.",
+    "category": "source_support_established",
+    "corpus_answerability": "not_established",
+    "next_steps": [
+      "Open the cited source and check its conditions and revision."
+    ]
+  },
+  "answer_supported": true
+}

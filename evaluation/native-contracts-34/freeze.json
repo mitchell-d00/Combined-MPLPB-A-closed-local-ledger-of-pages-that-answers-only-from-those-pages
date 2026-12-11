@@ -1,0 +1,11 @@
+{
+  "matrix_sha256": "280fd0dd43eed1fc97ba7a5219f7e1297a01560bd5b69c387689c70f294c82d0",
+  "observed_utc": "2026-12-10",
+  "runtime_unchanged_from": "6f6589562f72b5ac28252cae60603d944a0ee121",
+  "general_failures": [
+    "Python <3.11 lacks hashlib.file_digest.",
+    "A single descriptor read plus timestamp identity misses a same-size rewrite on coarse timestamp filesystems and can accept an unlinked/replaced path.",
+    "Python3.8 eagerly evaluates dict | None and lacks str.removesuffix/removeprefix."
+  ],
+  "new_test_source_sha256": "138987af0f08e60b332492d8b514c9ced55522a3b1aae98a5c5412ef59978f8b"
+}

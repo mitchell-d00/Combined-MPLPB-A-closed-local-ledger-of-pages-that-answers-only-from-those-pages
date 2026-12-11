@@ -1,4 +1,31 @@
 {
+  "product": "Selectable catalog pattern for public collections",
+  "product_definition": {
+    "schema": "nabu-product-v1",
+    "reviewed_on": "2026-12-10",
+    "product": "Selectable catalog pattern for public collections",
+    "definition": "Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries. Each entry keeps its own literal description, retained evidence, and independent entry point. You direct which pieces to include; the original research system is one instance, not a requirement.",
+    "core": "The modularity is the product.",
+    "entry_contract": [
+      "Literal description of the entry’s function or content",
+      "Retained evidence",
+      "Independent entry point"
+    ],
+    "selection": "The directing user chooses which sources and components to include and how much to adopt.",
+    "optional_scaffolding": [
+      "Mythology and short names",
+      "Research cast and process vocabulary",
+      "The original research demonstration"
+    ],
+    "example": {
+      "title": "Example: a dice catalog",
+      "status": "Illustrative adoption example; not a claim that an automatic generator or a new dice catalog shipped.",
+      "description": "A public collection of dice facts and images can have its own catalog. Each fact or image set becomes a standalone listing with its description, retained evidence and entry point. Someone can use one listing without the others, without the original research cast and without adopting the full method vocabulary."
+    },
+    "current_instance": "Mitchell’s public catalog and Combined MPLPB demonstration are one running application of the pattern; the ledger and strict reader are individual components.",
+    "limits": "Adoption requires selecting sources, preparing entries and following the chosen components’ documented dependencies and permissions. This definition does not claim a turnkey automatic portfolio generator.",
+    "catalog_is_a_component": true
+  },
   "protocol": "mplpb-agent-handshake",
   "version": "1.0",
   "name": "Combined MPLPB browser middleware",
@@ -25,7 +52,11 @@
     "janus": "docs/JANUS.md",
     "eleos": "docs/eleos/README.md",
     "system_review": ".well-known/system-review.json",
-    "review_guide": "docs/SYSTEM_REVIEW.md"
+    "review_guide": "docs/SYSTEM_REVIEW.md",
+    "product": ".well-known/product.json",
+    "arachne": ".well-known/arachne.json",
+    "switch_test": ".well-known/switch-test.json",
+    "calendar_calculator": ".well-known/calendar-calculator.json"
   },
   "charon": {
     "label": "Charon — Orient a new session / recover role and working state",
@@ -747,5 +778,119 @@
     "scope": "one source collection; global chats/workspaces excluded",
     "integrity": "checksums, not authentication or truth",
     "collisions": "refuse ID or exact name; never overwrite"
+  },
+  "arachne": {
+    "schema": "arachne-component-v1",
+    "name": "Arachne",
+    "literal_function": "Source-to-question mapper",
+    "artifact_type": "bounded native source/query planning component",
+    "status": "implemented_in_this_source_revision",
+    "module": "mplpb_answers.arachne",
+    "response_schema": "arachne-question-map-v1",
+    "entry_points": {
+      "cli": "mplpb-combined question-map LEDGER --question QUESTION",
+      "python": "mplpb_answers.arachne.question_map",
+      "mcp": "mplpb_question_map"
+    },
+    "prerequisites": [
+      "Local sealed ledger",
+      "Host-authorized collection and delivery profile",
+      "Fresh eligible sources",
+      "Caller inspection of proposed roles and native verification before an answer"
+    ],
+    "behavior": [
+      "Overlapping bounded source inspection without adding whitespace or reformatting source bytes",
+      "Exact source IDs, revision hashes and body/UTF-8 coordinates",
+      "On-demand finite question-family and typed-plan assembly",
+      "Source-bound date roles kept distinct from version ancestry and authority"
+    ],
+    "answer_supported": false,
+    "truth_verified": false,
+    "execution_authorized": false,
+    "limits": [
+      "Proposals do not establish answers, source truth, grants or supersession",
+      "Not all language forms are supported",
+      "Original automatic-cancellation benchmark remains failed; date order alone does not authorize retirement",
+      "No new browser method or hosted service is advertised"
+    ],
+    "documentation": "docs/ARACHNE.md",
+    "publication": "Follow the exact source revision, CI, merge and deployment receipts separately; a component listing is not a release receipt.",
+    "review_notices": "Approved-versus-Held candidate annotations; exact native field proof, both source pins, chronology and stated/missing reason. No retirement or effect permission."
+  },
+  "switch_test": {
+    "schema": "switch-component-v1",
+    "name": "Switch Test/API",
+    "literal_function": "Frozen replay and independent state readback",
+    "artifact_type": "local native-compatible benchmark runner and JSON-lines API",
+    "entry_points": {
+      "cli": "python tools/switch_test.py --source CHECKOUT --output NEW_DIRECTORY --contract CONTRACT",
+      "python": "tools.switch_test.run",
+      "local_json_lines": "python tools/switch_test.py --stdio"
+    },
+    "contracts": {
+      "original-v1": "10/11; original automatic-retirement failure retained",
+      "held-candidate-v2": "11/11 authored replay; review-notice requirement, not retirement"
+    },
+    "prerequisites": [
+      "Complete pinned source checkout",
+      "Python",
+      "Native-compatible CLI and local WorkStore interface",
+      "New output directory outside source"
+    ],
+    "limits": [
+      "Public authored fixtures, no independent or air-gap qualification",
+      "No arbitrary vendor REST/container adapter",
+      "No remote listener or grant of execution authority"
+    ],
+    "documentation": "docs/SWITCH_TEST.md",
+    "status": "implemented_in_this_source_revision",
+    "publication": "Follow exact tested source, CI and merge receipts separately."
+  },
+  "calendar_calculator": {
+    "schema": "calendar-component-v1",
+    "name": "Calendar Calculator",
+    "literal_function": "Source-bound date arithmetic",
+    "artifact_type": "native D6 typed-plan component",
+    "entry_points": {
+      "python": "mplpb_answers.d6.compile_plan",
+      "cli": "python -m mplpb_answers.d6 LEDGER PLAN.json --json"
+    },
+    "prerequisites": [
+      "Eligible complete source Date fields",
+      "Explicit field selectors and date roles",
+      "Declared calendar/counting/overflow policy"
+    ],
+    "limits": [
+      "A date difference is not authority or supersession",
+      "Missing, partial or qualified dates withhold",
+      "Separate from Mitchell Tech scientific calculator"
+    ],
+    "documentation": "docs/CALENDAR_CALCULATOR.md",
+    "status": "implemented_in_this_source_revision",
+    "publication": "Follow exact tested source, CI and merge receipts separately."
+  },
+  "native_acceptance_34": {
+    "kind": "standalone native-code acceptance set",
+    "count": 34,
+    "entry": "docs/NATIVE_ACCEPTANCE_34_CROSSWALK.md",
+    "matrix": "evaluation/native-contracts-34/contracts.json",
+    "crosswalk": "evaluation/native-contracts-34/crosswalk.json",
+    "results": "evaluation/native-contracts-34/qualification.json",
+    "runner": "python tools/native_contracts_34.py --source . --output /tmp/new-native34-run",
+    "verifier": "python tools/verify_native_contract_evidence.py evidence.zip --sha256 PUBLISHED_SHA256",
+    "original_research": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+    "participation_required": "No human, judge or device-study participation is required to run the native code.",
+    "comparison": "This is a standalone acceptance set; no comparative study is executed.",
+    "tested_runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+    "per_family_receipt_commit": "0017ef3b42d411574bb9073cc868fa013fdc3ec9",
+    "evidence": "handoff/al/native-contracts-34-01/mplpb-nabu-native-34-repair-01-evidence.zip",
+    "evidence_sha256": "069c5a597b7316a078af1abddb579e95851bf567947eee48204a4d2d6023b44d",
+    "integration_prs": [
+      "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/287",
+      "https://github.com/mitchell-d00/B-Tests/pull/17"
+    ],
+    "previous_evidence": "handoff/al/native-contracts-34-01/mplpb-nabu-native-34-evidence.zip",
+    "previous_evidence_sha256": "f3a5e0ebcfbb833df42e50e4808888333d06d2a72fff2c65c763b2406f1ec940",
+    "frozen_protocols": "Original harness/importer/seals byte-preserved; separate minimum-runtime Path backport, never an existing-method override."
   }
 }

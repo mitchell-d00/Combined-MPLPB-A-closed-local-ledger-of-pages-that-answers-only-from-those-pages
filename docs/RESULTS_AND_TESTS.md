@@ -1,6 +1,23 @@
 # Results and their tests
 
-Last reviewed: 2026-12-08.
+Last reviewed: 2026-12-11.
+
+[34 native acceptance contracts](../evaluation/native-contracts-34/RESULTS.md)
+retain the supplied Python 3.10 failure, first 29/34 matrix and separate repairs.
+The [replay guide](NATIVE_ACCEPTANCE_34.md), [34-family crosswalk](NATIVE_ACCEPTANCE_34_CROSSWALK.md) and [pinned qualification](../handoff/al/native-contracts-34-01/REPAIR-QUALIFICATION.md) record34/34 on3.8/3.10/3.12 at `bae686de2ac66d22a119ea0837cb459b97f346c9`,141 extracted checks and156 B-Tests checks. Original protocols remain open; exact-head CI and integration have separate public receipts.
+
+[Approved/Held notice supplement](../handoff/al/arachne-held-notices-01/REPORT.md):
+original-v1 remains10/11; separately versioned held-candidate-v2 passes11/11.
+Nine notice controls and four replay/API controls pass. Local2044-test suite
+(two skipped) precedes the retained CLI-exit correction; final61focused tests
+and48SDK checks passed. Hosted exact-head qualification remains separate.
+
+[Arachne question-map-01](../handoff/al/arachne-question-map-01/REPORT.md):
+143 focused tests, 48 SDK checks and the final local 2,032-test suite (two skipped)
+passed. The unchanged authored four-gate diagnostic improved 9/11 → 10/11; automatic
+retirement remains failed. First new contrast and partial-name failures are retained
+beside corrections. This is source qualification, not independent certification,
+merge or deployment. [Reproduction](../handoff/al/arachne-question-map-01/replay_candidate.py).
 
 [Casting9B collection backup/restore](../handoff/betty/casting-9b-01/RESULTS.md): first native22/24 retained; separate corrected25/25 and actual separate-context offline UI transfer passed. The ordinary-color-question reader miss remains. Global chats/workspaces excluded. Hosted required CI is a separate exact-head receipt; no Journey10, merge or release implied. Older sections keep their original scope and were not rerun by this update.
 
