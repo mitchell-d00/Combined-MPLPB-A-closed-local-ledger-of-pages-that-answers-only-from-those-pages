@@ -1,6 +1,6 @@
 # Al Notes: versioned repository relay
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-11.
 
 This is the canonical Al-note set for this repository. Mitchell authorized
 repository notes to replace the manual copy-paste relay. The first example is
@@ -118,3 +118,7 @@ copy imports public coordination only, not Betty's lab code or experiments.
 [Note 0088: broader source-bound field wording](0088-source-bound-wording-coverage.md) assigns finite hours, declared-role and qualified adult/child-price phrasing. #274's one-turn Sunday behavior and compatibility repair shipped at `9047b1faddfa7ba7eebebaf211505319faf51afb`. #275 is the separate status/profile documentation correction and must be green/merged before runtime edits. The source pins in the [packet](packets/0088/wording-coverage-01-assignment.zip) bind the native base and same-code documentation parent.
 
 Freeze policy, baseline and a separate visible same-operator fresh batch before implementation. Preserve source/profile boundaries, all original outcomes and all study/release holds. New wording execution and qualification remain NOT_RUN at this assignment. Next actor is Betty after M relays the exact card; no acknowledgment or live session is inferred.
+
+## Explanatory note — 2026-12-11
+
+[Note 0089: MPLPB rules and LLM data](0089-llm-data-and-rule-gates.md) records Mitchell’s comparison, its enforcement boundaries and the local publication audit. It changes no runtime or study status.
