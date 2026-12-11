@@ -1,6 +1,10 @@
 # Results and their tests
 
-Last reviewed: 2026-12-10.
+Last reviewed: 2026-12-11.
+
+[34 native acceptance contracts](../evaluation/native-contracts-34/RESULTS.md)
+retain the supplied Python 3.10 failure, first 29/34 matrix and separate repairs.
+The [replay guide](NATIVE_ACCEPTANCE_34.md), [34-family crosswalk](NATIVE_ACCEPTANCE_34_CROSSWALK.md) and [pinned qualification](../handoff/al/native-contracts-34-01/REPAIR-QUALIFICATION.md) record34/34 on3.8/3.10/3.12 at `bae686de2ac66d22a119ea0837cb459b97f346c9`,141 extracted checks and156 B-Tests checks. Original protocols remain open; exact-head CI and integration have separate public receipts.
 
 [Approved/Held notice supplement](../handoff/al/arachne-held-notices-01/REPORT.md):
 original-v1 remains10/11; separately versioned held-candidate-v2 passes11/11.

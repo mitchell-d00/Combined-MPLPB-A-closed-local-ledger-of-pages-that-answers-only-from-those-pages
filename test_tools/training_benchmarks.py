@@ -1,4 +1,5 @@
 """Run or index the fixed historical 22, frozen D20, and Primary Book benches."""
+from mplpb_combined.compat import strict_zip
 import argparse
 from collections import Counter, defaultdict
 from hashlib import sha256
@@ -89,7 +90,7 @@ def main():
         output = args.output
     result = observations(*(read(path) for path in inputs))
     result['inputs_sha256'] = {name: sha256(path.read_bytes()).hexdigest()
-                               for name, path in zip(('historical', 'd20', 'book'), inputs, strict=True)}
+                               for name, path in strict_zip(('historical', 'd20', 'book'), inputs)}
     save(output, result)
     return int(any(result['d20_seed_20']['counts'].get(k) for k in ('false_support', 'incorrect_support'))
                or any(outcome not in ('correct_source_and_quote', 'withheld')

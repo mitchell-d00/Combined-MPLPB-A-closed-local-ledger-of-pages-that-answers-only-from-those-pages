@@ -177,7 +177,8 @@ def propose(index,passages,*,ranked_literal_passages=()):
                 if left[0]['path']==right[0]['path']:continue
                 x,y=terms(left[3]),terms(right[3]);shared=x&y
                 if len(shared)<minimum_shared:continue
-                common=difflib.SequenceMatcher(None,left[3].split(),right[3].split(),autojunk=False).find_longest_match().size
+                left_words,right_words=left[3].split(),right[3].split()
+                common=difflib.SequenceMatcher(None,left_words,right_words,autojunk=False).find_longest_match(0,len(left_words),0,len(right_words)).size
                 if common<minimum_shared:continue
                 score=10*len(terms(index.question)&shared)+common/max(1,min(len(left[3].split()),len(right[3].split())))
                 if comparison_plan:score+=100*len(set(comparison_plan['topic_terms'])&shared)

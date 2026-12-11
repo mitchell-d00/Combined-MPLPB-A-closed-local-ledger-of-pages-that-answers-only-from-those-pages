@@ -1,0 +1,43 @@
+{
+  "source_commit": "01a66b7b5bd6a7d2e6fa6ef74627f71610800023",
+  "full3_12": {
+    "tests": 2056,
+    "skipped": 2,
+    "passed": true
+  },
+  "full3_10": {
+    "tests": 2056,
+    "skipped": 3,
+    "passed": true
+  },
+  "full3_8_first": {
+    "tests": 2049,
+    "failures": 1,
+    "errors": 103,
+    "skipped": 3,
+    "passed": false
+  },
+  "mechanisms": [
+    "Newer Path and string convenience APIs",
+    "Dictionary union",
+    "SequenceMatcher default argument expansion",
+    "Strict zip keyword added after Python3.8",
+    "Two test-only fixture expressions used newer convenience syntax"
+  ],
+  "retests": {
+    "first": "Selector extraction mistakenly invoked setUpClass directly; not a qualifying run.",
+    "second": "36 errors:35 invalid subtest selectors and one remaining strict=False keyword. Preserve unchanged.",
+    "third": {
+      "tests": 82,
+      "passed": true,
+      "selectors": "python38-failing-selectors-final.json"
+    },
+    "strict_and_runner_controls": {
+      "tests": 7,
+      "passed": true
+    }
+  },
+  "ci_first": "Python3.8 provisioning NOT_RUN on Ubuntu26.04; pin22.04 rather than bypass tests.",
+  "rules": "No gold labels, questions, payloads, budgets, source eligibility or scoring rules changed. Test-only syntax replacements generate identical inputs. Strict pairing still rejects unequal lengths.",
+  "first_sources_sha256": "fbf9d570c398c18ebaf5939f7de1d12fea2e81d980d2b495384e7fe9574d8ff8"
+}

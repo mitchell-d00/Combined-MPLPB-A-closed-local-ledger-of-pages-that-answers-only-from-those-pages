@@ -114,7 +114,7 @@ class App:
             raise ValueError('Choose the betty or al role')
         manifest = json.loads((ROOT / '.well-known/mplpb.json').read_text(encoding='utf-8'))
         team = manifest['team_building']
-        return {key: value for key, value in team.items() if key != 'roles'} | {'role': team['roles'][role]}
+        return {**{key: value for key, value in team.items() if key != 'roles'}, 'role': team['roles'][role]}
 
     def state(self):
         corpora = []

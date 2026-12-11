@@ -1,4 +1,5 @@
 """Replay calendar controls, WorkStore note discovery, and real lexical data."""
+from mplpb_combined.compat import strict_zip
 import argparse
 from html import escape
 import json
@@ -85,14 +86,14 @@ def note_cases():
 
         put('TASK', 'task', {'goal': 'Navigate inspection notes', 'criteria': ['Locate exact strips'],
                             'review_budget': 1, 'state': 'open', 'acceptance': {}}, {})
-        for i, (label, page) in enumerate(zip(labels, pages, strict=True)):
+        for i, (label, page) in enumerate(strict_zip(labels, pages)):
             put(f'E-{i}', 'evidence', {'task': 'TASK', 'corpus': 'archive', 'source_id': page.id,
                                       'source_hash': page.hash, 'quote': f'The third folio records a review entry numbered {30+i}.',
                                       'query': 'Archive material'}, {})
             put(f'N-{i}', 'source_note', {'task': 'TASK', 'body_start': 0, 'rule': facets[i % len(facets)],
                                           'keywords': [label], 'comment': 'Check the pinned folio.', 'state': 'active'}, {f'E-{i}': 1})
         rows = []
-        for question, page, before, expected in zip(questions, pages, plain, strict[:-1], strict=True):
+        for question, page, before, expected in strict_zip(questions, pages, plain, strict[:-1]):
             notes = store.source_note_search(token, task='TASK', corpus='archive', question=question,
                                              max_passages=1, max_chars=1000)
             rows.append({'question': question, 'source_id': page.id,

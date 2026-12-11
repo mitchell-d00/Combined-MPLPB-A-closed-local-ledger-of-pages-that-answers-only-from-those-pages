@@ -1,0 +1,49 @@
+test_exact_round_trip_with_unchanged_changed_and_hidden_members (tests.test_source_archive_delta.SourceArchiveDeltaTests) ... ERROR
+test_existing_outputs_are_not_overwritten (tests.test_source_archive_delta.SourceArchiveDeltaTests) ... ERROR
+test_wrong_base_never_produces_an_output (tests.test_source_archive_delta.SourceArchiveDeltaTests) ... ERROR
+test_artifact_change_during_read_does_not_append (tests.test_solo_research.LocalStorageTests) ... ok
+test_local_storage_cannot_prove_delivery (tests.test_solo_research.LocalStorageTests) ... ok
+test_missing_wrong_pin_or_unsafe_path_never_appends_a_receipt (tests.test_solo_research.LocalStorageTests) ... ok
+test_real_storage_check_recheck_and_mutation_do_not_promote_truth (tests.test_solo_research.LocalStorageTests) ... ok
+test_symlinks_directories_fifo_and_oversized_artifacts_rejected (tests.test_solo_research.LocalStorageTests) ... ok
+
+======================================================================
+ERROR: test_exact_round_trip_with_unchanged_changed_and_hidden_members (tests.test_source_archive_delta.SourceArchiveDeltaTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_source_archive_delta.py", line 24, in test_exact_round_trip_with_unchanged_changed_and_hidden_members
+    receipt = encode(self.base, self.target, self.delta)
+  File "/workspace/al-9b-conversation-review/tools/cryptid_zip_delta.py", line 56, in encode
+    base_hash, target_hash = sha(base), sha(target)
+  File "/workspace/al-9b-conversation-review/tools/cryptid_zip_delta.py", line 23, in sha
+    return hashlib.file_digest(stream, 'sha256').digest()
+AttributeError: module 'hashlib' has no attribute 'file_digest'
+
+======================================================================
+ERROR: test_existing_outputs_are_not_overwritten (tests.test_source_archive_delta.SourceArchiveDeltaTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_source_archive_delta.py", line 40, in test_existing_outputs_are_not_overwritten
+    encode(self.base, self.target, self.delta)
+  File "/workspace/al-9b-conversation-review/tools/cryptid_zip_delta.py", line 56, in encode
+    base_hash, target_hash = sha(base), sha(target)
+  File "/workspace/al-9b-conversation-review/tools/cryptid_zip_delta.py", line 23, in sha
+    return hashlib.file_digest(stream, 'sha256').digest()
+AttributeError: module 'hashlib' has no attribute 'file_digest'
+
+======================================================================
+ERROR: test_wrong_base_never_produces_an_output (tests.test_source_archive_delta.SourceArchiveDeltaTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_source_archive_delta.py", line 32, in test_wrong_base_never_produces_an_output
+    encode(self.base, self.target, self.delta)
+  File "/workspace/al-9b-conversation-review/tools/cryptid_zip_delta.py", line 56, in encode
+    base_hash, target_hash = sha(base), sha(target)
+  File "/workspace/al-9b-conversation-review/tools/cryptid_zip_delta.py", line 23, in sha
+    return hashlib.file_digest(stream, 'sha256').digest()
+AttributeError: module 'hashlib' has no attribute 'file_digest'
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.198s
+
+FAILED (errors=3)

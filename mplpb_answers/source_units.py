@@ -91,7 +91,7 @@ def statement_units(body):
     byline = re.match(r'^(?:Meeting minutes\.\n(?:Recorder:|Recorded by)|Report\.\nWritten by) '
                       r'(?P<writer>[^\n]{2,120})\n', body)
     if byline and not byline['writer'].endswith('.'):
-        name=byline['writer'].removesuffix('.')
+        name=(byline['writer'][:-1] if byline['writer'].endswith('.') else byline['writer'])
         words=name.split()
         if (re.fullmatch(r"[^\W\d_](?:[^\W\d_]|[’'\-])*(?: [^\W\d_](?:[^\W\d_]|[’'\-])*){1,7}",name)
                 and all(w[0].isupper() for w in words)

@@ -1,11 +1,13 @@
 # Current implementation and evidence status
 
-Last reviewed: 2026-12-10.
+Last reviewed: 2026-12-11.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
 
-## Current checkpoint · 2026-12-10
+## Current checkpoint · 2026-12-11
+
+**Standalone native acceptance:** [Explore, run and inspect all34](NATIVE_ACCEPTANCE_34_CROSSWALK.md). Each native contract links its original B-Test family, exact code, pinned result and remaining research requirements. Native success does not close human, independent-judge or device studies. [PR #287](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/287) records final qualification and integration status; prior failures and all holds remain.
 
 **Arachne, Switch Test/API and Calendar Calculator:** [Source-to-question mapping](ARACHNE.md) preserves original
 bytes, proposes finite question families/calendar plans and attaches native-verified

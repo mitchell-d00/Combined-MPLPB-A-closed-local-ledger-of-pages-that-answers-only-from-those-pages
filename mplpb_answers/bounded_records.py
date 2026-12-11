@@ -377,7 +377,7 @@ def _permission_conditions(bodies, question):
         exception = terms['exception_type'].casefold().split()
         # Compare the named request type. The text must also repeat exactly the
         # duration to which the exception refers.
-        if [name.removesuffix('s') for name in base[-len(exception):]] != exception:
+        if [(name[:-1] if name.endswith('s') else name) for name in base[-len(exception):]] != exception:
             return [], ['The rule and exception do not identify the same request type.']
     return [_claim(cite['quote'], {'relation': 'stated_rule_and_qualification'}, cite)], []
 

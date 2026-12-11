@@ -174,7 +174,8 @@ def study(first_seed, count):
         diagnostic_cases = []
         for case in fixtures['cases']:
             if case['id'] in misses:
-                canonical = case['pages'][0]['body'].splitlines()[0].removeprefix('Record-ID: ')
+                canonical = case['pages'][0]['body'].splitlines()[0]
+                canonical = canonical[11:] if canonical.startswith('Record-ID: ') else canonical
                 canonical_case = {**case, 'question': f'What is the owner for record {canonical}?'}
                 diagnostic_cases.append(canonical_case)
                 if case['family'] == 'prose-alias':

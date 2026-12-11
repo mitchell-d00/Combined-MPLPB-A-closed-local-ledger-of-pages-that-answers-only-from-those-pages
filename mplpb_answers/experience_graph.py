@@ -232,7 +232,9 @@ def _components(graph):
     edges = {('edge', edge['from'], edge['to'], edge['kind']): edge for edge in graph['edges']}
     if len(nodes) != len(graph['nodes']) or len(edges) != len(graph['edges']):
         raise ValueError('Experience graph contains duplicate identities')
-    return nodes | edges
+    merged = nodes.copy()
+    merged.update(edges)
+    return merged
 
 
 def _diff(system, stored):

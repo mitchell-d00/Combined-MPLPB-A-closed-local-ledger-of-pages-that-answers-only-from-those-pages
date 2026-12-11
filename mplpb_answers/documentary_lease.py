@@ -32,7 +32,7 @@ def _named_act(record, body, name):
     labels = [record.title, *body[:1200].splitlines()[:32]]
     key = r'(?<!\w)' + re.escape(name) + r'(?!\w)'
     for label in labels:
-        label = normalized(label.removeprefix('Home > '))
+        label = normalized((label[7:] if label.startswith('Home > ') else label))
         if (len(label) <= 140 and not re.search(r'[;:!?]', label)
                 and re.search(r'\b(?:act|law|statute)\b', label) and re.search(key, label)):
             return True

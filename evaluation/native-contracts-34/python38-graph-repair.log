@@ -1,0 +1,137 @@
+test_altered_inspection_flags_withhold_before_display (tests.test_experience_graph.ExperienceGraphTests) ... ERROR
+test_altered_route_summary_cannot_direct_another_pass (tests.test_experience_graph.ExperienceGraphTests) ... ERROR
+test_bad_graph_withholds_graph_scoped_proof_without_overwriting_file (tests.test_experience_graph.ExperienceGraphTests) ... ok
+test_changed_source_prevents_reuse_even_if_strict_outcome_matches (tests.test_experience_graph.ExperienceGraphTests) ... ERROR
+test_cited_assisted_interpretation_stays_separate_when_requested (tests.test_experience_graph.ExperienceGraphTests) ... ERROR
+test_cli_reads_a_committed_graph_pass (tests.test_experience_graph.ExperienceGraphTests) ... ERROR
+test_concurrent_strict_queries_share_one_current_version (tests.test_experience_graph.ExperienceGraphTests) ... FAIL
+test_explicit_follow_up_still_controls_the_route (tests.test_experience_graph.ExperienceGraphTests) ... ERROR
+test_fabricated_graph_text_cannot_become_proof (tests.test_experience_graph.ExperienceGraphTests) ... ERROR
+test_mismatching_node_and_edge_flags_block_direct_strict_and_show_diff (tests.test_experience_graph.ExperienceGraphTests) ... FAIL
+test_no_eligible_evidence_explains_void_without_requesting_guess (tests.test_experience_graph.ExperienceGraphTests) ... ERROR
+test_read_after_write_advances_existing_lookup_to_investigate (tests.test_experience_graph.ExperienceGraphTests) ... ERROR
+test_source_change_during_write_discards_presentation (tests.test_experience_graph.ExperienceGraphTests) ... FAIL
+test_sqlite_serializes_concurrent_passes (tests.test_experience_graph.ExperienceGraphTests) ... ok
+test_strict_helper_suggests_proof_step_without_source_promotion (tests.test_experience_graph.ExperienceGraphTests) ... ERROR
+test_superseded_state_does_not_supply_routing_hints (tests.test_experience_graph.ExperienceGraphTests) ... ok
+test_verified_relation_has_native_citations_and_boundaries (tests.test_experience_graph.ExperienceGraphTests) ... FAIL
+
+======================================================================
+ERROR: test_altered_inspection_flags_withhold_before_display (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 226, in test_altered_inspection_flags_withhold_before_display
+    self.assertEqual(result['flag_sync']['differences'][0]['missing_from_graph'], ['eligible'])
+IndexError: list index out of range
+
+======================================================================
+ERROR: test_altered_route_summary_cannot_direct_another_pass (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 233, in test_altered_route_summary_cannot_direct_another_pass
+    (json.dumps(['ALTERED']), first['experience']['pass_id']))
+KeyError: 'experience'
+
+======================================================================
+ERROR: test_changed_source_prevents_reuse_even_if_strict_outcome_matches (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 66, in test_changed_source_prevents_reuse_even_if_strict_outcome_matches
+    self.assertEqual(second['inspection']['path'], 'lookup')
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+ERROR: test_cited_assisted_interpretation_stays_separate_when_requested (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 152, in test_cited_assisted_interpretation_stays_separate_when_requested
+    self.assertEqual(result['inspection']['label'], 'Educated guess · cited interpretation')
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+ERROR: test_cli_reads_a_committed_graph_pass (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 243, in test_cli_reads_a_committed_graph_pass
+    saved = json.loads(output.getvalue())['experience']
+KeyError: 'experience'
+
+======================================================================
+ERROR: test_explicit_follow_up_still_controls_the_route (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 58, in test_explicit_follow_up_still_controls_the_route
+    self.assertEqual(result['experience']['graph']['nodes'][0]['requested_flag'], 'none')
+KeyError: 'experience'
+
+======================================================================
+ERROR: test_fabricated_graph_text_cannot_become_proof (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 106, in test_fabricated_graph_text_cannot_become_proof
+    (json.dumps({'proof': 'The operation happened.'}), first['flag_sync']['pass_id']))
+KeyError: 'pass_id'
+
+======================================================================
+ERROR: test_no_eligible_evidence_explains_void_without_requesting_guess (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 143, in test_no_eligible_evidence_explains_void_without_requesting_guess
+    self.assertIsNone(result['flag_sync']['helper'])
+KeyError: 'helper'
+
+======================================================================
+ERROR: test_read_after_write_advances_existing_lookup_to_investigate (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 40, in test_read_after_write_advances_existing_lookup_to_investigate
+    self.assertEqual(first['inspection']['path'], 'lookup')
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+ERROR: test_strict_helper_suggests_proof_step_without_source_promotion (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 160, in test_strict_helper_suggests_proof_step_without_source_promotion
+    helper = result.sync['helper']
+KeyError: 'helper'
+
+======================================================================
+FAIL: test_concurrent_strict_queries_share_one_current_version (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 193, in test_concurrent_strict_queries_share_one_current_version
+    self.assertTrue(all(result.contract['answer_supported'] for result in results))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_mismatching_node_and_edge_flags_block_direct_strict_and_show_diff (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 116, in test_mismatching_node_and_edge_flags_block_direct_strict_and_show_diff
+    self.assertTrue(first.contract['answer_supported'])
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_source_change_during_write_discards_presentation (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 176, in test_source_change_during_write_discards_presentation
+    self.assertEqual(result['status'], 'source_changed')
+AssertionError: 'abstain' != 'source_changed'
+- abstain
++ source_changed
+
+
+======================================================================
+FAIL: test_verified_relation_has_native_citations_and_boundaries (tests.test_experience_graph.ExperienceGraphTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/al-9b-conversation-review/tests/test_experience_graph.py", line 82, in test_verified_relation_has_native_citations_and_boundaries
+    self.assertTrue(result['answer_supported'])
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.358s
+
+FAILED (failures=4, errors=10)

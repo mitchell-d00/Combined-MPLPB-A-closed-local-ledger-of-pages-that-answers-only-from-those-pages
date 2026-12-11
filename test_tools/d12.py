@@ -1,4 +1,5 @@
 """Generate paired D6 path controls and trace separate historical observations."""
+from mplpb_combined.compat import strict_zip
 import argparse
 from collections import Counter
 import gzip
@@ -150,7 +151,7 @@ def audit_original(replay, original):
         bodies[family] = projections(corpus, read(replay / f'{family}-import-receipt.json'))
     results = []
     for packet in packets:
-        for ident, answer in zip(packet['ids'], packet['standalone'], strict=True):
+        for ident, answer in strict_zip(packet['ids'], packet['standalone']):
             citations = [cite for claim in answer['claims'] for cite in claim['citations']]
             failures = []
             for cite in citations:

@@ -59,7 +59,7 @@ class ErratumTests(unittest.TestCase):
             self.ask(old=EARLIER.replace('Version 3.7', 'Version 3.6')),
             self.ask(erratum=ERRATUM.replace('No benchmark scores change', 'One benchmark score changes')),
             self.ask(erratum=ERRATUM.replace('No benchmark scores', 'If the review is released,\nNo benchmark scores')),
-            self.ask(question=QUESTION.removesuffix('?') + ', and who actually ran the tracer?'),
+            self.ask(question=(QUESTION[:-1] if QUESTION.endswith('?') else QUESTION) + ', and who actually ran the tracer?'),
         ):
             self.assertFalse(answer['answer_supported'])
 

@@ -7,7 +7,7 @@
     "definition": "Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries. Each entry keeps its own literal description, retained evidence, and independent entry point. You direct which pieces to include; the original research system is one instance, not a requirement.",
     "core": "The modularity is the product.",
     "entry_contract": [
-      "Literal description of the entry\u2019s function or content",
+      "Literal description of the entry’s function or content",
       "Retained evidence",
       "Independent entry point"
     ],
@@ -22,8 +22,8 @@
       "status": "Illustrative adoption example; not a claim that an automatic generator or a new dice catalog shipped.",
       "description": "A public collection of dice facts and images can have its own catalog. Each fact or image set becomes a standalone listing with its description, retained evidence and entry point. Someone can use one listing without the others, without the original research cast and without adopting the full method vocabulary."
     },
-    "current_instance": "Mitchell\u2019s public catalog and Combined MPLPB demonstration are one running application of the pattern; the ledger and strict reader are individual components.",
-    "limits": "Adoption requires selecting sources, preparing entries and following the chosen components\u2019 documented dependencies and permissions. This definition does not claim a turnkey automatic portfolio generator.",
+    "current_instance": "Mitchell’s public catalog and Combined MPLPB demonstration are one running application of the pattern; the ledger and strict reader are individual components.",
+    "limits": "Adoption requires selecting sources, preparing entries and following the chosen components’ documented dependencies and permissions. This definition does not claim a turnkey automatic portfolio generator.",
     "catalog_is_a_component": true
   },
   "protocol": "mplpb-agent-handshake",
@@ -59,7 +59,7 @@
     "calendar_calculator": ".well-known/calendar-calculator.json"
   },
   "charon": {
-    "label": "Charon \u2014 Orient a new session / recover role and working state",
+    "label": "Charon — Orient a new session / recover role and working state",
     "guide": "docs/CHARON.md",
     "artifact_type": "static_repository_guide",
     "guide_path_relative_to": "repository_root",
@@ -150,7 +150,7 @@
     "pull_requests": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pulls",
     "user_direction": {
       "id": "mitchell",
-      "label": "M \u2014 Direct scope and find or understand the record",
+      "label": "M — Direct scope and find or understand the record",
       "artifact_type": "static_role_guide",
       "guide": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/m-notes/",
       "selection_guide": "docs/CHARON.md",
@@ -161,13 +161,13 @@
       "betty": {
         "name": "Betty",
         "starter": "Run Betty",
-        "responsibility": "Inside repository and archive editor. Verify the public pin and carry out the maintainer\u2019s authorized edits, frozen tests, scoring and publication.",
+        "responsibility": "Inside repository and archive editor. Verify the public pin and carry out the maintainer’s authorized edits, frozen tests, scoring and publication.",
         "first_steps": [
           "Read the repository deeply first. Follow the full-package inspection directions and inspect the relevant implementation, tests and public evidence.",
-          "Read this public agent API manifest. Select the team_building.roles entry named by the maintainer\u2019s Run command.",
-          "Confirm the selected task with \u201cBetty implementation step active.\u201d",
+          "Read this public agent API manifest. Select the team_building.roles entry named by the maintainer’s Run command.",
+          "Confirm the selected task with “Betty implementation step active.”",
           "Follow the explicit task or PR from the user and verify its applied report against the current head. Use Charon to recover an unresolved track before starting.",
-          "Carry out the maintainer\u2019s authorized tests. Record the new applied state, checked head, results and next step in the same PR, and leave a current HANDOFF.md with every push."
+          "Carry out the maintainer’s authorized tests. Record the new applied state, checked head, results and next step in the same PR, and leave a current HANDOFF.md with every push."
         ],
         "step": "authorized_repo_and_archive_work",
         "starter_aliases": [
@@ -176,16 +176,16 @@
           "Run the Betty implementation step for this repository."
         ],
         "confirmation": "Betty implementation step active.",
-        "relationship": "Betty produces the PR report for Al. Al judges the evidence and drafts the next test prompt. Betty receives Al\u2019s advice through the directing user and acts within that user\u2019s authorized scope."
+        "relationship": "Betty produces the PR report for Al. Al judges the evidence and drafts the next test prompt. Betty receives Al’s advice through the directing user and acts within that user’s authorized scope."
       },
       "al": {
         "name": "Al",
         "starter": "Run Al",
-        "responsibility": "Outside read-only strategist. Judge Betty\u2019s reported results against pinned evidence and draft the next falsifiable prompt.",
+        "responsibility": "Outside read-only strategist. Judge Betty’s reported results against pinned evidence and draft the next falsifiable prompt.",
         "first_steps": [
           "Read the repository deeply first. Follow the full-package inspection directions and inspect the relevant implementation, tests and public evidence.",
-          "Read this public agent API manifest. Select the team_building.roles entry named by the maintainer\u2019s Run command.",
-          "Confirm the selected task with \u201cAl review step active.\u201d",
+          "Read this public agent API manifest. Select the team_building.roles entry named by the maintainer’s Run command.",
+          "Confirm the selected task with “Al review step active.”",
           "Follow the explicit task or PR from the user and verify its applied report against the current head. Use Charon to recover an unresolved track before starting.",
           "Judge the reported results against the frozen evidence. Address your review and a ready-to-send next test prompt to Betty. Return it to the maintainer to relay."
         ],
@@ -196,7 +196,7 @@
           "Run the Al review step for this repository."
         ],
         "confirmation": "Al review step active.",
-        "relationship": "Betty applies authorized repository changes, runs tests, and leaves the evidence in the PR. Al independently judges Betty\u2019s reported results and drafts the next test prompt for Betty. The directing user relays the advice and supplies scope."
+        "relationship": "Betty applies authorized repository changes, runs tests, and leaves the evidence in the PR. Al independently judges Betty’s reported results and drafts the next test prompt for Betty. The directing user relays the advice and supplies scope."
       }
     },
     "source_archives": {
@@ -256,8 +256,8 @@
     "repository_review": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/README.md#directions-for-an-ai-to-inspect-the-full-combined-mplpb-package",
     "relay": {
       "betty_calls_al": "Start Betty first. Betty leaves a current report for Al on every push and in the relevant PR. Then open a separate Al chat with the repository link and role name.",
-      "al_calls_betty": "Al reads the repository and Betty\u2019s live PR report, judges the results against the evidence, and drafts the next prompt for Betty.",
-      "maintainer_relays": "The maintainer copies Al\u2019s response from the separate Al chat and pastes it with their own direction into Betty\u2019s chat.",
+      "al_calls_betty": "Al reads the repository and Betty’s live PR report, judges the results against the evidence, and drafts the next prompt for Betty.",
+      "maintainer_relays": "The maintainer copies Al’s response from the separate Al chat and pastes it with their own direction into Betty’s chat.",
       "betty_updates_pr": "Betty runs the authorized tests and updates the same live PR report with the current head, last applied change, measured results, shareable advice, maintainer direction and next step. Commit the current handoff with every push.",
       "start_from_last_report": "Both roles inspect the full repo first, read the public agent API manifest and confirm their selected step, then read the last Betty report on the selected live PR and verify the applied state.",
       "repeat_or_pause": "Repeat from the last applied state. Pausing stops the loop. A fresh chat resumes by reading the repository and the last Betty report."
@@ -267,7 +267,7 @@
       "al"
     ],
     "resume": {
-      "report_contract": "The live PR carries Betty\u2019s latest applied state for that track. Update its current report after each push, test run or maintainer decision.",
+      "report_contract": "The live PR carries Betty’s latest applied state for that track. Update its current report after each push, test run or maintainer decision.",
       "fields": [
         "current PR head",
         "last change applied",
@@ -276,7 +276,7 @@
         "next authorized step",
         "archive recovery when applicable"
       ],
-      "verify": "Read the live PR before resuming. Compare the report\u2019s pin with head.sha. If they differ, use HANDOFF.md at the current head to reconcile the report before relying on it.",
+      "verify": "Read the live PR before resuming. Compare the report’s pin with head.sha. If they differ, use HANDOFF.md at the current head to reconcile the report before relying on it.",
       "terminal": "Both terminal commands read the newest PR from a repository or Pages URL. A GitHub PR URL overrides discovery.",
       "pole_evaluation_report": {
         "freeze": "Freeze only the authorized named cases and controls before scoring.",
@@ -297,8 +297,8 @@
       "kind": "repository_review_and_implementation",
       "description": "Betty and Al are labels for two pipeline steps. Use your usual assistant capabilities, tools and permissions.",
       "public_manifest_url": "https://raw.githubusercontent.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/HEAD/.well-known/mplpb.json",
-      "web_only_review": "Read the public repository and then this manifest. Confirm the Al review step, read the explicit PR or a confirmed PR in the relevant track, judge Betty\u2019s report, and draft the next test for Betty. The JavaScript and terminal commands are optional ways to discover this work.",
-      "maintainer_handoff": "The maintainer relays Al\u2019s review and their direction to Betty. Betty applies authorized work and updates the same PR."
+      "web_only_review": "Read the public repository and then this manifest. Confirm the Al review step, read the explicit PR or a confirmed PR in the relevant track, judge Betty’s report, and draft the next test for Betty. The JavaScript and terminal commands are optional ways to discover this work.",
+      "maintainer_handoff": "The maintainer relays Al’s review and their direction to Betty. Betty applies authorized work and updates the same PR."
     },
     "cast_hangout": {
       "path": "handoff/CHATGITTY_CAST_HANGOUT.md",
@@ -316,7 +316,7 @@
       "schema": "mplpb-system-review-v1",
       "system_name": "Combined MPLPB / Nabu",
       "reviewed_on": "2026-12-09",
-      "requirement": "Before reviewing Combined MPLPB / Nabu as a whole or giving an overall rating, first inspect Nabu\u2019s full catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/, then Combined MPLPB as a project in that catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/, then its repository and evidence; read the review guide and declared research/product goals, then inspect all four paths, their intended audiences, existing help/FAQ, relevant implementations and retained evidence. The ledger and strict reader are components, not the whole product. State the exact revision, review scope, per-path coverage, actual checks and scoring criteria before an overall score. If coverage is incomplete, label the review partial and limit conclusions or scores to the inspected component. Trace first failures through separate patches, same-input retests, regression checks, tested pins and actual shipping status before describing a historical failure as current or a repair as generally proven.",
+      "requirement": "Before reviewing Combined MPLPB / Nabu as a whole or giving an overall rating, first inspect Nabu’s full catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/, then Combined MPLPB as a project in that catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/, then its repository and evidence; read the review guide and declared research/product goals, then inspect all four paths, their intended audiences, existing help/FAQ, relevant implementations and retained evidence. The ledger and strict reader are components, not the whole product. State the exact revision, review scope, per-path coverage, actual checks and scoring criteria before an overall score. If coverage is incomplete, label the review partial and limit conclusions or scores to the inspected component. Trace first failures through separate patches, same-input retests, regression checks, tested pins and actual shipping status before describing a historical failure as current or a repair as generally proven.",
       "guide": "docs/SYSTEM_REVIEW.md",
       "system_map": "docs/COMBINED_MPLPB.md",
       "component_map": "docs/COMPONENT_MAP.md",
@@ -324,28 +324,28 @@
         {
           "id": "nabu",
           "mnemonic": "Nabu",
-          "literal_function": "Look \u2014 modular product catalog and record discovery",
+          "literal_function": "Look — modular product catalog and record discovery",
           "repository_guide": "docs/PUBLIC_DESCRIPTION.md",
           "inspection": "Inspect component selection, dependencies, interfaces, continuity and public evidence routes; distinguish the hub, individual modules and the integrated demonstration."
         },
         {
           "id": "shamash",
           "mnemonic": "Shamash",
-          "literal_function": "Use \u2014 read the ledger",
+          "literal_function": "Use — read the ledger",
           "repository_guide": "docs/MPLPB.md",
           "inspection": "Inspect actual source admission, eligibility, supported answers, citations, refusals and deployment/install boundaries."
         },
         {
           "id": "enki",
           "mnemonic": "Enki",
-          "literal_function": "Experiment \u2014 build and test",
+          "literal_function": "Experiment — build and test",
           "repository_guide": "docs/EXPERIMENTAL_LAB.md",
           "inspection": "Inspect implementation, executed tests, first failures, separate repairs/retests, exact commits and CI; distinguish laboratory demonstrations and released behavior."
         },
         {
           "id": "nisaba",
           "mnemonic": "Nisaba",
-          "literal_function": "Method \u2014 guide to the method",
+          "literal_function": "Method — guide to the method",
           "repository_guide": "docs/research/mcphetridge-method/README.md",
           "inspection": "Inspect claim/evidence comparison, retained mismatches, constraint changes, diagnostic stops and the boundaries of the research claims."
         }
@@ -387,14 +387,14 @@
       "entry_sequence": [
         {
           "step": 1,
-          "target": "Nabu \u2014 full modular catalog and user guide",
+          "target": "Nabu — full modular catalog and user guide",
           "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/",
           "api": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/projects.json",
           "purpose": "Identify the full catalog and intended audiences before narrowing the review to a project."
         },
         {
           "step": 2,
-          "target": "Combined MPLPB \u2014 project within the Nabu catalog",
+          "target": "Combined MPLPB — project within the Nabu catalog",
           "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/",
           "api": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/projects/mplpb.json",
           "purpose": "Read this project as an integrated demonstration with its own tools, methods and boundaries; it is not the entire catalog."
@@ -525,7 +525,7 @@
       "fanout": {
         "reader_assignments": "Frozen before exposure; one retained first return per required alias.",
         "judge_release": "Only after all prerequisite reader returns are verified/sealed and existing M authority permits release.",
-        "judge_views": "Neutral sealed returns and approved rubric/key; no held mapping or other judges\u2019 first scores before own score lock.",
+        "judge_views": "Neutral sealed returns and approved rubric/key; no held mapping or other judges’ first scores before own score lock.",
         "aggregation": "Freeze agreement/disagreement, tie/missing-score handling and combination rule before judging. Never select a preferred score afterward."
       },
       "pr_rule": "Every work/handoff cast publishes the outbound ZIP into the approved draft, verifies the remote bytes, records its own timestamped turn/full pin/hash and gives the user the next-cast prompt. If actual write/access/visibility blocks it, report that explicitly; never silently substitute a local link.",
@@ -555,7 +555,7 @@
       ],
       "timestamp_rule": "Use actual observed UTC times; leave unobserved/unavailable events null. Git author/committer, PR edit, release, readback and seal times retain separate provenance. A PR edit is not acknowledgment or execution.",
       "history_rule": "A mutable PR body alone is not the historical seal. Pin original return/score bytes and append-only turn records; append corrections rather than replacing first evidence.",
-      "visibility_rule": "PR is the ledger, not automatically a public payload channel. Only approved stage artifacts/metadata are published. Release keys only within M\u2019s audience/stage authority after prerequisite seals. M can remain procedurally blind by not opening the contents.",
+      "visibility_rule": "PR is the ledger, not automatically a public payload channel. Only approved stage artifacts/metadata are published. Release keys only within M’s audience/stage authority after prerequisite seals. M can remain procedurally blind by not opening the contents.",
       "reader_entry_rule": "Blind Reader/Judge fetch only their approved exact commit/path; do not browse the moving PR head, full diff, other returns/scores, general notes or status board unless explicitly permitted.",
       "delivery_rule": "A workspace download path is not a transferred file. Verify destination access with dummy transport first, then supply exact approved URL/commit/path/hash or an actual attachment. Do not substitute the public preparation-evidence ZIP for a live subject ZIP.",
       "active_freeze_rule": "These protocol clarifications are prospective. Changing an already frozen/released attempt requires a recorded M direction; preserve the original block or first result.",
@@ -572,7 +572,7 @@
         "not_complete": "A workspace download link, local path or textual promise is not a completed PR artifact handoff.",
         "visibility": "Public drafts may carry stage artifacts once M authorizes their public release. Unreleased/held material remains private; key release follows all prerequisite seals. A ZIP is not permanently excluded from PRs merely because it was previously held.",
         "blocked_publication": "If write permission, destination access or approved visibility is unavailable, report the concrete blocker and an addressed next prompt. Do not silently substitute an attachment/local link or claim publication. An alternative route needs existing or new M direction.",
-        "blind_entry": "Fetch only the approved exact artifact commit/path. Do not browse the full draft/head or others\u2019 answers/scores outside the frozen view.",
+        "blind_entry": "Fetch only the approved exact artifact commit/path. Do not browse the full draft/head or others’ answers/scores outside the frozen view.",
         "freeze": "A new handoff rule does not silently restart/regrade or change an active frozen attempt. Record any M-authorized delivery/protocol correction separately.",
         "human": "M can relay only links/prompts and remain blind to held contents. Read-only participants return the exact entry/artifact to an authorized recorder; actor and recorded_by stay distinct.",
         "template": "docs/FROZEN_TARTARUS_HANDOFF.md",
@@ -614,7 +614,7 @@
       "not_complete": "A workspace download link, local path or textual promise is not a completed PR artifact handoff.",
       "visibility": "Public drafts may carry stage artifacts once M authorizes their public release. Unreleased/held material remains private; key release follows all prerequisite seals. A ZIP is not permanently excluded from PRs merely because it was previously held.",
       "blocked_publication": "If write permission, destination access or approved visibility is unavailable, report the concrete blocker and an addressed next prompt. Do not silently substitute an attachment/local link or claim publication. An alternative route needs existing or new M direction.",
-      "blind_entry": "Fetch only the approved exact artifact commit/path. Do not browse the full draft/head or others\u2019 answers/scores outside the frozen view.",
+      "blind_entry": "Fetch only the approved exact artifact commit/path. Do not browse the full draft/head or others’ answers/scores outside the frozen view.",
       "freeze": "A new handoff rule does not silently restart/regrade or change an active frozen attempt. Record any M-authorized delivery/protocol correction separately.",
       "human": "M can relay only links/prompts and remain blind to held contents. Read-only participants return the exact entry/artifact to an authorized recorder; actor and recorded_by stay distinct.",
       "template": "docs/FROZEN_TARTARUS_HANDOFF.md",
@@ -632,7 +632,7 @@
     }
   },
   "component_architecture": {
-    "hub": "Nabu \u2014 Public component hub and evidence index",
+    "hub": "Nabu — Public component hub and evidence index",
     "offerings": "Shipped modular components: role definitions, tools, games, methods and their published guides or study records.",
     "adoption": "Choose a cast role, tool, game or method; adopt as much or as little as needed. Each component keeps its documented dependencies and permissions.",
     "integrated_demonstration": "Combined MPLPB demonstrates the full modular system being used to build and maintain itself under user direction. The ledger and strict reader are individual components, not the whole product.",
@@ -643,14 +643,14 @@
     "machine_map": ".well-known/user-comfort-map.json"
   },
   "janus": {
-    "label": "Janus \u2014 Keep possible paths and reconsideration conditions visible",
+    "label": "Janus — Keep possible paths and reconsideration conditions visible",
     "guide": "docs/JANUS.md",
     "artifact_type": "static_repository_guide",
-    "prerequisite": "A pinned observation and the user\u2019s authority for any separately scoped work",
+    "prerequisite": "A pinned observation and the user’s authority for any separately scoped work",
     "dispatches_work": false
   },
   "eleos": {
-    "label": "Eleos \u2014 Explain, guide and teach at the user\u2019s pace",
+    "label": "Eleos — Explain, guide and teach at the user’s pace",
     "guide": "docs/eleos/README.md",
     "artifact_type": "static_help_guide",
     "prerequisite": "Repository read access or a supplied public guide excerpt",
@@ -668,7 +668,7 @@
     "schema": "mplpb-system-review-v1",
     "system_name": "Combined MPLPB / Nabu",
     "reviewed_on": "2026-12-09",
-    "requirement": "Before reviewing Combined MPLPB / Nabu as a whole or giving an overall rating, first inspect Nabu\u2019s full catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/, then Combined MPLPB as a project in that catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/, then its repository and evidence; read the review guide and declared research/product goals, then inspect all four paths, their intended audiences, existing help/FAQ, relevant implementations and retained evidence. The ledger and strict reader are components, not the whole product. State the exact revision, review scope, per-path coverage, actual checks and scoring criteria before an overall score. If coverage is incomplete, label the review partial and limit conclusions or scores to the inspected component. Trace first failures through separate patches, same-input retests, regression checks, tested pins and actual shipping status before describing a historical failure as current or a repair as generally proven.",
+    "requirement": "Before reviewing Combined MPLPB / Nabu as a whole or giving an overall rating, first inspect Nabu’s full catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/, then Combined MPLPB as a project in that catalog at https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/, then its repository and evidence; read the review guide and declared research/product goals, then inspect all four paths, their intended audiences, existing help/FAQ, relevant implementations and retained evidence. The ledger and strict reader are components, not the whole product. State the exact revision, review scope, per-path coverage, actual checks and scoring criteria before an overall score. If coverage is incomplete, label the review partial and limit conclusions or scores to the inspected component. Trace first failures through separate patches, same-input retests, regression checks, tested pins and actual shipping status before describing a historical failure as current or a repair as generally proven.",
     "guide": "docs/SYSTEM_REVIEW.md",
     "system_map": "docs/COMBINED_MPLPB.md",
     "component_map": "docs/COMPONENT_MAP.md",
@@ -676,28 +676,28 @@
       {
         "id": "nabu",
         "mnemonic": "Nabu",
-        "literal_function": "Look \u2014 modular product catalog and record discovery",
+        "literal_function": "Look — modular product catalog and record discovery",
         "repository_guide": "docs/PUBLIC_DESCRIPTION.md",
         "inspection": "Inspect component selection, dependencies, interfaces, continuity and public evidence routes; distinguish the hub, individual modules and the integrated demonstration."
       },
       {
         "id": "shamash",
         "mnemonic": "Shamash",
-        "literal_function": "Use \u2014 read the ledger",
+        "literal_function": "Use — read the ledger",
         "repository_guide": "docs/MPLPB.md",
         "inspection": "Inspect actual source admission, eligibility, supported answers, citations, refusals and deployment/install boundaries."
       },
       {
         "id": "enki",
         "mnemonic": "Enki",
-        "literal_function": "Experiment \u2014 build and test",
+        "literal_function": "Experiment — build and test",
         "repository_guide": "docs/EXPERIMENTAL_LAB.md",
         "inspection": "Inspect implementation, executed tests, first failures, separate repairs/retests, exact commits and CI; distinguish laboratory demonstrations and released behavior."
       },
       {
         "id": "nisaba",
         "mnemonic": "Nisaba",
-        "literal_function": "Method \u2014 guide to the method",
+        "literal_function": "Method — guide to the method",
         "repository_guide": "docs/research/mcphetridge-method/README.md",
         "inspection": "Inspect claim/evidence comparison, retained mismatches, constraint changes, diagnostic stops and the boundaries of the research claims."
       }
@@ -739,14 +739,14 @@
     "entry_sequence": [
       {
         "step": 1,
-        "target": "Nabu \u2014 full modular catalog and user guide",
+        "target": "Nabu — full modular catalog and user guide",
         "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/",
         "api": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/projects.json",
         "purpose": "Identify the full catalog and intended audiences before narrowing the review to a project."
       },
       {
         "step": 2,
-        "target": "Combined MPLPB \u2014 project within the Nabu catalog",
+        "target": "Combined MPLPB — project within the Nabu catalog",
         "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/",
         "api": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/projects/mplpb.json",
         "purpose": "Read this project as an integrated demonstration with its own tools, methods and boundaries; it is not the entire catalog."
@@ -868,5 +868,29 @@
     "documentation": "docs/CALENDAR_CALCULATOR.md",
     "status": "implemented_in_this_source_revision",
     "publication": "Follow exact tested source, CI and merge receipts separately."
+  },
+  "native_acceptance_34": {
+    "kind": "standalone native-code acceptance set",
+    "count": 34,
+    "entry": "docs/NATIVE_ACCEPTANCE_34_CROSSWALK.md",
+    "matrix": "evaluation/native-contracts-34/contracts.json",
+    "crosswalk": "evaluation/native-contracts-34/crosswalk.json",
+    "results": "evaluation/native-contracts-34/qualification.json",
+    "runner": "python tools/native_contracts_34.py --source . --output /tmp/new-native34-run",
+    "verifier": "python tools/verify_native_contract_evidence.py evidence.zip --sha256 PUBLISHED_SHA256",
+    "original_research": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+    "participation_required": "No human, judge or device-study participation is required to run the native code.",
+    "comparison": "This is a standalone acceptance set; no comparative study is executed.",
+    "tested_runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+    "per_family_receipt_commit": "0017ef3b42d411574bb9073cc868fa013fdc3ec9",
+    "evidence": "handoff/al/native-contracts-34-01/mplpb-nabu-native-34-repair-01-evidence.zip",
+    "evidence_sha256": "069c5a597b7316a078af1abddb579e95851bf567947eee48204a4d2d6023b44d",
+    "integration_prs": [
+      "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/287",
+      "https://github.com/mitchell-d00/B-Tests/pull/17"
+    ],
+    "previous_evidence": "handoff/al/native-contracts-34-01/mplpb-nabu-native-34-evidence.zip",
+    "previous_evidence_sha256": "f3a5e0ebcfbb833df42e50e4808888333d06d2a72fff2c65c763b2406f1ec940",
+    "frozen_protocols": "Original harness/importer/seals byte-preserved; separate minimum-runtime Path backport, never an existing-method override."
   }
 }

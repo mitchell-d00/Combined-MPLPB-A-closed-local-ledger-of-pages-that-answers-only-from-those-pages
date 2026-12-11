@@ -1,6 +1,6 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-10.
+Last reviewed: 2026-12-11.
 
 Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries.
 Each entry keeps its own literal description, retained evidence, and independent entry point.
@@ -165,7 +165,7 @@ named parts unresolved. Conflicts preserve competing source claims. Refusals can
 mean missing evidence **or a reader limitation**; inspect the source when it matters.
 
 Experimental results apply to their tested cases. Detailed measurements, version
-pins and remaining misses live in the [Test Index](docs/TEST_INDEX.md), the
+pins and remaining misses live in the [Test Index](docs/TEST_INDEX.md), [standalone34 native contracts](docs/NATIVE_ACCEPTANCE_34_CROSSWALK.md), the
 authoritative test inventory, and its linked reports. Human onboarding execution
 is still **NOT_RUN**. [Current technical status](docs/CURRENT_STATUS.md)
 

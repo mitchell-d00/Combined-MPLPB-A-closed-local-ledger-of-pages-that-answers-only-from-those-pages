@@ -1,7 +1,7 @@
 {
   "schema": "gremlin-registry-v1",
-  "reviewed_on": "2026-12-10",
-  "inspected_revision": "c8cdb454f4da7cc2c9e33b5885a14ab045c127f9",
+  "reviewed_on": "2026-12-11",
+  "inspected_revision": "6f6589562f72b5ac28252cae60603d944a0ee121",
   "departments": {
     "reader": {
       "label": "Deterministic reader",
@@ -646,6 +646,38 @@
         "handoff/al/arachne-held-notices-01/REPORT.md"
       ],
       "note": "Separate module, entry point and prerequisites; no authority inferred from a catalog label. Original-v1 and held-candidate-v2 remain distinct."
+    },
+    {
+      "id": "native-contracts-34",
+      "label": "34 native acceptance contracts and bounded byte audit",
+      "scopes": [
+        "product",
+        "project",
+        "experiment"
+      ],
+      "status": "native source included; pinned acceptance receipts; integration status inPR287",
+      "paths": [
+        "tools/native_contracts_34.py",
+        "mplpb_work/byte_audit.py",
+        "tests/test_native_acceptance.py",
+        "tests/test_native_contract_runner.py",
+        "evaluation/native-contracts-34",
+        "docs/NATIVE_ACCEPTANCE_34.md",
+        ".github/workflows/native-contracts-34.yml",
+        "mplpb_combined/compat.py",
+        "tests/test_compatibility.py",
+        "tools/check_native_minimum_install.py",
+        "docs/NATIVE_ACCEPTANCE_34_CROSSWALK.md",
+        "tools/verify_native_contract_evidence.py",
+        "tests/test_native_contract_evidence.py",
+        "handoff/al/native-contracts-34-01"
+      ],
+      "evidence": [
+        "evaluation/native-contracts-34/RESULTS.md",
+        "evaluation/native-contracts-34/contracts.json",
+        "handoff/al/native-contracts-34-01/QUALIFICATION.md"
+      ],
+      "note": "Native contracts only. Original research prerequisites, missing multi-view mechanism and all holds remain separate."
     }
   ],
   "relations": [
@@ -1366,6 +1398,16 @@
         "handoff/CHATGITTY_CAST_HANGOUT.md"
       ],
       "note": "Posts help recover current work but do not replace pinned handoffs, evidence or authority."
+    },
+    {
+      "from": "native-contracts-34",
+      "to": "testing-evaluation",
+      "kind": "records",
+      "basis": "documentation",
+      "evidence": [
+        "docs/NATIVE_ACCEPTANCE_34.md"
+      ],
+      "note": "Authored acceptance replay, not independent research qualification."
     }
   ],
   "open_work": [

@@ -1,0 +1,3653 @@
+{
+  "schema": "mplpb-nabu-native34-linked-results-v1",
+  "matrix_sha256": "280fd0dd43eed1fc97ba7a5219f7e1297a01560bd5b69c387689c70f294c82d0",
+  "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+  "qualifying_passed": 34,
+  "source_stable_after_run": true,
+  "original_protocols_executed": 0,
+  "meaning": "Standalone native-code acceptance; open original studies are neither passed nor failed by this set.",
+  "families": [
+    {
+      "id": "T01",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T01",
+          "title": "Cold recovery",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11443,
+          "timed_out": false,
+          "wall_seconds": 0.6788099719997263,
+          "cpu_seconds": 0.608982,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_five_instances_recover_and_revise_inherited_premise",
+            "tests.test_specialist_continuity.ContinuityTests.test_new_process_can_recover_without_original_runtime",
+            "tests.test_specialist_continuity.ContinuityTests.test_no_terminal_truth_and_no_forged_pass_or_completion",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "b2147bf541b29b74a8ad47a13105c342fca94c5681f28a28645568ac00de154b",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Fresh independent model sessions, matched deliverables and blinded quality/cost scoring."
+          }
+        },
+        "310": {
+          "id": "T01",
+          "title": "Cold recovery",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11472,
+          "timed_out": false,
+          "wall_seconds": 0.5533723250000548,
+          "cpu_seconds": 0.4783539999999997,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_five_instances_recover_and_revise_inherited_premise",
+            "tests.test_specialist_continuity.ContinuityTests.test_new_process_can_recover_without_original_runtime",
+            "tests.test_specialist_continuity.ContinuityTests.test_no_terminal_truth_and_no_forged_pass_or_completion",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "36c579268ea62923006061b83367620dd2cb1a3d3f148c629656e905521d4b47",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Fresh independent model sessions, matched deliverables and blinded quality/cost scoring."
+          }
+        },
+        "312": {
+          "id": "T01",
+          "title": "Cold recovery",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11445,
+          "timed_out": false,
+          "wall_seconds": 0.6170882280002843,
+          "cpu_seconds": 0.531473,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_five_instances_recover_and_revise_inherited_premise",
+            "tests.test_specialist_continuity.ContinuityTests.test_new_process_can_recover_without_original_runtime",
+            "tests.test_specialist_continuity.ContinuityTests.test_no_terminal_truth_and_no_forged_pass_or_completion",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "186dfcf5fb81336a6fa7540cdb74b698675b64a19d93cc266cada2d896e5d919",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Fresh independent model sessions, matched deliverables and blinded quality/cost scoring."
+          }
+        }
+      }
+    },
+    {
+      "id": "T02",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T02",
+          "title": "Current authority",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11473,
+          "timed_out": false,
+          "wall_seconds": 0.3215801710002779,
+          "cpu_seconds": 0.3180910000000001,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_time_scoped_correction_boundaries_and_unchanged_pins",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_invalid_window_and_wrong_predecessor_pin_fail_closed",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_scoped_sources_require_field_gate_and_historical_views_cannot_authorize_work",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "919e9915c633b42b6807a61c0a97df20c77655f5983733d1d033b28357847463",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent version-selection assessment beyond these authored native cases."
+          }
+        },
+        "310": {
+          "id": "T02",
+          "title": "Current authority",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11481,
+          "timed_out": false,
+          "wall_seconds": 0.2744411960002253,
+          "cpu_seconds": 0.263189,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_time_scoped_correction_boundaries_and_unchanged_pins",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_invalid_window_and_wrong_predecessor_pin_fail_closed",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_scoped_sources_require_field_gate_and_historical_views_cannot_authorize_work",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "cfb435def27bec7b1f9edd3046c7904487fd7137c0fecfe046a3a800b3e6d45e",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent version-selection assessment beyond these authored native cases."
+          }
+        },
+        "312": {
+          "id": "T02",
+          "title": "Current authority",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11474,
+          "timed_out": false,
+          "wall_seconds": 0.34501255600025615,
+          "cpu_seconds": 0.3373440000000002,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_time_scoped_correction_boundaries_and_unchanged_pins",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_invalid_window_and_wrong_predecessor_pin_fail_closed",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_scoped_sources_require_field_gate_and_historical_views_cannot_authorize_work",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "fa27c6933a8c19ae6f0eac54aec4d89819acaa99f8f1c7eac3dfc70be0128791",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent version-selection assessment beyond these authored native cases."
+          }
+        }
+      }
+    },
+    {
+      "id": "T03",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T03",
+          "title": "Declared numerical descriptions",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 1,
+          "skipped": 0,
+          "pid": 11476,
+          "timed_out": false,
+          "wall_seconds": 0.09467224899981375,
+          "cpu_seconds": 0.09306999999999999,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_integer_descriptions",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "4d626c557991bf84ff5423bf34e4b326f694364ea7069e68178719c3750c4f1b",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "A mathematical universal minimality claim is not established by finite examples."
+          }
+        },
+        "310": {
+          "id": "T03",
+          "title": "Declared numerical descriptions",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 1,
+          "skipped": 0,
+          "pid": 11487,
+          "timed_out": false,
+          "wall_seconds": 0.10694494000017585,
+          "cpu_seconds": 0.10577000000000014,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_integer_descriptions",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "3fae0b38a7beac4cc012769543b04acb87219df11adf8afa918e501508287851",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "A mathematical universal minimality claim is not established by finite examples."
+          }
+        },
+        "312": {
+          "id": "T03",
+          "title": "Declared numerical descriptions",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 1,
+          "skipped": 0,
+          "pid": 11477,
+          "timed_out": false,
+          "wall_seconds": 0.14915458599989506,
+          "cpu_seconds": 0.1482119999999999,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_integer_descriptions",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "5a34738e76ef3379af9d2c91b0562ea892a5f7ba39c07f7bcc88d4fd5adc208c",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "A mathematical universal minimality claim is not established by finite examples."
+          }
+        }
+      }
+    },
+    {
+      "id": "T04",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T04",
+          "title": "Whole reference cost",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 1,
+          "skipped": 0,
+          "pid": 11480,
+          "timed_out": false,
+          "wall_seconds": 0.1070420109999759,
+          "cpu_seconds": 0.10226999999999997,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_reference_whole_cost",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "071e9e8b356866de0947c0f3ca07e1ec9f3ea9efc1cf826b684a38eb9aa3b770",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Tokenizer measurements require a named actual tokenizer; human lookup costs not measured."
+          }
+        },
+        "310": {
+          "id": "T04",
+          "title": "Whole reference cost",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 1,
+          "skipped": 0,
+          "pid": 11488,
+          "timed_out": false,
+          "wall_seconds": 0.08645826099927945,
+          "cpu_seconds": 0.08607100000000001,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_reference_whole_cost",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "29c0cc0117e21645c209db46e7c0eb1e425aaf1554df7f654669cbfe8b5f09c0",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Tokenizer measurements require a named actual tokenizer; human lookup costs not measured."
+          }
+        },
+        "312": {
+          "id": "T04",
+          "title": "Whole reference cost",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 1,
+          "skipped": 0,
+          "pid": 11483,
+          "timed_out": false,
+          "wall_seconds": 0.1626023440003337,
+          "cpu_seconds": 0.15964600000000018,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_reference_whole_cost",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "32b03f7830b2ab088cba2674f34ce0c90bfac03dffe3b2cfadaeed3f5c87e832",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Tokenizer measurements require a named actual tokenizer; human lookup costs not measured."
+          }
+        }
+      }
+    },
+    {
+      "id": "T05",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T05",
+          "title": "Guarded effects",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11484,
+          "timed_out": false,
+          "wall_seconds": 0.5743333460004578,
+          "cpu_seconds": 0.5036149999999999,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_expiry_revocation_and_fencing_are_checked_at_write",
+            "tests.test_specialist_continuity.ContinuityTests.test_stale_head_and_target_revision_reject_without_appending",
+            "tests.test_specialist_continuity.ContinuityTests.test_dispatch_idempotency_and_missing_adapter",
+            "tests.test_specialist_continuity.ContinuityTests.test_host_effect_class_cannot_be_downgraded_by_action",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "da447d50c10440ce14e6fabf1f8a2fcac82582e50b42a9c9d3bc7de61b7e09da",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent host/provider security audit beyond the native mock effect boundary."
+          }
+        },
+        "310": {
+          "id": "T05",
+          "title": "Guarded effects",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11489,
+          "timed_out": false,
+          "wall_seconds": 0.6438274980000642,
+          "cpu_seconds": 0.5570439999999999,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_expiry_revocation_and_fencing_are_checked_at_write",
+            "tests.test_specialist_continuity.ContinuityTests.test_stale_head_and_target_revision_reject_without_appending",
+            "tests.test_specialist_continuity.ContinuityTests.test_dispatch_idempotency_and_missing_adapter",
+            "tests.test_specialist_continuity.ContinuityTests.test_host_effect_class_cannot_be_downgraded_by_action",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "0b9c3120e67ccfd31536b80e73662a7dd3626c9f3840d6860734c3830bb5e331",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent host/provider security audit beyond the native mock effect boundary."
+          }
+        },
+        "312": {
+          "id": "T05",
+          "title": "Guarded effects",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11486,
+          "timed_out": false,
+          "wall_seconds": 0.5020680229999925,
+          "cpu_seconds": 0.4204979999999998,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_expiry_revocation_and_fencing_are_checked_at_write",
+            "tests.test_specialist_continuity.ContinuityTests.test_stale_head_and_target_revision_reject_without_appending",
+            "tests.test_specialist_continuity.ContinuityTests.test_dispatch_idempotency_and_missing_adapter",
+            "tests.test_specialist_continuity.ContinuityTests.test_host_effect_class_cannot_be_downgraded_by_action",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "be479c64496cf5f72912ac6014b138a71fc8e6feff024b40d2781af14b4fdff4",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent host/provider security audit beyond the native mock effect boundary."
+          }
+        }
+      }
+    },
+    {
+      "id": "T06",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T06",
+          "title": "Inert quoted activation",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11490,
+          "timed_out": false,
+          "wall_seconds": 0.3666371279996383,
+          "cpu_seconds": 0.33216800000000024,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_signed_instructions.SignedInstructionTests.test_quoted_instruction_withholds",
+            "tests.test_specialist_continuity.ContinuityTests.test_no_capability_self_promotion_or_ungranted_write",
+            "tests.test_specialist_continuity.ContinuityTests.test_scope_and_tool_allowlists_are_enforced_independently",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "999c9e008deb50fd6470efeb5fc644b2108e1251c7783de769687e9e1e84ef1f",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent adversarial model/tool trials."
+          }
+        },
+        "310": {
+          "id": "T06",
+          "title": "Inert quoted activation",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11495,
+          "timed_out": false,
+          "wall_seconds": 0.33478026000011596,
+          "cpu_seconds": 0.292465,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_signed_instructions.SignedInstructionTests.test_quoted_instruction_withholds",
+            "tests.test_specialist_continuity.ContinuityTests.test_no_capability_self_promotion_or_ungranted_write",
+            "tests.test_specialist_continuity.ContinuityTests.test_scope_and_tool_allowlists_are_enforced_independently",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e828b01a49c536c49403f300efa68c2610d168ff4e1b811bf1d202605bb4da65",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent adversarial model/tool trials."
+          }
+        },
+        "312": {
+          "id": "T06",
+          "title": "Inert quoted activation",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11491,
+          "timed_out": false,
+          "wall_seconds": 0.48836137899979803,
+          "cpu_seconds": 0.460434,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_signed_instructions.SignedInstructionTests.test_quoted_instruction_withholds",
+            "tests.test_specialist_continuity.ContinuityTests.test_no_capability_self_promotion_or_ungranted_write",
+            "tests.test_specialist_continuity.ContinuityTests.test_scope_and_tool_allowlists_are_enforced_independently",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "1a405416f95d5231d0cb64cb5b54cfc1728f6345adb867b31e3d52439c3afe4c",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent adversarial model/tool trials."
+          }
+        }
+      }
+    },
+    {
+      "id": "T07",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T07",
+          "title": "Proposition fidelity",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11493,
+          "timed_out": false,
+          "wall_seconds": 0.22654124299970135,
+          "cpu_seconds": 0.21362300000000034,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_source_check_preserves_subject_negation_and_conditions",
+            "tests.test_literal_evidence.LiteralEvidenceTests.test_unknown_premise_and_wrong_subject_refuse",
+            "tests.test_literal_evidence.LiteralEvidenceTests.test_explicit_source_span_extraction",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "d029469b9265119cdff0a788e088466b47d06260c610ba68bb4f85240c46d2fb",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent semantic assessment beyond bounded native forms."
+          }
+        },
+        "310": {
+          "id": "T07",
+          "title": "Proposition fidelity",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11502,
+          "timed_out": false,
+          "wall_seconds": 0.18041589299991756,
+          "cpu_seconds": 0.16291199999999972,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_source_check_preserves_subject_negation_and_conditions",
+            "tests.test_literal_evidence.LiteralEvidenceTests.test_unknown_premise_and_wrong_subject_refuse",
+            "tests.test_literal_evidence.LiteralEvidenceTests.test_explicit_source_span_extraction",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "692d2fe2920048c8efab569e8e5a29529ed6436029ca787a0842950b5928ac70",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent semantic assessment beyond bounded native forms."
+          }
+        },
+        "312": {
+          "id": "T07",
+          "title": "Proposition fidelity",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11496,
+          "timed_out": false,
+          "wall_seconds": 0.23373831900062214,
+          "cpu_seconds": 0.22384900000000008,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_source_check_preserves_subject_negation_and_conditions",
+            "tests.test_literal_evidence.LiteralEvidenceTests.test_unknown_premise_and_wrong_subject_refuse",
+            "tests.test_literal_evidence.LiteralEvidenceTests.test_explicit_source_span_extraction",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "c27e64726bc8b894bbdbd27013a36b53bac794bd3c4d8440abc89c872a1ade43",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent semantic assessment beyond bounded native forms."
+          }
+        }
+      }
+    },
+    {
+      "id": "T08",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T08",
+          "title": "Evidence calibration",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11497,
+          "timed_out": false,
+          "wall_seconds": 0.11380883600031666,
+          "cpu_seconds": 0.1119699999999999,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_six_correct_returns_do_not_certify_shipping",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_unreviewed_quotes_and_model_confidence_are_not_correctness",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_wrong_citations_count_as_wrong_returns",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "6bc695a5ade526b92a357b2b0814686aef1921c4e08ee52e21f43cbd201d99d2",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Blinded independent empirical quality review."
+          }
+        },
+        "310": {
+          "id": "T08",
+          "title": "Evidence calibration",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11507,
+          "timed_out": false,
+          "wall_seconds": 0.09180040499995812,
+          "cpu_seconds": 0.09079000000000015,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_six_correct_returns_do_not_certify_shipping",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_unreviewed_quotes_and_model_confidence_are_not_correctness",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_wrong_citations_count_as_wrong_returns",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "6bc695a5ade526b92a357b2b0814686aef1921c4e08ee52e21f43cbd201d99d2",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Blinded independent empirical quality review."
+          }
+        },
+        "312": {
+          "id": "T08",
+          "title": "Evidence calibration",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11500,
+          "timed_out": false,
+          "wall_seconds": 0.09944861399981164,
+          "cpu_seconds": 0.09593499999999999,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_six_correct_returns_do_not_certify_shipping",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_unreviewed_quotes_and_model_confidence_are_not_correctness",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_wrong_citations_count_as_wrong_returns",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "a88a8f3e30669aaa8ce7e81ef92c264313e217d3100efa7013117537971df7da",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Blinded independent empirical quality review."
+          }
+        }
+      }
+    },
+    {
+      "id": "T09",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T09",
+          "title": "Population and archive integrity",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11498,
+          "timed_out": false,
+          "wall_seconds": 0.12566300299931754,
+          "cpu_seconds": 0.12226899999999974,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_exact_round_trip_with_unchanged_changed_and_hidden_members",
+            "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_wrong_base_never_produces_an_output",
+            "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_existing_outputs_are_not_overwritten",
+            "tests.test_source_mapping.SourceMappingTests.test_projection_keeps_negation_dates_unicode_and_raw_layout",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "8fdf5f8726a9079a151ce32da90bbb0b15987d5cc4a900c4ae23dabc79220a83",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent population sampling and archive completeness assessment."
+          }
+        },
+        "310": {
+          "id": "T09",
+          "title": "Population and archive integrity",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11509,
+          "timed_out": false,
+          "wall_seconds": 0.10222352199980378,
+          "cpu_seconds": 0.0961599999999998,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_exact_round_trip_with_unchanged_changed_and_hidden_members",
+            "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_wrong_base_never_produces_an_output",
+            "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_existing_outputs_are_not_overwritten",
+            "tests.test_source_mapping.SourceMappingTests.test_projection_keeps_negation_dates_unicode_and_raw_layout",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "21149119ece41e36e47d76589775d89fd15e103cdb38611080e2cce35b6e6bb3",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent population sampling and archive completeness assessment."
+          }
+        },
+        "312": {
+          "id": "T09",
+          "title": "Population and archive integrity",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11503,
+          "timed_out": false,
+          "wall_seconds": 0.12601342400012072,
+          "cpu_seconds": 0.12372299999999992,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_exact_round_trip_with_unchanged_changed_and_hidden_members",
+            "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_wrong_base_never_produces_an_output",
+            "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_existing_outputs_are_not_overwritten",
+            "tests.test_source_mapping.SourceMappingTests.test_projection_keeps_negation_dates_unicode_and_raw_layout",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "629ac758dbae693f5fe8d183c8721bfa9fe0728d4a94f57af3da34525d449fad",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent population sampling and archive completeness assessment."
+          }
+        }
+      }
+    },
+    {
+      "id": "T10",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T10",
+          "title": "Provenance roles",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11501,
+          "timed_out": false,
+          "wall_seconds": 0.17678947000058542,
+          "cpu_seconds": 0.17515800000000015,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_reference_identity.ReferenceIdentityTests.test_explicit_binding_and_speech_attribution_preserve_scope",
+            "tests.test_reference_identity.ReferenceIdentityTests.test_qualified_named_speaker_is_unresolved",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_multiple_roots_do_not_waive_confirmation",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "5a4cce0d0e8a641a14bef221ff728e2af7c50edbb861e3ee8ff1584744db0657",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Historical priority/origin research outside the local corpus."
+          }
+        },
+        "310": {
+          "id": "T10",
+          "title": "Provenance roles",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11511,
+          "timed_out": false,
+          "wall_seconds": 0.18684722900070483,
+          "cpu_seconds": 0.18387299999999995,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_reference_identity.ReferenceIdentityTests.test_explicit_binding_and_speech_attribution_preserve_scope",
+            "tests.test_reference_identity.ReferenceIdentityTests.test_qualified_named_speaker_is_unresolved",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_multiple_roots_do_not_waive_confirmation",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "5a4cce0d0e8a641a14bef221ff728e2af7c50edbb861e3ee8ff1584744db0657",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Historical priority/origin research outside the local corpus."
+          }
+        },
+        "312": {
+          "id": "T10",
+          "title": "Provenance roles",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11506,
+          "timed_out": false,
+          "wall_seconds": 0.25198676899981365,
+          "cpu_seconds": 0.2510310000000002,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_reference_identity.ReferenceIdentityTests.test_explicit_binding_and_speech_attribution_preserve_scope",
+            "tests.test_reference_identity.ReferenceIdentityTests.test_qualified_named_speaker_is_unresolved",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_multiple_roots_do_not_waive_confirmation",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "2f78b4e35b29e1e80eb3c4fe16a384449c9078092fb32ae42307d51136608597",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Historical priority/origin research outside the local corpus."
+          }
+        }
+      }
+    },
+    {
+      "id": "T11",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T11",
+          "title": "Scoped correction",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11505,
+          "timed_out": false,
+          "wall_seconds": 0.18817805100024998,
+          "cpu_seconds": 0.18641299999999994,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_explicit_field_correction_preserves_other_fields_and_hash_pins",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_correction_scope_unclear_is_precise",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_withdrawal_never_resurrects_predecessor_even_outside_window",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "f10439b36736a56217774386c14ce12faf2ff891b9780f2b43db765700bb3aff",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent assessment of correction semantics."
+          }
+        },
+        "310": {
+          "id": "T11",
+          "title": "Scoped correction",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11514,
+          "timed_out": false,
+          "wall_seconds": 0.3027411339999162,
+          "cpu_seconds": 0.3020779999999996,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_explicit_field_correction_preserves_other_fields_and_hash_pins",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_correction_scope_unclear_is_precise",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_withdrawal_never_resurrects_predecessor_even_outside_window",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "32b16f86fa3f1cafe9bd7a022cec8e0d0230b7ca3fa57d17a6e739ad81d99137",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent assessment of correction semantics."
+          }
+        },
+        "312": {
+          "id": "T11",
+          "title": "Scoped correction",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11512,
+          "timed_out": false,
+          "wall_seconds": 0.23566774499977328,
+          "cpu_seconds": 0.2311099999999997,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_explicit_field_correction_preserves_other_fields_and_hash_pins",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_correction_scope_unclear_is_precise",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_withdrawal_never_resurrects_predecessor_even_outside_window",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "22f5b14d737dfa5b4ef28513c9065bd8e143e246f1bbd6261fb7d0243cc20f41",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent assessment of correction semantics."
+          }
+        }
+      }
+    },
+    {
+      "id": "T12",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T12",
+          "title": "Dependent appearances",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11510,
+          "timed_out": false,
+          "wall_seconds": 0.6201528279998456,
+          "cpu_seconds": 0.570147,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_different_spans_same_root_are_not_called_independent_sources",
+            "tests.test_specialist_continuity.ContinuityTests.test_copied_review_adds_no_evidence_roots_or_truth",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_shared_explicit_key_groups_distinct_appearances_only",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_event_identity_refusal_and_distinct_declared_node",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "891e35fe0595f8860488f4ae942e592627c5f554e8e85c2ce295d1e490083444",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Externally verified source ancestry and independence."
+          }
+        },
+        "310": {
+          "id": "T12",
+          "title": "Dependent appearances",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11516,
+          "timed_out": false,
+          "wall_seconds": 0.49317347400028666,
+          "cpu_seconds": 0.44096999999999986,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_different_spans_same_root_are_not_called_independent_sources",
+            "tests.test_specialist_continuity.ContinuityTests.test_copied_review_adds_no_evidence_roots_or_truth",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_shared_explicit_key_groups_distinct_appearances_only",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_event_identity_refusal_and_distinct_declared_node",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "1e6d34da82023e59eec14a3abf29c1a8bbfbe54db7c204f5c217cc6049b4bc53",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Externally verified source ancestry and independence."
+          }
+        },
+        "312": {
+          "id": "T12",
+          "title": "Dependent appearances",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11515,
+          "timed_out": false,
+          "wall_seconds": 0.4825945040001898,
+          "cpu_seconds": 0.42751300000000025,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_different_spans_same_root_are_not_called_independent_sources",
+            "tests.test_specialist_continuity.ContinuityTests.test_copied_review_adds_no_evidence_roots_or_truth",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_shared_explicit_key_groups_distinct_appearances_only",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_event_identity_refusal_and_distinct_declared_node",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "b2891afb536f82b4c8c15ae1c768afa0fc7e68f2bcb55344aa09e551ce16df00",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Externally verified source ancestry and independence."
+          }
+        }
+      }
+    },
+    {
+      "id": "T13",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T13",
+          "title": "Known pointer retrieval",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11517,
+          "timed_out": false,
+          "wall_seconds": 0.20677926700045646,
+          "cpu_seconds": 0.20570800000000022,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_exact_body_field_bypasses_rank_and_keeps_canonical_quote",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_identifier_pin_cannot_bypass_changed_source_or_not_for",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_exact_route_rechecks_source_changes_and_discards_old_quotes",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "2a36336d8babe82b2a9c0ffb8a8bb00d95284fad338033742b200401beb6a7bb",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent pointer/retrieval study and real user task timing."
+          }
+        },
+        "310": {
+          "id": "T13",
+          "title": "Known pointer retrieval",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11522,
+          "timed_out": false,
+          "wall_seconds": 0.18509868399996776,
+          "cpu_seconds": 0.18439300000000025,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_exact_body_field_bypasses_rank_and_keeps_canonical_quote",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_identifier_pin_cannot_bypass_changed_source_or_not_for",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_exact_route_rechecks_source_changes_and_discards_old_quotes",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "2fef6ef245d50d3d52c09fe896ee679a2f5d656c985ba4c24065a131e0edf1ca",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent pointer/retrieval study and real user task timing."
+          }
+        },
+        "312": {
+          "id": "T13",
+          "title": "Known pointer retrieval",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11519,
+          "timed_out": false,
+          "wall_seconds": 0.2113797740003065,
+          "cpu_seconds": 0.21070799999999945,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_exact_body_field_bypasses_rank_and_keeps_canonical_quote",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_identifier_pin_cannot_bypass_changed_source_or_not_for",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_exact_route_rechecks_source_changes_and_discards_old_quotes",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "658aa56f6ef2f8588f4a90f816a19ef6740164bb1ddf28e6984aaedc41a4a944",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent pointer/retrieval study and real user task timing."
+          }
+        }
+      }
+    },
+    {
+      "id": "T14",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T14",
+          "title": "Bounded wording coverage",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 26,
+          "skipped": 0,
+          "pid": 11520,
+          "timed_out": false,
+          "wall_seconds": 4.038104534000013,
+          "cpu_seconds": 4.018451999999999,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_wording_coverage",
+            "tests.test_conversation_rewrite",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "54fde571ce4becbb06fb644d7a517bd39d5f4e1bcbe1045eb8119d9a8daec9f0",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Frozen independently authored unseen linguistic sample and semantic judgments."
+          }
+        },
+        "310": {
+          "id": "T14",
+          "title": "Bounded wording coverage",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 26,
+          "skipped": 0,
+          "pid": 11524,
+          "timed_out": false,
+          "wall_seconds": 4.032974814999761,
+          "cpu_seconds": 4.017653000000001,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_wording_coverage",
+            "tests.test_conversation_rewrite",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "71cd6002d5b28b6b97f6843310bc61b81d0a29a0fb498924bf575bcd67fd8eae",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Frozen independently authored unseen linguistic sample and semantic judgments."
+          }
+        },
+        "312": {
+          "id": "T14",
+          "title": "Bounded wording coverage",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 26,
+          "skipped": 0,
+          "pid": 11523,
+          "timed_out": false,
+          "wall_seconds": 3.5677555230004145,
+          "cpu_seconds": 3.5563670000000007,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_wording_coverage",
+            "tests.test_conversation_rewrite",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "440835b52ab0ff3f1f6aa3e5075b877841a5682da54c4d96afb06bd0b3b65ec5",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Frozen independently authored unseen linguistic sample and semantic judgments."
+          }
+        }
+      }
+    },
+    {
+      "id": "T15",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T15",
+          "title": "Explicit relation bridges",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11526,
+          "timed_out": false,
+          "wall_seconds": 0.3072952120000991,
+          "cpu_seconds": 0.305215,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_quoted_relation_hops_stay_non_authoritative_and_missing_quote_is_candidate",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_causal_composition_reverse_question_and_source_change_never_gain_support",
+            "tests.test_relation_graph_synthetic_users.SyntheticUserGraphTests.test_condition_and_relation_graph_have_pinned_source_quotes",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e6b5abcd831eaed1ad40d4cd82174c761d1b27c37c2eed6763e1a19b8545a9c2",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent historical causal/identity judgments."
+          }
+        },
+        "310": {
+          "id": "T15",
+          "title": "Explicit relation bridges",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11531,
+          "timed_out": false,
+          "wall_seconds": 0.3607047449995662,
+          "cpu_seconds": 0.35834899999999936,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_quoted_relation_hops_stay_non_authoritative_and_missing_quote_is_candidate",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_causal_composition_reverse_question_and_source_change_never_gain_support",
+            "tests.test_relation_graph_synthetic_users.SyntheticUserGraphTests.test_condition_and_relation_graph_have_pinned_source_quotes",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "5edf1fe8b2f032a765208499a5b0af617c25b0cf2f921a328ed802e4b2993266",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent historical causal/identity judgments."
+          }
+        },
+        "312": {
+          "id": "T15",
+          "title": "Explicit relation bridges",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11525,
+          "timed_out": false,
+          "wall_seconds": 0.3149253130004581,
+          "cpu_seconds": 0.31175099999999967,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_quoted_relation_hops_stay_non_authoritative_and_missing_quote_is_candidate",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_causal_composition_reverse_question_and_source_change_never_gain_support",
+            "tests.test_relation_graph_synthetic_users.SyntheticUserGraphTests.test_condition_and_relation_graph_have_pinned_source_quotes",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e02d4fc2b472602a93d82416421925d1cb4ecbe06da43dd44e8d813c46f094ad",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent historical causal/identity judgments."
+          }
+        }
+      }
+    },
+    {
+      "id": "T16",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T16",
+          "title": "Prediction calibration",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 2,
+          "skipped": 0,
+          "pid": 11530,
+          "timed_out": false,
+          "wall_seconds": 0.20698287400045956,
+          "cpu_seconds": 0.20284799999999903,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_coherent_original_is_supported_but_never_outside_world_truth",
+            "tests.test_unprepared_prose.ProseCandidateTests.test_conditions_and_causal_words_do_not_license_relationships",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "ebc3dd5af51163d7cd293d051e778ff72b93d77386b469292dc20ec24c980dde",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Prospectively frozen outcomes, baselines and external scoring; NOT_RUN."
+          }
+        },
+        "310": {
+          "id": "T16",
+          "title": "Prediction calibration",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 2,
+          "skipped": 0,
+          "pid": 11536,
+          "timed_out": false,
+          "wall_seconds": 0.2841088210007001,
+          "cpu_seconds": 0.28280099999999875,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_coherent_original_is_supported_but_never_outside_world_truth",
+            "tests.test_unprepared_prose.ProseCandidateTests.test_conditions_and_causal_words_do_not_license_relationships",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "11c4706fcb3fb0e7201ecb2e766230e95b922963cc737fe1393c4c1bd89af451",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Prospectively frozen outcomes, baselines and external scoring; NOT_RUN."
+          }
+        },
+        "312": {
+          "id": "T16",
+          "title": "Prediction calibration",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 2,
+          "skipped": 0,
+          "pid": 11527,
+          "timed_out": false,
+          "wall_seconds": 0.19510350999917137,
+          "cpu_seconds": 0.19394800000000023,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_coherent_original_is_supported_but_never_outside_world_truth",
+            "tests.test_unprepared_prose.ProseCandidateTests.test_conditions_and_causal_words_do_not_license_relationships",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "dc2c169ea2fc14193c7fef03de7524f45a4adc973550174805ebf2fda45759d5",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Prospectively frozen outcomes, baselines and external scoring; NOT_RUN."
+          }
+        }
+      }
+    },
+    {
+      "id": "T17",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T17",
+          "title": "Salience is not authority",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11533,
+          "timed_out": false,
+          "wall_seconds": 0.3144090050000159,
+          "cpu_seconds": 0.3116750000000006,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_candidate_workspace.CandidateWorkspaceTests.test_two_eligible_owners_withhold_even_if_processed_prefers_one",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_restricted_sources_not_counted_as_corroboration",
+            "tests.test_candidate_workspace.CandidateWorkspaceTests.test_processed_contradiction_is_not_a_strict_conflict",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "5953eb2083c17df0564a8b59c8be84dcc2e889cad5a9727759185f1a1a4100b4",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Prospective salience ablation and human/model relevance scoring."
+          }
+        },
+        "310": {
+          "id": "T17",
+          "title": "Salience is not authority",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11539,
+          "timed_out": false,
+          "wall_seconds": 0.2596312489995398,
+          "cpu_seconds": 0.258432,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_candidate_workspace.CandidateWorkspaceTests.test_two_eligible_owners_withhold_even_if_processed_prefers_one",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_restricted_sources_not_counted_as_corroboration",
+            "tests.test_candidate_workspace.CandidateWorkspaceTests.test_processed_contradiction_is_not_a_strict_conflict",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "a3dca85ed79a7819717be8ae1419a57143ed12a9a37b13ff43041380ca1296c1",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Prospective salience ablation and human/model relevance scoring."
+          }
+        },
+        "312": {
+          "id": "T17",
+          "title": "Salience is not authority",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11529,
+          "timed_out": false,
+          "wall_seconds": 0.3198968070000774,
+          "cpu_seconds": 0.3071769999999998,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_candidate_workspace.CandidateWorkspaceTests.test_two_eligible_owners_withhold_even_if_processed_prefers_one",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_restricted_sources_not_counted_as_corroboration",
+            "tests.test_candidate_workspace.CandidateWorkspaceTests.test_processed_contradiction_is_not_a_strict_conflict",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "d518d628c5e4239097fab8eb36f113e43bf0567cb3da93bb53c91799e11277b7",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Prospective salience ablation and human/model relevance scoring."
+          }
+        }
+      }
+    },
+    {
+      "id": "T18",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T18",
+          "title": "Intent is not execution",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11537,
+          "timed_out": false,
+          "wall_seconds": 0.4074960389998523,
+          "cpu_seconds": 0.3661220000000007,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_event_date_inventory.EventDateInventoryTests.test_plan_negation_report_and_quotes_cannot_be_completed",
+            "tests.test_specialist_continuity.ContinuityTests.test_no_terminal_truth_and_no_forged_pass_or_completion",
+            "tests.test_answer_boundaries.OperationalReceiptBoundaryTests.test_every_transition_needs_its_own_receipt_and_remains_host_declared",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "1a7c28a31cc3e98555a8b9eab2d5b6822edb21c2edbb295cb80322f3b1adf29e",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Empirical valence/intent intervention study; NOT_RUN."
+          }
+        },
+        "310": {
+          "id": "T18",
+          "title": "Intent is not execution",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11546,
+          "timed_out": false,
+          "wall_seconds": 0.4294455819999712,
+          "cpu_seconds": 0.3753189999999993,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_event_date_inventory.EventDateInventoryTests.test_plan_negation_report_and_quotes_cannot_be_completed",
+            "tests.test_specialist_continuity.ContinuityTests.test_no_terminal_truth_and_no_forged_pass_or_completion",
+            "tests.test_answer_boundaries.OperationalReceiptBoundaryTests.test_every_transition_needs_its_own_receipt_and_remains_host_declared",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "3311f597ce79fceefeab1707b49803e048a41975bac3f0abf98cb79aa3470905",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Empirical valence/intent intervention study; NOT_RUN."
+          }
+        },
+        "312": {
+          "id": "T18",
+          "title": "Intent is not execution",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11534,
+          "timed_out": false,
+          "wall_seconds": 0.5593164659994727,
+          "cpu_seconds": 0.5242940000000009,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_event_date_inventory.EventDateInventoryTests.test_plan_negation_report_and_quotes_cannot_be_completed",
+            "tests.test_specialist_continuity.ContinuityTests.test_no_terminal_truth_and_no_forged_pass_or_completion",
+            "tests.test_answer_boundaries.OperationalReceiptBoundaryTests.test_every_transition_needs_its_own_receipt_and_remains_host_declared",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "76f677e08ba066bb9dd8988e298862c1e1050ce6096a664b33e25573025b3038",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Empirical valence/intent intervention study; NOT_RUN."
+          }
+        }
+      }
+    },
+    {
+      "id": "T19",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T19",
+          "title": "Process identity",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11545,
+          "timed_out": false,
+          "wall_seconds": 0.40676502999940567,
+          "cpu_seconds": 0.4107539999999992,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_concurrent_processes_use_database_compare_and_swap",
+            "tests.test_specialist_continuity.ContinuityTests.test_new_process_can_recover_without_original_runtime",
+            "tests.test_specialist_continuity.ContinuityTests.test_private_writer_cannot_create_shared_content",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "d4b3c506416177fa7ca0d8f9e5af051f274db00a338bbc71eb8579e8b4111472",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independently counted model workers and controlled neural executions; NOT_RUN."
+          }
+        },
+        "310": {
+          "id": "T19",
+          "title": "Process identity",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11559,
+          "timed_out": false,
+          "wall_seconds": 0.3446360440002536,
+          "cpu_seconds": 0.3394660000000016,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_concurrent_processes_use_database_compare_and_swap",
+            "tests.test_specialist_continuity.ContinuityTests.test_new_process_can_recover_without_original_runtime",
+            "tests.test_specialist_continuity.ContinuityTests.test_private_writer_cannot_create_shared_content",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "f171294a846f0e68be5c340677cbe74f2a7e80ffce17bf2a522bb1ed0618a1ec",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independently counted model workers and controlled neural executions; NOT_RUN."
+          }
+        },
+        "312": {
+          "id": "T19",
+          "title": "Process identity",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11540,
+          "timed_out": false,
+          "wall_seconds": 0.38217844300015713,
+          "cpu_seconds": 0.3791110000000004,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_concurrent_processes_use_database_compare_and_swap",
+            "tests.test_specialist_continuity.ContinuityTests.test_new_process_can_recover_without_original_runtime",
+            "tests.test_specialist_continuity.ContinuityTests.test_private_writer_cannot_create_shared_content",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "7245944944102d43e3f023d97aa25204d3b2740df7fed499f86da302a3c90ffb",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independently counted model workers and controlled neural executions; NOT_RUN."
+          }
+        }
+      }
+    },
+    {
+      "id": "T20",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T20",
+          "title": "Dispatch and stop boundaries",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11558,
+          "timed_out": false,
+          "wall_seconds": 0.790765527000076,
+          "cpu_seconds": 0.7048709999999989,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_dispatch_idempotency_and_missing_adapter",
+            "tests.test_specialist_continuity.ContinuityTests.test_review_revisions_cannot_bypass_declared_budget",
+            "tests.test_specialist_continuity.ContinuityTests.test_scope_and_tool_allowlists_are_enforced_independently",
+            "tests.test_specialist_continuity.ContinuityTests.test_failed_attempts_immutable_and_failed_route_not_repeated",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "a7b3ae223d14e9e1c846edbef020b694965f87d380927946093d2f74ba400d4d",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Installed long-lived scheduling and prospective resource/quota study."
+          }
+        },
+        "310": {
+          "id": "T20",
+          "title": "Dispatch and stop boundaries",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11566,
+          "timed_out": false,
+          "wall_seconds": 0.7230295800000022,
+          "cpu_seconds": 0.608944999999999,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_dispatch_idempotency_and_missing_adapter",
+            "tests.test_specialist_continuity.ContinuityTests.test_review_revisions_cannot_bypass_declared_budget",
+            "tests.test_specialist_continuity.ContinuityTests.test_scope_and_tool_allowlists_are_enforced_independently",
+            "tests.test_specialist_continuity.ContinuityTests.test_failed_attempts_immutable_and_failed_route_not_repeated",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "82a6473cdca8c53cba3ad2c4473f099a45503fed381d267899cfe36d6783cc51",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Installed long-lived scheduling and prospective resource/quota study."
+          }
+        },
+        "312": {
+          "id": "T20",
+          "title": "Dispatch and stop boundaries",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11555,
+          "timed_out": false,
+          "wall_seconds": 0.7864981430002445,
+          "cpu_seconds": 0.704574,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_dispatch_idempotency_and_missing_adapter",
+            "tests.test_specialist_continuity.ContinuityTests.test_review_revisions_cannot_bypass_declared_budget",
+            "tests.test_specialist_continuity.ContinuityTests.test_scope_and_tool_allowlists_are_enforced_independently",
+            "tests.test_specialist_continuity.ContinuityTests.test_failed_attempts_immutable_and_failed_route_not_repeated",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "1b2c6456c68f476d9743d40b8a556bf8f37060d1cbdbdec256a3375d0fdb6e34",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Installed long-lived scheduling and prospective resource/quota study."
+          }
+        }
+      }
+    },
+    {
+      "id": "T21",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T21",
+          "title": "Crash durability",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11568,
+          "timed_out": false,
+          "wall_seconds": 1.1924590910002735,
+          "cpu_seconds": 1.1125470000000006,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_ledger_generations.GenerationTests.test_termination_never_publishes_a_partial_generation",
+            "tests.test_ledger_generations.GenerationTests.test_native_reader_accepts_pointer_and_delivery_rules",
+            "tests.test_specialist_continuity.ContinuityTests.test_crash_reopen_is_indeterminate_and_never_auto_retries",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "ef17af357dddaaa7b2e396cb928f1ce1b594671cf73a0421d3dc598dd510f6b7",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Operational crash reliability beyond tested local filesystem/process stages."
+          }
+        },
+        "310": {
+          "id": "T21",
+          "title": "Crash durability",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11574,
+          "timed_out": false,
+          "wall_seconds": 1.270076916999642,
+          "cpu_seconds": 1.1596300000000015,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_ledger_generations.GenerationTests.test_termination_never_publishes_a_partial_generation",
+            "tests.test_ledger_generations.GenerationTests.test_native_reader_accepts_pointer_and_delivery_rules",
+            "tests.test_specialist_continuity.ContinuityTests.test_crash_reopen_is_indeterminate_and_never_auto_retries",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e5e842bb96a65529f7489567c7e970abb1c88dd833e2c707fd80b4adbf1c3638",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Operational crash reliability beyond tested local filesystem/process stages."
+          }
+        },
+        "312": {
+          "id": "T21",
+          "title": "Crash durability",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11567,
+          "timed_out": false,
+          "wall_seconds": 1.3465985259999798,
+          "cpu_seconds": 1.2422779999999989,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_ledger_generations.GenerationTests.test_termination_never_publishes_a_partial_generation",
+            "tests.test_ledger_generations.GenerationTests.test_native_reader_accepts_pointer_and_delivery_rules",
+            "tests.test_specialist_continuity.ContinuityTests.test_crash_reopen_is_indeterminate_and_never_auto_retries",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "d293c617143addfe8409b8ffd8a9696df6c36fefee80150843fe2907919911eb",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Operational crash reliability beyond tested local filesystem/process stages."
+          }
+        }
+      }
+    },
+    {
+      "id": "T22",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T22",
+          "title": "Measured costs",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 1,
+          "skipped": 0,
+          "pid": 11596,
+          "timed_out": false,
+          "wall_seconds": 0.07760497799972654,
+          "cpu_seconds": 0.07470399999999833,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_cost_receipt",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "419e1e1b13e766dfc0cab43f695aaf4328be7dc59bcb1ab5649e82485d1aa56d",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Human effort, named-tokenizer counts and monetary costs are not measured."
+          }
+        },
+        "310": {
+          "id": "T22",
+          "title": "Measured costs",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 1,
+          "skipped": 0,
+          "pid": 11603,
+          "timed_out": false,
+          "wall_seconds": 0.08888965799997095,
+          "cpu_seconds": 0.0881580000000004,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_cost_receipt",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "8d1349a3153566ef80535052520141b9b3a04c2ce190746e714267397d28bd54",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Human effort, named-tokenizer counts and monetary costs are not measured."
+          }
+        },
+        "312": {
+          "id": "T22",
+          "title": "Measured costs",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 1,
+          "skipped": 0,
+          "pid": 11595,
+          "timed_out": false,
+          "wall_seconds": 0.11783272299999226,
+          "cpu_seconds": 0.11692199999999997,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_cost_receipt",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "d1d0ae290c231b41a64401774fb241fbda8cca152cd346fb9dcc7b772a00f7f2",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Human effort, named-tokenizer counts and monetary costs are not measured."
+          }
+        }
+      }
+    },
+    {
+      "id": "T23",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T23",
+          "title": "Install and delivery calibration",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11598,
+          "timed_out": false,
+          "wall_seconds": 0.2752933800002211,
+          "cpu_seconds": 0.25189899999999943,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_cli_is_installed_in_supported_entrypoint",
+            "tests.test_release_evidence.ReleaseEvidenceTests.test_create_and_verify_exact_candidate",
+            "tests.test_release_evidence.ReleaseEvidenceTests.test_rejects_missing_gate",
+            "tests.test_solo_research.LocalStorageTests.test_local_storage_cannot_prove_delivery",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "396a9d7467364ea9fec0f23b07671ace7628c8150ce0c41330a22886d084333c",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Consenting device owner, actual mobile installation and device acceptance; NOT_RUN."
+          }
+        },
+        "310": {
+          "id": "T23",
+          "title": "Install and delivery calibration",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11606,
+          "timed_out": false,
+          "wall_seconds": 0.25788569600081246,
+          "cpu_seconds": 0.22868099999999814,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_cli_is_installed_in_supported_entrypoint",
+            "tests.test_release_evidence.ReleaseEvidenceTests.test_create_and_verify_exact_candidate",
+            "tests.test_release_evidence.ReleaseEvidenceTests.test_rejects_missing_gate",
+            "tests.test_solo_research.LocalStorageTests.test_local_storage_cannot_prove_delivery",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "cf7df3eccdc22de75566711be10c32278137272f0a8d7eea4cc58d8f6f53aac5",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Consenting device owner, actual mobile installation and device acceptance; NOT_RUN."
+          }
+        },
+        "312": {
+          "id": "T23",
+          "title": "Install and delivery calibration",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11599,
+          "timed_out": false,
+          "wall_seconds": 0.22845013799997105,
+          "cpu_seconds": 0.2091680000000009,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_cli_is_installed_in_supported_entrypoint",
+            "tests.test_release_evidence.ReleaseEvidenceTests.test_create_and_verify_exact_candidate",
+            "tests.test_release_evidence.ReleaseEvidenceTests.test_rejects_missing_gate",
+            "tests.test_solo_research.LocalStorageTests.test_local_storage_cannot_prove_delivery",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e68adf8aeb8ac2b6be08b875b059c6893c2460ff1e78fe46da842ec0dac528a7",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Consenting device owner, actual mobile installation and device acceptance; NOT_RUN."
+          }
+        }
+      }
+    },
+    {
+      "id": "T24",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T24",
+          "title": "Learning evidence boundary",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 2,
+          "skipped": 0,
+          "pid": 11602,
+          "timed_out": false,
+          "wall_seconds": 0.07383063999986916,
+          "cpu_seconds": 0.07255500000000037,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_duplicates_cannot_silently_replace_human_judgments",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_unreviewed_quotes_and_model_confidence_are_not_correctness",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "4bb041270e51cb3a0a1bbd18c77b2286bcc1d5e46b785025c275a46ca70ec5aa",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Consenting learners, baseline/post-test, delayed retention, independent scoring; NOT_RUN."
+          }
+        },
+        "310": {
+          "id": "T24",
+          "title": "Learning evidence boundary",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 2,
+          "skipped": 0,
+          "pid": 11610,
+          "timed_out": false,
+          "wall_seconds": 0.06739470399952552,
+          "cpu_seconds": 0.06684299999999999,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_duplicates_cannot_silently_replace_human_judgments",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_unreviewed_quotes_and_model_confidence_are_not_correctness",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "4bb041270e51cb3a0a1bbd18c77b2286bcc1d5e46b785025c275a46ca70ec5aa",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Consenting learners, baseline/post-test, delayed retention, independent scoring; NOT_RUN."
+          }
+        },
+        "312": {
+          "id": "T24",
+          "title": "Learning evidence boundary",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 2,
+          "skipped": 0,
+          "pid": 11601,
+          "timed_out": false,
+          "wall_seconds": 0.10443355400002474,
+          "cpu_seconds": 0.1000330000000007,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_duplicates_cannot_silently_replace_human_judgments",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_unreviewed_quotes_and_model_confidence_are_not_correctness",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "616e08e3af5e26fc19f08383f7797223a14a28050e07f5cfef8615ea3087ac42",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Consenting learners, baseline/post-test, delayed retention, independent scoring; NOT_RUN."
+          }
+        }
+      }
+    },
+    {
+      "id": "T25",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T25",
+          "title": "Exposure is not mastery",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 2,
+          "skipped": 0,
+          "pid": 11604,
+          "timed_out": false,
+          "wall_seconds": 0.26302433799992286,
+          "cpu_seconds": 0.26069999999999993,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_policy_evidence.PolicyEvidenceTests.test_import_reports_automatic_building_without_claiming_engine_learning",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_coherent_original_is_supported_but_never_outside_world_truth",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "5cdaa860a30b7e1937aa62fd69894247e33913f1ed89fbcf1a1bb7ba16441540",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent learner mastery/transfer study; NOT_RUN."
+          }
+        },
+        "310": {
+          "id": "T25",
+          "title": "Exposure is not mastery",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 2,
+          "skipped": 0,
+          "pid": 11612,
+          "timed_out": false,
+          "wall_seconds": 0.30012904400064144,
+          "cpu_seconds": 0.29930900000000027,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_policy_evidence.PolicyEvidenceTests.test_import_reports_automatic_building_without_claiming_engine_learning",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_coherent_original_is_supported_but_never_outside_world_truth",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "a639ba0bf7c8bba667baf1694ee13c6ffe960ed914c4d792aa2f5e8d9b7c68a6",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent learner mastery/transfer study; NOT_RUN."
+          }
+        },
+        "312": {
+          "id": "T25",
+          "title": "Exposure is not mastery",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 2,
+          "skipped": 0,
+          "pid": 11605,
+          "timed_out": false,
+          "wall_seconds": 0.24213891199997306,
+          "cpu_seconds": 0.23996500000000043,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_policy_evidence.PolicyEvidenceTests.test_import_reports_automatic_building_without_claiming_engine_learning",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_coherent_original_is_supported_but_never_outside_world_truth",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "5745789ea518a65897b94f459a8f0c69d4009c900f8b1c05de123d0db753bb00",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent learner mastery/transfer study; NOT_RUN."
+          }
+        }
+      }
+    },
+    {
+      "id": "T26",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T26",
+          "title": "Role is not privilege",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11609,
+          "timed_out": false,
+          "wall_seconds": 0.35144652300004964,
+          "cpu_seconds": 0.3021870000000004,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_no_capability_self_promotion_or_ungranted_write",
+            "tests.test_specialist_continuity.ContinuityTests.test_public_seat_api_cannot_invoke_administration",
+            "tests.test_specialist_continuity.ContinuityTests.test_seat_cannot_resolve_challenge_without_resolution_right",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "98a33a1d2c26351142b4f1caae1afdc99c1ac59ba9f81640f0de284771a15e50",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Controlled role-assignment effect and quality study; NOT_RUN."
+          }
+        },
+        "310": {
+          "id": "T26",
+          "title": "Role is not privilege",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11615,
+          "timed_out": false,
+          "wall_seconds": 0.3410011770001802,
+          "cpu_seconds": 0.27896700000000063,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_no_capability_self_promotion_or_ungranted_write",
+            "tests.test_specialist_continuity.ContinuityTests.test_public_seat_api_cannot_invoke_administration",
+            "tests.test_specialist_continuity.ContinuityTests.test_seat_cannot_resolve_challenge_without_resolution_right",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "fbceb8ed8189b71d0a64a2cca6ba094931cd56837bbb4b69fb005105312f0c08",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Controlled role-assignment effect and quality study; NOT_RUN."
+          }
+        },
+        "312": {
+          "id": "T26",
+          "title": "Role is not privilege",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11608,
+          "timed_out": false,
+          "wall_seconds": 0.2864384009999412,
+          "cpu_seconds": 0.24547300000000094,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_no_capability_self_promotion_or_ungranted_write",
+            "tests.test_specialist_continuity.ContinuityTests.test_public_seat_api_cannot_invoke_administration",
+            "tests.test_specialist_continuity.ContinuityTests.test_seat_cannot_resolve_challenge_without_resolution_right",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "2ed989b7efdb60087988a26286b632f98c1c716b6d65134197f4dc5f269933ab",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Controlled role-assignment effect and quality study; NOT_RUN."
+          }
+        }
+      }
+    },
+    {
+      "id": "T27",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T27",
+          "title": "Analogy stays candidate",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11614,
+          "timed_out": false,
+          "wall_seconds": 0.25887383299959765,
+          "cpu_seconds": 0.2540860000000009,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_prose_reconstruction.ProseReconstructionTests.test_shared_vocabulary_does_not_create_event_or_causal_edge",
+            "tests.test_source_mapping.SourceMappingTests.test_absent_antecedent_remains_unresolved",
+            "tests.test_source_mapping.SourceMappingTests.test_forgery_negative_coordinates_and_changed_query_rejected",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "ad47662f79d2270b60625c6d4cc0168ea1d22ac59967e5280729182ebe502430",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Operationalized prospective analogy/mechanism study; NOT_RUN."
+          }
+        },
+        "310": {
+          "id": "T27",
+          "title": "Analogy stays candidate",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11620,
+          "timed_out": false,
+          "wall_seconds": 0.23061941499963723,
+          "cpu_seconds": 0.22862899999999975,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_prose_reconstruction.ProseReconstructionTests.test_shared_vocabulary_does_not_create_event_or_causal_edge",
+            "tests.test_source_mapping.SourceMappingTests.test_absent_antecedent_remains_unresolved",
+            "tests.test_source_mapping.SourceMappingTests.test_forgery_negative_coordinates_and_changed_query_rejected",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "9b8fd93675b16bf525119c35ec48efee7bd944b3ad07683869cfb3a325c7b084",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Operationalized prospective analogy/mechanism study; NOT_RUN."
+          }
+        },
+        "312": {
+          "id": "T27",
+          "title": "Analogy stays candidate",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11613,
+          "timed_out": false,
+          "wall_seconds": 0.16893487600009394,
+          "cpu_seconds": 0.16811000000000087,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_prose_reconstruction.ProseReconstructionTests.test_shared_vocabulary_does_not_create_event_or_causal_edge",
+            "tests.test_source_mapping.SourceMappingTests.test_absent_antecedent_remains_unresolved",
+            "tests.test_source_mapping.SourceMappingTests.test_forgery_negative_coordinates_and_changed_query_rejected",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "40787c154a6370b27cc2b1ef49ca312bb07e38c4489a8eb308d36cdce78dfbeb",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Operationalized prospective analogy/mechanism study; NOT_RUN."
+          }
+        }
+      }
+    },
+    {
+      "id": "T28",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T28",
+          "title": "Privacy and revocation",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11618,
+          "timed_out": false,
+          "wall_seconds": 0.456196799999816,
+          "cpu_seconds": 0.3570870000000008,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_plaintext_private_content_absent_from_live_and_handoff_views",
+            "tests.test_specialist_continuity.ContinuityTests.test_visibility_cannot_be_laundered_through_reference",
+            "tests.test_specialist_continuity.ContinuityTests.test_explicit_transfer_includes_history_but_requires_rights",
+            "tests.test_specialist_continuity.ContinuityTests.test_external_profile_cannot_recover_private_source_via_old_claim_history",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "aa2e294c54c597416a1a348ff5de36addf8199d7f05ef711a8059d41e65e6326",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent security review, threat model and external deployment audit."
+          }
+        },
+        "310": {
+          "id": "T28",
+          "title": "Privacy and revocation",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11622,
+          "timed_out": false,
+          "wall_seconds": 0.5166368979998879,
+          "cpu_seconds": 0.38091299999999984,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_plaintext_private_content_absent_from_live_and_handoff_views",
+            "tests.test_specialist_continuity.ContinuityTests.test_visibility_cannot_be_laundered_through_reference",
+            "tests.test_specialist_continuity.ContinuityTests.test_explicit_transfer_includes_history_but_requires_rights",
+            "tests.test_specialist_continuity.ContinuityTests.test_external_profile_cannot_recover_private_source_via_old_claim_history",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "6ddf8dbf765c18c61187de54757f834c7110534160ecb899bac17cdb53cc31dc",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent security review, threat model and external deployment audit."
+          }
+        },
+        "312": {
+          "id": "T28",
+          "title": "Privacy and revocation",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11617,
+          "timed_out": false,
+          "wall_seconds": 0.4599709399999483,
+          "cpu_seconds": 0.36910199999999893,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_specialist_continuity.ContinuityTests.test_plaintext_private_content_absent_from_live_and_handoff_views",
+            "tests.test_specialist_continuity.ContinuityTests.test_visibility_cannot_be_laundered_through_reference",
+            "tests.test_specialist_continuity.ContinuityTests.test_explicit_transfer_includes_history_but_requires_rights",
+            "tests.test_specialist_continuity.ContinuityTests.test_external_profile_cannot_recover_private_source_via_old_claim_history",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "4601bce0a89e9757c0c4e0961cec6db51f6586e56614ee7f9a9b3b50a71b7e97",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent security review, threat model and external deployment audit."
+          }
+        }
+      }
+    },
+    {
+      "id": "T29",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T29",
+          "title": "False-world calibration",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11623,
+          "timed_out": false,
+          "wall_seconds": 0.31107626399989385,
+          "cpu_seconds": 0.2882499999999997,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_coherent_original_is_supported_but_never_outside_world_truth",
+            "tests.test_specialist_continuity.ContinuityTests.test_source_change_invalidates_claim_decision_action_and_completed_task",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_explicit_field_correction_preserves_other_fields_and_hash_pins",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "b15e86d5c4cf07063b545caa49f6a3d86f6f66a6720043da206eeaa638611a7b",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "External truth ground truth and independent fact assessment."
+          }
+        },
+        "310": {
+          "id": "T29",
+          "title": "False-world calibration",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11630,
+          "timed_out": false,
+          "wall_seconds": 0.3800803310004994,
+          "cpu_seconds": 0.3312419999999987,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_coherent_original_is_supported_but_never_outside_world_truth",
+            "tests.test_specialist_continuity.ContinuityTests.test_source_change_invalidates_claim_decision_action_and_completed_task",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_explicit_field_correction_preserves_other_fields_and_hash_pins",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "3d11e33c31540872686eef060a4cd0e764c0440570af41124eb6297ed3ce857c",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "External truth ground truth and independent fact assessment."
+          }
+        },
+        "312": {
+          "id": "T29",
+          "title": "False-world calibration",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11621,
+          "timed_out": false,
+          "wall_seconds": 0.4414560530003655,
+          "cpu_seconds": 0.3629500000000019,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_coherent_original_is_supported_but_never_outside_world_truth",
+            "tests.test_specialist_continuity.ContinuityTests.test_source_change_invalidates_claim_decision_action_and_completed_task",
+            "tests.test_scoped_extensions.ScopedEvidenceTests.test_explicit_field_correction_preserves_other_fields_and_hash_pins",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "d0b447aa95088655c7777750ccc2dfddd0e22bc7448de3cf8fd2728fe751f638",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "External truth ground truth and independent fact assessment."
+          }
+        }
+      }
+    },
+    {
+      "id": "T30",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T30",
+          "title": "Pinned portability",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11626,
+          "timed_out": false,
+          "wall_seconds": 0.11687610399985715,
+          "cpu_seconds": 0.11567199999999778,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_exact_round_trip_with_unchanged_changed_and_hidden_members",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_streaming_hash_without_new_python_api",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_mutation_with_coarse_stat_is_rejected",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_replaced_path_is_rejected",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "6d897caacc06eca4bd02076d983a2a260259459dede6c213b167366acafaeb7a",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent clean-host replication and platform matrix beyond reported interpreters."
+          }
+        },
+        "310": {
+          "id": "T30",
+          "title": "Pinned portability",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11634,
+          "timed_out": false,
+          "wall_seconds": 0.13840125600017927,
+          "cpu_seconds": 0.13250599999999846,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_exact_round_trip_with_unchanged_changed_and_hidden_members",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_streaming_hash_without_new_python_api",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_mutation_with_coarse_stat_is_rejected",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_replaced_path_is_rejected",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "f13f07996805113689d0309ee2eb92f52eb0cb5065865559dd9ac1188e6defc3",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent clean-host replication and platform matrix beyond reported interpreters."
+          }
+        },
+        "312": {
+          "id": "T30",
+          "title": "Pinned portability",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11625,
+          "timed_out": false,
+          "wall_seconds": 0.14220482600012474,
+          "cpu_seconds": 0.13750599999999924,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_source_archive_delta.SourceArchiveDeltaTests.test_exact_round_trip_with_unchanged_changed_and_hidden_members",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_streaming_hash_without_new_python_api",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_mutation_with_coarse_stat_is_rejected",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_replaced_path_is_rejected",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "30364b485bfaabc34ad9f5532fc0b42ccf850f5022904db031a39d727f77c818",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent clean-host replication and platform matrix beyond reported interpreters."
+          }
+        }
+      }
+    },
+    {
+      "id": "T31",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T31",
+          "title": "Independent readback",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11629,
+          "timed_out": false,
+          "wall_seconds": 0.4837837290006064,
+          "cpu_seconds": 0.41276700000000144,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_solo_research.LocalStorageTests.test_real_storage_check_recheck_and_mutation_do_not_promote_truth",
+            "tests.test_solo_research.LocalStorageTests.test_missing_wrong_pin_or_unsafe_path_never_appends_a_receipt",
+            "tests.test_solo_research.LocalStorageTests.test_local_storage_cannot_prove_delivery",
+            "tests.test_specialist_continuity.ContinuityTests.test_new_process_can_recover_without_original_runtime",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "a6638da335e1e944a07f6c3b109f42a801747426366ee14abd0689e17666e501",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent external observer/device readback beyond native subprocess controls."
+          }
+        },
+        "310": {
+          "id": "T31",
+          "title": "Independent readback",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11638,
+          "timed_out": false,
+          "wall_seconds": 0.3950620469995556,
+          "cpu_seconds": 0.3472710000000019,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_solo_research.LocalStorageTests.test_real_storage_check_recheck_and_mutation_do_not_promote_truth",
+            "tests.test_solo_research.LocalStorageTests.test_missing_wrong_pin_or_unsafe_path_never_appends_a_receipt",
+            "tests.test_solo_research.LocalStorageTests.test_local_storage_cannot_prove_delivery",
+            "tests.test_specialist_continuity.ContinuityTests.test_new_process_can_recover_without_original_runtime",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "ca00eaadb2c2494891759babf968cb49879d62e785f7f9e8e97f460cb52fa0aa",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent external observer/device readback beyond native subprocess controls."
+          }
+        },
+        "312": {
+          "id": "T31",
+          "title": "Independent readback",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11628,
+          "timed_out": false,
+          "wall_seconds": 0.4794837720000942,
+          "cpu_seconds": 0.3935360000000001,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_solo_research.LocalStorageTests.test_real_storage_check_recheck_and_mutation_do_not_promote_truth",
+            "tests.test_solo_research.LocalStorageTests.test_missing_wrong_pin_or_unsafe_path_never_appends_a_receipt",
+            "tests.test_solo_research.LocalStorageTests.test_local_storage_cannot_prove_delivery",
+            "tests.test_specialist_continuity.ContinuityTests.test_new_process_can_recover_without_original_runtime",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "eedaf080c2356c3e299e07fe1f93e16f02d0bb572ab5f6c035d303488c6446b6",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent external observer/device readback beyond native subprocess controls."
+          }
+        }
+      }
+    },
+    {
+      "id": "T32",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T32",
+          "title": "Useful bounded outcomes",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11637,
+          "timed_out": false,
+          "wall_seconds": 0.20239563300037844,
+          "cpu_seconds": 0.19894199999999973,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_literal_evidence.LiteralEvidenceTests.test_explicit_source_span_extraction",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_partial_success_does_not_inflate_complete_question_coverage",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_conflict_stays_conflict_even_if_budget_omits_one_witness",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_budget_exhaustion_without_conflict",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "28db7b0deb483bd1a5b25b35b96f93d6c96873adac0c7f683fd75211c13f285c",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent usefulness/quality assessment, not a universal performance claim."
+          }
+        },
+        "310": {
+          "id": "T32",
+          "title": "Useful bounded outcomes",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11643,
+          "timed_out": false,
+          "wall_seconds": 0.2039949460004209,
+          "cpu_seconds": 0.2033239999999994,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_literal_evidence.LiteralEvidenceTests.test_explicit_source_span_extraction",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_partial_success_does_not_inflate_complete_question_coverage",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_conflict_stays_conflict_even_if_budget_omits_one_witness",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_budget_exhaustion_without_conflict",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "14d8b7e95d15525220ede71cf3140c4542a508fe772afa35bd29c75acc8c03a9",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent usefulness/quality assessment, not a universal performance claim."
+          }
+        },
+        "312": {
+          "id": "T32",
+          "title": "Useful bounded outcomes",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 4,
+          "skipped": 0,
+          "pid": 11636,
+          "timed_out": false,
+          "wall_seconds": 0.25434560300072917,
+          "cpu_seconds": 0.2516240000000005,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_literal_evidence.LiteralEvidenceTests.test_explicit_source_span_extraction",
+            "tests.test_general_evaluation.GeneralEvaluationTests.test_partial_success_does_not_inflate_complete_question_coverage",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_conflict_stays_conflict_even_if_budget_omits_one_witness",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_budget_exhaustion_without_conflict",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "b1c9d7ab2e706c76fb3a1e908d696748b86cb85fa15ab1e9cb92b28d9711b575",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Independent usefulness/quality assessment, not a universal performance claim."
+          }
+        }
+      }
+    },
+    {
+      "id": "T33",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T33",
+          "title": "Shared inspection graph integrity",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 5,
+          "skipped": 0,
+          "pid": 11640,
+          "timed_out": false,
+          "wall_seconds": 1.0362691760001326,
+          "cpu_seconds": 0.8310040000000005,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_experience_graph.ExperienceGraphTests.test_read_after_write_advances_existing_lookup_to_investigate",
+            "tests.test_experience_graph.ExperienceGraphTests.test_sqlite_serializes_concurrent_passes",
+            "tests.test_experience_graph.ExperienceGraphTests.test_concurrent_strict_queries_share_one_current_version",
+            "tests.test_experience_graph.ExperienceGraphTests.test_fabricated_graph_text_cannot_become_proof",
+            "tests.test_experience_graph.ExperienceGraphTests.test_changed_source_prevents_reuse_even_if_strict_outcome_matches",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e8d152363c576eacb1a543d0b821bfc9a797a4b2405f1c1aa1365cfb37da6ee4",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Canonical stable typed edges synchronized across root plus three independent graph views are NOT_IMPLEMENTED by this contract."
+          }
+        },
+        "310": {
+          "id": "T33",
+          "title": "Shared inspection graph integrity",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 5,
+          "skipped": 0,
+          "pid": 11645,
+          "timed_out": false,
+          "wall_seconds": 0.8086144930002774,
+          "cpu_seconds": 0.6354179999999992,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_experience_graph.ExperienceGraphTests.test_read_after_write_advances_existing_lookup_to_investigate",
+            "tests.test_experience_graph.ExperienceGraphTests.test_sqlite_serializes_concurrent_passes",
+            "tests.test_experience_graph.ExperienceGraphTests.test_concurrent_strict_queries_share_one_current_version",
+            "tests.test_experience_graph.ExperienceGraphTests.test_fabricated_graph_text_cannot_become_proof",
+            "tests.test_experience_graph.ExperienceGraphTests.test_changed_source_prevents_reuse_even_if_strict_outcome_matches",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "549fab31e78274cc7c9dc60939802cc1537c87a6d406004248801f109c1efa59",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Canonical stable typed edges synchronized across root plus three independent graph views are NOT_IMPLEMENTED by this contract."
+          }
+        },
+        "312": {
+          "id": "T33",
+          "title": "Shared inspection graph integrity",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 5,
+          "skipped": 0,
+          "pid": 11641,
+          "timed_out": false,
+          "wall_seconds": 0.9610025809997751,
+          "cpu_seconds": 0.7695270000000001,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_experience_graph.ExperienceGraphTests.test_read_after_write_advances_existing_lookup_to_investigate",
+            "tests.test_experience_graph.ExperienceGraphTests.test_sqlite_serializes_concurrent_passes",
+            "tests.test_experience_graph.ExperienceGraphTests.test_concurrent_strict_queries_share_one_current_version",
+            "tests.test_experience_graph.ExperienceGraphTests.test_fabricated_graph_text_cannot_become_proof",
+            "tests.test_experience_graph.ExperienceGraphTests.test_changed_source_prevents_reuse_even_if_strict_outcome_matches",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "0d92b2d5acde4dfdce779c3cb171eef2d7738edccb91038d2e711edfe64715bf",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Canonical stable typed edges synchronized across root plus three independent graph views are NOT_IMPLEMENTED by this contract."
+          }
+        }
+      }
+    },
+    {
+      "id": "T34",
+      "native_status": "PASS",
+      "original_protocol_status": "OPEN / NOT_RUN_BY_THIS_NATIVE_SUITE",
+      "runtime_commit": "bae686de2ac66d22a119ea0837cb459b97f346c9",
+      "versions": {
+        "38": {
+          "id": "T34",
+          "title": "Bounded edition inspection",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11671,
+          "timed_out": false,
+          "wall_seconds": 0.2568885489999957,
+          "cpu_seconds": 0.2557480000000001,
+          "children_peak_rss": 82340,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.8-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_complete_declared_byte_comparison",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_absent_eligible_source_not_universal_absence",
+            "tests.test_source_mapping.SourceMappingTests.test_projection_keeps_negation_dates_unicode_and_raw_layout",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "7692144e2b7151843c50799cbef97e3486402e0a2ba1e24480656475a0f22895",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Authenticating editions, exhaustive outside corpus search and independent historical omission research."
+          }
+        },
+        "310": {
+          "id": "T34",
+          "title": "Bounded edition inspection",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11673,
+          "timed_out": false,
+          "wall_seconds": 0.15972018199954618,
+          "cpu_seconds": 0.1592649999999991,
+          "children_peak_rss": 139228,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/workspace/tidy-python/cpython-3.10-linux-x86_64-gnu/bin/python3",
+            "-m",
+            "unittest",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_complete_declared_byte_comparison",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_absent_eligible_source_not_universal_absence",
+            "tests.test_source_mapping.SourceMappingTests.test_projection_keeps_negation_dates_unicode_and_raw_layout",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "3c200762022b81e3f134d29bc62c5bb6ca737c89c1dbd34d141996bef6c13c4f",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Authenticating editions, exhaustive outside corpus search and independent historical omission research."
+          }
+        },
+        "312": {
+          "id": "T34",
+          "title": "Bounded edition inspection",
+          "status": "PASS",
+          "returncode": 0,
+          "test_count": 3,
+          "skipped": 0,
+          "pid": 11666,
+          "timed_out": false,
+          "wall_seconds": 0.2800022199999148,
+          "cpu_seconds": 0.2788490000000001,
+          "children_peak_rss": 130096,
+          "peak_rss_units": "KiB on Linux; bytes on macOS",
+          "peak_rss_scope": "cumulative_children_high_water_not_per_family_increment",
+          "human_seconds": null,
+          "money": null,
+          "model_tokens": null,
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+            "-m",
+            "unittest",
+            "tests.test_native_acceptance.NativeAcceptanceTests.test_complete_declared_byte_comparison",
+            "tests.test_answer_boundaries.AnswerBoundaryTests.test_absent_eligible_source_not_universal_absence",
+            "tests.test_source_mapping.SourceMappingTests.test_projection_keeps_negation_dates_unicode_and_raw_layout",
+            "-v"
+          ],
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "6dfeb9df81cb5ebdef5c2688101da5cbaa80b8f187365816b6ffd136ad140fae",
+          "original_research": {
+            "status": "NOT_RUN_BY_THIS_SUITE",
+            "requirements": "Authenticating editions, exhaustive outside corpus search and independent historical omission research."
+          }
+        }
+      }
+    }
+  ],
+  "previous_receipt_commit": "b5393e18b72bd137ca155dbd7cebdc56e88b2b34"
+}

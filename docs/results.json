@@ -4717,6 +4717,35 @@
         "reader",
         "applications"
       ]
+    },
+    {
+      "family": "native-contracts-34",
+      "artifacts": "evaluation/native-contracts-34",
+      "tests": [
+        "tests/test_native_acceptance.py",
+        "tests/test_native_contract_runner.py",
+        "tests/test_source_archive_delta.py",
+        "tests/test_solo_research.py"
+      ],
+      "runners": [
+        "tools/native_contracts_34.py",
+        "mplpb_work/byte_audit.py",
+        "tools/verify_native_contract_evidence.py"
+      ],
+      "reports": [
+        "evaluation/native-contracts-34/RESULTS.md",
+        "handoff/al/native-contracts-34-01/QUALIFICATION.md",
+        "handoff/al/native-contracts-34-01/FROZEN-REPAIR.md",
+        "handoff/al/native-contracts-34-01/REPAIR-QUALIFICATION.md"
+      ],
+      "scope": "34 authored native acceptance adaptations with frozen selectors and separate original research prerequisites; no model/human/device study.",
+      "measurement_status": "Pinned bae686de2 native34/34 onPython3.8/3.10/3.12,127 invocations each,zero skips,unchanged source;141 extracted guards and156 B-Tests units. Original frozen harness/importer restored without resealing; exact22 historical CSV/citation acceptance passes. First29/34 and later seal failure retained; original protocols remainopen. Final hosted CI/integration separate.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "work-coordination",
+        "delivery-operations"
+      ]
     }
   ],
   "experimental_track": {
