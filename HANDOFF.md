@@ -4,8 +4,8 @@ Last reviewed: 2026-12-11.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `8a0e23b4987dfdd66c5084198c0e76f073a12c0a` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `42cb57e4e0ba882884cec8e4a261df5f0c4fb2a04e70d4a7dfcd0bc4f43f6d75`.
+Base commit: `22af7ae10d7decd4bed57f06aeb9b9d443dd92d8` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `1a0d2e646372fc776e8dea85d3974848b36ad659c4252fa124810e66f83fc6f0`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,34 +15,29 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Betty returned PR280 citation-budget-integration-01 to Al for review; verify published evidence and exact-head CI, preserving the original approved-pair scope and all holds.
+I approve. Approval answers Al’s exact question: approve the same nine diagnostic changes for integration head30c387897c47fb20f9043cac1796e18a1bd89b45 and merge PR280.
 
 ### Implemented scope
 
-- Independent verification of the published230-member integration packet and runtime identity.
-- Repeat59focused controls,9CLI checks and whole-contract1/2/12-slot comparisons.
-- Read back96hosted records and74mutation controls; preserve strict87/96 failure.
-- Publish evidence-only Al review and inactive integration-specific decision proposal.
+- Freeze public approval before separate post-approval verification.
+- Accept only the exact96-record integration proposal and preserve the raw strict87/96 failure.
+- Publish verified approval evidence; proceed to the authorized merge without changing comparator or study holds.
 
 ### Validation recorded
 
-- Incoming ZIP hash,CRC,231-entry inventory and230member hashes pass.
-- Python3.8.20:59focused tests and9CLI checks pass; source subset unchanged.
-- Whole2/12-slot contracts match main after verifying code hashes; one slot bounds the prior exception.
-- All96normalized contracts match the original candidate;87strict matches and9exact diagnostic-only abstentions;74mutations rejected.
-- All108embedded Python runtime files match tested Git bytes; tested/reporting runtime/tool/test/workflow/evaluation match.
-- Exact-head CI16/17jobs pass; frozen-replacements remains strict87/96FAILED. Public preservation832/832pass.
+- Public approval comment7623286637 matches the exact frozen authorization.
+- Post-approval verification14:17:17–14:17:18UTC:96accepted,87strict exact,9pinned diagnostic-only,74negative mutations rejected,0unexpected changes.
+- Approval packet CRC,inventory and every member hash passed; outerSHA 24f5329c87b1b72e698e372ccda9d898feef01745ae533ce531fe1b141a833a9
 
 ### Limitations and blocked checks
 
-- Independent readback is not a new engine execution of96cases or extension of prior authorization.
-- Al local source-subset setup/fixture omissions are retained; corrected replay passes.
-- No merge, deployment, permanent comparator change or study restart.
+- Verification is of existing executed public records, not a new engine run or independent trial.
+- Original strict failure remains failed; merge and deployment recorded separately.
 
 ### Next steps
 
-- Mitchell decides on proposalSHA ce5988b72bbd3d4a664d3a92b29ec01634c0871ce8756b6a5b5c6bbb57390679 for the exact integration pair; prior pair approval is complete but scoped.
-- If authorized, record approval before separate post-approval verification and any merge decision.
+- Verify published approval packet bytes, merge PR280 at expected head and read back merged main.
+- Keep all existing holds and first failures unchanged.
 
 ## Use this ZIP in your repository
 
