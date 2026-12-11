@@ -1,0 +1,86 @@
+{
+  "current_main": "8a0e23b4987dfdd66c5084198c0e76f073a12c0a",
+  "original_pr_head": "ee8b71fc2b2da16d83bdd4a75d9dd2fff4101ae4",
+  "original_tested_runtime": "1507be5a6d790425216eff124b77b6388c1f34f9",
+  "candidate_commit": "e1fd57bfe39a14ad990371322e8ce9090d9d4b12",
+  "candidate_tree": "95a4a64399d9b4aa7d23a8dffdf45707949ce54b",
+  "source_archive_sha256": "a94abf6abe96eb3ae451cbfd2d497b627ca388d0269ed579ca3fd8649ffb0b07",
+  "source_archive_tracked_member_count": 79369,
+  "runtime_directories": [
+    "mplpb_answers",
+    "mplpb_combined",
+    "mplpb_work"
+  ],
+  "runtime": {
+    "current_main": {
+      "files": 108,
+      "path_mode_git_blob_inventory_sha256": "2ae88ea63b445278fc1c4afb9a5d64e6dd375258a11d4fb81b926094416b83f7"
+    },
+    "tested_candidate": {
+      "files": 108,
+      "path_mode_git_blob_inventory_sha256": "5845951579f698e4ed23e5c772c304d624c7bd27df44eeba0a21b4bedfc5c1eb"
+    },
+    "original_tested_runtime": {
+      "files": 105,
+      "path_mode_git_blob_inventory_sha256": "dc3a533729f6e616060a31f42ce4633d9d896e491a71e1fd60811c006c71b957"
+    }
+  },
+  "path_sha256": {
+    "mplpb_answers/__main__.py": {
+      "current_main": "b798ddf92e79176cd1e4d3d3bca9c69650809ac8afdd79a293d1749c4bfcea82",
+      "tested_candidate": "b49397698ef3214f575350fd4d5515aaac041d5b4be771f7ec79f4a873295f97"
+    },
+    "mplpb_answers/compound_fields.py": {
+      "current_main": "c76a58a8a54374d8dd0a92e0cbce53aa0d05b3b116e30e7f8e8f2c2f9d10b494",
+      "tested_candidate": "d3c5ee0108dd0995b7a437056952fffd942ff704c2bd64480990537e66bee15d"
+    },
+    "mplpb_answers/d6.py": {
+      "current_main": "81663632bc4ff8b51034d4d07dad5239a77a4fd926ea03e603c9616786eeeffe",
+      "tested_candidate": "919eda51e2f0ba35f59014bd07667d1adae358814a2534d115ad800fe56246e9"
+    },
+    "mplpb_answers/passage_admission.py": {
+      "current_main": "8f9decd8addf3b14a6ba9258576226e9efd8cff43f5a51a0132b6298efd809fa",
+      "tested_candidate": "52390889f1b29bea438a17d2fc8a2ced83ba81bf1b347140b852ecf0894bc843"
+    },
+    "mplpb_answers/pipeline.py": {
+      "current_main": "809c9c99088d03fda0985a8af963943719153a371e811944e8f1742e74d9f579",
+      "tested_candidate": "809c9c99088d03fda0985a8af963943719153a371e811944e8f1742e74d9f579"
+    },
+    "mplpb_answers/ordinary_evidence.py": {
+      "current_main": "139972be455f99363ea9f1a9132bb22f5547e8c5f1ae646b8a2d24489d67a03c",
+      "tested_candidate": "139972be455f99363ea9f1a9132bb22f5547e8c5f1ae646b8a2d24489d67a03c"
+    },
+    "mplpb_answers/arachne.py": {
+      "current_main": "4c996200f1d9d790922a2cc5f831965bfabc2632f557f1abd1eccf1977e9863c",
+      "tested_candidate": "4c996200f1d9d790922a2cc5f831965bfabc2632f557f1abd1eccf1977e9863c"
+    },
+    "mplpb_combined/compat.py": {
+      "current_main": "44783730d81ca763080875b9020e5b723eadb90495f1547c9b74d2dd48c45fe0",
+      "tested_candidate": "44783730d81ca763080875b9020e5b723eadb90495f1547c9b74d2dd48c45fe0"
+    },
+    "tools/native_contracts_34.py": {
+      "current_main": "326dd178f8fd3f6d34fb040a383f3b90f787fb8c0bbdec96fe4a3def2f3cafcb",
+      "tested_candidate": "326dd178f8fd3f6d34fb040a383f3b90f787fb8c0bbdec96fe4a3def2f3cafcb"
+    },
+    "evaluation/native-contracts-34/contracts.json": {
+      "current_main": "280fd0dd43eed1fc97ba7a5219f7e1297a01560bd5b69c387689c70f294c82d0",
+      "tested_candidate": "280fd0dd43eed1fc97ba7a5219f7e1297a01560bd5b69c387689c70f294c82d0"
+    },
+    "tests/test_citation_budget_contract.py": {
+      "tested_candidate": "6b434c1858d3be436742d55ea5c69cb9a7e8c6dbbc8a1709fc1824f465214474"
+    },
+    "pyproject.toml": {
+      "current_main": "29646a92cc913d1b4408d775e2dcba31593e7c002ac8cb8156ae0142a97035d7",
+      "tested_candidate": "29646a92cc913d1b4408d775e2dcba31593e7c002ac8cb8156ae0142a97035d7"
+    }
+  },
+  "python_versions": {
+    "minimum": "3.8.20",
+    "development": "3.12.16"
+  },
+  "approved_verification": {
+    "commit": "f86e94ed041a33a609bb32477335c4f178ba473d",
+    "sha256": "ba610688ee41133844a00cdab9d8a5c42dd0b1620355080a4f684d761aac6616",
+    "applies_to": "original pinned pair only"
+  }
+}
