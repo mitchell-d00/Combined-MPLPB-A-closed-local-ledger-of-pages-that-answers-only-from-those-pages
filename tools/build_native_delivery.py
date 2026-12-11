@@ -122,10 +122,10 @@ def verify(directory):
             elif name == result['wheel']:
                 for member in z.namelist():
                     path = Path(member)
-                    if path.is_absolute() or '..' in path.parts or len(path.parts) != 2:
+                    if path.is_absolute() or '..' in path.parts or len(path.parts) < 2:
                         raise ValueError('Invalid wheel member')
                     if path.parts[0] in PACKAGES:
-                        if result['source_members'].get(member) != digest(z.read(member)):
+                        if len(path.parts) != 2 or result['source_members'].get(member) != digest(z.read(member)):
                             raise ValueError('Downloaded wheel differs from source')
                     elif not path.parts[0].endswith('.dist-info'):
                         raise ValueError('Unexpected wheel member')

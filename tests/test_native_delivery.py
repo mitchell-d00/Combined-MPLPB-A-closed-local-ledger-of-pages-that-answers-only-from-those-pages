@@ -33,6 +33,7 @@ class NativeDeliveryTests(unittest.TestCase):
             for package in PACKAGES:
                 z.writestr(package + '/__init__.py', b'# stale\n' if stale else b'# runtime\n')
             z.writestr('example-1.dist-info/METADATA', 'Name: example\n')
+            z.writestr('example-1.dist-info/licenses/LICENSE', 'fixture license\n')
             if extra:
                 z.writestr('evaluation/retained.zip', b'forbidden')
 

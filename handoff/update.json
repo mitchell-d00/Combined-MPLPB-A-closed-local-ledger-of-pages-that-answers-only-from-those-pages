@@ -13,7 +13,8 @@
     "Frozen candidate 8ebf2f27b107a693f18dab85ba790797cc6a72f6: native ZIP 452313 bytes, direct wheel 459939 bytes, source ZIP 458715 bytes / 111 source files.",
     "Python 3.8.20 and 3.12.14 both rebuild compact source, install both wheels offline in isolated environments and pass runtime/source-state/workspace controls.",
     "First map freshness check failed after the discovery update; preserve that pin/log, then separately refresh and recheck.",
-    "Ten focused controls pass on Python 3.8 and 3.12, including oversized source/wheel and unsafe manifest paths; HTTP download replay also passed."
+    "Ten focused controls pass on Python 3.8 and 3.12, including oversized source/wheel and unsafe manifest paths; HTTP download replay also passed.",
+    "Real-wheel qualification at 8449b6e4698ae1731c98309088758934d044f2ab rejected a valid nested dist-info/licenses/LICENSE layout. Retain this first failure; allow safe metadata nesting while keeping package modules flat, then separately requalify."
   ],
   "limitations": [
     "Full clone size and historical archive storage remain unchanged.",

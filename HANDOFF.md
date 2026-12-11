@@ -4,8 +4,8 @@ Last reviewed: 2026-12-11.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `8ebf2f27b107a693f18dab85ba790797cc6a72f6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `2df51a7dd021079e43e1c2a66e8eb798bfa6d068fdda7959d58267f2ab17e323`.
+Base commit: `8449b6e4698ae1731c98309088758934d044f2ab` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `49c50376f795ace294efc521ea0ecc3f781b21ec0bb0ebc55889657fe0ed54db`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -32,6 +32,7 @@ Can we do separating archive delivery would be the next size-reduction task. In 
 - Python 3.8.20 and 3.12.14 both rebuild compact source, install both wheels offline in isolated environments and pass runtime/source-state/workspace controls.
 - First map freshness check failed after the discovery update; preserve that pin/log, then separately refresh and recheck.
 - Ten focused controls pass on Python 3.8 and 3.12, including oversized source/wheel and unsafe manifest paths; HTTP download replay also passed.
+- Real-wheel qualification at 8449b6e4698ae1731c98309088758934d044f2ab rejected a valid nested dist-info/licenses/LICENSE layout. Retain this first failure; allow safe metadata nesting while keeping package modules flat, then separately requalify.
 
 ### Limitations and blocked checks
 
