@@ -7,6 +7,8 @@ Last reviewed: 2026-12-11.
 
 ## Current checkpoint · 2026-12-11
 
+**Citation-budget integration draft:** [PR #280](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/280) records the bounded one-slot abstention and verifies full two- and twelve-slot contracts against current main. The [candidate report](../handoff/betty/citation-budget-integration-01/REPORT.md) pins the native34 and Python 3.8 checks. Al’s completed [original verification](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/282) applies to the earlier recorded pair. The strict historical 87/96 result remains preserved.
+
 **Standalone native acceptance:** [Explore, run and inspect all34](NATIVE_ACCEPTANCE_34_CROSSWALK.md). Each native contract links its original B-Test family, exact code, pinned result and remaining research requirements. Native success does not close human, independent-judge or device studies. [PR #287](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/287) records final qualification and integration status; prior failures and all holds remain.
 
 **Arachne, Switch Test/API and Calendar Calculator:** [Source-to-question mapping](ARACHNE.md) preserves original

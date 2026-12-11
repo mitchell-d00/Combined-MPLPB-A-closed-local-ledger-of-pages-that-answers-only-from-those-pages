@@ -4,8 +4,8 @@ Last reviewed: 2026-12-11.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ee8b71fc2b2da16d83bdd4a75d9dd2fff4101ae4` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b117d951e90e2e04ec7fc9a063cf2589fa413d02e4087c335aade2e84bc7f659`.
+Base commit: `e1fd57bfe39a14ad990371322e8ce9090d9d4b12` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `20ca3b1e2f295ea2cc67849ac3193b54e244ef2c6da9e857bdb6eb8a9fc2ab13`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -54,15 +54,20 @@ No merge, deployment, new feature or held-study restart. All existing holds rema
 - Verified the approved #282 ZIP, its CRC, its complete inventory and all eight member hashes. Al accepted 96/96 previously recorded contracts and rejected 74 mutation probes for the original pair. The original strict 87/96 failure remains retained.
 - Before integration, froze the public 1/2/12-slot input, independent contrasts and CLI output on current main. One slot raised KeyError('verification'); two returned a partial answer, twelve a supported two-claim answer.
 - Current-main native34 passed all 34 contracts on Python 3.8.20.
+- Extracted candidate e1fd57bfe39a14ad990371322e8ce9090d9d4b12 passed 59 focused checks, nine CLI checks, on Python 3.8.20. The full suite of 2060 tests first recorded 11 loopback errors and three researcher-journey failures. With loopback available, 95 tests in all affected modules passed separately. Independent installed-wheel CLI checks passed all nine.
+- One slot now withholds an answer with no claims or sources. Two and twelve slots preserve the complete current-main contracts after confirming the code hashes.
+- Candidate native34 passed 34 of 34 with 127 invocations and stable sources on Python 3.8.20.
+- Evidence ZIP SHA-256 6aca2afa7b794a6182b3075a53b52a662ffa7bf80deb02daa7f4e23a5d18ce35. The draft records fresh readback and exact-head CI separately.
 
 ### Limitations and blocked checks
 
 - The earlier approval applies to the original pair. New candidate validation and exact-head CI are separate.
 - No merge to main, deployment or held-study action is authorized.
+- Local bubblewrap cannot set up its UID map. The unchanged hosted jobs cover sandboxed public preservation.
 
 ### Next steps
 
-- Qualify the integrated tracked candidate, publish readback evidence in #280 and return it to Al.
+- Read back the published ZIP and record exact-head CI in draft #280. Al reviews the integrated candidate separately from the original approval.
 
 ## Use this ZIP in your repository
 
