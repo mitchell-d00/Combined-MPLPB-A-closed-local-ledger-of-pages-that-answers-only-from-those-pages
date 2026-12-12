@@ -4,8 +4,10 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 from tools.themis_acceptance import accept, evaluate_all
+from tools.themis_capture import capture
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -42,3 +44,23 @@ class ThemisAcceptanceTests(unittest.TestCase):
                    if x['kind'] == 'snapshot')
         row['facts']['after']['boundary'] += 1
         self.assertEqual(evaluate_all([row])[0]['disposition'], 'unknown')
+
+    @patch('tools.themis_capture.main_ref', return_value='a' * 40)
+    @patch('tools.themis_capture.api')
+    def test_capture_handles_issue_gap_and_open_synthetic_merge(self, api, main_ref):
+        def pull(number, state, merged_at):
+            ref = {'sha': 'a' * 40, 'ref': 'main'}
+            return {'number': number, 'html_url': 'https://example.org/pull/' + str(number),
+                    'title': 'Review request', 'state': state, 'draft': False,
+                    'created_at': '2026-05-05T09:00:00Z', 'updated_at': None,
+                    'closed_at': None, 'merged_at': merged_at, 'head': ref, 'base': ref,
+                    'merge_commit_sha': 'b' * 40, 'body': 'Pinned publication note'}
+        api.side_effect = [[pull(1, 'open', None), pull(3, 'closed', '2026-05-05T09:00:00Z')],
+                           {'number': 2, 'html_url': 'https://example.org/issues/2'}]
+        result = capture('example/repository')
+        self.assertEqual(result['snapshot']['boundary'], 3)
+        self.assertEqual(set(result['issues']), {'2'})
+        self.assertEqual([x['disposition'] for x in result['verdicts']], ['open', 'merged'])
+        self.assertEqual(len(result['records'][0]['body_sha256']), 64)
+        self.assertNotIn('body', result['records'][0])
+        self.assertEqual(main_ref.call_count, 2)

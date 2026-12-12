@@ -80,9 +80,10 @@ def capture(repository):
     ])
     if any(row['disposition'] == 'unknown' for row in verdicts):
         raise ValueError('Inconsistent provider classifications require investigation')
+    main_after = main_ref(repository)
     return {
         'repository': repository, 'visibility': 'public repository PR metadata, body digests only',
-        'started_utc': opened, 'finished_utc': now(), 'observed_main_after': main_ref(repository),
+        'started_utc': opened, 'finished_utc': now(), 'observed_main_after': main_after,
         'snapshot': {'main': main, 'boundary': boundary,
                      'prs': {str(row['number']): sha(row) for row in records}},
         'page_sizes': pages, 'issues': gaps, 'records': records, 'verdicts': verdicts,
