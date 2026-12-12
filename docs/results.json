@@ -4,6 +4,28 @@
   "meaning": "Links establish retained test and reproduction coverage. Scores retain their original dates, scope and runtime pins. The clean Thoth release reuses frozen evidence for identical reader bytes.",
   "families": [
     {
+      "family": "themis-acceptance",
+      "artifacts": "evaluation/themis-acceptance",
+      "tests": [
+        "tests/test_themis_acceptance.py"
+      ],
+      "runners": [
+        "tools/themis_acceptance.py",
+        "tools/themis_capture.py"
+      ],
+      "reports": [
+        "docs/clio/audits/themis-acceptance-01/REPORT.md",
+        "docs/clio/audits/themis-acceptance-01/REPRODUCE.md"
+      ],
+      "scope": "Same-operator prospective fixture qualification and manual/software-assisted public metadata audit.",
+      "measurement_status": "33 sealed cases and five extracted checks passed. First missing-final-snapshot CLI exit retained separately. Bounded audit covers 293 PRs. Review and shipping pending.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "work-coordination",
+        "delivery-operations"
+      ]
+    },
+    {
       "family": "cryptid",
       "artifacts": "evaluation/cryptid",
       "tests": [

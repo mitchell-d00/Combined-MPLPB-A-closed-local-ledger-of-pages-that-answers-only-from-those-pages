@@ -27,11 +27,12 @@ earlier report and attach later dispositions beside it.
 | 2026-12-05 | [Tidy-up #254](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/254) | [Report and 89-open-PR inventory](../../maintenance/tidy-2026-12-05/README.md); #250–#252 integrated, other named tasks retained |
 | 2026-12-09 | [Maintenance #281](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/281) | [Pinned report](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/ab8f63c63ea304e808e84141830b3a0be2977b89/docs/maintenance/loose-ends-2026-12-09/README.md) and 92 initially open PRs. Public candidate remains unmerged; later Python 3.8 support has a separate #287 repair |
 | 2026-12-12 | [Themis-01](2026-12-12/REPORT.md) | All 292 PRs #1–#293: inventory, prior-audit comparison, selected main-tree reconciliation, evidence-retention checks and cast diagnostics |
+| 2026-12-12 | [Themis prospective acceptance](themis-acceptance-01/REPORT.md) | 33 sealed cases, separate snapshot exit correction, and a bounded follow-up inventory of 293 PRs through #294 |
 
 ## Contract status
 
 [Themis contract v0.1](THEMIS_CONTRACT_DRAFT.md) is a **proposal** built from this
-retrospective pass. Its prospective acceptance contrasts have not been run.
+retrospective pass. That historical checkpoint had prospective contrasts NOT_RUN. The [separate qualification](themis-acceptance-01/REPORT.md) now records the tested rules and assisted audit. Review and shipping authorization remain pending.
 Themis-01 is a documented manual audit with reproducible metadata analysis;
 it is not a newly qualified autonomous auditor or a whole-system certification.
 Freeze the next version and its test inputs before claiming a contract pass.

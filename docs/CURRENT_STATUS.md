@@ -7,6 +7,8 @@ Last reviewed: 2026-12-12.
 
 ## Current checkpoint · Saturday, 2026-12-12
 
+**Themis, proposed:** [Prospective qualification](clio/audits/themis-acceptance-01/REPORT.md) exercises ten required contrasts and an additional successor-content group. A bounded assisted audit records 293 PRs through #294. Al review and Mitchell authorization govern shipping.
+
 **Current reader capability:** Record-field forms and supported aliases, hours, director/architect/designer roles, adult/child prices and bounded Sunday follow-ups are implemented. The [December 12 guide and replay](READER_CAPABILITIES.md) records 150/150 canonical questions, 750/750 known paraphrases, 200/200 withholding controls and 900/900 exact positive values on public main `0f52e1f3bbee92939a349334da08d27fef8375ca`. All 68 focused tests passed. A new visible diagnostic answered 13/13 supported-style questions and retained seven nearby wording misses. These are bounded software results, not a general-language or human-usability score. Read earlier failures beside their fixes, retests and current shipping receipts.
 
 [Repository map: measured file counts, sizes and four-path scopes](REPOSITORY_MAP.md). The retained research archive and small application/replay deliveries have distinct scopes.
