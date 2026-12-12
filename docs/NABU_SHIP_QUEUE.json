@@ -1,5 +1,5 @@
 {
-  "instruction": "Give Arachne, Switch Test/API and Calendar Calculator a space in Nabu once they ship.",
+  "instruction": "Give Arachne, Switch Test/API and Calendar Calculator a space in Nabu once they ship. Once Themis ships give it a card and tablet on nabu.",
   "entries": [
     {
       "name": "Arachne",
@@ -18,10 +18,28 @@
       "function": "Source-bound date arithmetic",
       "status": "Native component included; use PR #286 and its Nabu card for exact release/publication receipts.",
       "release_pr": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/286"
+    },
+    {
+      "name": "Themis",
+      "function": "Audit and Reconcile the Record",
+      "status": "Themis-01 audit/history publication and contract v0.1 proposal; prospective acceptance remains NOT_RUN. Card and tablet await an explicit verified shipping record for the delivered Themis scope.",
+      "preparation_pr": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/294",
+      "release_pr": null,
+      "contract": "docs/clio/audits/THEMIS_CONTRACT_DRAFT.md",
+      "card_required": true,
+      "clay_tablet_required": true,
+      "publication_gate": "Verify an explicit shipping record for the actual delivered scope, accepted contract/release version, applicable tested pins and limitations before publishing. A draft audit or proposed contract alone is not shipping.",
+      "card_requirements": [
+        "Independent entry point and literal function",
+        "Every disposition needs a reason and a resolving pin",
+        "Prior-audit history and cast diagnostic triangulations with shared-source limits",
+        "Actual artifact type, prerequisites, evidence pins and remaining limits",
+        "Matching clay tablet and human/machine discovery; no duplicate card"
+      ]
     }
   ],
   "publication_rule": "List each component after its actual ship receipt with independent entry point, prerequisites, evidence pins and limits. Do not conflate a candidate with release.",
   "external_benchmark_offer_rule": "Offer exact pinned contract replay after release. Preserve original-v1 10/11 and separate held-candidate-v2 11/11; do not claim an original automatic-retirement pass or arbitrary vendor adapter.",
   "schema": "nabu-component-ship-queue-v1",
-  "reviewed_on": "2026-12-10"
+  "reviewed_on": "2026-12-12"
 }
