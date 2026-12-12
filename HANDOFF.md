@@ -4,8 +4,8 @@ Last reviewed: 2026-12-12.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `7216698442d898ee279dbd7ea67cb243542703bc` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `f9b2666bc25e8743ed6f7e82e8a6c1652c28211f121cc7df7275b6257d76fea7`.
+Base commit: `0abccfcd93edc3e9f94b5e23c5f26acb13acfce0` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `1b1b98262482116acfd60a9038b4d8c9144afffb05fd0adba2562d1b73427b44`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -27,6 +27,7 @@ Push this to b tests and mplpb merge it into papers PDF * Editable text * Paper,
 - Approved PDF is 11 pages; original three file hashes verified.
 - Fresh ZIP extraction passed CRC, member hashes and verify.py; rendering from the extracted packet produced identical PDF bytes.
 - First documentation audit flagged the newly staged PDF as unclassified; added its preserved historical SHA-256. Original manuscript hard-line-break spaces are deliberately preserved, so formatting checks target the newly authored navigation/metadata.
+- First hosted infrastructure run 48972274595 failed because HANDOFF.md review inventory retained December 11 while the generated document used December 12. Preserved log and report; corrected inventory date without weakening checks. Approved paper bytes remain unchanged.
 
 ### Limitations and blocked checks
 
