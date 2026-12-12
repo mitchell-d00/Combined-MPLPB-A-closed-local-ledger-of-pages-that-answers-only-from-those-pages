@@ -4,8 +4,8 @@ Last reviewed: 2026-12-12.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `7e3685765cc823512a35ec6795956b0a984166b8` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `2d9dfeab0587af8b1a0143954fc35b117f2d68a9247c49e4663dbca55d671580`.
+Base commit: `3961aeef083a58d619794eb1636e52642c993ae9` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `2da0980ccf693958c16a9b8ea3ca814a1d150966b71b9df3375452b2cd74de76`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -30,6 +30,8 @@ And make sure readme gets fixed too
 - All20 comfort-map entries have plain descriptions, literal functions and optional mnemonics; existing IDs, legacy member fields, guide URLs and statuses are unchanged.
 - Documentation inventory/retained-byte audit, infrastructure synchronization, Chronos freshness and whitespace checks passed.
 - Full native/runtime and browser qualification is delegated to the unchanged exact-head PR workflows; no new performance or human onboarding result is claimed.
+- Existing documentation/handoff unittest modules passed all10 tests; generated handoff and Gremlin map checks passed before evidence-only publication.
+- Focused evidence ZIP binds tested source3961aeef083a58d619794eb1636e52642c993ae9; CRC, exact17-member inventory and all16 payload hashes passed locally.
 
 ### Limitations and blocked checks
 
