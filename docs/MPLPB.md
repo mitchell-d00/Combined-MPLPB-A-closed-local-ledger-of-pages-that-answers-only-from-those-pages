@@ -1,14 +1,17 @@
 # MPLPB product — the usable artifact
 
-Last reviewed: 2026-12-08.
+Last reviewed: 2026-12-12.
 
 [Open browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/) · [Installation](INSTALLATION.md)
 · [Components](COMPONENT_MAP.md) · [Test Index](TEST_INDEX.md)
 
-MPLPB helps you keep documents, ask bounded questions, and inspect the passages
-behind supported answers. Use it for a local collection whose sources you can
-check. Its finite reader can miss ordinary wording; manually inspect important
-omissions. It does not independently authenticate what a document claims.
+MPLPB helps you keep documents, ask questions about record fields, opening and
+closing hours, directors, architects, designers and adult or child ticket prices,
+and inspect the cited source passages. Selected chat also supports the next-turn
+Sunday opening/closing question. Use it for a local collection whose sources you
+can check. [Current question forms and December 12 checks](READER_CAPABILITIES.md)
+show what works, how to ask and the remaining wording limits. The reader checks
+source support; it does not independently authenticate what a document claims.
 
 Scope: released user operations. Check [current status](CURRENT_STATUS.md) and
 [the handoff](../HANDOFF.md) for release/version and continuation cues;
@@ -102,6 +105,11 @@ Stored records can carry work between sessions, but a session must retrieve the
 relevant records. Storage is not automatic awareness of your entire collection.
 
 ## Answers and their limits
+
+Use the [current capability guide](READER_CAPABILITIES.md) for supported forms
+and the latest replay. Earlier failures stay at their original pins alongside
+separate fixes and retests; they describe the tested earlier version. Remaining
+misses are listed separately and remain useful starting points for the next repair.
 
 | Outcome | Meaning | Try it with the museum quick-start ledger |
 |---|---|---|

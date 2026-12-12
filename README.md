@@ -1,6 +1,6 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-11.
+Last reviewed: 2026-12-12.
 
 Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries.
 Each entry keeps its own literal description, retained evidence, and independent entry point.
@@ -92,14 +92,14 @@ its literal function. [User Comfort Map and engineering choices](docs/USER_COMFO
 
 ## Method note
 
-Keep the first failure with its tested version. Make the fix separately, repeat the failed check, then run regression checks: repeat earlier checks to catch behavior the change might break. Pin the tested code, inputs and receipts, and record what was published, merged or deployed. Read old failures with their linked fixes and remaining limits; a pass covers its tested conditions. [Follow a fix and its regression record](docs/SYSTEM_REVIEW.md#follow-a-fix-and-its-regression-record).
+Keep the first failure with its tested version. Make the fix separately, repeat the failed check, then run regression checks. Pin the tested code, inputs and receipts, and record what shipped. Describe current capability from the latest tested result; retain earlier misses beside their repairs. A pass covers its tested conditions. [Follow a fix and its regression record](docs/SYSTEM_REVIEW.md#follow-a-fix-and-its-regression-record).
 
 [Nisaba’s reader guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/) · [McPhetridge Method](docs/research/mcphetridge-method/README.md) · [Research arc, 2024–2026](docs/research/arc-2024-2026/README.md) · [B-Tests harness and papers](https://github.com/mitchell-d00/B-Tests)
 
 ## What can I do today?
 
-- **Ask about supplied documents.** Get cited answers for supported question forms.
-  Ordinary wording can still miss an answer that exists in the source.
+- **Ask about supplied documents.** Get cited record fields, hours, roles and prices, with supported Sunday follow-ups.
+  [Current forms and December 12 replay](docs/READER_CAPABILITIES.md) show working examples, repairs and remaining wording limits.
 - **Keep documents and revisions.** Stored records support continuity; a later
   session must retrieve them to use them.
 - **Inspect uncertainty.** See checked parts, competing evidence and unresolved
@@ -107,7 +107,7 @@ Keep the first failure with its tested version. Make the fix separately, repeat 
 - **Use local tools.** Choose the browser, Python command line or desktop
   application. Optional model assistance has separate labels and requirements.
 
-The reader uses finite rules. Citation validation checks the quoted span
+The reader recognizes declared question families. Citation validation checks the quoted span
 against eligible source bytes at the cited revision. Native proof checks
 whether the passage supports the claim under the reader’s rules. Outside-world
 truth requires independent evidence.

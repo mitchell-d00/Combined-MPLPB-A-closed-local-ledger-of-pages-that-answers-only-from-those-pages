@@ -4,8 +4,8 @@ Last reviewed: 2026-12-12.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e777a9c039a69218239a56c9a5ccd03ade96b06e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `39c715b4ca19791711456f26c049fd7e35ac52b331916d4c6f61fcc064b4c125`.
+Base commit: `ecb5f181f6acf4ae41287fa6dc6fce72241bc6c4` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `9b4fb1ef6150151a84b734fd293b60193d2cdb4de679222607389b097ea7a748`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,11 +15,7 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Yes what would be good today? I was thinking an audit from pr1 to today checking loose ends
-This is also not first audit from pr1 they should be in history
-Name it something appropriate we will build a contract around it
-I agree and check other cast for triangulations for diagnostic use
-Once Themis ships give it a card and tablet on nabu
+Nice it finishes push and merge
 
 ### Implemented scope
 
@@ -28,6 +24,7 @@ Once Themis ships give it a card and tablet on nabu
 - Audit all292 PR metadata records through293 and selectively reconcile publications, prior findings, current source, artifact retention, branch protections and actual cast outputs.
 - Add the dated audit report, complete inventory and reproducible evidence ZIP to Clio history. No product runtime or original study changes.
 - Queue a dedicated Themis Nabu card and clay tablet after actual shipping; leave the current audit and proposed contract labeled as preparation.
+- Merge approved capability documentation #293, reconcile audit/history #294 onto that exact main and merge only after fresh required exact-head checks pass.
 
 ### Validation recorded
 
@@ -38,6 +35,7 @@ Once Themis ships give it a card and tablet on nabu
 - Clio/Chronos/Gremlin/Imp checks passed; Argus exact base/head report produced121review and55unchanged relationship observations. No independent reviewer claim.
 - Public one/two/twelve-slot budget probe returned abstain/partial/supported with zero/one/two claims; no exception and no held Wampus inputs accessed.
 - Daily conditional publication watch created successfully; it requires explicit verified shipping, avoids duplicate publication and stops after verified completion.
+- PR293 merged at3a79f3e55605171d72817b50aac45919e77ee99d after all12 exact-head workflows passed. Reconciled shared documentation inventory reasons; preserved both published evidence ZIPs and all historical audit snapshots.
 
 ### Limitations and blocked checks
 
@@ -48,9 +46,9 @@ Once Themis ships give it a card and tablet on nabu
 
 ### Next steps
 
-- Complete public byte readback and exact-head CI reporting for draft #294; return findings and proposed contract to Mitchell for the next decision.
-- Return the prioritized follow-up list and proposed contract to Mitchell; no automatic merge, bulk PR closure, history/artefact deletion or held-study restart.
-- After Themis ships, publish its independent Nabu card/tablet with actual delivery type, evidence, prerequisites and limits; verify live readback.
+- Regenerate and check maps/handoff, publish the integrated #294 head, verify published archives and observe fresh exact-head CI before normal protected merge.
+- Verify both finished document sets on public main and record final merge receipts.
+- Themis Nabu card/tablet stays queued for an explicit verified shipping record for its delivered scope; proposed contract acceptance remains NOT_RUN.
 
 ## Use this ZIP in your repository
 

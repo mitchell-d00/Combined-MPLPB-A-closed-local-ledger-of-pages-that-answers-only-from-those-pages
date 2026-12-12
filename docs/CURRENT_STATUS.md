@@ -1,11 +1,13 @@
 # Current implementation and evidence status
 
-Last reviewed: 2026-12-11.
+Last reviewed: 2026-12-12.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
 
-## Current checkpoint · 2026-12-11
+## Current checkpoint · Saturday, 2026-12-12
+
+**Current reader capability:** Record-field forms and supported aliases, hours, director/architect/designer roles, adult/child prices and bounded Sunday follow-ups are implemented. The [December 12 guide and replay](READER_CAPABILITIES.md) records 150/150 canonical questions, 750/750 known paraphrases, 200/200 withholding controls and 900/900 exact positive values on public main `0f52e1f3bbee92939a349334da08d27fef8375ca`. All 68 focused tests passed. A new visible diagnostic answered 13/13 supported-style questions and retained seven nearby wording misses. These are bounded software results, not a general-language or human-usability score. Read earlier failures beside their fixes, retests and current shipping receipts.
 
 [Repository map: measured file counts, sizes and four-path scopes](REPOSITORY_MAP.md). The retained research archive and small application/replay deliveries have distinct scopes.
 
@@ -92,15 +94,9 @@ control delivery. PR #276 merged at `13361738caeeb7f440c9c77b30e2beab8359b1b9` a
 `Where do things stand with record DOC-0001?` form for one eligible literal
 Current Status declaration. The original cold miss, guided diagnosis and
 separate sandbox repair remain distinct in the [history packet](../papers/nabu-map-first-run-2026-12-09/README.md).
-Sandbox preservation checks passed; integrated CI and deployment are separate
-GitHub receipts, not implied by that local result.
+The repair merged through [#283](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/283) at `c1ea47d632a667f9ba5a3ecef4e7df96f80bc31f`. The December 12 focused replay includes the 20 frozen status contrasts. Deployment remains a separate receipt.
 
-**Reader and conversation limits:** Strict Ask verifies supported question
-forms against eligible source bytes; unsupported phrasing can miss an existing
-fact. The supplied external conversation prototype reproduced 35/36 tuned and
-20/23 supplied held-out outcomes on main. A new withdrawn-page false-ambiguity
-case is retained in #269. That wrapper is not integrated, and those scores do
-not establish general conversation or independent semantic coverage.
+**Remaining wording limits:** The current diagnostic still withholds nearby forms such as `What are Saffron Museum’s opening hours?` and open-ended yes/no questions. The capability guide gives working alternatives and all seven retained misses. The older external wrapper’s 35/36 tuned and 20/23 supplied outcomes and its withdrawn-page false ambiguity remain historical diagnostic evidence in #269; that wrapper is not the shipped native rewriting implementation. No independent semantic or general conversation score is inferred.
 
 **Public hub:** Nabu version 44 now derives its main turn card and footer from
 the same validated public Imp receipts. [Publication receipt #268](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/268)

@@ -1,6 +1,8 @@
 # Results and their tests
 
-Last reviewed: 2026-12-11.
+Last reviewed: 2026-12-12.
+
+[December 12 reader replay](../handoff/al/reader-capability-review-2026-12-12/REPORT.md): 150/150 canonical, 750/750 known paraphrases and 200/200 withholding controls; all 900 positive field/value checks matched. All 68 focused tests passed. The visible museum diagnostic answered 13/13 declared-style questions, retained seven nearby wording misses and withheld three unproved qualifications. [Current forms and interpretation scope](READER_CAPABILITIES.md). Earlier failures remain at their own pins beside repairs and retests.
 
 [34 native acceptance contracts](../evaluation/native-contracts-34/RESULTS.md)
 retain the supplied Python 3.10 failure, first 29/34 matrix and separate repairs.
