@@ -4,8 +4,8 @@ Last reviewed: 2026-12-12.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `0abccfcd93edc3e9f94b5e23c5f26acb13acfce0` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `1b1b98262482116acfd60a9038b4d8c9144afffb05fd0adba2562d1b73427b44`.
+Base commit: `0f52e1f3bbee92939a349334da08d27fef8375ca` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `ba13ce3fffc701338177d3647682f2c0f46afd131c84c01724b42ab06c611a0d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,28 +15,38 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Push this to b tests and mplpb merge it into papers PDF * Editable text * Paper, evidence and reproducible build ZIP
+Yes what would be good today? I was thinking an audit from pr1 to today checking loose ends
+This is also not first audit from pr1 they should be in history
+Name it something appropriate we will build a contract around it
+I agree and check other cast for triangulations for diagnostic use
 
 ### Implemented scope
 
-- Publish the approved Continuity from an iPad v1.0 PDF, Markdown and paper/evidence/build ZIP under papers in both repositories.
-- Preserve the three original file hashes, add navigation/checksums and keep historical research evidence unchanged.
+- Name Themis: Audit and Reconcile the Record; publish a proposed manual/software-assisted v0.1 contract and keep it separate from prospective qualification.
+- Continue the earlier PR1–144 review, Clio PR1–216 snapshot, December5 tidy-up and December9 maintenance record; preserve all original snapshots.
+- Audit all292 PR metadata records through293 and selectively reconcile publications, prior findings, current source, artifact retention, branch protections and actual cast outputs.
+- Add the dated audit report, complete inventory and reproducible evidence ZIP to Clio history. No product runtime or original study changes.
 
 ### Validation recorded
 
-- Approved PDF is 11 pages; original three file hashes verified.
-- Fresh ZIP extraction passed CRC, member hashes and verify.py; rendering from the extracted packet produced identical PDF bytes.
-- First documentation audit flagged the newly staged PDF as unclassified; added its preserved historical SHA-256. Original manuscript hard-line-break spaces are deliberately preserved, so formatting checks target the newly authored navigation/metadata.
-- First hosted infrastructure run 48972274595 failed because HANDOFF.md review inventory retained December 11 while the generated document used December 12. Preserved log and report; corrected inventory date without weakening checks. Approved paper bytes remain unchanged.
+- 292 PRs enumerated in25-record pages with an empty final page;15 verified as an issue.189 merged,92 open,11 closed unmerged.
+- All215 Clio PR numbers remain;77 newer records and six normalized prior state changes. Metadata replay reproduced from the extracted45-member ZIP; CRC/inventory/all44payload hashes passed.
+- Full PR file listings for159/236/279/281/288 reconciled by main Git blobs;18 direct artifact references checked via metadata,17 listed/one not listed.
+- Bear active on main with required archive-first/regression, no bypass actors; all15 PR293 jobs and current main push workflows passed.
+- Clio/Chronos/Gremlin/Imp checks passed; Argus exact base/head report produced121review and55unchanged relationship observations. No independent reviewer claim.
+- Public one/two/twelve-slot budget probe returned abstain/partial/supported with zero/one/two claims; no exception and no held Wampus inputs accessed.
 
 ### Limitations and blocked checks
 
-- Paper publication/document QA does not rerun historical experiments or create a new device qualification.
-- Exact-head CI, public byte readbacks and merge receipts remain separate publication steps.
+- This is complete metadata inventory plus targeted reconciliation, not an exhaustive re-execution of every historical diff/experiment or whole-system certification.
+- Proposed Themis contract written after initial observations; prospective acceptance contrasts remain NOT_RUN.
+- Original private/held payloads and old bulk CI ZIPs were not downloaded. Metadata presence is not artifact integrity verification.
+- Current papers/notes and desktop candidates need separate integration decisions; existing holds and pair-specific approvals remain.
 
 ### Next steps
 
-- Publish both scoped branches, verify public payloads and required exact-head CI, then merge under the user approval.
+- Publish one audit-history draft with exact source/evidence pins and verify its remote bytes.
+- Return the prioritized follow-up list and proposed contract to Mitchell; no automatic merge, bulk PR closure, history/artefact deletion or held-study restart.
 
 ## Use this ZIP in your repository
 

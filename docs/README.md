@@ -1,6 +1,6 @@
 # Documentation index
 
-Last reviewed: 2026-12-11.
+Last reviewed: 2026-12-12.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
@@ -22,6 +22,8 @@ retain separate authority labels. Combined MPLPB is a technical case study, stil
 being tested, not proven world-first.
 
 [Combined MPLPB’s full environment](COMBINED_MPLPB.md) · [Clio evolution and switches](clio/README.md) · [ChatGitty Cast Hangout](../handoff/CHATGITTY_CAST_HANGOUT.md)
+
+[Themis — audit history and open-work reconciliation](clio/audits/README.md): earlier audits, the December 12 follow-up and proposed evidence/disposition contract.
 
 [Research arc, 2024–2026](research/arc-2024-2026/README.md) — dated papers, public tests 001/002, repository snapshots and an offline evidence verifier.
 

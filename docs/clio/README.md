@@ -1,6 +1,6 @@
 # Clio — Combined MPLPB’s evolution from PR #1
 
-Last reviewed: 2026-12-03.
+Last reviewed: 2026-12-12.
 
 Clio explains how the closed local ledger grew into a research and continuity
 environment. It is a historical navigation map, not a new reader, dispatcher
@@ -20,6 +20,11 @@ report bodies and discussion comments with content hashes, head pins, states
 and exact note links. There were 152 merged PRs, one closed unmerged PR,
 54 open drafts and eight other open PRs. State comes from GitHub metadata,
 not from a report’s older “pending” wording. No experiment was rerun or regraded.
+
+[Themis — recurring audit history and loose-end reconciliation](audits/README.md)
+continues the earlier reviews with a separate December 12 snapshot through
+PR #293, prior-to-current dispositions and cast diagnostics. The original
+December 3 counts, PR reports and switch observations below retain their scope.
 
 The system existed before PR #1. The stages below describe the available PR
 record, not the beginning of all MPLPB work. Numbered stages aid reading; they
