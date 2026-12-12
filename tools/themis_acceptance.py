@@ -174,9 +174,15 @@ def feed(facts):
 
 
 def complete_snapshot(item):
-    return (isinstance(item, dict) and is_hash(item.get('main'), 40)
-            and isinstance(item.get('boundary'), int) and item['boundary'] > 0
-            and isinstance(item.get('prs'), dict) and bool(item['prs']))
+    if not isinstance(item, dict) or not is_hash(item.get('main'), 40):
+        return False
+    boundary, prs = item.get('boundary'), item.get('prs')
+    if type(boundary) is not int or boundary <= 0 or not isinstance(prs, dict) or not prs:
+        return False
+    if not all(re.fullmatch('[1-9][0-9]*', key) and
+               (is_hash(value, 40) or is_hash(value, 64)) for key, value in prs.items()):
+        return False
+    return max(map(int, prs)) == boundary
 
 
 def snapshot(facts):
@@ -291,8 +297,10 @@ def main():
         output = accept(args.input)
         passed = output['passed'] == output['total']
     else:
-        output = evaluate_all(json.loads(args.input.read_text()))
-        passed = all(x['disposition'] != 'stop_drift' for x in output)
+        items = json.loads(args.input.read_text())
+        output = evaluate_all(items)
+        passed = all(row['disposition'] == 'stable_snapshot'
+                     for item, row in zip(items, output) if item['kind'] == 'snapshot')
     with args.output.open('x') as stream:
         json.dump(output, stream, indent=2, sort_keys=True)
         stream.write('\n')
