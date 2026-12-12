@@ -1,0 +1,554 @@
+[
+  {
+    "id": "pr-1",
+    "kind": "pr",
+    "scope": "Harbor index is still taking review comments",
+    "facts": {
+      "state": "open",
+      "merged_at": null,
+      "merge_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "pins": {
+      "pr": "https://evidence.example.invalid/records/pr-1-pr"
+    }
+  },
+  {
+    "id": "pr-2",
+    "kind": "pr",
+    "scope": "Garden patch was accepted on Tuesday",
+    "facts": {
+      "state": "closed",
+      "merged_at": "2026-05-05T09:00:00Z",
+      "merge_sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "pins": {
+      "pr": "https://evidence.example.invalid/records/pr-2-pr"
+    }
+  },
+  {
+    "id": "pr-3",
+    "kind": "pr",
+    "scope": "Canceled translation request retains a generated ref",
+    "facts": {
+      "state": "closed",
+      "merged_at": null,
+      "merge_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "pins": {
+      "pr": "https://evidence.example.invalid/records/pr-3-pr"
+    }
+  },
+  {
+    "id": "labels-1",
+    "kind": "labels",
+    "scope": "A catalogue draft still has an active review window",
+    "facts": {
+      "clio": "draft",
+      "api": "open"
+    },
+    "pins": {
+      "clio": "https://evidence.example.invalid/records/labels-1-clio",
+      "api": "https://evidence.example.invalid/records/labels-1-api"
+    }
+  },
+  {
+    "id": "labels-2",
+    "kind": "labels",
+    "scope": "The pamphlet was actually accepted since the index",
+    "facts": {
+      "clio": "open",
+      "api": "merged"
+    },
+    "pins": {
+      "clio": "https://evidence.example.invalid/records/labels-2-clio",
+      "api": "https://evidence.example.invalid/records/labels-2-api"
+    }
+  },
+  {
+    "id": "labels-3",
+    "kind": "labels",
+    "scope": "The ticket says archived with no state mapping",
+    "facts": {
+      "clio": "archived",
+      "api": "open"
+    },
+    "pins": {
+      "clio": "https://evidence.example.invalid/records/labels-3-clio",
+      "api": "https://evidence.example.invalid/records/labels-3-api"
+    }
+  },
+  {
+    "id": "lineage-1",
+    "kind": "lineage",
+    "scope": "Retained sunset export failure and its shipped fix",
+    "facts": {
+      "failure": "FAIL",
+      "repair": "cccccccccccccccccccccccccccccccccccccccc",
+      "retest": "cccccccccccccccccccccccccccccccccccccccc",
+      "regression": "cccccccccccccccccccccccccccccccccccccccc",
+      "integration": {
+        "tested": "cccccccccccccccccccccccccccccccccccccccc",
+        "merged_at": "2026-05-05T09:00:00Z",
+        "commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      }
+    },
+    "pins": {
+      "failure": "https://evidence.example.invalid/records/lineage-1-failure",
+      "repair": "https://evidence.example.invalid/records/lineage-1-repair",
+      "retest": "https://evidence.example.invalid/records/lineage-1-retest",
+      "regression": "https://evidence.example.invalid/records/lineage-1-regression",
+      "integration": "https://evidence.example.invalid/records/lineage-1-integration"
+    }
+  },
+  {
+    "id": "lineage-2",
+    "kind": "lineage",
+    "scope": "The new checkout was tested on a different revision",
+    "facts": {
+      "failure": "FAIL",
+      "repair": "cccccccccccccccccccccccccccccccccccccccc",
+      "retest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "regression": "cccccccccccccccccccccccccccccccccccccccc",
+      "integration": {
+        "tested": "cccccccccccccccccccccccccccccccccccccccc",
+        "merged_at": "2026-05-05T09:00:00Z",
+        "commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      }
+    },
+    "pins": {
+      "failure": "https://evidence.example.invalid/records/lineage-2-failure",
+      "repair": "https://evidence.example.invalid/records/lineage-2-repair",
+      "retest": "https://evidence.example.invalid/records/lineage-2-retest",
+      "regression": "https://evidence.example.invalid/records/lineage-2-regression",
+      "integration": "https://evidence.example.invalid/records/lineage-2-integration"
+    }
+  },
+  {
+    "id": "lineage-3",
+    "kind": "lineage",
+    "scope": "A green dry-run ref is available for the folder fix",
+    "facts": {
+      "failure": "FAIL",
+      "repair": "cccccccccccccccccccccccccccccccccccccccc",
+      "retest": "cccccccccccccccccccccccccccccccccccccccc",
+      "regression": "cccccccccccccccccccccccccccccccccccccccc",
+      "integration": {
+        "tested": "cccccccccccccccccccccccccccccccccccccccc",
+        "merged_at": null,
+        "commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      }
+    },
+    "pins": {
+      "failure": "https://evidence.example.invalid/records/lineage-3-failure",
+      "repair": "https://evidence.example.invalid/records/lineage-3-repair",
+      "retest": "https://evidence.example.invalid/records/lineage-3-retest",
+      "regression": "https://evidence.example.invalid/records/lineage-3-regression",
+      "integration": "https://evidence.example.invalid/records/lineage-3-integration"
+    }
+  },
+  {
+    "id": "regression-1",
+    "kind": "regression",
+    "scope": "Current merge queue loses one required receipt",
+    "facts": {
+      "status": "present",
+      "obligation": "publication receipt",
+      "owner": "Maintainer",
+      "next_check": "Rerun one failed delivery path on the pinned revision."
+    },
+    "pins": {
+      "source": "https://evidence.example.invalid/records/regression-1-source",
+      "observation": "https://evidence.example.invalid/records/regression-1-observation"
+    }
+  },
+  {
+    "id": "regression-2",
+    "kind": "regression",
+    "scope": "Only a historic description remains for the exporter",
+    "facts": {
+      "status": "unknown",
+      "obligation": "export data"
+    },
+    "pins": {
+      "source": "https://evidence.example.invalid/records/regression-2-source"
+    }
+  },
+  {
+    "id": "regression-3",
+    "kind": "regression",
+    "scope": "The newest exporter trace supplies the obligation",
+    "facts": {
+      "status": "cleared",
+      "obligation": "export data"
+    },
+    "pins": {
+      "source": "https://evidence.example.invalid/records/regression-3-source",
+      "observation": "https://evidence.example.invalid/records/regression-3-observation"
+    }
+  },
+  {
+    "id": "hold-1",
+    "kind": "hold",
+    "scope": "A reserved reader packet awaits release",
+    "facts": {
+      "active": true,
+      "executed": false
+    },
+    "pins": {
+      "hold": "https://evidence.example.invalid/records/hold-1-hold"
+    }
+  },
+  {
+    "id": "hold-2",
+    "kind": "hold",
+    "scope": "A postponed panel has an uncorroborated run claim",
+    "facts": {
+      "active": true,
+      "executed": true
+    },
+    "pins": {
+      "hold": "https://evidence.example.invalid/records/hold-2-hold"
+    }
+  },
+  {
+    "id": "hold-3",
+    "kind": "hold",
+    "scope": "A planned verification has no current hold receipt",
+    "facts": {
+      "active": null,
+      "executed": false
+    },
+    "pins": {}
+  },
+  {
+    "id": "custody-1",
+    "kind": "custody",
+    "scope": "An unrecovered tape has a new manual transcription",
+    "facts": {
+      "original": "tape-1",
+      "status": "unavailable",
+      "replacement": "transcript-2"
+    },
+    "pins": {
+      "custody": "https://evidence.example.invalid/records/custody-1-custody",
+      "decision": "https://evidence.example.invalid/records/custody-1-decision",
+      "replacement": "https://evidence.example.invalid/records/custody-1-replacement"
+    }
+  },
+  {
+    "id": "custody-2",
+    "kind": "custody",
+    "scope": "A scan is offered under the missing original identifier",
+    "facts": {
+      "original": "book-1",
+      "status": "unavailable",
+      "replacement": "book-1"
+    },
+    "pins": {
+      "custody": "https://evidence.example.invalid/records/custody-2-custody",
+      "decision": "https://evidence.example.invalid/records/custody-2-decision",
+      "replacement": "https://evidence.example.invalid/records/custody-2-replacement"
+    }
+  },
+  {
+    "id": "custody-3",
+    "kind": "custody",
+    "scope": "An original photo is confirmed in custody",
+    "facts": {
+      "original": "photo-original",
+      "status": "retained"
+    },
+    "pins": {
+      "custody": "https://evidence.example.invalid/records/custody-3-custody"
+    }
+  },
+  {
+    "id": "availability-1",
+    "kind": "availability",
+    "scope": "The build download has expired while a Git transcript survives",
+    "facts": {
+      "status": "unavailable",
+      "fallback_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    },
+    "pins": {
+      "artifact": "https://evidence.example.invalid/records/availability-1-artifact",
+      "fallback": "https://evidence.example.invalid/records/availability-1-fallback"
+    }
+  },
+  {
+    "id": "availability-2",
+    "kind": "availability",
+    "scope": "An old build locator times out with no fallback proved",
+    "facts": {
+      "status": "unavailable"
+    },
+    "pins": {
+      "artifact": "https://evidence.example.invalid/records/availability-2-artifact"
+    }
+  },
+  {
+    "id": "availability-3",
+    "kind": "availability",
+    "scope": "Binary downloads succeeded and the expected seal checked",
+    "facts": {
+      "status": "available",
+      "artifact_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    },
+    "pins": {
+      "artifact": "https://evidence.example.invalid/records/availability-3-artifact"
+    }
+  },
+  {
+    "id": "provenance-1",
+    "kind": "provenance",
+    "scope": "Three dashboards restate one expense ledger",
+    "facts": {
+      "views": [
+        "view-a",
+        "view-b",
+        "view-c"
+      ],
+      "parents": {
+        "view-a": [
+          "root"
+        ],
+        "view-b": [
+          "view-a"
+        ],
+        "view-c": [
+          "root"
+        ],
+        "root": []
+      }
+    },
+    "pins": {
+      "view-a": "https://evidence.example.invalid/records/provenance-1-view-a",
+      "view-b": "https://evidence.example.invalid/records/provenance-1-view-b",
+      "view-c": "https://evidence.example.invalid/records/provenance-1-view-c",
+      "root": "https://evidence.example.invalid/records/provenance-1-root"
+    }
+  },
+  {
+    "id": "provenance-2",
+    "kind": "provenance",
+    "scope": "Two reports cite different raw registers",
+    "facts": {
+      "views": [
+        "view-a",
+        "view-b"
+      ],
+      "parents": {
+        "view-a": [
+          "root"
+        ],
+        "view-b": [
+          "other"
+        ],
+        "root": [],
+        "other": []
+      }
+    },
+    "pins": {
+      "view-a": "https://evidence.example.invalid/records/provenance-2-view-a",
+      "view-b": "https://evidence.example.invalid/records/provenance-2-view-b",
+      "root": "https://evidence.example.invalid/records/provenance-2-root",
+      "other": "https://evidence.example.invalid/records/provenance-2-other"
+    }
+  },
+  {
+    "id": "provenance-3",
+    "kind": "provenance",
+    "scope": "A purported source links back to its own digest",
+    "facts": {
+      "views": [
+        "view-a"
+      ],
+      "parents": {
+        "view-a": [
+          "root"
+        ],
+        "root": [
+          "view-a"
+        ]
+      }
+    },
+    "pins": {
+      "view-a": "https://evidence.example.invalid/records/provenance-3-view-a",
+      "root": "https://evidence.example.invalid/records/provenance-3-root"
+    }
+  },
+  {
+    "id": "feed-1",
+    "kind": "feed",
+    "scope": "The valid bulletin ends before a later acknowledged merge",
+    "facts": {
+      "valid": true,
+      "feed_through": "2026-05-05T09:00:00Z",
+      "events": [],
+      "candidates": {
+        "28": "2026-05-06T09:00:00Z"
+      }
+    },
+    "pins": {
+      "feed": "https://evidence.example.invalid/records/feed-1-feed",
+      "github": "https://evidence.example.invalid/records/feed-1-github"
+    }
+  },
+  {
+    "id": "feed-2",
+    "kind": "feed",
+    "scope": "A selected merge is explicitly represented in the ledger",
+    "facts": {
+      "valid": true,
+      "feed_through": "2026-05-06T09:00:00Z",
+      "events": [
+        "31"
+      ],
+      "candidates": {
+        "31": "2026-05-05T09:00:00Z"
+      }
+    },
+    "pins": {
+      "feed": "https://evidence.example.invalid/records/feed-2-feed",
+      "github": "https://evidence.example.invalid/records/feed-2-github"
+    }
+  },
+  {
+    "id": "feed-3",
+    "kind": "feed",
+    "scope": "A corrupted receipt chain has dated entries",
+    "facts": {
+      "valid": false,
+      "feed_through": "2026-05-06T09:00:00Z",
+      "events": [
+        "31"
+      ],
+      "candidates": {
+        "31": "2026-05-05T09:00:00Z"
+      }
+    },
+    "pins": {
+      "feed": "https://evidence.example.invalid/records/feed-3-feed",
+      "github": "https://evidence.example.invalid/records/feed-3-github"
+    }
+  },
+  {
+    "id": "snapshot-1",
+    "kind": "snapshot",
+    "scope": "An operator rebases the audit branch during collection",
+    "facts": {
+      "before": {
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "boundary": 4,
+        "prs": {
+          "4": "cccccccccccccccccccccccccccccccccccccccc"
+        }
+      },
+      "after": {
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "boundary": 4,
+        "prs": {
+          "4": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        }
+      }
+    },
+    "pins": {
+      "before": "https://evidence.example.invalid/records/snapshot-1-before",
+      "after": "https://evidence.example.invalid/records/snapshot-1-after"
+    }
+  },
+  {
+    "id": "snapshot-2",
+    "kind": "snapshot",
+    "scope": "The shipping branch and reviewed PR stay identical",
+    "facts": {
+      "before": {
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "boundary": 4,
+        "prs": {
+          "4": "cccccccccccccccccccccccccccccccccccccccc"
+        }
+      },
+      "after": {
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "boundary": 4,
+        "prs": {
+          "4": "cccccccccccccccccccccccccccccccccccccccc"
+        }
+      }
+    },
+    "pins": {
+      "before": "https://evidence.example.invalid/records/snapshot-2-before",
+      "after": "https://evidence.example.invalid/records/snapshot-2-after"
+    }
+  },
+  {
+    "id": "snapshot-3",
+    "kind": "snapshot",
+    "scope": "A release advances main mid-inventory",
+    "facts": {
+      "before": {
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "boundary": 4,
+        "prs": {
+          "4": "cccccccccccccccccccccccccccccccccccccccc"
+        }
+      },
+      "after": {
+        "main": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "boundary": 4,
+        "prs": {
+          "4": "cccccccccccccccccccccccccccccccccccccccc"
+        }
+      }
+    },
+    "pins": {
+      "before": "https://evidence.example.invalid/records/snapshot-3-before",
+      "after": "https://evidence.example.invalid/records/snapshot-3-after"
+    }
+  },
+  {
+    "id": "snapshot-4",
+    "kind": "snapshot",
+    "scope": "Final ref lookup returned no result",
+    "facts": {
+      "before": {
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "boundary": 4,
+        "prs": {
+          "4": "cccccccccccccccccccccccccccccccccccccccc"
+        }
+      },
+      "after": null
+    },
+    "pins": {
+      "before": "https://evidence.example.invalid/records/snapshot-4-before"
+    }
+  },
+  {
+    "id": "supersession-1",
+    "kind": "supersession",
+    "scope": "A replacement PR brought the exact field guide into main",
+    "facts": {
+      "matched": true
+    },
+    "pins": {
+      "original": "https://evidence.example.invalid/records/supersession-1-original",
+      "successor": "https://evidence.example.invalid/records/supersession-1-successor",
+      "comparison": "https://evidence.example.invalid/records/supersession-1-comparison"
+    }
+  },
+  {
+    "id": "supersession-2",
+    "kind": "supersession",
+    "scope": "A similar title does not establish content integration",
+    "facts": {
+      "matched": false
+    },
+    "pins": {
+      "original": "https://evidence.example.invalid/records/supersession-2-original",
+      "successor": "https://evidence.example.invalid/records/supersession-2-successor",
+      "comparison": "https://evidence.example.invalid/records/supersession-2-comparison"
+    }
+  }
+]
