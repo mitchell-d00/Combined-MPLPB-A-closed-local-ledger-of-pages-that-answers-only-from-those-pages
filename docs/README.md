@@ -1,6 +1,6 @@
 # Documentation index
 
-Last reviewed: 2026-12-11.
+Last reviewed: 2026-12-12.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
@@ -42,6 +42,7 @@ connects the seven departments without moving their files.
 |---|---|
 | Trace a module, workflow or companion project | [Architecture and connection map](PACKAGE_GUIDE.md) / [repository inventory](../CONTENTS) |
 | Install browser, desktop, native CLI or sorter | [Installation](INSTALLATION.md) |
+| Ask supported questions and follow the latest repairs | [Current reader capabilities and December 12 replay](READER_CAPABILITIES.md) |
 | Try supported, ambiguous and refused archival questions | [Five-minute archival tutorial](ARCHIVAL_INSPECTION.md) |
 | Compare measured versions and unknown accuracy metrics | [Benchmark dashboard](benchmarks/dashboard.md) |
 | Sort unformatted text without promoting claims | [Offline sorter](PREPROCESSING_SORTER.md) |
@@ -105,6 +106,7 @@ are not rewritten to fit current package language.
 | Guide | Scope |
 |---|---|
 | [Closed-ledger diagnostics and operational observations](CLOSED_LEDGER_BOUNDARIES.md) | Source integrity, finite statement support and outside-world truth are distinct. |
+| [Current reader capabilities](READER_CAPABILITIES.md) | Working question families, December 12 replay, retained repairs and precise remaining wording limits. |
 | [Sealed delivery and human clarification](DELIVERY_AND_CLARIFICATION.md) | Answers and inspection |
 | [General answer pipeline — 2.1.0rc1](GENERAL_ANSWER_PIPELINE.md) | Strict proof, candidate inspection and model-only interpretation retain separate support states. |
 | [Page retrieval and answer authority](PAGE_RETRIEVAL.md) | One owner returns a page; competing owners stop; no owner refuses. Page retrieval is not an answer proof. |

@@ -4,8 +4,8 @@ Last reviewed: 2026-12-12.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `0abccfcd93edc3e9f94b5e23c5f26acb13acfce0` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `1b1b98262482116acfd60a9038b4d8c9144afffb05fd0adba2562d1b73427b44`.
+Base commit: `0f52e1f3bbee92939a349334da08d27fef8375ca` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `62c532d20df940d0c6fc524b80495fa139f3b7571c6d429dada65cf49fa92476`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,28 +15,30 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Push this to b tests and mplpb merge it into papers PDF * Editable text * Paper, evidence and reproducible build ZIP
+Falure is kept patched and recorded but not lived in update what it can do now in documents readme etc sat dec 12 2026
 
 ### Implemented scope
 
-- Publish the approved Continuity from an iPad v1.0 PDF, Markdown and paper/evidence/build ZIP under papers in both repositories.
-- Preserve the three original file hashes, add navigation/checksums and keep historical research evidence unchanged.
+- Update README, user/current-status/conversation/field guides, public description and human/machine discovery to lead with current supported capabilities.
+- Retain first failures at their original pins and link their separate fixes, retests and current shipping receipts.
+- Publish the December 12 known-packet replay, focused tests and diagnostic strengths/remaining misses with a reproducible evidence ZIP.
 
 ### Validation recorded
 
-- Approved PDF is 11 pages; original three file hashes verified.
-- Fresh ZIP extraction passed CRC, member hashes and verify.py; rendering from the extracted packet produced identical PDF bytes.
-- First documentation audit flagged the newly staged PDF as unclassified; added its preserved historical SHA-256. Original manuscript hard-line-break spaces are deliberately preserved, so formatting checks target the newly authored navigation/metadata.
-- First hosted infrastructure run 48972274595 failed because HANDOFF.md review inventory retained December 11 while the generated document used December 12. Preserved log and report; corrected inventory date without weakening checks. Approved paper bytes remain unchanged.
+- Public main 0f52e1f3bbee92939a349334da08d27fef8375ca and executing checkout 2ce097fdd8e9e631a9dfea1c06221418e720772e had identical clean source tree 3e15d57f9d5b3d094b2b8c0eaeb72eb21b37a287.
+- 150/150 canonical, 750/750 known paraphrases, 200/200 withholding controls; 900/900 expected field/value matches, zero incorrect supported values or errors.
+- 68 focused test methods passed. New visible diagnostic: 13/13 supported-style queries answered, seven adjacent wording misses retained, three unproved-qualification controls withheld; Sunday chat answered and external-profile control withheld.
+- Evidence ZIP CRC, exact inventory and all 16 payload hashes passed; bundled replay runner reproduced the observed results in a new output directory.
 
 ### Limitations and blocked checks
 
-- Paper publication/document QA does not rerun historical experiments or create a new device qualification.
-- Exact-head CI, public byte readbacks and merge receipts remain separate publication steps.
+- Known synthetic replay and visible diagnostics are not independent user studies or a general-language accuracy percentage.
+- Seven current wording misses remain open. No runtime, held study, historical score or permission policy changed.
+- Documentation publication, exact-head CI and any merge/deployment have separate receipts.
 
 ### Next steps
 
-- Publish both scoped branches, verify public payloads and required exact-head CI, then merge under the user approval.
+- Publish one scoped documentation draft PR with the evidence archive, verify published hashes and report exact-head CI separately.
 
 ## Use this ZIP in your repository
 

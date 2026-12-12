@@ -1,6 +1,6 @@
 # Bounded field-question normalization
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-12.
 
 The strict pipeline accepts additional whole-question structures for literal
 body fields. For example, `Tell me the custody location listed on record ARCH-91.`
@@ -36,6 +36,13 @@ and native citation, delivery and final source-state checks remain required.
 See the [retained diagnostic and sandbox packet](../papers/nabu-map-first-run-2026-12-09/README.md).
 
 ## Reproduction
+
+The [December 12 current-source replay](READER_CAPABILITIES.md#checked-on-saturday-december-12-2026)
+passed 150/150 canonical questions, 750/750 known paraphrases and 200/200
+withholding controls. All 900 positive field/value checks matched, with no errors
+or incorrect supported values. The original 0/750 result remains the earlier
+reader's result; it is not the present coverage of these forms. This is replay of
+a known synthetic packet, not an unseen-language or independent-user study.
 
 The unchanged public reproduction ZIP and before/after results are retained in
 [the experiment directory](../evaluation/field-question-normalization/2026-11-20).
