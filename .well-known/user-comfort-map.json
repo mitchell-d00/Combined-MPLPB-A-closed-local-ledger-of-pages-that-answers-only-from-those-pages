@@ -1,17 +1,38 @@
 {
   "schema": "mplpb-user-comfort-map-v1",
-  "reviewed_on": "2026-12-04",
+  "reviewed_on": "2026-12-12",
   "title": "User Comfort Map",
   "repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
   "rationale_source": "Mitchell’s explanation in his conversation with Grok, relayed by Mitchell on 2026-12-04.",
-  "introduction": "Nabu is the hub for shipped modular components. Take one cast role, tool, game or method, or combine as many as you need. Combined MPLPB demonstrates the full system in use to build and maintain MPLPB. Names and illustrations are optional memory aids; literal function labels describe the delivered work.",
+  "introduction": "Browse the public catalog to find a project, tool, game, method or record. Use one entry and its help without learning the research cast. Each component keeps its own prerequisites and evidence. Combined MPLPB is one integrated research demonstration of the pattern.",
   "main_path_ids": [
+    "nabu",
     "shamash",
     "enki",
-    "nabu",
     "nisaba"
   ],
   "members": [
+    {
+      "id": "nabu",
+      "name": "Nabu",
+      "functional_description": "Look · Explore the Record",
+      "dual_label": "Nabu — Look · Explore the Record",
+      "why_this_name": "Nabu, patron of scribes and writing, provides the record-keeping association for the public index.",
+      "starter": "Help me use Nabu https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "guide": "https://nabu-observation-index.games-inc-5395.chatgpt.site/#directory",
+      "project_slug": "nabu",
+      "group": "The four paths",
+      "functional_name": "Look · Explore the Record",
+      "artifact_kind": "navigation guide",
+      "plain_description": "Find something useful and explore it",
+      "mnemonic": "Nabu",
+      "display_label": "Look · Explore the Record (Nabu)",
+      "audience": [
+        "public visitors",
+        "users",
+        "watchers"
+      ]
+    },
     {
       "id": "shamash",
       "name": "Shamash",
@@ -23,7 +44,10 @@
       "project_slug": "shamash",
       "group": "The four paths",
       "functional_name": "Use · Read the Ledger",
-      "artifact_kind": "navigation guide"
+      "artifact_kind": "navigation guide",
+      "plain_description": "Use your documents and check answers",
+      "mnemonic": "Shamash",
+      "display_label": "Use · Read the Ledger (Shamash)"
     },
     {
       "id": "enki",
@@ -36,20 +60,15 @@
       "project_slug": "enki",
       "group": "The four paths",
       "functional_name": "Experiment · Build the Ledger",
-      "artifact_kind": "navigation guide"
-    },
-    {
-      "id": "nabu",
-      "name": "Nabu",
-      "functional_description": "Look · Explore the Record",
-      "dual_label": "Nabu — Look · Explore the Record",
-      "why_this_name": "Nabu, patron of scribes and writing, provides the record-keeping association for the public index.",
-      "starter": "Help me use Nabu https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
-      "guide": "https://nabu-observation-index.games-inc-5395.chatgpt.site/#directory",
-      "project_slug": "nabu",
-      "group": "The four paths",
-      "functional_name": "Look · Explore the Record",
-      "artifact_kind": "navigation guide"
+      "artifact_kind": "navigation guide",
+      "plain_description": "Build, test or inspect experiments — optional research and development",
+      "mnemonic": "Enki",
+      "display_label": "Experiment · Build the Ledger (Enki)",
+      "audience": [
+        "developers",
+        "researchers"
+      ],
+      "optional_for_ordinary_use": true
     },
     {
       "id": "nisaba",
@@ -62,7 +81,10 @@
       "project_slug": "explore-the-method",
       "group": "The four paths",
       "functional_name": "Method · Guide to the Method",
-      "artifact_kind": "navigation guide"
+      "artifact_kind": "navigation guide",
+      "plain_description": "Understand the approach and its limits — optional method reading",
+      "mnemonic": "Nisaba",
+      "display_label": "Method · Guide to the Method (Nisaba)"
     },
     {
       "id": "charon",
@@ -75,7 +97,10 @@
       "project_slug": "charon",
       "group": "The built-in cast",
       "functional_name": "Orient a new session",
-      "artifact_kind": "published component, guide or study route"
+      "artifact_kind": "published component, guide or study route",
+      "plain_description": "Pick up work in a new session",
+      "mnemonic": "Charon",
+      "display_label": "Orient a new session (Charon)"
     },
     {
       "id": "gremlin",
@@ -88,7 +113,10 @@
       "project_slug": "gremlin",
       "group": "The built-in cast",
       "functional_name": "Map components, dependencies and reusable work",
-      "artifact_kind": "published component, guide or study route"
+      "artifact_kind": "published component, guide or study route",
+      "plain_description": "See what depends on what and what needs revisiting",
+      "mnemonic": "Gremlin",
+      "display_label": "Map components, dependencies and reusable work (Gremlin)"
     },
     {
       "id": "chronos",
@@ -101,7 +129,10 @@
       "project_slug": "chronos",
       "group": "The built-in cast",
       "functional_name": "Track dates, revisions and event order",
-      "artifact_kind": "published component, guide or study route"
+      "artifact_kind": "published component, guide or study route",
+      "plain_description": "See when work happened and which revision it used",
+      "mnemonic": "Chronos",
+      "display_label": "Track dates, revisions and event order (Chronos)"
     },
     {
       "id": "janus",
@@ -114,7 +145,10 @@
       "project_slug": "janus",
       "group": "The built-in cast",
       "functional_name": "Keep possible paths and reconsideration conditions visible",
-      "artifact_kind": "published component, guide or study route"
+      "artifact_kind": "published component, guide or study route",
+      "plain_description": "Keep alternatives available for later reconsideration",
+      "mnemonic": "Janus",
+      "display_label": "Keep possible paths and reconsideration conditions visible (Janus)"
     },
     {
       "id": "argus",
@@ -127,7 +161,10 @@
       "project_slug": "argus",
       "group": "The built-in cast",
       "functional_name": "Check relationships and their supporting evidence",
-      "artifact_kind": "published component, guide or study route"
+      "artifact_kind": "published component, guide or study route",
+      "plain_description": "Inspect connections and the evidence behind them",
+      "mnemonic": "Argus",
+      "display_label": "Check relationships and their supporting evidence (Argus)"
     },
     {
       "id": "tartarus",
@@ -140,7 +177,10 @@
       "project_slug": "tartarus",
       "group": "The built-in cast",
       "functional_name": "Gate blind custody, first returns and score reveal",
-      "artifact_kind": "published component, guide or study route"
+      "artifact_kind": "published component, guide or study route",
+      "plain_description": "Keep study stages and unreleased material separate",
+      "mnemonic": "Tartarus",
+      "display_label": "Gate blind custody, first returns and score reveal (Tartarus)"
     },
     {
       "id": "imp",
@@ -153,7 +193,10 @@
       "project_slug": "imp",
       "group": "The built-in cast",
       "functional_name": "Incremental Mapping Process · Publish turn receipts",
-      "artifact_kind": "published component, guide or study route"
+      "artifact_kind": "published component, guide or study route",
+      "plain_description": "Follow published progress and handoffs",
+      "mnemonic": "Imp",
+      "display_label": "Incremental Mapping Process · Publish turn receipts (Imp)"
     },
     {
       "id": "clio",
@@ -166,7 +209,10 @@
       "project_slug": "clio",
       "group": "The built-in cast",
       "functional_name": "Trace project history and recorded reasons",
-      "artifact_kind": "published component, guide or study route"
+      "artifact_kind": "published component, guide or study route",
+      "plain_description": "Find earlier work and why decisions changed",
+      "mnemonic": "Clio",
+      "display_label": "Trace project history and recorded reasons (Clio)"
     },
     {
       "id": "mitchell",
@@ -179,7 +225,10 @@
       "project_slug": "al-betty-outside",
       "group": "Research & collaboration",
       "functional_name": "Human direction and authorization",
-      "artifact_kind": "published work-role definition"
+      "artifact_kind": "published work-role definition",
+      "plain_description": "Choose the work and authorize the next step",
+      "mnemonic": "M",
+      "display_label": "Human direction and authorization (M)"
     },
     {
       "id": "al",
@@ -192,7 +241,10 @@
       "project_slug": "al-betty-outside",
       "group": "Research & collaboration",
       "functional_name": "Review evidence and propose the next test",
-      "artifact_kind": "published work-role definition"
+      "artifact_kind": "published work-role definition",
+      "plain_description": "Check the evidence and recommend a next test",
+      "mnemonic": "Al",
+      "display_label": "Review evidence and propose the next test (Al)"
     },
     {
       "id": "betty",
@@ -205,7 +257,10 @@
       "project_slug": "al-betty-outside",
       "group": "Research & collaboration",
       "functional_name": "Implement authorized work, test and retain results",
-      "artifact_kind": "published work-role definition"
+      "artifact_kind": "published work-role definition",
+      "plain_description": "Carry out authorized work and keep its test results",
+      "mnemonic": "Betty",
+      "display_label": "Implement authorized work, test and retain results (Betty)"
     },
     {
       "id": "outside",
@@ -218,7 +273,10 @@
       "project_slug": "al-betty-outside",
       "group": "Research & collaboration",
       "functional_name": "Discuss decisions and challenge interpretations",
-      "artifact_kind": "published work-role definition"
+      "artifact_kind": "published work-role definition",
+      "plain_description": "Discuss an idea and question its interpretation",
+      "mnemonic": "Outside",
+      "display_label": "Discuss decisions and challenge interpretations (Outside)"
     },
     {
       "id": "eleos",
@@ -231,7 +289,10 @@
       "project_slug": "eleos",
       "group": "Research & collaboration",
       "functional_name": "Explain, guide and teach at the user’s pace",
-      "artifact_kind": "published work-role definition"
+      "artifact_kind": "published work-role definition",
+      "plain_description": "Get help at your own pace",
+      "mnemonic": "Eleos",
+      "display_label": "Explain, guide and teach at the user’s pace (Eleos)"
     },
     {
       "id": "book-club",
@@ -244,7 +305,10 @@
       "project_slug": "book-club",
       "group": "Research & collaboration",
       "functional_name": "Explore real-book evidence and bounded reading studies",
-      "artifact_kind": "published component, guide or study route"
+      "artifact_kind": "published component, guide or study route",
+      "plain_description": "Explore books and their source evidence",
+      "mnemonic": "Book Club",
+      "display_label": "Explore real-book evidence and bounded reading studies (Book Club)"
     }
   ],
   "engineering_choices": [
@@ -297,7 +361,10 @@
       "artifact_kind": "released native host operation",
       "entry": "current_output_report",
       "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/4483fbac91a28e4882484c9fece6f6e6a30a3041/docs/SPECIALIST_CONTINUITY_API.md#current-saved-output-readiness",
-      "scope": "Checks bound current file bytes and supporting records; preserves historical execution separately. Earlier Mnemosyne studies retain their own results and holds."
+      "scope": "Checks bound current file bytes and supporting records; preserves historical execution separately. Earlier Mnemosyne studies retain their own results and holds.",
+      "plain_description": "Check whether a saved output still matches its current evidence",
+      "mnemonic": "Mnemosyne",
+      "display_label": "Current saved-output verifier (Mnemosyne)"
     },
     {
       "id": "frozen-tartarus",
@@ -306,7 +373,10 @@
       "dual_label": "Frozen Tartarus — Turn-based ordinary and staged blind packet handoff method",
       "artifact_kind": "published method and handoff contract",
       "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/FROZEN_TARTARUS.md",
-      "scope": "Tracks pins, authorized releases, first returns, seals and next owners. Held content stays in approved custody."
+      "scope": "Tracks pins, authorized releases, first returns, seals and next owners. Held content stays in approved custody.",
+      "plain_description": "Pass a pinned work packet to the next authorized person or session",
+      "mnemonic": "Frozen Tartarus",
+      "display_label": "Turn-based ordinary and staged blind packet handoff method (Frozen Tartarus)"
     }
   ],
   "system_review": {
@@ -355,5 +425,22 @@
       "reading_rule": "Read a retained failure with its linked repair and current pinned results. A retained first failure does not by itself establish a current defect; a later pass does not erase it or prove all cases. Missing repair/regression evidence stays explicitly unverified.",
       "guarantee_limit": "Regression checks protect measured contracts under tested conditions; they do not guarantee that every later change or new constraint is safe."
     }
+  },
+  "presentation": {
+    "display_order": [
+      "plain_description",
+      "functional_name",
+      "mnemonic"
+    ],
+    "names_optional": true,
+    "catalog_audience": [
+      "public visitors",
+      "users",
+      "watchers"
+    ],
+    "research_route": "enki",
+    "research_optional_for_ordinary_use": true,
+    "legacy_labels": "Existing name, dual_label, IDs and guide URLs remain available for compatibility. New displays should use the presentation order.",
+    "repository_counts": "Reading and evidence scopes, not required installation sizes; see docs/REPOSITORY_MAP.md."
   }
 }

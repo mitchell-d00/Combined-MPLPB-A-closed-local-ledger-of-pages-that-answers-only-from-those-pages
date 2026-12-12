@@ -1,6 +1,6 @@
 # User Comfort Map — shipped modules and literal functions
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-12.
 
 For an AI review of Combined MPLPB / Nabu, [inspect the full system through all four paths](SYSTEM_REVIEW.md) and report exact evidence, coverage gaps and scoped findings.
 
@@ -15,12 +15,16 @@ under human direction; individual components remain separately discoverable
 and selectable. A role definition or method is a usable published artifact,
 just as a tool or game has a concrete implementation or delivery.
 
-The names and illustrations are **memory aids for literal functions**. Use
-**name — literal function** on cards, description pages, guides and machine
-records. A reader can use the function label directly and learn a short handle
-when useful. Basic use does not require learning the full cast or its mythology.
-Published artifacts, installed packages, deployed services and experimentally
-validated behavior keep their own statuses; naming does not change them.
+Use **plain explanation → literal function → optional mnemonic** on cards,
+description pages, guides and machine records. Say what someone can do first;
+then give the precise function and, if useful, the short name and illustration.
+Basic use does not require learning the cast or its mythology.
+
+Nabu's catalog welcomes **public visitors, users and watchers**. Each listing has
+its own entry point and help. **Enki is optional research and development** for
+people who want to build, test or inspect experiments. Keep repository/archive
+counts in the [size map](REPOSITORY_MAP.md), separate from compact installation.
+Published, installed, deployed and experimentally validated keep their own statuses.
 
 [Machine-readable map](../.well-known/user-comfort-map.json) ·
 [Nabu comfort map](https://nabu-observation-index.games-inc-5395.chatgpt.site/user-comfort-map/) ·
@@ -34,33 +38,13 @@ function and offer numbered help choices. It does not spawn a process or grant
 authority. M is the user directing the work. The starter explains the user’s
 role and leaves decisions with them.
 
-### Shamash — Use · Read the Ledger
+<a id="nabu--look--explore-the-record"></a>
 
-Literal function: **Use · Read the Ledger**. Artifact: navigation guide.
-
-Memory aid: Shamash’s sun, truth and justice association is a memory aid for inspecting what the sources support.
-
-[Description and guide](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/MPLPB.md)
-
-```text
-Help me use Shamash https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
-```
-
-### Enki — Experiment · Build the Ledger
-
-Literal function: **Experiment · Build the Ledger**. Artifact: navigation guide.
-
-Memory aid: Enki’s wisdom, craft and creation association is a memory aid for building and testing.
-
-[Description and guide](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/EXPERIMENTAL_LAB.md)
-
-```text
-Help me use Enki https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
-```
-
-### Nabu — Look · Explore the Record
+### Find something useful and explore it
 
 Literal function: **Look · Explore the Record**. Artifact: navigation guide.
+
+Optional mnemonic: **Nabu**.
 
 Memory aid: Nabu, patron of scribes and writing, provides the record-keeping association for the public index.
 
@@ -70,9 +54,45 @@ Memory aid: Nabu, patron of scribes and writing, provides the record-keeping ass
 Help me use Nabu https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Nisaba — Method · Guide to the Method
+<a id="shamash--use--read-the-ledger"></a>
+
+### Use your documents and check answers
+
+Literal function: **Use · Read the Ledger**. Artifact: navigation guide.
+
+Optional mnemonic: **Shamash**.
+
+Memory aid: Shamash’s sun, truth and justice association is a memory aid for inspecting what the sources support.
+
+[Description and guide](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/MPLPB.md)
+
+```text
+Help me use Shamash https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+```
+
+<a id="enki--experiment--build-the-ledger"></a>
+
+### Build, test or inspect experiments — optional research and development
+
+Literal function: **Experiment · Build the Ledger**. Artifact: navigation guide.
+
+Optional mnemonic: **Enki**.
+
+Memory aid: Enki’s wisdom, craft and creation association is a memory aid for building and testing.
+
+[Description and guide](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/EXPERIMENTAL_LAB.md)
+
+```text
+Help me use Enki https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
+```
+
+<a id="nisaba--method--guide-to-the-method"></a>
+
+### Understand the approach and its limits — optional method reading
 
 Literal function: **Method · Guide to the Method**. Artifact: navigation guide.
+
+Optional mnemonic: **Nisaba**.
 
 Memory aid: Nisaba’s writing and accounting association fits the guide to methods and their evidence.
 
@@ -82,9 +102,13 @@ Memory aid: Nisaba’s writing and accounting association fits the guide to meth
 Help me use Nisaba https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Charon — Orient a new session / recover role and working state
+<a id="charon--orient-a-new-session--recover-role-and-working-state"></a>
+
+### Pick up work in a new session
 
 Literal function: **Orient a new session / recover role and working state**. Artifact: repository navigation guide.
+
+Optional mnemonic: **Charon**.
 
 Memory aid: The ferry association marks the job of carrying working context across a session boundary.
 
@@ -94,9 +118,13 @@ Memory aid: The ferry association marks the job of carrying working context acro
 Help me use Charon https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Gremlin — Map components, dependencies and reusable work
+<a id="gremlin--map-components-dependencies-and-reusable-work"></a>
+
+### See what depends on what and what needs revisiting
 
 Literal function: **Map components, dependencies and reusable work**. Artifact: published component, guide or study route.
+
+Optional mnemonic: **Gremlin**.
 
 Memory aid: Gremlin is a distinctive handle for finding the connections, troublesome interactions and unfinished work in a complex project.
 
@@ -106,9 +134,13 @@ Memory aid: Gremlin is a distinctive handle for finding the connections, trouble
 Help me use Gremlin https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Chronos — Track dates, revisions and event order
+<a id="chronos--track-dates-revisions-and-event-order"></a>
+
+### See when work happened and which revision it used
 
 Literal function: **Track dates, revisions and event order**. Artifact: published component, guide or study route.
+
+Optional mnemonic: **Chronos**.
 
 Memory aid: The time association keeps timeline work distinct from an index, dependency map or turn tracker.
 
@@ -118,9 +150,13 @@ Memory aid: The time association keeps timeline work distinct from an index, dep
 Help me use Chronos https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Janus — Keep possible paths and reconsideration conditions visible
+<a id="janus--keep-possible-paths-and-reconsideration-conditions-visible"></a>
+
+### Keep alternatives available for later reconsideration
 
 Literal function: **Keep possible paths and reconsideration conditions visible**. Artifact: repository guide.
+
+Optional mnemonic: **Janus**.
 
 Memory aid: Janus’s two directions provide a memory aid for looking at alternatives and revisiting decisions.
 
@@ -130,9 +166,13 @@ Memory aid: Janus’s two directions provide a memory aid for looking at alterna
 Help me use Janus https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Argus — Check relationships and their supporting evidence
+<a id="argus--check-relationships-and-their-supporting-evidence"></a>
+
+### Inspect connections and the evidence behind them
 
 Literal function: **Check relationships and their supporting evidence**. Artifact: published component, guide or study route.
+
+Optional mnemonic: **Argus**.
 
 Memory aid: The watchful-eyes association marks inspection of relationships and evidence; each Argus study keeps its own measured scope.
 
@@ -142,9 +182,13 @@ Memory aid: The watchful-eyes association marks inspection of relationships and 
 Help me use Argus https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Tartarus — Gate blind custody, first returns and score reveal
+<a id="tartarus--gate-blind-custody-first-returns-and-score-reveal"></a>
+
+### Keep study stages and unreleased material separate
 
 Literal function: **Gate blind custody, first returns and score reveal**. Artifact: published component, guide or study route.
+
+Optional mnemonic: **Tartarus**.
 
 Memory aid: The sealed-gate association marks controlled access and the ordered stages of a blind study.
 
@@ -154,9 +198,13 @@ Memory aid: The sealed-gate association marks controlled access and the ordered 
 Help me use Tartarus https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Imp — Incremental Mapping Process · Publish turn receipts
+<a id="imp--incremental-mapping-process--publish-turn-receipts"></a>
+
+### Follow published progress and handoffs
 
 Literal function: **Incremental Mapping Process · Publish turn receipts**. Artifact: published component, guide or study route.
+
+Optional mnemonic: **Imp**.
 
 Memory aid: Imp is the short handle for Incremental Mapping Process; its messenger image marks incremental progress and handoffs.
 
@@ -166,9 +214,13 @@ Memory aid: Imp is the short handle for Incremental Mapping Process; its messeng
 Help me use Imp https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Clio — Trace project history and recorded reasons
+<a id="clio--trace-project-history-and-recorded-reasons"></a>
+
+### Find earlier work and why decisions changed
 
 Literal function: **Trace project history and recorded reasons**. Artifact: published component, guide or study route.
+
+Optional mnemonic: **Clio**.
 
 Memory aid: Clio, the muse of history, is the memory aid for development history and why decisions changed.
 
@@ -180,9 +232,13 @@ Help me use Clio https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-l
 
 <a id="mitchell--human-direction-and-authorization"></a>
 
-### M — Direct scope and find or understand the record
+<a id="m--direct-scope-and-find-or-understand-the-record"></a>
+
+### Choose the work and authorize the next step
 
 Literal function: **Direct scope and find or understand the record**. Artifact: public guide for the user’s role.
+
+Optional mnemonic: **M**.
 
 The original card is associated with Mitchell, the repository maintainer. The
 stable card ID is `mitchell`. Any user can direct their own work within their
@@ -197,9 +253,13 @@ separate scope and permission.
 Help me use Mitchell https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Al — Review evidence and propose the next test
+<a id="al--review-evidence-and-propose-the-next-test"></a>
+
+### Check the evidence and recommend a next test
 
 Literal function: **Review evidence and propose the next test**. Artifact: published work-role definition.
+
+Optional mnemonic: **Al**.
 
 Memory aid: Al is a short, stable handle for the review step. It does not require a mythological meaning or a particular AI model.
 
@@ -209,9 +269,13 @@ Memory aid: Al is a short, stable handle for the review step. It does not requir
 Help me use Al https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Betty — Implement authorized work, test and retain results
+<a id="betty--implement-authorized-work-test-and-retain-results"></a>
+
+### Carry out authorized work and keep its test results
 
 Literal function: **Implement authorized work, test and retain results**. Artifact: published work-role definition.
+
+Optional mnemonic: **Betty**.
 
 Memory aid: Betty is a short, stable handle for the implementation and evaluation step, distinct from the reviewer.
 
@@ -221,9 +285,13 @@ Memory aid: Betty is a short, stable handle for the implementation and evaluatio
 Help me use Betty https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Outside — Discuss decisions and challenge interpretations
+<a id="outside--discuss-decisions-and-challenge-interpretations"></a>
+
+### Discuss an idea and question its interpretation
 
 Literal function: **Discuss decisions and challenge interpretations**. Artifact: published work-role definition.
+
+Optional mnemonic: **Outside**.
 
 Memory aid: Outside describes the perspective of the human’s sounding board. It does not by itself establish independent evaluation.
 
@@ -233,9 +301,13 @@ Memory aid: Outside describes the perspective of the human’s sounding board. I
 Help me use Outside https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Eleos — Explain, guide and teach at the user’s pace
+<a id="eleos--explain-guide-and-teach-at-the-users-pace"></a>
+
+### Get help at your own pace
 
 Literal function: **Explain, guide and teach at the user’s pace**. Artifact: published work-role definition.
+
+Optional mnemonic: **Eleos**.
 
 Memory aid: Eleos’s compassion association is a memory aid for patient help and user comfort.
 
@@ -245,9 +317,13 @@ Memory aid: Eleos’s compassion association is a memory aid for patient help an
 Help me use Eleos https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages
 ```
 
-### Book Club — Explore real-book evidence and bounded reading studies
+<a id="book-club--explore-real-book-evidence-and-bounded-reading-studies"></a>
+
+### Explore books and their source evidence
 
 Literal function: **Explore real-book evidence and bounded reading studies**. Artifact: published component, guide or study route.
+
+Optional mnemonic: **Book Club**.
 
 Memory aid: Book Club is the familiar reading handle. Its sets use existing literary character names as memory aids for their book and sprint.
 

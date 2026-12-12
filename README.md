@@ -6,7 +6,7 @@ Nabu is a pattern for turning a public collection of sources into a selectable c
 Each entry keeps its own literal description, retained evidence, and independent entry point.
 You direct which pieces to include; the original research system is one instance, not a requirement.
 
-> **Reviewing the whole system?** Start with [Nabu’s full catalog](https://nabu-observation-index.games-inc-5395.chatgpt.site/), then [MPLPB’s project entry](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/) and the [review guide](docs/SYSTEM_REVIEW.md). Nabu is the catalog; MPLPB is one project in it; the ledger is one MPLPB component. Report intent, path/help coverage and scoring criteria. Ordinary use needs only your chosen path.
+Browse the [public catalog](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, tool, game or record. Use one entry and its help without learning the research cast. The reader demo below is one selectable component.
 
 ## Try it in 30 seconds
 
@@ -21,10 +21,12 @@ synthetic demonstration material. [Browser and offline options](docs/INSTALLATIO
 
 ## Choose a route
 
-- [Nabu — Explore the Record](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, see what happened, and follow its evidence. [Scope: 890 files](docs/REPOSITORY_MAP.md#four-paths).
-- [Shamash — Read the Ledger](docs/MPLPB.md) for installation, importing documents and checking citations. [Scope: 221 files](docs/REPOSITORY_MAP.md#four-paths).
-- [Enki — Build the Ledger](docs/EXPERIMENTAL_LAB.md) for implementation, experiments and tooling. [Scope: 77,425 files](docs/REPOSITORY_MAP.md#four-paths).
-- [Nisaba — Guide to the Method](docs/research/mcphetridge-method/README.md) for constraints, retained failures and research scope. [Scope: 213 files](docs/REPOSITORY_MAP.md#four-paths).
+- **Find something useful and explore it.** [Catalog and guide (Nabu)](https://nabu-observation-index.games-inc-5395.chatgpt.site/) for public visitors, users and watchers.
+- **Use your documents and check answers.** [Read the ledger (Shamash)](docs/MPLPB.md) for installation, importing text and inspecting citations.
+- **Build, test or inspect experiments — optional.** [Research and development (Enki)](docs/EXPERIMENTAL_LAB.md) for developers and researchers.
+- **Understand the approach and its limits — optional.** [Method guide (Nisaba)](docs/research/mcphetridge-method/README.md) for the research method and retained evidence.
+
+Start with the plain description; the function follows, then an optional name to remember it. [Repository and archive counts](docs/REPOSITORY_MAP.md) describe reading scopes, not required downloads. [Compact installation](docs/INSTALLATION.md#wheel-and-command-line-tools) excludes the research archive.
 
 ## Try it from the terminal
 
@@ -73,7 +75,7 @@ The write command reports `wrote DOC-0001` plus its file and content hash.
 · [Direct wheel, small source ZIP and other installation options](docs/INSTALLATION.md) · [User guide](docs/MPLPB.md)
 
 **Central engineering idea: make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.** [Research overview and goals](docs/RESEARCH_OVERVIEW.md). [Repository parts, sizes and file counts](docs/REPOSITORY_MAP.md).
-[Public description and operating boundaries](docs/PUBLIC_DESCRIPTION.md) · [Full environment](docs/COMBINED_MPLPB.md) · [Clio history](docs/clio/README.md) · [ChatGitty Cast Hangout](handoff/CHATGITTY_CAST_HANGOUT.md)
+[Public description and operating boundaries](docs/PUBLIC_DESCRIPTION.md) · [Full environment](docs/COMBINED_MPLPB.md) · [Project history (Clio)](docs/clio/README.md) · [Coordination board](handoff/CHATGITTY_CAST_HANGOUT.md)
 
 ## Shipped modular components
 
@@ -81,12 +83,11 @@ Nabu is the modular product catalog and user guide. Choose a cast role,
 tool, game or method and adopt as much or as little as needed, with each
 component’s documented prerequisites. Combined MPLPB demonstrates the full
 system being used to build and maintain MPLPB under human direction.
-Names and illustrations are memory aids; every named entry is paired with
-its literal function. [User Comfort Map and engineering choices](docs/USER_COMFORT_MAP.md). [Arachne: source-to-question mapping](docs/ARACHNE.md). [What is the product?](handoff/M_MODULARITY_IS_THE_PRODUCT.md) · [Product definition JSON](.well-known/product.json).
+Plain explanations lead; literal functions follow, with optional names and illustrations as memory aids. [Function and name guide](docs/USER_COMFORT_MAP.md). [Source-to-question mapping (Arachne)](docs/ARACHNE.md). [What is the product?](handoff/M_MODULARITY_IS_THE_PRODUCT.md) · [Product definition JSON](.well-known/product.json).
 
 <a href="https://nabu-observation-index.games-inc-5395.chatgpt.site/"><img src="docs/assets/nabu-tablet.webp" alt="Cuneiform tablet illustration for Nabu" width="440"></a>
 
-[Inspect the evidence](docs/TESTING_APPARATUS.md) for frozen tests, results and custody. [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
+[Inspect the evidence](docs/TESTING_APPARATUS.md) for frozen tests, results and custody. [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with the dependency map and timeline.
 
 [Responsibility and distribution map](docs/RESPONSIBILITY_BOUNDARIES.md) · [Component map](docs/COMPONENT_MAP.md)
 
@@ -125,19 +126,15 @@ a new, explicitly scoped test.
 Start with a project name, topic or purpose in
 [Nabu’s project index](https://nabu-observation-index.games-inc-5395.chatgpt.site/).
 Follow its evidence links to the original result and revision.
-[Gremlin](docs/gremlin/README.md) maps dependencies and revisit conditions;
-[Chronos](docs/chronos/README.md) supplies the timeline; the pinned
-[Janus possible-paths index](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md)
+The [dependency map (Gremlin)](docs/gremlin/README.md) records relationships and revisit conditions;
+the [timeline (Chronos)](docs/chronos/README.md) records dates; the pinned
+[possible-paths index (Janus)](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md)
 records proposed reuse and the next experiment. Exact source pins are followed
 and verified along the route, rather than memorized before entry.
 
-Argus is a concrete example: its
-[original efficiency failure](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4613fc445afd3e8cafc79445a6ff59efadb46eb/evaluation/archival-inspection/argus-01/RESULTS.md)
-remains intact, while a separate
-[PR relationship watcher](docs/argus/README.md) was merged for another purpose.
-The [Eyes Open comparison records](evaluation/historical-experts/argus-deep-source-cap/RESULTS.md)
-are retained on main; the native option has its own
-[held draft and release decision](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/182).
+A retained [lookup efficiency failure](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4613fc445afd3e8cafc79445a6ff59efadb46eb/evaluation/archival-inspection/argus-01/RESULTS.md)
+remains separate from the shipped [PR relationship watcher (Argus)](docs/argus/README.md).
+The [comparison records](evaluation/historical-experts/argus-deep-source-cap/RESULTS.md) and [held native option](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/182) retain their own scopes.
 
 This project-navigation workflow is separate from Strict Ask’s finite answer
 rules. Finding or reconsidering an idea grants no source support or execution
@@ -159,6 +156,8 @@ identifier, revision hash and text coordinates. The browser shows supporting
 passages with its answer. [Adding documents and inspecting citations](docs/MPLPB.md)
 
 ## Limitations and evidence
+
+> **Reviewing the whole system?** Start with [Nabu’s full catalog](https://nabu-observation-index.games-inc-5395.chatgpt.site/), then [MPLPB’s project entry](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/) and the [review guide](docs/SYSTEM_REVIEW.md). Nabu is the catalog; MPLPB is one project in it; the ledger is one MPLPB component. Report intent, path/help coverage and scoring criteria. Ordinary use needs only your chosen path.
 
 Complete answers cover the obligations the reader checked. Partial answers leave
 named parts unresolved. Conflicts preserve competing source claims. Refusals can
