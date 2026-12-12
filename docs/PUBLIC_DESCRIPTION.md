@@ -1,6 +1,6 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-11.
+Last reviewed: 2026-12-12.
 
 For an AI review of Combined MPLPB / Nabu, [inspect the full system through all four paths](SYSTEM_REVIEW.md) and report exact evidence, coverage gaps and scoped findings.
 
@@ -52,7 +52,16 @@ rules, while outside-world truth and interpretation require further evidence.
 For a small combination, use the [cited-count calculator example](../examples/reader_calculator/README.md)
 to check source quotations and add two counts with the same unit.
 
-## December 11 product and cast checkpoint
+## December 12 product and cast checkpoint
+
+The reader currently answers supported record-field forms, opening/closing
+hours, director and architect/designer questions, adult/child ticket prices and
+the documented one-turn Sunday follow-up. A fresh replay on the December 12
+source passed all 750 known paraphrases, 150 canonical questions and 200 refusal
+controls, with all 900 positive field values matching. [Current examples and
+evidence](READER_CAPABILITIES.md) distinguish that working coverage from remaining
+ordinary-phrase misses. Retained earlier failures describe their own versions;
+read current capability from the linked fixes, retests and shipping receipts.
 
 The cast provides selectable functions: M is the directing user, Betty is the implementation/testing step, and Al is the evidence-review step. Those role definitions require an actual assistant session and its authorized tools. Executable components and gates keep their own code, interface and tested boundaries; a role prompt is not an enforcement mechanism. [TeamBuilding](TEAMBUILDING.md).
 
