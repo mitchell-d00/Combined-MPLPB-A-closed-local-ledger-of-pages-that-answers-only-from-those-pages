@@ -1,8 +1,16 @@
 # Bounded conversation rewriting and factual routing
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-12.
 
 ## Current shipping status
+
+**Current use, reviewed Saturday, December 12, 2026:** Ask complete questions
+about listed hours, directors, architects/designers and adult/child ticket prices;
+use the supported next-turn Sunday question after a single opening/closing answer.
+Record-field questions also accept the documented whole-question forms and
+source-field aliases. The [current capability guide](READER_CAPABILITIES.md)
+provides working examples, the fresh replay and precise remaining limits.
+Read the dated shipping checkpoints below as the repair chain into this behavior.
 
 The bounded rewrite and factual-chat implementation from [#271](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/271)
 merged into main through [#272](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/272).
