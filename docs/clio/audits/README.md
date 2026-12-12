@@ -39,3 +39,10 @@ Freeze the next version and its test inputs before claiming a contract pass.
 Each future audit should keep its source snapshot, prior-audit links, original
 findings, current dispositions, resolving pins, uncertainties and next owner in a
 new dated directory. Update this index by addition; retain earlier reports.
+
+## Nabu publication after shipping
+
+The [ship queue](../../NABU_SHIP_QUEUE.json) reserves a dedicated Themis card
+and clay tablet after a verified shipping record for its delivered scope.
+The card will state the literal function, prerequisites, evidence, shared-source
+limits and actual release status. The audit and proposed contract remain preparation.
