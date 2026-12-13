@@ -175,4 +175,4 @@ Implementation files, commands and retained evidence remain at their existing pa
 
 <a id="combined-mplpb"></a><a id="deterministic-training-loop"></a><a id="train-a-rule-with-the-coordinator"></a><a id="how-it-decides"></a><a id="advanced-mplpb"></a><a id="train-a-deterministic-rule"></a><a id="work-with-your-own-material"></a><a id="directions-for-an-ai-to-inspect-the-full-combined-mplpb-package"></a><a id="read-in-this-order"></a><a id="open-the-actual-modules-and-tests"></a><a id="verify-these-boundaries-in-code"></a><a id="research-and-development"></a><a id="contributor-coordination"></a>
 
-Earlier technical sections are preserved in [the technical README snapshot](README-TECHNICAL.md).
+Earlier technical sections are preserved in [the technical README snapshot](README-TECHNICAL.md). Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
