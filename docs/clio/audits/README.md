@@ -1,6 +1,6 @@
 # Themis — Audit and Reconcile the Record
 
-Last reviewed: 2026-12-12.
+Last reviewed: 2026-12-13.
 
 **Every disposition needs a reason and a resolving pin.** Themis is the proposed
 recurring audit method for recovering earlier reviews, comparing them with a
@@ -47,3 +47,5 @@ The [ship queue](../../NABU_SHIP_QUEUE.json) reserves a dedicated Themis card
 and clay tablet after a verified shipping record for its delivered scope.
 The card will state the literal function, prerequisites, evidence, shared-source
 limits and actual release status. The audit and proposed contract remain preparation.
+
+[Inventory coverage correction](themis-inventory-coverage-01/REPORT.md) records Al’s paired omission finding, the revised snapshot contract and the separate qualification. Themis remains proposed.
