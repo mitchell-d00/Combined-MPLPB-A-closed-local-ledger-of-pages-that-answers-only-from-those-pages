@@ -1,0 +1,111 @@
+{
+  "schema": "al-historical-handoff-timeline-v1",
+  "snapshot_date": "2026-12-13",
+  "main_checkpoint": "95cae41c96e851758161e7301ad4a2b065bbdad8",
+  "documented_handoffs": 3,
+  "count_basis": "Original Note 0061 role switch and two older-session catch-ups handed down through Mitchell to current Al; each follow-up supplements its account, not an extra handoff.",
+  "sources": [
+    {
+      "path": "2026-12-13-al-catch-up-1.md",
+      "sha256": "1e6932c81e3602e11c9b4ed53ae957bae3b9baf8b6f1f093c58c5f8e3ee2717c",
+      "kind": "earlier session account relayed by Mitchell",
+      "reported_on": "2026-12-13"
+    },
+    {
+      "path": "2026-12-13-al-catch-up-2.md",
+      "sha256": "cc1afaee23d922c374b7a5e95f549493c4a36cb047957ef0c43f0b0755028573",
+      "kind": "earlier session account relayed by Mitchell",
+      "reported_on": "2026-12-13"
+    },
+    {
+      "path": "2026-12-13-al-status-outside.md",
+      "sha256": "83d6931d8afb37e11f559b5d0315d9b78ee6dccfd52a8cbb880f64512c71bcda",
+      "kind": "earlier session account relayed by Mitchell",
+      "reported_on": "2026-12-13"
+    },
+    {
+      "path": "2026-12-13-al-status-claude-cast.md",
+      "sha256": "49fb586ff2555b76bf64052d3353254fcf52d966df26346c4cce52abcef7f4b4",
+      "kind": "earlier session account relayed by Mitchell",
+      "reported_on": "2026-12-13"
+    },
+    {
+      "path": "2026-12-13-current-al.md",
+      "sha256": "c0400decb00e0376c063efdf6919d5bed843949cde1b0fcf13b113e935e551bc",
+      "kind": "current Al active account",
+      "reported_on": "2026-12-13"
+    },
+    {
+      "path": "2026-12-13-timeline-claude-cast.md",
+      "sha256": "47d8b4ec3ac6b4b290d3a525556bc7276139aeef0c74f5298d0bb1862b3aeb4e",
+      "kind": "later supplied earlier-session timeline",
+      "reported_on": "2026-12-13"
+    },
+    {
+      "path": "2026-12-13-timeline-outside.md",
+      "sha256": "f21d832e4556cb99048b4ec5957065dc9f7c1c10ea7f8530dfe29c382b223a1a",
+      "kind": "later supplied earlier-session timeline",
+      "reported_on": "2026-12-13"
+    }
+  ],
+  "handoffs": [
+    {
+      "id": "H1",
+      "date": "2026-12-02",
+      "clock_time_utc": null,
+      "from": "Al reviewing #196",
+      "to": [
+        "Outside role for outgoing reviewer",
+        "incoming Al review role",
+        "Betty bounded interface preflight"
+      ],
+      "stop": "No arm ran the audit or produced the required output. Preflight result not graded at this handoff.",
+      "source": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/10f40db1835832df512a9984c2d85412063bacfd/handoff/al-notes/0061-al-to-outside-and-betty-preflight.md"
+    },
+    {
+      "id": "H2",
+      "date": "2026-12-13",
+      "clock_time_utc": null,
+      "from": "MPLPB OTHER, earlier Al now Outside",
+      "via": "Mitchell",
+      "to": "current Al",
+      "last_active_al_date": "2026-12-02",
+      "stop": "Operational Al role ended at the #196 handoff; present account is read-only catch-up.",
+      "sources": [
+        "2026-12-13-al-catch-up-1.md",
+        "2026-12-13-al-status-outside.md"
+      ]
+    },
+    {
+      "id": "H3",
+      "date": "2026-12-13",
+      "clock_time_utc": null,
+      "from": "MPLPB pal claude code cast, earlier Al-style reviewer",
+      "via": "Mitchell",
+      "to": "current Al",
+      "last_identifiable_al_style_work_date": "2026-12-03",
+      "stop": "Last substantiated operational review was the release-backlog audit; present account is read-only catch-up.",
+      "sources": [
+        "2026-12-13-al-catch-up-2.md",
+        "2026-12-13-al-status-claude-cast.md"
+      ]
+    }
+  ],
+  "original_stop_observations": {
+    "source": "../chronos-events.json",
+    "recorded_run_start_utc": "2026-12-02T15:40:02.955270+00:00",
+    "record_recovery_elapsed_s": 10.964553,
+    "finish_elapsed_s": 17.898904,
+    "absent_output_readback_elapsed_s": 29.246229,
+    "original_return_sha256": "3046f5125e3f8e594dfd6fd62d0588668f6e71db8a44698651d76baab7bc9cb4"
+  },
+  "limits": [
+    "Not three independent experiments or a claim of process isolation.",
+    "No exact clock time inferred for handoffs; screenshot local clocks are not UTC event timestamps.",
+    "Different checkpoint PR totals are not aggregated.",
+    "Earlier reports are retained accounts, not a fresh replay or current certification.",
+    "Separate Imp role receipts are not attributed to either older chat.",
+    "Existing holds and NOT_RUN studies unchanged."
+  ],
+  "supplement": "The later timelines and current Al note supplement the three original documentary handoffs; they do not change that handoff count."
+}

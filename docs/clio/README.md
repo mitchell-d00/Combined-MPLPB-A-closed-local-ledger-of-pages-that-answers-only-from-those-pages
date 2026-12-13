@@ -1,11 +1,15 @@
 # Clio — Combined MPLPB’s evolution from PR #1
 
-Last reviewed: 2026-12-12.
+Last reviewed: 2026-12-13.
 
 Clio explains how the closed local ledger grew into a research and continuity
 environment. It is a historical navigation map, not a new reader, dispatcher
 or automatic project monitor. [What Combined MPLPB is](../COMBINED_MPLPB.md)
 · [Clio on Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/clio/)
+
+[Al historical log — stops, catch-ups and three documented handoffs](history/README.md)
+retains the two older Al sessions’ December 13 hand-downs beside their original
+checkpoints and role boundaries. It is a dated history, not a rerun.
 
 ## Snapshot and reading rules
 

@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: the five browser lab controls pass
+ok 1 - the five browser lab controls pass
+  ---
+  duration_ms: 18.615747
+  type: 'test'
+  ...
+# Subtest: selection is explicit, deterministic and limited to known synthetic repositories
+ok 2 - selection is explicit, deterministic and limited to known synthetic repositories
+  ---
+  duration_ms: 1.058483
+  type: 'test'
+  ...
+# Subtest: a new digest does not admit an altered synthetic plan
+ok 3 - a new digest does not admit an altered synthetic plan
+  ---
+  duration_ms: 3.340456
+  type: 'test'
+  ...
+# Subtest: verified receipts bind the batch and the bytes read back from branch storage
+ok 4 - verified receipts bind the batch and the bytes read back from branch storage
+  ---
+  duration_ms: 1.735776
+  type: 'test'
+  ...
+# Subtest: failed readback is preserved as a failure
+ok 5 - failed readback is preserved as a failure
+  ---
+  duration_ms: 2.484445
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 103.207232
