@@ -22,10 +22,10 @@
     {
       "name": "Themis",
       "function": "Audit and Reconcile the Record",
-      "status": "Themis-01 audit/history publication and contract v0.1 proposal; prospective acceptance remains NOT_RUN. Card and tablet await an explicit verified shipping record for the delivered Themis scope.",
+      "status": "Completed: native audit tools shipped in #295; dedicated card, clay tablet and matching human/machine discovery published in Nabu version60 and verified byte-for-byte.",
       "preparation_pr": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/294",
-      "release_pr": null,
-      "contract": "docs/clio/audits/THEMIS_CONTRACT_DRAFT.md",
+      "release_pr": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/295",
+      "contract": "docs/clio/audits/themis-inventory-coverage-01/PROTOCOL.md",
       "card_required": true,
       "clay_tablet_required": true,
       "publication_gate": "Verify an explicit shipping record for the actual delivered scope, accepted contract/release version, applicable tested pins and limitations before publishing. A draft audit or proposed contract alone is not shipping.",
@@ -35,11 +35,20 @@
         "Prior-audit history and cast diagnostic triangulations with shared-source limits",
         "Actual artifact type, prerequisites, evidence pins and remaining limits",
         "Matching clay tablet and human/machine discovery; no duplicate card"
-      ]
+      ],
+      "release_commit": "6bc22645e5f51a187b450b55aa0e98dbe3e21c2c",
+      "proposal_history": "docs/clio/audits/THEMIS_CONTRACT_DRAFT.md",
+      "card_url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/themis/",
+      "api_url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/projects/themis.json",
+      "tablet_url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/assets/themis-tablet.webp",
+      "tablet_sha256": "65decf7288f9120f6f854e42bdf05ef6b1f7d81591835ecb666d2fe100a8f744",
+      "site_source_commit": "fe2d24c7d42fd67f93edfa6f67471edac94b1434",
+      "site_version": 60,
+      "site_deployment": "appgdep_6b1ea23157408191a6d50ff8be317138"
     }
   ],
   "publication_rule": "List each component after its actual ship receipt with independent entry point, prerequisites, evidence pins and limits. Do not conflate a candidate with release.",
   "external_benchmark_offer_rule": "Offer exact pinned contract replay after release. Preserve original-v1 10/11 and separate held-candidate-v2 11/11; do not claim an original automatic-retirement pass or arbitrary vendor adapter.",
   "schema": "nabu-component-ship-queue-v1",
-  "reviewed_on": "2026-12-12"
+  "reviewed_on": "2026-12-13"
 }

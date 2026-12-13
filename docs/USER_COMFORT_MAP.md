@@ -1,6 +1,6 @@
 # User Comfort Map — shipped modules and literal functions
 
-Last reviewed: 2026-12-12.
+Last reviewed: 2026-12-13.
 
 For an AI review of Combined MPLPB / Nabu, [inspect the full system through all four paths](SYSTEM_REVIEW.md) and report exact evidence, coverage gaps and scoped findings.
 
@@ -371,3 +371,12 @@ maintainer find, contain and recover from a problem. Connections and shared
 records remain explicit. Several views repeating one source do not become
 independent corroboration, and a detected problem does not silently repair
 itself. Existing gates and measured outcomes remain intact.
+
+## Check what shipped and what still needs attention
+
+Literal function: **Audit and reconcile the record**. Optional mnemonic: **Themis**.
+The released Python tools compare typed dispositions and complete bounded PR inventories.
+Use the [standalone guide and small replay packet](THEMIS.md). Source interpretation
+and authorization remain manual; independent certification and autonomous auditing
+are not established. The [catalog card and tablet](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/themis/)
+link the actual release, retained omissions and separate correction.

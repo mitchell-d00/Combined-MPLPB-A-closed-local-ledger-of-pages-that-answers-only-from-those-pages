@@ -1,6 +1,6 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-12.
+Last reviewed: 2026-12-13.
 
 Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries.
 Each entry keeps its own literal description, retained evidence, and independent entry point.
@@ -83,7 +83,7 @@ Nabu is the modular product catalog and user guide. Choose a cast role,
 tool, game or method and adopt as much or as little as needed, with each
 component’s documented prerequisites. Combined MPLPB demonstrates the full
 system being used to build and maintain MPLPB under human direction.
-Plain explanations lead; literal functions follow, with optional names and illustrations as memory aids. [Function and name guide](docs/USER_COMFORT_MAP.md). [Source-to-question mapping (Arachne)](docs/ARACHNE.md). [What is the product?](handoff/M_MODULARITY_IS_THE_PRODUCT.md) · [Product definition JSON](.well-known/product.json).
+Plain explanations lead; literal functions follow, with optional names and illustrations as memory aids. [Function and name guide](docs/USER_COMFORT_MAP.md). [Source-to-question mapping (Arachne)](docs/ARACHNE.md). [Audit and reconciliation (Themis)](docs/THEMIS.md). [What is the product?](handoff/M_MODULARITY_IS_THE_PRODUCT.md) · [Product definition JSON](.well-known/product.json).
 
 <a href="https://nabu-observation-index.games-inc-5395.chatgpt.site/"><img src="docs/assets/nabu-tablet.webp" alt="Cuneiform tablet illustration for Nabu" width="440"></a>
 

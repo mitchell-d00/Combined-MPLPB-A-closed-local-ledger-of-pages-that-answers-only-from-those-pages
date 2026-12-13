@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-12.
+Last reviewed: 2026-12-13.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `3961aeef083a58d619794eb1636e52642c993ae9` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `2da0980ccf693958c16a9b8ea3ca814a1d150966b71b9df3375452b2cd74de76`.
+Base commit: `edef85e2d7976161e338aafec4b1b12dd5452dc4` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `14b5d542370f698fb5c7fedc7d9f1bd1c4f5bbf4cb8577a06bae4a0692038db8`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,33 +15,33 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-And make sure readme gets fixed too
+If it’s ready to ship let’s  push and merge
 
 ### Implemented scope
 
-- Lead README routes with plain explanations, then literal functions, then optional mnemonic names; keep the public catalog first after the browser quickstart.
-- Label Enki as optional research and development and link archive counts separately from compact installation.
-- Apply the same presentation to the repository comfort guide, additive discovery fields and contributor guidance; preserve stable IDs, legacy labels, entry URLs and heading anchors.
+- Ship reviewed Themis PR295 through normal exact-head gates and verify actual main; preserve original proposals and all first failures.
+- Reconcile README PR296 with merged main; lead with plain explanations, literal functions and optional mnemonic names, with Nabu first and Enki optional research.
+- Publish Themis current operating guide and additive discovery; retain compact-install versus archive boundaries and existing stable IDs/anchors.
+- Complete the requested Nabu card and matching clay tablet only after shipping; preserve the original image, prompt, source hashes and human/machine consistency.
 
 ### Validation recorded
 
-- README has178 lines under the existing180-line boundary; the complete marked terminal quickstart is byte-identical to starting main.
-- README route order is public catalog, document use, optional research/development, optional method; numerical archive scopes remain in the linked repository map.
-- All20 comfort-map entries have plain descriptions, literal functions and optional mnemonics; existing IDs, legacy member fields, guide URLs and statuses are unchanged.
-- Documentation inventory/retained-byte audit, infrastructure synchronization, Chronos freshness and whitespace checks passed.
-- Full native/runtime and browser qualification is delegated to the unchanged exact-head PR workflows; no new performance or human onboarding result is claimed.
-- Existing documentation/handoff unittest modules passed all10 tests; generated handoff and Gremlin map checks passed before evidence-only publication.
-- Focused evidence ZIP binds tested source3961aeef083a58d619794eb1636e52642c993ae9; CRC, exact17-member inventory and all16 payload hashes passed locally.
+- PR295 merged at6bc22645e5f51a187b450b55aa0e98dbe3e21c2c after all16 exact-head checks. Public main tree equals qualified head and correction archive hash matches.
+- Al verified75 ZIP members/74 hashes, original33/33 bytes, new13/13, seven extracted methods, nine provided replays and eight fresh controls.
+- Nabu sourcefe2d24c7d42fd67f93edfa6f67471edac94b1434 published as version60, deploymentappgdep_6b1ea23157408191a6d50ff8be317138. Card/API/home/cast/path/tablet bytes match public readback.
+- Nabu20 existing tests and79/79 artwork coverage pass; eighteen prior cast identities and old artwork preserved, Themis added. Browser layout QA remains unverified.
+- The conditional publication watch was paused after completion. No runtime implementation changes in the README/publication integration beyond reviewed PR295.
 
 ### Limitations and blocked checks
 
-- Documentation and repository discovery changes only; no deployed Nabu Site update or human onboarding study is claimed.
-- Runtime, existing evidence archives, study holds and native acceptance contracts remain unchanged.
+- Read-only typed/manual-assisted audit tools; independent certification, autonomous operation and source authority remain unestablished.
+- Frozen proposal, original33/33 and historical snapshots remain unchanged. Revised legacy30/33 and new13-case results have separate scopes.
+- No held study, private-custody operation, bulk closure or history deletion performed.
 
 ### Next steps
 
-- Publish a scoped draft PR with evidence and public byte readback; record exact-head CI separately.
-- Apply the same presentation to the separate Nabu Site source in its own qualified update.
+- Regenerate and verify documentation/current-status/maps/handoff, publish the integrated PR296 head and observe fresh exact-head CI.
+- Merge PR296 through normal gates, verify final main and record complete shipping/publication receipts.
 
 ## Use this ZIP in your repository
 

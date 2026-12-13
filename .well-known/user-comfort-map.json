@@ -1,6 +1,6 @@
 {
   "schema": "mplpb-user-comfort-map-v1",
-  "reviewed_on": "2026-12-12",
+  "reviewed_on": "2026-12-13",
   "title": "User Comfort Map",
   "repository": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
   "rationale_source": "Mitchell’s explanation in his conversation with Grok, relayed by Mitchell on 2026-12-04.",
@@ -377,6 +377,20 @@
       "plain_description": "Pass a pinned work packet to the next authorized person or session",
       "mnemonic": "Frozen Tartarus",
       "display_label": "Turn-based ordinary and staged blind packet handoff method (Frozen Tartarus)"
+    },
+    {
+      "id": "themis",
+      "name": "Themis",
+      "plain_description": "Check what shipped and what still needs attention",
+      "functional_name": "Audit and reconcile the record",
+      "mnemonic": "Themis",
+      "dual_label": "Themis — Audit and reconcile the record",
+      "display_label": "Audit and reconcile the record (Themis)",
+      "artifact_kind": "Read-only Python disposition and bounded public collection tools",
+      "entry": "python -m tools.themis_acceptance",
+      "guide": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/6bc22645e5f51a187b450b55aa0e98dbe3e21c2c/docs/clio/audits/themis-inventory-coverage-01/REPRODUCE.md",
+      "scope": "Read-only typed evaluation; no model/GPU required. No automatic repair, merge, shipping or held-study authority.",
+      "release_commit": "6bc22645e5f51a187b450b55aa0e98dbe3e21c2c"
     }
   ],
   "system_review": {
