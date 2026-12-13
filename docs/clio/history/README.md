@@ -23,3 +23,5 @@ The second follow-up cites an Imp Al closeout observed at 14:21:39 UTC on Decemb
 ## Single-M operational study and current Al
 
 [Current Al’s historical note](2026-12-13-current-al.md) records the active work, actual operational use and pending qualifications, filed at Mitchell’s requested Sunday 11:42 AM local label with a separate UTC recording time. [The December 3–13 single-M case study](single-m-2026-12-03-13.md) triangulates that record with the [older session timeline](2026-12-13-timeline-claude-cast.md) and [Outside’s operational timeline](2026-12-13-timeline-outside.md). Their different checkpoints remain separate. The [shared prompt transcription](single-m-prompt.json) preserves the touchscreen typo and visible request/return order.
+
+The [single-M evidence ZIP](evidence/single-m-2026-12-03-13-evidence.zip) retains the source accounts, prompt transcription, public metadata, initial collection error and verification scope with a complete member manifest. The earlier [first history packet](evidence/al-history-2026-12-13-evidence.zip) remains unchanged.
