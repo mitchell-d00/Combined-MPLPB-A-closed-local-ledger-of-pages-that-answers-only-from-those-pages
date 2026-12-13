@@ -4,8 +4,8 @@ Last reviewed: 2026-12-13.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `876be55246cf92a2413da3001efe57c0844f04c2` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `0f990e30b852235b1889cbc07a92590ba62724cf389a30c92288ece537d7edd0`.
+Base commit: `95cae41c96e851758161e7301ad4a2b065bbdad8` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `56c642cc62bba83c50e5e6656636e9b2b40a0c02c503f852bb4037aea78aa145`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,33 +15,33 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Go through all my repos make sure games have the browser site in read me everything is MIT and all place holders in Readme are filled in with site link etc; make sure Nabu links to live sites for all games and tools that have them.
+Old past Al reflecting on changes note this as Al historic log. Also that’s three documented hand offs up to you. With timeline of stop and handoff. And old Al catching up too as a hand down.
 
 ### Implemented scope
 
-- Standardize the original Combined MPLPB code and documentation under the MIT License at Mitchell’s explicit direction.
-- Preserve the exact earlier root license and all third-party, imported corpus, vendored and frozen artifact license bytes.
-- Add a concise README license pointer and current scope guide; no engine, test, workflow or held-study changes.
+- Preserve two older Al catch-up accounts and their separately supplied role clarifications as four dated historical texts.
+- Add a human-readable and JSON timeline connecting Note 0061, each prior operational stopping point, the two read-only catch-ups and reception by current Al.
+- Keep historical denominators, unresolved holds, session labels and independent repository-role receipts separate; no experiment, runtime, study or release-status changes.
 
 ### Validation recorded
 
-- Current source audit found53 public owned repositories and26 HTTP200 GitHub Pages sites; the Combined README already links its actual browser site.
-- Standard root MIT text is taken from Mitchell’s existing Adventure Seed MIT license, retaining the existing Combined copyright.
-- Previous root license copied verbatim to legal/prior-license-2026-12-13.txt; matching SHA-256 recorded in LICENSE_SCOPE.md.
-- First local map refresh correctly stopped on unmapped new LICENSE_SCOPE.md/legal paths. Their delivery-operations ownership was explicitly added before regeneration.
-- An attempted extra full worktree ran out of disk space; Git removed that incomplete checkout. The existing clean checkout is used, with original branches and audit files retained.
-- 20 documentation, handoff, department and Gremlin tests passed; infrastructure, documentation inventory, current-status, Chronos and whitespace checks passed.
-- The first focused command named two nonexistent test modules; the corrected invocation used the repository’s actual test filenames. No source check failure was relabeled.
+- Recovered verified main 95cae41c96e851758161e7301ad4a2b065bbdad8 and read original Note 0061 at its immutable public pin.
+- Timeline retains the existing original #196 run start, elapsed stop/readback observations and first-return hash.
+- Source-body SHA-256 values are recorded in the timeline and historical documentation inventory.
+- 20 documentation, handoff, department and Gremlin unit tests passed.
+- Original Clio stop reconstruction passed without model calls or audit execution; first-return SHA-256 remains 3046f5125e3f8e594dfd6fd62d0588668f6e71db8a44698651d76baab7bc9cb4.
+- The first documentation audit rejected a JSON path incorrectly entered in the Markdown documentation inventory. Removed that inapplicable inventory entry; JSON stays tracked and byte-pinned by handoff and packet manifests.
 
 ### Limitations and blocked checks
 
-- A new grant for original material does not relicense third-party works or remove previous grants. Historical byte-pinned artifacts remain unchanged.
-- Cross-repository and Nabu publication results are recorded separately; hosted exact-head checks are not yet claimed.
+- The supplied earlier accounts are historical reports, not new executions or independent certification.
+- No exact handoff clock times or underlying model identities are inferred from screenshot labels.
+- Full extracted-repository qualification is delegated to required exact-head archive-first CI because the workspace cannot hold another full extraction.
 
 ### Next steps
 
-- Publish the scoped MIT license PR; require exact-head archive-first and regression checks before merging.
-- Publish and verify the companion repository fixes and Nabu live-site links with separate receipts.
+- Run documentation, original-stop preservation and handoff freshness checks; publish a scoped draft PR and evidence ZIP.
+- Require exact-head checks before any normal merge; publish current-head and archive readbacks separately.
 
 ## Use this ZIP in your repository
 
