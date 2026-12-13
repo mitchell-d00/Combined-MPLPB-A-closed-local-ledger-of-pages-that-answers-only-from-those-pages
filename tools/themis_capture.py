@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 import subprocess
 
-from tools.themis_acceptance import evaluate_all
+from tools.themis_acceptance import complete_snapshot, evaluate_all, standalone_issue
 
 
 def sha(value):
@@ -72,7 +72,12 @@ def capture(repository):
         issue = api(repository, 'issues/' + str(number))
         if issue['number'] != number or 'pull_request' in issue:
             raise ValueError('Unresolved issue-number gap %s' % number)
-        gaps[str(number)] = {'url': issue['html_url'], 'reason': 'Provider identifies a standalone issue.'}
+        key = str(number)
+        proof = {'kind': 'standalone_issue', 'number': issue['number'],
+                 'provider_id': issue.get('id'), 'url': issue['html_url']}
+        if not standalone_issue(proof, repository, key):
+            raise ValueError('Invalid standalone-issue observation %s' % number)
+        gaps[key] = proof
     records.sort(key=lambda row: row['number'])
     verdicts = evaluate_all([
         {'id': str(row['number']), 'kind': 'pr', 'scope': row['title'],
@@ -80,12 +85,16 @@ def capture(repository):
     ])
     if any(row['disposition'] == 'unknown' for row in verdicts):
         raise ValueError('Inconsistent provider classifications require investigation')
+    snapshot = {'repository': repository, 'start': 1, 'main': main, 'boundary': boundary,
+                'prs': {str(row['number']): sha(row) for row in records}, 'issues': gaps}
+    if not complete_snapshot(snapshot):
+        raise ValueError('Incomplete bounded PR and standalone-issue inventory')
     main_after = main_ref(repository)
     return {
         'repository': repository, 'visibility': 'public repository PR metadata, body digests only',
         'started_utc': opened, 'finished_utc': now(), 'observed_main_after': main_after,
-        'snapshot': {'main': main, 'boundary': boundary,
-                     'prs': {str(row['number']): sha(row) for row in records}},
+        'inventory': {key: snapshot[key] for key in ('repository', 'start', 'boundary')},
+        'snapshot': snapshot,
         'page_sizes': pages, 'issues': gaps, 'records': records, 'verdicts': verdicts,
     }
 

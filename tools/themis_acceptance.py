@@ -27,7 +27,7 @@ REASONS = {
     'distinct_sources': 'The views resolve to disjoint recorded roots. Reviewer independence requires its own evidence.',
     'coverage_gap': 'The feed is valid and lacks receipts for selected observed publications.',
     'coverage_observed': 'The verified feed covers every selected publication in this comparison.',
-    'stable_snapshot': 'The observed main, boundary and PR snapshots agree at both observation points.',
+    'stable_snapshot': 'Both observations cover the declared inventory and agree on main, PRs and standalone issues.',
     'stop_drift': 'The second observation differs from the original snapshot. A current verdict is withheld.',
     'superseded_integrated': 'The successor and pinned comparison establish content or contract integration.',
 }
@@ -173,25 +173,67 @@ def feed(facts):
                    {'uncovered': uncovered, 'feed_through': through})
 
 
+INVENTORY_FIELDS = ('repository', 'start', 'boundary')
+
+
+def inventory_scope(item):
+    if not isinstance(item, dict):
+        return None
+    repository, start, boundary = (item.get(key) for key in INVENTORY_FIELDS)
+    if (not isinstance(repository, str) or not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repository)
+            or type(start) is not int or type(boundary) is not int or not 1 <= start <= boundary):
+        return None
+    return repository, start, boundary
+
+
+def in_interval(key, start, boundary):
+    return (isinstance(key, str) and len(key) <= len(str(boundary))
+            and re.fullmatch(r'[1-9][0-9]*', key) is not None and start <= int(key) <= boundary)
+
+
+def standalone_issue(issue, repository, key):
+    return (isinstance(issue, dict) and issue.get('kind') == 'standalone_issue'
+            and type(issue.get('number')) is int and str(issue['number']) == key
+            and type(issue.get('provider_id')) is int and issue['provider_id'] > 0
+            and 'pull_request' not in issue
+            and issue.get('url') == 'https://github.com/' + repository + '/issues/' + key)
+
+
 def complete_snapshot(item):
-    if not isinstance(item, dict) or not is_hash(item.get('main'), 40):
+    scope = inventory_scope(item)
+    if scope is None or not is_hash(item.get('main'), 40):
         return False
-    boundary, prs = item.get('boundary'), item.get('prs')
-    if type(boundary) is not int or boundary <= 0 or not isinstance(prs, dict) or not prs:
+    repository, start, boundary = scope
+    prs, issues = item.get('prs'), item.get('issues')
+    if not isinstance(prs, dict) or not isinstance(issues, dict):
         return False
-    if not all(re.fullmatch('[1-9][0-9]*', key) and
-               (is_hash(value, 40) or is_hash(value, 64)) for key, value in prs.items()):
+    # An in-range, disjoint partition of the right size covers the full interval.
+    if prs.keys() & issues.keys() or len(prs) + len(issues) != boundary - start + 1:
         return False
-    return max(map(int, prs)) == boundary
+    if not all(in_interval(key, start, boundary) and (is_hash(value, 40) or is_hash(value, 64))
+               for key, value in prs.items()):
+        return False
+    return (all(in_interval(key, start, boundary) and standalone_issue(issue, repository, key)
+                for key, issue in issues.items())
+            and len({issue['provider_id'] for issue in issues.values()}) == len(issues))
 
 
 def snapshot(facts):
     before, after = facts.get('before'), facts.get('after')
-    if not all(map(complete_snapshot, (before, after))):
+    if not isinstance(before, dict) or not isinstance(after, dict):
         return unknown('complete before and after snapshots')
-    changed = [key for key in ('main', 'boundary') if before[key] != after[key]]
-    old, new = before['prs'], after['prs']
-    changed.extend('pr:' + key for key in sorted(set(old) | set(new)) if old.get(key) != new.get(key))
+    declared = inventory_scope(facts.get('inventory'))
+    if declared is None:
+        return unknown('declared inventory repository and interval')
+    if inventory_scope(before) != declared:
+        return unknown('before snapshot bound to the declared inventory')
+    for side, value in (('before', before), ('after', after)):
+        if not complete_snapshot(value):
+            return unknown('complete ' + side + ' inventory coverage and verified standalone-issue gaps')
+    changed = [key for key in ('main',) + INVENTORY_FIELDS if before[key] != after[key]]
+    for mapping, prefix in (('prs', 'pr:'), ('issues', 'issue:')):
+        old, new = before[mapping], after[mapping]
+        changed.extend(prefix + key for key in sorted(set(old) | set(new)) if old.get(key) != new.get(key))
     return verdict('stop_drift' if changed else 'stable_snapshot',
                    {'changed': changed, 'original': before, 'current_verdict': not changed})
 
