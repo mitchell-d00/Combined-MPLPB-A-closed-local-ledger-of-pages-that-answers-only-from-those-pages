@@ -19,3 +19,7 @@ The original #196 stop has finer timing in [Clio’s existing project timeline](
 The accounts’ counts use different checkpoints: the first reports 101 PRs after #196, while the second reports 63 after its December 3 checkpoint. They must not be added or substituted for a live repository count. Likewise, 750 known paraphrases and 900 total positive values describe different replay denominators. These historical reports do not rerun the reader, certify Scatter, complete held studies or establish an overall reliability score. Current release claims belong to [current status](../../CURRENT_STATUS.md) and their exact evidence pins.
 
 The second follow-up cites an Imp Al closeout observed at 14:21:39 UTC on December 13. It explicitly does not attribute that separate repository-role receipt to the older chat. The present log preserves that distinction.
+
+## Single-M operational study and current Al
+
+[Current Al’s historical note](2026-12-13-current-al.md) records the active work, actual operational use and pending qualifications, filed at Mitchell’s requested Sunday 11:42 AM local label with a separate UTC recording time. [The December 3–13 single-M case study](single-m-2026-12-03-13.md) triangulates that record with the [older session timeline](2026-12-13-timeline-claude-cast.md) and [Outside’s operational timeline](2026-12-13-timeline-outside.md). Their different checkpoints remain separate. The [shared prompt transcription](single-m-prompt.json) preserves the touchscreen typo and visible request/return order.

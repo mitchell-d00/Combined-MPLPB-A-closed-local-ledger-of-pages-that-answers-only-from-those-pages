@@ -4,8 +4,8 @@ Last reviewed: 2026-12-13.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `71db24063f9c3fa493092830fcb3381bd5ef84ab` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `cbcd90151b3de7fe924a3c7ade739b06efb04f3f1861342668519e71d31d1e7f`.
+Base commit: `b91525f99b9e5c095e554c69922ee95f1a1f1b34` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `fa17392a2a4b894a7c5ffba535be44e8cab4ee67a8f268b3b50fd8cdad3a807d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,13 +15,15 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Old past Al reflecting on changes note this as Al historic log. Also that’s three documented hand offs up to you. With timeline of stop and handoff. And old Al catching up too as a hand down.
+And you add your own historic note what we have done and view of system in use as current Al sun Dec 13 1142 am 2026. Time span Dec 3 to now to gauge single M speed using methodologies, single M ie me study. Triangulated between three use cases you and two past Al. The noted changes in the span they report and your active run. Preserve the sequence and prompt, including touchscreen typos.
 
 ### Implemented scope
 
 - Preserve two older Al catch-up accounts and their separately supplied role clarifications as four dated historical texts.
 - Add a human-readable and JSON timeline connecting Note 0061, each prior operational stopping point, the two read-only catch-ups and reception by current Al.
 - Keep historical denominators, unresolved holds, session labels and independent repository-role receipts separate; no experiment, runtime, study or release-status changes.
+- Add the two supplied December 3–13 timelines and the current Al’s dated operational note; keep role attributions and active work distinct.
+- Assemble a retrospective single-M operational case with separate calendar/checkpoint metrics, preserved shared prompt and typo provenance, and public metadata/readbacks.
 
 ### Validation recorded
 
@@ -31,12 +33,19 @@ Old past Al reflecting on changes note this as Al historic log. Also that’s th
 - 20 documentation, handoff, department and Gremlin unit tests passed.
 - Original Clio stop reconstruction passed without model calls or audit execution; first-return SHA-256 remains 3046f5125e3f8e594dfd6fd62d0588668f6e71db8a44698651d76baab7bc9cb4.
 - The first documentation audit rejected a JSON path incorrectly entered in the Markdown documentation inventory. Removed that inapplicable inventory entry; JSON stays tracked and byte-pinned by handoff and packet manifests.
+- Public compare verifies e5446c04f8fbf929aefa56d95d1e1531a785df59 to 95cae41c96e851758161e7301ad4a2b065bbdad8: 242 commits ahead, zero behind.
+- All three PR pages reproduce 63 openings/38 merged/6 closed/19 open for that checkpoint; wider UTC window has 85 openings and 42 merges, including earlier-opened #198 and #199. The incomplete first-page count is retained separately.
+- Scatter’s four published static files match source 90c67717abb55846084993c71a7c0e32d2c1ce06; five native tests passed; Pages timing gives the bounded 13m06s interval.
+- The first published historical-doc head b91525f99b9e5c095e554c69922ee95f1a1f1b34 passed all 16 exact-head checks; this supplement requires its own fresh checks.
 
 ### Limitations and blocked checks
 
 - The supplied earlier accounts are historical reports, not new executions or independent certification.
 - No exact handoff clock times or underlying model identities are inferred from screenshot labels.
 - Full extracted-repository qualification is delegated to required exact-head archive-first CI because the workspace cannot hold another full extraction.
+- This is one consenting operator’s actual operational use, triangulated across accounts with shared sources; active hours, labor savings, transfer and comparative effect remain unmeasured.
+- Current screenshot image bytes were unavailable to the workspace; the prompt and visible sequence are preserved as supplied text/transcription, not an image-byte seal.
+- OneOwner’s separate corrected candidate has passed focused local checks but remains pending hosted archive and 2000-message qualification; no merged/deployed fix claimed here.
 
 ### Next steps
 
