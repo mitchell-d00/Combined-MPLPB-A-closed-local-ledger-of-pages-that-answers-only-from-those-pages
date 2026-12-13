@@ -4,8 +4,8 @@ Last reviewed: 2026-12-13.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `e3dd33b9f7c3d8412760a29546f41049c3f72095` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `38df7c29945758d4b1fe3849bc8982e2e202bba6680513bb14dbbe4ce14f94a2`.
+Base commit: `bdde4d9737ea281f85f9d2a85dd3611a559235b6` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `d9584a1a64911e5a92e68eeaece93f76e912e2ab159703762fdbecd4d9232f3b`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,49 +15,34 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Run Betty — themis-inventory-coverage-01
-Review and continuation: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/295#issuecomment-7661082866
-
-Recover the actual work state and read Al's pinned report. Verify the review ZIP.
-Freeze and retain both new omission failures before implementing.
-Repair general complete-inventory admission using the declared interval,
-actual PR identities and explicitly verified standalone-issue gaps.
-Bind coverage to both observations. Preserve the original33 frozen inputs,
-expectations, results and all prior failures. Record any necessary contract
-revision separately and explain its effect on old inputs.
-Add independently worded omitted-interior and sparse-map controls, plus valid
-issue-gap, complete-stable, main/head-drift and missing-final controls.
-Re-run identical Al failures, original acceptance and applicable regressions.
-Publish the separate correction and a new verified evidence packet on the
-same draft295, with tested source pins and fresh exact-head CI.
-Return to Al with literal PR/ZIP URLs, full commit, ZIP path and full SHA-256.
-No merge, shipping, Nabu publication, unrelated repair or held-study restart.
-All existing holds remain unchanged.
+If it’s ready to ship let’s  push and merge
 
 ### Implemented scope
 
-- Require independently complete before and after coverage over the declared interval.
-- Retain both Al omission verdicts and the separate decoder duplicate-key regression.
+- Review exact reporting commitbdde4d9737ea281f85f9d2a85dd3611a559235b6 and tested runtimea464d2c4179461e796b4f589e2c16613b0932ab1 without changing Betty’s branch.
+- Verify correction packet, prospective freeze, original33-case history, nine provided replays and independent coverage contrasts.
+- Publish a fixed-head Al pass for the reviewed typed/manual-assisted scope and return to Mitchell for shipping authorization.
+- Mitchell authorized shipping after the completed Al qualification; preserve this review separately and integrate through normal required gates.
 
 ### Validation recorded
 
-- Verified the Al archive SHA-256, CRC, exact 22-member inventory and all 21 payload hashes.
-- Both exact omissions and their full-schema variants return unknown with exit 1. Complete declared coverage passes.
-- Replayed the original 33/33 output byte-for-byte on the original runtime. The revised contract withholds three legacy snapshot verdicts.
-- 13/13 frozen coverage controls, seven extracted Python 3.8 and development regressions, and 34 focused local tests passed.
-- Fresh before and after public scans through #296 matched with a verified standalone issue #15.
-- Correction runtime a464d2c4179461e796b4f589e2c16613b0932ab1 and evidence SHA-256 336c9267d5f11a9d92a09ecb8277b9d400e60c0367a40285e04d8371711b1779.
-- First publication head 44176a0e094a1439d17f9fd7b24b16332c24ac7f retained a hosted regression failure for the HANDOFF.md review marker. Matched the documentation registry to its actual 2026-12-13 handoff date and rebuilt without runtime or packet changes.
-- Hosted Gremlin at e3dd33b9f7c3d8412760a29546f41049c3f72095 retained a stale-map failure after the date correction. Regenerated Gremlin, Chronos and the handoff and verified all three in order before the retry.
+- Correction ZIP CRC, exact75-member inventory and all74 hashes passed; three public source hashes match tested/reporting commits.
+- Protocol/inputs/expectations unchanged since freeze; evaluator at freeze is original pre-correction source.
+- New13/13 and seven extracted regression methods pass. All9 supplied replay paths and8 new synthetic coverage controls pass.
+- Original33/33 reproduced byte-for-byte on original runtime; revised legacy score30/33 with three unknowns recorded separately.
+- All16 exact-head GitHub check runs pass. The earlier completeness blocker is resolved in the reviewed scope.
 
 ### Limitations and blocked checks
 
-- Offline checks establish coverage from supplied typed observations. Independent certification and actual shipping require separate review and authorization.
-- All existing holds remain in force.
+- No merge, shipping, deployment, held-study execution or Nabu publication performed.
+- Same-operator qualification and separate Al review do not establish independent certification, autonomous auditing or source authority.
+- Saved smoke metadata is a bounded observation through296; no new full live historical audit is claimed.
 
 ### Next steps
 
-- Verify the published correction archive and exact-head CI on draft #295, then return to Al.
+- Publish the verified review and approval receipt, recheck exact head and normal gates, merge PR295 and verify public main.
+- Reconcile README PR296 onto actual merged main and qualify its exact integration head.
+- After verified Themis shipping, complete the queued Nabu card and clay tablet with literal function, reviewed evidence and limits.
 
 ## Use this ZIP in your repository
 
