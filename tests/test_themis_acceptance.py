@@ -46,6 +46,21 @@ class ThemisAcceptanceTests(unittest.TestCase):
                     row, = json.loads(output.read_text())
                     self.assertEqual({k: v for k, v in row.items() if k != 'reason'}, wanted)
 
+    def test_duplicate_serialized_identity_cannot_be_silently_discarded(self):
+        item = next(x for x in json.loads((COVERAGE / 'fixtures.json').read_text())
+                    if x['id'] == 'valid-standalone')
+        raw = json.dumps([item])
+        field = '"7": "' + 'b' * 40 + '"'
+        self.assertIn(field, raw)
+        with TemporaryDirectory() as directory:
+            source, output = Path(directory) / 'duplicate.json', Path(directory) / 'output.json'
+            source.write_text(raw.replace(field, field + ', ' + field, 1))
+            run = subprocess.run([sys.executable, '-B', '-m', 'tools.themis_acceptance',
+                                  'evaluate', str(source), str(output)], cwd=ROOT, capture_output=True)
+            self.assertEqual(run.returncode, 1)
+            self.assertIn(b'Duplicate JSON key: 7', run.stderr)
+            self.assertFalse(output.exists())
+
     def test_duplicate_inventory_does_not_issue_a_verdict(self):
         row = json.loads((FROZEN / 'fixtures.json').read_text())[0]
         with self.assertRaisesRegex(ValueError, 'Duplicate'):

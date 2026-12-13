@@ -311,9 +311,22 @@ def verify_seal(directory):
         raise ValueError('Unexpected prospective seal inventory')
 
 
+def unique_json_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError('Duplicate JSON key: ' + key)
+        result[key] = value
+    return result
+
+
+def read_json(path):
+    return json.loads(path.read_text(), object_pairs_hook=unique_json_object)
+
+
 def accept(directory):
     verify_seal(directory)
-    load = lambda name: json.loads((directory / name).read_text())
+    load = lambda name: read_json(directory / name)
     items = load('fixtures.json')
     actual = evaluate_all(items)
     expected = load('expected.json')
@@ -339,7 +352,10 @@ def main():
         output = accept(args.input)
         passed = output['passed'] == output['total']
     else:
-        items = json.loads(args.input.read_text())
+        try:
+            items = read_json(args.input)
+        except ValueError as exc:
+            parser.exit(1, str(exc) + '\n')
         output = evaluate_all(items)
         passed = all(row['disposition'] == 'stable_snapshot'
                      for item, row in zip(items, output) if item['kind'] == 'snapshot')
