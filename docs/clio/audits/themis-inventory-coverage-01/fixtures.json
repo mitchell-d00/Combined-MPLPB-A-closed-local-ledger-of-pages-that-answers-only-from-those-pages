@@ -1,0 +1,692 @@
+[
+  {
+    "id": "missing-interior",
+    "kind": "snapshot",
+    "scope": "Both market ledgers omitted the same accepted entrance permit",
+    "pins": {
+      "before": "https://example.org/audit/missing-interior/before",
+      "after": "https://example.org/audit/missing-interior/after"
+    },
+    "facts": {
+      "before": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "after": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "inventory": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11
+      }
+    }
+  },
+  {
+    "id": "sparse-finisher",
+    "kind": "snapshot",
+    "scope": "Both directories contain the terminal notice and little else",
+    "pins": {
+      "before": "https://example.org/audit/sparse-finisher/before",
+      "after": "https://example.org/audit/sparse-finisher/after"
+    },
+    "facts": {
+      "before": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "after": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "inventory": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11
+      }
+    }
+  },
+  {
+    "id": "valid-standalone",
+    "kind": "snapshot",
+    "scope": "Verified kiosk ticket and complete market ledger align",
+    "pins": {
+      "before": "https://example.org/audit/valid-standalone/before",
+      "after": "https://example.org/audit/valid-standalone/after"
+    },
+    "facts": {
+      "before": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "after": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "inventory": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11
+      }
+    }
+  },
+  {
+    "id": "all-pull-requests",
+    "kind": "snapshot",
+    "scope": "Every number has a review record and no issue gaps",
+    "pins": {
+      "before": "https://example.org/audit/all-pull-requests/before",
+      "after": "https://example.org/audit/all-pull-requests/after"
+    },
+    "facts": {
+      "before": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "9": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {}
+      },
+      "after": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "9": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {}
+      },
+      "inventory": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11
+      }
+    }
+  },
+  {
+    "id": "principal-ref-change",
+    "kind": "snapshot",
+    "scope": "The market publication pointer moved while review was open",
+    "pins": {
+      "before": "https://example.org/audit/principal-ref-change/before",
+      "after": "https://example.org/audit/principal-ref-change/after"
+    },
+    "facts": {
+      "before": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "after": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "cccccccccccccccccccccccccccccccccccccccc",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "inventory": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11
+      }
+    }
+  },
+  {
+    "id": "review-ref-change",
+    "kind": "snapshot",
+    "scope": "The permit review changed to a new revision",
+    "pins": {
+      "before": "https://example.org/audit/review-ref-change/before",
+      "after": "https://example.org/audit/review-ref-change/after"
+    },
+    "facts": {
+      "before": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "after": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "cccccccccccccccccccccccccccccccccccccccc",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "inventory": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11
+      }
+    }
+  },
+  {
+    "id": "missing-final",
+    "kind": "snapshot",
+    "scope": "The connection ended before the second read",
+    "pins": {
+      "before": "https://example.org/audit/missing-final/before",
+      "after": "https://example.org/audit/missing-final/after"
+    },
+    "facts": {
+      "before": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "after": null,
+      "inventory": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11
+      }
+    }
+  },
+  {
+    "id": "missing-after",
+    "kind": "snapshot",
+    "scope": "The second bulletin dropped a previously observed permit",
+    "pins": {
+      "before": "https://example.org/audit/missing-after/before",
+      "after": "https://example.org/audit/missing-after/after"
+    },
+    "facts": {
+      "before": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "after": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "inventory": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11
+      }
+    }
+  },
+  {
+    "id": "overlap",
+    "kind": "snapshot",
+    "scope": "The same ticket is listed as a review and a standalone issue",
+    "pins": {
+      "before": "https://example.org/audit/overlap/before",
+      "after": "https://example.org/audit/overlap/after"
+    },
+    "facts": {
+      "before": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "9": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "after": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "9": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "inventory": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11
+      }
+    }
+  },
+  {
+    "id": "not-issue-proof",
+    "kind": "snapshot",
+    "scope": "A pull request link was offered as evidence of a standalone ticket",
+    "pins": {
+      "before": "https://example.org/audit/not-issue-proof/before",
+      "after": "https://example.org/audit/not-issue-proof/after"
+    },
+    "facts": {
+      "before": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/pull/9"
+          }
+        }
+      },
+      "after": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/pull/9"
+          }
+        }
+      },
+      "inventory": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11
+      }
+    }
+  },
+  {
+    "id": "outside-bound",
+    "kind": "snapshot",
+    "scope": "The ledger has an extra review before its declared start",
+    "pins": {
+      "before": "https://example.org/audit/outside-bound/before",
+      "after": "https://example.org/audit/outside-bound/after"
+    },
+    "facts": {
+      "before": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "6": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "after": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "6": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "inventory": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11
+      }
+    }
+  },
+  {
+    "id": "narrower-both",
+    "kind": "snapshot",
+    "scope": "Matching snapshots were collected for a narrower interval than assigned",
+    "pins": {
+      "before": "https://example.org/audit/narrower-both/before",
+      "after": "https://example.org/audit/narrower-both/after"
+    },
+    "facts": {
+      "before": {
+        "repository": "example/market-ledger",
+        "start": 8,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "after": {
+        "repository": "example/market-ledger",
+        "start": 8,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "inventory": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11
+      }
+    }
+  },
+  {
+    "id": "issue-proof-change",
+    "kind": "snapshot",
+    "scope": "The later issue metadata names a different provider identity",
+    "pins": {
+      "before": "https://example.org/audit/issue-proof-change/before",
+      "after": "https://example.org/audit/issue-proof-change/after"
+    },
+    "facts": {
+      "before": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "after": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 929,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "inventory": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11
+      }
+    }
+  }
+]
