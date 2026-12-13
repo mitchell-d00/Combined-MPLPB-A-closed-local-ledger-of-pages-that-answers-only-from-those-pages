@@ -89,7 +89,7 @@ Plain explanations lead; literal functions follow, with optional names and illus
 
 [Inspect the evidence](docs/TESTING_APPARATUS.md) for frozen tests, results and custody. [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with the dependency map and timeline.
 
-[Responsibility and distribution map](docs/RESPONSIBILITY_BOUNDARIES.md) · [Component map](docs/COMPONENT_MAP.md)
+[Responsibility and distribution map](docs/RESPONSIBILITY_BOUNDARIES.md) · [Component map](docs/COMPONENT_MAP.md) · [Choose a standalone MPLPB tool](docs/MPLPB_STANDALONE_TOOLS.md)
 
 ## Method note
 
