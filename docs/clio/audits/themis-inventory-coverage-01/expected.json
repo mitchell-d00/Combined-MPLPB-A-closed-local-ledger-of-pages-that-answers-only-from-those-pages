@@ -1,0 +1,286 @@
+[
+  {
+    "id": "missing-interior",
+    "scope": "Both market ledgers omitted the same accepted entrance permit",
+    "disposition": "unknown",
+    "pins": {
+      "before": "https://example.org/audit/missing-interior/before",
+      "after": "https://example.org/audit/missing-interior/after"
+    },
+    "missing": "complete before inventory coverage and verified standalone-issue gaps",
+    "details": {},
+    "owner": null,
+    "next_check": null
+  },
+  {
+    "id": "sparse-finisher",
+    "scope": "Both directories contain the terminal notice and little else",
+    "disposition": "unknown",
+    "pins": {
+      "before": "https://example.org/audit/sparse-finisher/before",
+      "after": "https://example.org/audit/sparse-finisher/after"
+    },
+    "missing": "complete before inventory coverage and verified standalone-issue gaps",
+    "details": {},
+    "owner": null,
+    "next_check": null
+  },
+  {
+    "id": "valid-standalone",
+    "scope": "Verified kiosk ticket and complete market ledger align",
+    "disposition": "stable_snapshot",
+    "pins": {
+      "before": "https://example.org/audit/valid-standalone/before",
+      "after": "https://example.org/audit/valid-standalone/after"
+    },
+    "missing": null,
+    "details": {
+      "changed": [],
+      "original": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "current_verdict": true
+    },
+    "owner": null,
+    "next_check": null
+  },
+  {
+    "id": "all-pull-requests",
+    "scope": "Every number has a review record and no issue gaps",
+    "disposition": "stable_snapshot",
+    "pins": {
+      "before": "https://example.org/audit/all-pull-requests/before",
+      "after": "https://example.org/audit/all-pull-requests/after"
+    },
+    "missing": null,
+    "details": {
+      "changed": [],
+      "original": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "9": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {}
+      },
+      "current_verdict": true
+    },
+    "owner": null,
+    "next_check": null
+  },
+  {
+    "id": "principal-ref-change",
+    "scope": "The market publication pointer moved while review was open",
+    "disposition": "stop_drift",
+    "pins": {
+      "before": "https://example.org/audit/principal-ref-change/before",
+      "after": "https://example.org/audit/principal-ref-change/after"
+    },
+    "missing": null,
+    "details": {
+      "changed": [
+        "main"
+      ],
+      "original": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "current_verdict": false
+    },
+    "owner": null,
+    "next_check": null
+  },
+  {
+    "id": "review-ref-change",
+    "scope": "The permit review changed to a new revision",
+    "disposition": "stop_drift",
+    "pins": {
+      "before": "https://example.org/audit/review-ref-change/before",
+      "after": "https://example.org/audit/review-ref-change/after"
+    },
+    "missing": null,
+    "details": {
+      "changed": [
+        "pr:10"
+      ],
+      "original": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "current_verdict": false
+    },
+    "owner": null,
+    "next_check": null
+  },
+  {
+    "id": "missing-final",
+    "scope": "The connection ended before the second read",
+    "disposition": "unknown",
+    "pins": {
+      "before": "https://example.org/audit/missing-final/before",
+      "after": "https://example.org/audit/missing-final/after"
+    },
+    "missing": "complete before and after snapshots",
+    "details": {},
+    "owner": null,
+    "next_check": null
+  },
+  {
+    "id": "missing-after",
+    "scope": "The second bulletin dropped a previously observed permit",
+    "disposition": "unknown",
+    "pins": {
+      "before": "https://example.org/audit/missing-after/before",
+      "after": "https://example.org/audit/missing-after/after"
+    },
+    "missing": "complete after inventory coverage and verified standalone-issue gaps",
+    "details": {},
+    "owner": null,
+    "next_check": null
+  },
+  {
+    "id": "overlap",
+    "scope": "The same ticket is listed as a review and a standalone issue",
+    "disposition": "unknown",
+    "pins": {
+      "before": "https://example.org/audit/overlap/before",
+      "after": "https://example.org/audit/overlap/after"
+    },
+    "missing": "complete before inventory coverage and verified standalone-issue gaps",
+    "details": {},
+    "owner": null,
+    "next_check": null
+  },
+  {
+    "id": "not-issue-proof",
+    "scope": "A pull request link was offered as evidence of a standalone ticket",
+    "disposition": "unknown",
+    "pins": {
+      "before": "https://example.org/audit/not-issue-proof/before",
+      "after": "https://example.org/audit/not-issue-proof/after"
+    },
+    "missing": "complete before inventory coverage and verified standalone-issue gaps",
+    "details": {},
+    "owner": null,
+    "next_check": null
+  },
+  {
+    "id": "outside-bound",
+    "scope": "The ledger has an extra review before its declared start",
+    "disposition": "unknown",
+    "pins": {
+      "before": "https://example.org/audit/outside-bound/before",
+      "after": "https://example.org/audit/outside-bound/after"
+    },
+    "missing": "complete before inventory coverage and verified standalone-issue gaps",
+    "details": {},
+    "owner": null,
+    "next_check": null
+  },
+  {
+    "id": "narrower-both",
+    "scope": "Matching snapshots were collected for a narrower interval than assigned",
+    "disposition": "unknown",
+    "pins": {
+      "before": "https://example.org/audit/narrower-both/before",
+      "after": "https://example.org/audit/narrower-both/after"
+    },
+    "missing": "before snapshot bound to the declared inventory",
+    "details": {},
+    "owner": null,
+    "next_check": null
+  },
+  {
+    "id": "issue-proof-change",
+    "scope": "The later issue metadata names a different provider identity",
+    "disposition": "stop_drift",
+    "pins": {
+      "before": "https://example.org/audit/issue-proof-change/before",
+      "after": "https://example.org/audit/issue-proof-change/after"
+    },
+    "missing": null,
+    "details": {
+      "changed": [
+        "issue:9"
+      ],
+      "original": {
+        "repository": "example/market-ledger",
+        "start": 7,
+        "boundary": 11,
+        "main": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "prs": {
+          "7": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "8": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "10": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "11": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "issues": {
+          "9": {
+            "kind": "standalone_issue",
+            "number": 9,
+            "provider_id": 919,
+            "url": "https://github.com/example/market-ledger/issues/9"
+          }
+        }
+      },
+      "current_verdict": false
+    },
+    "owner": null,
+    "next_check": null
+  }
+]

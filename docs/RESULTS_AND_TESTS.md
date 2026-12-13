@@ -2,6 +2,8 @@
 
 Last reviewed: 2026-12-12.
 
+[Themis prospective qualification](clio/audits/themis-acceptance-01/REPORT.md) passed 33 frozen structural cases and five extracted regression checks. The separate snapshot CLI correction and live audit of 293 PRs retain their own receipts. Themis remains proposed pending review and shipping authorization.
+
 [December 12 reader replay](../handoff/al/reader-capability-review-2026-12-12/REPORT.md): 150/150 canonical, 750/750 known paraphrases and 200/200 withholding controls; all 900 positive field/value checks matched. All 68 focused tests passed. The visible museum diagnostic answered 13/13 declared-style questions, retained seven nearby wording misses and withheld three unproved qualifications. [Current forms and interpretation scope](READER_CAPABILITIES.md). Earlier failures remain at their own pins beside repairs and retests.
 
 [34 native acceptance contracts](../evaluation/native-contracts-34/RESULTS.md)

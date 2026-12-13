@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-12.
+Last reviewed: 2026-12-13.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `ecb5f181f6acf4ae41287fa6dc6fce72241bc6c4` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `9b4fb1ef6150151a84b734fd293b60193d2cdb4de679222607389b097ea7a748`.
+Base commit: `e3dd33b9f7c3d8412760a29546f41049c3f72095` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `38df7c29945758d4b1fe3849bc8982e2e202bba6680513bb14dbbe4ce14f94a2`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,40 +15,49 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Nice it finishes push and merge
+Run Betty — themis-inventory-coverage-01
+Review and continuation: https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/295#issuecomment-7661082866
+
+Recover the actual work state and read Al's pinned report. Verify the review ZIP.
+Freeze and retain both new omission failures before implementing.
+Repair general complete-inventory admission using the declared interval,
+actual PR identities and explicitly verified standalone-issue gaps.
+Bind coverage to both observations. Preserve the original33 frozen inputs,
+expectations, results and all prior failures. Record any necessary contract
+revision separately and explain its effect on old inputs.
+Add independently worded omitted-interior and sparse-map controls, plus valid
+issue-gap, complete-stable, main/head-drift and missing-final controls.
+Re-run identical Al failures, original acceptance and applicable regressions.
+Publish the separate correction and a new verified evidence packet on the
+same draft295, with tested source pins and fresh exact-head CI.
+Return to Al with literal PR/ZIP URLs, full commit, ZIP path and full SHA-256.
+No merge, shipping, Nabu publication, unrelated repair or held-study restart.
+All existing holds remain unchanged.
 
 ### Implemented scope
 
-- Name Themis: Audit and Reconcile the Record; publish a proposed manual/software-assisted v0.1 contract and keep it separate from prospective qualification.
-- Continue the earlier PR1–144 review, Clio PR1–216 snapshot, December5 tidy-up and December9 maintenance record; preserve all original snapshots.
-- Audit all292 PR metadata records through293 and selectively reconcile publications, prior findings, current source, artifact retention, branch protections and actual cast outputs.
-- Add the dated audit report, complete inventory and reproducible evidence ZIP to Clio history. No product runtime or original study changes.
-- Queue a dedicated Themis Nabu card and clay tablet after actual shipping; leave the current audit and proposed contract labeled as preparation.
-- Merge approved capability documentation #293, reconcile audit/history #294 onto that exact main and merge only after fresh required exact-head checks pass.
+- Require independently complete before and after coverage over the declared interval.
+- Retain both Al omission verdicts and the separate decoder duplicate-key regression.
 
 ### Validation recorded
 
-- 292 PRs enumerated in25-record pages with an empty final page;15 verified as an issue.189 merged,92 open,11 closed unmerged.
-- All215 Clio PR numbers remain;77 newer records and six normalized prior state changes. Metadata replay reproduced from the extracted45-member ZIP; CRC/inventory/all44payload hashes passed.
-- Full PR file listings for159/236/279/281/288 reconciled by main Git blobs;18 direct artifact references checked via metadata,17 listed/one not listed.
-- Bear active on main with required archive-first/regression, no bypass actors; all15 PR293 jobs and current main push workflows passed.
-- Clio/Chronos/Gremlin/Imp checks passed; Argus exact base/head report produced121review and55unchanged relationship observations. No independent reviewer claim.
-- Public one/two/twelve-slot budget probe returned abstain/partial/supported with zero/one/two claims; no exception and no held Wampus inputs accessed.
-- Daily conditional publication watch created successfully; it requires explicit verified shipping, avoids duplicate publication and stops after verified completion.
-- PR293 merged at3a79f3e55605171d72817b50aac45919e77ee99d after all12 exact-head workflows passed. Reconciled shared documentation inventory reasons; preserved both published evidence ZIPs and all historical audit snapshots.
+- Verified the Al archive SHA-256, CRC, exact 22-member inventory and all 21 payload hashes.
+- Both exact omissions and their full-schema variants return unknown with exit 1. Complete declared coverage passes.
+- Replayed the original 33/33 output byte-for-byte on the original runtime. The revised contract withholds three legacy snapshot verdicts.
+- 13/13 frozen coverage controls, seven extracted Python 3.8 and development regressions, and 34 focused local tests passed.
+- Fresh before and after public scans through #296 matched with a verified standalone issue #15.
+- Correction runtime a464d2c4179461e796b4f589e2c16613b0932ab1 and evidence SHA-256 336c9267d5f11a9d92a09ecb8277b9d400e60c0367a40285e04d8371711b1779.
+- First publication head 44176a0e094a1439d17f9fd7b24b16332c24ac7f retained a hosted regression failure for the HANDOFF.md review marker. Matched the documentation registry to its actual 2026-12-13 handoff date and rebuilt without runtime or packet changes.
+- Hosted Gremlin at e3dd33b9f7c3d8412760a29546f41049c3f72095 retained a stale-map failure after the date correction. Regenerated Gremlin, Chronos and the handoff and verified all three in order before the retry.
 
 ### Limitations and blocked checks
 
-- This is complete metadata inventory plus targeted reconciliation, not an exhaustive re-execution of every historical diff/experiment or whole-system certification.
-- Proposed Themis contract written after initial observations; prospective acceptance contrasts remain NOT_RUN.
-- Original private/held payloads and old bulk CI ZIPs were not downloaded. Metadata presence is not artifact integrity verification.
-- Current papers/notes and desktop candidates need separate integration decisions; existing holds and pair-specific approvals remain.
+- Offline checks establish coverage from supplied typed observations. Independent certification and actual shipping require separate review and authorization.
+- All existing holds remain in force.
 
 ### Next steps
 
-- Regenerate and check maps/handoff, publish the integrated #294 head, verify published archives and observe fresh exact-head CI before normal protected merge.
-- Verify both finished document sets on public main and record final merge receipts.
-- Themis Nabu card/tablet stays queued for an explicit verified shipping record for its delivered scope; proposed contract acceptance remains NOT_RUN.
+- Verify the published correction archive and exact-head CI on draft #295, then return to Al.
 
 ## Use this ZIP in your repository
 

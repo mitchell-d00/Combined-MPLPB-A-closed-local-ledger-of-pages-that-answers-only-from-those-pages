@@ -1,0 +1,6 @@
+First documentation registry check during handoff generation:
+Command: python -B -m tools.audit_documentation
+Exit 1: Unindexed or duplicate evaluation family
+The test-index registry names a new authored family, but no matching top-level
+evaluation directory existed. Added the required family pointer to the already
+frozen Clio evidence. The validator and the qualification seal stay intact.
