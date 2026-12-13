@@ -4,8 +4,8 @@ Last reviewed: 2026-12-13.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a464d2c4179461e796b4f589e2c16613b0932ab1` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `65091bcc90d278eeedd92de7c33a662beb7647966556c1ef11e3736f7e3d3491`.
+Base commit: `44176a0e094a1439d17f9fd7b24b16332c24ac7f` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `a74bb6c4fc5a75cf29543c0d60a44f4a2366a40813115bddd02d699cd3429abb`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -47,6 +47,7 @@ All existing holds remain unchanged.
 - 13/13 frozen coverage controls, seven extracted Python 3.8 and development regressions, and 34 focused local tests passed.
 - Fresh before and after public scans through #296 matched with a verified standalone issue #15.
 - Correction runtime a464d2c4179461e796b4f589e2c16613b0932ab1 and evidence SHA-256 336c9267d5f11a9d92a09ecb8277b9d400e60c0367a40285e04d8371711b1779.
+- First publication head 44176a0e094a1439d17f9fd7b24b16332c24ac7f retained a hosted regression failure for the HANDOFF.md review marker. Matched the documentation registry to its actual 2026-12-13 handoff date and rebuilt without runtime or packet changes.
 
 ### Limitations and blocked checks
 
