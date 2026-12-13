@@ -1,0 +1,40 @@
+{
+  "schema": "themis-component-v1",
+  "reviewed_on": "2026-12-13",
+  "plain_description": "Check what shipped and what still needs attention",
+  "functional_name": "Audit and reconcile the record",
+  "mnemonic": "Themis",
+  "artifact_kind": "Read-only Python disposition and bounded public collection tools",
+  "status": "released",
+  "guide": "docs/THEMIS.md",
+  "source_commit": "6bc22645e5f51a187b450b55aa0e98dbe3e21c2c",
+  "release_pr": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/295",
+  "entry_points": [
+    "python -m tools.themis_acceptance accept DIRECTORY NEW.json",
+    "python -m tools.themis_acceptance evaluate INPUT.json NEW.json",
+    "python -m tools.themis_capture OWNER/REPOSITORY NEW.json"
+  ],
+  "prerequisites": [
+    "Python3.8+ and pinned source or verified source subset",
+    "Git, authenticated gh api and network for fresh capture; saved replay is offline",
+    "Declared repository interval, permitted observations, evidence-authority review"
+  ],
+  "authority": "Read-only typed evaluation; no model/GPU required. No automatic repair, merge, shipping or held-study authority.",
+  "qualification": {
+    "tested_runtime": "a464d2c4179461e796b4f589e2c16613b0932ab1",
+    "reporting_head": "bdde4d9737ea281f85f9d2a85dd3611a559235b6",
+    "new_coverage_cases": "13/13",
+    "extracted_regression_methods": 7,
+    "separate_al_controls": "8/8",
+    "original_qualification": "33/33 on original runtime",
+    "legacy_under_revised_contract": "30/33 with three unknown snapshots lacking declarations",
+    "scope": "Same-operator software qualification plus separate Al review; independent certification and autonomous operation unestablished."
+  },
+  "catalog": {
+    "url": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/themis/",
+    "api": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/projects/themis.json",
+    "version": 60,
+    "source_commit": "fe2d24c7d42fd67f93edfa6f67471edac94b1434",
+    "tablet": "https://nabu-observation-index.games-inc-5395.chatgpt.site/assets/themis-tablet.webp"
+  }
+}

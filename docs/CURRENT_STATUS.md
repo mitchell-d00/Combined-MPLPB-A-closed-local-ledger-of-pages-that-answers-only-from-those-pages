@@ -1,13 +1,13 @@
 # Current implementation and evidence status
 
-Last reviewed: 2026-12-12.
+Last reviewed: 2026-12-13.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
 
 ## Current checkpoint · Saturday, 2026-12-12
 
-**Themis, proposed:** [Prospective qualification](clio/audits/themis-acceptance-01/REPORT.md) exercises ten required contrasts and an additional successor-content group. A bounded assisted audit records 293 PRs through #294. Al review and Mitchell authorization govern shipping.
+**Themis, shipped in #295:** [Audit and reconciliation tools](THEMIS.md) require complete bounded PR/verified-issue coverage before a current verdict. The separate correction passed13/13 controls; Al verified the original probes, seven regressions and eight fresh controls. Original 33/33 and revised legacy 30/33 keep separate scopes. [Nabu card and tablet](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/themis/) are published. Human evidence interpretation remains required.
 
 **Current reader capability:** Record-field forms and supported aliases, hours, director/architect/designer roles, adult/child prices and bounded Sunday follow-ups are implemented. The [December 12 guide and replay](READER_CAPABILITIES.md) records 150/150 canonical questions, 750/750 known paraphrases, 200/200 withholding controls and 900/900 exact positive values on public main `0f52e1f3bbee92939a349334da08d27fef8375ca`. All 68 focused tests passed. A new visible diagnostic answered 13/13 supported-style questions and retained seven nearby wording misses. These are bounded software results, not a general-language or human-usability score. Read earlier failures beside their fixes, retests and current shipping receipts.
 

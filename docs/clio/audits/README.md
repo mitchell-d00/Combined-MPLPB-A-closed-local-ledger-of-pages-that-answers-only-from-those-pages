@@ -2,8 +2,8 @@
 
 Last reviewed: 2026-12-13.
 
-**Every disposition needs a reason and a resolving pin.** Themis is the proposed
-recurring audit method for recovering earlier reviews, comparing them with a
+**Every disposition needs a reason and a resolving pin.** Themis is the released, human-directed
+audit toolkit and method for recovering earlier reviews, comparing them with a
 declared current snapshot, and recording what is repaired, actionable, held,
 retired, superseded or unverified. The name is an optional memory aid; the literal
 function and evidence requirements are the contract.
@@ -31,11 +31,14 @@ earlier report and attach later dispositions beside it.
 
 ## Contract status
 
-[Themis contract v0.1](THEMIS_CONTRACT_DRAFT.md) is a **proposal** built from this
-retrospective pass. That historical checkpoint had prospective contrasts NOT_RUN. The [separate qualification](themis-acceptance-01/REPORT.md) now records the tested rules and assisted audit. Review and shipping authorization remain pending.
-Themis-01 is a documented manual audit with reproducible metadata analysis;
-it is not a newly qualified autonomous auditor or a whole-system certification.
-Freeze the next version and its test inputs before claiming a contract pass.
+[Themis contract v0.1](THEMIS_CONTRACT_DRAFT.md) remains the **original proposal**
+from the retrospective checkpoint, whose prospective contrasts were then NOT_RUN.
+The separate qualifications and coverage repair preserve that history. The typed
+rules and read-only collector shipped in [#295](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/295)
+at `6bc22645e5f51a187b450b55aa0e98dbe3e21c2c`. Use the
+[current operating guide](../../THEMIS.md) and revised
+[snapshot contract](themis-inventory-coverage-01/PROTOCOL.md). Independent
+certification and autonomous operation remain unestablished.
 
 Each future audit should keep its source snapshot, prior-audit links, original
 findings, current dispositions, resolving pins, uncertainties and next owner in a
@@ -43,9 +46,9 @@ new dated directory. Update this index by addition; retain earlier reports.
 
 ## Nabu publication after shipping
 
-The [ship queue](../../NABU_SHIP_QUEUE.json) reserves a dedicated Themis card
-and clay tablet after a verified shipping record for its delivered scope.
-The card will state the literal function, prerequisites, evidence, shared-source
-limits and actual release status. The audit and proposed contract remain preparation.
+The [ship queue](../../NABU_SHIP_QUEUE.json) records the delivered scope and
+verified Nabu publication. The [card and clay tablet](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/themis/)
+state the function, prerequisites, retained evidence and shared-source limits.
 
-[Inventory coverage correction](themis-inventory-coverage-01/REPORT.md) records Al’s paired omission finding, the revised snapshot contract and the separate qualification. Themis remains proposed.
+[Inventory coverage correction](themis-inventory-coverage-01/REPORT.md) retains
+Al's paired omission finding, the revised contract and separate qualification.
