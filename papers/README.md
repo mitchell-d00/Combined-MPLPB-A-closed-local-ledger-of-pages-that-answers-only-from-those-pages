@@ -1,11 +1,12 @@
 # Papers
 
-Last reviewed: 2026-12-12.
+Last reviewed: 2026-12-14.
 
 Supplied papers and later dated research packets are preserved with their original editions, source pins and evidence. Historical bytes remain unchanged; later revisions are separate files.
 
 | Paper | Preserved files | Source |
 |---|---|---|
+| Externalizing Critical Pressure v0.2 | [PDF](externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure_v0.2.pdf) · [Editable text, evidence and reproducible build](externalizing-critical-pressure-2026-12-14/README.md) | Human external critical tester and separate Outside worked repair; anonymous generic framing and fresh retained-fixture replay |
 | Continuity from an iPad v1.0 | [PDF](continuity-from-ipad-2026-12-12/Continuity_from_an_iPad_v1.0.pdf) · [Text, evidence and reproducible build](continuity-from-ipad-2026-12-12/README.md) | Author-approved mobile-only working account, portable continuity and scoped QA examples |
 | Nabu Is a Map, Not a Courtroom v1.1 | [PDF](nabu-map-first-run-2026-12-09/Nabu_Is_a_Map_Not_a_Courtroom_v1.1.pdf) · [Original, history and offline replay](nabu-map-first-run-2026-12-09/README.md) | Author-approved worked example: public introduction through diagnostic repair and merge; claim, proof and teaching |
 | MPLPB Swarm Scale | [PDF](MPLPB_Swarm_Scale.pdf) | Direct attachment |

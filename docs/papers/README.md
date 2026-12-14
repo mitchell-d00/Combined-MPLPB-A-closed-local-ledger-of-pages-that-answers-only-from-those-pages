@@ -1,6 +1,9 @@
 # Papers and runnable evidence
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-14.
+
+**[Externalizing Critical Pressure](../../papers/externalizing-critical-pressure-2026-12-14/README.md):** human external critical testing and a separate Outside worked example; generic failure classes, bounded repair and retained evidence. [PDF](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure_v0.2.pdf) · [Editable text](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure.md) · [Evidence and rebuild ZIP](../../papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure_paper_and_sources.zip).
+
 
 [Nabu Is a Map, Not a Courtroom — worked use case](../../papers/nabu-map-first-run-2026-12-09/README.md): original cold recovery, guided reader diagnosis, frozen sandbox repair, preservation, exact-head CI and merged fix. Structured claim/proof/teaching paper, original ZIPs and offline replay; mirrored in B-Tests.
 
