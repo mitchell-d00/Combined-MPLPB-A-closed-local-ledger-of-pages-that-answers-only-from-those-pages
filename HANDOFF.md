@@ -4,8 +4,8 @@ Last reviewed: 2026-12-15.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `878341967a86c9cc7d46718d821c7f752886c57c` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `357da29ee6045d9eceffd28c1c64e8fbf46e5e1901bbd77fe08d19e110e0e208`.
+Base commit: `9534de9f98179ffce608c5b63ce0a29c15c0fb07` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5a350d19baedcbe4213a20c9e6809eff145191a8b10387bef612be3e7fb33db0`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -29,6 +29,7 @@ Let’s bring oneowner up to date with mplpb/nabu and make sure combined mplpb n
 - Infrastructure synchronization passed after reflowing the README to satisfy its existing fewer-than-180-line quickstart gate. The first limit rejection is retained in the validation record.
 - Documentation audit, Gremlin refresh/check and handoff freshness passed before this small scoped evidence handoff; regenerate them after staging this addition.
 - OneOwner has independent local evidence: 37 JavaScript, 11 Python, native chat26/26, learning20/20, source capture10/10, and new Chromium/WASM24/24 repeated from extracted interface ZIP; its full product release gates are separate.
+- Supplemental review packet retains the prior navigation ZIP, includes the exact OneOwner v4 source packet, shared outbound handoff contract, return format and public byte readback. Product candidate4b28db7 has green fast/browser controls; its full extracted archive and Hub qualification are separate and still running at packaging.
 
 ### Limitations and blocked checks
 
