@@ -1,6 +1,8 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-12.
+Last reviewed: 2026-12-15.
+
+**Everyday use:** [OneOwner](ONEOWNER.md) is the separately released product for collecting, organizing, revising and using your own sources, notes and reference information. Use its UI or your usual AI as a guide. [Open OneOwner](https://mitchell-d00.github.io/OneOwner-powered-by-MPLPB/). Nabu is the discovery catalog; this repository supplies the original engine and retained research system.
 
 For an AI review of Combined MPLPB / Nabu, [inspect the full system through all four paths](SYSTEM_REVIEW.md) and report exact evidence, coverage gaps and scoped findings.
 

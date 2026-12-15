@@ -1,26 +1,30 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-13.
+Last reviewed: 2026-12-15.
 
-Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries.
-Each entry keeps its own literal description, retained evidence, and independent entry point.
-You direct which pieces to include; the original research system is one instance, not a requirement.
+Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries. Each entry keeps its own literal description, retained evidence, and independent entry point. You direct which pieces to include; the original research system is one instance, not a requirement.
 
 Browse the [public catalog](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, tool, game or record. Use one entry and its help without learning the research cast. The reader demo below is one selectable component.
 
-## Try it in 30 seconds
+## Collect and organize your own information
+
+**[Open OneOwner — the everyday product](https://mitchell-d00.github.io/OneOwner-powered-by-MPLPB/).** Build collections of sources, notes, recipes, research and reference material; organize working notes and tasks, retain revisions, and check important answers against your saved pages. No research-cast vocabulary or language model is required for the core workspace.
+
+Use OneOwner's UI directly, or let your usual AI guide the project you build. ChatGPT, Grok, Copilot, Meta AI, Claude, Gemini or another assistant can use your explicitly shared guide/context; authorized tool-enabled clients can use its documented API. Source support and writes remain with MPLPB. [Everyday-product guide and current release boundary](docs/ONEOWNER.md) · [OneOwner repository](https://github.com/mitchell-d00/OneOwner-powered-by-MPLPB).
+
+## Try the research reader in 30 seconds
 
 1. [Open the browser app](https://mitchell-d00.github.io/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/), choose **Chat logic · synthetic facts**, then open **Ask**.
 2. Select **Strict: only supported source statements**. Type **What is Dungeons and Dragons?** and submit it with **Ask**.
 3. Choose **Read source and sealed metadata** under the answer. The passage identifies it as a tabletop RPG. Close the source and ask **What time does the museum close?** to see **No supported answer**.
 
-The app initially needs internet access to load. Its bundled example pages are
-synthetic demonstration material. [Browser and offline options](docs/INSTALLATION.md)
+The app initially needs internet access to load. Its bundled example pages are synthetic demonstration material. [Browser and offline options](docs/INSTALLATION.md)
 
 **Your documents.** Select **Use my documents**, then [create a collection and review your own text](docs/MPLPB.md#how-to-add-documents).
 
 ## Choose a route
 
+- **Collect, organize and use your own information.** [OneOwner](https://mitchell-d00.github.io/OneOwner-powered-by-MPLPB/) is the everyday workspace, usable directly or with your AI as a guide.
 - **Find something useful and explore it.** [Catalog and guide (Nabu)](https://nabu-observation-index.games-inc-5395.chatgpt.site/) for public visitors, users and watchers.
 - **Use your documents and check answers.** [Read the ledger (Shamash)](docs/MPLPB.md) for installation, importing text and inspecting citations.
 - **Build, test or inspect experiments — optional.** [Research and development (Enki)](docs/EXPERIMENTAL_LAB.md) for developers and researchers.
@@ -79,10 +83,7 @@ The write command reports `wrote DOC-0001` plus its file and content hash.
 
 ## Shipped modular components
 
-Nabu is the modular product catalog and user guide. Choose a cast role,
-tool, game or method and adopt as much or as little as needed, with each
-component’s documented prerequisites. Combined MPLPB demonstrates the full
-system being used to build and maintain MPLPB under human direction.
+Nabu is the modular product catalog and user guide. Choose a cast role, tool, game or method and adopt as much or as little as needed, with each component’s documented prerequisites. Combined MPLPB demonstrates the full system being used to build and maintain MPLPB under human direction.
 Plain explanations lead; literal functions follow, with optional names and illustrations as memory aids. [Function and name guide](docs/USER_COMFORT_MAP.md). [Source-to-question mapping (Arachne)](docs/ARACHNE.md). [Audit and reconciliation (Themis)](docs/THEMIS.md). [What is the product?](handoff/M_MODULARITY_IS_THE_PRODUCT.md) · [Product definition JSON](.well-known/product.json).
 
 <a href="https://nabu-observation-index.games-inc-5395.chatgpt.site/"><img src="docs/assets/nabu-tablet.webp" alt="Cuneiform tablet illustration for Nabu" width="440"></a>

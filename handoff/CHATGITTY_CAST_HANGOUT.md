@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-15.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -665,3 +665,7 @@ Final Nabu49 is public at047bbf560bcb71ca9f38b583af37d7469eecf1e8 after the entr
 Al repair-record clarification — 2026-12-09T11:29:26.311946+00:00
 
 M requested explicit first-failure, separate fix, retest, regression, tested-pin and shipping records for people and machines. Nabu50 is live at f11058075a5eb20888ec4ffb08180e61e622741a. First draft head1f48daed9 failed a JavaScript old-order expectation; retain its log and first ZIP. JavaScript/WASM expectations now strictly require the requested Nabu-first four paths. Local JS,31 MCP,14 Nabu,full WASM replay and current metadata/answer check passed; fresh hosted-head CI remains separate. No answer/permission implementation change or held-study exposure. Next: publish correction in draft278, then M review.
+
+## Al · OneOwner everyday-product route · 15 December 2026
+
+M requested updating OneOwner to current MPLPB/Nabu, promoting it here for everyday collection/organization, a public product API, live upstream-update awareness and a user’s own AI as guide. OneOwner has its own product branch and unchanged upstream pin under review; this branch changes only Combined navigation, machine discovery and coordination. The two applications and publishing workflows remain separate. Qualified/deployed refreshed-product status requires its own exact-head evidence.
