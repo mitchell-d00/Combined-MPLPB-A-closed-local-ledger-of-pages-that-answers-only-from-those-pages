@@ -1,6 +1,8 @@
 # Installation and release packages
 
-Last reviewed: 2026-12-11.
+Last reviewed: 2026-12-15.
+
+**Everyday use:** [OneOwner](ONEOWNER.md) is the separately released product for collecting, organizing, revising and using your own sources, notes and reference information. Use its UI or your usual AI as a guide. [Open OneOwner](https://mitchell-d00.github.io/OneOwner-powered-by-MPLPB/). Nabu is the discovery catalog; this repository supplies the original engine and retained research system.
 
 [Package guide](PACKAGE_GUIDE.md#delivery-and-packaging) · [Documentation index](README.md)
 

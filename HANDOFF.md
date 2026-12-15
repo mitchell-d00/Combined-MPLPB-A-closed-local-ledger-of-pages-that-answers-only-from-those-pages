@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-13.
+Last reviewed: 2026-12-15.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `815067c9998d7deae5b5250dd666995ff8fbc010` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `f091045b07d34c51d276a57056f4ee10891de6828bf3591a4de1315720bd8fea`.
+Base commit: `9534de9f98179ffce608c5b63ce0a29c15c0fb07` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `5a350d19baedcbe4213a20c9e6809eff145191a8b10387bef612be3e7fb33db0`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,42 +15,31 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-And you add your own historic note what we have done and view of system in use as current Al sun Dec 13 1142 am 2026. Time span Dec 3 to now to gauge single M speed using methodologies, single M ie me study. Triangulated between three use cases you and two past Al. The noted changes in the span they report and your active run. Preserve the sequence and prompt, including touchscreen typos.
+Let’s bring oneowner up to date with mplpb/nabu and make sure combined mplpb nabu repo totes it as the everyday product for anyone collecting organizing etc data. Give oneowner an api setup and have it check mplpb in real time for updates. And let it be usable by standard Ai Ui like grok ChatGPT copilot meta Claude Gemini etc. So a user can use my Ui or an ai as guide into the project neowner they build.
 
 ### Implemented scope
 
-- Preserve two older Al catch-up accounts and their separately supplied role clarifications as four dated historical texts.
-- Add a human-readable and JSON timeline connecting Note 0061, each prior operational stopping point, the two read-only catch-ups and reception by current Al.
-- Keep historical denominators, unresolved holds, session labels and independent repository-role receipts separate; no experiment, runtime, study or release-status changes.
-- Add the two supplied December 3–13 timelines and the current Al’s dated operational note; keep role attributions and active work distinct.
-- Assemble a retrospective single-M operational case with separate calendar/checkpoint metrics, preserved shared prompt and typo provenance, and public metadata/readbacks.
+- Promote OneOwner as the everyday collection/organization workspace in README, user/install/public-description guides and machine discovery.
+- Document UI and user-chosen AI guide routes, page-local API prerequisites, native source support and separate product release status.
+- Keep Combined engine/research UI unchanged; OneOwner code/pin/backup/API/update implementation is a separate product branch.
 
 ### Validation recorded
 
-- Recovered verified main 95cae41c96e851758161e7301ad4a2b065bbdad8 and read original Note 0061 at its immutable public pin.
-- Timeline retains the existing original #196 run start, elapsed stop/readback observations and first-return hash.
-- Source-body SHA-256 values are recorded in the timeline and historical documentation inventory.
-- 20 documentation, handoff, department and Gremlin unit tests passed.
-- Original Clio stop reconstruction passed without model calls or audit execution; first-return SHA-256 remains 3046f5125e3f8e594dfd6fd62d0588668f6e71db8a44698651d76baab7bc9cb4.
-- The first documentation audit rejected a JSON path incorrectly entered in the Markdown documentation inventory. Removed that inapplicable inventory entry; JSON stays tracked and byte-pinned by handoff and packet manifests.
-- Public compare verifies e5446c04f8fbf929aefa56d95d1e1531a785df59 to 95cae41c96e851758161e7301ad4a2b065bbdad8: 242 commits ahead, zero behind.
-- All three PR pages reproduce 63 openings/38 merged/6 closed/19 open for that checkpoint; wider UTC window has 85 openings and 42 merges, including earlier-opened #198 and #199. The incomplete first-page count is retained separately.
-- Scatter’s four published static files match source 90c67717abb55846084993c71a7c0e32d2c1ce06; five native tests passed; Pages timing gives the bounded 13m06s interval.
-- The first published historical-doc head b91525f99b9e5c095e554c69922ee95f1a1f1b34 passed all 16 exact-head checks; this supplement requires its own fresh checks.
+- All 53 affected agent/API/documentation/handoff/map/department tests passed.
+- Infrastructure synchronization passed after reflowing the README to satisfy its existing fewer-than-180-line quickstart gate. The first limit rejection is retained in the validation record.
+- Documentation audit, Gremlin refresh/check and handoff freshness passed before this small scoped evidence handoff; regenerate them after staging this addition.
+- OneOwner has independent local evidence: 37 JavaScript, 11 Python, native chat26/26, learning20/20, source capture10/10, and new Chromium/WASM24/24 repeated from extracted interface ZIP; its full product release gates are separate.
+- Supplemental review packet retains the prior navigation ZIP, includes the exact OneOwner v4 source packet, shared outbound handoff contract, return format and public byte readback. Product candidate4b28db7 has green fast/browser controls; its full extracted archive and Hub qualification are separate and still running at packaging.
 
 ### Limitations and blocked checks
 
-- The supplied earlier accounts are historical reports, not new executions or independent certification.
-- No exact handoff clock times or underlying model identities are inferred from screenshot labels.
-- Full extracted-repository qualification is delegated to required exact-head archive-first CI because the workspace cannot hold another full extraction.
-- This is one consenting operator’s actual operational use, triangulated across accounts with shared sources; active hours, labor savings, transfer and comparative effect remain unmeasured.
-- Current screenshot image bytes were unavailable to the workspace; the prompt and visible sequence are preserved as supplied text/transcription, not an image-byte seal.
-- OneOwner’s separate corrected candidate has passed focused local checks but remains pending hosted archive and 2000-message qualification; no merged/deployed fix claimed here.
+- Navigation publication does not establish that the refreshed OneOwner engine candidate is deployed.
+- Hosted chat clients require user-selected context or actual authorized browser tools; no universal remote-provider connection is claimed.
 
 ### Next steps
 
-- Run documentation, original-stop preservation and handoff freshness checks; publish a scoped draft PR and evidence ZIP.
-- Require exact-head checks before any normal merge; publish current-head and archive readbacks separately.
+- Run affected documentation/discovery/handoff/map checks, publish scoped draft PR and read back its artifacts.
+- Review OneOwner’s separate current-engine archive/WASM/browser and 2000-message gates before product release.
 
 ## Use this ZIP in your repository
 
