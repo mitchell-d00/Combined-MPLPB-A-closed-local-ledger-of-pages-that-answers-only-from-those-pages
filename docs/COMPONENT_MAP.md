@@ -1,6 +1,6 @@
 # Components and their homes
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-18.
 
 [MPLPB](MPLPB.md) · [Experimental Lab](EXPERIMENTAL_LAB.md)
 · [Testing apparatus and evidence](TESTING_APPARATUS.md)
@@ -54,3 +54,11 @@ index with typed relationships, possible reuse and revisit conditions. Its
 generated map checks drift; its impact hints are not a complete dependency
 analysis. [Al Notes](../handoff/al-notes/README.md) records versioned advice
 and explicit overrides separately from Betty's applied results.
+
+## Separately maintained MPLPB tools
+
+[Choose a standalone tool](MPLPB_STANDALONE_TOOLS.md) by task, then follow its
+own guide, prerequisites and evidence. The [typed repository map](MPLPB_STANDALONE_TOOLS.json)
+distinguishes preserved standalone implementations, downstream applications
+and a pinned-engine experiment. Nabu catalogs them without making every
+repository a required component of Combined.

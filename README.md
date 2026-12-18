@@ -1,6 +1,6 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-15.
+Last reviewed: 2026-12-18.
 
 Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries. Each entry keeps its own literal description, retained evidence, and independent entry point. You direct which pieces to include; the original research system is one instance, not a requirement.
 
@@ -90,7 +90,7 @@ Plain explanations lead; literal functions follow, with optional names and illus
 
 [Inspect the evidence](docs/TESTING_APPARATUS.md) for frozen tests, results and custody. [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with the dependency map and timeline.
 
-[Responsibility and distribution map](docs/RESPONSIBILITY_BOUNDARIES.md) · [Component map](docs/COMPONENT_MAP.md)
+[Responsibility and distribution map](docs/RESPONSIBILITY_BOUNDARIES.md) · [Component map](docs/COMPONENT_MAP.md) · [Standalone tools](docs/MPLPB_STANDALONE_TOOLS.md)
 
 ## Method note
 
@@ -167,7 +167,7 @@ mean missing evidence **or a reader limitation**; inspect the source when it mat
 Experimental results apply to their tested cases. Detailed measurements, version
 pins and remaining misses live in the [Test Index](docs/TEST_INDEX.md), [standalone34 native contracts](docs/NATIVE_ACCEPTANCE_34_CROSSWALK.md), the
 authoritative test inventory, and its linked reports. Human onboarding execution
-is still **NOT_RUN**. [Current technical status](docs/CURRENT_STATUS.md)
+is still **NOT_RUN**. [Current technical status](docs/CURRENT_STATUS.md) · [Executed native tests and comparison status](docs/MPLPB_SOLO_AND_COMPARISON_STATUS.md)
 
 For integration and review: [MCP](docs/MCP_AGENT.md),
 [browser helper](docs/FREE_PUBLIC_HELPER.md), [reference corpus](reference_corpus/README.md),

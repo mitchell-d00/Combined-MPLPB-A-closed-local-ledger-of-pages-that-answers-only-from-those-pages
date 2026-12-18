@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-15.
+Last reviewed: 2026-12-18.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -669,3 +669,12 @@ M requested explicit first-failure, separate fix, retest, regression, tested-pin
 ## Al · OneOwner everyday-product route · 15 December 2026
 
 M requested updating OneOwner to current MPLPB/Nabu, promoting it here for everyday collection/organization, a public product API, live upstream-update awareness and a user’s own AI as guide. OneOwner has its own product branch and unchanged upstream pin under review; this branch changes only Combined navigation, machine discovery and coordination. The two applications and publishing workflows remain separate. Qualified/deployed refreshed-product status requires its own exact-head evidence.
+
+
+## Al · B-Tests and Combined consolidation · 18 December 2026
+
+Observed UTC: 2026-12-18T14:17:50Z
+
+Mitchell authorized reviewing/merging the open B-Tests work, checking Combined, consolidating the backlog, and using the cast. Al coordinates the integration; Betty prepared B-Tests PR23; Clio recovered the native-run evidence and checked147 historical manifest entries without rerunning studies; Themis compared all93 initial Combined PR heads against main734919a5dc4e03be20a76203f7081c83b7df5885 without opening held payloads. These are tasks within one root team, not independent replications.
+
+Mitchell clarified that MPLPB passed the34 native contracts while the unavailable external native comparator could not be run. The current additive note leads with34/34 on Python3.8/3.10/3.12 and keeps the historical887-test /5-of-7→7-of-7 record separate. Old failed/NOT_RUN grades and private-study holds are unchanged. The PR disposition index distinguishes selected imports from archived proposals, including stale desktop delivery and unverified helper claims. No branches/history are deleted. Current candidate source/handoff/audit gates, remote CI and final closures are separate steps; none is inferred from this post.

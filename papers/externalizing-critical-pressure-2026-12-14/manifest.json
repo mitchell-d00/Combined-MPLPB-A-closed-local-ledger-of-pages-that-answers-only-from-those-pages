@@ -1,0 +1,37 @@
+{
+  "schema": "dated-paper-publication-v1",
+  "author": "Mitchell D. McPhetridge",
+  "title": "Externalizing Critical Pressure",
+  "version": "0.2",
+  "date": "2026-12-14",
+  "scope": "Human external critical tester and separate AI-assisted Outside worked example; anonymous generic framing.",
+  "artifacts": {
+    "Externalizing_Critical_Pressure.md": {
+      "bytes": 27229,
+      "sha256": "052947204da7536052d0eedd7a5b47bcb053afddbfb2685e0bfdb5d7c1001039"
+    },
+    "Externalizing_Critical_Pressure_paper_and_sources.zip": {
+      "bytes": 3488291,
+      "sha256": "bc897e2997a0a2bcb57509cccad1d3df8a130a579d1f746e799db925e6c06a0f"
+    },
+    "Externalizing_Critical_Pressure_v0.2.pdf": {
+      "bytes": 149090,
+      "sha256": "3e116c686fe2ff0e50027192b44c1e84c9d55a324d21fb3747540b2042717c91"
+    }
+  },
+  "validation": {
+    "pdf_pages": 9,
+    "two_pdf_renders_identical": true,
+    "extracted_pdf_and_zip_rebuilds_identical": true,
+    "zip_members": 128,
+    "zip_payload_hashes": 127,
+    "zip_crc_and_exact_inventory": true,
+    "fresh_fixture_replay": "16/20 before; 20/20 after; both public packets 150 canonical, 750 paraphrase, 200 negative withholds; separate 8001-byte structural probe"
+  },
+  "not_claimed": [
+    "Exact unavailable private experiment replay",
+    "Fresh rerun of historical 0/750 baseline or full CI job",
+    "Independent human cohort or comparative framework result"
+  ],
+  "licensing": "See root LICENSE and retained source/font terms within the ZIP."
+}
