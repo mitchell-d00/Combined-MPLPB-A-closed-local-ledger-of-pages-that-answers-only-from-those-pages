@@ -1,6 +1,10 @@
 # Results and their tests
 
-Last reviewed: 2026-12-13.
+[Executed MPLPB-only comparison and separate NOT_RUN arms](MPLPB_SOLO_AND_COMPARISON_STATUS.md): historical native suite/probes, operator attribution, current native34 crosswalk and original research requirements keep their own scopes.
+
+[Externalizing Critical Pressure](../papers/externalizing-critical-pressure-2026-12-14/README.md): a paper with an offline packet replaying retained, known fixtures. Fresh 16/20 → 20/20 expected-output matches, both revisions preserving 150 canonical / 750 paraphrase / 200 negative controls, and a separate 8,001-byte structural probe. Human external critical testing and the later Outside worked example remain distinct; no new evaluation family, private benchmark result or full-CI rerun is claimed.
+
+Last reviewed: 2026-12-18.
 
 [Themis audit tools](THEMIS.md) shipped in #295 after the [inventory coverage correction](clio/audits/themis-inventory-coverage-01/REPORT.md). New qualification 13/13 and seven extracted regressions passed; Al checked eight additional controls. Original 33/33 remains at its original runtime; revised legacy snapshots score 30/33 with three explicit unknowns. These are typed/software-assisted checks, not independent certification.
 
