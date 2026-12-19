@@ -4,8 +4,8 @@ Last reviewed: 2026-12-19.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `252ccc5f636ea17b994d4c429dc9b89db44f712d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `832ed26c1c3e04f83914834422626b9c56913b9e2d060bb606c3b684d967c691`.
+Base commit: `d17f400486068e8408b7744578b110dde344ed40` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `f566272d18cad71173a58122e3b90d372c36bcb676443902cc46b1b58c0e5cbe`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -30,6 +30,7 @@ Make Argus a setting in mplpb that takes more time than standard but has better 
 - Four authored same-ledger comparisons retained all original Standard decisions/evidence except correctly changed code-identity pins; linked-chain dates4→15 at2.219→7.938s, branches4→11 at1.332→3.843s, two other cases tied in coverage. One timing observation per case, not a speed estimate.
 - Existing JavaScript facade passed against the actual native bridge; generated standalone runtime passed real Pyodide WebAssembly tests including Argus.
 - Fresh Chromium touch emulation passed at820/390px with no page errors or horizontal overflow; physical iPad/Safari use is separate.
+- Committed candidate d17f400486068e8408b7744578b110dde344ed40 was archived as a scoped component ZIP, all1061 member paths/bytes verified, extracted cleanly, and its7 new Argus methods passed. Full source ZIP/release gates remain separate.
 
 ### Limitations and blocked checks
 
@@ -39,9 +40,8 @@ Make Argus a setting in mplpb that takes more time than standard but has better 
 
 ### Next steps
 
-- Regenerate/check handoff, current-status metadata, documentation, department and relationship inventories.
-- Freeze a committed candidate, retain a scoped source/evidence archive with checksums, test its extracted modules, and publish one draft PR.
-- Review exact-head hosted release gates before any merge/deployment; keep the B-Tests paper/package track separate and unmerged as instructed.
+- Review draft #303, its immutable scoped archive/readback and actual hosted exact-head gates before merge or deployment.
+- Keep v3 research records and the subsequent synthesis-paper plan separate from this implementation; no new model comparison was run here.
 
 ## Use this ZIP in your repository
 
