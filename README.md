@@ -43,7 +43,7 @@ python -m mplpb_answers advanced /path/to/ledger "Your question" --effort standa
 python -m mplpb_answers advanced /path/to/ledger "Your question" --effort argus --json
 ```
 
-The coordinator's automatic follow-up routing and smaller Standard investigation budget are described in the [Argus guide, including Python and JavaScript API examples](docs/ARGUS_EFFORT.md). [Retained comparisons and limits](evaluation/argus-effort/REPORT.md) distinguish this investigation setting from the earlier Argus indexing experiment and the separate PR relationship watcher.
+The coordinator's automatic follow-up routing and smaller Standard investigation budget are described in the [Argus guide, including Python and JavaScript API examples](docs/ARGUS_EFFORT.md). [Retained comparisons and limits](evaluation/argus-effort/REPORT.md) distinguish this investigation setting from the retained [Argus indexing timing failure](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4613fc445afd3e8cafc79445a6ff59efadb46eb/evaluation/archival-inspection/argus-01/RESULTS.md) and the separate [PR relationship watcher](docs/argus/README.md).
 
 ## Choose a route
 
@@ -140,30 +140,7 @@ truth requires independent evidence.
 
 ## Pruning keeps the record
 
-In MPLPB, pruning rejects or withholds a candidate under its stated conditions.
-It does not mean erasing the source, failed experiment, decision reason or
-revision history. A failed result keeps its original grade. If the question,
-resources or prerequisites change, the retained path can be reconsidered under
-a new, explicitly scoped test.
-
-**You do not need an exact database anchor to begin recovering a decision.**
-Start with a project name, topic or purpose in
-[Nabu’s project index](https://nabu-observation-index.games-inc-5395.chatgpt.site/).
-Follow its evidence links to the original result and revision.
-The [dependency map (Gremlin)](docs/gremlin/README.md) records relationships and revisit conditions;
-the [timeline (Chronos)](docs/chronos/README.md) records dates; the pinned
-[possible-paths index (Janus)](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md)
-records proposed reuse and the next experiment. Exact source pins are followed
-and verified along the route, rather than memorized before entry.
-
-A retained [lookup efficiency failure](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4613fc445afd3e8cafc79445a6ff59efadb46eb/evaluation/archival-inspection/argus-01/RESULTS.md)
-remains separate from the shipped [PR relationship watcher (Argus)](docs/argus/README.md).
-[Argus investigation effort](docs/ARGUS_EFFORT.md) is an optional larger local inspection budget with the same Strict answer standard; it may take longer and find more verified observations. The [comparison records](evaluation/historical-experts/argus-deep-source-cap/RESULTS.md) and [held native option](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/182) retain their own scopes.
-
-This project-navigation workflow is separate from Strict Ask’s finite answer
-rules. Finding or reconsidering an idea grants no source support or execution
-authority. [Pruning and recovery guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/pruning/)
-· [Papers with pinned evidence and offline reproduction](docs/papers/README.md)
+Pruning withholds a candidate; it preserves its source, first failure, decision and revision. Start from a name or purpose in [Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/), then follow the [dependency map (Gremlin)](docs/gremlin/README.md), [timeline (Chronos)](docs/chronos/README.md) and [possible-paths index (Janus)](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md) to recover the pinned record. Finding a possible path grants no source support or execution authority. [Pruning and recovery guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/pruning/) · [Papers with pinned evidence and offline reproduction](docs/papers/README.md).
 
 ## Follow an answer to its source
 
