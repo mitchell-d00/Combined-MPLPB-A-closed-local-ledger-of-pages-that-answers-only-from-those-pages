@@ -996,5 +996,24 @@
     ],
     "relation": "Separately released everyday product powered by a read-only pinned Combined MPLPB engine. Nabu remains the catalog.",
     "status": "Existing product has its own live site; refreshed engine/API/transfer candidate requires its own exact-head qualification and deployment."
+  },
+  "investigation_effort": {
+    "default": "standard",
+    "choices": [
+      "standard",
+      "argus"
+    ],
+    "python": "mplpb_answers.advanced.advanced_query(..., effort=\"argus\")",
+    "cli": "python -m mplpb_answers advanced ROOT QUESTION --effort argus --json",
+    "javascript": "window.MPLPB.query(question, {corpus, mode:\"supported\", effort:\"argus\"})",
+    "guide": "docs/ARGUS_EFFORT.md",
+    "argus_budget": {
+      "max_sources": 24,
+      "max_hops": 3,
+      "max_source_characters": 800000,
+      "adaptive_search": true
+    },
+    "authority": "Same Strict answer; separate verified documentary inspection. More coverage and longer time are possible, not guaranteed.",
+    "release_status": "candidate; require exact-head release gates before deployment"
   }
 }

@@ -4,6 +4,28 @@
   "meaning": "Links establish retained test and reproduction coverage. Scores retain their original dates, scope and runtime pins. The clean Thoth release reuses frozen evidence for identical reader bytes.",
   "families": [
     {
+      "family": "argus-effort",
+      "artifacts": "evaluation/argus-effort",
+      "tests": [
+        "tests/test_argus_effort.py"
+      ],
+      "runners": [
+        "tools/compare_argus_effort.py"
+      ],
+      "reports": [
+        "evaluation/argus-effort/REPORT.md",
+        "docs/ARGUS_EFFORT.md"
+      ],
+      "scope": "Four authored development fixtures; larger inspection budget with unchanged Strict authority. Not a held or independent evaluation.",
+      "measurement_status": "Executed comparison and81 focused native tests; original failures retained. Candidate, not deployed. See report for current delivery checks.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "work-coordination",
+        "delivery-operations"
+      ]
+    },
+    {
       "family": "themis-acceptance",
       "artifacts": "evaluation/themis-acceptance",
       "tests": [

@@ -4,6 +4,20 @@ from mplpb_combined import reader as ownership
 from .pipeline import answer_query, _graph_withhold
 from .presentation import FOLLOW_UP_FLAGS as PATHS
 
+EFFORTS = {
+    'standard': {'max_hops': 1, 'max_sources': 4, 'max_chars': 200000,
+                 'adaptive_search': False},
+    'argus': {'max_hops': 3, 'max_sources': 24, 'max_chars': 800000,
+              'adaptive_search': True},
+}
+
+
+def investigation_budget(effort):
+    """Return a fresh bounded inspection policy, independently of answer mode."""
+    if not isinstance(effort, str) or effort not in EFFORTS:
+        raise ValueError('Investigation effort must be standard or argus')
+    return dict(EFFORTS[effort])
+
 
 def _route(strict):
     kind = strict['kind']
@@ -41,8 +55,9 @@ def _graph_blocked(native):
 
 
 def advanced_query(root, question, profile=None, *, follow_up='auto', reader=None,
-                   experience_graph=None):
+                   experience_graph=None, effort='standard'):
     """Run strict Ask first, then at most one explicitly labeled inspection."""
+    investigation_budget(effort)
     if follow_up not in PATHS:
         raise ValueError('Unknown follow-up path')
     if reader is not None and follow_up != 'assisted':
@@ -51,6 +66,14 @@ def advanced_query(root, question, profile=None, *, follow_up='auto', reader=Non
         raise ValueError('Assisted follow-up requires a configured local reader')
     profile = profile or ownership.PROFILES[ownership.DEFAULT_PROFILE]
     native = answer_query(root, question, profile, experience_graph=experience_graph)
+    return _coordinate(root, question, profile, native, follow_up=follow_up,
+                       reader=reader, experience_graph=experience_graph, effort=effort)
+
+
+def _coordinate(root, question, profile, native, *, follow_up='auto', reader=None,
+                experience_graph=None, effort='standard'):
+    """Inspect an already checked native query; shared by the CLI and local UI."""
+    budget = investigation_budget(effort)
     strict = native.contract
     if experience_graph is not None and (native.sync or {}).get('status') != 'matched':
         return _graph_blocked(native)
@@ -69,10 +92,13 @@ def advanced_query(root, question, profile=None, *, follow_up='auto', reader=Non
                 'The experience route could not be read.'))
         if follow_up == 'auto' and suggested == 'lookup' and prior and prior['flag'] in {'lookup', 'investigate'}:
             eligible = {source['id'] for source in native.gate['sources']}
-            seeds = sorted(eligible.intersection(prior['candidates']))[:4]
+            seeds = sorted(eligible.intersection(prior['candidates']))[:budget['max_sources']]
             if seeds:
                 suggested = 'investigate'
                 next_step = 'The earlier pass located a candidate. Inspect eligible declared relationships.'
+    if effort == 'argus' and suggested == 'lookup':
+        suggested = 'investigate'
+        next_step = 'Argus inspects more eligible records and their declared links; unresolved claims stay unresolved.'
     if follow_up == 'auto':
         selected = suggested
     elif follow_up == 'none' or strict['diagnostic']['category'] in {
@@ -87,7 +113,8 @@ def advanced_query(root, question, profile=None, *, follow_up='auto', reader=Non
 
     result = {'schema': 'mplpb-advanced-v1', 'status': strict['kind'],
               'answer_supported': strict['answer_supported'], 'strict': strict,
-              'suggested_path': suggested, 'next_step': next_step, 'inspection': None}
+              'suggested_path': suggested, 'next_step': next_step, 'inspection': None,
+              'effort': {'setting': effort, 'budget': dict(budget)}}
     if selected is None and experience_graph is None:
         return result
 
@@ -101,7 +128,7 @@ def advanced_query(root, question, profile=None, *, follow_up='auto', reader=Non
                   'source_ids': candidates}
     elif selected == 'investigate':
         from mplpb_work.investigation import investigate
-        detail = investigate(root, question, profile=profile, max_hops=1, max_sources=4,
+        detail = investigate(root, question, profile=profile, **budget,
                              **({'start_source_ids': seeds} if seeds else {}))
         candidates = seeds
     elif selected == 'assisted':

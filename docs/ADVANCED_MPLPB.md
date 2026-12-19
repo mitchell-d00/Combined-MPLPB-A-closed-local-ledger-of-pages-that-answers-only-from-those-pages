@@ -1,6 +1,6 @@
 # Advanced MPLPB
 
-Last reviewed: 2026-11-24.
+Last reviewed: 2026-12-19.
 
 Advanced MPLPB coordinates the existing answer and inspection paths through a
 single Python interface and CLI. It starts with Strict Ask and keeps that
@@ -27,6 +27,10 @@ as inspection. Top-level `answer_supported` comes from Strict Ask. The
 coordinator discards the combined output if the source snapshot changes
 between paths. Use `--json` for the complete result, including inspection
 details and native receipts.
+
+## Choose an investigation effort
+
+Add `--effort argus` (Python: `effort='argus'`) to spend a larger inspection budget: up to 24 records, 3 hops and 800,000 source characters with adaptive scheduling. Standard retains its 4-record, 1-hop, 200,000-character investigation. Argus automatically investigates eligible unresolved questions; a complete Strict answer, conflict or unavailable corpus still stops. `--follow-up none` remains an explicit opt-out. The original Strict result and proof rules are unchanged. Additional observations remain a separately labelled inspection report. The browser Ask form and JavaScript `query` API expose the same setting. [Argus guide, actual comparison and limits](ARGUS_EFFORT.md).
 
 ## Training from one command
 

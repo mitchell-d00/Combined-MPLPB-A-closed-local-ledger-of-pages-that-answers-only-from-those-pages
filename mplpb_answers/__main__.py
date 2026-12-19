@@ -165,7 +165,7 @@ def cmd_advanced(args):
         reader = OllamaLocalReader(args.reader_model, model_digest=args.reader_digest) if args.reader_model else None
         result = advanced_query(args.root, args.question, R.PROFILES[args.profile],
                                 follow_up=args.follow_up, reader=reader,
-                                experience_graph=args.experience_graph)
+                                experience_graph=args.experience_graph, effort=args.effort)
     except (OSError, ValueError) as exc:
         print(f'Advanced MPLPB stopped: {exc}', file=sys.stderr)
         return 2
@@ -173,6 +173,8 @@ def cmd_advanced(args):
         print(json.dumps(result, ensure_ascii=False, indent=2))
     else:
         print(result['status'].replace('_', ' ').upper())
+        if args.effort == 'argus':
+            print('Argus: deeper investigation; the Strict evidence standard is unchanged.')
         strict = result['strict']
         experience = result.get('experience')
         if experience:
@@ -397,6 +399,8 @@ def build_parser():
     advanced.add_argument('--profile', choices=R.PROFILES, default=R.DEFAULT_PROFILE)
     from .advanced import PATHS
     advanced.add_argument('--follow-up', choices=PATHS, default='auto')
+    advanced.add_argument('--effort', choices=('standard', 'argus'), default='standard',
+                          help='Argus spends a larger inspection budget; may take longer, with the same Strict checks')
     advanced.add_argument('--experience-graph', type=Path, help='Read and record local inspection passes in SQLite')
     advanced.add_argument('--reader-model')
     advanced.add_argument('--reader-digest')

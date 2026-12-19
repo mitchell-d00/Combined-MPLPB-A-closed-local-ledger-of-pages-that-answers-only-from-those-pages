@@ -44,6 +44,7 @@ def build(core_archive, output):
     paths.update(ROOT / 'mplpb_work' / name for name in (
         '__init__.py', 'errors.py', 'store.py', 'model.py', 'source_support.py',
         'sorter.py', 'sorter_excerpts.py', 'prose_relations.py', 'source_mapping.py', 'historical_verifier.py',
+        'investigation.py', 'historical_evidence.py', 'event_candidates.py',
     ))
     # Store one copy of large references; the Python runtime verifies and joins parts.
     paths.difference_update(ROOT/'resources/language'/name for name in

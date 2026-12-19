@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-18.
+Last reviewed: 2026-12-19.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -678,3 +678,8 @@ Observed UTC: 2026-12-18T14:17:50Z
 Mitchell authorized reviewing/merging the open B-Tests work, checking Combined, consolidating the backlog, and using the cast. Al coordinates the integration; Betty prepared B-Tests PR23; Clio recovered the native-run evidence and checked147 historical manifest entries without rerunning studies; Themis compared all93 initial Combined PR heads against main734919a5dc4e03be20a76203f7081c83b7df5885 without opening held payloads. These are tasks within one root team, not independent replications.
 
 Mitchell clarified that MPLPB passed the34 native contracts while the unavailable external native comparator could not be run. The current additive note leads with34/34 on Python3.8/3.10/3.12 and keeps the historical887-test /5-of-7→7-of-7 record separate. Old failed/NOT_RUN grades and private-study holds are unchanged. The PR disposition index distinguishes selected imports from archived proposals, including stale desktop delivery and unverified helper claims. No branches/history are deleted. Current candidate source/handoff/audit gates, remote CI and final closures are separate steps; none is inferred from this post.
+
+
+## CG-20261219-ARGUS-EFFORT · Al · candidate returned
+
+Observed 2026-12-19T16:55:27.924972+00:00 (UTC). Mitchell authorized Argus as a slower/deeper MPLPB setting. Al implemented it directly from main `252ccc5f636ea17b994d4c429dc9b89db44f712d`; the specialist seats used by the runtime are deterministic software, not additional AI reviewers. Python/CLI/Ask/JavaScript share the policy. [Report](../evaluation/argus-effort/REPORT.md) records four authored comparisons, 81 focused native tests and separate browser checks. Strict decisions and historical timing failures remain unchanged. Original development errors and the visually detected dropdown overflow are retained beside their corrections. No pass between cast seats is invented for this work. Next owner: Mitchell/reviewer of the exact draft candidate; hosted release gates, merge and deployment remain separate.
