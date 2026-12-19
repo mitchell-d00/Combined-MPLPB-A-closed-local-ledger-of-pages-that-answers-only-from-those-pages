@@ -4,8 +4,8 @@ Last reviewed: 2026-12-19.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `d17f400486068e8408b7744578b110dde344ed40` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `f566272d18cad71173a58122e3b90d372c36bcb676443902cc46b1b58c0e5cbe`.
+Base commit: `39831b7aeb607b30d54db45b370da558864696c2` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `10cf1674febeab362c3ad80e0910e5d320c6315c6bd57d98d66ad28cb405956e`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,33 +15,31 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Make Argus a setting in mplpb that takes more time than standard but has better results
+Make sure mplpb combine repo readme explains strict and Argus modes
 
 ### Implemented scope
 
-- Al implemented the user-authorized Argus investigation effort setting directly; no independent reviewer or live model expert is implied.
-- Keep Standard as default; expose Argus through Python, CLI, Strict Ask and the page-local JavaScript API, with24 records/3 hops/800000 characters and adaptive scheduling.
-- Retain Strict decisions, source verification, exclusions, ambiguity and source-change rejection; present additional documentary observations separately.
-- Preserve authored development first errors, separate corrections, actual timing observations and unchanged historical Argus/v3 records.
+- Al clarified the README near the browser quick start: Strict is the answer standard; Standard and Argus are investigation effort settings within it.
+- Added a comparison table, exact browser selection, both CLI effort examples, larger Argus ceilings and links to the retained guide and comparison report.
+- Documented unchanged Strict authority, separately labelled observations, possible extra cost and no guaranteed answer improvement. Runtime implementation and frozen research records are unchanged.
 
 ### Validation recorded
 
-- 81 focused native tests passed, including7 new Argus methods; existing frontend script checks passed.
-- Four authored same-ledger comparisons retained all original Standard decisions/evidence except correctly changed code-identity pins; linked-chain dates4→15 at2.219→7.938s, branches4→11 at1.332→3.843s, two other cases tied in coverage. One timing observation per case, not a speed estimate.
-- Existing JavaScript facade passed against the actual native bridge; generated standalone runtime passed real Pyodide WebAssembly tests including Argus.
-- Fresh Chromium touch emulation passed at820/390px with no page errors or horizontal overflow; physical iPad/Safari use is separate.
-- Committed candidate d17f400486068e8408b7744578b110dde344ed40 was archived as a scoped component ZIP, all1061 member paths/bytes verified, extracted cleanly, and its7 new Argus methods passed. Full source ZIP/release gates remain separate.
+- Reviewed the README against docs/ARGUS_EFFORT.md, native EFFORTS/route code and the browser Ask controls at merged source 39831b7aeb607b30d54db45b370da558864696c2.
+- python -m mplpb_answers advanced --help passed and exposes --effort {standard,argus}. Both local guide/report links in the added section are present in the committed source tree.
+- The already-merged Argus release passed browser publication workflow 50517501644, including live Chromium checks. A separate HTTP readback matched its embedded advanced.py to the source retained with V4; this is prior implementation evidence, not a new README candidate release test.
+- Prepared the handoff from the exact already-validated base manifest and hashes of present files in this sparse checkout; unmodified full-checkout handoff and archive-first checks remain required in CI.
 
 ### Limitations and blocked checks
 
-- Additional inspection is not additional Strict proof or a general accuracy guarantee; the Strict grammar is unchanged. No artificial wait, external web search or provider call.
-- Development fixtures are authored and same-operator; not held, independent or population evidence. The original Argus indexing timing failure and frozen v3 suite remain unchanged.
-- Whole-repository ZIP/hosted exact-head release gates and postdeployment tests are not established by the local component checks. Candidate remains unmerged until separately reviewed.
+- The local whole-repository documentation audit stopped on an omitted historical report in the sparse checkout; this is recorded as a checkout coverage limit, not a passing audit or an engine failure. Exact-head full-checkout CI must validate the candidate.
+- This is a documentation update. No new experimental participants, timings, independent review or general accuracy gain are claimed. The existing V4 paper/package and first results retain their published bytes.
+- Candidate release and postdeployment checks are pending at this premerge handoff snapshot; the PR and actual workflow runs record subsequent state.
 
 ### Next steps
 
-- Review draft #303, its immutable scoped archive/readback and actual hosted exact-head gates before merge or deployment.
-- Keep v3 research records and the subsequent synthesis-paper plan separate from this implementation; no new model comparison was run here.
+- Merge this README clarification only after its exact-head archive-first validation succeeds, then observe the ordinary Pages release checks.
+- Leave new comparative and Argus experiments for Mitchell’s next session; preserve all earlier protocols, grades and limits.
 
 ## Use this ZIP in your repository
 

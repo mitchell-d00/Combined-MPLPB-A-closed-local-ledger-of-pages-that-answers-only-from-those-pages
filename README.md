@@ -22,6 +22,29 @@ The app initially needs internet access to load. Its bundled example pages are s
 
 **Your documents.** Select **Use my documents**, then [create a collection and review your own text](docs/MPLPB.md#how-to-add-documents).
 
+## Strict answers and Argus investigation
+
+**Strict sets the answer standard. Standard and Argus set the investigation effort.** You can use Strict with either effort setting; selecting Argus keeps the same source-support rules.
+
+| Setting | What it does | When to choose it |
+| --- | --- | --- |
+| **Strict** — evidence standard | Returns a supported answer with eligible source evidence, or preserves a partial result, conflict or refusal under the reader's bounded rules. | Check what your saved pages support. |
+| **Standard** — default effort | In Ask, performs the normal Strict query without an additional investigation. | Start here for a quick source check. |
+| **Argus** — deeper effort | Keeps the Strict result and can inspect more local records and declared links, showing additional verified observations separately. | Investigate an unresolved question or follow an evidence trail. |
+
+**In the browser:** open **Ask**, keep **Evidence standard → Strict**, then choose **Investigation effort → Standard** or **Argus**. Argus can inspect up to **24 records**, **3 link hops** and **800,000 source characters**. These are ceilings: an already-supported answer does not trigger unnecessary investigation.
+
+More investigation may take longer and recover more evidence; it does not guarantee a better answer or relax Strict's proof rules. Additional observations are not automatically supported answers. Missing evidence, ambiguity and reader limitations can still leave the question unresolved. Argus uses the local collection, without a web search, provider call or deliberate delay.
+
+**From the terminal:** use the advanced coordinator to select either effort explicitly:
+
+```sh
+python -m mplpb_answers advanced /path/to/ledger "Your question" --effort standard --json
+python -m mplpb_answers advanced /path/to/ledger "Your question" --effort argus --json
+```
+
+The coordinator's automatic follow-up routing and smaller Standard investigation budget are described in the [Argus guide, including Python and JavaScript API examples](docs/ARGUS_EFFORT.md). [Retained comparisons and limits](evaluation/argus-effort/REPORT.md) distinguish this investigation setting from the earlier Argus indexing experiment and the separate PR relationship watcher.
+
 ## Choose a route
 
 - **Collect, organize and use your own information.** [OneOwner](https://mitchell-d00.github.io/OneOwner-powered-by-MPLPB/) is the everyday workspace, usable directly or with your AI as a guide.
