@@ -22,6 +22,29 @@ The app initially needs internet access to load. Its bundled example pages are s
 
 **Your documents.** Select **Use my documents**, then [create a collection and review your own text](docs/MPLPB.md#how-to-add-documents).
 
+## Strict answers and Argus investigation
+
+**Strict sets the answer standard. Standard and Argus set the investigation effort.** You can use Strict with either effort setting; selecting Argus keeps the same source-support rules.
+
+| Setting | What it does | When to choose it |
+| --- | --- | --- |
+| **Strict** — evidence standard | Returns a supported answer with eligible source evidence, or preserves a partial result, conflict or refusal under the reader's bounded rules. | Check what your saved pages support. |
+| **Standard** — default effort | In Ask, performs the normal Strict query without an additional investigation. | Start here for a quick source check. |
+| **Argus** — deeper effort | Keeps the Strict result and can inspect more local records and declared links, showing additional verified observations separately. | Investigate an unresolved question or follow an evidence trail. |
+
+**In the browser:** open **Ask**, keep **Evidence standard → Strict**, then choose **Investigation effort → Standard** or **Argus**. Argus can inspect up to **24 records**, **3 link hops** and **800,000 source characters**. These are ceilings: an already-supported answer does not trigger unnecessary investigation.
+
+More investigation may take longer and recover more evidence; it does not guarantee a better answer or relax Strict's proof rules. Additional observations are not automatically supported answers. Missing evidence, ambiguity and reader limitations can still leave the question unresolved. Argus uses the local collection, without a web search, provider call or deliberate delay.
+
+**From the terminal:** use the advanced coordinator to select either effort explicitly:
+
+```sh
+python -m mplpb_answers advanced /path/to/ledger "Your question" --effort standard --json
+python -m mplpb_answers advanced /path/to/ledger "Your question" --effort argus --json
+```
+
+The coordinator's automatic follow-up routing and smaller Standard investigation budget are described in the [Argus guide, including Python and JavaScript API examples](docs/ARGUS_EFFORT.md). [Retained comparisons and limits](evaluation/argus-effort/REPORT.md) distinguish this investigation setting from the retained [Argus indexing timing failure](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4613fc445afd3e8cafc79445a6ff59efadb46eb/evaluation/archival-inspection/argus-01/RESULTS.md) and the separate [PR relationship watcher](docs/argus/README.md).
+
 ## Choose a route
 
 - **Collect, organize and use your own information.** [OneOwner](https://mitchell-d00.github.io/OneOwner-powered-by-MPLPB/) is the everyday workspace, usable directly or with your AI as a guide.
@@ -117,30 +140,7 @@ truth requires independent evidence.
 
 ## Pruning keeps the record
 
-In MPLPB, pruning rejects or withholds a candidate under its stated conditions.
-It does not mean erasing the source, failed experiment, decision reason or
-revision history. A failed result keeps its original grade. If the question,
-resources or prerequisites change, the retained path can be reconsidered under
-a new, explicitly scoped test.
-
-**You do not need an exact database anchor to begin recovering a decision.**
-Start with a project name, topic or purpose in
-[Nabu’s project index](https://nabu-observation-index.games-inc-5395.chatgpt.site/).
-Follow its evidence links to the original result and revision.
-The [dependency map (Gremlin)](docs/gremlin/README.md) records relationships and revisit conditions;
-the [timeline (Chronos)](docs/chronos/README.md) records dates; the pinned
-[possible-paths index (Janus)](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md)
-records proposed reuse and the next experiment. Exact source pins are followed
-and verified along the route, rather than memorized before entry.
-
-A retained [lookup efficiency failure](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/a4613fc445afd3e8cafc79445a6ff59efadb46eb/evaluation/archival-inspection/argus-01/RESULTS.md)
-remains separate from the shipped [PR relationship watcher (Argus)](docs/argus/README.md).
-[Argus investigation effort](docs/ARGUS_EFFORT.md) is an optional larger local inspection budget with the same Strict answer standard; it may take longer and find more verified observations. The [comparison records](evaluation/historical-experts/argus-deep-source-cap/RESULTS.md) and [held native option](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/182) retain their own scopes.
-
-This project-navigation workflow is separate from Strict Ask’s finite answer
-rules. Finding or reconsidering an idea grants no source support or execution
-authority. [Pruning and recovery guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/pruning/)
-· [Papers with pinned evidence and offline reproduction](docs/papers/README.md)
+Pruning withholds a candidate; it preserves its source, first failure, decision and revision. Start from a name or purpose in [Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/), then follow the [dependency map (Gremlin)](docs/gremlin/README.md), [timeline (Chronos)](docs/chronos/README.md) and [possible-paths index (Janus)](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/f0c19799549b3a0eb7215db3559388d20d7ead39/docs/JANUS.md) to recover the pinned record. Finding a possible path grants no source support or execution authority. [Pruning and recovery guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/pruning/) · [Papers with pinned evidence and offline reproduction](docs/papers/README.md).
 
 ## Follow an answer to its source
 
