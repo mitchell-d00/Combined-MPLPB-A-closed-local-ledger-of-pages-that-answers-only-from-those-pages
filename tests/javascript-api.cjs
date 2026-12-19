@@ -190,6 +190,15 @@ async function tests(){
  const direct=await transport('/api/query',{body:JSON.stringify({corpus:'logic',question:q,profile:'internal'})});
  const answer=success(await api.query(q,{corpus:'logic'}));assert.deepEqual(answer,direct);
  assert.equal(answer.reader.kind,'return');assert(answer.reader.citation);
+ const argus=success(await api.query(q,{corpus:'logic',effort:'argus'}));
+ assert.deepEqual(argus.reader,answer.reader);
+ assert.equal(argus.advanced.effort.setting,'argus');
+ assert.equal(argus.advanced.inspection,null);
+ const deeper=success(await api.query('How should an operator inspect records safely?',{corpus:'logic',effort:'argus'}));
+ assert.equal(deeper.advanced.inspection.path,'investigate');
+ assert.equal(deeper.advanced.answer_supported,false);
+ assert.equal((await api.query(q,{corpus:'logic',effort:'invented'})).code,'INVALID_ARGUMENT');
+ assert.equal((await api.query(q,{corpus:'logic',mode:'candidates',effort:'argus'})).code,'INVALID_ARGUMENT');
  const strict=success(await api.relay(q,{corpus:'logic'}));
  assert.equal(strict.reply,answer.reader.text);
  assert.equal(strict.kind,answer.reader.kind);

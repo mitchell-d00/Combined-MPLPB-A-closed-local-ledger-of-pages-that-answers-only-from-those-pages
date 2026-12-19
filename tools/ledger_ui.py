@@ -310,6 +310,11 @@ class App:
         if name not in R.PROFILES:
             raise ValueError('Unknown profile')
         if data.get('corpus') not in self.roots():raise ValueError('Unknown corpus')
+        from mplpb_answers.advanced import investigation_budget, _coordinate
+        effort = data.get('effort', 'standard')
+        investigation_budget(effort)
+        if effort != 'standard' and data.get('mode', 'supported') != 'supported':
+            raise ValueError('Argus investigation requires Strict query mode')
         help_result=M.help_reply(question,None)
         if help_result:
             return {'help':help_result,'reader':{'kind':'help','question':question,'text':help_result['message'],'profile':name,'matched_on':'interface instruction intent'},'gate':{'sources':[]},'live_verified_by_this_query':False}
@@ -333,7 +338,13 @@ class App:
         if answer.record:
             reader['title'] = answer.record.title
         gate = G.gather(root, question, profile).to_dict() if data.get('mode') == 'candidates' else result.gate
-        return {'reader': reader, 'gate': gate, 'live_verified_by_this_query': False}
+        response = {'reader': reader, 'gate': gate, 'live_verified_by_this_query': False}
+        if effort == 'argus':
+            inspection = _coordinate(root, question, profile, result, effort=effort)
+            if inspection['status'] == 'source_changed':
+                raise ValueError('Sources changed during investigation; retry the query')
+            response['advanced'] = inspection
+        return response
 
     def retrieve(self, data):
         from mplpb_combined.retrieval import retrieve

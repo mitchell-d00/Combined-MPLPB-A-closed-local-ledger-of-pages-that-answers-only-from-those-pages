@@ -1,0 +1,64 @@
+test_automatic_effort_and_explicit_no_inspection (tests.test_argus_effort.ArgusEffortTests.test_automatic_effort_and_explicit_no_inspection) ... ERROR
+test_budget_is_bounded_and_invalid_effort_never_silently_falls_back (tests.test_argus_effort.ArgusEffortTests.test_budget_is_bounded_and_invalid_effort_never_silently_falls_back) ... ERROR
+test_cli_and_ui_share_the_setting_and_keep_existing_strict_response (tests.test_argus_effort.ArgusEffortTests.test_cli_and_ui_share_the_setting_and_keep_existing_strict_response) ... FAIL
+test_complete_conflict_and_retired_sources_do_not_trigger_extra_work (tests.test_argus_effort.ArgusEffortTests.test_complete_conflict_and_retired_sources_do_not_trigger_extra_work) ... ok
+test_deeper_chain_recovers_more_verified_dates_and_retains_strict_result (tests.test_argus_effort.ArgusEffortTests.test_deeper_chain_recovers_more_verified_dates_and_retains_strict_result) ... ERROR
+test_external_exclusion_and_ambiguous_links_remain_visible_as_gaps (tests.test_argus_effort.ArgusEffortTests.test_external_exclusion_and_ambiguous_links_remain_visible_as_gaps) ... ok
+test_source_change_discards_results_in_native_and_ui (tests.test_argus_effort.ArgusEffortTests.test_source_change_discards_results_in_native_and_ui) ... FAIL
+
+======================================================================
+ERROR: test_automatic_effort_and_explicit_no_inspection (tests.test_argus_effort.ArgusEffortTests.test_automatic_effort_and_explicit_no_inspection)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/mplpb-argus-setting/tests/test_argus_effort.py", line 58, in test_automatic_effort_and_explicit_no_inspection
+    self.assertEqual(standard['inspection']['path'], 'lookup')
+                     ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+ERROR: test_budget_is_bounded_and_invalid_effort_never_silently_falls_back (tests.test_argus_effort.ArgusEffortTests.test_budget_is_bounded_and_invalid_effort_never_silently_falls_back)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/mplpb-argus-setting/tests/test_argus_effort.py", line 122, in test_budget_is_bounded_and_invalid_effort_never_silently_falls_back
+    detail = advanced_query(self.root, QUESTION, effort='argus')['inspection']['detail']
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+ERROR: test_deeper_chain_recovers_more_verified_dates_and_retains_strict_result (tests.test_argus_effort.ArgusEffortTests.test_deeper_chain_recovers_more_verified_dates_and_retains_strict_result)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/mplpb-argus-setting/tests/test_argus_effort.py", line 37, in test_deeper_chain_recovers_more_verified_dates_and_retains_strict_result
+    before = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in self.root.iterdir()}
+                                     ^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IsADirectoryError: [Errno 21] Is a directory: '/tmp/tmpam_d9p65/ledger/_log'
+
+======================================================================
+FAIL: test_cli_and_ui_share_the_setting_and_keep_existing_strict_response (tests.test_argus_effort.ArgusEffortTests.test_cli_and_ui_share_the_setting_and_keep_existing_strict_response)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/mplpb-argus-setting/tests/test_argus_effort.py", line 131, in test_cli_and_ui_share_the_setting_and_keep_existing_strict_response
+    self.assertEqual(code, 0)
+AssertionError: 2 != 0
+
+======================================================================
+FAIL: test_source_change_discards_results_in_native_and_ui (tests.test_argus_effort.ArgusEffortTests.test_source_change_discards_results_in_native_and_ui)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/mplpb-argus-setting/tests/test_argus_effort.py", line 99, in test_source_change_discards_results_in_native_and_ui
+    self.assertEqual(result['status'], 'source_changed')
+AssertionError: 'conflict' != 'source_changed'
+- conflict
++ source_changed
+
+
+----------------------------------------------------------------------
+Ran 7 tests in 4.724s
+
+FAILED (failures=2, errors=3)

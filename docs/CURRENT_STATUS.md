@@ -1,9 +1,13 @@
 # Current implementation and evidence status
 
-Last reviewed: 2026-12-18.
+Last reviewed: 2026-12-19.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
+
+## Argus investigation setting · candidate, 19 December 2026
+
+[Argus](ARGUS_EFFORT.md) adds an opt-in larger local investigation budget in Python, CLI, Ask and the page-local JavaScript API. Standard remains the default. The [authored engineering comparison](../evaluation/argus-effort/REPORT.md) recovered 15 versus 4 dated records on a linked chain, with identical Strict decisions; 81 focused native tests and real WebAssembly checks passed. This is a candidate, not a deployment receipt or a rerun of the frozen comparative suite.
 
 ## Maintenance consolidation · 18 December 2026
 

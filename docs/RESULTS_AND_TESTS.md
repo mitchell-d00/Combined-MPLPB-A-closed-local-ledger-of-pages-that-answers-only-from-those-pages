@@ -4,7 +4,7 @@
 
 [Externalizing Critical Pressure](../papers/externalizing-critical-pressure-2026-12-14/README.md): a paper with an offline packet replaying retained, known fixtures. Fresh 16/20 → 20/20 expected-output matches, both revisions preserving 150 canonical / 750 paraphrase / 200 negative controls, and a separate 8,001-byte structural probe. Human external critical testing and the later Outside worked example remain distinct; no new evaluation family, private benchmark result or full-CI rerun is claimed.
 
-Last reviewed: 2026-12-18.
+Last reviewed: 2026-12-19.
 
 [Themis audit tools](THEMIS.md) shipped in #295 after the [inventory coverage correction](clio/audits/themis-inventory-coverage-01/REPORT.md). New qualification 13/13 and seven extracted regressions passed; Al checked eight additional controls. Original 33/33 remains at its original runtime; revised legacy snapshots score 30/33 with three explicit unknowns. These are typed/software-assisted checks, not independent certification.
 
@@ -48,6 +48,10 @@ merge or deployment. [Reproduction](../handoff/al/arachne-question-map-01/replay
 [Pantheon-03](../evaluation/archival-inspection/pantheon-03/RESULTS.md) retained both exact memorandum links through 1,000 pages. The original 22 replay and the six-case held check have separate comparison records.
 
 [Native editorial pointers](../evaluation/archival-inspection/editorial-pointer-01/RESULTS.md) proved 3/3 scoped references with nine expected withholds and three unchanged earlier contracts. The result is a draft candidate.
+
+## Argus investigation effort
+
+[The candidate setting](ARGUS_EFFORT.md) spends more local inspection work with unchanged Strict decisions. [Four authored comparisons](../evaluation/argus-effort/REPORT.md) include both coverage gains and ties; timing is one observation per condition. [Tests](../tests/test_argus_effort.py) and [runner](../tools/compare_argus_effort.py) retain exact source checks and failure boundaries. This is separate from the older Argus lookup timing failure and frozen v3 trials.
 
 ## Gremlin system map and Al-note relay
 

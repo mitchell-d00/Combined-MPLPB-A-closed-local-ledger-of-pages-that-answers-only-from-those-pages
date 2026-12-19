@@ -1,6 +1,6 @@
 # MPLPB local JavaScript API · v1.0.0
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-19.
 
 [Full-system AI review procedure](docs/SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
@@ -89,6 +89,10 @@ creative suggestions or other labeled non-source responses. Use `query()` when
 you require the strict source-answer path; inspect chat authority/support labels
 before treating a chat response as evidence.
 
+## Deeper investigation (Argus)
+
+`query(question, {corpus, mode:'supported', effort:'argus'})` adds an optional local documentary investigation. `effort` defaults to `standard`; unknown values fail. Argus with `assisted` or `candidates` fails instead of changing the evidence standard. The normal `data.reader` Strict result is preserved, while `data.advanced` carries the separate inspection and its 24-record / 3-hop / 800,000-character limits. An already-supported result needs no inspection. More work may recover more verified observations and take longer; it is not a guarantee of a better answer. Source changes stop the request. No provider or web search is invoked. [Controls, Python/CLI examples and evidence](docs/ARGUS_EFFORT.md).
+
 ## Methods
 
 Supported answers, lexical candidates, gated page retrieval, and separate source
@@ -99,7 +103,7 @@ bundles have different authority. See [page retrieval contracts](docs/PAGE_RETRI
 | `ready()` / `getState()` | Engine state: corpora, profiles, rules and notice |
 | `betty()` / `al()` | Public TeamBuilding role, live PR discovery URL, and tested source archive metadata |
 | `listCorpora()` | Array of available corpus keys, labels and counts |
-| `query(question, {corpus, profile?, mode?})` | Full query result; mode defaults to `supported`, or explicitly `candidates`; `assisted` requires a configured native local host |
+| `query(question, {corpus, profile?, mode?, effort?})` | Full query result; mode defaults to `supported`, or explicitly `candidates`; `assisted` requires a configured native local host |
 | `retrieve(question, {corpus, profile?})` | One-owner page retrieval after the provenance gate. `data.kind` is `retrieved`, `ambiguous` or `not_in_corpus`; always `answer_supported:false` — a page to inspect, not an answer |
 | `listPages({corpus, profile?})` | Inventory with page paths, eligibility and reasons |
 | `readPage(path, {corpus, profile?})` | Eligible page text, sealed fields and hash; withheld or invalid paths fail |

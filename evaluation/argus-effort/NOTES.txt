@@ -1,0 +1,11 @@
+Preserved preparation and first-result history:
+- Initial sparse checkout tests stopped on missing resources/source fixtures; supplying unchanged tracked assets resolved the environment blocker.
+- Initial new development tests used a question that was correctly classified as a source conflict. The fixture question was corrected to an explicitly unsupported procedure request; conflict handling itself was unchanged. A directory-hash comprehension and CLI exit expectation were corrected in the tests. The CLI correctly returns Strict abstention status 3 even after a successful inspection.
+- Original-vs-candidate Standard comparison first stopped on code_sha256 identity differences in advanced.py and __main__.py. The final comparison retains both pin maps and compares every other selected decision/evidence field exactly; it does not assert identical implementation identity.
+- JavaScript API test launch initially hit sandbox EPERM for mocked Node children, reported indirectly as empty JSON. The unchanged harness passed with the required execution permission.
+- Touch-browser launch initially hit sandbox EPERM creating its local server. Qualified browser result is recorded separately.
+- Candidate infrastructure check initially stopped at stale current-status metadata, before that review was updated.
+These are authored development checks, not a blind study or changes to frozen v3 results.
+
+- Visual inspection caught horizontal overflow in the390px screenshot despite the first machine oracle reporting success: mobile innerWidth expanded with overflowing controls. First screenshots and JSON remain as *-first. The CSS now constrains composer selects; the replacement test compares scrollWidth to the configured viewport width and checks both select bounding boxes. Final results are recorded separately.
+- Infrastructure synchronization also caught the quickstart README reaching its180-line cap. The new Argus link was folded into the existing paragraph; the limit was not relaxed.
