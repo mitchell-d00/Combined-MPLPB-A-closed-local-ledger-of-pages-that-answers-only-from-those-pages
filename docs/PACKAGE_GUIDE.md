@@ -1,6 +1,6 @@
 # Combined MPLPB — how the pieces connect
 
-Last reviewed: 2026-12-11.
+Last reviewed: 2026-12-19.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
@@ -17,6 +17,8 @@ interpretation and a supported answer are different results.
 Research status: attributable engineering contribution and technical case study,
 still being tested. The combination may be distinctive; it is not proven
 world-first. Independent historical semantic accuracy remains unestablished.
+
+[The Package — MPLPB / Nabu](research/the-package/README.md) supplies a cross-repository research note with native implementation, runtime and retained-result charts; the engineering map below gives the detailed connections.
 
 ## Shipped modular components
 

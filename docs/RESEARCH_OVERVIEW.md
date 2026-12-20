@@ -1,9 +1,11 @@
 # Combined MPLPB / Nabu — research overview and goals
 
-Last reviewed: 2026-12-06.
+Last reviewed: 2026-12-19.
 
 [Public system description](PUBLIC_DESCRIPTION.md) distinguishes the local
 ledger, Nabu discovery hub and separately adoptable computation tools.
+
+[The Package — MPLPB / Nabu](research/the-package/README.md) maps the full package to native components, interfaces, portability requirements and retained comparative evidence.
 
 ## Central engineering idea
 

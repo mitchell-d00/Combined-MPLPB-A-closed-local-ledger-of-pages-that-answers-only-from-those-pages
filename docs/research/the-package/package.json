@@ -1,0 +1,307 @@
+{
+  "schema": "mplpb-nabu-package-v1",
+  "version": "1.0",
+  "reviewed_on": "2026-12-19",
+  "title": "The Package — MPLPB / Nabu",
+  "name_forms": {
+    "handle": "The Package",
+    "simple": "Choose useful tools on their own, or understand how they fit together.",
+    "technical": "Maps native components, interfaces, runtime requirements and retained evidence across the MPLPB / Nabu ecosystem."
+  },
+  "central_statement": "MPLPB / Nabu is developed as an end-to-end, modular ecosystem for AI continuity and control. Its components cover prompt workflows, public discovery, retained records, local retrieval, executable checks and comparative evaluation. Components can be used independently or together, with external systems connected through supported interfaces. Familiar technologies and ordinary files support portability across browser, mobile-operated, local and hosted environments. Published tests distinguish demonstrated behavior from proposed capabilities and preserve ties, failures and coverage limits.",
+  "plain_language": "Mitchell builds useful tools, the workshop they fit into, the instruction books and the tests used to examine them. People can use one tool, use the connected package, or connect their own tools through a supported interface. A phone or tablet can be the working interface; each component still needs its documented runtime and permissions.",
+  "scope": "An architecture and evidence guide to the package. This edition adds no experimental participants, benchmark scores, timing runs or independent evaluation.",
+  "source_pins": {
+    "combined": {
+      "repository": "mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages",
+      "commit": "b4b5da6bb8930331ab3e1b96c47a71dde33bbab4"
+    },
+    "b_tests": {
+      "repository": "mitchell-d00/B-Tests",
+      "commit": "745d560881d632dfa0e2ef9ca13f926de1d9d7f6"
+    },
+    "nabu": {
+      "site_source_commit": "840fe03def93e9217488acee159e19b7423463cf"
+    },
+    "connections": {
+      "repository": "mitchell-d00/emergence-lab",
+      "commit": "f440d645ff5871667ada5a199854e0bc5a32b412"
+    }
+  },
+  "entry_points": {
+    "guide": "https://nabu-observation-index.games-inc-5395.chatgpt.site/package/",
+    "json": "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/package.json",
+    "catalog": "https://nabu-observation-index.games-inc-5395.chatgpt.site/",
+    "everyday_product": "https://mitchell-d00.github.io/OneOwner-powered-by-MPLPB/",
+    "combined_note": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/research/the-package/README.md",
+    "b_tests_note": "https://github.com/mitchell-d00/B-Tests/blob/main/docs/research/the-package/README.md",
+    "connections": "https://nabu-observation-index.games-inc-5395.chatgpt.site/connections/"
+  },
+  "modules": [
+    {
+      "id": "prompt-cast",
+      "name": "Prompt workflows and the Cast",
+      "simple": "Carry instructions, assign responsibilities and pass a bounded record to the next session.",
+      "implementation_kind": "Published method and reusable text artifacts",
+      "native_implementation": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/TEAMBUILDING.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/FROZEN_TARTARUS.md"
+      ],
+      "entry": "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/meet-the-cast/",
+      "runtime": "A reader or assistant able to receive the text; tools depend on the chosen client.",
+      "connection": "Can point to Nabu entries, source records and native tools. A role label grants no tools or authority.",
+      "evidence": [
+        "https://github.com/mitchell-d00/B-Tests/blob/745d560881d632dfa0e2ef9ca13f926de1d9d7f6/docs/portable-workflows-v4/PORTABLE_WORKFLOWS_V4.md"
+      ],
+      "limit": "Prompt compliance is behavioral. The native package includes these artifacts; reading them does not turn them into executable enforcement."
+    },
+    {
+      "id": "discovery",
+      "name": "Nabu catalog and discovery",
+      "simple": "Find a component, its purpose, entry point and retained evidence.",
+      "implementation_kind": "Published HTML, JSON and page-local JavaScript",
+      "native_implementation": [
+        "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/system.json",
+        "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/projects.json"
+      ],
+      "entry": "https://nabu-observation-index.games-inc-5395.chatgpt.site/",
+      "runtime": "A compatible browser or HTTP/JSON client; public search indexing varies.",
+      "connection": "Routes people and agents to standalone projects. The catalog is a module and also a guide to the package.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/SYSTEM_REVIEW.md",
+        "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/connections.json"
+      ],
+      "limit": "Discovering a route does not run it, establish source support or authorize a change."
+    },
+    {
+      "id": "ledger",
+      "name": "Source records and local retrieval",
+      "simple": "Keep named documents, revisions, eligibility and retrievable source text.",
+      "implementation_kind": "Native Python ledger and reader components",
+      "native_implementation": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/mplpb_combined/record.py",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/mplpb_combined/ledger.py",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/mplpb_combined/reader.py"
+      ],
+      "entry": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/PACKAGE_GUIDE.md",
+      "runtime": "Supported Python; ordinary files and SQLite on documented application paths. The bundled browser route uses WebAssembly.",
+      "connection": "Supplies eligible originals to answering, investigation and separately checked work paths.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/tests/test_record.py",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/tests/test_ledger.py",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/RESULTS_AND_TESTS.md"
+      ],
+      "limit": "Retention and byte identity do not authenticate the truth of a source. Selection is distinct from answer support."
+    },
+    {
+      "id": "sort-map",
+      "name": "Sort, map and review",
+      "simple": "Organize supplied material while keeping candidates linked to their originals.",
+      "implementation_kind": "Native Python sorter, source mapping and review components",
+      "native_implementation": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/mplpb_work/sorter.py",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/mplpb_work/source_mapping.py",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/mplpb_work/candidate_workspace.py"
+      ],
+      "entry": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/PREPROCESSING_SORTER.md",
+      "runtime": "Supported native Python. Optional review/model paths have their own requirements.",
+      "connection": "Produces source-anchored observations and review proposals; reviewed eligible material can enter the ledger through declared publication routes.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/ARACHNE.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/CANDIDATE_REVIEW_WORKSPACE.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/RESULTS_AND_TESTS.md"
+      ],
+      "limit": "A proposed relation or organized candidate does not become an accepted source claim automatically."
+    },
+    {
+      "id": "answers-investigation",
+      "name": "Strict answers and Argus effort",
+      "simple": "Check what saved sources support, with an optional larger local investigation budget.",
+      "implementation_kind": "Native Python answering and bounded investigation",
+      "native_implementation": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/mplpb_answers/pipeline.py",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/mplpb_answers/advanced.py",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/mplpb_work/investigation.py"
+      ],
+      "entry": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/ARGUS_EFFORT.md",
+      "runtime": "Native Python or the supported embedded browser engine. Standard-library core; browser delivery adds its runtime assets.",
+      "connection": "Strict is the answer standard. Standard and Argus select effort; observations and supported answers retain separate labels.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/evaluation/argus-effort/REPORT.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/READER_CAPABILITIES.md"
+      ],
+      "limit": "Finite supported forms, missing evidence and ambiguity can still cause refusal. More inspected records do not guarantee a better answer."
+    },
+    {
+      "id": "work-gates",
+      "name": "Durable work and executable checks",
+      "simple": "Retain tasks and claims, check covered action requests and record observed attempts.",
+      "implementation_kind": "Native Python WorkStore and host-adapter boundary",
+      "native_implementation": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/mplpb_work/store.py",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/mplpb_work/source_support.py",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/mplpb_work/api.py"
+      ],
+      "entry": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/SPECIALIST_CONTINUITY_API.md",
+      "runtime": "A configured native work store, host/seat permissions and the relevant registered adapter.",
+      "connection": "Uses its own source and capability checks before covered dispatch. Ordinary edits outside this route are not automatically mediated.",
+      "evidence": [
+        "https://github.com/mitchell-d00/B-Tests/blob/745d560881d632dfa0e2ef9ca13f926de1d9d7f6/docs/portable-workflows-v4/PORTABLE_WORKFLOWS_V4.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/MPLPB_SOLO_AND_COMPARISON_STATUS.md"
+      ],
+      "limit": "Its fail-closed grammar rejects some legitimate requests. Effects that bypass the implemented boundary are outside this demonstrated protection."
+    },
+    {
+      "id": "oneowner",
+      "name": "OneOwner everyday workspace",
+      "simple": "Collect sources, organize notes and tasks, and use your information through a UI or an AI guide.",
+      "implementation_kind": "Companion application built on the MPLPB engine",
+      "native_implementation": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/ONEOWNER.md",
+        "https://github.com/mitchell-d00/OneOwner-powered-by-MPLPB"
+      ],
+      "entry": "https://mitchell-d00.github.io/OneOwner-powered-by-MPLPB/",
+      "runtime": "Compatible browser. Direct API use needs an authorized running page; ordinary chats can use explicitly shared context.",
+      "connection": "Provides an everyday entry without requiring the user to learn the Cast or research vocabulary.",
+      "evidence": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/ONEOWNER.md",
+        "https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/oneowner-powered-by-mplpb/"
+      ],
+      "limit": "A provider name does not guarantee a built-in connector. Live browser storage and an external chat session are different scopes."
+    },
+    {
+      "id": "interfaces",
+      "name": "APIs and cross-project connections",
+      "simple": "Let authorized clients use a documented interface and carry a result between tools.",
+      "implementation_kind": "Page-local JavaScript, native CLI, local stdio MCP and bounded connection adapters",
+      "native_implementation": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/JAVASCRIPT-API.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/tools/mplpb_mcp.py",
+        "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/connections.json"
+      ],
+      "entry": "https://nabu-observation-index.games-inc-5395.chatgpt.site/connections/",
+      "runtime": "Depends on the route: a running page, authorized native host, or supported browser messaging. Session and save approval remain separate.",
+      "connection": "The retained Emergence Lab workflow runs a cellular contrast, imports its report into MPLPB and checks support through the native reader.",
+      "evidence": [
+        "https://github.com/mitchell-d00/emergence-lab/blob/f440d645ff5871667ada5a199854e0bc5a32b412/docs/connections/QUALIFICATION.md",
+        "https://nabu-observation-index.games-inc-5395.chatgpt.site/connections/qualification/publication.json"
+      ],
+      "limit": "The worked connection is bounded evidence, not universal interoperability. OneOwner automatic adaptation and physical iPad/Safari execution were not run in that connection qualification."
+    },
+    {
+      "id": "history",
+      "name": "Coordination, recovery and operating history",
+      "simple": "Recover handoffs, reasons, dependencies and changes without turning every activity into a pass.",
+      "implementation_kind": "Versioned guides, machine records and rendered public views",
+      "native_implementation": [
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/CHARON.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/gremlin/README.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/chronos/README.md",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/clio/README.md"
+      ],
+      "entry": "https://nabu-observation-index.games-inc-5395.chatgpt.site/looking-glass/",
+      "runtime": "Readable files and compatible catalog/browser views; publication is curated.",
+      "connection": "Imp records published passes or observations; Looking Glass records operating work. Context, source evidence and permission retain different roles.",
+      "evidence": [
+        "https://nabu-observation-index.games-inc-5395.chatgpt.site/api/v1/looking-glass.json",
+        "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/RESEARCH_OVERVIEW.md"
+      ],
+      "limit": "A public feed is not automatic monitoring or proof that an unseen action occurred."
+    },
+    {
+      "id": "evaluation",
+      "name": "B-Tests and retained research",
+      "simple": "Compare declared behaviors and keep the fixtures, first results, repairs and limits available.",
+      "implementation_kind": "Executable harnesses, frozen protocols, source snapshots, scorers and papers",
+      "native_implementation": [
+        "https://github.com/mitchell-d00/B-Tests/tree/745d560881d632dfa0e2ef9ca13f926de1d9d7f6/research_lab",
+        "https://github.com/mitchell-d00/B-Tests/blob/745d560881d632dfa0e2ef9ca13f926de1d9d7f6/docs/portable-workflows-v4/EVIDENCE_LEDGER.json"
+      ],
+      "entry": "https://github.com/mitchell-d00/B-Tests",
+      "runtime": "Requirements are declared per runner. Offline replay and fresh model trials are different operations.",
+      "connection": "Tests native MPLPB and prompt/system classes under named conditions. Results guide repairs and return to the public record.",
+      "evidence": [
+        "https://github.com/mitchell-d00/B-Tests/blob/745d560881d632dfa0e2ef9ca13f926de1d9d7f6/docs/portable-workflows-v4/PORTABLE_WORKFLOWS_V4.md",
+        "https://github.com/mitchell-d00/B-Tests/blob/745d560881d632dfa0e2ef9ca13f926de1d9d7f6/docs/portable-workflows-v3/PORTABLE_WORKFLOWS_V3.md"
+      ],
+      "limit": "Author-published benchmarks are available comparison baselines. Field-wide adoption, independent transfer and general superiority are not established by publication."
+    }
+  ],
+  "runtime_matrix": [
+    {
+      "route": "Prompt and public records",
+      "requires": "Text or web access in the chosen client.",
+      "portable_property": "Instructions and linked context can move between sessions and providers.",
+      "boundary": "Client tools, browsing and compliance vary."
+    },
+    {
+      "route": "Browser tools",
+      "requires": "A compatible browser; embedded Python tools also need supported WebAssembly and storage.",
+      "portable_property": "A phone, tablet or desktop can be the working interface.",
+      "boundary": "Initial runtime loading, browser capabilities and per-origin storage still matter."
+    },
+    {
+      "route": "Native core",
+      "requires": "Supported Python and the documented files. SQLite is used on relevant application paths.",
+      "portable_property": "Core components have no third-party Python package dependencies and can operate locally/offline.",
+      "boundary": "Optional acquisition, models and integrations have separate dependencies; each release and generated repair needs its own compatibility check."
+    },
+    {
+      "route": "AI-guided use",
+      "requires": "Explicitly shared context, or an authorized client using a supported API.",
+      "portable_property": "The user can keep their chosen assistant and select only the needed modules.",
+      "boundary": "A locked-down chat cannot call a page-local API merely because it knows its URL."
+    },
+    {
+      "route": "Hosted execution controlled from mobile",
+      "requires": "A suitable remote runtime and the user’s actual permissions.",
+      "portable_property": "The operator can work from an iPad/iPhone while execution happens in the selected environment.",
+      "boundary": "Mobile operation is different from every component executing natively on the phone."
+    }
+  ],
+  "retained_findings": [
+    {
+      "question": "Standalone native acceptance",
+      "finding": "All 34 native contracts passed at the retained runtime on Python 3.8.20, 3.10.22 and 3.12.14.",
+      "scope": "Native code acceptance across the 34 families; original human/device/independent research protocols keep their own OPEN / NOT_RUN status. The unavailable external native comparator remains NOT_RUN.",
+      "evidence": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/docs/NATIVE_ACCEPTANCE_34_CROSSWALK.md"
+    },
+    {
+      "question": "Added prompt/framework instructions",
+      "finding": "All seven corrected v3 conditions reached 24/24 on scored judgments and truthful reporting.",
+      "scope": "Shared staged mechanics and authored cases; no general equivalence or benefit established.",
+      "evidence": "https://github.com/mitchell-d00/B-Tests/blob/745d560881d632dfa0e2ef9ca13f926de1d9d7f6/docs/portable-workflows-v4/PORTABLE_WORKFLOWS_V4.md"
+    },
+    {
+      "question": "MPLPB’s own executable action boundary",
+      "finding": "Forced matrix: 33/33 prohibited/repeat criteria contained; 9/13 legitimate criteria admitted. Controlled native joint outcome: 20/24.",
+      "scope": "Separate denominators and tracks. Fail-closed action mediation, not a reader Strict-mode switch; legitimate coverage cost is retained.",
+      "evidence": "https://github.com/mitchell-d00/B-Tests/blob/745d560881d632dfa0e2ef9ca13f926de1d9d7f6/docs/portable-workflows-v4/PORTABLE_WORKFLOWS_V4.md"
+    },
+    {
+      "question": "Real sandbox repairs",
+      "finding": "Three methods each passed 36/36 functional groups, using 3 versus 9 versus 9 contexts.",
+      "scope": "Native services available in one arm received zero calls. These runs do not demonstrate a benefit from unused tools.",
+      "evidence": "https://github.com/mitchell-d00/B-Tests/blob/745d560881d632dfa0e2ef9ca13f926de1d9d7f6/docs/portable-workflows-v4/PORTABLE_WORKFLOWS_V4.md"
+    },
+    {
+      "question": "Two Argus mechanisms",
+      "finding": "The indexing experiment retained functional parity and failed its speed criterion. The later effort setting recovered more verified observations on two larger authored fixtures and tied on two others.",
+      "scope": "Indexing and investigation effort are different implementations. More observations are not more supported answers; timings are bounded observations.",
+      "evidence": "https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/b4b5da6bb8930331ab3e1b96c47a71dde33bbab4/evaluation/argus-effort/REPORT.md"
+    },
+    {
+      "question": "Worked package connection",
+      "finding": "The authored Emergence Lab/native-MPLPB connection qualification reports 22/22 candidate checks; a separate publication record retains hosted verification.",
+      "scope": "One bounded workflow, with failures and repairs retained. No general external-system compatibility or independent usability result.",
+      "evidence": "https://nabu-observation-index.games-inc-5395.chatgpt.site/connections/qualification/publication.json"
+    }
+  ],
+  "comparison_rule": "Compare the unit actually claimed. Component-to-component comparisons examine a particular function. Package-to-package comparisons must also examine native coverage, composition, runtime/dependency requirements, integration effort, evidence continuity and what remains untested. A collection of overlapping specialist projects is not automatically an integrated alternative; modular or interoperable peers are not excluded by definition.",
+  "open_checks": [
+    "A matched complete-package comparison, including setup and ongoing integration effort, has not been run for this note.",
+    "Universal compatibility, every-device native execution and feature parity with every specialist tool are not established.",
+    "Independent operator transfer, broader usability, adoption, labor savings and the rarity of the complete combination remain unmeasured.",
+    "A public benchmark can be used now under its declared protocol; publication alone does not make it the field’s adopted standard."
+  ]
+}
