@@ -1,6 +1,6 @@
 # Documentation index
 
-Last reviewed: 2026-12-12.
+Last reviewed: 2026-12-19.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
@@ -8,6 +8,8 @@ Start with the [browser or terminal example](../README.md#try-it-in-30-seconds).
 Use [MPLPB tools](TOOL_DIRECTORY.md) for application tasks or the [Test Index for humans and AI](TEST_INDEX.md)
 for training, evaluation and release checks. This index
 lists the individual guides, research notes, and maintenance instructions.
+
+[The Package — MPLPB / Nabu](research/the-package/README.md): native implementation, connection and runtime charts, retained findings and open checks.
 
 [Combined MPLPB / Nabu public description](PUBLIC_DESCRIPTION.md) · [Repository overview](../README.md) · [How the pieces connect](PACKAGE_GUIDE.md) · [Install](INSTALLATION.md) · [Current evidence](CURRENT_STATUS.md)
 · [Papers with runnable public evidence](papers/README.md)
