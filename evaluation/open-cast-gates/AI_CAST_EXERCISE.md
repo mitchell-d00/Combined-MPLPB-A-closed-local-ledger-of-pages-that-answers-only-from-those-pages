@@ -2,9 +2,16 @@
 
 Last reviewed: 2026-12-21.
 
-Status: **NOT_RUN by fresh AI Cast participants.** The native19/19 software-fixture
-result is separate. This exercise uses Mitchell's manual ZIP relay and requires
-no blind roles, hidden keys or independent-judge claim.
+Status: **One actual execution-and-review relay recorded completed.**
+See the [source-pinned Cast record](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/967c02f697b9d0483348b6d3dd23149b0bb14762/docs/testing/2026-12-21-open-cast-gates.md): Betty returned native19/19 evidence,
+Mitchell relayed that exact return, and Al reviewed it read-only. The final review
+contains71 checks and no remaining mismatches; its initial3 and subsequent2
+comparison mismatches are retained. Al identified the missing-readback uncertainty,
+including the unreconciled internal completed state. This is an open worked
+example extending existing documented use, not an independent comparative trial.
+The inner six software-seat cases remain distinct from the actual outer AI relay.
+The steps below describe a new authorized repetition; merely loading a kit did
+not start the observed sessions until Mitchell supplied the Run command.
 
 1. Give `Betty-open-cast-exercise.zip` to a fresh tool-capable Betty chat. Its first
    file selects the implementation/test step, supplies the sandbox scope and asks

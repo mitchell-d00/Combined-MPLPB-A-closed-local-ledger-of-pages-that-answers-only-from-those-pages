@@ -4,8 +4,8 @@ Last reviewed: 2026-12-21.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `5692f8729d010eb2eef9475236339d89e90539ca` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `e5e6c204f7c054e713498ddfe5e7dce48327ea5678c65a8116fe67147f9f83f7`.
+Base commit: `cd1f05be51ade52956cdf268ba0d58637d2e93a5` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `9ea09feacb67dc4848e21c1e832b7530b48a1af5b154a28d6b85501bb9d2c121`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,38 +15,32 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Do that that then and who made the stamens adding that command would enhance a chat ?
-
-And test cast ho2 I run them with gates
+Let’s add https://github.com/mitchell-d00/Al-Betty-and-the-Outside to the loop so it’s updated as we test boa
 
 ### Implemented scope
 
-- Al explicitly owns the evaluator-chosen short-paragraph accuracy ablation; it was not Mitchell’s specific improvement claim. Added a source-scoped attribution note and kept the original paragraph protocol, native results and grader unchanged.
-- Added an open native functional check of actual source recovery, governed report writes and Cast-aligned WorkStore seat permissions/handoffs. Nineteen cases and88 machine observations were declared before execution; no native runtime rule or expected outcome changed.
-- Retained first13/19 with six fixture sharing-grant errors, a V2 pre-case missing-file stop, and separately frozen complete V3 with explicit Betty-to-Al sharing permission and the effective cases file included. Al remained read-only; Outside received no credential.
-- Prepared open fresh-AI Betty execution and Al read-only review ZIPs for Mitchell’s manual relay, with commands first, exact source hashes and ZIP-return requirements. These AI participant steps remain NOT_RUN; no additional AI agents were spawned.
-- Updated current research/result/status navigation, department ownership, documentation classifications and derived Gremlin/handoff records. Private returned chat ZIPs are not republished; only their separately qualified aggregate finding and scorer limitation are noted.
+- Direct Mitchell-authorized Al documentation and receipt work. Added the Cast repository to the continuing authorized test loop at https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/967c02f697b9d0483348b6d3dd23149b0bb14762/docs/testing/README.md. Draft Cast PR11; no native implementation rule, frozen case, protocol, report or kit changed.
+- Corrected current NOT_RUN wording: the actual Betty execution → Mitchell relay → Al review is recorded completed, distinct from six programmed inner seats and sealed pilot slots. Prior documented Cast use is not erased.
+- Published only content-free receipts, hashes and own summaries in the Cast repository. Raw private returns and conversations remain unpublished.
 
 ### Validation recorded
 
-- V3 at5692f8729d010eb2eef9475236339d89e90539ca matched19/19: source3/3, report gate10/10, Cast software seats6/6; zero execution errors. Positive writes, denied dispatch counts, actual files, native receipts and separate-process recovery are retained.
-- Failed actions stayed failed; an interrupted write and a passed internal receipt with missing readback stayed indeterminate. No automatic repeat was accepted. The first visibility-grant setup failure and missing-file preparation stop remain separate.
-- Focused harness/governance/continuity suite passed61 tests after permitting its localhost HTTP socket; the first restricted run had one PermissionError and is retained. Three harness controls also passed from the fresh source extraction.
-- Betty and Al ZIPs each verified126 source/instruction member hashes. Actual native execution from the freshly extracted Betty source kit matched all19 source-run observation maps; archive-replay evidence and qualification are retained.
-- The native128-input current-status review passed. Whole documentation audit was attempted and stops on an omitted historical Themis report in this sparse checkout; classification membership and affected files are checked separately. Unmodified full-checkout hosted checks remain required.
+- Own read-only return verifier checked both ZIP CRCs/member manifests, exact source kits, retained source/freeze, actual outputs, denied writes, native receipts and sixteen SQLite event logs. It did not execute uploaded code.
+- Betty return supports19/19 with zero execution errors; Al final71 checks have zero remaining mismatches. Initial3 and subsequent2 reviewer comparison mistakes remain recorded.
+- Cast repository validation passed unchanged27-case two-arm replay,9/9 recovery checks,6 lifecycle tests,11 Al Notes tests and8 new loop tests. Exact967c02f Cast push CI passed.
+- Existing native fixture qualification remains at5692f8729d010eb2eef9475236339d89e90539ca:19/19,61 focused regressions and extracted replay. No new native run is claimed by this documentation update.
 
 ### Limitations and blocked checks
 
-- This is an open same-author native functional check with software seats and fresh local Python processes, not a fresh independent multi-session AI Cast run or model-accuracy comparison. The actual Betty-to-Al AI exercise is prepared and NOT_RUN.
-- The test covers these19 authored trajectories and registered local effect adapters. It does not establish OS-wide confinement, external-world truth, provider-attested identities, universal prompt benefits or whole-package superiority.
-- V1 had six setup execution errors and V2 did not reach any case. V2’s console error is retained as a preparation summary rather than a contemporaneous full stderr file. No old score or failure was relabelled.
-- The earlier user-returned paragraph pair retains frozen10/12 and11/12 grades; posthoc content inspection found both supported on12/12. The original exact-answer-length grader has not been silently repaired.
-- Disk-limited sparse checkout cannot run complete local source inventory/audit. Derived map/handoff preparation uses retained base hashes only for omitted unchanged files; hosted native full-checkout checks must confirm this new candidate. Scoped archive tests are not deployment qualification.
+- Missing-readback external outcome is indeterminate; internal receipt passed and recovered action payload says completed. Al recognized this already. Persistence/consumer reconciliation remains an open gap; no fix or live retry decision was tested.
+- One open worked relay is not independent replication, provider-attested identity, technical context isolation, broad reliability, model accuracy advantage or measured labor savings. The nineteen-case runner itself makes no model calls.
+- Private original NOT_RUN wording is retained in its original archives and qualified by the new current record. First fixture/setup and reviewer errors remain visible.
+- Disk-limited sparse checkout prevents full local historical documentation audit; missing unchanged paths use retained baseline hashes for derived inventories. Full-checkout hosted checks must qualify the new Combined candidate.
 
 ### Next steps
 
-- Review the open native results and attribution at this exact draft head. Preserve original reports, versions and all failures; do not infer a release or deployment from source publication.
-- For actual fresh AI Cast use, give the Betty execution kit to Betty first; relay its returned ZIP plus the Al kit to a fresh Al chat. Keep M’s authorization/relay and Outside’s private sounding-board role distinct. Retain returned first artifacts and actual model/tool/exposure declarations.
+- Keep the Cast repository test index updated with pinned, public-safe receipts as further authorized tests occur; retain exact source/evidence and prior failures.
+- Review the open missing-readback persistence gap before proposing a new freeze or live retry/acceptance test. No new experiment, merge or deployment is implied.
 
 ## Use this ZIP in your repository
 

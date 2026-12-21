@@ -30,9 +30,9 @@ A change at an interface or assumption creates a new question. Record the new
 observation under its changed constraints and retain both accounts.
 Reconsideration does not rewrite the earlier outcome.
 
-[Pings and executable frames: a citation-or-stop experiment](../evaluation/constraint-frame-probe/README.md) retains a prospective twelve-case probe, native Standard/Argus results, public-paper coverage misses and separate NOT_RUN chat conditions.
+[Pings and executable frames: a citation-or-stop experiment](../evaluation/constraint-frame-probe/README.md) retains a prospective twelve-case probe, native Standard/Argus results, public-paper coverage misses and returned chat conditions with frozen10/12 and11/12 grades, alongside a separate12/12 content review of both and the original grader limitation.
 
-[Open Cast-and-gates functional check](../evaluation/open-cast-gates/README.md) exercises native source recovery, failed/uncertain-state retention and governed local writes with Cast-aligned software seats. The attribution note distinguishes Al’s paragraph hypothesis from Mitchell’s functional claims; fresh AI Cast execution remains separate.
+[Open Cast-and-gates functional check](../evaluation/open-cast-gates/README.md) exercises native source recovery, failed/uncertain-state retention and governed local writes with Cast-aligned software seats. The attribution note distinguishes Al’s paragraph hypothesis from Mitchell’s functional claims; the separate [actual Betty-to-Al execution/review relay](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/967c02f697b9d0483348b6d3dd23149b0bb14762/docs/testing/2026-12-21-open-cast-gates.md) is now recorded completed. Its open persistence gap and prior documented use stay visible in the Cast repository’s test loop.
 
 ## Research goals
 
