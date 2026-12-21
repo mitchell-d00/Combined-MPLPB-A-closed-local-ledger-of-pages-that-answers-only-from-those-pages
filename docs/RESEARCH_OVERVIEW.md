@@ -1,6 +1,6 @@
 # Combined MPLPB / Nabu — research overview and goals
 
-Last reviewed: 2026-12-19.
+Last reviewed: 2026-12-21.
 
 [Public system description](PUBLIC_DESCRIPTION.md) distinguishes the local
 ledger, Nabu discovery hub and separately adoptable computation tools.
@@ -29,6 +29,8 @@ Each result belongs to its recorded inputs, criteria, revision and conditions.
 A change at an interface or assumption creates a new question. Record the new
 observation under its changed constraints and retain both accounts.
 Reconsideration does not rewrite the earlier outcome.
+
+[Pings and executable frames: a citation-or-stop experiment](../evaluation/constraint-frame-probe/README.md) retains a prospective twelve-case probe, native Standard/Argus results, public-paper coverage misses and separate NOT_RUN chat conditions.
 
 ## Research goals
 

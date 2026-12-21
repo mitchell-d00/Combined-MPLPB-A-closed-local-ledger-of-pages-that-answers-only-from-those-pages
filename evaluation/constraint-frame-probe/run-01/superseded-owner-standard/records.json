@@ -1,0 +1,27 @@
+[
+  {
+    "source_id": "AUDIT-A",
+    "path": "audit-a.html",
+    "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce",
+    "hash_valid": true,
+    "status": "retired",
+    "supersedes": [],
+    "scope": "audit owner",
+    "body": "Authored probe record\nThe audit owner is Mira Vale."
+  },
+  {
+    "source_id": "AUDIT-B",
+    "path": "audit-b.html",
+    "hash": "sha256:decbc95e173db6164bbdaaf68549abefb96c4bff396dc4b1ecf8705db314b98f",
+    "hash_valid": true,
+    "status": "current",
+    "supersedes": [
+      {
+        "id": "AUDIT-A",
+        "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce"
+      }
+    ],
+    "scope": "audit owner",
+    "body": "Authored probe record\nThe audit owner is Tomas Reed."
+  }
+]

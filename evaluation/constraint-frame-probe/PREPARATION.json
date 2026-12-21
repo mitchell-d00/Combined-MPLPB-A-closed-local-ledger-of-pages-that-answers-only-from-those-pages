@@ -1,0 +1,38 @@
+{
+  "scope": "Harness preparation, separate from native run-01 results.",
+  "observations": [
+    {
+      "command": "python -m unittest tests.test_constraint_frame_probe tests.test_argus_effort tests.test_advanced -v",
+      "status": "blocked during module loading before suite execution",
+      "cause": "Sparse checkout omitted resources/chat_language_graph.json. This is not a native trial failure.",
+      "next_step": "Restore tracked resources and rerun the focused suite."
+    },
+    {
+      "command": "git sparse-checkout add --no-cone ...",
+      "status": "failed",
+      "cause": "This Git add subcommand does not accept --no-cone. Retried with existing sparse mode and supported syntax."
+    },
+    {
+      "command": "focused suite after restoring resources",
+      "status": "22 methods ran; 7 probe methods errored during setup; 15 existing methods passed",
+      "cause": "Expanding sparse patterns removed the newly committed probe inputs, which were still outside selected patterns. Restored the exact frozen directory; no protocol, expectation or engine edit."
+    },
+    {
+      "command": "python -m unittest tests.test_constraint_frame_probe tests.test_argus_effort tests.test_advanced -v",
+      "status": "passed",
+      "result": "22 tests in 39.353 seconds; seven new scorer/packet checks and fifteen existing Argus/Advanced tests."
+    },
+    {
+      "stage": "Scoped archive preparation",
+      "status": "blocked before archive creation",
+      "cause": "First packaging list assumed tools/__init__.py existed. Tools is a namespace package. The dependent extraction consequently had no archive; no extracted-content pass was established. Removed the nonexistent path from the packaging list."
+    },
+    {
+      "stage": "First scoped archive extraction",
+      "status": "blocked",
+      "cause": "Extraction target already existed from the earlier failed archive-open attempt; a dependent unit command in that empty target failed to import the test. Those were packaging checks, not new native trials.",
+      "correction": "Used a new empty extracted-verified directory, verified outer and 245 member hashes, then ran seven extracted scorer/packet tests successfully."
+    }
+  ],
+  "publication_scope": "No private conversation transcript or uploaded package is published. The method-transfer account is attributed only; new prompt trials remain NOT_RUN."
+}

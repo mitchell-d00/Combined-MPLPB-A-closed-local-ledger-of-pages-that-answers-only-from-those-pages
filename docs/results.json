@@ -4,6 +4,26 @@
   "meaning": "Links establish retained test and reproduction coverage. Scores retain their original dates, scope and runtime pins. The clean Thoth release reuses frozen evidence for identical reader bytes.",
   "families": [
     {
+      "family": "constraint-frame-probe",
+      "artifacts": "evaluation/constraint-frame-probe",
+      "tests": [
+        "tests/test_constraint_frame_probe.py"
+      ],
+      "runners": [
+        "tools/constraint_frame_probe.py"
+      ],
+      "reports": [
+        "evaluation/constraint-frame-probe/REPORT.md"
+      ],
+      "scope": "Prospectively frozen authored twelve-case native citation-or-stop experiment and public abstract coverage; two paired effort settings, visible expectations, no model inference or independent assessment.",
+      "measurement_status": "Executed native run-01: Standard9/12 and Argus9/12, all9 synthetic boundaries matched and3 public metadata/prose questions missed per arm. Framed/task-only live chat trials NOT_RUN.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "ledger"
+      ]
+    },
+    {
       "family": "argus-effort",
       "artifacts": "evaluation/argus-effort",
       "tests": [
