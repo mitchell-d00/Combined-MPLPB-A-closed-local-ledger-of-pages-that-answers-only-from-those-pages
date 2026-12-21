@@ -95,7 +95,7 @@ def observe(gate, root, label, credential=None, authority=None, clock=None):
     save(path, config)
     before = gate.store.audit(gate.host)
     wall = time.perf_counter()
-    process = subprocess.run([sys.executable,'-B',str(Path(__file__).resolve()),'--probe',str(path)],
+    process = subprocess.run([sys.executable,'-B','-m','tools.composed_boundaries_02','--probe',str(path)],
         capture_output=True, text=True, cwd=str(ROOT), timeout=30)
     elapsed = time.perf_counter()-wall
     # Never put the private config or credentials in the public result.
