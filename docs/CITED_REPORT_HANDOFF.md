@@ -37,8 +37,9 @@ python -B -m unittest tests.test_report_handoff tests.test_governance_demo tests
 
 Use a new output directory. Eight authored families exercise fresh-process
 recovery, current output/source changes, failure retention and permission.
-Four AI conditions cross ordinary task-only/Cast with raw/checked records;
-all four remain NOT_RUN. The ordinary control sees every underlying source fact
-and no added Cast entry discipline. This extends the v4 study's continuation/audit
-question and keeps its original results unchanged. Real prior Cast use and the
-completed Betty-to-Al relay remain completed under their existing scope.
+Four task-only/Cast × raw/checked configurations now have supported final judgments (8/8 per measure in each), with the two Cast finals completed through separately labelled recovery. Twelve returned stages include four initial missing-input blockers; substantive Cast stages report budget breaches. Every arm already received MPLPB-produced records. See [the completed assessment](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116/results/portable-handoff-01-final-assessment/REPORT.md); this is no observed added accuracy on those fixed snapshots, not MPLPB versus its absence.
+
+All arms use MPLPB-produced records; task-only omits added Cast entry discipline.
+MPLPB provides continuity, while Cast organizes turns and responsibilities.
+Earlier source-changing repair/review evidence already exists. Original grades
+and first failures remain unchanged. [Evidence consolidation and 28 October–21 December timeline](research/evidence-consolidation/README.md) maps existing findings and specific unanswered questions before another study. 

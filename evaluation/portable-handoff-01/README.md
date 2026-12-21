@@ -43,4 +43,8 @@ extraction. Full-checkout hosted checks and release/deployment are separate.
 [Adapter API and limits](../../docs/CITED_REPORT_HANDOFF.md). The old completed
 Cast receipt remains an observation at its original pin; the raw persistent
 state is preserved, and consumers bypassing the new adapter can still overclaim.
-All four new AI conditions remain NOT_RUN. No private conversation is published.
+Four task-only/Cast × raw/checked configurations now have supported final judgments (8/8 per measure in each), with the two Cast finals completed through separately labelled recovery. Twelve returned stages include four initial missing-input blockers; substantive Cast stages report budget breaches. Every arm already received MPLPB-produced records. See [the completed assessment](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116/results/portable-handoff-01-final-assessment/REPORT.md); this is no observed added accuracy on those fixed snapshots, not MPLPB versus its absence.
+
+This updates the current reproduction guide, not frozen first-development
+reports or original grades. No new native run was needed to record those returned
+AI assessments. No private conversation is published. See the [consolidation](../../docs/research/evidence-consolidation/README.md).

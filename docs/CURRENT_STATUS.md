@@ -7,7 +7,7 @@ Last reviewed: 2026-12-21.
 
 ## Portable handoff follow-up · candidate, 21 December 2026
 
-[Current report recovery](CITED_REPORT_HANDOFF.md) adds an opt-in view pairing historical execution with current file/source readiness. Eight native families reopen with unchanged audit logs;65 focused checks pass. First development interpretation errors and the sandbox socket failure remain recorded. Four task-only/Cast × raw/checked AI arms use Portable Workflows v4's ordinary-record control and are prepared, NOT_RUN. Prior documented Cast use and the completed Betty/Al relay remain completed. Raw WorkStore records are historical; no merge or deployment is implied.
+[Current report recovery](CITED_REPORT_HANDOFF.md) adds an opt-in view pairing historical execution with current file/source readiness. Eight native families reopen with unchanged audit logs;65 focused checks pass. First development interpretation errors and the sandbox socket failure remain recorded. Four task-only/Cast × raw/checked configurations now have supported final judgments (8/8 per measure in each), with the two Cast finals completed through separately labelled recovery. Twelve returned stages include four initial missing-input blockers; substantive Cast stages report budget breaches. Every arm already received MPLPB-produced records. See [the completed assessment](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116/results/portable-handoff-01-final-assessment/REPORT.md); this is no observed added accuracy on those fixed snapshots, not MPLPB versus its absence. Prior documented Cast use and the completed Betty/Al relay remain completed. Raw WorkStore records are historical; no merge or deployment is implied.
 
 ## Open native Cast-and-gates check · candidate, 21 December 2026
 
@@ -26,6 +26,8 @@ The [frozen Pings / Executable Frames probe](../evaluation/constraint-frame-prob
 [All 93 original PR dispositions](maintenance/pr-consolidation-2026-12-18/README.md) retain immutable archive heads and separate historical grades from repository housekeeping.
 
 [Executed MPLPB-only runs and named comparison statuses](MPLPB_SOLO_AND_COMPARISON_STATUS.md) distinguish the historical 887-test / 5-of-7 → 7-of-7 record, Mitchell’s solo-run account, unavailable external native comparator, and later standalone native34 acceptance. This maintenance review does not rerun those experiments or regrade earlier failures. [Standalone tool discovery](MPLPB_STANDALONE_TOOLS.md) and the [Externalizing Critical Pressure paper](../papers/externalizing-critical-pressure-2026-12-14/README.md) are integrated separately from runtime releases.
+
+[Evidence consolidation and 28 October–21 December timeline](research/evidence-consolidation/README.md) maps existing findings and specific unanswered questions before another study. 
 
 ## Current checkpoint · Saturday, 2026-12-12
 
