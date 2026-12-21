@@ -4,6 +4,31 @@
   "meaning": "Links establish retained test and reproduction coverage. Scores retain their original dates, scope and runtime pins. The clean Thoth release reuses frozen evidence for identical reader bytes.",
   "families": [
     {
+      "family": "portable-handoff-01",
+      "artifacts": "evaluation/portable-handoff-01",
+      "tests": [
+        "tests/test_report_handoff.py",
+        "tests/test_governance_demo.py",
+        "tests/test_specialist_continuity.py"
+      ],
+      "runners": [
+        "tools/portable_handoff_fixtures.py"
+      ],
+      "reports": [
+        "evaluation/portable-handoff-01/README.md",
+        "docs/CITED_REPORT_HANDOFF.md"
+      ],
+      "scope": "Opt-in current cited-report output recovery layered on unchanged historical WorkStore records, plus separately prepared V4-based task-only/Cast and raw/checked comparisons.",
+      "measurement_status": "Eight native families reopened with unchanged audit histories;65 source-focused checks passed after retaining one restricted socket error. All four new AI conditions NOT_RUN. No merge/deployment.",
+      "study_url": "https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/5488701218b1a3390cb70d89f2d897abb7e0b913/studies/portable-handoff-01/README.md",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "work-coordination",
+        "ledger",
+        "reader"
+      ]
+    },
+    {
       "family": "open-cast-gates",
       "artifacts": "evaluation/open-cast-gates",
       "tests": [

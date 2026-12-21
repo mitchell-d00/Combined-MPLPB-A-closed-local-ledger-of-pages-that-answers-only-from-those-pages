@@ -1,5 +1,8 @@
 # Results and their tests
 
+[Portable handoff 01](../evaluation/portable-handoff-01/README.md): eight native recovery families,65 focused checks; historical execution retained separately from current output readiness. Four V4-based task-only/Cast × raw/checked AI conditions are prepared, NOT_RUN.
+
+
 [Open Cast-and-gates](../evaluation/open-cast-gates/REPORT.md): first13/19 with six sharing-grant fixture errors, a separate missing-file stop, then corrected19/19 with identical expectations and unchanged native rules. Source3/3, report gate10/10, Cast software seats6/6. A separate [actual Betty execution and Al review](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/967c02f697b9d0483348b6d3dd23149b0bb14762/docs/testing/2026-12-21-open-cast-gates.md) is recorded complete; Al’s final71 checks matched after retained comparison errors. The missing-file result remains externally indeterminate while the internal action says completed; that persistence gap is open. All61 focused regressions passed after permitting the localhost socket check. The nineteen-case source kit also replayed from extraction.
 
 [Citation-or-stop frame probe](../evaluation/constraint-frame-probe/REPORT.md): each native effort matched 9/12; all nine synthetic boundaries matched, all three public metadata/prose answers withheld despite support. No false supported returns; Returned framed/task-only chats retain frozen10/12 and11/12 grades; separate posthoc content review found both supported on12/12. The exact-answer-length grader limitation is retained.

@@ -5,6 +5,10 @@ Last reviewed: 2026-12-21.
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
 
+## Portable handoff follow-up · candidate, 21 December 2026
+
+[Current report recovery](CITED_REPORT_HANDOFF.md) adds an opt-in view pairing historical execution with current file/source readiness. Eight native families reopen with unchanged audit logs;65 focused checks pass. First development interpretation errors and the sandbox socket failure remain recorded. Four task-only/Cast × raw/checked AI arms use Portable Workflows v4's ordinary-record control and are prepared, NOT_RUN. Prior documented Cast use and the completed Betty/Al relay remain completed. Raw WorkStore records are historical; no merge or deployment is implied.
+
 ## Open native Cast-and-gates check · candidate, 21 December 2026
 
 [Open functional evidence](../evaluation/open-cast-gates/README.md) retains the first13/19 fixture result, a missing-file preparation stop and corrected19/19. Actual files, source mutations, native permissions and fresh-process work recovery were checked. Six Cast software-seat trajectories matched. A separate [actual Betty → Mitchell → Al relay](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/967c02f697b9d0483348b6d3dd23149b0bb14762/docs/testing/2026-12-21-open-cast-gates.md) is recorded completed: Betty returned19/19 native evidence and Al’s final71 checks found no remaining mismatches after preserved comparison corrections. Al noticed missing readback; the externally indeterminate result still coexists with an internal completed action. That persistence gap remains open. The canonical Cast test loop extends prior documented use. Al introduced the earlier paragraph-only accuracy hypothesis; see the attribution correction. No native rule change, independent validation, merge or deployment follows from this candidate result.

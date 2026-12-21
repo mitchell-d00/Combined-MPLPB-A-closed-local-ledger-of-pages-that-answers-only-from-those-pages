@@ -1,5 +1,8 @@
 # Combined MPLPB / Nabu — research overview and goals
 
+[Portable handoff follow-up](CITED_REPORT_HANDOFF.md) uses the v4 task-only control and crosses Cast workflow with an added current-output view. Native recovery was tested; all four new AI conditions remain NOT_RUN.
+
+
 Last reviewed: 2026-12-21.
 
 [Public system description](PUBLIC_DESCRIPTION.md) distinguishes the local
