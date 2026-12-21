@@ -4,8 +4,8 @@ Last reviewed: 2026-12-21.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `56a830e657a9e6767e9bea76d38573da2d936e12` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `21584f4ba9bf59804cdaa62863f3d879fa00c75f5e5fa6fdc7768a3c17514493`.
+Base commit: `8dcbc33d23f92b17bece050fa98acfefaf0dcc7d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b8604bd3b2539f5b5b05b23294d66816c507f0e1c549adb3b78b6d61893e625f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -30,6 +30,7 @@ Do from Oct 28th 2026 till today
 - Seventeen focused checks passed; broader65 passed after retaining one restricted socket error and permitting localhost. First candidate interrupted-file/adapter-registry interpretation issues remain recorded.
 - Scoped archive source-vs-extraction command mistake and first extracted65 dependency failure are retained. The corrected explicitly17-test archive passed17 checks from its actual extraction root, with CRC/member hashes verified. Full65-check source regression remains separately reported.
 - First documentation audit ran before staging and stopped on the new untracked entry; after staging/classification it advanced to the previously missing sparse-checkout historical Themis REPORT.md. Neither attempt is claimed as full audit success.
+- The first staged whitespace check identified four trailing spaces in new pointer prose; removed before publication and final handoff regeneration.
 
 ### Limitations and blocked checks
 

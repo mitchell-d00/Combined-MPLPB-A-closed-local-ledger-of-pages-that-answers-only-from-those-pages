@@ -1,6 +1,6 @@
 # Combined MPLPB / Nabu — research overview and goals
 
-[Evidence consolidation and 28 October–21 December timeline](research/evidence-consolidation/README.md) maps existing findings and specific unanswered questions before another study. 
+[Evidence consolidation and 28 October–21 December timeline](research/evidence-consolidation/README.md) maps existing findings and specific unanswered questions before another study.
 
 [Portable handoff follow-up](CITED_REPORT_HANDOFF.md) keeps native recovery separate from returned AI interpretations. Four task-only/Cast × raw/checked configurations now have supported final judgments (8/8 per measure in each), with the two Cast finals completed through separately labelled recovery. Twelve returned stages include four initial missing-input blockers; substantive Cast stages report budget breaches. Every arm already received MPLPB-produced records. See [the completed assessment](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116/results/portable-handoff-01-final-assessment/REPORT.md); this is no observed added accuracy on those fixed snapshots, not MPLPB versus its absence.
 

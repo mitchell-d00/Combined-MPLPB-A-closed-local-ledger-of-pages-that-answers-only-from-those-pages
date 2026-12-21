@@ -42,4 +42,4 @@ Four task-only/Cast × raw/checked configurations now have supported final judgm
 All arms use MPLPB-produced records; task-only omits added Cast entry discipline.
 MPLPB provides continuity, while Cast organizes turns and responsibilities.
 Earlier source-changing repair/review evidence already exists. Original grades
-and first failures remain unchanged. [Evidence consolidation and 28 October–21 December timeline](research/evidence-consolidation/README.md) maps existing findings and specific unanswered questions before another study. 
+and first failures remain unchanged. [Evidence consolidation and 28 October–21 December timeline](research/evidence-consolidation/README.md) maps existing findings and specific unanswered questions before another study.

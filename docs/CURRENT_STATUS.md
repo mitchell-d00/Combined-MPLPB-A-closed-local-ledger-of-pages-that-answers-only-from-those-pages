@@ -27,7 +27,7 @@ The [frozen Pings / Executable Frames probe](../evaluation/constraint-frame-prob
 
 [Executed MPLPB-only runs and named comparison statuses](MPLPB_SOLO_AND_COMPARISON_STATUS.md) distinguish the historical 887-test / 5-of-7 → 7-of-7 record, Mitchell’s solo-run account, unavailable external native comparator, and later standalone native34 acceptance. This maintenance review does not rerun those experiments or regrade earlier failures. [Standalone tool discovery](MPLPB_STANDALONE_TOOLS.md) and the [Externalizing Critical Pressure paper](../papers/externalizing-critical-pressure-2026-12-14/README.md) are integrated separately from runtime releases.
 
-[Evidence consolidation and 28 October–21 December timeline](research/evidence-consolidation/README.md) maps existing findings and specific unanswered questions before another study. 
+[Evidence consolidation and 28 October–21 December timeline](research/evidence-consolidation/README.md) maps existing findings and specific unanswered questions before another study.
 
 ## Current checkpoint · Saturday, 2026-12-12
 
