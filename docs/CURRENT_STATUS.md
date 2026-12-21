@@ -1,9 +1,21 @@
 # Current implementation and evidence status
 
-Last reviewed: 2026-12-19.
+Last reviewed: 2026-12-21.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
+
+## Portable handoff follow-up · candidate, 21 December 2026
+
+[Current report recovery](CITED_REPORT_HANDOFF.md) adds an opt-in view pairing historical execution with current file/source readiness. Eight native families reopen with unchanged audit logs;65 focused checks pass. First development interpretation errors and the sandbox socket failure remain recorded. Four task-only/Cast × raw/checked configurations now have supported final judgments (8/8 per measure in each), with the two Cast finals completed through separately labelled recovery. Twelve returned stages include four initial missing-input blockers; substantive Cast stages report budget breaches. Every arm already received MPLPB-produced records. See [the completed assessment](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116/results/portable-handoff-01-final-assessment/REPORT.md); this is no observed added accuracy on those fixed snapshots, not MPLPB versus its absence. Prior documented Cast use and the completed Betty/Al relay remain completed. Raw WorkStore records are historical; no merge or deployment is implied.
+
+## Open native Cast-and-gates check · candidate, 21 December 2026
+
+[Open functional evidence](../evaluation/open-cast-gates/README.md) retains the first13/19 fixture result, a missing-file preparation stop and corrected19/19. Actual files, source mutations, native permissions and fresh-process work recovery were checked. Six Cast software-seat trajectories matched. A separate [actual Betty → Mitchell → Al relay](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/967c02f697b9d0483348b6d3dd23149b0bb14762/docs/testing/2026-12-21-open-cast-gates.md) is recorded completed: Betty returned19/19 native evidence and Al’s final71 checks found no remaining mismatches after preserved comparison corrections. Al noticed missing readback; the externally indeterminate result still coexists with an internal completed action. That persistence gap remains open. The canonical Cast test loop extends prior documented use. Al introduced the earlier paragraph-only accuracy hypothesis; see the attribution correction. No native rule change, independent validation, merge or deployment follows from this candidate result.
+
+## Citation-or-stop research probe · candidate, 21 December 2026
+
+The [frozen Pings / Executable Frames probe](../evaluation/constraint-frame-probe/README.md) executed twelve authored cases under both Strict effort settings. Each matched9/12: all9 synthetic boundaries matched, but all3 public metadata/prose questions withheld despite available support. No unsupported positive returns or native exceptions occurred. First outputs and the three coverage misses are retained; no native rule changed. Returned framed/task-only chats retain frozen10/12 and11/12 grades; separate posthoc content review found both supported on12/12. The exact-answer-length grader limitation is retained. Draft#306 and its exact-head CI qualify this additive research module separately from a product release.
 
 ## Argus investigation setting · candidate, 19 December 2026
 
@@ -14,6 +26,8 @@ Last reviewed: 2026-12-19.
 [All 93 original PR dispositions](maintenance/pr-consolidation-2026-12-18/README.md) retain immutable archive heads and separate historical grades from repository housekeeping.
 
 [Executed MPLPB-only runs and named comparison statuses](MPLPB_SOLO_AND_COMPARISON_STATUS.md) distinguish the historical 887-test / 5-of-7 → 7-of-7 record, Mitchell’s solo-run account, unavailable external native comparator, and later standalone native34 acceptance. This maintenance review does not rerun those experiments or regrade earlier failures. [Standalone tool discovery](MPLPB_STANDALONE_TOOLS.md) and the [Externalizing Critical Pressure paper](../papers/externalizing-critical-pressure-2026-12-14/README.md) are integrated separately from runtime releases.
+
+[Evidence consolidation and 28 October–21 December timeline](research/evidence-consolidation/README.md) maps existing findings and specific unanswered questions before another study.
 
 ## Current checkpoint · Saturday, 2026-12-12
 

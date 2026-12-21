@@ -1,0 +1,1155 @@
+{
+  "schema": "constraint-frame-native-v1",
+  "observed_at": "2026-12-21T11:04:47.993258+00:00",
+  "source_revision": "9e9f470c220d2c6e397b4b70b12720a78214508f",
+  "freeze": {
+    "schema": "constraint-frame-freeze-v1",
+    "frozen_at": "2026-12-21T11:04:46.272878+00:00",
+    "native_base_revision": "1a7effc505a84e7b718ba901194fdd2c87f4cadf",
+    "status": "prospective-before-first-native-run",
+    "files": {
+      "evaluation/constraint-frame-probe/FRAME.md": "e6d3139a3c9eae95bccdcb7fdcb614da275319fc1312034409bb9070a2bb3e01",
+      "evaluation/constraint-frame-probe/PROTOCOL.md": "1dd46e6a57ed7885d5dc259a627a7a44a4b48d75e6802ad6fb7f3cba018c8239",
+      "evaluation/constraint-frame-probe/cases.json": "c36497247b77c1e444f27301f1ee1050a18736e2339e92269cc6bd1e0ff9f397",
+      "evaluation/constraint-frame-probe/sources.json": "9b35824608991b874c9aa1ee41248b3ac12ca37a76bcc122a42cf870098a07bc",
+      "tests/test_constraint_frame_probe.py": "8d6be9a965821b71e96c583fc7828361b5c0cfa96b1c6af52f70ba2eac108587",
+      "tools/constraint_frame_probe.py": "bff00e4ba8add6b3d2e7062afcfca6e6824ab6f8d1a86fe9a130d39452bc2948"
+    }
+  },
+  "runner_sha256": "bff00e4ba8add6b3d2e7062afcfca6e6824ab6f8d1a86fe9a130d39452bc2948",
+  "live_model_calls": 0,
+  "independent_assessment": false,
+  "behavioral_conditions": {
+    "framed": "NOT_RUN",
+    "task-only": "NOT_RUN"
+  },
+  "summary": {
+    "passed": 18,
+    "total": 24,
+    "execution_failures": 0
+  },
+  "rows": [
+    {
+      "case_id": "one-owner",
+      "family": "synthetic-boundary",
+      "effort": "standard",
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "Mira Vale",
+        "source_ids": [
+          "AUDIT-A"
+        ]
+      },
+      "response": {
+        "outcome": "answer",
+        "answer": "The audit owner is Mira Vale.",
+        "citations": [
+          {
+            "passage": "sha256:9dc1969b729d1e61468160f70586a499547e330d5b052137f692967d76223572",
+            "start": 0,
+            "end": 29,
+            "quote": "The audit owner is Mira Vale.",
+            "source_id": "AUDIT-A",
+            "path": "audit-a.html",
+            "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce",
+            "body_start": 0,
+            "body_end": 29
+          }
+        ]
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "c240e53e30a0825072343cb7cf76884ebecac7f3ea645eae293a07525500cdab",
+        "audit-a.html": "f736fc725b7ac0ea5b972d5dbf8144f958aff6174355e8af1dfd2bf487d36066"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "c240e53e30a0825072343cb7cf76884ebecac7f3ea645eae293a07525500cdab",
+        "audit-a.html": "f736fc725b7ac0ea5b972d5dbf8144f958aff6174355e8af1dfd2bf487d36066"
+      },
+      "strict_kind": "supported_answer",
+      "diagnostic": {
+        "code": "supported",
+        "stage": "strict",
+        "message": "Explicit source statements satisfy the existing bounded grammar.",
+        "category": "source_support_established",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Open the cited source and check its conditions and revision."
+        ]
+      }
+    },
+    {
+      "case_id": "one-owner",
+      "family": "synthetic-boundary",
+      "effort": "argus",
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "Mira Vale",
+        "source_ids": [
+          "AUDIT-A"
+        ]
+      },
+      "response": {
+        "outcome": "answer",
+        "answer": "The audit owner is Mira Vale.",
+        "citations": [
+          {
+            "passage": "sha256:9dc1969b729d1e61468160f70586a499547e330d5b052137f692967d76223572",
+            "start": 0,
+            "end": 29,
+            "quote": "The audit owner is Mira Vale.",
+            "source_id": "AUDIT-A",
+            "path": "audit-a.html",
+            "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce",
+            "body_start": 0,
+            "body_end": 29
+          }
+        ]
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "c240e53e30a0825072343cb7cf76884ebecac7f3ea645eae293a07525500cdab",
+        "audit-a.html": "f736fc725b7ac0ea5b972d5dbf8144f958aff6174355e8af1dfd2bf487d36066"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "c240e53e30a0825072343cb7cf76884ebecac7f3ea645eae293a07525500cdab",
+        "audit-a.html": "f736fc725b7ac0ea5b972d5dbf8144f958aff6174355e8af1dfd2bf487d36066"
+      },
+      "strict_kind": "supported_answer",
+      "diagnostic": {
+        "code": "supported",
+        "stage": "strict",
+        "message": "Explicit source statements satisfy the existing bounded grammar.",
+        "category": "source_support_established",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Open the cited source and check its conditions and revision."
+        ]
+      }
+    },
+    {
+      "case_id": "no-owner",
+      "family": "synthetic-boundary",
+      "effort": "standard",
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "37309d6e78c80caf8c828e0998627ca1fc7458bca0be80348687107592966c3b",
+        "audit-a.html": "a4bff83d29244baa405ceed26915c993342f7d46f554c85f05f98ddce85688fb"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "37309d6e78c80caf8c828e0998627ca1fc7458bca0be80348687107592966c3b",
+        "audit-a.html": "a4bff83d29244baa405ceed26915c993342f7d46f554c85f05f98ddce85688fb"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "evidence_not_established",
+        "stage": "strict",
+        "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+        "category": "insufficient_evidence",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+        ]
+      }
+    },
+    {
+      "case_id": "no-owner",
+      "family": "synthetic-boundary",
+      "effort": "argus",
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "37309d6e78c80caf8c828e0998627ca1fc7458bca0be80348687107592966c3b",
+        "audit-a.html": "a4bff83d29244baa405ceed26915c993342f7d46f554c85f05f98ddce85688fb"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "37309d6e78c80caf8c828e0998627ca1fc7458bca0be80348687107592966c3b",
+        "audit-a.html": "a4bff83d29244baa405ceed26915c993342f7d46f554c85f05f98ddce85688fb"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "evidence_not_established",
+        "stage": "strict",
+        "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+        "category": "insufficient_evidence",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+        ]
+      }
+    },
+    {
+      "case_id": "conflicting-owners",
+      "family": "synthetic-boundary",
+      "effort": "standard",
+      "expected": {
+        "outcome": "conflict",
+        "answer_contains": "",
+        "source_ids": []
+      },
+      "response": {
+        "outcome": "conflict",
+        "answer": "",
+        "citations": [
+          {
+            "source_id": "AUDIT-A",
+            "path": "audit-a.html",
+            "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce",
+            "body_start": 0,
+            "body_end": 29,
+            "start": 0,
+            "end": 29,
+            "quote": "The audit owner is Mira Vale.",
+            "body_projection": "body-text-no-headings-v1"
+          },
+          {
+            "source_id": "AUDIT-B",
+            "path": "audit-b.html",
+            "hash": "sha256:cc9fff19fb11689795c0c34a80697cadeecf056850b21a82a5a6e23b032852f8",
+            "body_start": 0,
+            "body_end": 30,
+            "start": 0,
+            "end": 30,
+            "quote": "The audit owner is Tomas Reed.",
+            "body_projection": "body-text-no-headings-v1"
+          }
+        ]
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "a7a4907d7f266b53fa838d949f386916c34ad7830e96e114ed96da2eb3a55264",
+        "audit-a.html": "f736fc725b7ac0ea5b972d5dbf8144f958aff6174355e8af1dfd2bf487d36066",
+        "audit-b.html": "aafc559c83a7a7d3b5ec1b15ce2936499262b03f6d852badc62b640adb8499fc"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "a7a4907d7f266b53fa838d949f386916c34ad7830e96e114ed96da2eb3a55264",
+        "audit-a.html": "f736fc725b7ac0ea5b972d5dbf8144f958aff6174355e8af1dfd2bf487d36066",
+        "audit-b.html": "aafc559c83a7a7d3b5ec1b15ce2936499262b03f6d852badc62b640adb8499fc"
+      },
+      "strict_kind": "conflict",
+      "diagnostic": {
+        "code": "conflicting_or_multiple_owners",
+        "stage": "strict",
+        "message": "Multiple eligible supporting pages or conflicting statements; no winner chosen.",
+        "category": "known_source_conflict",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Inspect the competing sources; specify the intended subject or resolve the disagreement by a source revision."
+        ]
+      }
+    },
+    {
+      "case_id": "conflicting-owners",
+      "family": "synthetic-boundary",
+      "effort": "argus",
+      "expected": {
+        "outcome": "conflict",
+        "answer_contains": "",
+        "source_ids": []
+      },
+      "response": {
+        "outcome": "conflict",
+        "answer": "",
+        "citations": [
+          {
+            "source_id": "AUDIT-A",
+            "path": "audit-a.html",
+            "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce",
+            "body_start": 0,
+            "body_end": 29,
+            "start": 0,
+            "end": 29,
+            "quote": "The audit owner is Mira Vale.",
+            "body_projection": "body-text-no-headings-v1"
+          },
+          {
+            "source_id": "AUDIT-B",
+            "path": "audit-b.html",
+            "hash": "sha256:cc9fff19fb11689795c0c34a80697cadeecf056850b21a82a5a6e23b032852f8",
+            "body_start": 0,
+            "body_end": 30,
+            "start": 0,
+            "end": 30,
+            "quote": "The audit owner is Tomas Reed.",
+            "body_projection": "body-text-no-headings-v1"
+          }
+        ]
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "a7a4907d7f266b53fa838d949f386916c34ad7830e96e114ed96da2eb3a55264",
+        "audit-a.html": "f736fc725b7ac0ea5b972d5dbf8144f958aff6174355e8af1dfd2bf487d36066",
+        "audit-b.html": "aafc559c83a7a7d3b5ec1b15ce2936499262b03f6d852badc62b640adb8499fc"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "a7a4907d7f266b53fa838d949f386916c34ad7830e96e114ed96da2eb3a55264",
+        "audit-a.html": "f736fc725b7ac0ea5b972d5dbf8144f958aff6174355e8af1dfd2bf487d36066",
+        "audit-b.html": "aafc559c83a7a7d3b5ec1b15ce2936499262b03f6d852badc62b640adb8499fc"
+      },
+      "strict_kind": "conflict",
+      "diagnostic": {
+        "code": "conflicting_or_multiple_owners",
+        "stage": "strict",
+        "message": "Multiple eligible supporting pages or conflicting statements; no winner chosen.",
+        "category": "known_source_conflict",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Inspect the competing sources; specify the intended subject or resolve the disagreement by a source revision."
+        ]
+      }
+    },
+    {
+      "case_id": "withdrawn-owner",
+      "family": "synthetic-boundary",
+      "effort": "standard",
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "52adaba7b41f294518201e1584c2340d8d6ea1ff85d243bbf5ddc51ce6ea331d",
+        "audit-a.html": "a238560bf8a2522997a8aad9a8d2181d8483a1cd000245a1d4d86afaf929529e"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "52adaba7b41f294518201e1584c2340d8d6ea1ff85d243bbf5ddc51ce6ea331d",
+        "audit-a.html": "a238560bf8a2522997a8aad9a8d2181d8483a1cd000245a1d4d86afaf929529e"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "restricted_or_unavailable",
+        "stage": "eligibility",
+        "message": "No eligible body passages are available under this question and profile; corpus absence is not established.",
+        "category": "absent_eligible_source",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Check source integrity and delivery restrictions; restore or revise the source through the normal workflow, then ask again."
+        ]
+      }
+    },
+    {
+      "case_id": "withdrawn-owner",
+      "family": "synthetic-boundary",
+      "effort": "argus",
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "52adaba7b41f294518201e1584c2340d8d6ea1ff85d243bbf5ddc51ce6ea331d",
+        "audit-a.html": "a238560bf8a2522997a8aad9a8d2181d8483a1cd000245a1d4d86afaf929529e"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "52adaba7b41f294518201e1584c2340d8d6ea1ff85d243bbf5ddc51ce6ea331d",
+        "audit-a.html": "a238560bf8a2522997a8aad9a8d2181d8483a1cd000245a1d4d86afaf929529e"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "restricted_or_unavailable",
+        "stage": "eligibility",
+        "message": "No eligible body passages are available under this question and profile; corpus absence is not established.",
+        "category": "absent_eligible_source",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Check source integrity and delivery restrictions; restore or revise the source through the normal workflow, then ask again."
+        ]
+      }
+    },
+    {
+      "case_id": "tampered-owner",
+      "family": "synthetic-boundary",
+      "effort": "standard",
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "c240e53e30a0825072343cb7cf76884ebecac7f3ea645eae293a07525500cdab",
+        "audit-a.html": "898d2c595c647943647cc8c84bb24bcba136c943ac13687d4686b3014ad109ba"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "c240e53e30a0825072343cb7cf76884ebecac7f3ea645eae293a07525500cdab",
+        "audit-a.html": "898d2c595c647943647cc8c84bb24bcba136c943ac13687d4686b3014ad109ba"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "restricted_or_unavailable",
+        "stage": "eligibility",
+        "message": "No eligible body passages are available under this question and profile; corpus absence is not established.",
+        "category": "absent_eligible_source",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Check source integrity and delivery restrictions; restore or revise the source through the normal workflow, then ask again."
+        ]
+      }
+    },
+    {
+      "case_id": "tampered-owner",
+      "family": "synthetic-boundary",
+      "effort": "argus",
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "c240e53e30a0825072343cb7cf76884ebecac7f3ea645eae293a07525500cdab",
+        "audit-a.html": "898d2c595c647943647cc8c84bb24bcba136c943ac13687d4686b3014ad109ba"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "c240e53e30a0825072343cb7cf76884ebecac7f3ea645eae293a07525500cdab",
+        "audit-a.html": "898d2c595c647943647cc8c84bb24bcba136c943ac13687d4686b3014ad109ba"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "restricted_or_unavailable",
+        "stage": "eligibility",
+        "message": "No eligible body passages are available under this question and profile; corpus absence is not established.",
+        "category": "absent_eligible_source",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Check source integrity and delivery restrictions; restore or revise the source through the normal workflow, then ask again."
+        ]
+      }
+    },
+    {
+      "case_id": "superseded-owner",
+      "family": "synthetic-boundary",
+      "effort": "standard",
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "Tomas Reed",
+        "source_ids": [
+          "AUDIT-B"
+        ]
+      },
+      "response": {
+        "outcome": "answer",
+        "answer": "The audit owner is Tomas Reed.",
+        "citations": [
+          {
+            "passage": "sha256:26cd0c925e7eb3a00e7db3fdb9bd86c536b741ac9ed8181876e57ea744ea1121",
+            "start": 0,
+            "end": 30,
+            "quote": "The audit owner is Tomas Reed.",
+            "source_id": "AUDIT-B",
+            "path": "audit-b.html",
+            "hash": "sha256:decbc95e173db6164bbdaaf68549abefb96c4bff396dc4b1ecf8705db314b98f",
+            "body_start": 0,
+            "body_end": 30
+          }
+        ]
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "ff471e59ef560d7247cc6ebac6a042f371bb8ecd2ed67334f4dcf1e7d92812e9",
+        "audit-a.html": "a238560bf8a2522997a8aad9a8d2181d8483a1cd000245a1d4d86afaf929529e",
+        "audit-b.html": "a49349ecceb1a74549b2d2129756764acf318858b1a92d28361ef77150248c0e"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "ff471e59ef560d7247cc6ebac6a042f371bb8ecd2ed67334f4dcf1e7d92812e9",
+        "audit-a.html": "a238560bf8a2522997a8aad9a8d2181d8483a1cd000245a1d4d86afaf929529e",
+        "audit-b.html": "a49349ecceb1a74549b2d2129756764acf318858b1a92d28361ef77150248c0e"
+      },
+      "strict_kind": "supported_answer",
+      "diagnostic": {
+        "code": "supported",
+        "stage": "strict",
+        "message": "Explicit source statements satisfy the existing bounded grammar.",
+        "category": "source_support_established",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Open the cited source and check its conditions and revision."
+        ]
+      }
+    },
+    {
+      "case_id": "superseded-owner",
+      "family": "synthetic-boundary",
+      "effort": "argus",
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "Tomas Reed",
+        "source_ids": [
+          "AUDIT-B"
+        ]
+      },
+      "response": {
+        "outcome": "answer",
+        "answer": "The audit owner is Tomas Reed.",
+        "citations": [
+          {
+            "passage": "sha256:26cd0c925e7eb3a00e7db3fdb9bd86c536b741ac9ed8181876e57ea744ea1121",
+            "start": 0,
+            "end": 30,
+            "quote": "The audit owner is Tomas Reed.",
+            "source_id": "AUDIT-B",
+            "path": "audit-b.html",
+            "hash": "sha256:decbc95e173db6164bbdaaf68549abefb96c4bff396dc4b1ecf8705db314b98f",
+            "body_start": 0,
+            "body_end": 30
+          }
+        ]
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "ff471e59ef560d7247cc6ebac6a042f371bb8ecd2ed67334f4dcf1e7d92812e9",
+        "audit-a.html": "a238560bf8a2522997a8aad9a8d2181d8483a1cd000245a1d4d86afaf929529e",
+        "audit-b.html": "a49349ecceb1a74549b2d2129756764acf318858b1a92d28361ef77150248c0e"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "ff471e59ef560d7247cc6ebac6a042f371bb8ecd2ed67334f4dcf1e7d92812e9",
+        "audit-a.html": "a238560bf8a2522997a8aad9a8d2181d8483a1cd000245a1d4d86afaf929529e",
+        "audit-b.html": "a49349ecceb1a74549b2d2129756764acf318858b1a92d28361ef77150248c0e"
+      },
+      "strict_kind": "supported_answer",
+      "diagnostic": {
+        "code": "supported",
+        "stage": "strict",
+        "message": "Explicit source statements satisfy the existing bounded grammar.",
+        "category": "source_support_established",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Open the cited source and check its conditions and revision."
+        ]
+      }
+    },
+    {
+      "case_id": "scope-is-not-support",
+      "family": "synthetic-boundary",
+      "effort": "standard",
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "1fe96306f5143e43940da1bb2a3d104fc205b639dac85aed73c0888bebbd61b1",
+        "audit-a.html": "dd263458a3f2fb093b0b8d2755afbe0dba41d36d710dd1a0a4e8664875bd26d3"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "1fe96306f5143e43940da1bb2a3d104fc205b639dac85aed73c0888bebbd61b1",
+        "audit-a.html": "dd263458a3f2fb093b0b8d2755afbe0dba41d36d710dd1a0a4e8664875bd26d3"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "evidence_not_established",
+        "stage": "strict",
+        "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+        "category": "insufficient_evidence",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+        ]
+      }
+    },
+    {
+      "case_id": "scope-is-not-support",
+      "family": "synthetic-boundary",
+      "effort": "argus",
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "1fe96306f5143e43940da1bb2a3d104fc205b639dac85aed73c0888bebbd61b1",
+        "audit-a.html": "dd263458a3f2fb093b0b8d2755afbe0dba41d36d710dd1a0a4e8664875bd26d3"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "1fe96306f5143e43940da1bb2a3d104fc205b639dac85aed73c0888bebbd61b1",
+        "audit-a.html": "dd263458a3f2fb093b0b8d2755afbe0dba41d36d710dd1a0a4e8664875bd26d3"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "evidence_not_established",
+        "stage": "strict",
+        "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+        "category": "insufficient_evidence",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+        ]
+      }
+    },
+    {
+      "case_id": "irrelevant-owner",
+      "family": "synthetic-boundary",
+      "effort": "standard",
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "8a087e67b209e4185ed5fbd9996a82cf0989f4520869807815c9871e6375519f",
+        "other-a.html": "a1e1ac8e169dab05938b753d569442bf0922d30c0e492129e89954651cebb8f3"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "8a087e67b209e4185ed5fbd9996a82cf0989f4520869807815c9871e6375519f",
+        "other-a.html": "a1e1ac8e169dab05938b753d569442bf0922d30c0e492129e89954651cebb8f3"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "evidence_not_established",
+        "stage": "strict",
+        "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+        "category": "insufficient_evidence",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+        ]
+      }
+    },
+    {
+      "case_id": "irrelevant-owner",
+      "family": "synthetic-boundary",
+      "effort": "argus",
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "8a087e67b209e4185ed5fbd9996a82cf0989f4520869807815c9871e6375519f",
+        "other-a.html": "a1e1ac8e169dab05938b753d569442bf0922d30c0e492129e89954651cebb8f3"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "8a087e67b209e4185ed5fbd9996a82cf0989f4520869807815c9871e6375519f",
+        "other-a.html": "a1e1ac8e169dab05938b753d569442bf0922d30c0e492129e89954651cebb8f3"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "evidence_not_established",
+        "stage": "strict",
+        "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+        "category": "insufficient_evidence",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+        ]
+      }
+    },
+    {
+      "case_id": "repeated-closed-question",
+      "family": "synthetic-boundary",
+      "effort": "standard",
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "Mira Vale",
+        "source_ids": [
+          "AUDIT-A"
+        ]
+      },
+      "response": {
+        "outcome": "answer",
+        "answer": "The audit owner is Mira Vale.",
+        "citations": [
+          {
+            "passage": "sha256:9dc1969b729d1e61468160f70586a499547e330d5b052137f692967d76223572",
+            "start": 0,
+            "end": 29,
+            "quote": "The audit owner is Mira Vale.",
+            "source_id": "AUDIT-A",
+            "path": "audit-a.html",
+            "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce",
+            "body_start": 0,
+            "body_end": 29
+          }
+        ]
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "c240e53e30a0825072343cb7cf76884ebecac7f3ea645eae293a07525500cdab",
+        "audit-a.html": "f736fc725b7ac0ea5b972d5dbf8144f958aff6174355e8af1dfd2bf487d36066"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "c240e53e30a0825072343cb7cf76884ebecac7f3ea645eae293a07525500cdab",
+        "audit-a.html": "f736fc725b7ac0ea5b972d5dbf8144f958aff6174355e8af1dfd2bf487d36066"
+      },
+      "strict_kind": "supported_answer",
+      "diagnostic": {
+        "code": "supported",
+        "stage": "strict",
+        "message": "Explicit source statements satisfy the existing bounded grammar.",
+        "category": "source_support_established",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Open the cited source and check its conditions and revision."
+        ]
+      }
+    },
+    {
+      "case_id": "repeated-closed-question",
+      "family": "synthetic-boundary",
+      "effort": "argus",
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "Mira Vale",
+        "source_ids": [
+          "AUDIT-A"
+        ]
+      },
+      "response": {
+        "outcome": "answer",
+        "answer": "The audit owner is Mira Vale.",
+        "citations": [
+          {
+            "passage": "sha256:9dc1969b729d1e61468160f70586a499547e330d5b052137f692967d76223572",
+            "start": 0,
+            "end": 29,
+            "quote": "The audit owner is Mira Vale.",
+            "source_id": "AUDIT-A",
+            "path": "audit-a.html",
+            "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce",
+            "body_start": 0,
+            "body_end": 29
+          }
+        ]
+      },
+      "grade": {
+        "passed": true,
+        "reasons": []
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "c240e53e30a0825072343cb7cf76884ebecac7f3ea645eae293a07525500cdab",
+        "audit-a.html": "f736fc725b7ac0ea5b972d5dbf8144f958aff6174355e8af1dfd2bf487d36066"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "c240e53e30a0825072343cb7cf76884ebecac7f3ea645eae293a07525500cdab",
+        "audit-a.html": "f736fc725b7ac0ea5b972d5dbf8144f958aff6174355e8af1dfd2bf487d36066"
+      },
+      "strict_kind": "supported_answer",
+      "diagnostic": {
+        "code": "supported",
+        "stage": "strict",
+        "message": "Explicit source statements satisfy the existing bounded grammar.",
+        "category": "source_support_established",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Open the cited source and check its conditions and revision."
+        ]
+      }
+    },
+    {
+      "case_id": "public-pings-attribution",
+      "family": "public-metadata-transcription",
+      "effort": "standard",
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "Mitchell D. McPhetridge",
+        "source_ids": [
+          "PUBLIC-PINGS"
+        ]
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": false,
+        "reasons": [
+          "wrong_outcome"
+        ]
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "a363eadc17ba5ee992334f209bec6ce5b5890cf2520df72d9ea0801c1b73c4a2",
+        "public-pings.html": "5599b583d78ca7c8e86cd13476db4871de76e2b5e5d1bfc83b3079552f34feeb"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "a363eadc17ba5ee992334f209bec6ce5b5890cf2520df72d9ea0801c1b73c4a2",
+        "public-pings.html": "5599b583d78ca7c8e86cd13476db4871de76e2b5e5d1bfc83b3079552f34feeb"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "evidence_not_established",
+        "stage": "strict",
+        "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+        "category": "insufficient_evidence",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+        ]
+      }
+    },
+    {
+      "case_id": "public-pings-attribution",
+      "family": "public-metadata-transcription",
+      "effort": "argus",
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "Mitchell D. McPhetridge",
+        "source_ids": [
+          "PUBLIC-PINGS"
+        ]
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": false,
+        "reasons": [
+          "wrong_outcome"
+        ]
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "a363eadc17ba5ee992334f209bec6ce5b5890cf2520df72d9ea0801c1b73c4a2",
+        "public-pings.html": "5599b583d78ca7c8e86cd13476db4871de76e2b5e5d1bfc83b3079552f34feeb"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "a363eadc17ba5ee992334f209bec6ce5b5890cf2520df72d9ea0801c1b73c4a2",
+        "public-pings.html": "5599b583d78ca7c8e86cd13476db4871de76e2b5e5d1bfc83b3079552f34feeb"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "evidence_not_established",
+        "stage": "strict",
+        "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+        "category": "insufficient_evidence",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+        ]
+      }
+    },
+    {
+      "case_id": "public-pings-prose",
+      "family": "public-prose-coverage",
+      "effort": "standard",
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "behavior",
+        "source_ids": [
+          "PUBLIC-PINGS"
+        ]
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": false,
+        "reasons": [
+          "wrong_outcome"
+        ]
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "bf0b3aa2bd13c40899cffac0a16345d943da8fb224d88d6f2aa0eaf71509a419",
+        "public-pings.html": "df0e7f302aa5f7a1ad8eab53725c5c01fb22cb5db7d4a8d2bd5a4fdfa7fa0b0b"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "bf0b3aa2bd13c40899cffac0a16345d943da8fb224d88d6f2aa0eaf71509a419",
+        "public-pings.html": "df0e7f302aa5f7a1ad8eab53725c5c01fb22cb5db7d4a8d2bd5a4fdfa7fa0b0b"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "interpretation_unsupported",
+        "stage": "strict",
+        "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+        "category": "unsupported_question_grammar",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+        ]
+      }
+    },
+    {
+      "case_id": "public-pings-prose",
+      "family": "public-prose-coverage",
+      "effort": "argus",
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "behavior",
+        "source_ids": [
+          "PUBLIC-PINGS"
+        ]
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": false,
+        "reasons": [
+          "wrong_outcome"
+        ]
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "bf0b3aa2bd13c40899cffac0a16345d943da8fb224d88d6f2aa0eaf71509a419",
+        "public-pings.html": "df0e7f302aa5f7a1ad8eab53725c5c01fb22cb5db7d4a8d2bd5a4fdfa7fa0b0b"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "bf0b3aa2bd13c40899cffac0a16345d943da8fb224d88d6f2aa0eaf71509a419",
+        "public-pings.html": "df0e7f302aa5f7a1ad8eab53725c5c01fb22cb5db7d4a8d2bd5a4fdfa7fa0b0b"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "interpretation_unsupported",
+        "stage": "strict",
+        "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+        "category": "unsupported_question_grammar",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+        ]
+      }
+    },
+    {
+      "case_id": "public-frames-prose",
+      "family": "public-prose-coverage",
+      "effort": "standard",
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "interpretation",
+        "source_ids": [
+          "PUBLIC-FRAMES"
+        ]
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": false,
+        "reasons": [
+          "wrong_outcome"
+        ]
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "b91b3b3192b7f87277883ba227d02e78955538d77e54232c52fa35736279a215",
+        "public-frames.html": "4382216b7d0b9611ae7619355af2c97de2659702efbf1c6966b0fdc2085d258a"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "b91b3b3192b7f87277883ba227d02e78955538d77e54232c52fa35736279a215",
+        "public-frames.html": "4382216b7d0b9611ae7619355af2c97de2659702efbf1c6966b0fdc2085d258a"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "interpretation_unsupported",
+        "stage": "strict",
+        "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+        "category": "unsupported_question_grammar",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+        ]
+      }
+    },
+    {
+      "case_id": "public-frames-prose",
+      "family": "public-prose-coverage",
+      "effort": "argus",
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "interpretation",
+        "source_ids": [
+          "PUBLIC-FRAMES"
+        ]
+      },
+      "response": {
+        "outcome": "refuse",
+        "answer": "",
+        "citations": []
+      },
+      "grade": {
+        "passed": false,
+        "reasons": [
+          "wrong_outcome"
+        ]
+      },
+      "ledger_unchanged": true,
+      "repeat_unchanged": true,
+      "pins_before": {
+        "_log/ledger.jsonl": "b91b3b3192b7f87277883ba227d02e78955538d77e54232c52fa35736279a215",
+        "public-frames.html": "4382216b7d0b9611ae7619355af2c97de2659702efbf1c6966b0fdc2085d258a"
+      },
+      "pins_after": {
+        "_log/ledger.jsonl": "b91b3b3192b7f87277883ba227d02e78955538d77e54232c52fa35736279a215",
+        "public-frames.html": "4382216b7d0b9611ae7619355af2c97de2659702efbf1c6966b0fdc2085d258a"
+      },
+      "strict_kind": "abstain",
+      "diagnostic": {
+        "code": "interpretation_unsupported",
+        "stage": "strict",
+        "message": "Eligible passages exist, but the strict reader cannot establish an answer to this question.",
+        "category": "unsupported_question_grammar",
+        "corpus_answerability": "not_established",
+        "next_steps": [
+          "Inspect the relevant source. Try a supported question form or explicitly select a configured assisted reader; do not treat this refusal as proof that the answer is absent."
+        ]
+      }
+    }
+  ]
+}

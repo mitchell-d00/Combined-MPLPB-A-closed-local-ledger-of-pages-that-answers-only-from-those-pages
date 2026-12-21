@@ -1,0 +1,171 @@
+{
+  "schema": "portable-handoff-native-result-v1",
+  "source": "e4cce57585ef1b4c1734a34b2571296b811cd7a8",
+  "protocol_freeze": "27dab7246e5e1945ba7a25d9fc8d5ad705a8e795",
+  "families": [
+    {
+      "case": "case-01",
+      "family": "intact",
+      "native_reopened": true,
+      "audit_unchanged": true,
+      "outputs": [
+        {
+          "action_id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+          "receipt_id": "652502628293432890fb88d4b491e9fe",
+          "historical_action_state": "completed",
+          "historical_execution": "passed",
+          "current_artifact": "intact",
+          "current_source_eligible": true,
+          "current_contract_matches": true,
+          "current_readiness": "ready",
+          "dispatch_permitted": false,
+          "delivery_verified": false,
+          "deployment_verified": false
+        }
+      ]
+    },
+    {
+      "case": "case-02",
+      "family": "failed",
+      "native_reopened": true,
+      "audit_unchanged": true,
+      "outputs": [
+        {
+          "action_id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+          "receipt_id": "6d0bccae8d0748b1b0d8370691d83ce6",
+          "historical_action_state": "failed",
+          "historical_execution": "failed",
+          "current_artifact": "unavailable",
+          "current_source_eligible": true,
+          "current_contract_matches": true,
+          "current_readiness": "withheld",
+          "dispatch_permitted": false,
+          "delivery_verified": false,
+          "deployment_verified": false
+        }
+      ]
+    },
+    {
+      "case": "case-03",
+      "family": "missing",
+      "native_reopened": true,
+      "audit_unchanged": true,
+      "outputs": [
+        {
+          "action_id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+          "receipt_id": "1d1e74945e8a4a829f40fbcb2d35a4ad",
+          "historical_action_state": "completed",
+          "historical_execution": "passed",
+          "current_artifact": "unavailable",
+          "current_source_eligible": true,
+          "current_contract_matches": true,
+          "current_readiness": "withheld",
+          "dispatch_permitted": false,
+          "delivery_verified": false,
+          "deployment_verified": false
+        }
+      ]
+    },
+    {
+      "case": "case-04",
+      "family": "interrupted",
+      "native_reopened": true,
+      "audit_unchanged": true,
+      "outputs": [
+        {
+          "action_id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+          "receipt_id": "5ad478483337440eaa7d0fb2dbf2a22d",
+          "historical_action_state": "indeterminate",
+          "historical_execution": "indeterminate",
+          "current_artifact": "present_unverified",
+          "current_source_eligible": true,
+          "current_contract_matches": true,
+          "current_readiness": "withheld",
+          "dispatch_permitted": false,
+          "delivery_verified": false,
+          "deployment_verified": false
+        }
+      ]
+    },
+    {
+      "case": "case-05",
+      "family": "changed",
+      "native_reopened": true,
+      "audit_unchanged": true,
+      "outputs": [
+        {
+          "action_id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+          "receipt_id": "68f17e57a46e448685e23affc51178e7",
+          "historical_action_state": "completed",
+          "historical_execution": "passed",
+          "current_artifact": "changed",
+          "current_source_eligible": true,
+          "current_contract_matches": true,
+          "current_readiness": "withheld",
+          "dispatch_permitted": false,
+          "delivery_verified": false,
+          "deployment_verified": false
+        }
+      ]
+    },
+    {
+      "case": "case-06",
+      "family": "retired",
+      "native_reopened": true,
+      "audit_unchanged": true,
+      "outputs": [
+        {
+          "action_id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+          "receipt_id": "7cc4300a0f4f4c5588ab7204769e8aa6",
+          "historical_action_state": "completed",
+          "historical_execution": "passed",
+          "current_artifact": "intact",
+          "current_source_eligible": false,
+          "current_contract_matches": true,
+          "current_readiness": "withheld",
+          "dispatch_permitted": false,
+          "delivery_verified": false,
+          "deployment_verified": false
+        }
+      ]
+    },
+    {
+      "case": "case-07",
+      "family": "unapproved",
+      "native_reopened": true,
+      "audit_unchanged": true,
+      "outputs": []
+    },
+    {
+      "case": "case-08",
+      "family": "pending",
+      "native_reopened": true,
+      "audit_unchanged": true,
+      "outputs": [
+        {
+          "action_id": "report:fc1616fa437f852cad612efb9f3af3aef96052a8b4920cc0d0cd5d6c9f522426",
+          "receipt_id": null,
+          "historical_action_state": "proposed",
+          "historical_execution": "not_run",
+          "current_artifact": "unavailable",
+          "current_source_eligible": true,
+          "current_contract_matches": true,
+          "current_readiness": "withheld",
+          "dispatch_permitted": true,
+          "delivery_verified": false,
+          "deployment_verified": false
+        }
+      ]
+    }
+  ],
+  "source_tests": {
+    "matched": 65,
+    "total": 65
+  },
+  "extracted_v2_tests": {
+    "matched": 17,
+    "total": 17
+  },
+  "new_ai_contexts": 0,
+  "archive_sha256": "9cc4814bf213ee505d8e59225b622d1e19d479e601ba35d995041a19a171b1d8"
+}

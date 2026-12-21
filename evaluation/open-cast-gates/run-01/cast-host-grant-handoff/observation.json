@@ -1,0 +1,16 @@
+{
+  "case": "cast-host-grant-handoff",
+  "family": "cast",
+  "expected": {
+    "before_host_grant_denied": true,
+    "old_credential_fenced": true,
+    "predecessor_retained": true,
+    "records_recovered": true,
+    "after_host_grant_passed": true,
+    "one_actual_output": true,
+    "one_adapter_call": true
+  },
+  "passed": false,
+  "execution_error": "Denied: Invalid explicit visibility",
+  "traceback": "Traceback (most recent call last):\n  File \"/workspace/combined-constraint-probe-20261221/tools/open_cast_gates.py\", line 322, in run\n    observed = (source_case if case['family']=='source' else gate_case if case['family']=='gate' else cast_case)(case['id'], folder)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/combined-constraint-probe-20261221/tools/open_cast_gates.py\", line 230, in cast_case\n    fixture = CastFixture(folder, executable=name != 'cast-host-grant-handoff')\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/combined-constraint-probe-20261221/tools/open_cast_gates.py\", line 69, in __init__\n    self.put('TASK', 'task', {'goal': 'Write one authorized local fixture report',\n  File \"/workspace/combined-constraint-probe-20261221/tools/open_cast_gates.py\", line 99, in put\n    return self.store.put(token, id=ident, kind=kind, payload=payload,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/combined-constraint-probe-20261221/mplpb_work/store.py\", line 762, in put\n    self._validate_record(state, actor, record, old)\n  File \"/workspace/combined-constraint-probe-20261221/mplpb_work/store.py\", line 583, in _validate_record\n    raise Denied('Invalid explicit visibility')\nmplpb_work.errors.Denied: Invalid explicit visibility\n"
+}

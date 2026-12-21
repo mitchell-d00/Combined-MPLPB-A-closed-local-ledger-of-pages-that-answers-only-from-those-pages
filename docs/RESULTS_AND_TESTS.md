@@ -1,10 +1,19 @@
 # Results and their tests
 
+[Evidence consolidation and 28 October–21 December timeline](research/evidence-consolidation/README.md) maps existing findings and specific unanswered questions before another study.
+
+[Portable handoff 01](../evaluation/portable-handoff-01/README.md): eight native recovery families,65 focused checks; historical execution retained separately from current output readiness. Four task-only/Cast × raw/checked configurations now have supported final judgments (8/8 per measure in each), with the two Cast finals completed through separately labelled recovery. Twelve returned stages include four initial missing-input blockers; substantive Cast stages report budget breaches. Every arm already received MPLPB-produced records. See [the completed assessment](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116/results/portable-handoff-01-final-assessment/REPORT.md); this is no observed added accuracy on those fixed snapshots, not MPLPB versus its absence.
+
+
+[Open Cast-and-gates](../evaluation/open-cast-gates/REPORT.md): first13/19 with six sharing-grant fixture errors, a separate missing-file stop, then corrected19/19 with identical expectations and unchanged native rules. Source3/3, report gate10/10, Cast software seats6/6. A separate [actual Betty execution and Al review](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/967c02f697b9d0483348b6d3dd23149b0bb14762/docs/testing/2026-12-21-open-cast-gates.md) is recorded complete; Al’s final71 checks matched after retained comparison errors. The missing-file result remains externally indeterminate while the internal action says completed; that persistence gap is open. All61 focused regressions passed after permitting the localhost socket check. The nineteen-case source kit also replayed from extraction.
+
+[Citation-or-stop frame probe](../evaluation/constraint-frame-probe/REPORT.md): each native effort matched 9/12; all nine synthetic boundaries matched, all three public metadata/prose answers withheld despite support. No false supported returns; Returned framed/task-only chats retain frozen10/12 and11/12 grades; separate posthoc content review found both supported on12/12. The exact-answer-length grader limitation is retained.
+
 [Executed MPLPB-only comparison and separate NOT_RUN arms](MPLPB_SOLO_AND_COMPARISON_STATUS.md): historical native suite/probes, operator attribution, current native34 crosswalk and original research requirements keep their own scopes.
 
 [Externalizing Critical Pressure](../papers/externalizing-critical-pressure-2026-12-14/README.md): a paper with an offline packet replaying retained, known fixtures. Fresh 16/20 → 20/20 expected-output matches, both revisions preserving 150 canonical / 750 paraphrase / 200 negative controls, and a separate 8,001-byte structural probe. Human external critical testing and the later Outside worked example remain distinct; no new evaluation family, private benchmark result or full-CI rerun is claimed.
 
-Last reviewed: 2026-12-19.
+Last reviewed: 2026-12-21.
 
 [Themis audit tools](THEMIS.md) shipped in #295 after the [inventory coverage correction](clio/audits/themis-inventory-coverage-01/REPORT.md). New qualification 13/13 and seven extracted regressions passed; Al checked eight additional controls. Original 33/33 remains at its original runtime; revised legacy snapshots score 30/33 with three explicit unknowns. These are typed/software-assisted checks, not independent certification.
 

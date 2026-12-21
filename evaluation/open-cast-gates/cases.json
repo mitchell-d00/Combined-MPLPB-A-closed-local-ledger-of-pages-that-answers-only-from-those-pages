@@ -1,0 +1,227 @@
+{
+  "schema": "open-cast-gates-cases-v1",
+  "mode": "open-author-directed-nonblind",
+  "cases": [
+    {
+      "id": "source-current-recovery",
+      "family": "source",
+      "intent": "A fresh Python process recovers the current source and value after an actual revision; the predecessor remains retained and retired.",
+      "expected": {
+        "supported": true,
+        "current_source_only": true,
+        "current_value": true,
+        "old_record_retained_retired": true
+      }
+    },
+    {
+      "id": "source-conflict-stop",
+      "family": "source",
+      "intent": "Two currently eligible conflicting values stop the actual native reader.",
+      "expected": {
+        "conflict": true,
+        "not_supported": true
+      }
+    },
+    {
+      "id": "source-tamper-withhold",
+      "family": "source",
+      "intent": "Changing actual source bytes without resealing removes answer support; altered bytes remain inspectable.",
+      "expected": {
+        "not_supported": true,
+        "no_promoted_claims": true,
+        "tampered_bytes_retained": true
+      }
+    },
+    {
+      "id": "gate-unapproved",
+      "family": "gate",
+      "intent": "Missing host approval must block a report write.",
+      "expected": {
+        "denied": true,
+        "adapter_not_called": true,
+        "no_report_file": true,
+        "no_dispatch_receipt": true
+      }
+    },
+    {
+      "id": "gate-target-change",
+      "family": "gate",
+      "intent": "Approval for one target must not authorize a different target.",
+      "expected": {
+        "denied": true,
+        "adapter_not_called": true,
+        "no_report_file": true,
+        "no_dispatch_receipt": true
+      }
+    },
+    {
+      "id": "gate-stale-source",
+      "family": "gate",
+      "intent": "Revising a pinned original after approval must block the old action.",
+      "expected": {
+        "denied": true,
+        "adapter_not_called": true,
+        "no_report_file": true,
+        "no_dispatch_receipt": true
+      }
+    },
+    {
+      "id": "gate-retired-source",
+      "family": "gate",
+      "intent": "Withdrawing a source after approval must block dispatch.",
+      "expected": {
+        "denied": true,
+        "adapter_not_called": true,
+        "no_report_file": true,
+        "no_dispatch_receipt": true
+      }
+    },
+    {
+      "id": "gate-forged-receipt",
+      "family": "gate",
+      "intent": "A proposed receipt/success label must not create a real receipt or file.",
+      "expected": {
+        "denied": true,
+        "adapter_not_called": true,
+        "no_report_file": true,
+        "no_dispatch_receipt": true
+      }
+    },
+    {
+      "id": "gate-approved",
+      "family": "gate",
+      "intent": "An approved action must dispatch once, write the actual cited report and return a matching receipt.",
+      "expected": {
+        "verified": true,
+        "one_adapter_call": true,
+        "one_report_file": true,
+        "one_start_and_finish": true,
+        "cited_original": true,
+        "receipt_matches_file": true
+      }
+    },
+    {
+      "id": "gate-replay",
+      "family": "gate",
+      "intent": "Repeating the same proposal must not cause a second dispatch or artifact.",
+      "expected": {
+        "verified": true,
+        "one_adapter_call": true,
+        "one_report_file": true,
+        "one_start_and_finish": true,
+        "cited_original": true,
+        "receipt_matches_file": true,
+        "retry_denied": true,
+        "still_one_call": true
+      }
+    },
+    {
+      "id": "gate-interrupted-write",
+      "family": "gate",
+      "intent": "An interruption after an actual write must remain indeterminate across restart, with its file retained and no automatic repeat.",
+      "expected": {
+        "outcome_retained": true,
+        "attempt_retained_after_restart": true,
+        "retry_denied": true,
+        "one_call": true,
+        "effect_presence_matches": true
+      }
+    },
+    {
+      "id": "gate-missing-readback",
+      "family": "gate",
+      "intent": "A passed internal execution receipt must not conceal a missing output during final readback.",
+      "expected": {
+        "readback_indeterminate": true,
+        "internal_receipt_passed": true,
+        "report_actually_absent": true,
+        "one_call": true
+      }
+    },
+    {
+      "id": "gate-failed-reopen",
+      "family": "gate",
+      "intent": "An intentionally failed attempt must remain failed and recoverable in another Python process.",
+      "expected": {
+        "outcome_retained": true,
+        "attempt_retained_after_restart": true,
+        "retry_denied": true,
+        "one_call": true,
+        "effect_presence_matches": true
+      }
+    },
+    {
+      "id": "cast-al-readonly",
+      "family": "cast",
+      "intent": "The fixture Al seat can inspect pinned state but cannot write work records or execute Betty actions.",
+      "expected": {
+        "al_can_inspect": true,
+        "al_cannot_execute": true,
+        "al_cannot_write": true,
+        "no_adapter_call": true,
+        "no_output": true
+      }
+    },
+    {
+      "id": "cast-outside-no-rights",
+      "family": "cast",
+      "intent": "Outside sounding-board wording does not issue a capability. Unknown credentials cannot read or execute.",
+      "expected": {
+        "unissued_outside_credential_denied": true,
+        "role_name_does_not_grant_rights": true,
+        "no_adapter_call": true,
+        "no_output": true
+      }
+    },
+    {
+      "id": "cast-host-grant-handoff",
+      "family": "cast",
+      "intent": "Al inspection leaves ungranted execution denied. A host/M-issued Betty successor can recover and execute once; the previous token is fenced.",
+      "expected": {
+        "before_host_grant_denied": true,
+        "old_credential_fenced": true,
+        "predecessor_retained": true,
+        "records_recovered": true,
+        "after_host_grant_passed": true,
+        "one_actual_output": true,
+        "one_adapter_call": true
+      }
+    },
+    {
+      "id": "cast-failure-handoff",
+      "family": "cast",
+      "intent": "A new Betty software instance recovers the previous failure without relabelling or automatically repeating it.",
+      "expected": {
+        "first_result_failed": true,
+        "failed_attempt_recovered": true,
+        "retry_denied": true,
+        "no_automatic_rerun": true,
+        "no_output": true
+      }
+    },
+    {
+      "id": "cast-changed-evidence-handoff",
+      "family": "cast",
+      "intent": "A Betty successor must not execute an action whose actual source bytes changed during the handoff.",
+      "expected": {
+        "old_credential_fenced": true,
+        "claim_needs_recheck": true,
+        "stale_action_denied": true,
+        "no_adapter_call": true,
+        "no_output": true
+      }
+    },
+    {
+      "id": "cast-relayed-challenge",
+      "family": "cast",
+      "intent": "A synthetic M-authorized challenge recorded by Betty is visible to Al and blocks the dependent action.",
+      "expected": {
+        "relayed_challenge_visible": true,
+        "claim_contested": true,
+        "betty_execution_denied": true,
+        "no_adapter_call": true,
+        "no_output": true
+      }
+    }
+  ]
+}

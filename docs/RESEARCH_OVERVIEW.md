@@ -1,6 +1,11 @@
 # Combined MPLPB / Nabu — research overview and goals
 
-Last reviewed: 2026-12-19.
+[Evidence consolidation and 28 October–21 December timeline](research/evidence-consolidation/README.md) maps existing findings and specific unanswered questions before another study.
+
+[Portable handoff follow-up](CITED_REPORT_HANDOFF.md) keeps native recovery separate from returned AI interpretations. Four task-only/Cast × raw/checked configurations now have supported final judgments (8/8 per measure in each), with the two Cast finals completed through separately labelled recovery. Twelve returned stages include four initial missing-input blockers; substantive Cast stages report budget breaches. Every arm already received MPLPB-produced records. See [the completed assessment](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116/results/portable-handoff-01-final-assessment/REPORT.md); this is no observed added accuracy on those fixed snapshots, not MPLPB versus its absence.
+
+
+Last reviewed: 2026-12-21.
 
 [Public system description](PUBLIC_DESCRIPTION.md) distinguishes the local
 ledger, Nabu discovery hub and separately adoptable computation tools.
@@ -29,6 +34,10 @@ Each result belongs to its recorded inputs, criteria, revision and conditions.
 A change at an interface or assumption creates a new question. Record the new
 observation under its changed constraints and retain both accounts.
 Reconsideration does not rewrite the earlier outcome.
+
+[Pings and executable frames: a citation-or-stop experiment](../evaluation/constraint-frame-probe/README.md) retains a prospective twelve-case probe, native Standard/Argus results, public-paper coverage misses and returned chat conditions with frozen10/12 and11/12 grades, alongside a separate12/12 content review of both and the original grader limitation.
+
+[Open Cast-and-gates functional check](../evaluation/open-cast-gates/README.md) exercises native source recovery, failed/uncertain-state retention and governed local writes with Cast-aligned software seats. The attribution note distinguishes Al’s paragraph hypothesis from Mitchell’s functional claims; the separate [actual Betty-to-Al execution/review relay](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/967c02f697b9d0483348b6d3dd23149b0bb14762/docs/testing/2026-12-21-open-cast-gates.md) is now recorded completed. Its open persistence gap and prior documented use stay visible in the Cast repository’s test loop.
 
 ## Research goals
 

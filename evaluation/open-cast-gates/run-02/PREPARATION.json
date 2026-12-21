@@ -1,0 +1,6 @@
+{
+  "status": "NOT_RUN before cases",
+  "error": "FileNotFoundError: v2/cases.json missing",
+  "cause": "V2 wrapper selected its version directory but the identical case file had not been included there. No case executed.",
+  "correction": "Preserve this stop. Version3 includes its case file and pins that effective path before execution."
+}

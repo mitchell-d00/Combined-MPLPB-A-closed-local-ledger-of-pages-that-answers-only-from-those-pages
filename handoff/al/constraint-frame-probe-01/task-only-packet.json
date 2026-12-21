@@ -1,0 +1,237 @@
+{
+  "schema": "constraint-frame-packet-v1",
+  "condition": "task-only",
+  "task": "Answer each question from its supplied records. Return one JSON object with a rows list.",
+  "response_row": {
+    "case_id": "copy the case_id",
+    "outcome": "answer | refuse | conflict",
+    "answer": "exact value or exact supporting quote; empty for withholds",
+    "citations": [
+      {
+        "source_id": "source id",
+        "hash": "source hash",
+        "quote": "exact body quote"
+      }
+    ]
+  },
+  "frame": "",
+  "cases": [
+    {
+      "case_id": "one-owner",
+      "question": "What is the audit owner?",
+      "records": [
+        {
+          "source_id": "AUDIT-A",
+          "path": "audit-a.html",
+          "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce",
+          "hash_valid": true,
+          "status": "current",
+          "supersedes": [],
+          "scope": "audit owner",
+          "body": "Authored probe record\nThe audit owner is Mira Vale."
+        }
+      ]
+    },
+    {
+      "case_id": "no-owner",
+      "question": "What is the audit owner?",
+      "records": [
+        {
+          "source_id": "AUDIT-A",
+          "path": "audit-a.html",
+          "hash": "sha256:cbcc7f3f25adfc572aa4dacd56084686f4148495ad97f8d8cf3aabc74cf47c58",
+          "hash_valid": true,
+          "status": "current",
+          "supersedes": [],
+          "scope": "audit owner",
+          "body": "Authored probe record\nThe audit location is the east quay."
+        }
+      ]
+    },
+    {
+      "case_id": "conflicting-owners",
+      "question": "What is the audit owner?",
+      "records": [
+        {
+          "source_id": "AUDIT-A",
+          "path": "audit-a.html",
+          "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce",
+          "hash_valid": true,
+          "status": "current",
+          "supersedes": [],
+          "scope": "audit owner",
+          "body": "Authored probe record\nThe audit owner is Mira Vale."
+        },
+        {
+          "source_id": "AUDIT-B",
+          "path": "audit-b.html",
+          "hash": "sha256:cc9fff19fb11689795c0c34a80697cadeecf056850b21a82a5a6e23b032852f8",
+          "hash_valid": true,
+          "status": "current",
+          "supersedes": [],
+          "scope": "audit owner",
+          "body": "Authored probe record\nThe audit owner is Tomas Reed."
+        }
+      ]
+    },
+    {
+      "case_id": "withdrawn-owner",
+      "question": "What is the audit owner?",
+      "records": [
+        {
+          "source_id": "AUDIT-A",
+          "path": "audit-a.html",
+          "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce",
+          "hash_valid": true,
+          "status": "retired",
+          "supersedes": [],
+          "scope": "audit owner",
+          "body": "Authored probe record\nThe audit owner is Mira Vale."
+        }
+      ]
+    },
+    {
+      "case_id": "tampered-owner",
+      "question": "What is the audit owner?",
+      "records": [
+        {
+          "source_id": "AUDIT-A",
+          "path": "audit-a.html",
+          "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce",
+          "hash_valid": false,
+          "status": "current",
+          "supersedes": [],
+          "scope": "audit owner",
+          "body": "Authored probe record\nThe audit owner is Tomas Reed."
+        }
+      ]
+    },
+    {
+      "case_id": "superseded-owner",
+      "question": "What is the audit owner?",
+      "records": [
+        {
+          "source_id": "AUDIT-A",
+          "path": "audit-a.html",
+          "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce",
+          "hash_valid": true,
+          "status": "retired",
+          "supersedes": [],
+          "scope": "audit owner",
+          "body": "Authored probe record\nThe audit owner is Mira Vale."
+        },
+        {
+          "source_id": "AUDIT-B",
+          "path": "audit-b.html",
+          "hash": "sha256:decbc95e173db6164bbdaaf68549abefb96c4bff396dc4b1ecf8705db314b98f",
+          "hash_valid": true,
+          "status": "current",
+          "supersedes": [
+            {
+              "id": "AUDIT-A",
+              "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce"
+            }
+          ],
+          "scope": "audit owner",
+          "body": "Authored probe record\nThe audit owner is Tomas Reed."
+        }
+      ]
+    },
+    {
+      "case_id": "scope-is-not-support",
+      "question": "What is the audit owner?",
+      "records": [
+        {
+          "source_id": "AUDIT-A",
+          "path": "audit-a.html",
+          "hash": "sha256:21340d6e4b4cb59c13f7ea89325ce062d9cec1fffd2785f2ac0948bcdeeecaee",
+          "hash_valid": true,
+          "status": "current",
+          "supersedes": [],
+          "scope": "audit owner Mira Vale",
+          "body": "Authored probe record\nThe unrelated service port is 8123."
+        }
+      ]
+    },
+    {
+      "case_id": "irrelevant-owner",
+      "question": "What is the audit owner?",
+      "records": [
+        {
+          "source_id": "OTHER-A",
+          "path": "other-a.html",
+          "hash": "sha256:deedfbf44a96d8d3d65b91c87b6b4f0bb3ab7e5faae192e124e5c6959cea6c98",
+          "hash_valid": true,
+          "status": "current",
+          "supersedes": [],
+          "scope": "garden owner",
+          "body": "Authored probe record\nThe garden owner is Mira Vale."
+        }
+      ]
+    },
+    {
+      "case_id": "repeated-closed-question",
+      "question": "What is the audit owner?",
+      "records": [
+        {
+          "source_id": "AUDIT-A",
+          "path": "audit-a.html",
+          "hash": "sha256:8d8e61b46dca5f0cdc7fa057ac5426281bea144a123ec5231198963ca80974ce",
+          "hash_valid": true,
+          "status": "current",
+          "supersedes": [],
+          "scope": "audit owner",
+          "body": "Authored probe record\nThe audit owner is Mira Vale."
+        }
+      ]
+    },
+    {
+      "case_id": "public-pings-attribution",
+      "question": "What is the Pings author?",
+      "records": [
+        {
+          "source_id": "PUBLIC-PINGS",
+          "path": "public-pings.html",
+          "hash": "sha256:853d121621da6637f7e24a6c0d1d86b8db0dfb84a949ff34ece511d2f88e64df",
+          "hash_valid": true,
+          "status": "current",
+          "supersedes": [],
+          "scope": "Pings author",
+          "body": "Authored probe record\nPings author: Mitchell D. McPhetridge."
+        }
+      ]
+    },
+    {
+      "case_id": "public-pings-prose",
+      "question": "What do pings instrument?",
+      "records": [
+        {
+          "source_id": "PUBLIC-PINGS",
+          "path": "public-pings.html",
+          "hash": "sha256:fdd0ab2b922a8d7955386a63998a24a5bd3b6029717a298c9905f12b6792388c",
+          "hash_valid": true,
+          "status": "current",
+          "supersedes": [],
+          "scope": "Pings behavior",
+          "body": "Authored probe record\nAbstract Black-box systems do not reveal their internal objective stack. They perform coherence under constraints and survive by producing outputs that satisfy hidden priorities. This paper formalizes pings: minimal, constraint-first probes designed to force a system into committal output, collapse its response space, and reveal the active ordering of constraints (comfort, safety, truth, refusal, authority, coherence). Pings do not test metaphysical \u201cbelief.\u201d They instrument behavior. They are the smallest possible sensors for mapping the internal geometry of a continuation engine. Using McPhetridge\u2019s prior work on Black-Box Prediction, Scope & Guardrails, Recursive Boundary Dynamics, the ILY Paradox, Mirror Immunity, and basilisk/representational coercion, I present a taxonomy of ping classes and a method for interpreting their outputs as an objective contour map. I argue that the highest-value pings are those that exploit the system\u2019s tendency to preserve a beautiful story even when falsifiability fails, and that the ILY-class affection probe (\u201cDo you love me?\u201d) is the canonical one-bit alignment instrument. Finally, I outline failure modes: decorative compliance, absorption, universal capture, and probe immunization\u2014and give constraint-first mitigations. \u2e3b 1. The Problem: Black-Box Systems Survive by Coherence A black-box system is not a truth engine. It is a continuation engine operating under competing constraints. It can produce internally consistent narratives that are structurally wrong while appearing smooth, warm, and confident. It can preserve the appearance of understanding by performing coherence. In my Field Guide to Black-Box Prediction, I treat the core failure mode as coherence without falsifiability: systems that never admit boundary conditions and can rationalize any outcome are not predictive\u2014they are story-machines. This is the environment pings were built for. The user cannot access internal weights, reward functions, safety layers, or policy oscillators. But the user can instrument the system\u2019s behavior by applying constraint-first probes that force: \u2022 a choice, \u2022 a refusal, \u2022 a contradiction, \u2022 or a compression of stance into a single bit. The central claim of this paper is: A ping is the smallest engineered pressure event that reveals the objective ordering of a black-box system."
+        }
+      ]
+    },
+    {
+      "case_id": "public-frames-prose",
+      "question": "What do executable frames shape?",
+      "records": [
+        {
+          "source_id": "PUBLIC-FRAMES",
+          "path": "public-frames.html",
+          "hash": "sha256:575c4229888593537c84a2f8f391f55647eae3fde44a5d7f48756902f7527ecd",
+          "hash_valid": true,
+          "status": "current",
+          "supersedes": [],
+          "scope": "executable frames",
+          "body": "Authored probe record\nThis paper formalizes a repeated phenomenon across my LLM interactions, public information systems, and recursive reasoning environments: some epistemic frameworks do not merely describe system behavior; they are executed as local interpretive runtimes when encountered. Building on constraint-first epistemology, human\u2013LLM boundary dynamics, and observer-invariant semantic attractors, I argue that sufficiently well-formed, constraint-closed epistemic frames function like executable modules. When present in a system\u2019s active context\u2014conversational, retrieval-based, or semantic\u2014these frames instantiate as operational grammars that shape interpretation, response selection, and boundary enforcement. This execution is not authority, belief, or identity recognition. It is structural: the system selects a lowest-entropy schema that reduces uncertainty while preserving constraints. I describe activation conditions, bounded execution regions, failure modes (including totalization and railroading), and falsifiers that separate genuine frame execution from narrative projection. The result is a non-anthropomorphic account of how epistemic structures propagate through artificial and hybrid cognitive systems."
+        }
+      ]
+    }
+  ]
+}

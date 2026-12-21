@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-19.
+Last reviewed: 2026-12-21.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b4b5da6bb8930331ab3e1b96c47a71dde33bbab4` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `09023fa33ded08f7e2626d8dc7477dfc4d6c9f6fc78a49482c099f1755e4a295`.
+Base commit: `8dcbc33d23f92b17bece050fa98acfefaf0dcc7d` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b8604bd3b2539f5b5b05b23294d66816c507f0e1c549adb3b78b6d61893e625f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,34 +15,35 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Yes, I agree with that. We can call it the package, and I don't want it to be MPLPB as a portable modular ecosystem scope and evidence, and we can do actually MPLPB slash Nabu, because I like Nabu being part of the brand name with that, because I'm probably going to eventually either go with Nabu as one of the names for a product. So anyway, and I do like what we've done with the central statement, and I do like your idea with the native implementation, charts. I like everything you've got presented there. I like the research notes. Let's put it in both MPLPB combined and V-tests, okay? I mean, I think that's a good home for both entry points.
-
-We can also put it in Nabu if you want it to have its own page so people understand the package of all the modular things in the catalog.
+Do from Oct 28th 2026 till today
 
 ### Implemented scope
 
-- Added The Package — MPLPB / Nabu as an architecture/evidence note and matching JSON map, mirrored in Combined and B-Tests with a Nabu page rendered from the same map.
-- Mapped ten native software/method parts, five runtime routes and six retained result families; linked source pins, prerequisites, covered connections and open checks.
-- Linked the note from README, documentation index, research overview and package guide; updated current-document classifications and generated Gremlin/handoff records. Runtime engines and frozen research artifacts are unchanged.
+- Direct authorized Al consolidation, after Mitchell agreed to map existing evidence and unanswered questions before another study. Timeline window is 28 October–21 December 2026; retrospective cutoff 16:30:59 UTC.
+- Canonical public package/map in BOA at 0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116; this repository adds a pinned research entry and corrects current NOT_RUN wording for already-returned handoff stages. Old frozen reports, inputs, scores and native source unchanged.
+- Retain prior source-changing turns and error findings. MPLPB carries continuity; Cast assigns turn responsibilities. Latest task-only controls already used MPLPB-produced records.
 
 ### Validation recorded
 
-- Read the current source contracts, package/review guides, four audience orientations and the v4 synthesis; checked 40 pinned source/evidence paths against the retained repository trees.
-- Repository Markdown and JSON copies are byte-identical. Nabu source/output JSON matches the same map; 32 local links on the new page resolve, discovery and sitemap routes are present, and README remains below 180 lines.
-- Nabu built 81 project pages and 77 archive checkpoints; its existing 42 tests passed before final publication preparation.
-- Source checks run in the sparse checkout; exact-head full-checkout and archive-first CI are required before merging.
+- Canonical source hashes (22), captured public query union/counts/reconciliation, embedded timeline data, JavaScript syntax, local links and ZIP CRC/member manifest verified. Offline verifier passed; no scientific rerun.
+- Eight authored native families reopened in fresh Python processes with all audit histories unchanged and no recovery dispatch. Historical completion is retained, not rewritten.
+- Seventeen focused checks passed; broader65 passed after retaining one restricted socket error and permitting localhost. First candidate interrupted-file/adapter-registry interpretation issues remain recorded.
+- Scoped archive source-vs-extraction command mistake and first extracted65 dependency failure are retained. The corrected explicitly17-test archive passed17 checks from its actual extraction root, with CRC/member hashes verified. Full65-check source regression remains separately reported.
+- First documentation audit ran before staging and stopped on the new untracked entry; after staging/classification it advanced to the previously missing sparse-checkout historical Themis REPORT.md. Neither attempt is claimed as full audit success.
+- The first staged whitespace check identified four trailing spaces in new pointer prose; removed before publication and final handoff regeneration.
 
 ### Limitations and blocked checks
 
-- This is a documentation and navigation update, not a new whole-package comparison, independent evaluation, timing run or general superiority/uniqueness claim.
-- The 32 GB workspace has limited free space. Expanding the new handoff copy stopped on disk capacity; that duplicate was removed and the selected checkout restored. Omitted unchanged historical files use their previously retained base hashes only when preparing derived inventories; unmodified full-checkout CI must check the complete candidate.
-- Initial preparation checks stopped on the unstaged new note and omitted optional browser assets; after staging, the whole-documentation audit stopped on omitted evaluation/themis-acceptance/README.md and infrastructure checking stopped on omitted assets/ai/runtime-parts/webllm.000.b64. These sparse-checkout limits are not passing full checks; unmodified CI must verify the complete candidate.
-- Repository merge, Site deployment and public readback are separate subsequent records; this premerge handoff does not claim them.
+- No new participant, native or timing experiment for this consolidation. Prior real use and returned recovery are not reset to NOT_RUN.
+- Every latest study arm shares MPLPB records; this does not isolate record-layer contribution or a full evolving-turn comparison. All finals content-supported with first blockers and budget breaches retained.
+- Timeline counts PR lifecycle metadata across owned public repos, not features, active hours, sole-line authorship, deployments or causal productivity advantage. Today is partial. Search-index discrepancy retained and directly reconciled.
+- Current source adapter remains opt-in. Previous native checks keep original pins, first errors and scopes; this documentation update is not new runtime acceptance.
+- Full local documentation audit remains sparse-checkout blocked on unchanged historical Themis content; hosted full-checkout qualification is separate. No merge/deployment.
 
 ### Next steps
 
-- Run the complete candidate checks in GitHub Actions and merge only the verified head.
-- Publish the matching Nabu package guide and verify its public bytes. Preserve the original papers, protocols, grades and held-study boundaries.
+- Review the canonical claim map https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116/docs/research/evidence-consolidation/README.md; choose one unresolved claim before commissioning another test. Existing Package architecture and v4 ledger remain canonical.
+- Next recipient: Mitchell and Al. PR https://github.com/mitchell-d00/Al-Betty-and-the-Outside/pull/11 ; full source 0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116 ; ZIP path deliveries/MPLPB_Nabu_Evidence_and_Timeline_2026-10-28_to_2026-12-21.zip ; URL https://github.com/mitchell-d00/Al-Betty-and-the-Outside/raw/0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116/deliveries/MPLPB_Nabu_Evidence_and_Timeline_2026-10-28_to_2026-12-21.zip ; SHA-256 f2b0a1de603b61d24bc82076e14f8cf4c1e57e153fefc927d1f1865b12c28108 . Read the report and retained evidence; do not open held material or launch a study from a suggestion.
 
 ## Use this ZIP in your repository
 
