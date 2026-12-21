@@ -4,8 +4,8 @@ Last reviewed: 2026-12-21.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `8dcbc33d23f92b17bece050fa98acfefaf0dcc7d` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b8604bd3b2539f5b5b05b23294d66816c507f0e1c549adb3b78b6d61893e625f`.
+Base commit: `d93efaf7012fbe7167a1aa69002d090e2f409130` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `08834568e79ccd2ce98410bd15b652f93844b491516446a0804c63eeb4835e4e`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,35 +15,39 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Do from Oct 28th 2026 till today
+I’ll also note your report that this is the second or third cleanup. You should also know of it in this chat
 
 ### Implemented scope
 
-- Direct authorized Al consolidation, after Mitchell agreed to map existing evidence and unanswered questions before another study. Timeline window is 28 October–21 December 2026; retrospective cutoff 16:30:59 UTC.
-- Canonical public package/map in BOA at 0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116; this repository adds a pinned research entry and corrects current NOT_RUN wording for already-returned handoff stages. Old frozen reports, inputs, scores and native source unchanged.
-- Retain prior source-changing turns and error findings. MPLPB carries continuity; Cast assigns turn responsibilities. Latest task-only controls already used MPLPB-produced records.
+- Mitchell authorized the next feasible round (We can do what we can do now let’s get it spinning), then autonomous work while AFK. Direct Al work, not a delegated or independent Cast trial.
+- Froze a 64-configuration native composition protocol at6006f8147135ae5fa64dee1f5a5dfe7d69168c83, then the executed harness atd93efaf7012fbe7167a1aa69002d090e2f409130. Native source7f07f59d85d4d5b4602a5861358f5702be81350e is unchanged.
+- Tested source/file/task/successor combinations and invalid recovery authority on installed Python3.8.20,3.10.22,3.12.14, using existing strict source answer mode and internal profile. No Argus comparison.
+- Recorded the earlier chat-documented extraction cleanup, present disk-pressure failure/cache cleanup, recovered context/file contributions and corrected stale Git reference. Clearing disk is not model-context reset.
 
 ### Validation recorded
 
-- Canonical source hashes (22), captured public query union/counts/reconciliation, embedded timeline data, JavaScript syntax, local links and ZIP CRC/member manifest verified. Offline verifier passed; no scientific rerun.
-- Eight authored native families reopened in fresh Python processes with all audit histories unchanged and no recovery dispatch. Historical completion is retained, not rewritten.
-- Seventeen focused checks passed; broader65 passed after retaining one restricted socket error and permitting localhost. First candidate interrupted-file/adapter-registry interpretation issues remain recorded.
-- Scoped archive source-vs-extraction command mistake and first extracted65 dependency failure are retained. The corrected explicitly17-test archive passed17 checks from its actual extraction root, with CRC/member hashes verified. Full65-check source regression remains separately reported.
-- First documentation audit ran before staging and stopped on the new untracked entry; after staging/classification it advanced to the previously missing sparse-checkout historical Themis REPORT.md. Neither attempt is claimed as full audit success.
-- The first staged whitespace check identified four trailing spaces in new pointer prose; removed before publication and final handoff regeneration.
+- First64/64 on each runtime: per-runtime4/4 changed-checkpoint ready controls,56/56 required-withholds,4/4 denied recovery-authority controls; thirty successor predecessor capabilities denied. Same configurations repeat across runtimes, not independent subjects.
+- Across642 recovery processes: zero recovery adapter attempts and no audit changes during reads. Fixture setup made180 local reports total. First logs, frozen expectations, raw gzip/identity receipts and original error history retained.
+- Offline verifier checks saved semantic fields and byte identities instead of trusting stored pass labels; all three retained runs matched. Source seal covers111 implementation/harness files.
+- Scoped source/evidence ZIP46634b4e38801b3650cffb0e1a3ab936f5648577ce205e69b4eca083515f4400 has138 hashed payload members plus its manifest. CRC/member readback passed. From its actual extraction root, offline verifier passed and Python3.12 native reproduction passed64/64; recorded separately, not added to the prospective192 configuration evaluations.
+- Disposable extraction source members and reproduction records were verified against retained archive/gzip/summary before removal; extraction-cleanup.json preserves the receipt. Earlier archives, source records, results, private returns and held custody remain.
+- Setup errors preserved: sandbox no-space, Node compile-cache permission failure, old local origin/main selection corrected to fetched main before freeze, sparse staging rejection, and first current-doc update blocked by an omitted sparse file then restored from exact HEAD.
+- Current-status freshness passed. The staged full documentation audit reached the unchanged omitted historical Themis REPORT.md and stopped; no full local audit pass is claimed.
+- All17 concrete existing-document file locators supplied by Mitchell were found and SHA256-pinned at the tested native source; crosswalk distinguishes those earlier mechanics/results from the exact remaining contrast. No exhaustive absence or new PR128/291 adjudication claimed.
+- First evidence commit stopped at Git tree creation with disk full, leaving all results staged; the following initial push contained only protocol/harness freezes. Removed132 untracked rebuildable bytecode caches, then779 already-packed duplicate loose Git objects (67,826,511bytes), checking every target remained readable and all refs unchanged. Earlier retained receipt documents2232 packed duplicates reclaimed previously. Supplemental publication continuity preserves these actual events.
 
 ### Limitations and blocked checks
 
-- No new participant, native or timing experiment for this consolidation. Prior real use and returned recovery are not reset to NOT_RUN.
-- Every latest study arm shares MPLPB records; this does not isolate record-layer contribution or a full evolving-turn comparison. All finals content-supported with first blockers and budget breaches retained.
-- Timeline counts PR lifecycle metadata across owned public repos, not features, active hours, sole-line authorship, deployments or causal productivity advantage. Today is partial. Search-index discrepancy retained and directly reconciled.
-- Current source adapter remains opt-in. Previous native checks keep original pins, first errors and scopes; this documentation update is not new runtime acceptance.
-- Full local documentation audit remains sparse-checkout blocked on unchanged historical Themis content; hosted full-checkout qualification is separate. No merge/deployment.
+- Zero new AI calls or independent participants; same assistant prepared/executed/scored public development fixtures. No Cast causal advantage, fresh-context comparison, physical device, external-product or whole-system compatibility result.
+- Q03/Q04/Q05/Q06 receive bounded new evidence. Q02 receives an uncontrolled operational observation using both existing history and records; Q01/Q07 remain unrun in this round. Prior real use and original research grades remain unchanged.
+- Machine elapsed/CPU counts are one serial run per runtime; order/cache/SQLite differences uncontrolled. No human active-time, token-cost or speed-ranking claim.
+- Local full documentation audit remains sparse-checkout blocked on unchanged historical Themis content. Omitted baseline identities are not newly inspected files. Hosted full-checkout checks qualify the public draft separately.
+- Current source readiness remains an opt-in host projection; raw historical status is unchanged, and effects bypassing its route remain outside scope. No merge or deployment authorized for this new round.
 
 ### Next steps
 
-- Review the canonical claim map https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116/docs/research/evidence-consolidation/README.md; choose one unresolved claim before commissioning another test. Existing Package architecture and v4 ledger remain canonical.
-- Next recipient: Mitchell and Al. PR https://github.com/mitchell-d00/Al-Betty-and-the-Outside/pull/11 ; full source 0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116 ; ZIP path deliveries/MPLPB_Nabu_Evidence_and_Timeline_2026-10-28_to_2026-12-21.zip ; URL https://github.com/mitchell-d00/Al-Betty-and-the-Outside/raw/0d8c7f7efdfaf7ce05b46b9bbb75e7e7fde77116/deliveries/MPLPB_Nabu_Evidence_and_Timeline_2026-10-28_to_2026-12-21.zip ; SHA-256 f2b0a1de603b61d24bc82076e14f8cf4c1e57e153fefc927d1f1865b12c28108 . Read the report and retained evidence; do not open held material or launch a study from a suggestion.
+- Publish this bounded first-round evidence and scoped archive as a draft, verify published bytes and link a source-pinned receipt in the Cast testing loop.
+- Next owner: Mitchell and Al, to inspect the new matrix, setup/continuity record and resource scope. Any further AI/error-detection or independent-user run needs its own defined contrast rather than treating these software passes as an AI trial.
 
 ## Use this ZIP in your repository
 

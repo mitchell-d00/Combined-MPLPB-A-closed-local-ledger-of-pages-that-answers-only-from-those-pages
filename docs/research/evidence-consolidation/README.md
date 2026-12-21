@@ -33,3 +33,10 @@ Next owner: Mitchell and Al, to select a specific unanswered claim using existin
 evidence first. No new participant/native/timing experiment, merge or deployment
 is authorized by this consolidation. This entry points to one inventory rather
 than maintaining an inconsistent second copy.
+
+## Subsequent authorized native round
+
+Following Mitchell’s AFK direction, [round 02](../../../evaluation/composed-boundaries-02/README.md)
+executes new joint-condition native coverage on the existing modules. The dated
+consolidation and its seven questions remain unchanged; this adds scoped evidence
+rather than retrospectively closing the questions or changing older grades.
