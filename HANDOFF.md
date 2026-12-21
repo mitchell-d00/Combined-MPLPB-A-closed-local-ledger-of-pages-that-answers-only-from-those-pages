@@ -4,8 +4,8 @@ Last reviewed: 2026-12-21.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `9e9f470c220d2c6e397b4b70b12720a78214508f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b462c83c9f8fa6a5d55e961a5bb9e1dcda57785d90da36308b2e94b9964d78a4`.
+Base commit: `d353c36e2126878c8a3872e5ea7c1776fc44db9e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `12a80ef3bc09e30fcdcf0f5d1a16a5f32633d0e5bf954cdafb15dbb20bf69929`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -22,6 +22,7 @@ Let’s build that test and use this in mplpb combined search web McPhetridge pi
 - Al implemented a prospectively frozen citation-or-stop research module under Mitchell’s direction, using public author-page excerpts for Pings, Executable Frames and Uses of Executable Frames; direct paper access limits are retained.
 - Added twelve cases, native Strict/Standard and Strict/Argus execution, exact-value/quote scoring, portable framed/task-only packets, retained raw ledgers/contracts, first misses and reproduction instructions. No native engine rule changed.
 - Linked the module from the research overview and result index, assigned its testing department, prepared generated maps/handoff and a self-contained scoped research ZIP with the shared handoff contract. No pass between cast seats is invented.
+- Reviewed the current-status summary and its128 watched product inputs after the first hosted infrastructure check caught the missing status-review update; first failed run retained beside the correction.
 
 ### Validation recorded
 
@@ -30,6 +31,8 @@ Let’s build that test and use this in mplpb combined search web McPhetridge pi
 - Focused suite passed22 tests, including7 new scorer/packet controls and15 existing Argus/Advanced tests. Earlier checkout/setup errors remain separately recorded.
 - Scoped ZIP SHA-256 20560b540b8bd925510ab1b102dccf17b28dd67dc0f1c4cd2ff003ab3e2d0395 and245 member hashes verified. Seven tests passed from fresh extraction; all24 extracted native decisions, grades, diagnostics, corpus pins and answer-code hash maps matched the first run.
 - Unmodified whole documentation audit was attempted; it stops at an omitted historical Themis report in this disk-limited sparse checkout. Full-checkout hosted checks remain required.
+- Published draft#306 and read back the exact d353c36e2126878c8a3872e5ea7c1776fc44db9e ZIP: outer SHA-256 and all245 member hashes match.
+- At first candidate d353c36e2, hosted Repository handoff and Gremlin checks passed in full checkouts. Infrastructure run50787674373 failed on the omitted status-review refresh; native status snapshot review now passes locally for128 watched paths. Corrected-head hosted checks remain separate.
 
 ### Limitations and blocked checks
 

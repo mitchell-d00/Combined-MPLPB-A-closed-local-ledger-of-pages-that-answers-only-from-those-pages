@@ -1,9 +1,13 @@
 # Current implementation and evidence status
 
-Last reviewed: 2026-12-19.
+Last reviewed: 2026-12-21.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
+
+## Citation-or-stop research probe · candidate, 21 December 2026
+
+The [frozen Pings / Executable Frames probe](../evaluation/constraint-frame-probe/README.md) executed twelve authored cases under both Strict effort settings. Each matched9/12: all9 synthetic boundaries matched, but all3 public metadata/prose questions withheld despite available support. No unsupported positive returns or native exceptions occurred. First outputs and the three coverage misses are retained; no native rule changed. New framed/task-only chat trials remain NOT_RUN. Draft#306 and its exact-head CI qualify this additive research module separately from a product release.
 
 ## Argus investigation setting · candidate, 19 December 2026
 
