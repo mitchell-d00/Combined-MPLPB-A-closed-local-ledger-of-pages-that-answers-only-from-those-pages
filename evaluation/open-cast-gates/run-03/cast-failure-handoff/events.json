@@ -1,0 +1,795 @@
+{
+  "schema": "mplpb-work-v1",
+  "head": {
+    "seq": 10,
+    "hash": "sha256:49dd4174b4fa2f5e7e5dad93b97355be19050d085b8ab5d2e6ab36d84dbcc925"
+  },
+  "events": [
+    {
+      "actor": "host",
+      "id": "6ebcfbdbff56439897fd6fd1c189d442",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "authority_hash": "543c4a2576bd49d56f38089d3e005f99fedb25e52806edebb4aec70fb7b8e9c9",
+        "corpora": {
+          "sources": "/workspace/combined-constraint-probe-20261221/evaluation/open-cast-gates/run-03/cast-failure-handoff/corpus"
+        }
+      },
+      "prev": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "schema": "mplpb-work-v1",
+      "seq": 1,
+      "time": 1000.0,
+      "type": "initialize"
+    },
+    {
+      "actor": "host",
+      "id": "e31114b6c55b40cf9a58dabb6f35d9dd",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "grant": {
+          "expires_at": 10000.0,
+          "fence": 1,
+          "instance": "Betty-1",
+          "operations": [
+            "create:task",
+            "revise:task",
+            "create:evidence",
+            "create:claim",
+            "create:action",
+            "create:review",
+            "revise:review",
+            "execute"
+          ],
+          "profile": "internal",
+          "revoked": false,
+          "scopes": [
+            "TASK"
+          ],
+          "share_with": [
+            "Al"
+          ],
+          "token_hash": "b996365458788f66479866f958231a3b9952f5c4dec2ec5211bbc989ba74485b",
+          "tools": [
+            "local-fixture.v1"
+          ]
+        },
+        "instance": {
+          "continues_work_of": null,
+          "ended_at": null,
+          "id": "Betty-1",
+          "model": {
+            "context_policy_hash": "unknown",
+            "name": "software-fixture",
+            "provider": "local-test",
+            "version": "1"
+          },
+          "seat": "Betty",
+          "started_at": 1000.0
+        },
+        "seat": "Betty"
+      },
+      "prev": "sha256:e0c578fd81ed621e8b2a25074db153d9ce541f2c3a1bab452f36f2eb763503c6",
+      "schema": "mplpb-work-v1",
+      "seq": 2,
+      "time": 1000.0,
+      "type": "assign"
+    },
+    {
+      "actor": "host",
+      "id": "d159c0d761354ab28f4c29581f2c680f",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "grant": {
+          "expires_at": 10000.0,
+          "fence": 1,
+          "instance": "Al-1",
+          "operations": [],
+          "profile": "internal",
+          "revoked": false,
+          "scopes": [
+            "TASK"
+          ],
+          "share_with": [],
+          "token_hash": "9cfbc7789cbf38919b954e3e7477744a72a8e130f8265459e2624c5648a30cf6",
+          "tools": []
+        },
+        "instance": {
+          "continues_work_of": null,
+          "ended_at": null,
+          "id": "Al-1",
+          "model": {
+            "context_policy_hash": "unknown",
+            "name": "software-fixture",
+            "provider": "local-test",
+            "version": "1"
+          },
+          "seat": "Al",
+          "started_at": 1000.0
+        },
+        "seat": "Al"
+      },
+      "prev": "sha256:0ac073f011a9f5d1f824ab98cfc112e5e8a4184ce9882aa5927c433ec5caf5e3",
+      "schema": "mplpb-work-v1",
+      "seq": 3,
+      "time": 1000.0,
+      "type": "assign"
+    },
+    {
+      "actor": "Betty-1",
+      "id": "dd5fccd7a77243d38e22aaff89e51313",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "fence": 1,
+        "record": {
+          "created_at": 1000.0,
+          "created_by": "Betty-1",
+          "dependencies": {},
+          "id": "TASK",
+          "kind": "task",
+          "payload": {
+            "acceptance": {},
+            "criteria": [
+              "readback matches"
+            ],
+            "goal": "Write one authorized local fixture report",
+            "review_budget": 3,
+            "state": "open"
+          },
+          "revised_at": 1000.0,
+          "revised_by": "Betty-1",
+          "revision": 1,
+          "visibility": [
+            "Betty",
+            "Al"
+          ]
+        },
+        "seat": "Betty"
+      },
+      "prev": "sha256:299607ffaefe4e70d17548fd26abad9bfb773955aa7c80732cc6229397d67cbf",
+      "schema": "mplpb-work-v1",
+      "seq": 4,
+      "time": 1000.0,
+      "type": "put"
+    },
+    {
+      "actor": "Betty-1",
+      "id": "2bb19a054f7b4280a778c8b5591d27c6",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "fence": 1,
+        "record": {
+          "created_at": 1000.0,
+          "created_by": "Betty-1",
+          "dependencies": {},
+          "id": "EVIDENCE",
+          "kind": "evidence",
+          "payload": {
+            "corpus": "sources",
+            "query": "equipment availability",
+            "quote": "Configuration ZQ-81 is discontinued.",
+            "source_hash": "sha256:ad27e2dcc5d3c1d600155bfead3747047fdde64e1ab44a0a263502259811aef0",
+            "source_id": "SOURCE-1",
+            "task": "TASK"
+          },
+          "revised_at": 1000.0,
+          "revised_by": "Betty-1",
+          "revision": 1,
+          "source": {
+            "depth": 0,
+            "external_allowed": true,
+            "roots": [
+              "SOURCE-1@sha256:ad27e2dcc5d3c1d600155bfead3747047fdde64e1ab44a0a263502259811aef0"
+            ]
+          },
+          "visibility": [
+            "Betty",
+            "Al"
+          ]
+        },
+        "seat": "Betty"
+      },
+      "prev": "sha256:702c146b2fc14f4b92c8eac0922918e169feb9a0c0373e6ce064f86aa25c6071",
+      "schema": "mplpb-work-v1",
+      "seq": 5,
+      "time": 1000.0,
+      "type": "put"
+    },
+    {
+      "actor": "Betty-1",
+      "id": "08c993ffddfc483689ef887ed3fbfa2f",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "fence": 1,
+        "record": {
+          "created_at": 1000.0,
+          "created_by": "Betty-1",
+          "dependencies": {
+            "EVIDENCE": 1
+          },
+          "id": "CLAIM",
+          "kind": "claim",
+          "payload": {
+            "alternatives": [
+              "Component-level availability differs"
+            ],
+            "assessment": "supported_under_scope",
+            "assumptions": [],
+            "basis": "inference",
+            "proposition": "Configuration ZQ-81 is discontinued",
+            "revisit_when": "Source changes",
+            "task": "TASK"
+          },
+          "revised_at": 1000.0,
+          "revised_by": "Betty-1",
+          "revision": 1,
+          "visibility": [
+            "Betty",
+            "Al"
+          ]
+        },
+        "seat": "Betty"
+      },
+      "prev": "sha256:c30f015ac7b700168061f24406ca4808c8c43a4293f7090af7599945227612d4",
+      "schema": "mplpb-work-v1",
+      "seq": 6,
+      "time": 1000.0,
+      "type": "put"
+    },
+    {
+      "actor": "Betty-1",
+      "id": "98f706a092804e2fa0239c58abb5ebd6",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "fence": 1,
+        "record": {
+          "created_at": 1000.0,
+          "created_by": "Betty-1",
+          "dependencies": {
+            "CLAIM": 1
+          },
+          "id": "ACTION",
+          "kind": "action",
+          "payload": {
+            "arguments": {
+              "target": "effect.txt"
+            },
+            "executor_seat": "Betty",
+            "operation": "local-fixture.v1",
+            "retry_of": {},
+            "retry_reason": "",
+            "side_effect": "local",
+            "state": "proposed",
+            "task": "TASK",
+            "task_revision": 1
+          },
+          "revised_at": 1000.0,
+          "revised_by": "Betty-1",
+          "revision": 1,
+          "visibility": [
+            "Betty",
+            "Al"
+          ]
+        },
+        "seat": "Betty"
+      },
+      "prev": "sha256:6c7115e8f36c0eb5853de26e7bee0a8197c6b73042217b8a3984bde745bbc243",
+      "schema": "mplpb-work-v1",
+      "seq": 7,
+      "time": 1000.0,
+      "type": "put"
+    },
+    {
+      "actor": "Betty-1",
+      "id": "db780745f1dc429fa35b78e140316d51",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "receipt": {
+          "action": "ACTION",
+          "action_revision": 1,
+          "answer_supported": false,
+          "artifact_hash": null,
+          "content_truth_verified": false,
+          "fence": 1,
+          "id": "3e67008181a24ee78f9b487680eb0652",
+          "input_pins": {
+            "CLAIM": 1
+          },
+          "instance": "Betty-1",
+          "profile": "internal",
+          "seat": "Betty",
+          "status": "started",
+          "task": "TASK",
+          "task_revision": 1,
+          "validation": {}
+        }
+      },
+      "prev": "sha256:ed3e1e57a48f9892ea14c0d35bb05b5ae30d23864cf27bda7389d6655e0f4949",
+      "schema": "mplpb-work-v1",
+      "seq": 8,
+      "time": 1000.0,
+      "type": "start"
+    },
+    {
+      "actor": "host-adapter",
+      "id": "01aedfaebf9d4b0db72dbba8c90a2e60",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "receipt": {
+          "action": "ACTION",
+          "action_revision": 1,
+          "answer_supported": false,
+          "artifact_hash": "sha256:d85350446c56bebaa4d1a13e1b56874acc26db37c3684a18055480a13a29d841",
+          "content_truth_verified": false,
+          "fence": 1,
+          "id": "3e67008181a24ee78f9b487680eb0652",
+          "input_pins": {
+            "CLAIM": 1
+          },
+          "instance": "Betty-1",
+          "profile": "internal",
+          "seat": "Betty",
+          "status": "failed",
+          "task": "TASK",
+          "task_revision": 1,
+          "validation": {
+            "readback matches": false
+          }
+        },
+        "records": [
+          {
+            "created_at": 1000.0,
+            "created_by": "Betty-1",
+            "dependencies": {
+              "CLAIM": 1
+            },
+            "id": "ACTION",
+            "kind": "action",
+            "payload": {
+              "arguments": {
+                "target": "effect.txt"
+              },
+              "executor_seat": "Betty",
+              "operation": "local-fixture.v1",
+              "retry_of": {},
+              "retry_reason": "",
+              "side_effect": "local",
+              "state": "failed",
+              "task": "TASK",
+              "task_revision": 1
+            },
+            "revised_at": 1000.0,
+            "revised_by": "Betty-1",
+            "revision": 2,
+            "visibility": [
+              "Betty",
+              "Al"
+            ]
+          },
+          {
+            "created_at": 1000.0,
+            "created_by": "Betty-1",
+            "dependencies": {
+              "CLAIM": 1
+            },
+            "id": "attempt:3e67008181a24ee78f9b487680eb0652",
+            "kind": "attempt",
+            "payload": {
+              "artifact": "Retained fixture failure",
+              "failure": "Retained fixture failure",
+              "method": "local-fixture.v1",
+              "result": "failed",
+              "retry_when": "A new authorized action and current input pins are required; never retry an indeterminate receipt automatically.",
+              "task": "TASK"
+            },
+            "receipt": "3e67008181a24ee78f9b487680eb0652",
+            "revised_at": 1000.0,
+            "revised_by": "Betty-1",
+            "revision": 1,
+            "visibility": [
+              "Betty",
+              "Al"
+            ]
+          }
+        ]
+      },
+      "prev": "sha256:1fe0efc14f16a56866bba3ff2267b750ff15a2c0e7ed403de8888d038ff02f44",
+      "schema": "mplpb-work-v1",
+      "seq": 9,
+      "time": 1000.0,
+      "type": "finish"
+    },
+    {
+      "actor": "host",
+      "id": "0ff31e2bdd6f4987a826ca77f4a194c5",
+      "implementation_sha256": {
+        "__init__.py": "5015f3af15da1efed8d2f32bfb0c42a3d24d7c4fec53865dc96b8361db34a393",
+        "__main__.py": "ba0b01c7c197d8c5650b8660ffd1e4ee2098e4b76f8a002112587db625ebb89c",
+        "answer_router.py": "ba1b1f3fc00710424d5b3118ab08ca560478439cad316b2c9c61d87a05b594e0",
+        "api.py": "707ea30e52860be890c4543c2cb7ab859d57a07ec6543e7d77d62ce8e6a14b9c",
+        "article.py": "141a301a0e3a6b7d076a14cc9639769fb90f25dc33aa01073e692bf5d9b033bb",
+        "byte_audit.py": "cdf24131c1f55c6a9099904705869fcb062c98210befd71f567716a85bc753f9",
+        "candidate_workspace.py": "74fd28037d4c10cfe1164a7fa04ee53de4c0e6be63401e675762a1a7a9249290",
+        "classing.py": "18f1c39174ce93d5042755fd347ababeb03410540b100d2054d36cbea18ea283",
+        "errors.py": "633c7042a803a259e33db177b303dfd1d6ad5bc038f1908a3f70e469a966615a",
+        "event_candidates.py": "8f112257f0543c91962aaedf08d1eb50dea487c2c8240c9945ad648ee9d809ae",
+        "historical_evidence.py": "6df11d05a2f147ae465d639b1f4ecd381436b4757f1ff7e0b6e8f56fbc05e39a",
+        "historical_review.py": "d89c6be6128f252ce26991ab6770392af1e6e72d7212d4e40fb674e3f2dd6636",
+        "historical_verifier.py": "db8837312f845476a18bc33d9492bdc737d1d8b18d2a5812698dd683d7088c1a",
+        "investigation.py": "3cc779874ceec15ced80534faaad95b3929c026daffd462da24fa70f20ca8ed2",
+        "ledger_generations.py": "941a5526eefbac033a4320c0375c01c795708ec45c63b3cb3047edef26b13854",
+        "local_artifacts.py": "4d1259e54ff3923fa402a53bf7353115b71f724f9afd1f875e1109a6784bef56",
+        "mnemosyne.py": "c5901d936100e4edfeac8a4fce5862868b1623b76f2aba33017d0c25c701b43b",
+        "model.py": "5613a66d2b637b26ae900d5966d6680aa86f0eedf02bf80cbb794c42f8e51e74",
+        "pinned_documentary_inspection.py": "487f8a7fa7712603351a37f553e3976e806f4cd1a840b69bd078217f19e021aa",
+        "prose_evidence.py": "8a88fdd1586e7ef22d5e91edbe57c220979502d0a7e7f1060f738b431d811b24",
+        "prose_relations.py": "d2ca7e6aad04adc4cd08dae8683e57af4630a1b9daea2b720e900ddaec722d52",
+        "semantic_triage.py": "bb75ecd3c99f2e2b9aa3259cc0fe67d5d9831125ef3093e76f63f4598b9ecaee",
+        "sorter.py": "0e8eb56604ba34f3eaf5be85f3c0787c3ce40bb2ecf68809c040ca2fff38834e",
+        "sorter_excerpts.py": "66cc245e6781b1fcf748b66bc84ae46baeb67326d001019d8267532702c0463a",
+        "sorter_explorer.py": "56269f976ad89860e123640cc38305ef056e39287e77b684015aca180fb74181",
+        "sorter_suggestions.py": "91d3b618eaba949397caab57263d76b3aa20362e7446cff83c441e6cb0860f61",
+        "sorter_v2.py": "130281428af23ac2790da9a0030f8e62918974ff65b4395c0de79f9094dbade4",
+        "source_mapping.py": "5688b65b4cd392c0da298f2eda5d422a95248dadcbf55984e125f8b54a2c5612",
+        "source_notes.py": "0337b560f4a545eb50570f8781a71dd11c857134a8a66e009a9444d683365ca5",
+        "source_support.py": "a3460d71ca56141ac43f387f093854fc41f286369c7a9f5e6832e77fa38493b9",
+        "store.py": "1f40a999430c80bcc1a907f77ddefe41acd63a7ccdbe48ed2fa9526beb8e2218",
+        "thesaurus.py": "25a07a4bfa46c4cc5ef0d868ad3ee5a7e71e2c7daf485ec93ea0fe699afb454e",
+        "training.py": "bd779f257e13669a3967c16f8c6ad451b55157cd71865f6ae8135f5f3e488085"
+      },
+      "payload": {
+        "grant": {
+          "expires_at": 10000.0,
+          "fence": 2,
+          "instance": "Betty-2",
+          "operations": [
+            "create:task",
+            "revise:task",
+            "create:evidence",
+            "create:claim",
+            "create:action",
+            "create:review",
+            "revise:review",
+            "execute"
+          ],
+          "profile": "internal",
+          "revoked": false,
+          "scopes": [
+            "TASK"
+          ],
+          "share_with": [
+            "Al"
+          ],
+          "token_hash": "3bf1224fdc09b107915cfe01db429083734fe31db59054fff6e3192b008f64aa",
+          "tools": [
+            "local-fixture.v1"
+          ]
+        },
+        "instance": {
+          "continues_work_of": "Betty-1",
+          "ended_at": null,
+          "id": "Betty-2",
+          "model": {
+            "context_policy_hash": "unknown",
+            "name": "software-fixture",
+            "provider": "local-test",
+            "version": "1"
+          },
+          "seat": "Betty",
+          "started_at": 1000.0
+        },
+        "seat": "Betty"
+      },
+      "prev": "sha256:8ef4008ef689746ec71a2f1b442fca6bfc80347c5fd2d53ae442d1256a3ec51f",
+      "schema": "mplpb-work-v1",
+      "seq": 10,
+      "time": 1000.0,
+      "type": "assign"
+    }
+  ]
+}

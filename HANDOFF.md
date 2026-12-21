@@ -4,8 +4,8 @@ Last reviewed: 2026-12-21.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `d353c36e2126878c8a3872e5ea7c1776fc44db9e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `12a80ef3bc09e30fcdcf0f5d1a16a5f32633d0e5bf954cdafb15dbb20bf69929`.
+Base commit: `5692f8729d010eb2eef9475236339d89e90539ca` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `e5e6c204f7c054e713498ddfe5e7dce48327ea5678c65a8116fe67147f9f83f7`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,37 +15,38 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Let’s build that test and use this in mplpb combined search web McPhetridge pings and executable frames
+Do that that then and who made the stamens adding that command would enhance a chat ?
+
+And test cast ho2 I run them with gates
 
 ### Implemented scope
 
-- Al implemented a prospectively frozen citation-or-stop research module under Mitchell’s direction, using public author-page excerpts for Pings, Executable Frames and Uses of Executable Frames; direct paper access limits are retained.
-- Added twelve cases, native Strict/Standard and Strict/Argus execution, exact-value/quote scoring, portable framed/task-only packets, retained raw ledgers/contracts, first misses and reproduction instructions. No native engine rule changed.
-- Linked the module from the research overview and result index, assigned its testing department, prepared generated maps/handoff and a self-contained scoped research ZIP with the shared handoff contract. No pass between cast seats is invented.
-- Reviewed the current-status summary and its128 watched product inputs after the first hosted infrastructure check caught the missing status-review update; first failed run retained beside the correction.
+- Al explicitly owns the evaluator-chosen short-paragraph accuracy ablation; it was not Mitchell’s specific improvement claim. Added a source-scoped attribution note and kept the original paragraph protocol, native results and grader unchanged.
+- Added an open native functional check of actual source recovery, governed report writes and Cast-aligned WorkStore seat permissions/handoffs. Nineteen cases and88 machine observations were declared before execution; no native runtime rule or expected outcome changed.
+- Retained first13/19 with six fixture sharing-grant errors, a V2 pre-case missing-file stop, and separately frozen complete V3 with explicit Betty-to-Al sharing permission and the effective cases file included. Al remained read-only; Outside received no credential.
+- Prepared open fresh-AI Betty execution and Al read-only review ZIPs for Mitchell’s manual relay, with commands first, exact source hashes and ZIP-return requirements. These AI participant steps remain NOT_RUN; no additional AI agents were spawned.
+- Updated current research/result/status navigation, department ownership, documentation classifications and derived Gremlin/handoff records. Private returned chat ZIPs are not republished; only their separately qualified aggregate finding and scorer limitation are noted.
 
 ### Validation recorded
 
-- Protocol, sources, expectations, runner and scorer tests were committed at 9e9f470c220d2c6e397b4b70b12720a78214508f before the first native execution (full correct freeze pin is in run-01/results.json).
-- Native first run: Standard9/12 and Argus9/12; synthetic boundaries9/9 each, public metadata/prose0/3 each, no unsupported positive returns, no execution failures; all24 ledgers unchanged and all12 paired normalized responses/citations agree.
-- Focused suite passed22 tests, including7 new scorer/packet controls and15 existing Argus/Advanced tests. Earlier checkout/setup errors remain separately recorded.
-- Scoped ZIP SHA-256 20560b540b8bd925510ab1b102dccf17b28dd67dc0f1c4cd2ff003ab3e2d0395 and245 member hashes verified. Seven tests passed from fresh extraction; all24 extracted native decisions, grades, diagnostics, corpus pins and answer-code hash maps matched the first run.
-- Unmodified whole documentation audit was attempted; it stops at an omitted historical Themis report in this disk-limited sparse checkout. Full-checkout hosted checks remain required.
-- Published draft#306 and read back the exact d353c36e2126878c8a3872e5ea7c1776fc44db9e ZIP: outer SHA-256 and all245 member hashes match.
-- At first candidate d353c36e2, hosted Repository handoff and Gremlin checks passed in full checkouts. Infrastructure run50787674373 failed on the omitted status-review refresh; native status snapshot review now passes locally for128 watched paths. Corrected-head hosted checks remain separate.
+- V3 at5692f8729d010eb2eef9475236339d89e90539ca matched19/19: source3/3, report gate10/10, Cast software seats6/6; zero execution errors. Positive writes, denied dispatch counts, actual files, native receipts and separate-process recovery are retained.
+- Failed actions stayed failed; an interrupted write and a passed internal receipt with missing readback stayed indeterminate. No automatic repeat was accepted. The first visibility-grant setup failure and missing-file preparation stop remain separate.
+- Focused harness/governance/continuity suite passed61 tests after permitting its localhost HTTP socket; the first restricted run had one PermissionError and is retained. Three harness controls also passed from the fresh source extraction.
+- Betty and Al ZIPs each verified126 source/instruction member hashes. Actual native execution from the freshly extracted Betty source kit matched all19 source-run observation maps; archive-replay evidence and qualification are retained.
+- The native128-input current-status review passed. Whole documentation audit was attempted and stops on an omitted historical Themis report in this sparse checkout; classification membership and affected files are checked separately. Unmodified full-checkout hosted checks remain required.
 
 ### Limitations and blocked checks
 
-- Three supported public questions remained unanswered. They are coverage failures and were neither patched nor regraded. Argus adds no observed answer gain on this set.
-- Visible author-directed development cases, not blinded or independent; deterministic paired observations, not24 independent samples. The public method application remains distinct from this new native experiment.
-- Fresh framed/task-only model trials remain NOT_RUN. Packets expose final record states rather than interactive source mutations; the scorer accepts bounded exact values/quotes rather than serving as a general semantic judge. No hidden reasoning, causal frame induction, speed advantage, independent review or deployment is established.
-- Google/DuckDuckGo challenges, unrelated Bing results and direct-paper403 responses prevented a full-text web review. Public bibliography excerpts and exact source scope are retained. Private supplied notes/conversation are not published.
-- Local inventory/map preparation uses the previously retained base hashes only for omitted unchanged sparse files; unmodified full-checkout CI must verify the candidate. Scoped archive testing is not full-product release qualification.
+- This is an open same-author native functional check with software seats and fresh local Python processes, not a fresh independent multi-session AI Cast run or model-accuracy comparison. The actual Betty-to-Al AI exercise is prepared and NOT_RUN.
+- The test covers these19 authored trajectories and registered local effect adapters. It does not establish OS-wide confinement, external-world truth, provider-attested identities, universal prompt benefits or whole-package superiority.
+- V1 had six setup execution errors and V2 did not reach any case. V2’s console error is retained as a preparation summary rather than a contemporaneous full stderr file. No old score or failure was relabelled.
+- The earlier user-returned paragraph pair retains frozen10/12 and11/12 grades; posthoc content inspection found both supported on12/12. The original exact-answer-length grader has not been silently repaired.
+- Disk-limited sparse checkout cannot run complete local source inventory/audit. Derived map/handoff preparation uses retained base hashes only for omitted unchanged files; hosted native full-checkout checks must confirm this new candidate. Scoped archive tests are not deployment qualification.
 
 ### Next steps
 
-- Retain first results and review the exact draft with its source/ZIP pins. A future general coverage repair needs a separate failure-class proposal and new freeze; do not alter this run.
-- Acquire real fresh-context responses with exposure/provenance records before claiming behavioral comparisons; preserve the task-only response-contract limitation. Repository merge and live release remain separate.
+- Review the open native results and attribution at this exact draft head. Preserve original reports, versions and all failures; do not infer a release or deployment from source publication.
+- For actual fresh AI Cast use, give the Betty execution kit to Betty first; relay its returned ZIP plus the Al kit to a fresh Al chat. Keep M’s authorization/relay and Outside’s private sounding-board role distinct. Retain returned first artifacts and actual model/tool/exposure declarations.
 
 ## Use this ZIP in your repository
 

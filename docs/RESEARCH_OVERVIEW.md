@@ -32,6 +32,8 @@ Reconsideration does not rewrite the earlier outcome.
 
 [Pings and executable frames: a citation-or-stop experiment](../evaluation/constraint-frame-probe/README.md) retains a prospective twelve-case probe, native Standard/Argus results, public-paper coverage misses and separate NOT_RUN chat conditions.
 
+[Open Cast-and-gates functional check](../evaluation/open-cast-gates/README.md) exercises native source recovery, failed/uncertain-state retention and governed local writes with Cast-aligned software seats. The attribution note distinguishes Al’s paragraph hypothesis from Mitchell’s functional claims; fresh AI Cast execution remains separate.
+
 ## Research goals
 
 1. **Make outcomes traceable.** Bind each tested claim to its criteria, source

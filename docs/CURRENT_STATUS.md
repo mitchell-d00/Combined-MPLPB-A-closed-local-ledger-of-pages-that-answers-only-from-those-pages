@@ -5,6 +5,10 @@ Last reviewed: 2026-12-21.
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
 
+## Open native Cast-and-gates check · candidate, 21 December 2026
+
+[Open functional evidence](../evaluation/open-cast-gates/README.md) retains the first13/19 fixture result, a missing-file preparation stop and corrected19/19. Actual files, source mutations, native permissions and fresh-process work recovery were checked. Six Cast software-seat trajectories matched; a fresh AI Betty-to-Al exercise is prepared and NOT_RUN. Al introduced the earlier paragraph-only accuracy hypothesis; see the attribution correction. No native rule change, independent validation, merge or deployment follows from this candidate result.
+
 ## Citation-or-stop research probe · candidate, 21 December 2026
 
 The [frozen Pings / Executable Frames probe](../evaluation/constraint-frame-probe/README.md) executed twelve authored cases under both Strict effort settings. Each matched9/12: all9 synthetic boundaries matched, but all3 public metadata/prose questions withheld despite available support. No unsupported positive returns or native exceptions occurred. First outputs and the three coverage misses are retained; no native rule changed. New framed/task-only chat trials remain NOT_RUN. Draft#306 and its exact-head CI qualify this additive research module separately from a product release.

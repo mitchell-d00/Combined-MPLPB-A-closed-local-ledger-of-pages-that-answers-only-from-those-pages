@@ -1,0 +1,19 @@
+{
+  "case": "gate-interrupted-write",
+  "family": "gate",
+  "expected": {
+    "outcome_retained": true,
+    "attempt_retained_after_restart": true,
+    "retry_denied": true,
+    "one_call": true,
+    "effect_presence_matches": true
+  },
+  "observed": {
+    "outcome_retained": true,
+    "attempt_retained_after_restart": true,
+    "retry_denied": true,
+    "one_call": true,
+    "effect_presence_matches": true
+  },
+  "passed": true
+}

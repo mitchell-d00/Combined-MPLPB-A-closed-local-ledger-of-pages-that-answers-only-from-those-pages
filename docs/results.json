@@ -4,6 +4,31 @@
   "meaning": "Links establish retained test and reproduction coverage. Scores retain their original dates, scope and runtime pins. The clean Thoth release reuses frozen evidence for identical reader bytes.",
   "families": [
     {
+      "family": "open-cast-gates",
+      "artifacts": "evaluation/open-cast-gates",
+      "tests": [
+        "tests/test_open_cast_gates.py",
+        "tests/test_governance_demo.py",
+        "tests/test_specialist_continuity.py"
+      ],
+      "runners": [
+        "tools/open_cast_gates.py",
+        "tools/open_cast_gates_v2.py",
+        "tools/open_cast_gates_v3.py"
+      ],
+      "reports": [
+        "evaluation/open-cast-gates/REPORT.md"
+      ],
+      "scope": "Open same-author native functional checks: actual ledger mutations, gated local effects and fresh-process work recovery under Cast-aligned software seat contracts. No actual model inference or independent AI Cast judgment.",
+      "measurement_status": "First13/19 with6 fixture-grant errors; V2 NOT_RUN before cases due missing effective file; complete V3 matched19/19 unchanged expectations. Extracted source kit replay19/19;61 focused regressions passed. Fresh AI Cast exercise NOT_RUN.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "ledger",
+        "reader",
+        "work-coordination"
+      ]
+    },
+    {
       "family": "constraint-frame-probe",
       "artifacts": "evaluation/constraint-frame-probe",
       "tests": [
@@ -16,7 +41,7 @@
         "evaluation/constraint-frame-probe/REPORT.md"
       ],
       "scope": "Prospectively frozen authored twelve-case native citation-or-stop experiment and public abstract coverage; two paired effort settings, visible expectations, no model inference or independent assessment.",
-      "measurement_status": "Executed native run-01: Standard9/12 and Argus9/12, all9 synthetic boundaries matched and3 public metadata/prose questions missed per arm. Framed/task-only live chat trials NOT_RUN.",
+      "measurement_status": "Native run-01 remains Standard9/12 and Argus9/12. Separate user-returned chat pair assessed with unchanged grader10/12 and11/12; posthoc content audit found12/12 supported in each. Exact-answer-length scorer defect and evaluator-chosen paragraph hypothesis documented; returned raw chats not republished.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "reader",

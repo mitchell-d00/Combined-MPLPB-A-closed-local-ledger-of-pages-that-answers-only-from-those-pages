@@ -1,5 +1,7 @@
 # Results and their tests
 
+[Open Cast-and-gates](../evaluation/open-cast-gates/REPORT.md): first13/19 with six sharing-grant fixture errors, a separate missing-file stop, then corrected19/19 with identical expectations and unchanged native rules. Source3/3, report gate10/10, Cast software seats6/6; fresh AI Cast exercise NOT_RUN. All61 focused regressions passed after permitting the localhost socket check. The nineteen-case source kit also replayed from extraction.
+
 [Citation-or-stop frame probe](../evaluation/constraint-frame-probe/REPORT.md): each native effort matched 9/12; all nine synthetic boundaries matched, all three public metadata/prose answers withheld despite support. No false supported returns; new framed/task-only chat trials remain NOT_RUN.
 
 [Executed MPLPB-only comparison and separate NOT_RUN arms](MPLPB_SOLO_AND_COMPARISON_STATUS.md): historical native suite/probes, operator attribution, current native34 crosswalk and original research requirements keep their own scopes.

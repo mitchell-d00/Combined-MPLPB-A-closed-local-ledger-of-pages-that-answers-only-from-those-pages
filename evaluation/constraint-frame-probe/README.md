@@ -34,7 +34,7 @@ For a new behavioral trial, give one packet to a fresh context and retain the
 entire response, provider/model, condition, context/exposure details and actual
 tool use before scoring. The [frozen protocol](PROTOCOL.md) specifies the comparison
 limits. Native runs, offline grading and fresh chat trials carry separate statuses;
-the latter are currently **NOT_RUN**. No API key is required for packet export.
+fresh model trials are not initiated by this runner. No API key is required for packet export.
 
 Correct refusal and conflict stops are successful outcomes when their cases require
 them. A missed supported answer remains a coverage failure. This module measures
@@ -44,3 +44,5 @@ that a source quotation proves a deployment occurred.
 References: [Pings](https://philpapers.org/rec/MCPPCP), [Executable Frames](https://philpapers.org/rec/MCPEFR), and [Uses of Executable Frames](https://philpapers.org/rec/MCPUOE). The accessed wording is retained with source scope in `sources.json`.
 
 Packet limit: chat exports present each final record state, not the native write/revision sequence or a multi-turn repeat. Fresh sequential-handoff experiments need their own freeze. The exact-value/quote scorer is deliberately narrow and is not an independent semantic assessor.
+
+[Attribution and scope correction](../open-cast-gates/ATTRIBUTION.md): Al wrote the extra paragraph and chose its accuracy ablation; it was not a specific improvement claim supplied by Mitchell. A separately assessed user-returned pair scored10/12 and11/12 under the unchanged exact-length grader; posthoc content inspection found both sets supported on all12. The raw user returns are retained separately and are not republished here. The apparent one-point difference is an answer-length artifact. See the [open functional Cast-and-gates check](../open-cast-gates/README.md) for actual native effects and permissions.
