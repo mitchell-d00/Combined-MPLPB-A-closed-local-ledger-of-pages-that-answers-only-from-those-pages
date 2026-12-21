@@ -160,20 +160,16 @@ passages with its answer. [Adding documents and inspecting citations](docs/MPLPB
 
 **Current record · 21 December 2026.** [Current evidence guide](docs/research/evidence-consolidation/README.md) · [64-configuration native round](evaluation/composed-boundaries-02/README.md) · [Live continuity and completed cleanup](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/docs/testing/workspace-continuity-20261221/README.md) · [Nabu evidence page](https://nabu-observation-index.games-inc-5395.chatgpt.site/observations/2026-12-21-continuity/). The same 64 authored native configurations passed on Python 3.8/3.10/3.12 on one Linux host; the live same-chat recovery/cleanup case has a separate operating receipt. Historical grades and the seven remaining comparison questions keep their scopes.
 
-
 > **Reviewing the whole system?** Start with [Nabu’s full catalog](https://nabu-observation-index.games-inc-5395.chatgpt.site/), then [MPLPB’s project entry](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/) and the [review guide](docs/SYSTEM_REVIEW.md). Nabu is the catalog; MPLPB is one project in it; the ledger is one MPLPB component. Report intent, path/help coverage and scoring criteria. Ordinary use needs only your chosen path.
 
-Complete answers cover the obligations the reader checked. Partial answers leave
-named parts unresolved. Conflicts preserve competing source claims. Refusals can
-mean missing evidence **or a reader limitation**; inspect the source when it matters.
+Complete answers cover the obligations the reader checked. Partial answers leave named parts unresolved. Conflicts preserve competing source claims. Refusals can mean missing evidence **or a reader limitation**; inspect the source when it matters.
 
 Experimental results apply to their tested cases. Detailed measurements, version
 pins and remaining misses live in the [Test Index](docs/TEST_INDEX.md), [standalone34 native contracts](docs/NATIVE_ACCEPTANCE_34_CROSSWALK.md), the
 authoritative test inventory, and its linked reports. Human onboarding execution
 is still **NOT_RUN**. [Current technical status](docs/CURRENT_STATUS.md) · [Executed native tests and comparison status](docs/MPLPB_SOLO_AND_COMPARISON_STATUS.md)
 
-For integration and review: [MCP](docs/MCP_AGENT.md),
-[browser helper](docs/FREE_PUBLIC_HELPER.md), [reference corpus](reference_corpus/README.md),
+For integration and review: [MCP](docs/MCP_AGENT.md), [browser helper](docs/FREE_PUBLIC_HELPER.md), [reference corpus](reference_corpus/README.md),
 [architecture](docs/PACKAGE_GUIDE.md), and [full technical reading guide](README-TECHNICAL.md).
 Implementation files, commands and retained evidence remain at their existing paths.
 

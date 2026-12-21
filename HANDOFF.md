@@ -4,8 +4,8 @@ Last reviewed: 2026-12-21.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `3fd43f03133ceb9a384c39c4e5a93a6bace3d31c` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `4ed5454e61ef9055367f1f238ca5957758f75e4103bed6e7a4992419fcf608dd`.
+Base commit: `78d8edb1b532a07877f10d9e5d51c9b0c0b30f2e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `d0a99b9162e37276ad645f0180abcde69b4995b3115cbb7b92e02a9428ebaee2`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -30,6 +30,8 @@ Very good make sure documentation Readme etc is caught up make sure nabu is caug
 - Cast tools/check_cast_loop.py passed index/scope checks (one cycle,one study), with no inferred participant execution. All three repository diffs passed whitespace checks.
 - Current-status freshness passed with128 watched files. Changed current guides explicitly reviewed2026-12-21; metadata retains historic classifications and dates.
 - Full local documentation audit stopped at unchanged omitted sparse baseline docs/clio/audits/themis-inventory-coverage-01/REPORT.md. Full-checkout hosted checks are required before merge; no local complete-audit pass is claimed.
+- First hosted source78d8edb1b532a07877f10d9e5d51c9b0c0b30f2e hit the existing README fewer-than180-lines rule (182 lines). Retained the original pushed packet and CI outputs, tightened only paragraph wrapping/extra blank space to178 lines, and submitted a separate correction. No checker threshold or historical grade changed.
+- Local quickstart length check now178 lines. Full local infrastructure check is still limited by omitted unchanged asset parts; seven small supporting files were restored from exact HEAD without edits. Hosted full-checkout infrastructure and regression jobs remain the qualification route.
 
 ### Limitations and blocked checks
 
