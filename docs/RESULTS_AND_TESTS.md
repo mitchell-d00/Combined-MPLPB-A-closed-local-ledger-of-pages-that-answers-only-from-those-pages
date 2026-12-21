@@ -1,5 +1,7 @@
 # Results and their tests
 
+[Completed workspace continuity and cleanup](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/docs/testing/workspace-continuity-20261221/README.md): four published duplicate worktrees removed after byte/status checks; 3,901,771,776 bytes more volume space and counts for 869 workspace paths. This is a continuing-chat operating case with context and records available together; it is separate from the native matrix and matched AI comparisons.
+
 [Composed native boundary round 02](../evaluation/composed-boundaries-02/README.md) passed its 64 authored configurations on Python 3.8/3.10/3.12 on this host. It crosses file/source/task/credential changes, preserving historical execution while checking current readiness. Zero recovery adapters ran and audits stayed unchanged during 642 reads. This is native module qualification, not a fresh AI comparison or human/device study; first setup failures and workspace-continuity observations are retained.
 
 [Evidence consolidation and 28 October–21 December timeline](research/evidence-consolidation/README.md) maps existing findings and specific unanswered questions before another study.

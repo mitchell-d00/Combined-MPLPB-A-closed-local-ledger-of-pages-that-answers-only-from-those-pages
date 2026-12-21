@@ -1,0 +1,231 @@
+{
+  "schema": "mplpb-repository-inventory-v1",
+  "source_commit": "3fd43f03133ceb9a384c39c4e5a93a6bace3d31c",
+  "source_tree": "66647c5f635b8015b2bfa22f89fef528948ac5fa",
+  "counting_policy": "Tracked Git blob paths and blob bytes; archives count once without expansion; excludes Git history, untracked/generated local files and external Nabu projects.",
+  "route_policy": "Explicit scope selectors, not required reading lists or separate packages. Routes overlap; never add route totals.",
+  "scope_definition_sha256": "8745c1fee2655e7140ff85f0f29770474b8f5d5d0309d6df21fc27925ad518bb",
+  "total_files": 79962,
+  "total_bytes": 3714228448,
+  "core_packages": {
+    "files": 108,
+    "bytes": 1374544
+  },
+  "tracked_zip_archives": {
+    "files": 228,
+    "bytes": 660380830
+  },
+  "top_level": {
+    "(root files)": {
+      "files": 18,
+      "bytes": 276219
+    },
+    ".github": {
+      "files": 24,
+      "bytes": 94237
+    },
+    ".well-known": {
+      "files": 12,
+      "bytes": 238238
+    },
+    "assets": {
+      "files": 57,
+      "bytes": 3072664
+    },
+    "browser": {
+      "files": 9,
+      "bytes": 90484
+    },
+    "crawler": {
+      "files": 5,
+      "bytes": 22614
+    },
+    "docs": {
+      "files": 455,
+      "bytes": 109071085
+    },
+    "evaluation": {
+      "files": 77042,
+      "bytes": 3131045536
+    },
+    "examples": {
+      "files": 149,
+      "bytes": 598254
+    },
+    "handoff": {
+      "files": 892,
+      "bytes": 413001766
+    },
+    "killtest": {
+      "files": 20,
+      "bytes": 194817
+    },
+    "legal": {
+      "files": 1,
+      "bytes": 2505
+    },
+    "mplpb_answers": {
+      "files": 63,
+      "bytes": 750562
+    },
+    "mplpb_combined": {
+      "files": 12,
+      "bytes": 122159
+    },
+    "mplpb_work": {
+      "files": 33,
+      "bytes": 501823
+    },
+    "papers": {
+      "files": 77,
+      "bytes": 36382154
+    },
+    "parts": {
+      "files": 364,
+      "bytes": 2290487
+    },
+    "reference_corpus": {
+      "files": 5,
+      "bytes": 89487
+    },
+    "resources": {
+      "files": 89,
+      "bytes": 12223689
+    },
+    "test_tools": {
+      "files": 29,
+      "bytes": 203526
+    },
+    "tests": {
+      "files": 262,
+      "bytes": 1526405
+    },
+    "tools": {
+      "files": 341,
+      "bytes": 2373620
+    },
+    "training": {
+      "files": 3,
+      "bytes": 56117
+    }
+  },
+  "routes": [
+    {
+      "id": "nabu",
+      "label": "Nabu — explore the catalog and record",
+      "entry": "https://nabu-observation-index.games-inc-5395.chatgpt.site/",
+      "prefixes": [
+        ".well-known/",
+        "docs/imp/",
+        "docs/gremlin/",
+        "docs/chronos/",
+        "handoff/"
+      ],
+      "files": [
+        "README.md",
+        "docs/SYSTEM_REVIEW.md",
+        "docs/COMPONENT_MAP.md",
+        "docs/PACKAGE_GUIDE.md",
+        "docs/REPOSITORY_MAP.md",
+        "CONTENTS",
+        "docs/PUBLIC_DESCRIPTION.md",
+        "docs/USER_COMFORT_MAP.md",
+        "docs/CHARON.md",
+        "docs/TEAMBUILDING.md"
+      ],
+      "file_count": 942,
+      "bytes": 413936385
+    },
+    {
+      "id": "shamash",
+      "label": "Shamash — use the ledger and reader",
+      "entry": "docs/MPLPB.md",
+      "prefixes": [
+        "mplpb_answers/",
+        "mplpb_combined/",
+        "mplpb_work/",
+        "browser/",
+        "resources/"
+      ],
+      "files": [
+        "README.md",
+        "docs/SYSTEM_REVIEW.md",
+        "docs/COMPONENT_MAP.md",
+        "docs/PACKAGE_GUIDE.md",
+        "docs/REPOSITORY_MAP.md",
+        "index.html",
+        "launch.py",
+        "Launch_MPLPB.sh",
+        "Launch_MPLPB.bat",
+        "JAVASCRIPT-API.md",
+        "docs/MPLPB.md",
+        "docs/INSTALLATION.md",
+        "docs/USER_BUILT_COLLECTIONS.md",
+        "docs/PAGE_RETRIEVAL.md",
+        "docs/CONVERSATION_REWRITE.md",
+        "docs/CHAT_WORKFLOW.md"
+      ],
+      "file_count": 222,
+      "bytes": 13994260
+    },
+    {
+      "id": "enki",
+      "label": "Enki — build, test and inspect evidence",
+      "entry": "docs/EXPERIMENTAL_LAB.md",
+      "prefixes": [
+        "tools/",
+        "test_tools/",
+        "tests/",
+        "evaluation/",
+        "killtest/",
+        ".github/",
+        "examples/"
+      ],
+      "files": [
+        "README.md",
+        "docs/SYSTEM_REVIEW.md",
+        "docs/COMPONENT_MAP.md",
+        "docs/PACKAGE_GUIDE.md",
+        "docs/REPOSITORY_MAP.md",
+        "pyproject.toml",
+        "docs/EXPERIMENTAL_LAB.md",
+        "docs/DEVELOPER_QUICKSTART.md",
+        "docs/TESTING_APPARATUS.md",
+        "docs/RESULTS_AND_TESTS.md",
+        "docs/NATIVE_ACCEPTANCE_34.md",
+        "docs/NATIVE_ACCEPTANCE_34_CROSSWALK.md"
+      ],
+      "file_count": 77879,
+      "bytes": 3136265578
+    },
+    {
+      "id": "nisaba",
+      "label": "Nisaba — understand the method and research",
+      "entry": "docs/research/mcphetridge-method/README.md",
+      "prefixes": [
+        "papers/",
+        "docs/research/",
+        "docs/papers/",
+        "docs/paper/",
+        "training/"
+      ],
+      "files": [
+        "README.md",
+        "docs/SYSTEM_REVIEW.md",
+        "docs/COMPONENT_MAP.md",
+        "docs/PACKAGE_GUIDE.md",
+        "docs/REPOSITORY_MAP.md",
+        "docs/RESEARCH_OVERVIEW.md",
+        "docs/COMBINED_MPLPB.md",
+        "docs/PROCEDURAL_CONSTRAINTS.md",
+        "docs/RESPONSIBILITY_BOUNDARIES.md",
+        "docs/TEAMBUILDING.md",
+        "handoff/M_MODULARITY_IS_THE_PRODUCT.md"
+      ],
+      "file_count": 231,
+      "bytes": 130004516
+    }
+  ],
+  "route_union_files": 79257,
+  "outside_declared_route_scopes": 705
+}

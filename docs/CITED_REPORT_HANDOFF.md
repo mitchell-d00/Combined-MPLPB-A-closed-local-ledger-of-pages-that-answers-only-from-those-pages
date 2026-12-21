@@ -3,8 +3,8 @@
 Last reviewed: 2026-12-21.
 
 Package role: an opt-in cited-report host adapter, composed with the native
-WorkStore and Strict-backed report gate. It is candidate source, not a deployed
-product change or a replacement for other local-artifact/readiness components.
+WorkStore and Strict-backed report gate. It is merged opt-in source; deployment or adoption by a particular host has its
+own receipt. Existing local-artifact/readiness components keep their scope.
 
 `tools.report_handoff.report_handoff(store, host_authority, seat_credential, output)`
 returns the seat-filtered work view plus current report checks. The host provides
@@ -43,3 +43,7 @@ All arms use MPLPB-produced records; task-only omits added Cast entry discipline
 MPLPB provides continuity, while Cast organizes turns and responsibilities.
 Earlier source-changing repair/review evidence already exists. Original grades
 and first failures remain unchanged. [Evidence consolidation and 28 October–21 December timeline](research/evidence-consolidation/README.md) maps existing findings and specific unanswered questions before another study.
+
+## Merged source and later native qualification
+
+The source adapter merged with [PR306](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/306); [PR307](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/307) adds the 64-configuration combined-boundary qualification on already-supported runtimes. The frozen first capsules and old raw WorkStore semantics remain unchanged. [Current research guide](research/evidence-consolidation/README.md).

@@ -1,6 +1,6 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-19.
+Last reviewed: 2026-12-21.
 
 Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries. Each entry keeps its own literal description, retained evidence, and independent entry point. You direct which pieces to include; the original research system is one instance, not a requirement.
 
@@ -157,6 +157,9 @@ identifier, revision hash and text coordinates. The browser shows supporting
 passages with its answer. [Adding documents and inspecting citations](docs/MPLPB.md)
 
 ## Limitations and evidence
+
+**Current record · 21 December 2026.** [Current evidence guide](docs/research/evidence-consolidation/README.md) · [64-configuration native round](evaluation/composed-boundaries-02/README.md) · [Live continuity and completed cleanup](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/docs/testing/workspace-continuity-20261221/README.md) · [Nabu evidence page](https://nabu-observation-index.games-inc-5395.chatgpt.site/observations/2026-12-21-continuity/). The same 64 authored native configurations passed on Python 3.8/3.10/3.12 on one Linux host; the live same-chat recovery/cleanup case has a separate operating receipt. Historical grades and the seven remaining comparison questions keep their scopes.
+
 
 > **Reviewing the whole system?** Start with [Nabu’s full catalog](https://nabu-observation-index.games-inc-5395.chatgpt.site/), then [MPLPB’s project entry](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/mplpb/) and the [review guide](docs/SYSTEM_REVIEW.md). Nabu is the catalog; MPLPB is one project in it; the ledger is one MPLPB component. Report intent, path/help coverage and scoring criteria. Ordinary use needs only your chosen path.
 
