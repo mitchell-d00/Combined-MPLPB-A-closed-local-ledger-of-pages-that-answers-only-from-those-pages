@@ -4,6 +4,28 @@
   "meaning": "Links establish retained test and reproduction coverage. Scores retain their original dates, scope and runtime pins. The clean Thoth release reuses frozen evidence for identical reader bytes.",
   "families": [
     {
+      "family": "composed-boundaries-02",
+      "artifacts": "evaluation/composed-boundaries-02",
+      "tests": [
+        "tools/composed_boundaries_02.py"
+      ],
+      "runners": [
+        "tools/composed_boundaries_02.py"
+      ],
+      "reports": [
+        "evaluation/composed-boundaries-02/REPORT.md",
+        "evaluation/composed-boundaries-02/run-receipt.json"
+      ],
+      "scope": "Same-host strict native composition: current artifacts, source lifecycle, task revisions and successor credentials. Programmed fixtures, zero AI calls; configurations/runtimes/checkpoints are dependent.",
+      "measurement_status": "First 64/64 configurations on each Python 3.8.20, 3.10.22 and 3.12.14; each has 4/4 valid-ready and 56/56 required-withhold combined-change controls plus 4/4 recovery-authority denials. Across 642 recovery reads, zero adapter attempts or audit changes. No runtime rule change. Machine timing only, no causal labor or AI benefit. Archive qualification separately recorded.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "work-coordination",
+        "ledger",
+        "reader"
+      ]
+    },
+    {
       "family": "portable-handoff-01",
       "artifacts": "evaluation/portable-handoff-01",
       "tests": [

@@ -1,0 +1,56 @@
+{
+  "schema": "composed-boundaries-02-receipt-v1",
+  "protocol_freeze": "6006f8147135ae5fa64dee1f5a5dfe7d69168c83",
+  "harness_freeze": "d93efaf7012fbe7167a1aa69002d090e2f409130",
+  "native_source": "7f07f59d85d4d5b4602a5861358f5702be81350e",
+  "mode": "strict; existing CitedReportGate calls answer_query default strict; internal source profile; Argus not varied",
+  "first_matrix_exit_codes": {
+    "python38": 0,
+    "python310": 0,
+    "python312": 0
+  },
+  "runtimes": [
+    {
+      "python": "3.8.20",
+      "configurations": 64,
+      "passed": 64,
+      "combined_change_ready_controls": 4,
+      "combined_change_withhold_controls": 56,
+      "recovery_processes": 214,
+      "recovery_adapter_attempts": 0,
+      "audit_changed_during_recovery": 0,
+      "elapsed_seconds": 63.942574816999695,
+      "initial_report_writes": 60
+    },
+    {
+      "python": "3.10.22",
+      "configurations": 64,
+      "passed": 64,
+      "combined_change_ready_controls": 4,
+      "combined_change_withhold_controls": 56,
+      "recovery_processes": 214,
+      "recovery_adapter_attempts": 0,
+      "audit_changed_during_recovery": 0,
+      "elapsed_seconds": 72.56495106199873,
+      "initial_report_writes": 60
+    },
+    {
+      "python": "3.12.14",
+      "configurations": 64,
+      "passed": 64,
+      "combined_change_ready_controls": 4,
+      "combined_change_withhold_controls": 56,
+      "recovery_processes": 214,
+      "recovery_adapter_attempts": 0,
+      "audit_changed_during_recovery": 0,
+      "elapsed_seconds": 21.436547534001875,
+      "initial_report_writes": 60
+    }
+  ],
+  "new_ai_participants": 0,
+  "study_subjects": "Authored configurations; repeated runtimes/checkpoints are dependent",
+  "independent_review": false,
+  "current_native_runtime_changed": false,
+  "posthoc_rubric_amended": false,
+  "continuity_observation": "WORKSPACE_CONTINUITY.md; prior chat context plus file records; no context reset"
+}

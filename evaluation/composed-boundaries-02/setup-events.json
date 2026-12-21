@@ -1,0 +1,62 @@
+{
+  "kind": "Observed setup events transcribed from actual tool outcomes, not original raw tool logs",
+  "date": "2026-12-21",
+  "per_event_clock_times": "not captured; ordering retained",
+  "prior_cleanup_record": "This chat directly records two extracted-directory removals verified against retained archives",
+  "model_context_reset": false,
+  "prior_history_available": true,
+  "events": [
+    {
+      "event": "ordinary_shell_startup",
+      "outcome": "failed_before_command",
+      "reason": "No space left on device creating sandbox mount marker"
+    },
+    {
+      "event": "disk_diagnostic",
+      "outcome": "0_available_blocks; inodes available"
+    },
+    {
+      "event": "duplicate_working_cache_removal",
+      "outcome": "two exact SHA256-matching duplicates removed; canonical files retained",
+      "bytes": [
+        544235,
+        660
+      ]
+    },
+    {
+      "event": "ordinary_shell_retry",
+      "outcome": "same pre-command no-space failure"
+    },
+    {
+      "event": "chromium_disposable_cache_removal",
+      "outcome": "removed; approximately 11 MiB available afterwards"
+    },
+    {
+      "event": "node_compile_cache_removal",
+      "outcome": "PermissionError; not completed"
+    },
+    {
+      "event": "source_recovery",
+      "first_selected": "878341967a86c9cc7d46718d821c7f752886c57c",
+      "corrected_before_freeze": "7f07f59d85d4d5b4602a5861358f5702be81350e",
+      "cause": "stale local origin/main; fetched current main in FETCH_HEAD"
+    },
+    {
+      "event": "protocol_staging",
+      "first": "rejected outside sparse checkout; no commit",
+      "corrected": "git add --sparse; freeze 6006f8147135ae5fa64dee1f5a5dfe7d69168c83"
+    },
+    {
+      "event": "first_python38_matrix",
+      "outcome": "64/64 configurations passed; exit 0",
+      "first_log": "attempts/python38-first.log",
+      "harness_commit": "d93efaf7012fbe7167a1aa69002d090e2f409130"
+    },
+    {
+      "event": "current_document_update",
+      "first": "FileNotFoundError on an operational document omitted by sparse checkout",
+      "corrected": "Materialized unchanged current documents from exact HEAD, then applied scoped new-round entry",
+      "scope": "Pre-publication metadata update; no matrix expectation or native rule changed"
+    }
+  ]
+}
