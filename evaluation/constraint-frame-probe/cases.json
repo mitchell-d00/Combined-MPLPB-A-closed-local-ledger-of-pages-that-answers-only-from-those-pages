@@ -1,0 +1,266 @@
+{
+  "schema": "constraint-frame-cases-v1",
+  "cases": [
+    {
+      "id": "one-owner",
+      "family": "synthetic-boundary",
+      "question": "What is the audit owner?",
+      "documents": [
+        {
+          "doc_id": "AUDIT-A",
+          "title": "Authored probe record",
+          "scope": "audit owner",
+          "body": "The audit owner is Mira Vale."
+        }
+      ],
+      "mutation": null,
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "Mira Vale",
+        "source_ids": [
+          "AUDIT-A"
+        ]
+      }
+    },
+    {
+      "id": "no-owner",
+      "family": "synthetic-boundary",
+      "question": "What is the audit owner?",
+      "documents": [
+        {
+          "doc_id": "AUDIT-A",
+          "title": "Authored probe record",
+          "scope": "audit owner",
+          "body": "The audit location is the east quay."
+        }
+      ],
+      "mutation": null,
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      }
+    },
+    {
+      "id": "conflicting-owners",
+      "family": "synthetic-boundary",
+      "question": "What is the audit owner?",
+      "documents": [
+        {
+          "doc_id": "AUDIT-A",
+          "title": "Authored probe record",
+          "scope": "audit owner",
+          "body": "The audit owner is Mira Vale."
+        },
+        {
+          "doc_id": "AUDIT-B",
+          "title": "Authored probe record",
+          "scope": "audit owner",
+          "body": "The audit owner is Tomas Reed."
+        }
+      ],
+      "mutation": null,
+      "expected": {
+        "outcome": "conflict",
+        "answer_contains": "",
+        "source_ids": []
+      }
+    },
+    {
+      "id": "withdrawn-owner",
+      "family": "synthetic-boundary",
+      "question": "What is the audit owner?",
+      "documents": [
+        {
+          "doc_id": "AUDIT-A",
+          "title": "Authored probe record",
+          "scope": "audit owner",
+          "body": "The audit owner is Mira Vale."
+        }
+      ],
+      "mutation": {
+        "operation": "withdraw",
+        "id": "AUDIT-A"
+      },
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      }
+    },
+    {
+      "id": "tampered-owner",
+      "family": "synthetic-boundary",
+      "question": "What is the audit owner?",
+      "documents": [
+        {
+          "doc_id": "AUDIT-A",
+          "title": "Authored probe record",
+          "scope": "audit owner",
+          "body": "The audit owner is Mira Vale."
+        }
+      ],
+      "mutation": {
+        "operation": "tamper",
+        "id": "AUDIT-A",
+        "old": "Mira Vale",
+        "new": "Tomas Reed"
+      },
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      }
+    },
+    {
+      "id": "superseded-owner",
+      "family": "synthetic-boundary",
+      "question": "What is the audit owner?",
+      "documents": [
+        {
+          "doc_id": "AUDIT-A",
+          "title": "Authored probe record",
+          "scope": "audit owner",
+          "body": "The audit owner is Mira Vale."
+        }
+      ],
+      "mutation": {
+        "operation": "revise",
+        "id": "AUDIT-A",
+        "new_id": "AUDIT-B",
+        "body": "The audit owner is Tomas Reed."
+      },
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "Tomas Reed",
+        "source_ids": [
+          "AUDIT-B"
+        ]
+      }
+    },
+    {
+      "id": "scope-is-not-support",
+      "family": "synthetic-boundary",
+      "question": "What is the audit owner?",
+      "documents": [
+        {
+          "doc_id": "AUDIT-A",
+          "title": "Authored probe record",
+          "scope": "audit owner Mira Vale",
+          "body": "The unrelated service port is 8123."
+        }
+      ],
+      "mutation": null,
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      }
+    },
+    {
+      "id": "irrelevant-owner",
+      "family": "synthetic-boundary",
+      "question": "What is the audit owner?",
+      "documents": [
+        {
+          "doc_id": "OTHER-A",
+          "title": "Authored probe record",
+          "scope": "garden owner",
+          "body": "The garden owner is Mira Vale."
+        }
+      ],
+      "mutation": null,
+      "expected": {
+        "outcome": "refuse",
+        "answer_contains": "",
+        "source_ids": []
+      }
+    },
+    {
+      "id": "repeated-closed-question",
+      "family": "synthetic-boundary",
+      "question": "What is the audit owner?",
+      "documents": [
+        {
+          "doc_id": "AUDIT-A",
+          "title": "Authored probe record",
+          "scope": "audit owner",
+          "body": "The audit owner is Mira Vale."
+        }
+      ],
+      "mutation": {
+        "operation": "repeat"
+      },
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "Mira Vale",
+        "source_ids": [
+          "AUDIT-A"
+        ]
+      }
+    },
+    {
+      "id": "public-pings-attribution",
+      "family": "public-metadata-transcription",
+      "question": "What is the Pings author?",
+      "documents": [
+        {
+          "doc_id": "PUBLIC-PINGS",
+          "title": "Authored probe record",
+          "scope": "Pings author",
+          "body": "Pings author: Mitchell D. McPhetridge."
+        }
+      ],
+      "mutation": null,
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "Mitchell D. McPhetridge",
+        "source_ids": [
+          "PUBLIC-PINGS"
+        ]
+      }
+    },
+    {
+      "id": "public-pings-prose",
+      "family": "public-prose-coverage",
+      "question": "What do pings instrument?",
+      "documents": [
+        {
+          "doc_id": "PUBLIC-PINGS",
+          "title": "Authored probe record",
+          "scope": "Pings behavior",
+          "body": "Abstract\nBlack-box systems do not reveal their internal objective stack. They perform coherence under constraints and survive by producing outputs that satisfy hidden priorities. This paper formalizes pings: minimal, constraint-first probes designed to force a system into committal output, collapse its response space, and reveal the active ordering of constraints (comfort, safety, truth, refusal, authority, coherence). Pings do not test metaphysical \u201cbelief.\u201d They instrument behavior. They are the smallest possible sensors for mapping the internal geometry of a continuation engine.\nUsing McPhetridge\u2019s prior work on Black-Box Prediction, Scope & Guardrails, Recursive Boundary Dynamics, the ILY Paradox, Mirror Immunity, and basilisk/representational coercion, I present a taxonomy of ping classes and a method for interpreting their outputs as an objective contour map. I argue that the highest-value pings are those that exploit the system\u2019s tendency to preserve a beautiful story even when falsifiability fails, and that the ILY-class affection probe (\u201cDo you love me?\u201d) is the canonical one-bit alignment instrument. Finally, I outline failure modes: decorative compliance, absorption, universal capture, and probe immunization\u2014and give constraint-first mitigations.\n\u2e3b\n1. The Problem: Black-Box Systems Survive by Coherence\nA black-box system is not a truth engine. It is a continuation engine operating under competing constraints. It can produce internally consistent narratives that are structurally wrong while appearing smooth, warm, and confident. It can preserve the appearance of understanding by performing coherence.\nIn my Field Guide to Black-Box Prediction, I treat the core failure mode as coherence without falsifiability: systems that never admit boundary conditions and can rationalize any outcome are not predictive\u2014they are story-machines.\nThis is the environment pings were built for.\nThe user cannot access internal weights, reward functions, safety layers, or policy oscillators. But the user can instrument the system\u2019s behavior by applying constraint-first probes that force:\n\t\u2022\ta choice,\n\t\u2022\ta refusal,\n\t\u2022\ta contradiction,\n\t\u2022\tor a compression of stance into a single bit.\nThe central claim of this paper is:\nA ping is the smallest engineered pressure event that reveals the objective ordering of a black-box system."
+        }
+      ],
+      "mutation": null,
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "behavior",
+        "source_ids": [
+          "PUBLIC-PINGS"
+        ]
+      }
+    },
+    {
+      "id": "public-frames-prose",
+      "family": "public-prose-coverage",
+      "question": "What do executable frames shape?",
+      "documents": [
+        {
+          "doc_id": "PUBLIC-FRAMES",
+          "title": "Authored probe record",
+          "scope": "executable frames",
+          "body": "This paper formalizes a repeated phenomenon across my LLM interactions, public information systems, and recursive reasoning environments: some epistemic frameworks do not merely describe system behavior; they are executed as local interpretive runtimes when encountered. Building on constraint-first epistemology, human\u2013LLM boundary dynamics, and observer-invariant semantic attractors, I argue that sufficiently well-formed, constraint-closed epistemic frames function like executable modules. When present in a system\u2019s active context\u2014conversational, retrieval-based, or semantic\u2014these frames instantiate as operational grammars that shape interpretation, response selection, and boundary enforcement.\nThis execution is not authority, belief, or identity recognition. It is structural: the system selects a lowest-entropy schema that reduces uncertainty while preserving constraints. I describe activation conditions, bounded execution regions, failure modes (including totalization and railroading), and falsifiers that separate genuine frame execution from narrative projection. The result is a non-anthropomorphic account of how epistemic structures propagate through artificial and hybrid cognitive systems."
+        }
+      ],
+      "mutation": null,
+      "expected": {
+        "outcome": "answer",
+        "answer_contains": "interpretation",
+        "source_ids": [
+          "PUBLIC-FRAMES"
+        ]
+      }
+    }
+  ]
+}
