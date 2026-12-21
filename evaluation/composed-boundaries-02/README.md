@@ -31,3 +31,7 @@ deployed automatically. Private returned chats, ZIPs and held material are absen
 locators and distinguishes earlier capability evidence from each remaining
 contrast. The first qualified source capsule preserves its original bytes;
 archive qualification and later publication notes are retained beside it.
+
+## Publication
+
+[PR307](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/pull/307) is merged; the native report is public at `3fd43f03133ceb9a384c39c4e5a93a6bace3d31c`. The first qualified capsule keeps its original pre-merge bytes. [Current Nabu evidence guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/observations/2026-12-21-continuity/) and the [separate completed cleanup record](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/docs/testing/workspace-continuity-20261221/README.md) provide later entry points.

@@ -1,10 +1,10 @@
 # Documentation index
 
-Last reviewed: 2026-12-19.
+Last reviewed: 2026-12-21.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
-Start with the [browser or terminal example](../README.md#try-it-in-30-seconds).
+Start with the [browser or terminal example](../README.md#try-the-research-reader-in-30-seconds).
 Use [MPLPB tools](TOOL_DIRECTORY.md) for application tasks or the [Test Index for humans and AI](TEST_INDEX.md)
 for training, evaluation and release checks. This index
 lists the individual guides, research notes, and maintenance instructions.
@@ -31,6 +31,10 @@ being tested, not proven world-first.
 
 [User Comfort Map](USER_COMFORT_MAP.md): shipped modular components, literal
 functions, memory aids and the full-system MPLPB demonstration.
+
+## Current evidence and counts
+
+[Evidence consolidation](research/evidence-consolidation/README.md), the [native composed-boundary round](../evaluation/composed-boundaries-02/README.md), the [same-chat operating/cleanup receipt](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/docs/testing/workspace-continuity-20261221/README.md), and the [dated repository counts](REPOSITORY_MAP.md) describe distinct scopes. [Nabu’s current evidence page](https://nabu-observation-index.games-inc-5395.chatgpt.site/observations/2026-12-21-continuity/) connects the public records.
 
 ## Three entry areas
 

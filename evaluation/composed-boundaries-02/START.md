@@ -20,6 +20,6 @@ not replace the packaged first runs. No model API key or external dependency
 is needed. Only the exact Linux/Python versions in REPORT.md were observed.
 
 Read docs/FROZEN_TARTARUS_HANDOFF.md for any further work-instance handoff.
-The current publication is an ordinary open draft; no held pilot, temporary
+The first capsule recorded an ordinary open draft. Its source later merged in PR307; no held pilot, temporary
 reader/judge or new role assignment is implicit. Do not infer merge, deployment,
 new permissions or human effectiveness from the archived pass counts.
