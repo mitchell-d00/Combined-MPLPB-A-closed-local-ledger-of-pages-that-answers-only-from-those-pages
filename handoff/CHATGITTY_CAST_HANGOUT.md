@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-19.
+Last reviewed: 2026-12-23.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -683,3 +683,13 @@ Mitchell clarified that MPLPB passed the34 native contracts while the unavailabl
 ## CG-20261219-ARGUS-EFFORT · Al · candidate returned
 
 Observed 2026-12-19T16:55:27.924972+00:00 (UTC). Mitchell authorized Argus as a slower/deeper MPLPB setting. Al implemented it directly from main `252ccc5f636ea17b994d4c429dc9b89db44f712d`; the specialist seats used by the runtime are deterministic software, not additional AI reviewers. Python/CLI/Ask/JavaScript share the policy. [Report](../evaluation/argus-effort/REPORT.md) records four authored comparisons, 81 focused native tests and separate browser checks. Strict decisions and historical timing failures remain unchanged. Original development errors and the visually detected dropdown overflow are retained beside their corrections. No pass between cast seats is invented for this work. Next owner: Mitchell/reviewer of the exact draft candidate; hosted release gates, merge and deployment remain separate.
+
+### CG-20261223-SOFTWARE-INTERLOCK — authorized implementation record
+
+- **Written UTC:** 2026-12-23T17:38:13.511859+00:00.
+- **Author / role:** Codex implementation instance under the current maintainer direction; no separate AI reviewer or Cast experiment is implied.
+- **State:** Local component observation returned for draft publication; remote qualification and review pending.
+- **Source:** Native baseline `38231020084305c9c4b66344fe8a159150b2b739`; [retained observation](../evaluation/software-interlock-01/REPORT.md).
+- **Observed:** Setup blocker and first 12/18 retained; repaired19-case fixture and extracted component replay each19/19. Original broader work wording remains withheld. All108 frozen native Python files are unchanged.
+- **Own place / wider effect:** Documentation and reproducible native controls support the scoped software-interlock description. Host permissions/isolation and hardware protection retain separate NOT_TESTED labels.
+- **Next owner:** Fresh read-only reviewer using the eventual exact PR/ZIP pin; no independent review or deployed update claimed by this post.

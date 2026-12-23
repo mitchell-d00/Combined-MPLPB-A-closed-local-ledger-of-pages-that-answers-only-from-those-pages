@@ -17,7 +17,11 @@
 
 [Externalizing Critical Pressure](../papers/externalizing-critical-pressure-2026-12-14/README.md): a paper with an offline packet replaying retained, known fixtures. Fresh 16/20 → 20/20 expected-output matches, both revisions preserving 150 canonical / 750 paraphrase / 200 negative controls, and a separate 8,001-byte structural probe. Human external critical testing and the later Outside worked example remain distinct; no new evaluation family, private benchmark result or full-CI rerun is claimed.
 
-Last reviewed: 2026-12-21.
+Last reviewed: 2026-12-23.
+
+## Software interlock observation 01
+
+[Observation and retained attempts](../evaluation/software-interlock-01/README.md): initial setup blocked, first executed fixture 12/18, repaired fixture and final extracted component replay 19/19 each on Python 3.12.14. Nominal valid work controls require an admitted whole-body status source before gate perturbation; the original broader wording stays withheld in an explicitly posthoc control. Native runtime files are unchanged. This is a finite authored component observation, not host isolation, hardware assurance, live-AI performance or a new comparison. [Claims and assumptions](../evaluation/software-interlock-01/claims.json).
 
 [Themis audit tools](THEMIS.md) shipped in #295 after the [inventory coverage correction](clio/audits/themis-inventory-coverage-01/REPORT.md). New qualification 13/13 and seven extracted regressions passed; Al checked eight additional controls. Original 33/33 remains at its original runtime; revised legacy snapshots score 30/33 with three explicit unknowns. These are typed/software-assisted checks, not independent certification.
 

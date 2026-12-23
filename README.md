@@ -1,6 +1,8 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-21.
+Last reviewed: 2026-12-23.
+
+[Software interlock](docs/SOFTWARE_INTERLOCK.md): native source-support and action checks, the [architectural observation](docs/research/software-interlock/README.md), retained tests and explicit host-protection assumptions.
 
 Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries. Each entry keeps its own literal description, retained evidence, and independent entry point. You direct which pieces to include; the original research system is one instance, not a requirement.
 

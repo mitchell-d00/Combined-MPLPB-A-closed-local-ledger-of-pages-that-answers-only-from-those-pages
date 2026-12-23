@@ -1,0 +1,10 @@
+{
+  "command": "python -m unittest tests.test_software_interlock tests.test_answer_boundaries tests.test_specialist_continuity -q",
+  "result": "ENVIRONMENT_BLOCKER",
+  "tests_run": 77,
+  "errors": 1,
+  "error": "PermissionError: [Errno 1] Operation not permitted while binding ThreadingHTTPServer to 127.0.0.1:0",
+  "test": "ContinuityTests.test_local_http_rpc_requires_bearer_and_excludes_host_operations",
+  "output_custody": "Original stderr remains in the tool return; this JSON transcribes its scope and error, not a claimed raw log capture.",
+  "next": "Repeat identical tests with permitted local socket access; retain this first result."
+}

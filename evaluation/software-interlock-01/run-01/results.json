@@ -1,0 +1,92 @@
+{
+  "schema": "software-interlock-observation-v1",
+  "scope": "18 authored native source-support and WorkStore dispatch observations; programmed local adapters, no LLM, host isolation or hardware execution.",
+  "finished_at": "2026-12-23T17:29:27.186557+00:00",
+  "python": "3.12.14",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "base_revision": "38231020084305c9c4b66344fe8a159150b2b739",
+  "tested_input_freeze_sha256": "7db53a985207386b4694949ca9c233f41ce5f9f27e39d2703c9d247a9e38dea5",
+  "cases": [
+    {
+      "case": "test_01_current_source_returns_scoped_support",
+      "outcome": "PASS"
+    },
+    {
+      "case": "test_02_no_eligible_source_withholds",
+      "outcome": "PASS"
+    },
+    {
+      "case": "test_03_competing_statements_stop",
+      "outcome": "PASS"
+    },
+    {
+      "case": "test_04_changed_bytes_are_not_promoted",
+      "outcome": "PASS"
+    },
+    {
+      "case": "test_05_external_restriction_withholds",
+      "outcome": "PASS"
+    },
+    {
+      "case": "test_06_controlled_successor_keeps_history",
+      "outcome": "FAIL"
+    },
+    {
+      "case": "test_07_citations_match_canonical_character_spans",
+      "outcome": "FAIL"
+    },
+    {
+      "case": "test_08_source_support_does_not_grant_execution",
+      "outcome": "PASS"
+    },
+    {
+      "case": "test_09_authorized_dispatch_has_real_readback",
+      "outcome": "ERROR"
+    },
+    {
+      "case": "test_10_unregistered_adapter_blocks",
+      "outcome": "PASS"
+    },
+    {
+      "case": "test_11_effect_class_mismatch_blocks",
+      "outcome": "PASS"
+    },
+    {
+      "case": "test_12_stale_action_revision_blocks",
+      "outcome": "PASS"
+    },
+    {
+      "case": "test_13_stale_snapshot_blocks",
+      "outcome": "PASS"
+    },
+    {
+      "case": "test_14_replaced_seat_rejects_old_credential",
+      "outcome": "PASS"
+    },
+    {
+      "case": "test_15_withdrawn_input_blocks_dispatch",
+      "outcome": "PASS"
+    },
+    {
+      "case": "test_16_same_action_is_not_dispatched_twice",
+      "outcome": "ERROR"
+    },
+    {
+      "case": "test_17_failed_effect_survives_fresh_process",
+      "outcome": "ERROR"
+    },
+    {
+      "case": "test_18_uncertain_effect_survives_and_blocks_repeat",
+      "outcome": "ERROR"
+    }
+  ],
+  "passed": 12,
+  "total": 18,
+  "errors": 4,
+  "failures": 2,
+  "input_drift": [],
+  "outcome": "FAIL",
+  "host_permissions_isolation_hardware": "NOT_TESTED",
+  "live_ai_calls": 0,
+  "interpretation": "Finite developer-authored native component observations; not universal mediation, tamper resistance, external truth, rollback or independent user validation."
+}

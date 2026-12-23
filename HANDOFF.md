@@ -4,8 +4,8 @@ Last reviewed: 2026-12-23.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b375ddd9470aac0872e2e1de527bc39040ca31a9` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `820d8e7b254e1b83b6b19e07568c46e984da2ba65900cc3886db8780a6a08320`.
+Base commit: `38231020084305c9c4b66344fe8a159150b2b739` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `4308597fa80dee6e9c9bd1d8c0a764747d98f81c76b3cd253c452ef7fa85327a`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,32 +15,33 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-It’s doing it again
+Software interlock lets build the pages and tests needed to support the observation
 
 ### Implemented scope
 
-- Correct the demonstrated localStorage/IndexedDB startup dependency; interface quota is advisory with explicit conversation-index/settings limits, while native restore and durable-save gates remain required.
-- Preserve native Python reader, ownership, provenance, ledger saves and one-writer semantics. Preserve first results and failures. Supplied private screenshots/device settings are not published.
-- OneOwner is a separate product update, using a reviewed immutable canonical engine pin and its own warning/qualification.
+- Add an operational software-interlock page, research observation, claim-to-test crosswalk and links from README/package/documentation indexes. Keep source support, dispatch permission, controlled writes and host protection separate.
+- Add authored native component controls and a three-version extracted-component CI workflow, with actual local file readback, zero-extra-call/audit denial contrasts and fresh-process failure retention. Native implementation is unchanged.
+- Preserve the first setup error, 12/18 first executed result, fixture repairs, original unsupported wording and first kit/operator mistakes. Deliver an open draft review packet with member hashes.
 
 ### Validation recorded
 
-- Real localStorage quota exhaustion on both public baseline apps blocked before worker creation while a separate IndexedDB write/reopen/read succeeded in isolated Chromium profiles.
-- Six Chromium candidate controls passed: interface denial/quota/real quota, native ledger denial/quota, and combined quota. A native collection and chat transcript survived reload by explicit IDs when interface storage failed; automatic UI-index resume is not claimed. Marker, writer exclusion and Retry recovery passed.
-- Node transport, desktop UI-script, JavaScript API and current-status snapshot checks passed. First negative assertion timing failure and sparse asset/fixture setup gaps are retained separately.
-- Source/evidence ZIP was verified locally with member hashes. Exact-head hosted archive checks and WebKit qualification remain pending; no release claim is made.
-- The first OneOwner UI check could not click Chat because its narrow-screen Menu was collapsed. Native startup and the interface warning had already appeared. The test now opens the visible Menu before selecting Chat; the first FAIL report is retained. This follow-up changes the test driver, not native runtime behavior.
+- First setup blocked before cases. Run-01 retains12/18; several denials were confounded by an inadmissible source-status fixture. Corrected fixtures require an allowed baseline before perturbation and keep the original broader input withheld as posthoc control19.
+- Run-02 and final run-03 each19/19 on Python3.12.14; extracted component kit replay19/19 from its own directory with PYTHONPATH unset. Repetitions are the same cases, not independent samples.
+- All108 native Python files in the tested freeze match baseline38231020084305c9c4b66344fe8a159150b2b739. Reusing a result directory was rejected without altering prior bytes.
+- All77 focused interlock/answer-boundary/specialist regressions passed after retaining the first loopback-socket sandbox blocker. Exact-head supported-version matrix and full source-archive checks are configured but not yet claimed passed.
+- The3,932,623-byte outbound component packet passed CRC/member-hash verification and19/19 from its own fresh extraction. This is not a full repository release archive. The original packet remains unchanged; its subsequent replay receipt is retained separately.
 
 ### Limitations and blocked checks
 
-- The exact device/OS cause of the interface quota remains unresolved; this corrects a demonstrated preflight coupling and misleading classification. It does not establish universal iPad compatibility.
-- Settings/conversation indexes and product Hub storage may remain unavailable when localStorage fails. A persistent warning and native chat export preserve the distinction; no volatile native ledger fallback is added.
-- Sparse local map/handoff generation reuses baseline hashes only for unchanged omitted files. Full-checkout and ZIP CI must independently qualify the source.
+- Finite developer-authored component observations; zero live-AI calls, no independent users, comparative benefit or novelty measurement. WorkStore support remains a finite whole-body status grammar; broader wording is still withheld.
+- Host permissions, process isolation, protection of verifier/reference data, arbitrary adapter confinement and complete host-wide mediation are NOT_TESTED. Hardware protection is NOT_IMPLEMENTED/NOT_TESTED in this observation.
+- Programmed adapter exception is not a process-kill, power-loss or disk-fault qualification. Partial files are retained; no rollback or universal exactly-once external effect is claimed.
+- Local checkout is sparse. Sparse coordination may reuse hashes only for unchanged omitted baseline paths; hosted full-checkout/archive checks remain authoritative. The component kit is not a full repository release archive.
 
 ### Next steps
 
-- Verify the published packet and corrected source pin; run supported hosted WebKit and all required archive/native checks.
-- Qualify OneOwner separately against the immutable corrected engine, then merge only green candidates and verify both public deployments.
+- Publish the draft source/evidence packet, verify remote ZIP/member hashes and qualify the exact head in the configured matrix and existing repository checks.
+- Request a fresh read-only evidence review through the pinned PR/ZIP. Keep any future host-isolation or hardware work a separately authorized deployment study.
 
 ## Use this ZIP in your repository
 

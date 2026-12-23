@@ -6,6 +6,18 @@
 
 Last reviewed: 2026-12-23.
 
+## Software interlock observation · draft, 23 December 2026
+
+[Native boundaries and host assumptions](SOFTWARE_INTERLOCK.md) now have a
+[claim-to-test record](../evaluation/software-interlock-01/README.md). The first
+executed fixture remains 12/18 with disclosed setup confounds. Repaired local
+and extracted-component runs each matched 19/19, including a posthoc control
+that keeps the original broader work wording withheld. All 108 native Python
+files match the baseline; 77 focused regressions passed after an initial
+sandbox loopback-socket blocker. Host permissions/isolation, hardware and
+independent-user benefit are NOT_TESTED. Exact-head CI and full source-archive
+qualification remain separate from these local component observations.
+
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
 

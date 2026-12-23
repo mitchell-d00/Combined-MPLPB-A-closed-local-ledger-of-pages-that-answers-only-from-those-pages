@@ -1,6 +1,8 @@
 # Combined MPLPB — how the pieces connect
 
-Last reviewed: 2026-12-19.
+Last reviewed: 2026-12-23.
+
+[Software interlock](SOFTWARE_INTERLOCK.md) explains how existing native source-support and work-dispatch checks govern their own operations, with a claim-to-test crosswalk and separately labeled host assumptions.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
