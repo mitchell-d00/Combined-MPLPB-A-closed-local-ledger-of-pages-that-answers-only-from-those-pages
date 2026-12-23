@@ -1,6 +1,6 @@
 # MPLPB browser front end
 
-Last reviewed: 2026-11-25. See [current status and result-to-test index](CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
+Last reviewed: 2026-12-23. See [current status and result-to-test index](CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
 
 Package role: [how this part fits Combined MPLPB](PACKAGE_GUIDE.md#delivery-and-packaging). The interface connects the ledger, reader, collections and conversation without merging their authority.
 
@@ -89,3 +89,15 @@ qualifications stay visible. Recorded arrangements describe what letters state,
 not actual acceptance, execution or delivery. The outside-world confirmation
 notice also appears on ordinary supported answers. See the [solo workflow](SOLO_RESEARCH_WORKFLOW.md)
 and [current status](CURRENT_STATUS.md) for measured capabilities and limits.
+
+## Startup failure and safe retry
+
+The standalone browser checks local resume/preferences storage, Web Locks and the actual IndexedDB-backed ledger save before enabling operations. A blocked or full store remains a failed startup; there is no volatile-save or alternate-reader fallback.
+
+The connection panel now reports a terminal failure with **Retry startup**. A quota error is described as full storage; a permission error as denied storage. The temporary probe key is unique to avoid collisions between opening tabs. Startup initialization has a two-minute deadline; failed workers are terminated before their writer lock is released. Retry reloads this page and never clears browser data.
+
+Combined MPLPB and OneOwner on the same origin share one saved ledger and one writer lock. Close the other app tab before retrying. Do not clear website data to troubleshoot: this can erase saved pages and chats. Permission and available-space settings must be corrected in the browser/device itself.
+
+Developer-authored Chromium controls cover blocked/full storage and retry after access returns in isolated profiles. They preserve a pre-existing storage marker and require the actual runtime to become ready. These are not an iPad/WebKit qualification or an independent human usability study.
+
+Run `node tools/check_browser_transport.cjs` and `python tools/browser_startup_smoke.py --kind combined --html dist/index.html --output startup-report.json`.

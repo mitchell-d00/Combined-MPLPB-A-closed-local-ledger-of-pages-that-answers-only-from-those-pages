@@ -145,6 +145,12 @@ jobs:
           python -m tools.browser_collection_policies --preview-dir dist \
             --browser-executable "$(command -v google-chrome)" \
             --output "$RUNNER_TEMP/mplpb-zipped/npc-pilot/collection-policies.json"
+      - name: Verify startup failure and safe retry FROM ZIP
+        run: |
+          cd "$RUNNER_TEMP/mplpb-unpacked"
+          python tools/browser_startup_smoke.py --kind combined --html dist/index.html \
+            --browser-executable "$(command -v google-chrome)" \
+            --output "$RUNNER_TEMP/mplpb-zipped/startup-recovery.json"
       - name: Verify free helper in the exact ZIP-built browser
         run: |
           cd "$RUNNER_TEMP/mplpb-unpacked"
