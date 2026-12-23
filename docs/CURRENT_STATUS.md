@@ -18,6 +18,8 @@ sandbox loopback-socket blocker. Host permissions/isolation, hardware and
 independent-user benefit are NOT_TESTED. Exact-head CI and full source-archive
 qualification remain separate from these local component observations.
 
+The [attributed review recording](../handoff/reviews/software-interlock-20261223/README.md) preserves fresh Al’s review and continuing Al’s reconciliation separately. Current claim metadata distinguishes original18/repaired19 and posthoc control19; the citation-routing correction is a separate recorder addendum. This is documentation and custody work, with no new experimental cases or independent-review claim for Betty.
+
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
 

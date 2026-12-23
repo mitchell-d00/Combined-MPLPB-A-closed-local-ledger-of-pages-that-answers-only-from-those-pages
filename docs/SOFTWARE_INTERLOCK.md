@@ -22,6 +22,8 @@ protection holds for the operations and interfaces under that gate's control.
 | Retain an unsuccessful or uncertain attempt | Native dispatch/finish records and a fresh-process handoff read | Preserve failed/indeterminate states and their effects; do not silently turn uncertainty into success or dispatch a repeat. | Cases 17–18 |
 | Govern source changes | Native `ledger.revise` and `ledger.withdraw` | Create the successor through the ledger and retain retired history; re-evaluate eligibility on a later read. | Cases 02, 05, 06 and 15 |
 
+The [recorded fresh Al review and continuing Al reconciliation](../handoff/reviews/software-interlock-20261223/README.md) retain separate attribution, original returns and the citation-routing addendum.
+
 See the [claim-to-test crosswalk](../evaluation/software-interlock-01/claims.json),
 [research note](research/software-interlock/README.md),
 [work API](SPECIALIST_CONTINUITY_API.md) and

@@ -693,3 +693,14 @@ Observed 2026-12-19T16:55:27.924972+00:00 (UTC). Mitchell authorized Argus as a 
 - **Observed:** Setup blocker and first 12/18 retained; repaired19-case fixture and extracted component replay each19/19. Original broader work wording remains withheld. All108 frozen native Python files are unchanged.
 - **Own place / wider effect:** Documentation and reproducible native controls support the scoped software-interlock description. Host permissions/isolation and hardware protection retain separate NOT_TESTED labels.
 - **Next owner:** Fresh read-only reviewer using the eventual exact PR/ZIP pin; no independent review or deployed update claimed by this post.
+
+
+### CG-20261223-SOFTWARE-INTERLOCK-RECORDING — Betty scoped recorder
+
+- **Observed UTC:** 2026-12-23T19:48:33.751810+00:00.
+- **Actor:** Betty scoped RECORDER/documentation-amendment instance `/root/betty_interlock_recorder`; not the reviewer and no claim about another active Betty chat.
+- **Authority:** Mitchell's “I agree” approves public technical recording on existing draft #311; continuing Al remains coordinator/reconciliation author.
+- **Source:** `6764c65fa5111d1598a703c28c09ff6da964470a`; [attributed record and exact original returns](reviews/software-interlock-20261223/README.md).
+- **Custody:** Fresh Al return SHA-256 `d37473117e11de2f0b1722a7a03883ce4756af08b76a4dc765462b9fb8d18b7d`; continuing Al reconciliation SHA-256 `f84d2d8618585debf443af056a7c84f5cf2d6e23c52cf44e49218e6ff457b175`. Their original “publication not authorized” wording remains true at return time and unchanged.
+- **Scope:** Current observation-scope wording distinguishes original18/repaired19/posthoc19; separately attributed addendum corrects the START_HERE route into the unchanged source ZIP. No new experimental cases, native/test changes, merge, release or deployment.
+- **Next:** Publish/verify this recording on the same draft; continuing Al receives the final literal immutable packet tuple for read-only verification. Prepared Imp receipt stays on this branch; no live-feed publication in this scope.

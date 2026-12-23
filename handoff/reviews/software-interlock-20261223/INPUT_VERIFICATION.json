@@ -1,0 +1,164 @@
+{
+  "schema": "software-interlock-recording-inputs-v1",
+  "observed_at_utc": "2026-12-23T19:48:33.751810+00:00",
+  "actor": "Betty scoped RECORDER / documentation-amendment instance /root/betty_interlock_recorder",
+  "source_commit": "6764c65fa5111d1598a703c28c09ff6da964470a",
+  "inputs": [
+    {
+      "label": "software-interlock-20261223.zip",
+      "bytes": 3932623,
+      "sha256": "8c3efc213aed29ce0ddc1995f2c0461ed8691853f4c5260238636a1771461518",
+      "crc": "PASS",
+      "zip_members": 256,
+      "manifests": [
+        {
+          "manifest": "SHA256.json",
+          "verified_members": 255
+        },
+        {
+          "manifest": "evaluation/software-interlock-01/archive-replay-01/SHA256.json",
+          "verified_members": 23
+        },
+        {
+          "manifest": "evaluation/software-interlock-01/run-01/SHA256.json",
+          "verified_members": 22
+        },
+        {
+          "manifest": "evaluation/software-interlock-01/run-02/SHA256.json",
+          "verified_members": 23
+        },
+        {
+          "manifest": "evaluation/software-interlock-01/run-03/SHA256.json",
+          "verified_members": 23
+        },
+        {
+          "manifest": "retained-operator/misplaced-checkout-run/SHA256.json",
+          "verified_members": 23
+        }
+      ],
+      "nested_zips": [
+        {
+          "label": "software-interlock-20261223.zip!evaluation/software-interlock-01/archive-replay-01/frozen-inputs.zip",
+          "bytes": 455625,
+          "sha256": "4dacbb86fe27a405158a5c2c9c3ca2111ec45e4c5028e11271a2ee1ef00ee7eb",
+          "crc": "PASS",
+          "zip_members": 111,
+          "manifests": [],
+          "nested_zips": []
+        },
+        {
+          "label": "software-interlock-20261223.zip!evaluation/software-interlock-01/run-01/frozen-inputs.zip",
+          "bytes": 454974,
+          "sha256": "f307a7edbe833e0b57c1d7c5fd0952ba0349cb5cb0b2785d3bc347ce98aca36c",
+          "crc": "PASS",
+          "zip_members": 111,
+          "manifests": [],
+          "nested_zips": []
+        },
+        {
+          "label": "software-interlock-20261223.zip!evaluation/software-interlock-01/run-02/frozen-inputs.zip",
+          "bytes": 455601,
+          "sha256": "e9458c8eaf1dcae67dd71772a7525b092f9524a7dfcd2cc4621876c4ea3a78fd",
+          "crc": "PASS",
+          "zip_members": 111,
+          "manifests": [],
+          "nested_zips": []
+        },
+        {
+          "label": "software-interlock-20261223.zip!evaluation/software-interlock-01/run-03/frozen-inputs.zip",
+          "bytes": 455625,
+          "sha256": "cb3466910af7c1f9acdd9368c1858d47cd31d144cd12f2668985e8813d6cc5fd",
+          "crc": "PASS",
+          "zip_members": 111,
+          "manifests": [],
+          "nested_zips": []
+        },
+        {
+          "label": "software-interlock-20261223.zip!evaluation/software-interlock-01/setup-attempt-01-inputs.zip",
+          "bytes": 7651,
+          "sha256": "34799063d837158b786e9dff75072a86bf2158690845c9676b611db0d40d55ab",
+          "crc": "PASS",
+          "zip_members": 3,
+          "manifests": [],
+          "nested_zips": []
+        },
+        {
+          "label": "software-interlock-20261223.zip!native-component-kit-02.zip",
+          "bytes": 455737,
+          "sha256": "b96a5982df8121001ebad338e92bfa4e138e5a02c90e41925771feed4d2a6dc0",
+          "crc": "PASS",
+          "zip_members": 112,
+          "manifests": [],
+          "nested_zips": []
+        },
+        {
+          "label": "software-interlock-20261223.zip!retained-operator/misplaced-checkout-run/frozen-inputs.zip",
+          "bytes": 455625,
+          "sha256": "7635002b50aa2f2d06e69ce2932f288521d9e286bde9874132ce778d47ba89c7",
+          "crc": "PASS",
+          "zip_members": 111,
+          "manifests": [],
+          "nested_zips": []
+        },
+        {
+          "label": "software-interlock-20261223.zip!retained-operator/native-component-kit-01.zip",
+          "bytes": 453865,
+          "sha256": "78f5d27d60c846795fdf715ed042c030adc839ccca97ab7fd8ecbb821e1db409",
+          "crc": "PASS",
+          "zip_members": 111,
+          "manifests": [],
+          "nested_zips": []
+        }
+      ]
+    },
+    {
+      "label": "1-al-readonly-review.zip",
+      "bytes": 9359,
+      "sha256": "d37473117e11de2f0b1722a7a03883ce4756af08b76a4dc765462b9fb8d18b7d",
+      "crc": "PASS",
+      "zip_members": 8,
+      "manifests": [
+        {
+          "manifest": "SHA256.json",
+          "verified_members": 7
+        }
+      ],
+      "nested_zips": []
+    },
+    {
+      "label": "al-continuing-reconciliation.zip",
+      "bytes": 18416,
+      "sha256": "f84d2d8618585debf443af056a7c84f5cf2d6e23c52cf44e49218e6ff457b175",
+      "crc": "PASS",
+      "zip_members": 7,
+      "manifests": [
+        {
+          "manifest": "SHA256.json",
+          "verified_members": 6
+        }
+      ],
+      "nested_zips": [
+        {
+          "label": "al-continuing-reconciliation.zip!ORIGINAL_FRESH_AL_RETURN.zip",
+          "bytes": 9359,
+          "sha256": "d37473117e11de2f0b1722a7a03883ce4756af08b76a4dc765462b9fb8d18b7d",
+          "crc": "PASS",
+          "zip_members": 8,
+          "manifests": [
+            {
+              "manifest": "SHA256.json",
+              "verified_members": 7
+            }
+          ],
+          "nested_zips": []
+        }
+      ]
+    }
+  ],
+  "continuing_packet_contains_original_return_unchanged": true,
+  "packaged_native_python_files_equal_baseline": 108,
+  "native_baseline": "38231020084305c9c4b66344fe8a159150b2b739",
+  "root_START_HERE_absent_at_source": true,
+  "source_zip_START_HERE_sha256": "f5f86cf0cad74c95c68bbf8f8a9f1ea480ad1132210ae4cdfd2d02fd2dadc1dc",
+  "scope": "Archive/hash/static identity checks only; no new observation round or code execution of experimental cases."
+}
