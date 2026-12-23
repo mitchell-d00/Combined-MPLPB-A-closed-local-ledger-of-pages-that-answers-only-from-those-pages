@@ -4,8 +4,8 @@ Last reviewed: 2026-12-23.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `672beb745384f458a55e5c98d8999527144d18f6` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `49a8c9d5204ad449a6ac9825b0da8361843c576939041a32ec3101702bda025d`.
+Base commit: `b375ddd9470aac0872e2e1de527bc39040ca31a9` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `820d8e7b254e1b83b6b19e07568c46e984da2ba65900cc3886db8780a6a08320`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,32 +15,32 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Smoketest these as a user both are stalling on load
+It’s doing it again
 
 ### Implemented scope
 
-- Component startup smoke of the two explicitly requested live apps. No whole-system score, new model study or independent-human claim.
-- Improve standalone failure feedback, unique storage probe isolation, safe reload retry, initialization deadline and worker-before-lock cleanup. Preserve durable storage, one-writer, source and integrity gates.
-- OneOwner is changed separately at its own pinned engine/product boundary. Supplied private screenshots/browser state are not published.
+- Correct the demonstrated localStorage/IndexedDB startup dependency; interface quota is advisory with explicit conversation-index/settings limits, while native restore and durable-save gates remain required.
+- Preserve native Python reader, ownership, provenance, ledger saves and one-writer semantics. Preserve first results and failures. Supplied private screenshots/device settings are not published.
+- OneOwner is a separate product update, using a reviewed immutable canonical engine pin and its own warning/qualification.
 
 ### Validation recorded
 
-- Both live apps opened separately in shared Chrome. Concurrent opening hit the expected same-origin writer guard. OneOwner source inspection and strict Ask responded after the other tab closed. Exact iPad denial cause is not established.
-- Real isolated Chromium candidates preserve a pre-existing storage marker, refuse denied/full preflight without starting workers, retry into the actual native runtime after access returns, refuse a second writer and recover after its tab closes. Baseline screens and candidate results retained separately.
-- Node transport controls pass including existing ordering/integrity/fail-stop probes and new denial/quota/deadline/lock-release controls. No volatile save fallback.
-- Separate OneOwner 14 Python tests, eight Node test files, five native overlay checks and existing24-check current-product journey passed locally. These do not substitute for hosted release qualification.
-- First hosted infrastructure/regression checks at672beb745384f458a55e5c98d8999527144d18f6 found HANDOFF.md reviewed2026-12-23 but its catalog entry still said2026-12-21. Corrected that review entry; runtime code and the first published packet remain unchanged. First CI log retained.
+- Real localStorage quota exhaustion on both public baseline apps blocked before worker creation while a separate IndexedDB write/reopen/read succeeded in isolated Chromium profiles.
+- Six Chromium candidate controls passed: interface denial/quota/real quota, native ledger denial/quota, and combined quota. A native collection and chat transcript survived reload by explicit IDs when interface storage failed; automatic UI-index resume is not claimed. Marker, writer exclusion and Retry recovery passed.
+- Node transport, desktop UI-script, JavaScript API and current-status snapshot checks passed. First negative assertion timing failure and sparse asset/fixture setup gaps are retained separately.
+- Source/evidence ZIP was verified locally with member hashes. Exact-head hosted archive checks and WebKit qualification remain pending; no release claim is made.
+- The first OneOwner UI check could not click Chat because its narrow-screen Menu was collapsed. Native startup and the interface warning had already appeared. The test now opens the visible Menu before selecting Chat; the first FAIL report is retained. This follow-up changes the test driver, not native runtime behavior.
 
 ### Limitations and blocked checks
 
-- No physical iPad or WebKit qualification. Browser storage policy/quota cannot be inferred from a screenshot or changed remotely without the operator.
-- Sparse local full documentation/fixture checks remain limited by unchanged omitted history; exact-head hosted full-checkout/archive checks qualify the candidate separately.
-- Some first setup attempts found missing sparse assets, sandbox socket restrictions, stale tracking refs and an edited older engine checkout. Those states were preserved; current public source pins and a clean isolated immutable engine were used. No user workspace or browser data was cleared.
+- The exact device/OS cause of the interface quota remains unresolved; this corrects a demonstrated preflight coupling and misleading classification. It does not establish universal iPad compatibility.
+- Settings/conversation indexes and product Hub storage may remain unavailable when localStorage fails. A persistent warning and native chat export preserve the distinction; no volatile native ledger fallback is added.
+- Sparse local map/handoff generation reuses baseline hashes only for unchanged omitted files. Full-checkout and ZIP CI must independently qualify the source.
 
 ### Next steps
 
-- Verify the published scoped packet and exact-head hosted checks, then merge the two separate fixes under existing authorization.
-- Wait for each independent Pages deployment; compare actual live bytes and smoke-test user flows. Do not describe the exact iPad fault as reproduced or fixed without its evidence.
+- Verify the published packet and corrected source pin; run supported hosted WebKit and all required archive/native checks.
+- Qualify OneOwner separately against the immutable corrected engine, then merge only green candidates and verify both public deployments.
 
 ## Use this ZIP in your repository
 

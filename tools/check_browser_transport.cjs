@@ -26,21 +26,22 @@ async function clientTests(){
 }
 
 async function startupFailureTests(){
- async function run({storageError,initializeError,blockedLock=false,hang=false}={}){
-  const elements={connection:{hidden:true,dataset:{}},'connection-error':{textContent:'',setAttribute(){}},'connection-retry':{hidden:true},'connection-recovery':{hidden:true}},values=new Map();let terminated=0,released=0,created=0,reloads=0,expire;
-  class FakeWorker{constructor(){created++;}terminate(){terminated++;}postMessage(data){if(hang)return;queueMicrotask(()=>this.onmessage({data:{id:data.id,...(initializeError?{error:initializeError.message,name:initializeError.name}:{result:{ok:true}})}}));}}
-  const c=vm.createContext({console,Promise,Map,Error,JSON,Blob,URL,Worker:FakeWorker,WebAssembly,location:{reload:()=>reloads++},setTimeout:fn=>(expire=fn,1),clearTimeout(){},navigator:{locks:{request:async(n,o,callback)=>{const held=callback(blockedLock?null:{});if(held)await held;released++;}}},localStorage:{setItem:(k,v)=>{if(storageError)throw storageError;values.set(k,v);},getItem:k=>values.get(k),removeItem:k=>values.delete(k)},document:{getElementById:id=>id==='mplpb-runtime-bundle'?{textContent:JSON.stringify({worker:'test'})}:elements[id]},$:id=>elements[id],boot(){throw Error('Failed startup must not boot');}});
+ async function run({storageError,initializeError,blockedLock=false,hang=false,success=false}={}){
+  const elements={connection:{hidden:true,dataset:{}},'connection-error':{textContent:'',setAttribute(){}},'connection-retry':{hidden:true},'connection-recovery':{hidden:true},'browser-interface-storage':{hidden:true,textContent:''}},values=new Map();let terminated=0,released=0,created=0,reloads=0,expire,booted=0;
+  class FakeWorker{constructor(){created++;}terminate(){terminated++;}postMessage(data){if(hang)return;queueMicrotask(()=>{this.onmessage({data:{id:data.id,progress:'ledger-write-check'}});this.onmessage({data:{id:data.id,...(initializeError?{error:initializeError.message,name:initializeError.name,stage:initializeError.stage||'ledger-write-check'}:{result:{ok:true}})}});});}}
+  const c=vm.createContext({console,Promise,Map,Error,JSON,Blob,URL,Worker:FakeWorker,WebAssembly,location:{reload:()=>reloads++},setTimeout:fn=>(expire=fn,1),clearTimeout(){},navigator:{locks:{request:async(n,o,callback)=>{const held=callback(blockedLock?null:{});if(held)await held;released++;}}},localStorage:{setItem:(k,v)=>{if(storageError)throw storageError;values.set(k,v);},getItem:k=>values.get(k),removeItem:k=>values.delete(k)},document:{getElementById:id=>id==='mplpb-runtime-bundle'?{textContent:JSON.stringify({worker:'test'})}:elements[id]},$:id=>elements[id],boot(){booted++;if(!success)throw Error('Failed startup must not boot');}});
   vm.runInContext(clientCode,c);vm.runInContext('startBrowserRuntime()',c);
   if(hang){for(let n=0;n<8;n++)await Promise.resolve();expire();}
-  await assert.rejects(vm.runInContext('runtimeReady',c));for(let n=0;n<8;n++)await Promise.resolve();
+  if(success){await vm.runInContext('runtimeReady',c);for(let n=0;n<8;n++)await Promise.resolve();assert.equal(booted,1);assert.equal(elements.connection.hidden,true);assert.equal(created,1);assert.equal(elements['browser-interface-storage'].hidden,false);assert.match(elements['browser-interface-storage'].textContent,/conversation links may not be saved/);assert.equal(vm.runInContext('MPLPBBrowserStorage.status().ledger_verified',c),true);return;}
+  await assert.rejects(vm.runInContext('runtimeReady',c));for(let n=0;n<8;n++)await Promise.resolve();assert.equal(booted,0);
   assert.equal(elements.connection.hidden,false);assert.equal(elements['connection-retry'].hidden,false);assert.equal(elements.connection.dataset.runtimeState,'failed');elements['connection-retry'].onclick();assert.equal(reloads,1);assert.equal(values.size,0);
   return {text:elements['connection-error'].textContent,terminated,released,created};
  }
- for(const [name,pattern] of [['SecurityError',/denied storage/],['QuotaExceededError',/storage is full/]]){
-  const r=await run({storageError:Object.assign(Error('fixture storage'),{name})});assert.match(r.text,pattern);assert.equal(r.created,0);
- }
+ for(const name of ['SecurityError','QuotaExceededError'])await run({storageError:Object.assign(Error('fixture interface storage'),{name}),success:true});
  const busy=await run({blockedLock:true});assert.match(busy.text,/already open/);assert.equal(busy.created,0);
- const failed=await run({initializeError:{message:'write quota',name:'QuotaExceededError'}});assert.match(failed.text,/storage is full/);assert(failed.terminated>=1);assert.equal(failed.released,1);
+ const failed=await run({initializeError:{message:'write quota',name:'QuotaExceededError'}});assert.match(failed.text,/quota error during ledger-write-check/);assert.match(failed.text,/does not establish that the device is full/);assert(failed.terminated>=1);assert.equal(failed.released,1);
+ const runtimeQuota=await run({initializeError:{message:'runtime resource limit',name:'QuotaExceededError',stage:'runtime-load'}});assert.match(runtimeQuota.text,/during runtime-load/);assert.doesNotMatch(runtimeQuota.text,/storage is full/);
+ const denied=await run({initializeError:{message:'denied',name:'SecurityError'}});assert.match(denied.text,/denied ledger storage/);
  const timeout=await run({hang:true});assert.match(timeout.text,/two minutes/);assert(timeout.terminated>=1);assert.equal(timeout.released,1);
 }
-(async()=>{await workerTests();await clientTests();await startupFailureTests();console.log('PASS browser transport: serialized engine calls, save-before-success, conflict retention, quota stop, embedded hash rejection and client RPC, cross-tab probe isolation, denied/full startup, deadline and lock-release recovery. No browser layout/IndexedDB test.');})().catch(error=>{console.error(error);process.exitCode=1;});
+(async()=>{await workerTests();await clientTests();await startupFailureTests();console.log('PASS browser transport: serialized engine calls, save-before-success, conflict retention, quota stop, embedded hash rejection and client RPC, isolated interface-storage warnings, fatal ledger storage failures, phase diagnostics, deadline and lock-release recovery. No browser layout/IndexedDB test.');})().catch(error=>{console.error(error);process.exitCode=1;});
