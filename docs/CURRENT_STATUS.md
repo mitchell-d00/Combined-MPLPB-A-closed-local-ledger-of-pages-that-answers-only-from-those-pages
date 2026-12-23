@@ -4,7 +4,7 @@
 
 [Composed native boundary round 02](../evaluation/composed-boundaries-02/README.md) passed its 64 authored configurations on Python 3.8/3.10/3.12 on this host. It crosses file/source/task/credential changes, preserving historical execution while checking current readiness. Zero recovery adapters ran and audits stayed unchanged during 642 reads. This is native module qualification, not a fresh AI comparison or human/device study; first setup failures and workspace-continuity observations are retained.
 
-Last reviewed: 2026-12-21.
+Last reviewed: 2026-12-23.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
@@ -476,3 +476,5 @@ General correspondence boundaries,question scope,Unicode/passive actions,explici
 The first publication CI [bounded replay](../evaluation/bubble-wrap/2026-11-25/bounded-transition/README.md) retained580refusals and189old completions but flagged21new expected positives as unscored. All21complete source-role/citation readbacks pass. A versioned acceptance extension leaves original labels/scorer/failure intact; its exact-head full replay passed before merge. No reader edit followed that fresh transfer.
 
 [Source-linked proposals](../evaluation/source-tags/2026-11-25/README.md) are the next opt-in experiment:72already-supported raw development questions,zero answer recovery,15additional source-state/budget guards. Committed ZIP and fresh24transfer remain pending at this source snapshot. [Onboarding materials](../evaluation/onboarding/2026-11-25/README.md) are frozen and software-checked; twelve real users have NOT_RUN. [Seven departments](departments/README.md) organize existing paths without implementation moves.
+
+Browser startup diagnostics/retry are updated in this candidate. Storage denial/full errors remain blocked; no volatile-state fallback is enabled. A two-minute initializer deadline and worker-before-lock cleanup prevent indefinite startup waits. The supplied iPad storage-denial cause is not established by desktop Chromium probes; see [startup recovery](BROWSER_UI.md#startup-failure-and-safe-retry). Candidate/local checks and deployed-live verification remain separate.
