@@ -4,8 +4,8 @@ Last reviewed: 2026-12-23.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `38231020084305c9c4b66344fe8a159150b2b739` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `4308597fa80dee6e9c9bd1d8c0a764747d98f81c76b3cd253c452ef7fa85327a`.
+Base commit: `8f35ee1c87038b4df1818a3db42705612e3d3323` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `29f792566b877fd05b66433c3a138b1155ddd85f6d708884836edbe1ad0e3e61`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -30,6 +30,7 @@ Software interlock lets build the pages and tests needed to support the observat
 - All108 native Python files in the tested freeze match baseline38231020084305c9c4b66344fe8a159150b2b739. Reusing a result directory was rejected without altering prior bytes.
 - All77 focused interlock/answer-boundary/specialist regressions passed after retaining the first loopback-socket sandbox blocker. Exact-head supported-version matrix and full source-archive checks are configured but not yet claimed passed.
 - The3,932,623-byte outbound component packet passed CRC/member-hash verification and19/19 from its own fresh extraction. This is not a full repository release archive. The original packet remains unchanged; its subsequent replay receipt is retained separately.
+- First hosted infrastructure check at8f35ee1c87038b4df1818a3db42705612e3d3323 stopped at README180 lines. Original job log retained; link moved into the existing method paragraph to satisfy the unchanged fewer-than180 quickstart constraint. Native code/tests/expected outcomes unchanged.
 
 ### Limitations and blocked checks
 

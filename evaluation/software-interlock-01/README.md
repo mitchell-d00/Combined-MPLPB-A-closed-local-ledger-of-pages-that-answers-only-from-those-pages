@@ -56,3 +56,11 @@ Those labels state missing qualification; asserting a label in JSON is not a
 test of the deployment property. The programmed adapters run with host Python
 permissions. These controls establish neither an OS sandbox nor objective
 truth nor arbitrary-adapter correctness.
+
+## First hosted documentation stop
+
+The first candidate `8f35ee1c87038b4df1818a3db42705612e3d3323`
+failed the existing quickstart constraint because README reached 180 lines.
+The [original job output](ci-first-infrastructure.log) is retained. The link
+was moved into the existing method paragraph, preserving the fewer-than-180
+line limit. No checker, native rule, fixture or expected outcome changed.
