@@ -4,6 +4,27 @@
   "meaning": "Links establish retained test and reproduction coverage. Scores retain their original dates, scope and runtime pins. The clean Thoth release reuses frozen evidence for identical reader bytes.",
   "families": [
     {
+      "family": "software-interlock-01",
+      "artifacts": "evaluation/software-interlock-01",
+      "tests": [
+        "tests/test_software_interlock.py"
+      ],
+      "runners": [
+        "tools/software_interlock_observation.py"
+      ],
+      "reports": [
+        "evaluation/software-interlock-01/REPORT.md"
+      ],
+      "scope": "Authored native source-support versus dispatch observation with real fixture file readback, control prerequisites and separately labeled host assumptions. Zero LLM calls.",
+      "measurement_status": "Setup blocked; run-01 retains 12/18 with confounded denial controls; fixture-repaired run-02 and final run-03 each 19/19, extracted native component kit 19/19 on Python 3.12.14. Original broader wording remains withheld in added posthoc control 19. All 108 native Python files match baseline 38231020084305c9c4b66344fe8a159150b2b739. Host isolation/hardware NOT_TESTED; full source-archive qualification separate.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "ledger",
+        "work-coordination"
+      ]
+    },
+    {
       "family": "composed-boundaries-02",
       "artifacts": "evaluation/composed-boundaries-02",
       "tests": [

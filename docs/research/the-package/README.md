@@ -1,6 +1,8 @@
 # The Package — MPLPB / Nabu
 
-Last reviewed: 2026-12-19.
+Last reviewed: 2026-12-23.
+
+[Software interlock observation](../software-interlock/README.md): a scoped description of native checks, retained allow/deny and effect controls, and the host protections this observation does not qualify.
 
 **Version 1.0 · Architecture and evidence note · Mitchell D. McPhetridge**
 

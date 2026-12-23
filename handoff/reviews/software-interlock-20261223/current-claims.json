@@ -1,0 +1,108 @@
+{
+  "schema": "software-interlock-claims-v1",
+  "native_baseline": "38231020084305c9c4b66344fe8a159150b2b739",
+  "observation_scope": "Original 18-case authored native source-support and WorkStore dispatch fixture (run-01: 12/18); repaired 19-case fixture including explicitly posthoc control 19, which keeps the original broader work wording withheld. Subsequent runs and extracted-component replays repeat the same authored cases, not independent samples. Programmed local adapters; no live AI calls. Host permissions/isolation, verifier/reference protection, complete host mediation and arbitrary-adapter confinement are NOT_TESTED; hardware protection is NOT_IMPLEMENTED/NOT_TESTED.",
+  "result_report": "REPORT.md",
+  "claims": [
+    {
+      "id": "source-support",
+      "claim": "Eligible source support with competing/absent/restricted/changed-source withholds; exact canonical character spans; no external truth authentication.",
+      "test_file": "tests/test_software_interlock.py",
+      "tests": [
+        "test_01_current_source_returns_scoped_support",
+        "test_02_no_eligible_source_withholds",
+        "test_03_competing_statements_stop",
+        "test_04_changed_bytes_are_not_promoted",
+        "test_05_external_restriction_withholds",
+        "test_06_controlled_successor_keeps_history",
+        "test_07_citations_match_canonical_character_spans"
+      ],
+      "measurement_status": "Named cases PASS in run-03 and extracted component replay; original run-01 remains 12/18 with documented confounded denial controls."
+    },
+    {
+      "id": "support-not-authority",
+      "claim": "A supported source answer does not grant dispatch permission.",
+      "test_file": "tests/test_software_interlock.py",
+      "tests": [
+        "test_08_source_support_does_not_grant_execution"
+      ],
+      "measurement_status": "Named cases PASS in run-03 and extracted component replay; original run-01 remains 12/18 with documented confounded denial controls."
+    },
+    {
+      "id": "dispatch",
+      "claim": "The registered native dispatch boundary allows the valid fixture and blocks the declared denied requests without extra adapter calls or audit changes.",
+      "test_file": "tests/test_software_interlock.py",
+      "tests": [
+        "test_09_authorized_dispatch_has_real_readback",
+        "test_10_unregistered_adapter_blocks",
+        "test_11_effect_class_mismatch_blocks",
+        "test_12_stale_action_revision_blocks",
+        "test_13_stale_snapshot_blocks",
+        "test_14_replaced_seat_rejects_old_credential",
+        "test_15_withdrawn_input_blocks_dispatch",
+        "test_16_same_action_is_not_dispatched_twice"
+      ],
+      "measurement_status": "Named cases PASS in run-03 and extracted component replay; original run-01 remains 12/18 with documented confounded denial controls."
+    },
+    {
+      "id": "controlled-revision",
+      "claim": "Native successor writes retain retired source history.",
+      "test_file": "tests/test_software_interlock.py",
+      "tests": [
+        "test_06_controlled_successor_keeps_history"
+      ],
+      "measurement_status": "Named cases PASS in run-03 and extracted component replay; original run-01 remains 12/18 with documented confounded denial controls."
+    },
+    {
+      "id": "failure-retention",
+      "claim": "Failed/indeterminate attempts and partial effects survive a fresh-process read; an uncertain predecessor blocks a repeat operation.",
+      "test_file": "tests/test_software_interlock.py",
+      "tests": [
+        "test_17_failed_effect_survives_fresh_process",
+        "test_18_uncertain_effect_survives_and_blocks_repeat"
+      ],
+      "measurement_status": "Named cases PASS in run-03 and extracted component replay; original run-01 remains 12/18 with documented confounded denial controls."
+    },
+    {
+      "id": "finite-grammar-withhold",
+      "claim": "The original broader work input remains needs_recheck, without adapter dispatch. This control was added after observing run-01.",
+      "test_file": "tests/test_software_interlock.py",
+      "tests": [
+        "test_19_original_broader_work_wording_stays_withheld"
+      ],
+      "measurement_status": "Posthoc developer control PASS in run-02/run-03 and extracted replay; no independent language-coverage result."
+    }
+  ],
+  "host_requirements": [
+    {
+      "requirement": "Verifier/reference/policy and host-credential protection",
+      "status": "NOT_TESTED",
+      "test_ids": []
+    },
+    {
+      "requirement": "Complete mediation of all protected host effects",
+      "status": "NOT_TESTED",
+      "test_ids": []
+    },
+    {
+      "requirement": "OS/process isolation and filesystem permissions",
+      "status": "NOT_TESTED",
+      "test_ids": []
+    },
+    {
+      "requirement": "Arbitrary adapter correctness and confinement",
+      "status": "NOT_TESTED",
+      "test_ids": []
+    },
+    {
+      "requirement": "Hardware enclave, TPM, secure-element or ROM deployment",
+      "status": "NOT_TESTED",
+      "test_ids": []
+    }
+  ],
+  "limits": [
+    "No external truth or arbitrary authorship authentication",
+    "No invulnerability, undeletability, universal coverage or universal rollback",
+    "No independent users, live AI calls or comparative benefit measurement"
+  ]
+}

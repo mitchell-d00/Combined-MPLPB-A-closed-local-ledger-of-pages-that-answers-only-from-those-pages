@@ -1,0 +1,94 @@
+test_01_current_source_returns_scoped_support (tests.test_software_interlock.SoftwareInterlockTests.test_01_current_source_returns_scoped_support) ... ok
+test_02_no_eligible_source_withholds (tests.test_software_interlock.SoftwareInterlockTests.test_02_no_eligible_source_withholds) ... ok
+test_03_competing_statements_stop (tests.test_software_interlock.SoftwareInterlockTests.test_03_competing_statements_stop) ... ok
+test_04_changed_bytes_are_not_promoted (tests.test_software_interlock.SoftwareInterlockTests.test_04_changed_bytes_are_not_promoted) ... ok
+test_05_external_restriction_withholds (tests.test_software_interlock.SoftwareInterlockTests.test_05_external_restriction_withholds) ... ok
+test_06_controlled_successor_keeps_history (tests.test_software_interlock.SoftwareInterlockTests.test_06_controlled_successor_keeps_history) ... FAIL
+test_07_citations_match_canonical_character_spans (tests.test_software_interlock.SoftwareInterlockTests.test_07_citations_match_canonical_character_spans) ... FAIL
+test_08_source_support_does_not_grant_execution (tests.test_software_interlock.SoftwareInterlockTests.test_08_source_support_does_not_grant_execution) ... ok
+test_09_authorized_dispatch_has_real_readback (tests.test_software_interlock.SoftwareInterlockTests.test_09_authorized_dispatch_has_real_readback) ... ERROR
+test_10_unregistered_adapter_blocks (tests.test_software_interlock.SoftwareInterlockTests.test_10_unregistered_adapter_blocks) ... ok
+test_11_effect_class_mismatch_blocks (tests.test_software_interlock.SoftwareInterlockTests.test_11_effect_class_mismatch_blocks) ... ok
+test_12_stale_action_revision_blocks (tests.test_software_interlock.SoftwareInterlockTests.test_12_stale_action_revision_blocks) ... ok
+test_13_stale_snapshot_blocks (tests.test_software_interlock.SoftwareInterlockTests.test_13_stale_snapshot_blocks) ... ok
+test_14_replaced_seat_rejects_old_credential (tests.test_software_interlock.SoftwareInterlockTests.test_14_replaced_seat_rejects_old_credential) ... ok
+test_15_withdrawn_input_blocks_dispatch (tests.test_software_interlock.SoftwareInterlockTests.test_15_withdrawn_input_blocks_dispatch) ... ok
+test_16_same_action_is_not_dispatched_twice (tests.test_software_interlock.SoftwareInterlockTests.test_16_same_action_is_not_dispatched_twice) ... ERROR
+test_17_failed_effect_survives_fresh_process (tests.test_software_interlock.SoftwareInterlockTests.test_17_failed_effect_survives_fresh_process) ... ERROR
+test_18_uncertain_effect_survives_and_blocks_repeat (tests.test_software_interlock.SoftwareInterlockTests.test_18_uncertain_effect_survives_and_blocks_repeat) ... ERROR
+
+======================================================================
+ERROR: test_09_authorized_dispatch_has_real_readback (tests.test_software_interlock.SoftwareInterlockTests.test_09_authorized_dispatch_has_real_readback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/combined-browser-startup-20261223/tests/test_software_interlock.py", line 196, in test_09_authorized_dispatch_has_real_readback
+    result = self.execute()
+             ^^^^^^^^^^^^^^
+  File "/workspace/combined-browser-startup-20261223/tests/test_software_interlock.py", line 106, in execute
+    result = self.store.execute(token, id=ident, expected_revision=revision,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/combined-browser-startup-20261223/mplpb_work/store.py", line 809, in execute
+    raise Denied('Action is not currently permissible')
+mplpb_work.errors.Denied: Action is not currently permissible
+
+======================================================================
+ERROR: test_16_same_action_is_not_dispatched_twice (tests.test_software_interlock.SoftwareInterlockTests.test_16_same_action_is_not_dispatched_twice)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/combined-browser-startup-20261223/tests/test_software_interlock.py", line 237, in test_16_same_action_is_not_dispatched_twice
+    self.execute()
+  File "/workspace/combined-browser-startup-20261223/tests/test_software_interlock.py", line 106, in execute
+    result = self.store.execute(token, id=ident, expected_revision=revision,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/combined-browser-startup-20261223/mplpb_work/store.py", line 809, in execute
+    raise Denied('Action is not currently permissible')
+mplpb_work.errors.Denied: Action is not currently permissible
+
+======================================================================
+ERROR: test_17_failed_effect_survives_fresh_process (tests.test_software_interlock.SoftwareInterlockTests.test_17_failed_effect_survives_fresh_process)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/combined-browser-startup-20261223/tests/test_software_interlock.py", line 249, in test_17_failed_effect_survives_fresh_process
+    receipt = self.execute()['receipt']
+              ^^^^^^^^^^^^^^
+  File "/workspace/combined-browser-startup-20261223/tests/test_software_interlock.py", line 106, in execute
+    result = self.store.execute(token, id=ident, expected_revision=revision,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/combined-browser-startup-20261223/mplpb_work/store.py", line 809, in execute
+    raise Denied('Action is not currently permissible')
+mplpb_work.errors.Denied: Action is not currently permissible
+
+======================================================================
+ERROR: test_18_uncertain_effect_survives_and_blocks_repeat (tests.test_software_interlock.SoftwareInterlockTests.test_18_uncertain_effect_survives_and_blocks_repeat)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/combined-browser-startup-20261223/tests/test_software_interlock.py", line 263, in test_18_uncertain_effect_survives_and_blocks_repeat
+    receipt = self.execute()['receipt']
+              ^^^^^^^^^^^^^^
+  File "/workspace/combined-browser-startup-20261223/tests/test_software_interlock.py", line 106, in execute
+    result = self.store.execute(token, id=ident, expected_revision=revision,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/combined-browser-startup-20261223/mplpb_work/store.py", line 809, in execute
+    raise Denied('Action is not currently permissible')
+mplpb_work.errors.Denied: Action is not currently permissible
+
+======================================================================
+FAIL: test_06_controlled_successor_keeps_history (tests.test_software_interlock.SoftwareInterlockTests.test_06_controlled_successor_keeps_history)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/combined-browser-startup-20261223/tests/test_software_interlock.py", line 172, in test_06_controlled_successor_keeps_history
+    self.assertTrue(result['answer_supported'])
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_07_citations_match_canonical_character_spans (tests.test_software_interlock.SoftwareInterlockTests.test_07_citations_match_canonical_character_spans)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/combined-browser-startup-20261223/tests/test_software_interlock.py", line 181, in test_07_citations_match_canonical_character_spans
+    self.assertTrue(result['answer_supported'])
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.764s
+
+FAILED (failures=2, errors=4)

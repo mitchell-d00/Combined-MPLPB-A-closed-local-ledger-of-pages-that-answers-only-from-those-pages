@@ -1,0 +1,53 @@
+name: Software interlock component observation
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  native-observation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.8', '3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Freeze and extract a tracked native component kit
+        run: |
+          git rev-parse HEAD > "$RUNNER_TEMP/interlock-commit.txt"
+          git archive --format=zip --output="$RUNNER_TEMP/interlock-source.zip" HEAD \
+            LICENSE mplpb_answers mplpb_combined mplpb_work \
+            tools/software_interlock_observation.py \
+            tests/__init__.py tests/test_software_interlock.py \
+            evaluation/software-interlock-01/protocol.json
+          sha256sum "$RUNNER_TEMP/interlock-source.zip" > "$RUNNER_TEMP/interlock-source.zip.sha256"
+          python -m zipfile -t "$RUNNER_TEMP/interlock-source.zip"
+          mkdir "$RUNNER_TEMP/interlock-extracted"
+          python -m zipfile -e "$RUNNER_TEMP/interlock-source.zip" "$RUNNER_TEMP/interlock-extracted"
+      - name: Execute unchanged native boundaries from the component archive
+        working-directory: ${{ runner.temp }}/interlock-extracted
+        run: python -m tools.software_interlock_observation --output "$RUNNER_TEMP/interlock-results"
+      - name: Retain results including failures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: software-interlock-${{ matrix.python }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/interlock-results/
+            ${{ runner.temp }}/interlock-source.zip
+            ${{ runner.temp }}/interlock-source.zip.sha256
+            ${{ runner.temp }}/interlock-commit.txt
+          retention-days: 30
+          if-no-files-found: warn

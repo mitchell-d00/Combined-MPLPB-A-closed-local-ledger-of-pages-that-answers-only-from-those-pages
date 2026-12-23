@@ -1,0 +1,15 @@
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	﻿2026-12-23T17:47:41.0052478Z ##[group]Run python tools/check_repository_infrastructure.py
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	2026-12-23T17:47:41.0052824Z [36;1mpython tools/check_repository_infrastructure.py[0m
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	2026-12-23T17:47:41.0053046Z [36;1mpython -m tools.audit_documentation[0m
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	2026-12-23T17:47:41.0101027Z shell: /usr/bin/bash -e {0}
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	2026-12-23T17:47:41.0101198Z env:
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	2026-12-23T17:47:41.0101368Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	2026-12-23T17:47:41.0101626Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	2026-12-23T17:47:41.0101869Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	2026-12-23T17:47:41.0102202Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	2026-12-23T17:47:41.0102429Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	2026-12-23T17:47:41.0102648Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	2026-12-23T17:47:41.0102839Z ##[endgroup]
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	2026-12-23T17:47:41.6378193Z FAIL infrastructure synchronization:
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	2026-12-23T17:47:41.6378833Z - README.md must have fewer than 180 lines for the release quickstart
+infrastructure-sync	Fail on stale UI, JavaScript API, docs, corpus or packaging links	2026-12-23T17:47:41.6454163Z ##[error]Process completed with exit code 1.

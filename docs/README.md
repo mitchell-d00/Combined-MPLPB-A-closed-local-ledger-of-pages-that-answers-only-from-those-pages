@@ -1,6 +1,8 @@
 # Documentation index
 
-Last reviewed: 2026-12-21.
+Last reviewed: 2026-12-23.
+
+[Software interlock](SOFTWARE_INTERLOCK.md): named native boundaries, [observation and limits](research/software-interlock/README.md), and [retained component checks](../evaluation/software-interlock-01/README.md), and [attributed review recording](../handoff/reviews/software-interlock-20261223/README.md).
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 

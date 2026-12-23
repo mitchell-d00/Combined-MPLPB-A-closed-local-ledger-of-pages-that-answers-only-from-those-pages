@@ -1,0 +1,10 @@
+{
+  "observed_at_utc": "2026-12-23T19:51:43.646364+00:00",
+  "command": "python /workspace/browser-storage-quota-20261223/regenerate_sparse.py /workspace/combined-browser-startup-20261223",
+  "status": "FAILED",
+  "provenance": "First original stderr copied verbatim from tool return; the shell wrapper proceeded to later commands, so wrapper exit0 was not interpreted as generator success.",
+  "stderr": "Traceback (most recent call last):\n  File \"/workspace/browser-storage-quota-20261223/regenerate_sparse.py\", line 24, in <module>\n    h.build(root);h.check(root)\n    ^^^^^^^^^^^^^\n  File \"/workspace/combined-browser-startup-20261223/tools/build_handoff.py\", line 91, in build\n    record=update_record(root)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/combined-browser-startup-20261223/tools/build_handoff.py\", line 52, in update_record\n    raise ValueError('Update record needs instruction, scope, validation, limitations, next_steps')\nValueError: Update record needs instruction, scope, validation, limitations, next_steps\n",
+  "cause": "The handoff update schema disallows the added approved_scope key.",
+  "correction": "Detailed authorization object moved to APPROVED_SCOPE.json; scope preserved in existing update.json scope array. Original generator unchanged.",
+  "prior_recording_candidate_sha256": "9ca59879c44720f6315c8b63f878589f16bb535a548503b0f462e70a5d45bec0"
+}

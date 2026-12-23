@@ -6,6 +6,20 @@
 
 Last reviewed: 2026-12-23.
 
+## Software interlock observation · draft, 23 December 2026
+
+[Native boundaries and host assumptions](SOFTWARE_INTERLOCK.md) now have a
+[claim-to-test record](../evaluation/software-interlock-01/README.md). The first
+executed fixture remains 12/18 with disclosed setup confounds. Repaired local
+and extracted-component runs each matched 19/19, including a posthoc control
+that keeps the original broader work wording withheld. All 108 native Python
+files match the baseline; 77 focused regressions passed after an initial
+sandbox loopback-socket blocker. Host permissions/isolation, hardware and
+independent-user benefit are NOT_TESTED. Exact-head CI and full source-archive
+qualification remain separate from these local component observations.
+
+The [attributed review recording](../handoff/reviews/software-interlock-20261223/README.md) preserves fresh Al’s review and continuing Al’s reconciliation separately. Current claim metadata distinguishes original18/repaired19 and posthoc control19; the citation-routing correction is a separate recorder addendum. This is documentation and custody work, with no new experimental cases or independent-review claim for Betty.
+
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
 

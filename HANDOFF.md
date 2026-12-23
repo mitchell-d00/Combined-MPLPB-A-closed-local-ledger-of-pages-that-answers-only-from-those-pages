@@ -4,8 +4,8 @@ Last reviewed: 2026-12-23.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b375ddd9470aac0872e2e1de527bc39040ca31a9` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `820d8e7b254e1b83b6b19e07568c46e984da2ba65900cc3886db8780a6a08320`.
+Base commit: `6764c65fa5111d1598a703c28c09ff6da964470a` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `18cf6c6595d9673938c7b9e713a9bee5d6ae2bba33ebc6f3d64ab99b8330611f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,32 +15,35 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-It’s doing it again
+I agree
 
 ### Implemented scope
 
-- Correct the demonstrated localStorage/IndexedDB startup dependency; interface quota is advisory with explicit conversation-index/settings limits, while native restore and durable-save gates remain required.
-- Preserve native Python reader, ownership, provenance, ledger saves and one-writer semantics. Preserve first results and failures. Supplied private screenshots/device settings are not published.
-- OneOwner is a separate product update, using a reviewed immutable canonical engine pin and its own warning/qualification.
+- Approved audience/destination: public technical; existing draft PR311; research/software-interlock-20261223; handoff/reviews/software-interlock-20261223/. Structured authorization detail is retained in APPROVED_SCOPE.json; later approval authorizes this recording only.
+- Preserve the fresh Al original return and continuing Al reconciliation as separate unchanged ZIPs on draft PR311, with distinct reviewer/coordinator/recorder attribution and temporal custody.
+- Clarify only current claims.json observation_scope: original18, repaired19 including posthoc19, same-case replays and host/hardware limits. Add separately attributed START_HERE citation-routing addendum without editing original review/source packet.
+- Maintain necessary current indexes/classification/status and generated Gremlin/HANDOFF; publish one recording packet with contract/member manifests and verify remote bytes. Prepare an Imp receipt here; keep publication on this draft branch.
 
 ### Validation recorded
 
-- Real localStorage quota exhaustion on both public baseline apps blocked before worker creation while a separate IndexedDB write/reopen/read succeeded in isolated Chromium profiles.
-- Six Chromium candidate controls passed: interface denial/quota/real quota, native ledger denial/quota, and combined quota. A native collection and chat transcript survived reload by explicit IDs when interface storage failed; automatic UI-index resume is not claimed. Marker, writer exclusion and Retry recovery passed.
-- Node transport, desktop UI-script, JavaScript API and current-status snapshot checks passed. First negative assertion timing failure and sparse asset/fixture setup gaps are retained separately.
-- Source/evidence ZIP was verified locally with member hashes. Exact-head hosted archive checks and WebKit qualification remain pending; no release claim is made.
-- The first OneOwner UI check could not click Chat because its narrow-screen Menu was collapsed. Native startup and the interface warning had already appeared. The test now opens the visible Menu before selecting Chat; the first FAIL report is retained. This follow-up changes the test driver, not native runtime behavior.
+- Three supplied input ZIP outer SHA-256, CRC and all encountered member manifests/nested ZIPs verified before copying; continuing packet embeds original fresh return unchanged.
+- All108 packaged native Python files match native baseline38231020084305c9c4b66344fe8a159150b2b739. No experimental cases executed by this recorder.
+- Original source packet and retained first setup/12-of-18/README-cap failures remain unchanged. Further local documentation/integrity checks and exact-head automatic CI are recorded in the timestamped PR turn after they occur.
+- Targeted changed-document classification/marker/link, status-snapshot, protected-path and exact input-inventory checks passed; only claims observation_scope changes. README is unchanged178 lines.
+- First pre-stage audit classification stop retained; subsequent staged full audit is blocked by omitted baseline Themis REPORT.md. First infrastructure check is blocked by omitted sparse baseline paths. Original logs remain in recording packet; no local full-audit pass is claimed.
+- First coordination generation rejected an unsupported approved_scope metadata key. Preserve its exact error and first local recording candidate; move the detailed object to separate APPROVED_SCOPE.json and retain approved scope in the existing scope array. No generator/checker change.
+- Continuing Al static verification identified noncanonical prepared Imp receipt fields. Retain original checker error and second pre-publication packet; corrected Betty/UTC/immutable-pin receipt passes existing event checker and remains prepared only, with detailed scoped identity in recorder entry.
 
 ### Limitations and blocked checks
 
-- The exact device/OS cause of the interface quota remains unresolved; this corrects a demonstrated preflight coupling and misleading classification. It does not establish universal iPad compatibility.
-- Settings/conversation indexes and product Hub storage may remain unavailable when localStorage fails. A persistent warning and native chat export preserve the distinction; no volatile native ledger fallback is added.
-- Sparse local map/handoff generation reuses baseline hashes only for unchanged omitted files. Full-checkout and ZIP CI must independently qualify the source.
+- Open component evidence review only: fresh Al is reviewer, continuing Al reconciles evidence he helped produce, Betty records/amends documentation. No second independent review or claim about other Betty chats.
+- Replays repeat the same authored cases. Host permissions/isolation, complete host mediation, verifier/reference protection and arbitrary adapter confinement remain NOT_TESTED; hardware NOT_IMPLEMENTED/NOT_TESTED.
+- Local checkout is sparse; unchanged omitted baseline hashes may be reused only for coordination generation. Full-checkout CI remains authoritative. No new experiments, native/test changes, release, merge or deployment.
 
 ### Next steps
 
-- Verify the published packet and corrected source pin; run supported hosted WebKit and all required archive/native checks.
-- Qualify OneOwner separately against the immutable corrected engine, then merge only green candidates and verify both public deployments.
+- Generate/check current Gremlin/HANDOFF coordination, publish the recording ZIP on draft311, then read back immutable outer/member hashes and report exact-head automatic CI.
+- Verify immutable remote outer/member hashes, post timestamped own-turn report and give continuing Al the literal PR/ZIP/full-commit/path/SHA-256 prompt with shared contract. Continuing Al performs bounded read-only verification/recommendation to Mitchell.
 
 ## Use this ZIP in your repository
 

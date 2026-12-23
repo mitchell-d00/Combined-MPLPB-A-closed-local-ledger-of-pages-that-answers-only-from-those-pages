@@ -1,0 +1,10 @@
+{
+  "observed_at": "2026-12-23T17:29:26.024036+00:00",
+  "status": "BLOCKED_BEFORE_CASES",
+  "cases_executed": 0,
+  "error": "ImportError: cannot import name body_text from mplpb_combined.record",
+  "cause": "New test fixture imported the canonical body projection from the wrong package; native pipeline imports mplpb_answers.body_text.",
+  "native_runtime_changed": false,
+  "retained_input_zip_sha256": "34799063d837158b786e9dff75072a86bf2158690845c9676b611db0d40d55ab",
+  "repair": "Correct test import; retain this setup attempt and use a new run. Harden runner preflight recording before loading tests."
+}
