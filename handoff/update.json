@@ -10,7 +10,8 @@
     "Both live apps opened separately in shared Chrome. Concurrent opening hit the expected same-origin writer guard. OneOwner source inspection and strict Ask responded after the other tab closed. Exact iPad denial cause is not established.",
     "Real isolated Chromium candidates preserve a pre-existing storage marker, refuse denied/full preflight without starting workers, retry into the actual native runtime after access returns, refuse a second writer and recover after its tab closes. Baseline screens and candidate results retained separately.",
     "Node transport controls pass including existing ordering/integrity/fail-stop probes and new denial/quota/deadline/lock-release controls. No volatile save fallback.",
-    "Separate OneOwner 14 Python tests, eight Node test files, five native overlay checks and existing24-check current-product journey passed locally. These do not substitute for hosted release qualification."
+    "Separate OneOwner 14 Python tests, eight Node test files, five native overlay checks and existing24-check current-product journey passed locally. These do not substitute for hosted release qualification.",
+    "First hosted infrastructure/regression checks at672beb745384f458a55e5c98d8999527144d18f6 found HANDOFF.md reviewed2026-12-23 but its catalog entry still said2026-12-21. Corrected that review entry; runtime code and the first published packet remain unchanged. First CI log retained."
   ],
   "limitations": [
     "No physical iPad or WebKit qualification. Browser storage policy/quota cannot be inferred from a screenshot or changed remotely without the operator.",

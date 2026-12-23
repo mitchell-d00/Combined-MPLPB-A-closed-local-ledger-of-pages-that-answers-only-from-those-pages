@@ -4,8 +4,8 @@ Last reviewed: 2026-12-23.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `c55fd5ecd241c7b087034d8895c0b8653d70b751` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b7c093e7259d2dd60ba5da69824ffc72f2482c1f6bfac2b81468fa1b97884883`.
+Base commit: `672beb745384f458a55e5c98d8999527144d18f6` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `49a8c9d5204ad449a6ac9825b0da8361843c576939041a32ec3101702bda025d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -29,6 +29,7 @@ Smoketest these as a user both are stalling on load
 - Real isolated Chromium candidates preserve a pre-existing storage marker, refuse denied/full preflight without starting workers, retry into the actual native runtime after access returns, refuse a second writer and recover after its tab closes. Baseline screens and candidate results retained separately.
 - Node transport controls pass including existing ordering/integrity/fail-stop probes and new denial/quota/deadline/lock-release controls. No volatile save fallback.
 - Separate OneOwner 14 Python tests, eight Node test files, five native overlay checks and existing24-check current-product journey passed locally. These do not substitute for hosted release qualification.
+- First hosted infrastructure/regression checks at672beb745384f458a55e5c98d8999527144d18f6 found HANDOFF.md reviewed2026-12-23 but its catalog entry still said2026-12-21. Corrected that review entry; runtime code and the first published packet remain unchanged. First CI log retained.
 
 ### Limitations and blocked checks
 
