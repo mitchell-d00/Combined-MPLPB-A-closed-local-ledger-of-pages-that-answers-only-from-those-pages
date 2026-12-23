@@ -59,8 +59,10 @@ def build(core_archive, output):
                   '<p>The embedded Python engine checks your sealed pages inside this browser. '
                   'No local server is needed. Allow browser storage to resume your session.</p>'
                   '<div id="connection-error" class="small" role="status" aria-live="polite"></div>'
-                  '<p id="connection-recovery" hidden>Startup stopped; this is not a running ledger. Do not clear website data to troubleshoot: it can erase saved pages and chats. Check storage permission or free space, then retry. Only one MPLPB or OneOwner tab can write this shared save at a time.</p>'
-                  '<button id="connection-retry" class="primary" type="button" hidden>Retry startup</button></section>', html, count=1, flags=re.S)
+                  '<p id="connection-recovery" hidden>Startup stopped; this is not a running ledger. Do not clear website data to troubleshoot: it can erase saved pages and chats. A browser quota error is not proof that the device is full. Only one MPLPB or OneOwner tab can write this shared save at a time.</p>'
+                  '<details id="connection-diagnostics" hidden><summary>Technical startup detail</summary><pre id="connection-diagnostics-text"></pre></details>'
+                  '<button id="connection-retry" class="primary" type="button" hidden>Retry startup</button></section>'
+                  '<aside id="browser-interface-storage" class="panel" role="status" aria-live="polite" hidden></aside>', html, count=1, flags=re.S)
     html = html.replace('async function api(url,options){const response=await fetch(url,options),data=await response.json();if(!response.ok)throw Error(data.error||\'Request failed\');return data;}',
                         'async function api(url,options){return browserApi(url,options);}')
     ending = "if(location.protocol==='file:')$('connection').hidden=false;else boot();"
