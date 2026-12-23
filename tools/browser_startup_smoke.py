@@ -84,6 +84,7 @@ def main():
       state=page.evaluate('MPLPBBrowserStorage.status()');case['runtime_status']=state;assert state['ledger_verified'] and state['interface']['available'] is False,case
       if mode=='real-quota':assert page.evaluate('window.__boundaryRealQuota'),case
       if a.kind=='oneowner':
+       if not page.locator('#oo-nav').is_visible():page.get_by_text('Menu',exact=True).click()
        page.get_by_role('button',name='Chat',exact=True).click()
        page.locator('#oo-chat-input').fill('hello');page.locator('#oo-chat-send').click()
        expect(page.locator('#oo-chat-status')).to_contain_text('export this session',timeout=90000)

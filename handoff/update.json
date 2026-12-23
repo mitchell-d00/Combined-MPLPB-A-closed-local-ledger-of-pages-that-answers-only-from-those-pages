@@ -10,7 +10,8 @@
     "Real localStorage quota exhaustion on both public baseline apps blocked before worker creation while a separate IndexedDB write/reopen/read succeeded in isolated Chromium profiles.",
     "Six Chromium candidate controls passed: interface denial/quota/real quota, native ledger denial/quota, and combined quota. A native collection and chat transcript survived reload by explicit IDs when interface storage failed; automatic UI-index resume is not claimed. Marker, writer exclusion and Retry recovery passed.",
     "Node transport, desktop UI-script, JavaScript API and current-status snapshot checks passed. First negative assertion timing failure and sparse asset/fixture setup gaps are retained separately.",
-    "Source/evidence ZIP was verified locally with member hashes. Exact-head hosted archive checks and WebKit qualification remain pending; no release claim is made."
+    "Source/evidence ZIP was verified locally with member hashes. Exact-head hosted archive checks and WebKit qualification remain pending; no release claim is made.",
+    "The first OneOwner UI check could not click Chat because its narrow-screen Menu was collapsed. Native startup and the interface warning had already appeared. The test now opens the visible Menu before selecting Chat; the first FAIL report is retained. This follow-up changes the test driver, not native runtime behavior."
   ],
   "limitations": [
     "The exact device/OS cause of the interface quota remains unresolved; this corrects a demonstrated preflight coupling and misleading classification. It does not establish universal iPad compatibility.",
