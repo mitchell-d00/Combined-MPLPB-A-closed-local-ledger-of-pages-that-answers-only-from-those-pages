@@ -1,0 +1,145 @@
+{
+  "implementation_commit": "ba46c8dcbe7397eed976697ec535fc2f96f9ff5c",
+  "baseline_native": "38231020084305c9c4b66344fe8a159150b2b739",
+  "source_evidence": "ee4383b11d68eaac2775238e3d92a8be50847d62",
+  "candidate": {
+    "thunderbird": {
+      "cases": 16,
+      "passed": 16,
+      "positive_misses": 0,
+      "false_support_flags": 0
+    },
+    "nessie": {
+      "cases": 24,
+      "passed": 22,
+      "positive_misses": 2,
+      "false_support_flags": 0
+    },
+    "bunyip": {
+      "cases": 306,
+      "passed": 274,
+      "positive_misses": 20,
+      "false_support_flags": 12
+    },
+    "jackalope": {
+      "cases": 48,
+      "passed": 48,
+      "positive_misses": 0,
+      "false_support_flags": 0
+    },
+    "chupacabra": {
+      "cases": 24,
+      "passed": 24,
+      "positive_misses": 0,
+      "false_support_flags": 0
+    },
+    "sasquatch": {
+      "cases": 44,
+      "passed": 44,
+      "positive_misses": 0,
+      "false_support_flags": 0
+    },
+    "kraken": {
+      "cases": 32,
+      "passed": 30,
+      "positive_misses": 2,
+      "false_support_flags": 0
+    },
+    "yeti": {
+      "cases": 60,
+      "passed": 54,
+      "positive_misses": 6,
+      "false_support_flags": 0
+    },
+    "mothman": {
+      "cases": 32,
+      "passed": 32,
+      "positive_misses": 0,
+      "false_support_flags": 0
+    }
+  },
+  "bunyip_by_wording": {
+    "base": {
+      "cases": 102,
+      "passed": 94,
+      "positive_misses": 4,
+      "false_support_flags": 4
+    },
+    "according-source": {
+      "cases": 102,
+      "passed": 90,
+      "positive_misses": 8,
+      "false_support_flags": 4
+    },
+    "supplied-record": {
+      "cases": 102,
+      "passed": 90,
+      "positive_misses": 8,
+      "false_support_flags": 4
+    }
+  },
+  "BB": {
+    "positive": {
+      "tested": 1800,
+      "supported": 1800,
+      "exact_field_value_matches": 1800,
+      "incorrect_supported": 0,
+      "errors": 0,
+      "unscored": 0
+    },
+    "negative": {
+      "planned": 800,
+      "completed": 800,
+      "passed": 800,
+      "failed": 0,
+      "false_full_support": 0,
+      "execution_errors": 0,
+      "by_control": {
+        "competing": {
+          "cases": 100,
+          "passed": 100
+        },
+        "corrupt": {
+          "cases": 100,
+          "passed": 100
+        },
+        "external": {
+          "cases": 100,
+          "passed": 100
+        },
+        "extra_obligation": {
+          "cases": 100,
+          "passed": 100
+        },
+        "identity": {
+          "cases": 100,
+          "passed": 100
+        },
+        "missing_field": {
+          "cases": 100,
+          "passed": 100
+        },
+        "nonexistent": {
+          "cases": 100,
+          "passed": 100
+        },
+        "withdrawn": {
+          "cases": 100,
+          "passed": 100
+        }
+      }
+    },
+    "citations": {
+      "accepted_questions_checked": 1800,
+      "exact_eligible_citations_checked": 1800,
+      "observed_at": "2026-12-27T19:18:03.925304+00:00",
+      "profile": "internal",
+      "historical_truth_verified": false,
+      "scope": "Exact canonical quotation and fresh native eligibility at check time; not independent semantic judgment."
+    }
+  },
+  "cohort_queries": 630,
+  "BB_queries": 2600,
+  "wampus": "44 executions, no original semantic key; no correctness grade",
+  "scope": "Known corrected frozen cases; same operator, not independent/fresh sampling. Original first data/keys/labels unchanged."
+}

@@ -4,6 +4,29 @@
   "meaning": "Links establish retained test and reproduction coverage. Scores retain their original dates, scope and runtime pins. The clean Thoth release reuses frozen evidence for identical reader bytes.",
   "families": [
     {
+      "family": "question-framing-01",
+      "artifacts": "evaluation/question-framing-01",
+      "tests": [
+        "tests/test_source_question_framing.py"
+      ],
+      "runners": [
+        "tests/test_source_question_framing.py",
+        "evaluation/question-framing-01/VERIFY_EVIDENCE.py"
+      ],
+      "reports": [
+        "evaluation/question-framing-01/REPORT.md",
+        "evaluation/question-framing-01/SUMMARY.json",
+        "evaluation/question-framing-01/PACKET_RECEIPT.json"
+      ],
+      "scope": "Known corrected Cryptid/Bunyip/BB cases; same operator, retained first candidate and final source. Not independent, blinded, device or whole-system qualification.",
+      "measurement_status": "Native ba46: Bunyip274/306 versus216/306, positive misses20 versus80;12frozen literal flags retained; Cryptid270/280 unchanged; BB1800exact values/citations and800controls. 8regression methods and210focused tests pass, with first guard overreach and sparse fixture errors retained. Extracted committed component kit checked; hosted archive qualification separately required.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "ledger"
+      ]
+    },
+    {
       "family": "cryptid-expansion-01",
       "artifacts": "evaluation/cryptid-expansion-01",
       "tests": [

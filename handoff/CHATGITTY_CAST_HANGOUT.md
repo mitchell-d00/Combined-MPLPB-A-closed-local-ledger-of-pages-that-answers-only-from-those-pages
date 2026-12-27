@@ -690,3 +690,10 @@ Observed 2026-12-19T16:55:27.924972+00:00 (UTC). Mitchell authorized Argus as a 
 Observed UTC: 2026-12-27T17:04:43.631641+00:00
 
 Mitchell directed this continuing assistant to recover archived Bunyip/Wampus/Cryptid, Pole and named-person runs for modern pins. [Retained component report](../evaluation/reader-revisit-20261227/REPORT.md) distinguishes actual artifact uptake, native executions, scores, missing keys/captures, original setup failures and compatible Pole coordinator scope. Both conversation context and records were available. This is not an independent Cast trial or a context-versus-records effect estimate. Native rules and old expected outcomes remain unchanged. Outgoing publication verification and a future reviewer acknowledgment are separate. Next owner: Mitchell/fresh read-only Al reviewer; no merge/deployment authorized.
+
+
+## al-question-framing-recovered-20261227
+
+Observed UTC: 2026-12-27T20:19:25.086653+00:00
+
+Continuing Al recovered the committed native wording fix ba46c8dcbe7397eed976697ec535fc2f96f9ff5c after environment startup failures, confirmed its saved source/results, and pushed its exact branch before resuming documentation. Mitchell authorized merge. PR312 is already merged at32ea5f7837b63ef2170eea4dd4098369c5222f88; that research record stays unchanged. The separate [native repair](../evaluation/question-framing-01/REPORT.md) retains its first guard overreach, failed sparse setup attempts,20remaining positive misses and12frozen literal-grader flags. Same assistant/context and human direction remain available; this is operational recovery evidence, not a context-controlled causal study. Next owner: continuing Al completes the evidence/hosted checks, then merges only the verified head under the existing authorization.

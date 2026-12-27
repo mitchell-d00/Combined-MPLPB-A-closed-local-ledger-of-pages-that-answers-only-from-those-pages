@@ -1,5 +1,7 @@
 # Current implementation and evidence status
 
+[Native question-framing repair](../evaluation/question-framing-01/REPORT.md): known-case Bunyip matches216/306 →274/306, positive misses80 →20; Cryptid270/280 and BB1,800values/citations plus800controls preserved. Twelve frozen literal-grader flags, first overbroad guard and20remaining wording misses are retained. Component scope; hosted source/archive qualification is separate.
+
 [Cryptid / Bunyip / BB expansion](../evaluation/cryptid-expansion-01/REPORT.md): separate pre-run and fixture-correction freezes retain both attempts. Corrected assembly270/280Cryptid per reader; Bunyip wording limits and exact-key flags retained; both readers match1800BBvalues/citations and800controls. Native code is unchanged. These are dependent same-operator synthetic cases.
 
 [Deep-past recovery and modern-pin replay](research/deep-past-recovery/README.md): continuing Al recovered and used historical artifacts after cleanup. Cryptid925/941 contracts unchanged, D% development28/32 →32/32 positive matches, and retained conditional-field disagreements, unavailable keys and missing FRUS captures. This is an observed open recovery case with context also available; the native component counts are repeated historical memberships. No native repair, merge or deployment.

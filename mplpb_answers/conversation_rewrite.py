@@ -207,6 +207,17 @@ def propose(root, question, profile=None):
             continue
         bound = [item for item in lexicon if item['name'] == name]
         bound_labels = set().union(*(item['fields'] for item in bound))
+        # A natural opening-time request has a typed native proof path. Do not
+        # turn its explicitly unresolved value/scope into a definite answer by
+        # falling back to a raw field quote. Explicit field reads stay separate.
+        from .frames import parse as parse_frame
+        from .ordinary_evidence import opening_fields, contingent_opening_fields
+        typed = parse_frame(question)
+        if typed and typed.relation == 'opening_time':
+            checks = [opening_fields(typed, record) for record in records
+                      if any(record.path == item['pin']['path'] for item in bound)]
+            if any(contingent_opening_fields(check) for check in checks):
+                continue
         rule = shape.get('wording_rule')
         if rule and (not all(label_set <= item['fields'] for item in bound)
                      or competing_labels(rule, bound_labels)):

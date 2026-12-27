@@ -2,6 +2,18 @@
 import re
 VERSION='ordinary-question-bindings-v1'
 _BAD=re.compile(r'\b(?:and|or|if|unless|before|after|during|not|never|actually|false|formerly|currently|only|without|completed|happened)\b|[;:?!\n"“”]',re.I)
+def inspection_question(question):
+    """Remove one finite generic source-only prefix for parsing, never policy.
+
+    Named sources/speakers, temporal/conditional modifiers and all remaining
+    obligations stay verbatim. The caller keeps its original question.
+    """
+    q = question.strip()
+    return re.sub(
+        r'^(?:(?:According to|In) (?:the|this) (?:record|source)'
+        r'|(?:Using only|Based only on) the (?:supplied|provided) (?:records?|sources?)),\s+',
+        '', q, count=1, flags=re.I)
+
 def slot(text):
     return isinstance(text,str) and 1<=len(text)<=240 and not _BAD.search(text)
 def entity_slot(text):
@@ -15,10 +27,8 @@ def entity_slot(text):
             and not _BAD.search(re.sub(r'\band\b',' ',text,flags=re.I))
             and not re.search(r'\band\s+(?:who|what|which|when|where|why|how|is|are|does|do|did)\b',text,re.I))
 def request(question):
-    q=' '.join(question.strip().rstrip('?. ').split())
+    q=' '.join(inspection_question(question).rstrip('?. ').split())
     if len(q)>600:return None
-    q=re.sub(r'^According to (?:the|this) (?:record|source), ', '',q,flags=re.I)
-    q=re.sub(r'^In (?:the|this) (?:record|source), ', '',q,flags=re.I)
     q=re.sub(r'^(Who|What|Which task|To whom|At which time), according to (?:the|this) (?:record|source), ',r'\1 ',q,flags=re.I)
     def result(kind,**fields):
         if not all((entity_slot(v) if k=='entity' and kind=='description' else slot(v))
