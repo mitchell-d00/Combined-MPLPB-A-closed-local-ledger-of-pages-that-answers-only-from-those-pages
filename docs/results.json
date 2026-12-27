@@ -4,6 +4,53 @@
   "meaning": "Links establish retained test and reproduction coverage. Scores retain their original dates, scope and runtime pins. The clean Thoth release reuses frozen evidence for identical reader bytes.",
   "families": [
     {
+      "family": "cryptid-expansion-01",
+      "artifacts": "evaluation/cryptid-expansion-01",
+      "tests": [
+        "tools/cryptid_expansion_01.py",
+        "tools/bunyip_bb_expansion_01.py",
+        "tests/test_cryptid_expansion_fixture_binding.py",
+        "evaluation/cryptid-expansion-01/VERIFY_EVIDENCE.py"
+      ],
+      "runners": [
+        "tools/cryptid_trial_v5.py",
+        "tools/evaluate_field_questions.py",
+        "tools/bb_verify_citations_original.py"
+      ],
+      "reports": [
+        "evaluation/cryptid-expansion-01/REPORT.md"
+      ],
+      "scope": "Separately frozen same-operator parametric/layout/wording and BB lifecycle contrasts. No native repair or independent/blind claim.",
+      "measurement_status": "First6460primary queries and84fixture-only follow-ups across two native pins completed without execution errors. Assembly reuses588unaffected cohort outputs plus42corrected per reader; Cryptid270/280each, Bunyip218/306archived and216/306modern (80positive misses each; literal/policy flags retained), Wampus44pairedsame/unscored. BB1800values/citations and800controls each match. Original construction defect, first scores and both freezes preserved; native rules unchanged.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "ledger"
+      ]
+    },
+    {
+      "family": "reader-revisit-20261227",
+      "artifacts": "evaluation/reader-revisit-20261227",
+      "tests": [
+        "evaluation/reader-revisit-20261227/VERIFY_PACKET.py"
+      ],
+      "runners": [
+        "tools/cryptid_replay_packet_v5.py",
+        "tools/dpercent.py",
+        "tools/pole.py"
+      ],
+      "reports": [
+        "evaluation/reader-revisit-20261227/REPORT.md"
+      ],
+      "scope": "Archived public native reader replay plus actual continuing-assistant recovery/handoff observation; same historical cases, no independent or context-controlled comparison.",
+      "measurement_status": "Archived426 versus modern382: core925/941 contracts exact,16changes; D%development28/32→32/32 positive matches; both BB900 values/citations and200withholds, public preservation832/832 with569reused memberships. Original failures, missing keys, earliest Pole coordinator gap and absent FRUS captures retained. Linux/Python3.12.14 only.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "work-coordination"
+      ]
+    },
+    {
       "family": "composed-boundaries-02",
       "artifacts": "evaluation/composed-boundaries-02",
       "tests": [
