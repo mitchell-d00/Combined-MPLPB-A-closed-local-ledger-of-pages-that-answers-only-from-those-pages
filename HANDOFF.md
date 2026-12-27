@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-23.
+Last reviewed: 2026-12-27.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b375ddd9470aac0872e2e1de527bc39040ca31a9` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `820d8e7b254e1b83b6b19e07568c46e984da2ba65900cc3886db8780a6a08320`.
+Base commit: `1e01d65e782bbe35141742460fb244f44c9918db` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `44fcd719bd401831867239ec0a6ea8794920dfbe1d1690465c1473d2fcf2a76d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,32 +15,38 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-It’s doing it again
+Yes publish and let’s extend go ahead and expand cryptid and bunyip and bunyip BB
 
 ### Implemented scope
 
-- Correct the demonstrated localStorage/IndexedDB startup dependency; interface quota is advisory with explicit conversation-index/settings limits, while native restore and durable-save gates remain required.
-- Preserve native Python reader, ownership, provenance, ledger saves and one-writer semantics. Preserve first results and failures. Supplied private screenshots/device settings are not published.
-- OneOwner is a separate product update, using a reviewed immutable canonical engine pin and its own warning/qualification.
+- Explicitly authorized prior recovery packet is public on draftPR312 atc9c02031054e452fca883c783b541daac0108470; remote outer/CRC/25988member hashes verified; original publication blocker retained separately.
+- Prepare/freeze new same-operator Cryptid/Bunyip/BB synthetic test coverage, with native382/426 unchanged, keys outside public inputs/workers and old records unchanged.
+- Separate280Cryptidtemplate/layout,306Bunyipwording/layout,44unscoredWampus and BB1800positive/800negativequeries per reader. Add new BBwithdrawn/corrupt/competing/extra-obligation controls.
+- First execution complete: BB1800positives/citations and800controls each pass; original630cohort runs retained. Posthoc construction audit finds42affected cases per reader due case-sensitive fixture literals. Prepare a separately sealed fixture-only correction; preserve native rules, questions, budgets, expected decisions and all first grades.
+- Complete the separately frozen fixture correction and assemble588unchanged+42corrected cohort results per reader, with all original first outputs/grades retained. Native code and all old recovery evidence stay unchanged.
+- Publish one safe result ZIP containing both attempts, exact source/input commitments, posthoc flag interpretation and shared contract; update current indexes without global historical regrading.
 
 ### Validation recorded
 
-- Real localStorage quota exhaustion on both public baseline apps blocked before worker creation while a separate IndexedDB write/reopen/read succeeded in isolated Chromium profiles.
-- Six Chromium candidate controls passed: interface denial/quota/real quota, native ledger denial/quota, and combined quota. A native collection and chat transcript survived reload by explicit IDs when interface storage failed; automatic UI-index resume is not claimed. Marker, writer exclusion and Retry recovery passed.
-- Node transport, desktop UI-script, JavaScript API and current-status snapshot checks passed. First negative assertion timing failure and sparse asset/fixture setup gaps are retained separately.
-- Source/evidence ZIP was verified locally with member hashes. Exact-head hosted archive checks and WebKit qualification remain pending; no release claim is made.
-- The first OneOwner UI check could not click Chat because its narrow-screen Menu was collapsed. Native startup and the interface warning had already appeared. The test now opens the visible Menu before selecting Chat; the first FAIL report is retained. This follow-up changes the test driver, not native runtime behavior.
+- New public input ZIP CRC and1565member hashes verified; raw key/dice files excluded. Reader98/108source fingerprints match prior qualification.
+- Original helper/template files match repository versions; the historical BBcitation checker is copied unchanged at its pinned hash. Initial Yeti development-template missing-dependency stop and preparatory docstring clarification retained before any answer query.
+- Current freeze records NOT_RUN for new answer execution/scoring. BBfixture construction is preparation only. Sparse coordination/full-checkout qualification remain separate.
+- Two regression checks pass for sentence-initial literal binding, witness/proposition alignment, year idempotence and unchanged expected decision/budget. Correction42public inputs and key commitments frozen before follow-up; no corrected answer execution yet.
+- Both corrected-only runs complete: Yeti6/6each and Bunyip28/36each. Assembly270/280Cryptid, Bunyip218/306archived/216/306modern;80positive misses each,8positive Yes-prefix exact-key flags each plus2modern conditional-field withhold violations retained.
+- BB1800/1800exact values and eligible citations plus800/800controls each; kinds700abstain/100conflict. All first/follow-up commands exit0; no native rule change or execution error.
+- Final component ZIP outer CRC/member checks passed:67outer,1565original inputs,46corrected inputs,8210raw result hashes and98/108native file identities. First and corrected inputs and original recovery ZIP are unchanged. Posthoc consistency audit312expected-supported/partial cases found no residual literal/witness mismatches.
 
 ### Limitations and blocked checks
 
-- The exact device/OS cause of the interface quota remains unresolved; this corrects a demonstrated preflight coupling and misleading classification. It does not establish universal iPad compatibility.
-- Settings/conversation indexes and product Hub storage may remain unavailable when localStorage fails. A persistent warning and native chat export preserve the distinction; no volatile native ledger fallback is added.
-- Sparse local map/handoff generation reuses baseline hashes only for unchanged omitted files. Full-checkout and ZIP CI must independently qualify the source.
+- Known same-operator templates, lexical changes, repeated layouts and composed wording are dependent; no independent/blind or human/device/whole-system claim.
+- Wampus remains semantically unscored. Original conditional-field withhold keys retained. No native rule or old expected-outcome change.
+- The first generator defect affected42cases per reader, including22withhold controls with unintended entity mismatches. First aggregate scores are retained but cannot all be attributed to reader performance. Fixture correction gains are not native improvements.
+- BBtrusted-host and Cryptidisolated-worker regimes differ. All cases are authored/dependent; no human/independent/browser/whole-system qualification.
 
 ### Next steps
 
-- Verify the published packet and corrected source pin; run supported hosted WebKit and all required archive/native checks.
-- Qualify OneOwner separately against the immutable corrected engine, then merge only green candidates and verify both public deployments.
+- Run targeted documentation/source/fixture regression checks and regenerate coordination; publish final component packet on existing draftPR312.
+- Fetch and verify published final bytes; record UTC/fullcommit/path/hash and exact next-recipient prompt. HostedCI and future reviewer uptake are separate. No merge, release or deployment.
 
 ## Use this ZIP in your repository
 

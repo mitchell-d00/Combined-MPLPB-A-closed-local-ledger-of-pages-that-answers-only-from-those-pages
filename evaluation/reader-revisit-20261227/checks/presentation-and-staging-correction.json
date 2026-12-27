@@ -1,0 +1,10 @@
+{
+  "observed_utc": "2026-12-27T17:10:32.147830+00:00",
+  "first_candidate_commit": "adf8c2eb3c0ec8a44f834dbcc6061ab70fbe2d0e",
+  "findings": [
+    "CSV writer produced valid CRLF records that git diff --check flags as whitespace.",
+    "Sparse add of docs/ did not stage the materialized current-status review snapshot."
+  ],
+  "correction": "Normalize only repository summary CSV line endings (values unchanged; original CSV remains inside unchanged ZIP); explicitly stage already-verified status snapshot and regenerate coordination.",
+  "native_inputs_scores_zip": "UNCHANGED"
+}

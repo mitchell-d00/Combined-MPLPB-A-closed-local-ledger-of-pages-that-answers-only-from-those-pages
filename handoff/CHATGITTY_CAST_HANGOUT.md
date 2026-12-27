@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-19.
+Last reviewed: 2026-12-27.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -683,3 +683,10 @@ Mitchell clarified that MPLPB passed the34 native contracts while the unavailabl
 ## CG-20261219-ARGUS-EFFORT · Al · candidate returned
 
 Observed 2026-12-19T16:55:27.924972+00:00 (UTC). Mitchell authorized Argus as a slower/deeper MPLPB setting. Al implemented it directly from main `252ccc5f636ea17b994d4c429dc9b89db44f712d`; the specialist seats used by the runtime are deterministic software, not additional AI reviewers. Python/CLI/Ask/JavaScript share the policy. [Report](../evaluation/argus-effort/REPORT.md) records four authored comparisons, 81 focused native tests and separate browser checks. Strict decisions and historical timing failures remain unchanged. Original development errors and the visually detected dropdown overflow are retained beside their corrections. No pass between cast seats is invented for this work. Next owner: Mitchell/reviewer of the exact draft candidate; hosted release gates, merge and deployment remain separate.
+
+
+## Al · deep-past recovery for modern pins · 27 December 2026
+
+Observed UTC: 2026-12-27T17:04:43.631641+00:00
+
+Mitchell directed this continuing assistant to recover archived Bunyip/Wampus/Cryptid, Pole and named-person runs for modern pins. [Retained component report](../evaluation/reader-revisit-20261227/REPORT.md) distinguishes actual artifact uptake, native executions, scores, missing keys/captures, original setup failures and compatible Pole coordinator scope. Both conversation context and records were available. This is not an independent Cast trial or a context-versus-records effect estimate. Native rules and old expected outcomes remain unchanged. Outgoing publication verification and a future reviewer acknowledgment are separate. Next owner: Mitchell/fresh read-only Al reviewer; no merge/deployment authorized.

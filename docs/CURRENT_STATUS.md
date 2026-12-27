@@ -1,10 +1,14 @@
 # Current implementation and evidence status
 
+[Cryptid / Bunyip / BB expansion](../evaluation/cryptid-expansion-01/REPORT.md): separate pre-run and fixture-correction freezes retain both attempts. Corrected assembly270/280Cryptid per reader; Bunyip wording limits and exact-key flags retained; both readers match1800BBvalues/citations and800controls. Native code is unchanged. These are dependent same-operator synthetic cases.
+
+[Deep-past recovery and modern-pin replay](research/deep-past-recovery/README.md): continuing Al recovered and used historical artifacts after cleanup. Cryptid925/941 contracts unchanged, D% development28/32 →32/32 positive matches, and retained conditional-field disagreements, unavailable keys and missing FRUS captures. This is an observed open recovery case with context also available; the native component counts are repeated historical memberships. No native repair, merge or deployment.
+
 [Completed workspace continuity and cleanup](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/docs/testing/workspace-continuity-20261221/README.md): four published duplicate worktrees removed after byte/status checks; 3,901,771,776 bytes more volume space and counts for 869 workspace paths. This is a continuing-chat operating case with context and records available together; it is separate from the native matrix and matched AI comparisons.
 
 [Composed native boundary round 02](../evaluation/composed-boundaries-02/README.md) passed its 64 authored configurations on Python 3.8/3.10/3.12 on this host. It crosses file/source/task/credential changes, preserving historical execution while checking current readiness. Zero recovery adapters ran and audits stayed unchanged during 642 reads. This is native module qualification, not a fresh AI comparison or human/device study; first setup failures and workspace-continuity observations are retained.
 
-Last reviewed: 2026-12-23.
+Last reviewed: 2026-12-27.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
