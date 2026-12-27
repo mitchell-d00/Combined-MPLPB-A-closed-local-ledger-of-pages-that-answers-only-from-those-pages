@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-12-27T17:02:17.114361+00:00",
+  "previous_record": "POLE_EXTENSION_FREEZE.json",
+  "classification_correction": "The combined first check used BLOCKED_INPUT_SEAL_MISMATCH for missing OR differing members. In all seven affected FRUS packet roots, FRUS-D2.html and FRUS-D3.html are absent. No present member digest mismatch was observed.",
+  "current_status": "BLOCKED_MISSING_ORIGINAL_INPUT",
+  "expected_source_sha256": {
+    "sources/FRUS-D2.html": "36e6f9ad860d989fc3f945256bdc7c45648806af56ffc60881e9623242b47808",
+    "sources/FRUS-D3.html": "d565b6cc4c5395a355bfde24c2a0adc19e9f1a034cba657e69de4a3e6ad57afb"
+  },
+  "action": "Do not fetch mutable replacements or edit original seals; no affected worker ran."
+}

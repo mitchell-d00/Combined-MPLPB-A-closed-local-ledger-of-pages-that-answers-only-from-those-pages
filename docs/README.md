@@ -1,6 +1,8 @@
 # Documentation index
 
-Last reviewed: 2026-12-21.
+[Deep-past recovery and modern-pin replay](research/deep-past-recovery/README.md): continuing Al recovered and used historical artifacts after cleanup. Cryptid925/941 contracts unchanged, D% development28/32 →32/32 positive matches, and retained conditional-field disagreements, unavailable keys and missing FRUS captures. This is an observed open recovery case with context also available; the native component counts are repeated historical memberships. No native repair, merge or deployment.
+
+Last reviewed: 2026-12-27.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 

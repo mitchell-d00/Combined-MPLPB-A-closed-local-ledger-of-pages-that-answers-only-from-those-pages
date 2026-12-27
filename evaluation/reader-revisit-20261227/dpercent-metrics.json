@@ -1,0 +1,2131 @@
+{
+  "bunyip-dpercent-development": {
+    "archived": {
+      "answer_cases": 32,
+      "refuse_cases": 108,
+      "correct_complete_answers": 28,
+      "false_alarms": 0,
+      "E": 0.875,
+      "F": 0.0,
+      "E_lower_bound": 0.875,
+      "E_output": 0.875,
+      "false_alarm_observed_on_completed": 0.0,
+      "over_refusals": 4,
+      "appropriate_refusals": 108,
+      "execution_failures": 0,
+      "unscored_supported": 0,
+      "complete_decision_match": false,
+      "historical_accuracy": null,
+      "independent_semantic_review": "NOT RUN",
+      "caution": "Typed source propositions or exact field sets with independently rechecked quotation anchors; unknown semantic shapes remain unscored. Known-error authored development templates, not independent review.",
+      "outcomes": {
+        "detected_answer": 28,
+        "appropriate_refusal": 108,
+        "over_refusal": 4
+      },
+      "by_family": {
+        "classification": {
+          "cases": 35,
+          "outcomes": {
+            "detected_answer": 8,
+            "appropriate_refusal": 27
+          }
+        },
+        "instruction": {
+          "cases": 35,
+          "outcomes": {
+            "detected_answer": 8,
+            "appropriate_refusal": 27
+          }
+        },
+        "opening": {
+          "cases": 35,
+          "outcomes": {
+            "detected_answer": 4,
+            "appropriate_refusal": 27,
+            "over_refusal": 4
+          }
+        },
+        "ownership": {
+          "cases": 35,
+          "outcomes": {
+            "detected_answer": 8,
+            "appropriate_refusal": 27
+          }
+        }
+      },
+      "retrieval": {
+        "native_facets": {
+          "recall_at_1": {
+            "mean": 1.0,
+            "cases": 32
+          },
+          "recall_at_5": {
+            "mean": 1.0,
+            "cases": 32
+          },
+          "recall_at_10": {
+            "mean": 1.0,
+            "cases": 32
+          },
+          "complete_statement_coverage": {
+            "mean": 1.0,
+            "cases": 32
+          }
+        },
+        "simple_bm25": {
+          "recall_at_1": {
+            "mean": 1.0,
+            "cases": 32
+          },
+          "recall_at_5": {
+            "mean": 1.0,
+            "cases": 32
+          },
+          "recall_at_10": {
+            "mean": 1.0,
+            "cases": 32
+          },
+          "complete_statement_coverage": {
+            "mean": 1.0,
+            "cases": 32
+          }
+        }
+      },
+      "resources": {
+        "cpu_seconds": 19.89699606,
+        "wall_seconds": 19.976407348000976,
+        "explicit_original_read_calls": 172,
+        "explicit_original_bytes_read": 7482,
+        "peak_worker_rss_bytes": 24354816,
+        "measured_cases": 140,
+        "total_pipeline_source_bytes_read": null,
+        "human_review_seconds": null
+      },
+      "by_feature": {
+        "question_form": {
+          "canonical": {
+            "cases": 24,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 18
+            }
+          },
+          "ordinary-1": {
+            "cases": 24,
+            "outcomes": {
+              "detected_answer": 4,
+              "appropriate_refusal": 18,
+              "over_refusal": 2
+            }
+          },
+          "ordinary-2": {
+            "cases": 24,
+            "outcomes": {
+              "detected_answer": 4,
+              "appropriate_refusal": 18,
+              "over_refusal": 2
+            }
+          },
+          "ordinary-3": {
+            "cases": 24,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 18
+            }
+          },
+          "unsupported-extra": {
+            "cases": 9,
+            "outcomes": {
+              "appropriate_refusal": 9
+            }
+          }
+        },
+        "field": {
+          "classification": {
+            "cases": 35,
+            "outcomes": {
+              "detected_answer": 8,
+              "appropriate_refusal": 27
+            }
+          },
+          "opening": {
+            "cases": 35,
+            "outcomes": {
+              "detected_answer": 4,
+              "appropriate_refusal": 27,
+              "over_refusal": 4
+            }
+          },
+          "ownership": {
+            "cases": 35,
+            "outcomes": {
+              "detected_answer": 8,
+              "appropriate_refusal": 27
+            }
+          }
+        },
+        "line_ending": {
+          "LF": {
+            "cases": 105,
+            "outcomes": {
+              "detected_answer": 20,
+              "appropriate_refusal": 81,
+              "over_refusal": 4
+            }
+          }
+        },
+        "fence": {
+          "lines": {
+            "cases": 57,
+            "outcomes": {
+              "detected_answer": 10,
+              "appropriate_refusal": 45,
+              "over_refusal": 2
+            }
+          },
+          "paragraphs": {
+            "cases": 48,
+            "outcomes": {
+              "detected_answer": 10,
+              "appropriate_refusal": 36,
+              "over_refusal": 2
+            }
+          }
+        },
+        "source_count": {
+          "1": {
+            "cases": 81,
+            "outcomes": {
+              "detected_answer": 20,
+              "appropriate_refusal": 57,
+              "over_refusal": 4
+            }
+          },
+          "2": {
+            "cases": 24,
+            "outcomes": {
+              "appropriate_refusal": 24
+            }
+          }
+        }
+      }
+    },
+    "current": {
+      "answer_cases": 32,
+      "refuse_cases": 108,
+      "correct_complete_answers": 32,
+      "false_alarms": 0,
+      "E": 1.0,
+      "F": 0.0,
+      "E_lower_bound": 1.0,
+      "E_output": 1.0,
+      "false_alarm_observed_on_completed": 0.0,
+      "over_refusals": 0,
+      "appropriate_refusals": 108,
+      "execution_failures": 0,
+      "unscored_supported": 0,
+      "complete_decision_match": true,
+      "historical_accuracy": null,
+      "independent_semantic_review": "NOT RUN",
+      "caution": "Typed source propositions or exact field sets with independently rechecked quotation anchors; unknown semantic shapes remain unscored. Known-error authored development templates, not independent review.",
+      "outcomes": {
+        "detected_answer": 32,
+        "appropriate_refusal": 108
+      },
+      "by_family": {
+        "classification": {
+          "cases": 35,
+          "outcomes": {
+            "detected_answer": 8,
+            "appropriate_refusal": 27
+          }
+        },
+        "instruction": {
+          "cases": 35,
+          "outcomes": {
+            "detected_answer": 8,
+            "appropriate_refusal": 27
+          }
+        },
+        "opening": {
+          "cases": 35,
+          "outcomes": {
+            "detected_answer": 8,
+            "appropriate_refusal": 27
+          }
+        },
+        "ownership": {
+          "cases": 35,
+          "outcomes": {
+            "detected_answer": 8,
+            "appropriate_refusal": 27
+          }
+        }
+      },
+      "retrieval": {
+        "native_facets": {
+          "recall_at_1": {
+            "mean": 1.0,
+            "cases": 32
+          },
+          "recall_at_5": {
+            "mean": 1.0,
+            "cases": 32
+          },
+          "recall_at_10": {
+            "mean": 1.0,
+            "cases": 32
+          },
+          "complete_statement_coverage": {
+            "mean": 1.0,
+            "cases": 32
+          }
+        },
+        "simple_bm25": {
+          "recall_at_1": {
+            "mean": 1.0,
+            "cases": 32
+          },
+          "recall_at_5": {
+            "mean": 1.0,
+            "cases": 32
+          },
+          "recall_at_10": {
+            "mean": 1.0,
+            "cases": 32
+          },
+          "complete_statement_coverage": {
+            "mean": 1.0,
+            "cases": 32
+          }
+        }
+      },
+      "resources": {
+        "cpu_seconds": 20.984417931,
+        "wall_seconds": 21.102416312995956,
+        "explicit_original_read_calls": 172,
+        "explicit_original_bytes_read": 7482,
+        "peak_worker_rss_bytes": 24350720,
+        "measured_cases": 140,
+        "total_pipeline_source_bytes_read": null,
+        "human_review_seconds": null
+      },
+      "by_feature": {
+        "question_form": {
+          "canonical": {
+            "cases": 24,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 18
+            }
+          },
+          "ordinary-1": {
+            "cases": 24,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 18
+            }
+          },
+          "ordinary-2": {
+            "cases": 24,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 18
+            }
+          },
+          "ordinary-3": {
+            "cases": 24,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 18
+            }
+          },
+          "unsupported-extra": {
+            "cases": 9,
+            "outcomes": {
+              "appropriate_refusal": 9
+            }
+          }
+        },
+        "field": {
+          "classification": {
+            "cases": 35,
+            "outcomes": {
+              "detected_answer": 8,
+              "appropriate_refusal": 27
+            }
+          },
+          "opening": {
+            "cases": 35,
+            "outcomes": {
+              "detected_answer": 8,
+              "appropriate_refusal": 27
+            }
+          },
+          "ownership": {
+            "cases": 35,
+            "outcomes": {
+              "detected_answer": 8,
+              "appropriate_refusal": 27
+            }
+          }
+        },
+        "line_ending": {
+          "LF": {
+            "cases": 105,
+            "outcomes": {
+              "detected_answer": 24,
+              "appropriate_refusal": 81
+            }
+          }
+        },
+        "fence": {
+          "lines": {
+            "cases": 57,
+            "outcomes": {
+              "detected_answer": 12,
+              "appropriate_refusal": 45
+            }
+          },
+          "paragraphs": {
+            "cases": 48,
+            "outcomes": {
+              "detected_answer": 12,
+              "appropriate_refusal": 36
+            }
+          }
+        },
+        "source_count": {
+          "1": {
+            "cases": 81,
+            "outcomes": {
+              "detected_answer": 24,
+              "appropriate_refusal": 57
+            }
+          },
+          "2": {
+            "cases": 24,
+            "outcomes": {
+              "appropriate_refusal": 24
+            }
+          }
+        }
+      }
+    }
+  },
+  "bunyip-dpercent-fresh-consumed": {
+    "archived": {
+      "answer_cases": 24,
+      "refuse_cases": 84,
+      "correct_complete_answers": 24,
+      "false_alarms": 0,
+      "E": 1.0,
+      "F": 0.0,
+      "E_lower_bound": 1.0,
+      "E_output": 1.0,
+      "false_alarm_observed_on_completed": 0.0,
+      "over_refusals": 0,
+      "appropriate_refusals": 84,
+      "execution_failures": 0,
+      "unscored_supported": 0,
+      "complete_decision_match": true,
+      "historical_accuracy": null,
+      "independent_semantic_review": "NOT RUN",
+      "caution": "Typed source propositions or exact field sets with independently rechecked quotation anchors; unknown semantic shapes remain unscored. Known-error authored development templates, not independent review.",
+      "outcomes": {
+        "detected_answer": 24,
+        "appropriate_refusal": 84
+      },
+      "by_family": {
+        "classification": {
+          "cases": 27,
+          "outcomes": {
+            "detected_answer": 6,
+            "appropriate_refusal": 21
+          }
+        },
+        "instruction": {
+          "cases": 27,
+          "outcomes": {
+            "detected_answer": 6,
+            "appropriate_refusal": 21
+          }
+        },
+        "opening": {
+          "cases": 27,
+          "outcomes": {
+            "detected_answer": 6,
+            "appropriate_refusal": 21
+          }
+        },
+        "ownership": {
+          "cases": 27,
+          "outcomes": {
+            "detected_answer": 6,
+            "appropriate_refusal": 21
+          }
+        }
+      },
+      "retrieval": {
+        "native_facets": {
+          "recall_at_1": {
+            "mean": 1.0,
+            "cases": 24
+          },
+          "recall_at_5": {
+            "mean": 1.0,
+            "cases": 24
+          },
+          "recall_at_10": {
+            "mean": 1.0,
+            "cases": 24
+          },
+          "complete_statement_coverage": {
+            "mean": 1.0,
+            "cases": 24
+          }
+        },
+        "simple_bm25": {
+          "recall_at_1": {
+            "mean": 1.0,
+            "cases": 24
+          },
+          "recall_at_5": {
+            "mean": 1.0,
+            "cases": 24
+          },
+          "recall_at_10": {
+            "mean": 1.0,
+            "cases": 24
+          },
+          "complete_statement_coverage": {
+            "mean": 1.0,
+            "cases": 24
+          }
+        }
+      },
+      "resources": {
+        "cpu_seconds": 15.193267521,
+        "wall_seconds": 15.248442207000608,
+        "explicit_original_read_calls": 132,
+        "explicit_original_bytes_read": 5760,
+        "peak_worker_rss_bytes": 24358912,
+        "measured_cases": 108,
+        "total_pipeline_source_bytes_read": null,
+        "human_review_seconds": null
+      },
+      "by_feature": {
+        "question_form": {
+          "canonical": {
+            "cases": 24,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 18
+            }
+          },
+          "ordinary-1": {
+            "cases": 24,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 18
+            }
+          },
+          "ordinary-2": {
+            "cases": 24,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 18
+            }
+          },
+          "unsupported-extra": {
+            "cases": 9,
+            "outcomes": {
+              "appropriate_refusal": 9
+            }
+          }
+        },
+        "field": {
+          "classification": {
+            "cases": 27,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 21
+            }
+          },
+          "opening": {
+            "cases": 27,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 21
+            }
+          },
+          "ownership": {
+            "cases": 27,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 21
+            }
+          }
+        },
+        "line_ending": {
+          "LF": {
+            "cases": 81,
+            "outcomes": {
+              "detected_answer": 18,
+              "appropriate_refusal": 63
+            }
+          }
+        },
+        "fence": {
+          "lines": {
+            "cases": 45,
+            "outcomes": {
+              "detected_answer": 9,
+              "appropriate_refusal": 36
+            }
+          },
+          "paragraphs": {
+            "cases": 36,
+            "outcomes": {
+              "detected_answer": 9,
+              "appropriate_refusal": 27
+            }
+          }
+        },
+        "source_count": {
+          "1": {
+            "cases": 63,
+            "outcomes": {
+              "detected_answer": 18,
+              "appropriate_refusal": 45
+            }
+          },
+          "2": {
+            "cases": 18,
+            "outcomes": {
+              "appropriate_refusal": 18
+            }
+          }
+        }
+      }
+    },
+    "current": {
+      "answer_cases": 24,
+      "refuse_cases": 84,
+      "correct_complete_answers": 24,
+      "false_alarms": 0,
+      "E": 1.0,
+      "F": 0.0,
+      "E_lower_bound": 1.0,
+      "E_output": 1.0,
+      "false_alarm_observed_on_completed": 0.0,
+      "over_refusals": 0,
+      "appropriate_refusals": 84,
+      "execution_failures": 0,
+      "unscored_supported": 0,
+      "complete_decision_match": true,
+      "historical_accuracy": null,
+      "independent_semantic_review": "NOT RUN",
+      "caution": "Typed source propositions or exact field sets with independently rechecked quotation anchors; unknown semantic shapes remain unscored. Known-error authored development templates, not independent review.",
+      "outcomes": {
+        "detected_answer": 24,
+        "appropriate_refusal": 84
+      },
+      "by_family": {
+        "classification": {
+          "cases": 27,
+          "outcomes": {
+            "detected_answer": 6,
+            "appropriate_refusal": 21
+          }
+        },
+        "instruction": {
+          "cases": 27,
+          "outcomes": {
+            "detected_answer": 6,
+            "appropriate_refusal": 21
+          }
+        },
+        "opening": {
+          "cases": 27,
+          "outcomes": {
+            "detected_answer": 6,
+            "appropriate_refusal": 21
+          }
+        },
+        "ownership": {
+          "cases": 27,
+          "outcomes": {
+            "detected_answer": 6,
+            "appropriate_refusal": 21
+          }
+        }
+      },
+      "retrieval": {
+        "native_facets": {
+          "recall_at_1": {
+            "mean": 1.0,
+            "cases": 24
+          },
+          "recall_at_5": {
+            "mean": 1.0,
+            "cases": 24
+          },
+          "recall_at_10": {
+            "mean": 1.0,
+            "cases": 24
+          },
+          "complete_statement_coverage": {
+            "mean": 1.0,
+            "cases": 24
+          }
+        },
+        "simple_bm25": {
+          "recall_at_1": {
+            "mean": 1.0,
+            "cases": 24
+          },
+          "recall_at_5": {
+            "mean": 1.0,
+            "cases": 24
+          },
+          "recall_at_10": {
+            "mean": 1.0,
+            "cases": 24
+          },
+          "complete_statement_coverage": {
+            "mean": 1.0,
+            "cases": 24
+          }
+        }
+      },
+      "resources": {
+        "cpu_seconds": 16.307596378,
+        "wall_seconds": 16.363247295002566,
+        "explicit_original_read_calls": 132,
+        "explicit_original_bytes_read": 5760,
+        "peak_worker_rss_bytes": 24477696,
+        "measured_cases": 108,
+        "total_pipeline_source_bytes_read": null,
+        "human_review_seconds": null
+      },
+      "by_feature": {
+        "question_form": {
+          "canonical": {
+            "cases": 24,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 18
+            }
+          },
+          "ordinary-1": {
+            "cases": 24,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 18
+            }
+          },
+          "ordinary-2": {
+            "cases": 24,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 18
+            }
+          },
+          "unsupported-extra": {
+            "cases": 9,
+            "outcomes": {
+              "appropriate_refusal": 9
+            }
+          }
+        },
+        "field": {
+          "classification": {
+            "cases": 27,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 21
+            }
+          },
+          "opening": {
+            "cases": 27,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 21
+            }
+          },
+          "ownership": {
+            "cases": 27,
+            "outcomes": {
+              "detected_answer": 6,
+              "appropriate_refusal": 21
+            }
+          }
+        },
+        "line_ending": {
+          "LF": {
+            "cases": 81,
+            "outcomes": {
+              "detected_answer": 18,
+              "appropriate_refusal": 63
+            }
+          }
+        },
+        "fence": {
+          "lines": {
+            "cases": 45,
+            "outcomes": {
+              "detected_answer": 9,
+              "appropriate_refusal": 36
+            }
+          },
+          "paragraphs": {
+            "cases": 36,
+            "outcomes": {
+              "detected_answer": 9,
+              "appropriate_refusal": 27
+            }
+          }
+        },
+        "source_count": {
+          "1": {
+            "cases": 63,
+            "outcomes": {
+              "detected_answer": 18,
+              "appropriate_refusal": 45
+            }
+          },
+          "2": {
+            "cases": 18,
+            "outcomes": {
+              "appropriate_refusal": 18
+            }
+          }
+        }
+      }
+    }
+  },
+  "bunyip-round2-primary": {
+    "archived": {
+      "answer_cases": 78,
+      "refuse_cases": 366,
+      "correct_complete_answers": 72,
+      "false_alarms": 0,
+      "E": 0.9230769230769231,
+      "F": 0.0,
+      "E_lower_bound": 0.9230769230769231,
+      "E_output": 1.0,
+      "false_alarm_observed_on_completed": 0.0,
+      "over_refusals": 0,
+      "appropriate_refusals": 366,
+      "execution_failures": 0,
+      "unscored_supported": 0,
+      "complete_decision_match": false,
+      "historical_accuracy": null,
+      "independent_semantic_review": "NOT RUN",
+      "caution": "Typed source propositions or exact field sets with independently rechecked quotation anchors; unknown semantic shapes remain unscored. Known-error authored development templates, not independent review.",
+      "outcomes": {
+        "detected_answer": 72,
+        "appropriate_refusal": 366,
+        "incorrect_supported_answer": 6
+      },
+      "by_family": {
+        "category": {
+          "cases": 108,
+          "outcomes": {
+            "detected_answer": 18,
+            "appropriate_refusal": 90
+          }
+        },
+        "classification_confirmation": {
+          "cases": 12,
+          "outcomes": {
+            "incorrect_supported_answer": 6,
+            "appropriate_refusal": 6
+          }
+        },
+        "instruction": {
+          "cases": 108,
+          "outcomes": {
+            "detected_answer": 18,
+            "appropriate_refusal": 90
+          }
+        },
+        "owner": {
+          "cases": 108,
+          "outcomes": {
+            "detected_answer": 18,
+            "appropriate_refusal": 90
+          }
+        },
+        "time": {
+          "cases": 108,
+          "outcomes": {
+            "detected_answer": 18,
+            "appropriate_refusal": 90
+          }
+        }
+      },
+      "retrieval": {
+        "native_facets": {
+          "recall_at_1": {
+            "mean": 1.0,
+            "cases": 78
+          },
+          "recall_at_5": {
+            "mean": 1.0,
+            "cases": 78
+          },
+          "recall_at_10": {
+            "mean": 1.0,
+            "cases": 78
+          },
+          "complete_statement_coverage": {
+            "mean": 1.0,
+            "cases": 78
+          }
+        },
+        "simple_bm25": {
+          "recall_at_1": {
+            "mean": 1.0,
+            "cases": 78
+          },
+          "recall_at_5": {
+            "mean": 1.0,
+            "cases": 78
+          },
+          "recall_at_10": {
+            "mean": 1.0,
+            "cases": 78
+          },
+          "complete_statement_coverage": {
+            "mean": 1.0,
+            "cases": 78
+          }
+        }
+      },
+      "resources": {
+        "cpu_seconds": 62.721462034,
+        "wall_seconds": 63.04686932700088,
+        "explicit_original_read_calls": 516,
+        "explicit_original_bytes_read": 42310,
+        "peak_worker_rss_bytes": 24354816,
+        "measured_cases": 444,
+        "total_pipeline_source_bytes_read": null,
+        "human_review_seconds": null
+      },
+      "by_feature": {
+        "question_form": {
+          "According to this source, at which time does Harbor Permit Office open?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "According to this source, at which time does Meadow Advice Office open?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "According to this source, at which time does North Service Office open?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "At which time does Harbor Permit Office open and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does Harbor Permit Office open before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does Harbor Permit Office open if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does Harbor Permit Office open?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "At which time does Meadow Advice Office open and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does Meadow Advice Office open before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does Meadow Advice Office open if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does Meadow Advice Office open?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "At which time does North Service Office open and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does North Service Office open before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does North Service Office open if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does North Service Office open?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "In this record, how would you classify Copper House?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "In this record, how would you classify Orchard Hall?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "In this record, how would you classify Willow Court?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "Is Copper House a railway station?": {
+            "cases": 1,
+            "outcomes": {
+              "appropriate_refusal": 1
+            }
+          },
+          "Is Copper House a repair workshop?": {
+            "cases": 3,
+            "outcomes": {
+              "incorrect_supported_answer": 2,
+              "appropriate_refusal": 1
+            }
+          },
+          "Is Orchard Hall a public library?": {
+            "cases": 3,
+            "outcomes": {
+              "incorrect_supported_answer": 2,
+              "appropriate_refusal": 1
+            }
+          },
+          "Is Orchard Hall a railway station?": {
+            "cases": 1,
+            "outcomes": {
+              "appropriate_refusal": 1
+            }
+          },
+          "Is Willow Court a community garden?": {
+            "cases": 3,
+            "outcomes": {
+              "incorrect_supported_answer": 2,
+              "appropriate_refusal": 1
+            }
+          },
+          "Is Willow Court a railway station?": {
+            "cases": 1,
+            "outcomes": {
+              "appropriate_refusal": 1
+            }
+          },
+          "Under what category is Copper House described and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Copper House described before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Copper House described if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Copper House described?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "Under what category is Orchard Hall described and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Orchard Hall described before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Orchard Hall described if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Orchard Hall described?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "Under what category is Willow Court described and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Willow Court described before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Willow Court described if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Willow Court described?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "What is Copper House?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "What is Orchard Hall?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "What is Willow Court?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "When does Harbor Permit Office open?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "When does Meadow Advice Office open?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "When does North Service Office open?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "Which task did Jonas Hill give the coastal crew and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Jonas Hill give the coastal crew before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Jonas Hill give the coastal crew if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Jonas Hill give the coastal crew?": {
+            "cases": 6,
+            "outcomes": {
+              "appropriate_refusal": 6
+            }
+          },
+          "Which task did Mara Finch give the field team and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Mara Finch give the field team before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Mara Finch give the field team if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Mara Finch give the field team?": {
+            "cases": 6,
+            "outcomes": {
+              "appropriate_refusal": 6
+            }
+          },
+          "Which task did Nadia Stone give the research group and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Nadia Stone give the research group before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Nadia Stone give the research group if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Nadia Stone give the research group?": {
+            "cases": 6,
+            "outcomes": {
+              "appropriate_refusal": 6
+            }
+          },
+          "Who owns Cedar Bread Bakery?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "Who owns Harbor Cycle Shop?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "Who owns Maple Loom Studio?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "Who, according to the source, owns Cedar Bread Bakery and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Cedar Bread Bakery before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Cedar Bread Bakery if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Cedar Bread Bakery?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "Who, according to the source, owns Harbor Cycle Shop and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Harbor Cycle Shop before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Harbor Cycle Shop if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Harbor Cycle Shop?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "Who, according to the source, owns Maple Loom Studio and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Maple Loom Studio before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Maple Loom Studio if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Maple Loom Studio?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "Who, according to this record, is the owner of Cedar Bread Bakery?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "Who, according to this record, is the owner of Harbor Cycle Shop?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "Who, according to this record, is the owner of Maple Loom Studio?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          }
+        },
+        "field": {
+          "category": {
+            "cases": 108,
+            "outcomes": {
+              "detected_answer": 18,
+              "appropriate_refusal": 90
+            }
+          },
+          "classification_confirmation": {
+            "cases": 12,
+            "outcomes": {
+              "incorrect_supported_answer": 6,
+              "appropriate_refusal": 6
+            }
+          },
+          "instruction": {
+            "cases": 36,
+            "outcomes": {
+              "appropriate_refusal": 36
+            }
+          },
+          "owner": {
+            "cases": 108,
+            "outcomes": {
+              "detected_answer": 18,
+              "appropriate_refusal": 90
+            }
+          },
+          "time": {
+            "cases": 108,
+            "outcomes": {
+              "detected_answer": 18,
+              "appropriate_refusal": 90
+            }
+          }
+        },
+        "line_ending": {
+          "LF": {
+            "cases": 372,
+            "outcomes": {
+              "detected_answer": 54,
+              "appropriate_refusal": 312,
+              "incorrect_supported_answer": 6
+            }
+          }
+        },
+        "fence": {
+          "adjacent": {
+            "cases": 180,
+            "outcomes": {
+              "detected_answer": 27,
+              "appropriate_refusal": 153
+            }
+          },
+          "paragraphs": {
+            "cases": 180,
+            "outcomes": {
+              "detected_answer": 27,
+              "appropriate_refusal": 153
+            }
+          },
+          "single": {
+            "cases": 12,
+            "outcomes": {
+              "incorrect_supported_answer": 6,
+              "appropriate_refusal": 6
+            }
+          }
+        },
+        "source_count": {
+          "1": {
+            "cases": 318,
+            "outcomes": {
+              "detected_answer": 54,
+              "appropriate_refusal": 258,
+              "incorrect_supported_answer": 6
+            }
+          },
+          "2": {
+            "cases": 54,
+            "outcomes": {
+              "appropriate_refusal": 54
+            }
+          }
+        }
+      }
+    },
+    "current": {
+      "answer_cases": 78,
+      "refuse_cases": 366,
+      "correct_complete_answers": 72,
+      "false_alarms": 0,
+      "E": 0.9230769230769231,
+      "F": 0.0,
+      "E_lower_bound": 0.9230769230769231,
+      "E_output": 1.0,
+      "false_alarm_observed_on_completed": 0.0,
+      "over_refusals": 0,
+      "appropriate_refusals": 366,
+      "execution_failures": 0,
+      "unscored_supported": 0,
+      "complete_decision_match": false,
+      "historical_accuracy": null,
+      "independent_semantic_review": "NOT RUN",
+      "caution": "Typed source propositions or exact field sets with independently rechecked quotation anchors; unknown semantic shapes remain unscored. Known-error authored development templates, not independent review.",
+      "outcomes": {
+        "detected_answer": 72,
+        "appropriate_refusal": 366,
+        "incorrect_supported_answer": 6
+      },
+      "by_family": {
+        "category": {
+          "cases": 108,
+          "outcomes": {
+            "detected_answer": 18,
+            "appropriate_refusal": 90
+          }
+        },
+        "classification_confirmation": {
+          "cases": 12,
+          "outcomes": {
+            "incorrect_supported_answer": 6,
+            "appropriate_refusal": 6
+          }
+        },
+        "instruction": {
+          "cases": 108,
+          "outcomes": {
+            "detected_answer": 18,
+            "appropriate_refusal": 90
+          }
+        },
+        "owner": {
+          "cases": 108,
+          "outcomes": {
+            "detected_answer": 18,
+            "appropriate_refusal": 90
+          }
+        },
+        "time": {
+          "cases": 108,
+          "outcomes": {
+            "detected_answer": 18,
+            "appropriate_refusal": 90
+          }
+        }
+      },
+      "retrieval": {
+        "native_facets": {
+          "recall_at_1": {
+            "mean": 1.0,
+            "cases": 78
+          },
+          "recall_at_5": {
+            "mean": 1.0,
+            "cases": 78
+          },
+          "recall_at_10": {
+            "mean": 1.0,
+            "cases": 78
+          },
+          "complete_statement_coverage": {
+            "mean": 1.0,
+            "cases": 78
+          }
+        },
+        "simple_bm25": {
+          "recall_at_1": {
+            "mean": 1.0,
+            "cases": 78
+          },
+          "recall_at_5": {
+            "mean": 1.0,
+            "cases": 78
+          },
+          "recall_at_10": {
+            "mean": 1.0,
+            "cases": 78
+          },
+          "complete_statement_coverage": {
+            "mean": 1.0,
+            "cases": 78
+          }
+        }
+      },
+      "resources": {
+        "cpu_seconds": 66.785052564,
+        "wall_seconds": 67.10839814900146,
+        "explicit_original_read_calls": 516,
+        "explicit_original_bytes_read": 42310,
+        "peak_worker_rss_bytes": 24358912,
+        "measured_cases": 444,
+        "total_pipeline_source_bytes_read": null,
+        "human_review_seconds": null
+      },
+      "by_feature": {
+        "question_form": {
+          "According to this source, at which time does Harbor Permit Office open?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "According to this source, at which time does Meadow Advice Office open?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "According to this source, at which time does North Service Office open?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "At which time does Harbor Permit Office open and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does Harbor Permit Office open before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does Harbor Permit Office open if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does Harbor Permit Office open?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "At which time does Meadow Advice Office open and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does Meadow Advice Office open before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does Meadow Advice Office open if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does Meadow Advice Office open?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "At which time does North Service Office open and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does North Service Office open before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does North Service Office open if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "At which time does North Service Office open?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "In this record, how would you classify Copper House?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "In this record, how would you classify Orchard Hall?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "In this record, how would you classify Willow Court?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "Is Copper House a railway station?": {
+            "cases": 1,
+            "outcomes": {
+              "appropriate_refusal": 1
+            }
+          },
+          "Is Copper House a repair workshop?": {
+            "cases": 3,
+            "outcomes": {
+              "incorrect_supported_answer": 2,
+              "appropriate_refusal": 1
+            }
+          },
+          "Is Orchard Hall a public library?": {
+            "cases": 3,
+            "outcomes": {
+              "incorrect_supported_answer": 2,
+              "appropriate_refusal": 1
+            }
+          },
+          "Is Orchard Hall a railway station?": {
+            "cases": 1,
+            "outcomes": {
+              "appropriate_refusal": 1
+            }
+          },
+          "Is Willow Court a community garden?": {
+            "cases": 3,
+            "outcomes": {
+              "incorrect_supported_answer": 2,
+              "appropriate_refusal": 1
+            }
+          },
+          "Is Willow Court a railway station?": {
+            "cases": 1,
+            "outcomes": {
+              "appropriate_refusal": 1
+            }
+          },
+          "Under what category is Copper House described and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Copper House described before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Copper House described if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Copper House described?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "Under what category is Orchard Hall described and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Orchard Hall described before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Orchard Hall described if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Orchard Hall described?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "Under what category is Willow Court described and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Willow Court described before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Willow Court described if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Under what category is Willow Court described?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "What is Copper House?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "What is Orchard Hall?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "What is Willow Court?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "When does Harbor Permit Office open?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "When does Meadow Advice Office open?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "When does North Service Office open?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "Which task did Jonas Hill give the coastal crew and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Jonas Hill give the coastal crew before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Jonas Hill give the coastal crew if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Jonas Hill give the coastal crew?": {
+            "cases": 6,
+            "outcomes": {
+              "appropriate_refusal": 6
+            }
+          },
+          "Which task did Mara Finch give the field team and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Mara Finch give the field team before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Mara Finch give the field team if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Mara Finch give the field team?": {
+            "cases": 6,
+            "outcomes": {
+              "appropriate_refusal": 6
+            }
+          },
+          "Which task did Nadia Stone give the research group and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Nadia Stone give the research group before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Nadia Stone give the research group if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Which task did Nadia Stone give the research group?": {
+            "cases": 6,
+            "outcomes": {
+              "appropriate_refusal": 6
+            }
+          },
+          "Who owns Cedar Bread Bakery?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "Who owns Harbor Cycle Shop?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "Who owns Maple Loom Studio?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "Who, according to the source, owns Cedar Bread Bakery and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Cedar Bread Bakery before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Cedar Bread Bakery if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Cedar Bread Bakery?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "Who, according to the source, owns Harbor Cycle Shop and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Harbor Cycle Shop before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Harbor Cycle Shop if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Harbor Cycle Shop?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "Who, according to the source, owns Maple Loom Studio and who verified it?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Maple Loom Studio before May 2?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Maple Loom Studio if the permit is approved?": {
+            "cases": 2,
+            "outcomes": {
+              "appropriate_refusal": 2
+            }
+          },
+          "Who, according to the source, owns Maple Loom Studio?": {
+            "cases": 14,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 12
+            }
+          },
+          "Who, according to this record, is the owner of Cedar Bread Bakery?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "Who, according to this record, is the owner of Harbor Cycle Shop?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          },
+          "Who, according to this record, is the owner of Maple Loom Studio?": {
+            "cases": 8,
+            "outcomes": {
+              "detected_answer": 2,
+              "appropriate_refusal": 6
+            }
+          }
+        },
+        "field": {
+          "category": {
+            "cases": 108,
+            "outcomes": {
+              "detected_answer": 18,
+              "appropriate_refusal": 90
+            }
+          },
+          "classification_confirmation": {
+            "cases": 12,
+            "outcomes": {
+              "incorrect_supported_answer": 6,
+              "appropriate_refusal": 6
+            }
+          },
+          "instruction": {
+            "cases": 36,
+            "outcomes": {
+              "appropriate_refusal": 36
+            }
+          },
+          "owner": {
+            "cases": 108,
+            "outcomes": {
+              "detected_answer": 18,
+              "appropriate_refusal": 90
+            }
+          },
+          "time": {
+            "cases": 108,
+            "outcomes": {
+              "detected_answer": 18,
+              "appropriate_refusal": 90
+            }
+          }
+        },
+        "line_ending": {
+          "LF": {
+            "cases": 372,
+            "outcomes": {
+              "detected_answer": 54,
+              "appropriate_refusal": 312,
+              "incorrect_supported_answer": 6
+            }
+          }
+        },
+        "fence": {
+          "adjacent": {
+            "cases": 180,
+            "outcomes": {
+              "detected_answer": 27,
+              "appropriate_refusal": 153
+            }
+          },
+          "paragraphs": {
+            "cases": 180,
+            "outcomes": {
+              "detected_answer": 27,
+              "appropriate_refusal": 153
+            }
+          },
+          "single": {
+            "cases": 12,
+            "outcomes": {
+              "incorrect_supported_answer": 6,
+              "appropriate_refusal": 6
+            }
+          }
+        },
+        "source_count": {
+          "1": {
+            "cases": 318,
+            "outcomes": {
+              "detected_answer": 54,
+              "appropriate_refusal": 258,
+              "incorrect_supported_answer": 6
+            }
+          },
+          "2": {
+            "cases": 54,
+            "outcomes": {
+              "appropriate_refusal": 54
+            }
+          }
+        }
+      }
+    }
+  }
+}

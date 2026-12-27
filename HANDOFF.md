@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-23.
+Last reviewed: 2026-12-27.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b375ddd9470aac0872e2e1de527bc39040ca31a9` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `820d8e7b254e1b83b6b19e07568c46e984da2ba65900cc3886db8780a6a08320`.
+Base commit: `38231020084305c9c4b66344fe8a159150b2b739` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `df605213595728259f1aec3ff6269b293a9cc492438a300067365ab841a46586`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,32 +15,35 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-It’s doing it again
+You are the assistant recovering past runs for use in modern pins
 
 ### Implemented scope
 
-- Correct the demonstrated localStorage/IndexedDB startup dependency; interface quota is advisory with explicit conversation-index/settings limits, while native restore and durable-save gates remain required.
-- Preserve native Python reader, ownership, provenance, ledger saves and one-writer semantics. Preserve first results and failures. Supplied private screenshots/device settings are not published.
-- OneOwner is a separate product update, using a reviewed immutable canonical engine pin and its own warning/qualification.
+- Recover original public Bunyip, Wampus Cat, Cryptid, Pole and named-person inputs, source pins and scoring dependencies; compare archived426791113348b259797223316f6ca2d6e6b7ccb8 with modern38231020084305c9c4b66344fe8a159150b2b739.
+- Document this continuing Al assistant as the actual deep-past recovery actor; retain design timing, human direction, incoming artifact uptake and separate future outgoing-recipient use.
+- Publish scoped technical results and safe component ZIP on a new draft branch, separate from PR311. Exclude private keys, mixed legacy key-bearing archives, private chats, ledgers, screenshots and held material.
 
 ### Validation recorded
 
-- Real localStorage quota exhaustion on both public baseline apps blocked before worker creation while a separate IndexedDB write/reopen/read succeeded in isolated Chromium profiles.
-- Six Chromium candidate controls passed: interface denial/quota/real quota, native ledger denial/quota, and combined quota. A native collection and chat transcript survived reload by explicit IDs when interface storage failed; automatic UI-index resume is not claimed. Marker, writer exclusion and Retry recovery passed.
-- Node transport, desktop UI-script, JavaScript API and current-status snapshot checks passed. First negative assertion timing failure and sparse asset/fixture setup gaps are retained separately.
-- Source/evidence ZIP was verified locally with member hashes. Exact-head hosted archive checks and WebKit qualification remain pending; no release claim is made.
-- The first OneOwner UI check could not click Chat because its narrow-screen Menu was collapsed. Native startup and the interface warning had already appeared. The test now opens the visible Menu before selecting Chat; the first FAIL report is retained. This follow-up changes the test driver, not native runtime behavior.
+- Native98/108 Python files match archived/modern pins exactly; all100retained BB fixture files remain unchanged.
+- Core55cohorts:941memberships each,925samecontracts and16Bunyip changes. Original scores and first setup/scorer failures retained.
+- D%692cases each; BB900values/citations plus200withholds each; public832contract comparison each reuses569core memberships and executes263additional public cases. Private17 not run.
+- Pole core/named/history and six intact extensions executed; original named-proof key/public tree recovered exactly before rescoring saved runs. Final packet, documentation and remote checks are recorded separately after they occur.
+- Outbound ZIP CRC and all25988member SHA-256 hashes verified after writing; source archives contain no declared custody key/dice members. Targeted document classification/changed-marker/tracked-link and protected-path checks passed; README remains178lines.
+- Current-status snapshot passed. Full audit_documentation and infrastructure checks are blocked locally by unchanged omitted sparse baseline files; first pre-stage classification stop and both sparse block logs retained. No full local audit pass is claimed.
+- First post-generation marker check stopped on HANDOFF.md documentation date; its separate failure/correction record is retained. Current generated marker and catalog now agree.
 
 ### Limitations and blocked checks
 
-- The exact device/OS cause of the interface quota remains unresolved; this corrects a demonstrated preflight coupling and misleading classification. It does not establish universal iPad compatibility.
-- Settings/conversation indexes and product Hub storage may remain unavailable when localStorage fails. A persistent warning and native chat export preserve the distinction; no volatile native ledger fallback is added.
-- Sparse local map/handoff generation reuses baseline hashes only for unchanged omitted files. Full-checkout and ZIP CI must independently qualify the source.
+- Open consumed-input component replay and live same-assistant recovery; no blinded/independent or context-controlled comparison.
+- TwoBunyip conditional-field cases retain frozen-key failures; sixRound2 strict flags remain. Missing Wampus/Thoth/Egyptian keys limit semantic grading.
+- Earliest twoPolecoordinators unrecovered; shared unchanged later coordinator used with original worker/scoring kernels. SevenFRUSroots blocked on absent sealed originals; no native repair or mutable replacements.
+- OneLinuxPython3.12.14host; no universal device/browser qualification. Sparse coordination generation may reuse only unchanged baseline hashes; full-checkout CI remains separate.
 
 ### Next steps
 
-- Verify the published packet and corrected source pin; run supported hosted WebKit and all required archive/native checks.
-- Qualify OneOwner separately against the immutable corrected engine, then merge only green candidates and verify both public deployments.
+- Verify and publish this bounded evidence packet on a new draft PR, read back hashes and record exact-head checks.
+- Fresh reviewer verifies input pins, coverage and adverse findings; return next-recipient prompt to Mitchell. No new experiments, repairs, merge, release or deployment.
 
 ## Use this ZIP in your repository
 
