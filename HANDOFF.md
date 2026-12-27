@@ -4,8 +4,8 @@ Last reviewed: 2026-12-27.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `38231020084305c9c4b66344fe8a159150b2b739` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `df605213595728259f1aec3ff6269b293a9cc492438a300067365ab841a46586`.
+Base commit: `adf8c2eb3c0ec8a44f834dbcc6061ab70fbe2d0e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `e37d655ac5cc2f4f7fd3d43d8666267860a43e987a3f12e0dd56d22a89cb602b`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -32,6 +32,7 @@ You are the assistant recovering past runs for use in modern pins
 - Outbound ZIP CRC and all25988member SHA-256 hashes verified after writing; source archives contain no declared custody key/dice members. Targeted document classification/changed-marker/tracked-link and protected-path checks passed; README remains178lines.
 - Current-status snapshot passed. Full audit_documentation and infrastructure checks are blocked locally by unchanged omitted sparse baseline files; first pre-stage classification stop and both sparse block logs retained. No full local audit pass is claimed.
 - First post-generation marker check stopped on HANDOFF.md documentation date; its separate failure/correction record is retained. Current generated marker and catalog now agree.
+- Retain first local candidate adf8c2eb3 and its CSV-whitespace/sparse-stage observations; normalize only repository summary CSV to LF and explicitly stage the existing verified current-status snapshot. Original ZIP/outputs and scores stay unchanged.
 
 ### Limitations and blocked checks
 
