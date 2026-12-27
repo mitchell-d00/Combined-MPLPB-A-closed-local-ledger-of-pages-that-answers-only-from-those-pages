@@ -11,3 +11,9 @@ Per reader: 280 Cryptid template/layout executions across eight families; 306 Bu
 The Cryptid lane instantiates already-consumed synthetic templates with new literals/years and two outer HTML layouts. Bunyip adds composed source-only framing. BB adds withdrawn, corrupted, competing-owner and additional-obligation controls to the four earlier control classes. No old case, key or grade is changed. Conditional-field disagreements retain the original withhold expectations.
 
 This is same-operator authored software evaluation, not independent or blinded sampling. Cryptid workers retain the original fail-closed Bubblewrap adapter. BB uses the original trusted-host evaluation/citation check plus a separately frozen new negative-case driver. Host administration, browser/device behavior and real-world truth are outside these measurements. Missing Wampus semantic keys stay unavailable.
+
+## Retained first result and fixture correction
+
+The first run completed. Both readers matched1800/1800 BBvalues with citation readback and800/800controls. The first cohort scores are retained. A posthoc audit found42test-construction defects per reader: case-sensitive literal substitution missed sentence-initial source text in6Yeti and36Bunyip cases. Some denial passes were therefore confounded. These observations must not all be attributed to reader misses.
+
+[Correction freeze](repair01/CORRECTION_FREEZE.json) and [affected-case audit](repair01/PREPARATION_DEFECT_AUDIT.json) define a fixture-only follow-up before its queries. Questions, budgets, profiles and expected decisions are unchanged; source/witness literals are made consistent. Original files/grades remain untouched. Follow-up execution is NOT_RUN at this correction-preparation commit.588unaffected cohort outputs per reader and all BBoutputs are reused, not counted as new samples.
