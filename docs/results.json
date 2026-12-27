@@ -4,6 +4,29 @@
   "meaning": "Links establish retained test and reproduction coverage. Scores retain their original dates, scope and runtime pins. The clean Thoth release reuses frozen evidence for identical reader bytes.",
   "families": [
     {
+      "family": "cryptid-expansion-01",
+      "artifacts": "evaluation/cryptid-expansion-01",
+      "tests": [
+        "tools/cryptid_expansion_01.py",
+        "tools/bunyip_bb_expansion_01.py"
+      ],
+      "runners": [
+        "tools/cryptid_trial_v5.py",
+        "tools/evaluate_field_questions.py",
+        "tools/bb_verify_citations_original.py"
+      ],
+      "reports": [
+        "evaluation/cryptid-expansion-01/README.md"
+      ],
+      "scope": "Separately frozen same-operator parametric/layout/wording and BB lifecycle contrasts. No native repair or independent/blind claim.",
+      "measurement_status": "Preparation freeze only: 630cohort executions and2600BBqueries per reader planned; answer execution/scoring NOT_RUN at this pin. Source fixture construction complete.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "ledger"
+      ]
+    },
+    {
       "family": "reader-revisit-20261227",
       "artifacts": "evaluation/reader-revisit-20261227",
       "tests": [

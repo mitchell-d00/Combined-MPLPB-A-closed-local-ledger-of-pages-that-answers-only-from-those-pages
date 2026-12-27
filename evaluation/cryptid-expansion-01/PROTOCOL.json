@@ -1,0 +1,179 @@
+{
+  "schema": "cryptid-expansion-01",
+  "prepared_utc": "2026-12-27T18:38:17.045404+00:00",
+  "authorization": "Yes publish and let’s extend go ahead and expand cryptid and bunyip and bunyip BB",
+  "native_readers": {
+    "archived": "426791113348b259797223316f6ca2d6e6b7ccb8",
+    "modern": "38231020084305c9c4b66344fe8a159150b2b739"
+  },
+  "cohorts": [
+    {
+      "family": "chupacabra",
+      "cases": 24,
+      "key_status": "FROZEN_OUTSIDE_WORKERS",
+      "scorer": "tools.cryptid_claim_score_v5",
+      "registry": "evaluation/cryptid-expansion-01/cohorts/chupacabra/registry.json",
+      "expected_decisions": {
+        "complete": 4,
+        "partial": 2,
+        "withhold": 18
+      }
+    },
+    {
+      "family": "sasquatch",
+      "cases": 44,
+      "key_status": "FROZEN_OUTSIDE_WORKERS",
+      "scorer": "tools.cryptid_claim_score_v5",
+      "registry": "evaluation/cryptid-expansion-01/cohorts/sasquatch/registry.json",
+      "expected_decisions": {
+        "complete": 12,
+        "withhold": 32
+      }
+    },
+    {
+      "family": "kraken",
+      "cases": 32,
+      "key_status": "FROZEN_OUTSIDE_WORKERS",
+      "scorer": "tools.cryptid_claim_score_v5",
+      "registry": "evaluation/cryptid-expansion-01/cohorts/kraken/registry.json",
+      "expected_decisions": {
+        "complete": 2,
+        "partial": 26,
+        "withhold": 4
+      }
+    },
+    {
+      "family": "thunderbird",
+      "cases": 16,
+      "key_status": "FROZEN_OUTSIDE_WORKERS",
+      "scorer": "tools.cryptid_claim_score_v5",
+      "registry": "evaluation/cryptid-expansion-01/cohorts/thunderbird/registry.json",
+      "expected_decisions": {
+        "complete": 6,
+        "withhold": 6,
+        "conflict": 2,
+        "partial": 2
+      }
+    },
+    {
+      "family": "nessie",
+      "cases": 24,
+      "key_status": "FROZEN_OUTSIDE_WORKERS",
+      "scorer": "tools.cryptid_claim_score_v5",
+      "registry": "evaluation/cryptid-expansion-01/cohorts/nessie/registry.json",
+      "expected_decisions": {
+        "complete": 16,
+        "withhold": 8
+      }
+    },
+    {
+      "family": "yeti",
+      "cases": 60,
+      "key_status": "FROZEN_OUTSIDE_WORKERS",
+      "scorer": "tools.cryptid_claim_score_v5",
+      "registry": "evaluation/cryptid-expansion-01/cohorts/yeti/registry.json",
+      "expected_decisions": {
+        "complete": 20,
+        "withhold": 40
+      }
+    },
+    {
+      "family": "jackalope",
+      "cases": 48,
+      "key_status": "FROZEN_OUTSIDE_WORKERS",
+      "scorer": "tools.cryptid_claim_score_v5",
+      "registry": "evaluation/cryptid-expansion-01/cohorts/jackalope/registry.json",
+      "expected_decisions": {
+        "complete": 12,
+        "partial": 12,
+        "withhold": 24
+      }
+    },
+    {
+      "family": "mothman",
+      "cases": 32,
+      "key_status": "FROZEN_OUTSIDE_WORKERS",
+      "scorer": "tools.cryptid_score",
+      "registry": "evaluation/cryptid-expansion-01/cohorts/mothman/registry.json",
+      "expected_decisions": {
+        "answer": 16,
+        "withhold": 16
+      }
+    },
+    {
+      "family": "bunyip",
+      "cases": 306,
+      "key_status": "FROZEN_OUTSIDE_WORKERS",
+      "scorer": "tools.bunyip_score",
+      "registry": "evaluation/cryptid-expansion-01/cohorts/bunyip/registry.json",
+      "expected_decisions": {
+        "complete": 180,
+        "withhold": 126
+      }
+    },
+    {
+      "family": "wampus",
+      "cases": 44,
+      "key_status": "UNAVAILABLE_UNSCORED",
+      "scorer": null,
+      "registry": "evaluation/cryptid-expansion-01/cohorts/wampus/registry.json",
+      "expected_decisions": {}
+    }
+  ],
+  "bb": {
+    "source_records": 100,
+    "positive_questions": 1800,
+    "negative_controls": 800,
+    "seed": 20261227,
+    "base_fields": 3,
+    "known_question_forms": 6,
+    "new_negative_classes": [
+      "withdrawn",
+      "corrupt",
+      "competing",
+      "extra_obligation"
+    ]
+  },
+  "template_source_files": [
+    {
+      "path": "tools/cryptid_chupacabra_packets.py",
+      "sha256": "324a7e561f00c9704c8ebf31658f4ce3e96b2f5fe0684bab8ad66c369c88f4b9"
+    },
+    {
+      "path": "tools/cryptid_sasquatch_packets.py",
+      "sha256": "5b743736e5f0bd548bcbeb316b58f062bf1b7050f19f3e9dd23efc79c3a8464e"
+    },
+    {
+      "path": "tools/cryptid_kraken_packets.py",
+      "sha256": "19d645c08df4dec14a158e02dfe47ea78482ff4666075d2173a13f222c3fa291"
+    },
+    {
+      "path": "tools/cryptid_thunderbird_packets.py",
+      "sha256": "1e2629c46e926d1804a75675f23a7ef86b985a979e1cb0867c21b5b1b6252c67"
+    },
+    {
+      "path": "tools/cryptid_nessie_packets.py",
+      "sha256": "39e6012bf4844f7c0978020bd01b34ae272d841c18bbdc211742a96ed9149cde"
+    },
+    {
+      "path": "tools/cryptid_yeti_packets.py",
+      "sha256": "c918e9380d998e72da72c7b3fd27d96f8defcd06933a8ae7bd9cad73c1332666"
+    },
+    {
+      "path": "tools/cryptid_jackalope_packets.py",
+      "sha256": "316ec1f30eb916a565ee214049fc94fd8f5bbf50d11e5cb6897a80c3700579b1"
+    },
+    {
+      "path": "tools/cryptid_mothman_packets.py",
+      "sha256": "2be6f4cbd88d862fed425146f90c30e9ad7daf1561c63644b301fc16f23adf69"
+    }
+  ],
+  "limits": [
+    "Same operator authors inputs/keys and runs/scoring; no independent or blind evaluation.",
+    "Cryptid parameter/layout expansion uses known already-consumed synthetic templates; layout pairs and wording variants are dependent.",
+    "Bunyip adds composed source-only framing; original failure expectations are not relabelled.",
+    "Wampus remains semantically unscored.",
+    "No runtime repair, changed old case/outcome, merge, release or deployment.",
+    "Linux/Python3.12.14 only; native worker isolation and trusted-host BB regime are separate."
+  ]
+}
