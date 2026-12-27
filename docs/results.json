@@ -8,7 +8,9 @@
       "artifacts": "evaluation/cryptid-expansion-01",
       "tests": [
         "tools/cryptid_expansion_01.py",
-        "tools/bunyip_bb_expansion_01.py"
+        "tools/bunyip_bb_expansion_01.py",
+        "tests/test_cryptid_expansion_fixture_binding.py",
+        "evaluation/cryptid-expansion-01/VERIFY_EVIDENCE.py"
       ],
       "runners": [
         "tools/cryptid_trial_v5.py",
@@ -16,10 +18,10 @@
         "tools/bb_verify_citations_original.py"
       ],
       "reports": [
-        "evaluation/cryptid-expansion-01/README.md"
+        "evaluation/cryptid-expansion-01/REPORT.md"
       ],
       "scope": "Separately frozen same-operator parametric/layout/wording and BB lifecycle contrasts. No native repair or independent/blind claim.",
-      "measurement_status": "Preparation freeze only: 630cohort executions and2600BBqueries per reader planned; answer execution/scoring NOT_RUN at this pin. Source fixture construction complete.",
+      "measurement_status": "First6460primary queries and84fixture-only follow-ups across two native pins completed without execution errors. Assembly reuses588unaffected cohort outputs plus42corrected per reader; Cryptid270/280each, Bunyip218/306archived and216/306modern (80positive misses each; literal/policy flags retained), Wampus44pairedsame/unscored. BB1800values/citations and800controls each match. Original construction defect, first scores and both freezes preserved; native rules unchanged.",
       "responsible_department": "testing-evaluation",
       "implementation_departments": [
         "reader",

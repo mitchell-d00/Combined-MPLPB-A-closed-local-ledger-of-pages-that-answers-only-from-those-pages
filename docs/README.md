@@ -1,5 +1,7 @@
 # Documentation index
 
+[Cryptid / Bunyip / BB expansion](../evaluation/cryptid-expansion-01/REPORT.md): separate pre-run and fixture-correction freezes retain both attempts. Corrected assembly270/280Cryptid per reader; Bunyip wording limits and exact-key flags retained; both readers match1800BBvalues/citations and800controls. Native code is unchanged. These are dependent same-operator synthetic cases.
+
 [Deep-past recovery and modern-pin replay](research/deep-past-recovery/README.md): continuing Al recovered and used historical artifacts after cleanup. Cryptid925/941 contracts unchanged, D% development28/32 →32/32 positive matches, and retained conditional-field disagreements, unavailable keys and missing FRUS captures. This is an observed open recovery case with context also available; the native component counts are repeated historical memberships. No native repair, merge or deployment.
 
 Last reviewed: 2026-12-27.

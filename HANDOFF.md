@@ -4,8 +4,8 @@ Last reviewed: 2026-12-27.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `86bd2b0b940defc3fd565f427badd4374744e8a4` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `387cecf35b637b7d5fe50efea793b27a0191c422edca7664cb0e001682d0f3ba`.
+Base commit: `1e01d65e782bbe35141742460fb244f44c9918db` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `44fcd719bd401831867239ec0a6ea8794920dfbe1d1690465c1473d2fcf2a76d`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -23,6 +23,8 @@ Yes publish and let’s extend go ahead and expand cryptid and bunyip and bunyip
 - Prepare/freeze new same-operator Cryptid/Bunyip/BB synthetic test coverage, with native382/426 unchanged, keys outside public inputs/workers and old records unchanged.
 - Separate280Cryptidtemplate/layout,306Bunyipwording/layout,44unscoredWampus and BB1800positive/800negativequeries per reader. Add new BBwithdrawn/corrupt/competing/extra-obligation controls.
 - First execution complete: BB1800positives/citations and800controls each pass; original630cohort runs retained. Posthoc construction audit finds42affected cases per reader due case-sensitive fixture literals. Prepare a separately sealed fixture-only correction; preserve native rules, questions, budgets, expected decisions and all first grades.
+- Complete the separately frozen fixture correction and assemble588unchanged+42corrected cohort results per reader, with all original first outputs/grades retained. Native code and all old recovery evidence stay unchanged.
+- Publish one safe result ZIP containing both attempts, exact source/input commitments, posthoc flag interpretation and shared contract; update current indexes without global historical regrading.
 
 ### Validation recorded
 
@@ -30,16 +32,21 @@ Yes publish and let’s extend go ahead and expand cryptid and bunyip and bunyip
 - Original helper/template files match repository versions; the historical BBcitation checker is copied unchanged at its pinned hash. Initial Yeti development-template missing-dependency stop and preparatory docstring clarification retained before any answer query.
 - Current freeze records NOT_RUN for new answer execution/scoring. BBfixture construction is preparation only. Sparse coordination/full-checkout qualification remain separate.
 - Two regression checks pass for sentence-initial literal binding, witness/proposition alignment, year idempotence and unchanged expected decision/budget. Correction42public inputs and key commitments frozen before follow-up; no corrected answer execution yet.
+- Both corrected-only runs complete: Yeti6/6each and Bunyip28/36each. Assembly270/280Cryptid, Bunyip218/306archived/216/306modern;80positive misses each,8positive Yes-prefix exact-key flags each plus2modern conditional-field withhold violations retained.
+- BB1800/1800exact values and eligible citations plus800/800controls each; kinds700abstain/100conflict. All first/follow-up commands exit0; no native rule change or execution error.
+- Final component ZIP outer CRC/member checks passed:67outer,1565original inputs,46corrected inputs,8210raw result hashes and98/108native file identities. First and corrected inputs and original recovery ZIP are unchanged. Posthoc consistency audit312expected-supported/partial cases found no residual literal/witness mismatches.
 
 ### Limitations and blocked checks
 
 - Known same-operator templates, lexical changes, repeated layouts and composed wording are dependent; no independent/blind or human/device/whole-system claim.
 - Wampus remains semantically unscored. Original conditional-field withhold keys retained. No native rule or old expected-outcome change.
+- The first generator defect affected42cases per reader, including22withhold controls with unintended entity mismatches. First aggregate scores are retained but cannot all be attributed to reader performance. Fixture correction gains are not native improvements.
+- BBtrusted-host and Cryptidisolated-worker regimes differ. All cases are authored/dependent; no human/independent/browser/whole-system qualification.
 
 ### Next steps
 
-- Commit/publish fixture-only correction pin before42follow-up queries per reader; preserve all original outputs and reuse588unaffected cohort outputs plus all BB results.
-- Publish original and corrected evidence with explicit lineage, scored text mismatches and remaining failures; no native repair, merge, release or deployment.
+- Run targeted documentation/source/fixture regression checks and regenerate coordination; publish final component packet on existing draftPR312.
+- Fetch and verify published final bytes; record UTC/fullcommit/path/hash and exact next-recipient prompt. HostedCI and future reviewer uptake are separate. No merge, release or deployment.
 
 ## Use this ZIP in your repository
 
