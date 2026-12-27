@@ -155,3 +155,16 @@ def named_fields(frame, record, label, *, exact_offsets=False):
             span['qualification'] = 'ticketed visitors'
     return {'status': 'supported', 'spans': spans, 'negative_spans': [],
             'frame': frame.to_dict(), 'reason': reason}
+
+
+def contingent_opening_fields(check):
+    """A raw field quote must not resolve a contingent natural-time request.
+
+    Use only the typed verifier's exact unresolved opening-time locators.
+    Unconditional textual values (for example noon) are not rejected here.
+    """
+    return bool(check and check.get('unresolved') and any(
+        field.get('field') == 'opening time' and re.search(
+            r'\b(?:if|unless|provided(?:\s+that)?|subject\s+to|pending)\b',
+            field.get('value', ''), re.I)
+        for field in check.get('unresolved_spans', [])))
