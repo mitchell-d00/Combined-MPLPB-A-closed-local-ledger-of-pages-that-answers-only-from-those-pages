@@ -4,8 +4,8 @@ Last reviewed: 2026-12-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `5cb8b0baa15e70c021833083b2ef1ffc86bbe4e2` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `b344d87d23818297acc4bec30a5bbbec3e70868078afedd71192808d06a07fe7`.
+Base commit: `4c7122dc00f88b7d93e538d54bd65b09fbce77ba` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `04115e599e24386615c2259de047a33955b9c7afb57a2e73fbd6254cb21037b7`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -23,6 +23,7 @@ And continue the language rules tests so we can do a single merge once we finish
 - Continuing Al performs maintainer-authorized implementation in this chat; no fresh Betty/Outside or independent participant is claimed. Native proof, current source gates and unchanged budgets remain authoritative.
 - Preserve all earlier source fixtures, scores, failures and held studies. The old startup task handoff at f6a9946460ac1b2e4e0a2c90971614032c8b439c is prior state, not this work.
 - Continue the same PR315 with generic observer/reporter/date/count projections and explicit location coordination; preserve Mitchell/MPLPB attribution, describe outside systems by functional class in new comparisons, and do not publish unverified pasted claims.
+- Integration correction: the feature branch actually descended from38231020084305c9c4b66344fe8a159150b2b739, not the recorded current-main pin. Preserve the fully qualified4c7122dc0 candidate and merge currentmainf6a9946460ac1b2e4e0a2c90971614032c8b439c into the same PR, including its five native source-framing files, retained studies and hosting restrictions. No old packet or outcome is rewritten.
 
 ### Validation recorded
 
@@ -33,6 +34,8 @@ And continue the language rules tests so we can do a single merge once we finish
 - Complete source ZIP for a7bcc20e10e876ff9a0d032fc070a5420b6a0999 passed CRC but extraction ran out of Cloud workspace space. Only the task-generated partial extraction and reproducible archive were removed; source/evidence retained. The old broad checkout test was interrupted after additional native defects were found; no full-suite pass is claimed.
 - An additional source-diagnostic probe exposed an over-budget unresolved quote. All unresolved witnesses now share the caller proof budget; the adverse output and prior unpublished build are retained.
 - Round02 inputs/baseline/grader committed before v2 edits: baseline84/196, first and repaired196/196; nine later adverse failure classes retained and repaired in staged probes. 114 focused Python tests (41 comprehension methods, overlapping124+196 matrices), JavaScript/native bridge including four new projections, UI-script, transport and crawler passed. First incorrect test-module command retained. Generator omitted from initial commit; later byte-identical regeneration and custody limitation retained.
+- Original4c7122dc00f88b7d93e538d54bd65b09fbce77ba passed exact-head archive/native/browser qualification. Full checkout and extracted ZIP each ran2152 with1skip; minimum3.8 ran2152 with3skips. ArchiveSHA2565b313f69c34c12b64f2ead5d0a54b0d1accdc3be9defcfc3e64784e0d68ea351. These results qualify the older-base candidate, not the newly integrated tree.
+- First integrated replays196/196 and124/124 with unchanged inputs;51 focused integration tests and broader127 native/ancestry tests passed. All five main source-framing files retained byte for byte. The new API-backed ancestry preflight actually rejects old4c as15commits behind. Integrated exact-head release jobs have not yet run.
 
 ### Limitations and blocked checks
 
@@ -40,6 +43,7 @@ And continue the language rules tests so we can do a single merge once we finish
 - Counts distinguish statements, source documents and source-stated counts. Independent real-world event count remains unknown; sightings do not prove habitation or identity.
 - Exact first failed intermediate source was not committed; its retained receipt/code hashes do not fully reproduce that intermediate. Baseline and final source pins remain separate.
 - Final full archive/wheel/browser/WebAssembly, hosted exact-head full regression, merge and deployment require their own receipts. This feature is not claimed live from component checks.
+- Ancestry mismatch was discovered only at final merge readiness. The integrated candidate must be regraded and pass new exact-head qualification; earlier green jobs are not transferred to it.
 
 ### Next steps
 

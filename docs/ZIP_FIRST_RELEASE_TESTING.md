@@ -1,10 +1,19 @@
 # ZIP-first release testing for humans and AI agents
 
-Last reviewed: 2026-11-18. See [current status and result-to-test index](CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
+Last reviewed: 2026-12-28. See [current status and result-to-test index](CURRENT_STATUS.md). Dates and numeric results in historical validation sections retain their original scope; this review is not a rerun or independent certification.
 
 Package role: [how this part fits Combined MPLPB](PACKAGE_GUIDE.md#evidence-and-limits). This guide covers evidence or operation limits; dated results keep the revision and scope they measured.
 
 This is the release order for Combined MPLPB. **Test the artifact you intend to ship**, not merely the Git checkout that created it. GitHub Actions is the execution environment; the ZIP and report are downloadable artifacts from its completed run.
+
+The PR, archive and native qualification workflows first run
+`tools/check_candidate_ancestry.py`. It compares the exact head with current
+main through GitHub's API and rejects a candidate missing that base before the
+expensive checks. This requires GitHub CLI and a read-scoped workflow token;
+it is a CI consistency check, not an offline runtime dependency or release pass.
+Retain any stale-base result, integrate current main without dropping changes,
+then qualify the new exact head. Recheck current base/head before the final merge.
+See the [retained integration correction](../evaluation/reading-comprehension-integration-01/REPORT.md).
 
 ## Six gates, in order
 

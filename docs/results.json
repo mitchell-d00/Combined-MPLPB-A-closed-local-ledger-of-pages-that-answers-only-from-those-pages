@@ -4,6 +4,31 @@
   "meaning": "Links establish retained test and reproduction coverage. Scores retain their original dates, scope and runtime pins. The clean Thoth release reuses frozen evidence for identical reader bytes.",
   "families": [
     {
+      "family": "reading-comprehension-integration-01",
+      "artifacts": "evaluation/reading-comprehension-integration-01",
+      "tests": [
+        "tests/test_reading_comprehension.py",
+        "tests/test_candidate_ancestry.py",
+        "tests/test_source_question_framing.py",
+        "tests/test_cryptid_expansion_fixture_binding.py"
+      ],
+      "runners": [
+        "tools/check_candidate_ancestry.py",
+        "tools/reading_comprehension_replay.py"
+      ],
+      "reports": [
+        "evaluation/reading-comprehension-integration-01/REPORT.md"
+      ],
+      "scope": "Current-main integration, unchanged visible language cases and ancestry refusal. Earlier successful qualification stays pinned to older-base head; no independent participants or historical stress regrade.",
+      "measurement_status": "First integrated196/196 and124/124; first51 tests passed; broader127 focused tests passed. Old-head actual ancestry preflight refuses15commits behind. Integrated exact-head qualification still required.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "testing-evaluation",
+        "delivery-operations"
+      ]
+    },
+    {
       "family": "reading-comprehension-02",
       "artifacts": "evaluation/reading-comprehension-02",
       "tests": [
@@ -43,6 +68,103 @@
       "implementation_departments": [
         "reader",
         "testing-evaluation"
+      ]
+    },
+    {
+      "family": "dpercent-revisit-01",
+      "artifacts": "evaluation/dpercent-revisit-01",
+      "tests": [
+        "tests/test_dpercent.py",
+        "tests/test_dpercent_expanded.py",
+        "tests/test_dpercent_weaknesses.py"
+      ],
+      "runners": [
+        "tools/dpercent.py",
+        "tools/dpercent_weakness_batch.py",
+        "tools/dpercent_weakness_audit.py",
+        "evaluation/dpercent-revisit-01/VERIFY_EVIDENCE.py"
+      ],
+      "reports": [
+        "evaluation/dpercent-revisit-01/REPORT.md",
+        "evaluation/dpercent-revisit-01/SUMMARY.json",
+        "evaluation/dpercent-revisit-01/PACKET_RECEIPT.json"
+      ],
+      "scope": "Original exposed developer-authored packets on current native805b; same original keys where available, common-host baseline rescore, original grades and failures retained. No native edits or independent/whole-package claim.",
+      "measurement_status": "5096/5096 completed. Known-weakness:767/1262 exact matches,120supported/unscored,375misses;2834/2834refusals;657old matches retained;37old graph limits and156894spans unchanged. Expanded:275source-supported positives,580refusals; original key unavailable. V1 revalidates189old+21compound; full legacy snapshot and supplemental0/21certificate checks remain failed with posthoc diagnosis. Native/model/source boundaries and MIT license pins retained.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "ledger"
+      ]
+    },
+    {
+      "family": "question-framing-01",
+      "artifacts": "evaluation/question-framing-01",
+      "tests": [
+        "tests/test_source_question_framing.py"
+      ],
+      "runners": [
+        "tests/test_source_question_framing.py",
+        "evaluation/question-framing-01/VERIFY_EVIDENCE.py"
+      ],
+      "reports": [
+        "evaluation/question-framing-01/REPORT.md",
+        "evaluation/question-framing-01/SUMMARY.json",
+        "evaluation/question-framing-01/PACKET_RECEIPT.json"
+      ],
+      "scope": "Known corrected Cryptid/Bunyip/BB cases; same operator, retained first candidate and final source. Not independent, blinded, device or whole-system qualification.",
+      "measurement_status": "Native ba46: Bunyip274/306 versus216/306, positive misses20 versus80;12frozen literal flags retained; Cryptid270/280 unchanged; BB1800exact values/citations and800controls. 8regression methods and210focused tests pass, with first guard overreach and sparse fixture errors retained. Extracted committed component kit checked; hosted archive qualification separately required.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "ledger"
+      ]
+    },
+    {
+      "family": "cryptid-expansion-01",
+      "artifacts": "evaluation/cryptid-expansion-01",
+      "tests": [
+        "tools/cryptid_expansion_01.py",
+        "tools/bunyip_bb_expansion_01.py",
+        "tests/test_cryptid_expansion_fixture_binding.py",
+        "evaluation/cryptid-expansion-01/VERIFY_EVIDENCE.py"
+      ],
+      "runners": [
+        "tools/cryptid_trial_v5.py",
+        "tools/evaluate_field_questions.py",
+        "tools/bb_verify_citations_original.py"
+      ],
+      "reports": [
+        "evaluation/cryptid-expansion-01/REPORT.md"
+      ],
+      "scope": "Separately frozen same-operator parametric/layout/wording and BB lifecycle contrasts. No native repair or independent/blind claim.",
+      "measurement_status": "First6460primary queries and84fixture-only follow-ups across two native pins completed without execution errors. Assembly reuses588unaffected cohort outputs plus42corrected per reader; Cryptid270/280each, Bunyip218/306archived and216/306modern (80positive misses each; literal/policy flags retained), Wampus44pairedsame/unscored. BB1800values/citations and800controls each match. Original construction defect, first scores and both freezes preserved; native rules unchanged.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "ledger"
+      ]
+    },
+    {
+      "family": "reader-revisit-20261227",
+      "artifacts": "evaluation/reader-revisit-20261227",
+      "tests": [
+        "evaluation/reader-revisit-20261227/VERIFY_PACKET.py"
+      ],
+      "runners": [
+        "tools/cryptid_replay_packet_v5.py",
+        "tools/dpercent.py",
+        "tools/pole.py"
+      ],
+      "reports": [
+        "evaluation/reader-revisit-20261227/REPORT.md"
+      ],
+      "scope": "Archived public native reader replay plus actual continuing-assistant recovery/handoff observation; same historical cases, no independent or context-controlled comparison.",
+      "measurement_status": "Archived426 versus modern382: core925/941 contracts exact,16changes; D%development28/32\u219232/32 positive matches; both BB900 values/citations and200withholds, public preservation832/832 with569reused memberships. Original failures, missing keys, earliest Pole coordinator gap and absent FRUS captures retained. Linux/Python3.12.14 only.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "work-coordination"
       ]
     },
     {

@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-19.
+Last reviewed: 2026-12-28.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -685,6 +685,39 @@ Mitchell clarified that MPLPB passed the34 native contracts while the unavailabl
 Observed 2026-12-19T16:55:27.924972+00:00 (UTC). Mitchell authorized Argus as a slower/deeper MPLPB setting. Al implemented it directly from main `252ccc5f636ea17b994d4c429dc9b89db44f712d`; the specialist seats used by the runtime are deterministic software, not additional AI reviewers. Python/CLI/Ask/JavaScript share the policy. [Report](../evaluation/argus-effort/REPORT.md) records four authored comparisons, 81 focused native tests and separate browser checks. Strict decisions and historical timing failures remain unchanged. Original development errors and the visually detected dropdown overflow are retained beside their corrections. No pass between cast seats is invented for this work. Next owner: Mitchell/reviewer of the exact draft candidate; hosted release gates, merge and deployment remain separate.
 
 
+## Al · deep-past recovery for modern pins · 27 December 2026
+
+Observed UTC: 2026-12-27T17:04:43.631641+00:00
+
+Mitchell directed this continuing assistant to recover archived Bunyip/Wampus/Cryptid, Pole and named-person runs for modern pins. [Retained component report](../evaluation/reader-revisit-20261227/REPORT.md) distinguishes actual artifact uptake, native executions, scores, missing keys/captures, original setup failures and compatible Pole coordinator scope. Both conversation context and records were available. This is not an independent Cast trial or a context-versus-records effect estimate. Native rules and old expected outcomes remain unchanged. Outgoing publication verification and a future reviewer acknowledgment are separate. Next owner: Mitchell/fresh read-only Al reviewer; no merge/deployment authorized.
+
+
+## al-question-framing-recovered-20261227
+
+Observed UTC: 2026-12-27T20:19:25.086653+00:00
+
+Continuing Al recovered the committed native wording fix ba46c8dcbe7397eed976697ec535fc2f96f9ff5c after environment startup failures, confirmed its saved source/results, and pushed its exact branch before resuming documentation. Mitchell authorized merge. PR312 is already merged at32ea5f7837b63ef2170eea4dd4098369c5222f88; that research record stays unchanged. The separate [native repair](../evaluation/question-framing-01/REPORT.md) retains its first guard overreach, failed sparse setup attempts,20remaining positive misses and12frozen literal-grader flags. Same assistant/context and human direction remain available; this is operational recovery evidence, not a context-controlled causal study. Next owner: continuing Al completes the evidence/hosted checks, then merges only the verified head under the existing authorization.
+
+
+## al-native-stress-revisit-20261228
+
+Observed UTC: 2026-12-28T12:43:35.065638+00:00
+
+Continuing Al completed [the original-case native revisit](../evaluation/dpercent-revisit-01/REPORT.md): 4,096 known-weakness cases and 1,000 expanded cases, with no native edits or model calls. All old 657 complete key matches and both refusal populations remain. New exact matches, unscored answers, real misses, the unavailable original expanded key and failed legacy acceptance/certificate checks have separate records. Current-code licenses are MIT at the five checked project pins. Private reference reading and broader dated-work review remain separate from this component packet; they grant no new runtime or publication authority. Next owner: continuing Al publishes/verifies this retained evidence draft, then continues the author-separated private source review under Mitchell’s direction.
+
+
+## al-authorized-evidence-publication-20261228
+
+Observed UTC: 2026-12-28T13:12:36.469794+00:00
+
+Mitchell explicitly authorized public publication, merge and related repository/catalog refresh. Continuing Al is coordinating the existing measured evidence and authored paper identity crosswalk; this is not a fresh independent review. B-Tests PR31 holds the exact public manifest and native component ZIP. The three-paper external hosting policy withdraws five identical mirrored frozen archives here, preserving their hashes, local original bytes and earlier results. Complete original replay is blocked where an input was withdrawn. Current native rules and grades are unchanged. Next recipient: Mitchell after exact-head checks, authorized merge and public-byte readback.
+
+
 ## Al · reading language classes round 02 · candidate, 28 December 2026
 
 Observed UTC 2026-12-28T17:49:39.994043+00:00. Mitchell authorized continuing one PR315 for one later merge. Al implements generic actor/date/count projections and explicit location coordination. [Report](../evaluation/reading-comprehension-02/REPORT.md) retains frozen84/196 baseline, first/repaired196/196, five initial adverse findings, two later alias/reference misses an alleged-qualifier display omission and approximate-count operators, with exact intermediate source overlays. Final114 focused tests include41 comprehension methods and overlapping124/196 matrices; native client checks passed. Unbound roles, ambiguous counts/references and unparsed alias/reference clauses remain incomplete. No independent actor or historical stress-set rerun is claimed. Full exact-head source archive/browser qualification, merge and live deployment remain separate. Next: same draft315 qualification and Mitchell review.
+
+
+## Al · ancestry correction and current-main integration · 28 December 2026
+
+Observed UTC 2026-12-28T18:35:26.276295+00:00. Oldcandidate4c7122dc00f88b7d93e538d54bd65b09fbce77ba passed archive/native/browser checks, but its branch ancestor was38231020084305c9c4b66344fe8a159150b2b739 rather than recordedmainf6a9946460ac1b2e4e0a2c90971614032c8b439c. The merge-readiness conflict exposed this coordinator error. Al retained the old candidate and receipts, integrated main including its five framing files and hosting restrictions, and added an ancestry preflight that refuses the old head15commits behind. Both frozen matrices and127 focused checks pass on the integrated working tree. Exact-head integrated qualification still required; no merge/deployment or independent validation is claimed. [Record](../evaluation/reading-comprehension-integration-01/REPORT.md).

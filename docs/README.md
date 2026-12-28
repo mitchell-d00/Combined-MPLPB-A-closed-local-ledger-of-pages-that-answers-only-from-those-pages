@@ -1,5 +1,16 @@
 # Documentation index
 
+[Source-attributed reading rules](READING_COMPREHENSION.md): observation/habitation, observer/reporter roles, dates and source counts; finite English classes with retained uncertainty.
+
+**[Native growth, November 10–December 28](https://github.com/mitchell-d00/B-Tests/blob/c1d5e4df736dac8085cecd1656e5fadbb0625f9e/docs/research/native-growth-20261228/README.md):** shared dated source pin, November 11 public-repository account, five owned MIT projects, author-paper crosswalk and exact stress replay limits. [Mirrored archive withdrawals](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/research/stress-revisit/HOSTING_SCOPE.json) preserve original hashes and grades.
+[Historical stress-study revisit](../evaluation/dpercent-revisit-01/REPORT.md): on native `805b7067`, the original 4,096 cases yield 767 exact matches (formerly 657), 120 supported/unscored and 375 misses, with all 2,834 expected refusals retained. The separate 1,000-case replay retains all 580 refusal controls; 275 source-supported positives are not a newly verified original-key pass count. The legacy 21-case certificate check remains failed, with a separately recorded additive-field diagnosis. Native code and old grades are unchanged.
+
+[Native question-framing repair](../evaluation/question-framing-01/REPORT.md): known-case Bunyip matches216/306 →274/306, positive misses80 →20; Cryptid270/280 and BB1,800values/citations plus800controls preserved. Twelve frozen literal-grader flags, first overbroad guard and20remaining wording misses are retained. Component scope; hosted source/archive qualification is separate.
+
+[Cryptid / Bunyip / BB expansion](../evaluation/cryptid-expansion-01/REPORT.md): separate pre-run and fixture-correction freezes retain both attempts. Corrected assembly270/280Cryptid per reader; Bunyip wording limits and exact-key flags retained; both readers match1800BBvalues/citations and800controls. Native code is unchanged. These are dependent same-operator synthetic cases.
+
+[Deep-past recovery and modern-pin replay](research/deep-past-recovery/README.md): continuing Al recovered and used historical artifacts after cleanup. Cryptid925/941 contracts unchanged, D% development28/32 →32/32 positive matches, and retained conditional-field disagreements, unavailable keys and missing FRUS captures. This is an observed open recovery case with context also available; the native component counts are repeated historical memberships. No native repair, merge or deployment.
+
 Last reviewed: 2026-12-28.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
@@ -218,6 +229,3 @@ packages and actual deployment evidence. No page title, guide review date or gre
 workflow grants historical truth or independent semantic validation.
 
 [Package documentation review](PACKAGE_AUDIT_2026-11-17.md) records the source inspection, corrected navigation issue, preservation checks and unmeasured claims for this update.
-
-
-[Reading comprehension: source-attributed locations](READING_COMPREHENSION.md) — supported question classes, source rules, counts, proof boundaries and retained regressions. Reviewed 2026-12-28.

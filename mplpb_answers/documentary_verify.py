@@ -462,7 +462,8 @@ def source_question(question):
     Only non-factual request scaffolding and generic documentary attribution
     are removed. Named speakers, conditions and additional factual requests stay.
     """
-    q=question.strip()
+    from .ordinary_questions import inspection_question
+    q=inspection_question(question)
     q=re.sub(r'^Please (?:assess|answer|evaluate|examine|consider) (?:this|the question) (?:from|using|based on) (?:the )?(?:provided|supplied|eligible|available) (?:records|sources|documents):\s*','',q,flags=re.I)
     q=re.sub(r'(?<=\?)\s+(?:Keep|Leave) (?:unknown|unverified|unresolved) (?:matters|claims|parts|issues) (?:unresolved|unverified)\.?$','',q,flags=re.I)
     return re.sub(r'^According to the (?:record|report|source|letter),\s*','',q,flags=re.I)

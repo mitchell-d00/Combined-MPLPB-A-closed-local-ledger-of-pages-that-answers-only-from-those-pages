@@ -1,5 +1,14 @@
 # Current implementation and evidence status
 
+**[Native growth, November 10–December 28](https://github.com/mitchell-d00/B-Tests/blob/c1d5e4df736dac8085cecd1656e5fadbb0625f9e/docs/research/native-growth-20261228/README.md):** shared dated source pin, November 11 public-repository account, five owned MIT projects, author-paper crosswalk and exact stress replay limits. [Mirrored archive withdrawals](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/research/stress-revisit/HOSTING_SCOPE.json) preserve original hashes and grades.
+[Historical stress-study revisit](../evaluation/dpercent-revisit-01/REPORT.md): on native `805b7067`, the original 4,096 cases yield 767 exact matches (formerly 657), 120 supported/unscored and 375 misses, with all 2,834 expected refusals retained. The separate 1,000-case replay retains all 580 refusal controls; 275 source-supported positives are not a newly verified original-key pass count. The legacy 21-case certificate check remains failed, with a separately recorded additive-field diagnosis. Native code and old grades are unchanged.
+
+[Native question-framing repair](../evaluation/question-framing-01/REPORT.md): known-case Bunyip matches216/306 →274/306, positive misses80 →20; Cryptid270/280 and BB1,800values/citations plus800controls preserved. Twelve frozen literal-grader flags, first overbroad guard and20remaining wording misses are retained. Component scope; hosted source/archive qualification is separate.
+
+[Cryptid / Bunyip / BB expansion](../evaluation/cryptid-expansion-01/REPORT.md): separate pre-run and fixture-correction freezes retain both attempts. Corrected assembly270/280Cryptid per reader; Bunyip wording limits and exact-key flags retained; both readers match1800BBvalues/citations and800controls. Native code is unchanged. These are dependent same-operator synthetic cases.
+
+[Deep-past recovery and modern-pin replay](research/deep-past-recovery/README.md): continuing Al recovered and used historical artifacts after cleanup. Cryptid925/941 contracts unchanged, D% development28/32 →32/32 positive matches, and retained conditional-field disagreements, unavailable keys and missing FRUS captures. This is an observed open recovery case with context also available; the native component counts are repeated historical memberships. No native repair, merge or deployment.
+
 [Completed workspace continuity and cleanup](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/docs/testing/workspace-continuity-20261221/README.md): four published duplicate worktrees removed after byte/status checks; 3,901,771,776 bytes more volume space and counts for 869 workspace paths. This is a continuing-chat operating case with context and records available together; it is separate from the native matrix and matched AI comparisons.
 
 [Composed native boundary round 02](../evaluation/composed-boundaries-02/README.md) passed its 64 authored configurations on Python 3.8/3.10/3.12 on this host. It crosses file/source/task/credential changes, preserving historical execution while checking current readiness. Zero recovery adapters ran and audits stayed unchanged during 642 reads. This is native module qualification, not a fresh AI comparison or human/device study; first setup failures and workspace-continuity observations are retained.
@@ -8,6 +17,10 @@ Last reviewed: 2026-12-28.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
+
+## Language integration correction · candidate, 28 December 2026
+
+The [integration record](../evaluation/reading-comprehension-integration-01/REPORT.md) retains a coordinator ancestry error: the qualified language branch lacked current main. Current main’s framing repairs and hosting restrictions are now preserved alongside the language feature. An API-backed ancestry preflight rejects stale candidates before expensive qualification. Both unchanged matrices and127 focused checks pass; integrated exact-head archive/browser qualification is pending. Earlier green receipts remain attached to the old head.
 
 ## Bounded reading rules · candidate, 28 December 2026
 

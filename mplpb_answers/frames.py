@@ -26,7 +26,7 @@ def normalize(text):
 
 
 def parse(question):
-    from .ordinary_questions import request
+    from .ordinary_questions import request, inspection_question
     proposal=request(question)
     if proposal and proposal['kind'] == 'admission_fee':
         entity = normalize(proposal['entity'])
@@ -46,7 +46,7 @@ def parse(question):
         entity=normalize(proposal['entity']);e=re.escape(entity)
         return QuestionFrame('opening_time',entity,'when does '+entity+' open',
                              rf'(?:the )?{e} opens at (?P<value>.+)',rf'(?:the )?{e} does not open at (?P<value>.+)')
-    q = normalize(question)
+    q = normalize(inspection_question(question))
     q = re.sub(r'^(?:please |can you |could you )', '', q)
     # These modifiers are not licensed by this finite grammar. Do not remove them.
     if re.search(r'\b(?:not|never|before|after|during|unless|if|possibly|maybe|currently|formerly|now)\b', q):

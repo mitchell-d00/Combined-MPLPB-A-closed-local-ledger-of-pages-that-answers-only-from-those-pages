@@ -2,11 +2,11 @@
 
 Last reviewed: 2026-12-28.
 
-Reviewed Saturday, December 12, 2026. This page describes the ledger/reader
+This page describes the ledger/reader
 component. Nabu is the selectable catalog and guide; its broader modular system
 also includes tools, methods, coordination and recovery. [Choose a route](../README.md#choose-a-route).
 
-[New bounded observation/habitation reading class](READING_COMPREHENSION.md) preserves source attribution, uncertainty, adjacent-reference witnesses and count scope. Its own development report is separate from earlier family measurements.
+[Bounded source-attributed reading](READING_COMPREHENSION.md) separates observation from habitation and observer from reporter, and projects dates, locations and source counts. Uncertainty, reference witnesses and count scope remain explicit. The [current-main integration record](../evaluation/reading-comprehension-integration-01/REPORT.md) preserves the older-base qualification and its correction. These development results are separate from the December12 family measurements below.
 
 ## Working question families
 
@@ -16,6 +16,9 @@ your own source. These examples describe the internal reader/human-interface pat
 
 | What to ask | Example form | What the source must supply |
 | --- | --- | --- |
+| Observation or habitation | `Where has Shore Walker been seen?` / `Where does Shore Walker live?` | Explicit source statements of that relation; a sighting does not prove habitation |
+| Observer or reporter | `Who saw Shore Walker?` / `Who reported seeing Shore Walker?` | The requested explicit role, with attribution and qualifiers retained |
+| Observation date or count | `When was Shore Walker seen?` / `How many times has Shore Walker been seen?` | Explicit observation date or one exact source count; publication dates and overlapping totals are not inferred |
 | A literal record field | `Tell me the custody location listed on record ARCH-91.` | The record identifier and eligible literal field; supported aliases can map to declared labels |
 | Record status | `Where do things stand with record DOC-0001?` | One eligible literal Current Status declaration; competing declarations stop |
 | Opening or closing time | `At what hour does Saffron Museum open?` / `Hey, when does the museum close?` | Eligible Name binding and explicit requested time |

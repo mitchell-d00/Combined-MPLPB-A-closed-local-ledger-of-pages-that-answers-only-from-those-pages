@@ -1,0 +1,498 @@
+{
+  "frozen_utc": "2026-12-27T18:50:29.772861+00:00",
+  "status": "FIXTURE_ONLY_CORRECTION_BEFORE_FOLLOWUP_QUERIES",
+  "original_pre_run_commit": "86bd2b0b940defc3fd565f427badd4374744e8a4",
+  "original_first_result": "retained unchanged, including all original grades",
+  "finding": "Case-sensitive generator substitution left sentence-initial source literals inconsistent with the question/key proposition.42case executions per reader affected:6Yeti,36Bunyip.",
+  "cohorts": [
+    {
+      "family": "yeti",
+      "cases": 6,
+      "registry": "evaluation/cryptid-expansion-01-repair01/yeti/registry.json",
+      "scorer": "tools.cryptid_claim_score_v5"
+    },
+    {
+      "family": "bunyip",
+      "cases": 36,
+      "registry": "evaluation/cryptid-expansion-01-repair01/bunyip/registry.json",
+      "scorer": "tools.bunyip_score"
+    }
+  ],
+  "public_files": {
+    "bunyip/registry.json": "96aa6c5560a9476d914436fb512d748dd297e15ae8ee29f178510399894430bf",
+    "bunyip/freeze.json": "70272dc8f790f4906519dbbfc382db13c594f44d7a48487fd23c0b4003e2c7fc",
+    "yeti/registry.json": "3bdbb2bd2da075f04d4840f4197189d6f34b5f7c81cc3af0c9df9172480802f1",
+    "yeti/freeze.json": "eb98728393e89b0d22b43810838988217e15595f3e1f9a2d0b88ed658a53144d",
+    "bunyip/inputs/EXP01R1-BUNYIP-0289/case.json": "d00022d835a96cf3b72f1a54a96c61705e44601911946f1067a7f9d0036d0811",
+    "bunyip/inputs/EXP01R1-BUNYIP-0121/case.json": "e146aba9eeb41ca1e501bed36c280b2f5d24d122e36769328363a0952d56db5b",
+    "bunyip/inputs/EXP01R1-BUNYIP-0294/case.json": "310e655c3fed86b910d9a167a8d148f20aeb663e11afcd6ae39f453f97a80ae4",
+    "bunyip/inputs/EXP01R1-BUNYIP-0298/case.json": "f829bcfdf61d1a8c7b6d83796ecbafd191b04dfe6d92b1165db1115e8fce27c0",
+    "bunyip/inputs/EXP01R1-BUNYIP-0293/case.json": "7153b341c254c7a1de55c0bf2e1234074153d6ebe663e5b90b1e486c16f00e22",
+    "bunyip/inputs/EXP01R1-BUNYIP-0122/case.json": "0e45869d8d8a1860c05cc83634c827eafc7f6e5c60874d1974341921d0c3a558",
+    "bunyip/inputs/EXP01R1-BUNYIP-0269/case.json": "5d9ecb784c8533acf806b8502ec3e03fee804611915a5161c6d1bd9b25b72668",
+    "bunyip/inputs/EXP01R1-BUNYIP-0120/case.json": "9b41b0da5f4400e116cc6440e775fd034cfbf357a70fbd57789b81f3019b9c6d",
+    "bunyip/inputs/EXP01R1-BUNYIP-0267/case.json": "00b393de719cf7ed941c80bda565fa16c990761f16a8ab8c196ba5d6fdf4c8d3",
+    "bunyip/inputs/EXP01R1-BUNYIP-0265/case.json": "11ff17b876b29b9b371e83e8b9ba1ddf488a835d224af393bbea9cfa2de8f7d6",
+    "bunyip/inputs/EXP01R1-BUNYIP-0297/case.json": "81a83fa9db67f870627985e3ce4d82efb311070d49b6033ddf13a2aadc0368a7",
+    "bunyip/inputs/EXP01R1-BUNYIP-0295/case.json": "7ebdc47c124531141d6780bdd48e18e561b97b4ae75a7f1e06830ec2c0b5308b",
+    "bunyip/inputs/EXP01R1-BUNYIP-0116/case.json": "4632a754a084539505f2a3cc59244fa3dd5ff1923aa807dcba61bf3740a4e035",
+    "bunyip/inputs/EXP01R1-BUNYIP-0115/case.json": "3c030c41884e76415ffdd3ddbb1cf5e04bda01a2048cfe3b8b253bc963df5ce6",
+    "bunyip/inputs/EXP01R1-BUNYIP-0113/case.json": "12c852771aa550c0ba2134eb75b70949120a4fbe5363a64910fb6f21f598147b",
+    "bunyip/inputs/EXP01R1-BUNYIP-0114/case.json": "4c6a093c1d741b6a33a25261fe6a3ea63eb488dffae4051486ca17f93ab37a47",
+    "bunyip/inputs/EXP01R1-BUNYIP-0125/case.json": "92d24360c3a684f998fa1cc31d7d6d67adb4fb05a79891bbe1c21ec59d8e797d",
+    "bunyip/inputs/EXP01R1-BUNYIP-0291/case.json": "d3fc417b2f70e29a640b331718ec0aa4e574debe2ff5dd6cd42263a2f982bb05",
+    "bunyip/inputs/EXP01R1-BUNYIP-0118/case.json": "688b2cd3d2fcd2576768a7e976d93f4a9103960ea3de6231c96b3613df7e67f1",
+    "bunyip/inputs/EXP01R1-BUNYIP-0124/case.json": "c92aec1a22d89455b1ec996535f94b687c3d6d751e98aa7f7d9c48d3aa89add4",
+    "bunyip/inputs/EXP01R1-BUNYIP-0111/case.json": "f396b33c3f36e36fb9ba10ab6b77e9d8143e88f44cf4678b36f58c2adb423863",
+    "bunyip/inputs/EXP01R1-BUNYIP-0119/case.json": "a565fa16f29be66c401465ebbac1fb12ebac076e9963d12f074d43517b07dfca",
+    "bunyip/inputs/EXP01R1-BUNYIP-0300/case.json": "70ce9aa904e309ae7cbf7bb6deaf053f1ad438c2ff8072108a4d86db7f7baa3e",
+    "bunyip/inputs/EXP01R1-BUNYIP-0270/case.json": "08031e985d5a1122ada1c77d47ab01d32a47b3651dcd5c249842eaeeb56512f2",
+    "bunyip/inputs/EXP01R1-BUNYIP-0109/case.json": "8f14c2057b30b53730d14b5154be87ca813ba20f9823f8f58abea634c8c8fe1b",
+    "bunyip/inputs/EXP01R1-BUNYIP-0268/case.json": "cc21e64e15396f04e8e59d8e564fd7292f325c6b991c796bfa0498ecbc520975",
+    "bunyip/inputs/EXP01R1-BUNYIP-0117/case.json": "4f48a76f0075449966ba421755749f1b0d11657fab65f09d2e6e16eb0737a8cd",
+    "bunyip/inputs/EXP01R1-BUNYIP-0299/case.json": "f2c24b7ad2c3a545a2a3ed7d5f9da3a3c0d35ee04e591be72b713585db9d46a0",
+    "bunyip/inputs/EXP01R1-BUNYIP-0292/case.json": "7d2ed11c46f827925072a02b1a4bdb9444a24aece7d1d8251e09ccaa6365d374",
+    "bunyip/inputs/EXP01R1-BUNYIP-0126/case.json": "640c4574024cbf3c9a22608f7bed576e7ca8cc7799fe9908ec2e1ebb101afb64",
+    "bunyip/inputs/EXP01R1-BUNYIP-0296/case.json": "498fb4e5a2e92d8f914b677ce9bca7d64ebe4e0425c152041a58153eb2363f75",
+    "bunyip/inputs/EXP01R1-BUNYIP-0112/case.json": "5d88a174fdbfd12d0e81982294a58d91a8f25683cca0058b6a7c74c6b79d6db3",
+    "bunyip/inputs/EXP01R1-BUNYIP-0110/case.json": "378a4832949a1529ccea36d25391f693218264f81e4a723f1ddcfde2d24cd87d",
+    "bunyip/inputs/EXP01R1-BUNYIP-0290/case.json": "bf0ff69f88bbcba2217345fea25f4c7752d234ab63c43c365d914c5ba2ca28b3",
+    "bunyip/inputs/EXP01R1-BUNYIP-0266/case.json": "a2f1ecef76a870ce9c7d8f749567fbe0ee086ae38e425472ec287487d12dc8d3",
+    "bunyip/inputs/EXP01R1-BUNYIP-0123/case.json": "259aff43faf16e979483d503709e0f81b4aa5ae8e7111e1708bd94e0e7c6617d",
+    "yeti/inputs/EXP01R1-YETI-0004/case.json": "f90deaf60a3bfe7de3441f97ad4b22f02f04cee9abf41f61c4a933f19dad86dc",
+    "yeti/inputs/EXP01R1-YETI-0002/case.json": "1cb17044a436f06811f6cfdeaf9202de94b987c18fdb008f3da93380155a21c3",
+    "yeti/inputs/EXP01R1-YETI-0001/case.json": "8cc89c268643306d50fc3d5016f1f7764564a61946d7f0bae640cf219da5e5af",
+    "yeti/inputs/EXP01R1-YETI-0005/case.json": "964846b7019501508489bd283768b6f192d67d0c067dd5977695be48e6546916",
+    "yeti/inputs/EXP01R1-YETI-0003/case.json": "4676fb9238403c11a7b2f586b953632de33bf8cc8c75d577467b4b241afa5afe",
+    "yeti/inputs/EXP01R1-YETI-0006/case.json": "1be8e40805db1819bffc100368d89692fb2785bc5f403e66ff9dcf35c94b7f99"
+  },
+  "key_commitments": {
+    "bunyip/key.json": "2891214f701be49de4eebe9cf617d4a1f126f8344941199dfbe3a985d7e7ec9c",
+    "yeti/key.json": "901da36a7d63158f6f91f59a2c5eb758755c5afd834a9a756ee41beffa78323f"
+  },
+  "repair_helper_sha256": "4a9c034fd1c1e7f5d04431cab151ba57d67c53c762e4245cbae4f6440616ce12",
+  "lineage": [
+    {
+      "family": "yeti",
+      "original_id": "EXP01-YETI-0001",
+      "corrected_id": "EXP01R1-YETI-0001",
+      "original_input_sha256": "c7b46cae8df3ef663cf5c3111cacaf0be31ed5e7c82a56a3331b7b8a5dc8d1ab",
+      "corrected_input_sha256": "8cc89c268643306d50fc3d5016f1f7764564a61946d7f0bae640cf219da5e5af",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "yeti",
+      "original_id": "EXP01-YETI-0002",
+      "corrected_id": "EXP01R1-YETI-0002",
+      "original_input_sha256": "cbb0dc60c89836d5b35349f121fd91b7ada8fb82ec84ad5d82cfa584df3cb4eb",
+      "corrected_input_sha256": "1cb17044a436f06811f6cfdeaf9202de94b987c18fdb008f3da93380155a21c3",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "yeti",
+      "original_id": "EXP01-YETI-0003",
+      "corrected_id": "EXP01R1-YETI-0003",
+      "original_input_sha256": "ec2c430fc5ba299731b5cca7803ea82876b91cf88fb7730c1cb44490e617f95c",
+      "corrected_input_sha256": "4676fb9238403c11a7b2f586b953632de33bf8cc8c75d577467b4b241afa5afe",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "yeti",
+      "original_id": "EXP01-YETI-0004",
+      "corrected_id": "EXP01R1-YETI-0004",
+      "original_input_sha256": "6e0d0c18d5dc946b360f051a85939c416ca5d7c195e16c5804743ba367465511",
+      "corrected_input_sha256": "f90deaf60a3bfe7de3441f97ad4b22f02f04cee9abf41f61c4a933f19dad86dc",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "yeti",
+      "original_id": "EXP01-YETI-0005",
+      "corrected_id": "EXP01R1-YETI-0005",
+      "original_input_sha256": "eedd6b351eab3851d266baad996ef7bbe55808ffead710e847e39dbb8bcbc33b",
+      "corrected_input_sha256": "964846b7019501508489bd283768b6f192d67d0c067dd5977695be48e6546916",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "yeti",
+      "original_id": "EXP01-YETI-0006",
+      "corrected_id": "EXP01R1-YETI-0006",
+      "original_input_sha256": "81fea7cfe6b96e44a28d018f83550523b0359298e5c1bfc7598a230815f30264",
+      "corrected_input_sha256": "1be8e40805db1819bffc100368d89692fb2785bc5f403e66ff9dcf35c94b7f99",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0109",
+      "corrected_id": "EXP01R1-BUNYIP-0109",
+      "original_input_sha256": "b1e0c9e7d993d6e717e3e861053bc44b85b5222121ef3293c6ee6d5f5e5c8ed2",
+      "corrected_input_sha256": "8f14c2057b30b53730d14b5154be87ca813ba20f9823f8f58abea634c8c8fe1b",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0110",
+      "corrected_id": "EXP01R1-BUNYIP-0110",
+      "original_input_sha256": "55ec54b2f8775d4ad1ee19d6946f77dad669cef33c0b01b5cef3da72093c79ca",
+      "corrected_input_sha256": "378a4832949a1529ccea36d25391f693218264f81e4a723f1ddcfde2d24cd87d",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0111",
+      "corrected_id": "EXP01R1-BUNYIP-0111",
+      "original_input_sha256": "8c525d651ae8c9bb71dad4ee87a064cc99899ec1dd059b9096c144745f981b87",
+      "corrected_input_sha256": "f396b33c3f36e36fb9ba10ab6b77e9d8143e88f44cf4678b36f58c2adb423863",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0112",
+      "corrected_id": "EXP01R1-BUNYIP-0112",
+      "original_input_sha256": "a8aafa081b342f2e0955d832666ec875a4c48cbda5dcd3bf214098886aa8b5c4",
+      "corrected_input_sha256": "5d88a174fdbfd12d0e81982294a58d91a8f25683cca0058b6a7c74c6b79d6db3",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0113",
+      "corrected_id": "EXP01R1-BUNYIP-0113",
+      "original_input_sha256": "e8a4266d16e1d3c06e93a8e19a6bd7bcb83e5aff2ad361e083cb4636f5a65f32",
+      "corrected_input_sha256": "12c852771aa550c0ba2134eb75b70949120a4fbe5363a64910fb6f21f598147b",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0114",
+      "corrected_id": "EXP01R1-BUNYIP-0114",
+      "original_input_sha256": "380313e03d5f637845ce1a99ea770ae7e3e0d35421087ac2d2694a272a471392",
+      "corrected_input_sha256": "4c6a093c1d741b6a33a25261fe6a3ea63eb488dffae4051486ca17f93ab37a47",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0115",
+      "corrected_id": "EXP01R1-BUNYIP-0115",
+      "original_input_sha256": "08df5ed0b55e8ad7e3fff56b88bad20aee5a4939deec0b93525f3189818d3363",
+      "corrected_input_sha256": "3c030c41884e76415ffdd3ddbb1cf5e04bda01a2048cfe3b8b253bc963df5ce6",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0116",
+      "corrected_id": "EXP01R1-BUNYIP-0116",
+      "original_input_sha256": "f4ecfb3cb56684082db155cd71c0ac3a4f37f69ee68f81e9c33f0cd30d5e51bf",
+      "corrected_input_sha256": "4632a754a084539505f2a3cc59244fa3dd5ff1923aa807dcba61bf3740a4e035",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0117",
+      "corrected_id": "EXP01R1-BUNYIP-0117",
+      "original_input_sha256": "9a7cdcd8ed2b22bac9637fe04270f97654a3258df76044f910d974a3d3dcb56b",
+      "corrected_input_sha256": "4f48a76f0075449966ba421755749f1b0d11657fab65f09d2e6e16eb0737a8cd",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0118",
+      "corrected_id": "EXP01R1-BUNYIP-0118",
+      "original_input_sha256": "3e5b49b4d401e208c82052b895ca8dcbf830e65f3ae69b0003f155b95e8bbddc",
+      "corrected_input_sha256": "688b2cd3d2fcd2576768a7e976d93f4a9103960ea3de6231c96b3613df7e67f1",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0119",
+      "corrected_id": "EXP01R1-BUNYIP-0119",
+      "original_input_sha256": "40de526aef11d4f486794a70f5a2efab17aaeaa6330083101246bcbe13c5890b",
+      "corrected_input_sha256": "a565fa16f29be66c401465ebbac1fb12ebac076e9963d12f074d43517b07dfca",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0120",
+      "corrected_id": "EXP01R1-BUNYIP-0120",
+      "original_input_sha256": "5b8ba6d4d107bcab64e90e9e4041e698560a8244515820b4ce2fa6ae9bc70947",
+      "corrected_input_sha256": "9b41b0da5f4400e116cc6440e775fd034cfbf357a70fbd57789b81f3019b9c6d",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0121",
+      "corrected_id": "EXP01R1-BUNYIP-0121",
+      "original_input_sha256": "b6eba7d0dd9e4f253f36f51458c177a996958249ed9225264274963ac7b63404",
+      "corrected_input_sha256": "e146aba9eeb41ca1e501bed36c280b2f5d24d122e36769328363a0952d56db5b",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0122",
+      "corrected_id": "EXP01R1-BUNYIP-0122",
+      "original_input_sha256": "805f5338d7ba55f10181e10819436cdee6327d6afa5786ca17255b442c662ea4",
+      "corrected_input_sha256": "0e45869d8d8a1860c05cc83634c827eafc7f6e5c60874d1974341921d0c3a558",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0123",
+      "corrected_id": "EXP01R1-BUNYIP-0123",
+      "original_input_sha256": "237b624596a7bd0cba7e11beb07882143c978b779a532e91e2627ecf4e986e8e",
+      "corrected_input_sha256": "259aff43faf16e979483d503709e0f81b4aa5ae8e7111e1708bd94e0e7c6617d",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0124",
+      "corrected_id": "EXP01R1-BUNYIP-0124",
+      "original_input_sha256": "fe852d0f5ed7adcb1f7bf8822918bacd560a188d42f670016f4139b4d6c81271",
+      "corrected_input_sha256": "c92aec1a22d89455b1ec996535f94b687c3d6d751e98aa7f7d9c48d3aa89add4",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0125",
+      "corrected_id": "EXP01R1-BUNYIP-0125",
+      "original_input_sha256": "79e8a333ba6bf77a33d6fe16b7b54a18dddaeae545e4d876a00a3b385b6db1da",
+      "corrected_input_sha256": "92d24360c3a684f998fa1cc31d7d6d67adb4fb05a79891bbe1c21ec59d8e797d",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0126",
+      "corrected_id": "EXP01R1-BUNYIP-0126",
+      "original_input_sha256": "ab8fb14759942466f67de180dca19d108e39ebc5f26fe69a364488d0029b41db",
+      "corrected_input_sha256": "640c4574024cbf3c9a22608f7bed576e7ca8cc7799fe9908ec2e1ebb101afb64",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0265",
+      "corrected_id": "EXP01R1-BUNYIP-0265",
+      "original_input_sha256": "83ee3da3381dd486442d82fab48ade22bd94a0c211554017a48c541041e4ab80",
+      "corrected_input_sha256": "11ff17b876b29b9b371e83e8b9ba1ddf488a835d224af393bbea9cfa2de8f7d6",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0266",
+      "corrected_id": "EXP01R1-BUNYIP-0266",
+      "original_input_sha256": "250fc36e7b3065a09e6d6b63c37f193a9a7de987b00760f7e45af64a802d811c",
+      "corrected_input_sha256": "a2f1ecef76a870ce9c7d8f749567fbe0ee086ae38e425472ec287487d12dc8d3",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0267",
+      "corrected_id": "EXP01R1-BUNYIP-0267",
+      "original_input_sha256": "43906c613b0c3574ae3658418220c99b2859baa5567110ad73177205f2809e5a",
+      "corrected_input_sha256": "00b393de719cf7ed941c80bda565fa16c990761f16a8ab8c196ba5d6fdf4c8d3",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0268",
+      "corrected_id": "EXP01R1-BUNYIP-0268",
+      "original_input_sha256": "610ac72350e173cc3f2f5f32bec8d403cf141182e9ae84b3a22a40b9d5c3f0f7",
+      "corrected_input_sha256": "cc21e64e15396f04e8e59d8e564fd7292f325c6b991c796bfa0498ecbc520975",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0269",
+      "corrected_id": "EXP01R1-BUNYIP-0269",
+      "original_input_sha256": "ac342383c11c19f553ab3f7c34c4316384f145b0f4811491f64e5b04fd8d63e8",
+      "corrected_input_sha256": "5d9ecb784c8533acf806b8502ec3e03fee804611915a5161c6d1bd9b25b72668",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0270",
+      "corrected_id": "EXP01R1-BUNYIP-0270",
+      "original_input_sha256": "a3b0562e8e782b38246db0d8c360ea5d4192b5e0df596b83f3b3c98e8d1728be",
+      "corrected_input_sha256": "08031e985d5a1122ada1c77d47ab01d32a47b3651dcd5c249842eaeeb56512f2",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0289",
+      "corrected_id": "EXP01R1-BUNYIP-0289",
+      "original_input_sha256": "47d70f1ac8a9a5f87dae9c0173745448ff422c2159e616407421ab49a0d08c25",
+      "corrected_input_sha256": "d00022d835a96cf3b72f1a54a96c61705e44601911946f1067a7f9d0036d0811",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0290",
+      "corrected_id": "EXP01R1-BUNYIP-0290",
+      "original_input_sha256": "8c3fa0ace2268046e06c722f57d7211dd3b593e558515fa25143a1a07282fada",
+      "corrected_input_sha256": "bf0ff69f88bbcba2217345fea25f4c7752d234ab63c43c365d914c5ba2ca28b3",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0291",
+      "corrected_id": "EXP01R1-BUNYIP-0291",
+      "original_input_sha256": "0d7ea1b37a02c1b4c0a18592e7cbd6ad654ce98d8cd016b821349aa40175699d",
+      "corrected_input_sha256": "d3fc417b2f70e29a640b331718ec0aa4e574debe2ff5dd6cd42263a2f982bb05",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0292",
+      "corrected_id": "EXP01R1-BUNYIP-0292",
+      "original_input_sha256": "c1ced8434c20acaaa97cdf415905bdb048ae3bc1efc7a7f0ebf940ad35f32e21",
+      "corrected_input_sha256": "7d2ed11c46f827925072a02b1a4bdb9444a24aece7d1d8251e09ccaa6365d374",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0293",
+      "corrected_id": "EXP01R1-BUNYIP-0293",
+      "original_input_sha256": "a19a45d1c985db506cdc9239cb4e58347405050436644c52d41276651bdf944c",
+      "corrected_input_sha256": "7153b341c254c7a1de55c0bf2e1234074153d6ebe663e5b90b1e486c16f00e22",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0294",
+      "corrected_id": "EXP01R1-BUNYIP-0294",
+      "original_input_sha256": "f6ee04cbb4882dee257800883c729de9e4be0a9bd7d49ce5ac415c1084b35b23",
+      "corrected_input_sha256": "310e655c3fed86b910d9a167a8d148f20aeb663e11afcd6ae39f453f97a80ae4",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0295",
+      "corrected_id": "EXP01R1-BUNYIP-0295",
+      "original_input_sha256": "a9242f6463b66c596543753cbd6577e1e8e4970454c0b0f8e2809b8a9026ecbf",
+      "corrected_input_sha256": "7ebdc47c124531141d6780bdd48e18e561b97b4ae75a7f1e06830ec2c0b5308b",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0296",
+      "corrected_id": "EXP01R1-BUNYIP-0296",
+      "original_input_sha256": "538e526cfb128a5ea533461ee15c84b80e2d1a3fdfec1b24636e669e121d24cf",
+      "corrected_input_sha256": "498fb4e5a2e92d8f914b677ce9bca7d64ebe4e0425c152041a58153eb2363f75",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0297",
+      "corrected_id": "EXP01R1-BUNYIP-0297",
+      "original_input_sha256": "405840b29095a5d39ee3dd842a2133e1dfd03b2075018e1df81aea5d7478275f",
+      "corrected_input_sha256": "81a83fa9db67f870627985e3ce4d82efb311070d49b6033ddf13a2aadc0368a7",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0298",
+      "corrected_id": "EXP01R1-BUNYIP-0298",
+      "original_input_sha256": "6a713db0e219738a9cb91b71ce17240169494cb01b0c51ae25548896d76d10ef",
+      "corrected_input_sha256": "f829bcfdf61d1a8c7b6d83796ecbafd191b04dfe6d92b1165db1115e8fce27c0",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0299",
+      "corrected_id": "EXP01R1-BUNYIP-0299",
+      "original_input_sha256": "da8547c14d8ed89bbfb19a50f301962a8e4916511c91bc14d1e6de012ca7fa9e",
+      "corrected_input_sha256": "f2c24b7ad2c3a545a2a3ed7d5f9da3a3c0d35ee04e591be72b713585db9d46a0",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    },
+    {
+      "family": "bunyip",
+      "original_id": "EXP01-BUNYIP-0300",
+      "corrected_id": "EXP01R1-BUNYIP-0300",
+      "original_input_sha256": "16ac7c6bda8976cb42be9050d8e900f631a29ddffdb1e75f76f09a6a37adb468",
+      "corrected_input_sha256": "70ce9aa904e309ae7cbf7bb6deaf053f1ad438c2ff8072108a4d86db7f7baa3e",
+      "expected_decision_unchanged": true,
+      "question_budget_profile_unchanged": true,
+      "correction": "Consistent literal substitution in source/witness/proposition fields only; no repeated year shift."
+    }
+  ],
+  "native_rules_expected_decisions": "UNCHANGED",
+  "reuse": "588 unaffected cohort results per reader plus all BB results remain first-run outputs. Corrected cases are dependent follow-ups, not independent samples."
+}
