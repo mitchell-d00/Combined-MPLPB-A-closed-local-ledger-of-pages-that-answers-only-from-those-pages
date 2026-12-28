@@ -2,9 +2,9 @@
 
 Observed 28 December 2026. Native implementation: `805b7067cc84ccc9ff5a363234857756e9fcfeb9`. All 108 native Python files and the pinned host tools stayed unchanged during this revisit. No new reader rule or original input/key/grade was edited.
 
-The quoted 189/420 and657/1,262 are historical measurements of developer-authored native component studies. They are not whole-package scores, independent historical accuracy or measurements of an LLM-connected workflow. Gains below span the intervening native revisions; they are not attributed specifically to the most recent wording fix.
+The quoted189/420 and657/1,262 are historical measurements of developer-authored native component studies. They are not whole-package scores, independent historical accuracy or measurements of an LLM-connected workflow. Gains below span the intervening native revisions; they are not attributed specifically to the most recent wording fix.
 
-## The 4,096-case study: exact original keys available
+## The4,096-case study: exact original keys available
 
 The original published synthetic package passed its outer SHA-256, ZIP CRC and all 16,472 member hashes. All 16 original shard seals and expected-key commitments verified. Keys remained outside isolated workers. The frozen worker's hash is unchanged. The source/question/profile/budget population is exactly the original 4,096 cases, with no language filter or selected-case omission.
 
@@ -25,7 +25,7 @@ The frozen key explicitly assigns 495 positive cases in nine families to `requir
 
 All 4,096 sorter JSON payloads equal their old counterparts. The37 previous graph-obligation/budget limits remain; they are not reported as complete graph success. Separate deterministic rechecking of 156,894 node spans found no byte/character/source-hash error or candidate-authority flag violation. These checks establish bounded source/structure properties, not real-world truth or semantic relationship precision/recall.
 
-## The 1,000-case expanded set: distinguish scoring versions
+## The1,000-case expanded set: distinguish scoring versions
 
 The original set has 420 expected-positive and580 expected-refusal cases. The189/420 result belongs to the field-alias native freeze2427d80. A later PR 103 receipt records 231/420 under a versioned acceptance that includes a supplemental 21-case reported-statement witness audit. That later number is not silently substituted for an original-key score.
 
@@ -52,7 +52,7 @@ Combined MPLPB documents [MCP hosting](../../docs/MCP_AGENT.md), [application mi
 
 ## Reproduction and retained limits
 
-Use the original sealed packets, current 805b source and original frozen worker with Linux bubblewrap. The [reproduction notes](REPRODUCE.md) give the commands and public-key custody route. Old corrected outputs are rescored separately before comparison. Host/run timings are retained, but the expanded worker overlapped four weakness shards and the baseline audit; no causal speed comparison is made. Independent preparation, blinding, semantic adjudication, other devices and an LLM-assisted whole-workflow comparison remain unmeasured.
+Use the original sealed packets, current 805 bsource and original frozen worker with Linux bubblewrap. The [reproduction notes](REPRODUCE.md) give the commands and public-key custody route. Old corrected outputs are rescored separately before comparison. Host/run timings are retained, but the expanded worker overlapped four weakness shards and the baseline audit; no causal speed comparison is made. Independent preparation, blinding, semantic adjudication, other devices and an LLM-assisted whole-workflow comparison remain unmeasured.
 
 The component packet contains original-input-only archives, all current and common-baseline outputs, plans, source identities, pair changes, unchanged published-acceptance results, posthoc diagnosis and the shared handoff contract. It excludes raw key files, private chats, screenshots, ledgers and held material. Already-published synthetic keys are referenced at their immutable original package rather than rebundled. Intermediate `.native-base.json` scores are retained; the canonical final shard grades are `shard-NNNN-score.json` after the declared literal-field layer.
 
