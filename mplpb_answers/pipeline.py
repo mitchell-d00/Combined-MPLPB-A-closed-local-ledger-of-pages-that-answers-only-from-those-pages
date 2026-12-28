@@ -29,7 +29,7 @@ DIAGNOSTICS = {
 def refusal_category(code, kind):
     if code == 'source_changed':
         return 'source_state_changed'
-    if code in {'contradictory_passages_pruned', 'conflicting_or_multiple_owners', 'conflicting_field_values', 'documentary_statement_conflict', 'event_identity_conflict'}:
+    if code in {'contradictory_passages_pruned', 'conflicting_or_multiple_owners', 'conflicting_field_values', 'documentary_statement_conflict', 'event_identity_conflict', 'comprehension_conflict'}:
         return 'known_source_conflict'
     if 'budget' in code or code in {'index_exhausted', 'context_exhausted'}:
         return 'index_exhaustion'
@@ -125,7 +125,7 @@ class QueryResult:
         if self.contract['kind'] != 'supported_answer' and (self.contract['mode'] == 'assisted' or self.strict.kind == 'return'):
             data.update(kind=self.contract['kind'] if self.contract['mode'] == 'assisted' else 'not_in_corpus', text=self.contract['text'],
                         reason=self.contract['diagnostic']['message'], citation='', candidates=[])
-        if ('collection_filter' in self.contract or self.contract['diagnostic'].get('code') in {
+        if ('reading_comprehension' in self.contract or 'collection_filter' in self.contract or self.contract['diagnostic'].get('code') in {
                 'partial_procedure_evidence', 'procedure_selection_needed', 'partial_documentary_evidence',
                 'compound_field_incomplete'} or self.contract['diagnostic'].get('stage') == 'bounded_records'):
             data.update(text=self.contract['text'], reason=self.contract['diagnostic']['message'])
@@ -192,6 +192,7 @@ def answer_query(root, question, profile=None, *, mode='strict', reader=None, mi
             or original.contract['kind'] in {'supported_answer', 'partial_answer'}
             or original.contract['kind'] == 'conflict' and original.contract['claims']
             or original.contract['diagnostic']['code'] == 'source_changed'
+            or original.contract['diagnostic'].get('stage') == 'comprehension'
             or original.contract.get('question_normalization')):
         return original
     from . import conversation_rewrite as N
@@ -246,9 +247,12 @@ def _answer_original(root, question, profile=None, *, mode='strict', reader=None
     from .compound_fields import parse_question
     from .collection_fields import parse as parse_collection
     from .reference_identity import parse_request
+    from .comprehension import request as comprehension_request
     filters = parse_collection(question) if mode == 'strict' and relation_hops is None else None
     if filters and any(value is not None for value in (record_id, field, exact_value, as_of)):
         raise ValueError('Collection predicates require an unscoped current collection')
+    comprehension = (comprehension_request(question) if mode == 'strict' and relation_hops is None
+                     and not any(v is not None for v in (record_id, field, exact_value, as_of, experience_graph)) else None)
     identity = parse_request(question)
     if identity and any(value is not None for value in (record_id, field, exact_value)):
         raise ValueError('Source selectors are already specified by the reference question')
@@ -264,7 +268,7 @@ def _answer_original(root, question, profile=None, *, mode='strict', reader=None
     with serving_view(as_of,request['field']),source_suggestions(source_hints):
         result = _answer_query(root,question,profile,mode=mode,reader=reader,min_confidence=min_confidence,
                              max_passages=max_passages,max_chars=max_chars,exact=request,relation_hops=relation_hops,
-                             compound=compound,as_of=as_of,identity=identity,filters=filters)
+                             compound=compound,as_of=as_of,identity=identity,filters=filters,comprehension=comprehension)
         if experience_graph is None or result.contract['diagnostic']['code'] == 'source_changed':
             return result
         from .experience_graph import recheck_path, sync_path
@@ -302,7 +306,7 @@ def _graph_withhold(result, code, message):
 
 
 def _answer_query(root, question, profile=None, *, mode, reader, min_confidence,
-                  max_passages, max_chars, exact, relation_hops, compound=None, as_of=None, identity=None, filters=None):
+                  max_passages, max_chars, exact, relation_hops, compound=None, as_of=None, identity=None, filters=None, comprehension=None):
     if not isinstance(question, str) or not question.strip() or len(question) > 4000:
         raise ValueError('Question must contain 1–4000 characters')
     if mode not in {'strict', 'assisted'}:
@@ -314,14 +318,14 @@ def _answer_query(root, question, profile=None, *, mode, reader, min_confidence,
         raise ValueError('Invalid retrieval budget')
     profile = profile or PROFILES[DEFAULT_PROFILE]
     def gather():
-        if filters:
+        if filters or comprehension:
             return G.gather(root, question, profile, all_eligible=True)
         return G.gather(root, question, profile)
 
     initial_gate = gather()
     initial_state = _state(initial_gate)
     strict = (SupportedAnswer('not_in_corpus', question, profile, str(Path(root).resolve()))
-              if filters else supported_answer(root, question, profile))
+              if filters or comprehension else supported_answer(root, question, profile))
     contract = {'schema': VERSION, 'mode': mode, 'question': question, 'kind': 'abstain',
                 'answer_supported': False, 'text': '', 'claims': [], 'missing': [], 'clarification': '',
                 'confidence': None, 'confidence_calibrated': False, 'sources': [], 'retrieval': {},
@@ -353,6 +357,7 @@ def _answer_query(root, question, profile=None, *, mode, reader, min_confidence,
                             verification={'structural': False, 'semantic': 'discarded_due_to_source_change', 'truth_verified': False, 'independence_verified': False})
             contract.pop('question_parts', None)
             contract.pop('collection_filter', None)
+            contract.pop('reading_comprehension', None)
             if exact.get('alias_resolution'):
                 contract['question_normalization'] = {'version':'source-field-alias-v2',
                     'status':'discarded_due_to_source_change','normalization_is_evidence':False}
@@ -372,6 +377,7 @@ def _answer_query(root, question, profile=None, *, mode, reader, min_confidence,
                 kind='conflict' if kind=='conflict' else 'partial_answer' if contract['claims'] else 'abstain'
                 code='contradictory_passages_pruned' if kind=='conflict' else 'reader_budget_exceeded'
                 stage='passage_admission'
+                contract.pop('reading_comprehension', None)
                 message='Required source witnesses do not fit the unchanged passage budget; completion was withheld.'
         if kind != 'supported_answer':
             contract['answer_supported'] = False
@@ -402,6 +408,18 @@ def _answer_query(root, question, profile=None, *, mode, reader, min_confidence,
         return result
 
     initial_gate_root = Path(root).resolve()
+    if comprehension:
+        from .comprehension import verify
+        if not profile.prose:
+            return finish('abstain', 'comprehension_profile_unavailable',
+                          'This profile does not admit source-body reading.', 'comprehension')
+        code, checked = verify(root, initial_gate, comprehension, max_passages, max_chars, profile)
+        contract.update(checked)
+        if checked.get('claims'):
+            contract['verification'].update(structural=True, semantic='bounded_reading_comprehension')
+        kind = ('conflict' if code == 'comprehension_conflict' else 'supported_answer'
+                if checked.get('answer_supported') else 'partial_answer' if checked.get('claims') else 'abstain')
+        return finish(kind, code, 'See the source-attributed location statements and their qualifications.', 'comprehension')
     if filters:
         from .collection_fields import verify
         if not profile.prose:

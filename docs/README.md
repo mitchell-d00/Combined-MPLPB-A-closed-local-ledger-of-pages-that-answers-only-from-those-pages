@@ -1,6 +1,6 @@
 # Documentation index
 
-Last reviewed: 2026-12-21.
+Last reviewed: 2026-12-28.
 
 [Full-system AI review procedure](SYSTEM_REVIEW.md): inspect all four paths, actual contracts and retained evidence; state pins, coverage, access gaps and the scope of every conclusion.
 
@@ -218,3 +218,6 @@ packages and actual deployment evidence. No page title, guide review date or gre
 workflow grants historical truth or independent semantic validation.
 
 [Package documentation review](PACKAGE_AUDIT_2026-11-17.md) records the source inspection, corrected navigation issue, preservation checks and unmeasured claims for this update.
+
+
+[Reading comprehension: source-attributed locations](READING_COMPREHENSION.md) — supported question classes, source rules, counts, proof boundaries and retained regressions. Reviewed 2026-12-28.

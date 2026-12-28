@@ -1,11 +1,11 @@
 # Repository handoff
 
-Last reviewed: 2026-12-23.
+Last reviewed: 2026-12-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `b375ddd9470aac0872e2e1de527bc39040ca31a9` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `820d8e7b254e1b83b6b19e07568c46e984da2ba65900cc3886db8780a6a08320`.
+Base commit: `5e802e974b30f9e7ed91c3d47c72cbb8c5838b83` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `e73eccfe7cdf2429d7573dd966fe3f490dee7f6721061eec4e85bbcd10b027c6`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,32 +15,31 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-It’s doing it again
+Yes let’s do that can we ?
 
 ### Implemented scope
 
-- Correct the demonstrated localStorage/IndexedDB startup dependency; interface quota is advisory with explicit conversation-index/settings limits, while native restore and durable-save gates remain required.
-- Preserve native Python reader, ownership, provenance, ledger saves and one-writer semantics. Preserve first results and failures. Supplied private screenshots/device settings are not published.
-- OneOwner is a separate product update, using a reviewed immutable canonical engine pin and its own warning/qualification.
+- Implement reusable reading-comprehension rules rather than subject/question-specific exceptions: distinguish observation reports from habitation, preserve uncertainty/attribution/negation/time, and return locations with source-bounded counts and details.
+- Continuing Al performs maintainer-authorized implementation in this chat; no fresh Betty/Outside or independent participant is claimed. Native proof, current source gates and unchanged budgets remain authoritative.
+- Preserve all earlier source fixtures, scores, failures and held studies. The old startup task handoff at f6a9946460ac1b2e4e0a2c90971614032c8b439c is prior state, not this work.
 
 ### Validation recorded
 
-- Real localStorage quota exhaustion on both public baseline apps blocked before worker creation while a separate IndexedDB write/reopen/read succeeded in isolated Chromium profiles.
-- Six Chromium candidate controls passed: interface denial/quota/real quota, native ledger denial/quota, and combined quota. A native collection and chat transcript survived reload by explicit IDs when interface storage failed; automatic UI-index resume is not claimed. Marker, writer exclusion and Retry recovery passed.
-- Node transport, desktop UI-script, JavaScript API and current-status snapshot checks passed. First negative assertion timing failure and sparse asset/fixture setup gaps are retained separately.
-- Source/evidence ZIP was verified locally with member hashes. Exact-head hosted archive checks and WebKit qualification remain pending; no release claim is made.
-- The first OneOwner UI check could not click Chat because its narrow-screen Menu was collapsed. Native startup and the interface warning had already appeared. The test now opens the visible Menu before selecting Chat; the first FAIL report is retained. This follow-up changes the test driver, not native runtime behavior.
+- 124 public cases and native baseline frozen before engine edits; baseline 36/124, first candidate 80/124, repaired/final 124/124 retained separately.
+- 104 focused tests passed, including 21 new regressions and overlapping frozen-matrix replay. Two real native CLI queries returned source observations and possible habitation separately.
+- First engine failures, driver import/ID errors and sparse setup gap retained beside corrections. Entire source checkout materialized before handoff/archive generation.
 
 ### Limitations and blocked checks
 
-- The exact device/OS cause of the interface quota remains unresolved; this corrects a demonstrated preflight coupling and misleading classification. It does not establish universal iPad compatibility.
-- Settings/conversation indexes and product Hub storage may remain unavailable when localStorage fails. A persistent warning and native chat export preserve the distinction; no volatile native ledger fallback is added.
-- Sparse local map/handoff generation reuses baseline hashes only for unchanged omitted files. Full-checkout and ZIP CI must independently qualify the source.
+- Finite English clause/question families, literal Unicode subject/location names, one source-local alias or adjacent reference. Not general comprehension, translation, arbitrary coreference or independent evaluation.
+- Counts distinguish statements, source documents and source-stated counts. Independent real-world event count remains unknown; sightings do not prove habitation or identity.
+- Exact first failed intermediate source was not committed; its retained receipt/code hashes do not fully reproduce that intermediate. Baseline and final source pins remain separate.
+- Full artifact, wheel, browser/WebAssembly, hosted CI, merge and deployment checks are pending separate receipts; the current feature is not claimed live.
 
 ### Next steps
 
-- Verify the published packet and corrected source pin; run supported hosted WebKit and all required archive/native checks.
-- Qualify OneOwner separately against the immutable corrected engine, then merge only green candidates and verify both public deployments.
+- Freeze and verify the candidate archive; run extracted-source and repository-required checks.
+- Publish one component evidence ZIP in the draft feature PR, fetch/hash-check published bytes, and return the exact pinned review prompt. Retain any adverse result.
 
 ## Use this ZIP in your repository
 

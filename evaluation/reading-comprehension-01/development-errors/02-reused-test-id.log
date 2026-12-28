@@ -1,0 +1,40 @@
+test_alias_binding_is_cited_and_not_global (tests.test_reading_comprehension.ReadingComprehension.test_alias_binding_is_cited_and_not_global) ... ok
+test_alleged_qualification_is_retained (tests.test_reading_comprehension.ReadingComprehension.test_alleged_qualification_is_retained) ... ok
+test_ambiguous_alias_does_not_merge_subjects (tests.test_reading_comprehension.ReadingComprehension.test_ambiguous_alias_does_not_merge_subjects) ... ok
+test_condition_and_quotation_do_not_become_source_assertions (tests.test_reading_comprehension.ReadingComprehension.test_condition_and_quotation_do_not_become_source_assertions) ... 
+  test_condition_and_quotation_do_not_become_source_assertions (tests.test_reading_comprehension.ReadingComprehension.test_condition_and_quotation_do_not_become_source_assertions) (markup='<blockquote>Shore Walker was seen at Cedar Pool.</blockquote>') ... ERROR
+test_dates_attribution_count_and_coordinates_survive (tests.test_reading_comprehension.ReadingComprehension.test_dates_attribution_count_and_coordinates_survive) ... ok
+test_forged_question_plan_does_not_award_support (tests.test_reading_comprehension.ReadingComprehension.test_forged_question_plan_does_not_award_support) ... ok
+test_intervening_subject_prevents_reference_transfer (tests.test_reading_comprehension.ReadingComprehension.test_intervening_subject_prevents_reference_transfer) ... ok
+test_negative_and_positive_reports_are_not_a_census (tests.test_reading_comprehension.ReadingComprehension.test_negative_and_positive_reports_are_not_a_census) ... ok
+test_partial_legacy_presentation_keeps_uncertainty (tests.test_reading_comprehension.ReadingComprehension.test_partial_legacy_presentation_keeps_uncertainty) ... ok
+test_past_residence_is_not_promoted_to_current (tests.test_reading_comprehension.ReadingComprehension.test_past_residence_is_not_promoted_to_current) ... ok
+test_person_residence_and_possessive_question (tests.test_reading_comprehension.ReadingComprehension.test_person_residence_and_possessive_question) ... ok
+test_possible_habitat_noun_and_changed_subject (tests.test_reading_comprehension.ReadingComprehension.test_possible_habitat_noun_and_changed_subject) ... ok
+test_profile_and_full_question_policy_still_apply (tests.test_reading_comprehension.ReadingComprehension.test_profile_and_full_question_policy_still_apply) ... ok
+test_reference_and_alias_witnesses_fit_same_budget (tests.test_reading_comprehension.ReadingComprehension.test_reference_and_alias_witnesses_fit_same_budget) ... ok
+test_state_change_discards_assertions_and_aggregates (tests.test_reading_comprehension.ReadingComprehension.test_state_change_discards_assertions_and_aggregates) ... ok
+test_unparsed_relevant_clause_prevents_completion (tests.test_reading_comprehension.ReadingComprehension.test_unparsed_relevant_clause_prevents_completion) ... ok
+test_withdrawal_removes_report (tests.test_reading_comprehension.ReadingComprehension.test_withdrawal_removes_report) ... ok
+test_wording_count_does_not_become_event_count (tests.test_reading_comprehension.ReadingComprehension.test_wording_count_does_not_become_event_count) ... ok
+
+======================================================================
+ERROR: test_condition_and_quotation_do_not_become_source_assertions (tests.test_reading_comprehension.ReadingComprehension.test_condition_and_quotation_do_not_become_source_assertions) (markup='<blockquote>Shore Walker was seen at Cedar Pool.</blockquote>')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/dpercent-revisit-publication-20261227/tests/test_reading_comprehension.py", line 149, in test_condition_and_quotation_do_not_become_source_assertions
+    self.source(markup)
+  File "/workspace/dpercent-revisit-publication-20261227/tests/test_reading_comprehension.py", line 22, in source
+    return write(self.root, doc_id=ident, title='Constructed evidence', scope='source evidence',
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/dpercent-revisit-publication-20261227/mplpb_combined/ledger.py", line 678, in write
+    return go()
+           ^^^^
+  File "/workspace/dpercent-revisit-publication-20261227/mplpb_combined/ledger.py", line 628, in go
+    raise ValueError(f"id {new_id} is taken")
+ValueError: id A is taken
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.152s
+
+FAILED (errors=1)

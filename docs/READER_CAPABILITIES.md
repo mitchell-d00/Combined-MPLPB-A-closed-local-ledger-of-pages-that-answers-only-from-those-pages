@@ -1,10 +1,12 @@
 # What the reader can do now
 
-Last reviewed: 2026-12-12.
+Last reviewed: 2026-12-28.
 
 Reviewed Saturday, December 12, 2026. This page describes the ledger/reader
 component. Nabu is the selectable catalog and guide; its broader modular system
 also includes tools, methods, coordination and recovery. [Choose a route](../README.md#choose-a-route).
+
+[New bounded observation/habitation reading class](READING_COMPREHENSION.md) preserves source attribution, uncertainty, adjacent-reference witnesses and count scope. Its own development report is separate from earlier family measurements.
 
 ## Working question families
 

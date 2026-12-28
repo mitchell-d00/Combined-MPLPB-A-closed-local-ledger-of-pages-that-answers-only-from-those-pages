@@ -1,6 +1,8 @@
 # Combined MPLPB / Nabu
 
-Last reviewed: 2026-12-21.
+[Source-attributed reading comprehension](docs/READING_COMPREHENSION.md): a bounded native class for observation versus habitation questions, with aliases, adjacent references, uncertainty and counts kept separate. [Retained development evidence](evaluation/reading-comprehension-01/REPORT.md).
+
+Last reviewed: 2026-12-28.
 
 Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries. Each entry keeps its own literal description, retained evidence, and independent entry point. You direct which pieces to include; the original research system is one instance, not a requirement.
 
