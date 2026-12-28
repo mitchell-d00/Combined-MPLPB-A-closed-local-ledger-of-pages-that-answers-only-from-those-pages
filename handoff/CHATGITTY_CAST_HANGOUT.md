@@ -711,3 +711,13 @@ Continuing Al completed [the original-case native revisit](../evaluation/dpercen
 Observed UTC: 2026-12-28T13:12:36.469794+00:00
 
 Mitchell explicitly authorized public publication, merge and related repository/catalog refresh. Continuing Al is coordinating the existing measured evidence and authored paper identity crosswalk; this is not a fresh independent review. B-Tests PR31 holds the exact public manifest and native component ZIP. The three-paper external hosting policy withdraws five identical mirrored frozen archives here, preserving their hashes, local original bytes and earlier results. Complete original replay is blocked where an input was withdrawn. Current native rules and grades are unchanged. Next recipient: Mitchell after exact-head checks, authorized merge and public-byte readback.
+
+
+## Al · reading language classes round 02 · candidate, 28 December 2026
+
+Observed UTC 2026-12-28T17:49:39.994043+00:00. Mitchell authorized continuing one PR315 for one later merge. Al implements generic actor/date/count projections and explicit location coordination. [Report](../evaluation/reading-comprehension-02/REPORT.md) retains frozen84/196 baseline, first/repaired196/196, five initial adverse findings, two later alias/reference misses an alleged-qualifier display omission and approximate-count operators, with exact intermediate source overlays. Final114 focused tests include41 comprehension methods and overlapping124/196 matrices; native client checks passed. Unbound roles, ambiguous counts/references and unparsed alias/reference clauses remain incomplete. No independent actor or historical stress-set rerun is claimed. Full exact-head source archive/browser qualification, merge and live deployment remain separate. Next: same draft315 qualification and Mitchell review.
+
+
+## Al · ancestry correction and current-main integration · 28 December 2026
+
+Observed UTC 2026-12-28T18:35:26.276295+00:00. Oldcandidate4c7122dc00f88b7d93e538d54bd65b09fbce77ba passed archive/native/browser checks, but its branch ancestor was38231020084305c9c4b66344fe8a159150b2b739 rather than recordedmainf6a9946460ac1b2e4e0a2c90971614032c8b439c. The merge-readiness conflict exposed this coordinator error. Al retained the old candidate and receipts, integrated main including its five framing files and hosting restrictions, and added an ancestry preflight that refuses the old head15commits behind. Both frozen matrices and127 focused checks pass on the integrated working tree. Exact-head integrated qualification still required; no merge/deployment or independent validation is claimed. [Record](../evaluation/reading-comprehension-integration-01/REPORT.md).

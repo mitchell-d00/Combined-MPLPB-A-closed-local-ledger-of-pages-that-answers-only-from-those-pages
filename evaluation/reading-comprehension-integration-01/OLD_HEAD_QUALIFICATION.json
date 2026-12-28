@@ -1,0 +1,44 @@
+{
+  "observed_at_utc": "2026-12-28T18:31:33.248452+00:00",
+  "head": "4c7122dc00f88b7d93e538d54bd65b09fbce77ba",
+  "actual_branch_ancestor": "38231020084305c9c4b66344fe8a159150b2b739",
+  "recorded_current_main": "f6a9946460ac1b2e4e0a2c90971614032c8b439c",
+  "qualification_does_not_transfer_to_integrated_head": true,
+  "runs": {
+    "archive": 52352876700,
+    "regression_browser": 52352876546,
+    "native34": 52352876002,
+    "gremlin": 52352875875,
+    "handoff": 52352833262
+  },
+  "all_old_head_runs_succeeded": true,
+  "full_suite_receipts": [
+    {
+      "runtime": "checkout Python3.12",
+      "tests": 2152,
+      "skipped": 1,
+      "status": "OK"
+    },
+    {
+      "runtime": "minimum Python3.8",
+      "tests": 2152,
+      "skipped": 3,
+      "status": "OK"
+    },
+    {
+      "runtime": "extracted ZIP Python3.12",
+      "tests": 2152,
+      "skipped": 1,
+      "status": "OK"
+    }
+  ],
+  "archive_sha256": "5b313f69c34c12b64f2ead5d0a54b0d1accdc3be9defcfc3e64784e0d68ea351",
+  "archive_tree": "41166608462fcdffc50442bd4ca8898190fdd378",
+  "native34_per_version": {
+    "3.8": 34,
+    "3.10": 34,
+    "3.12": 34
+  },
+  "native34_independent_qualification": false,
+  "scope": "These are old-head receipts, not an integrated-source release or deployment. Ancestry mistake is retained as a coordinator failure."
+}

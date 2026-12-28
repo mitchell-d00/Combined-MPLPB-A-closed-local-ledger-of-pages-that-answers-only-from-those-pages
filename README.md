@@ -5,7 +5,7 @@ Last reviewed: 2026-12-28.
 
 Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries. Each entry keeps its own literal description, retained evidence, and independent entry point. You direct which pieces to include; the original research system is one instance, not a requirement.
 
-[The Package — MPLPB / Nabu](docs/research/the-package/README.md) maps native parts, connections, portability and retained comparisons. Browse the [public catalog](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, tool, game or record. Use one entry and its help without learning the research cast. The reader demo below is one selectable component.
+[The Package — MPLPB / Nabu](docs/research/the-package/README.md) maps native parts, connections, portability and retained comparisons. Browse the [public catalog](https://nabu-observation-index.games-inc-5395.chatgpt.site/) to find a project, tool, game or record. Use one entry and its help without learning the research cast. The reader demo below is one selectable component. [Source-attributed reading comprehension](docs/READING_COMPREHENSION.md): bounded native classes for observation versus habitation, observer versus reporter, dates and source counts, preserving aliases, reference uncertainty and citations. [Language evidence](evaluation/reading-comprehension-02/REPORT.md) · [integration correction](evaluation/reading-comprehension-integration-01/REPORT.md).
 
 ## Collect and organize your own information
 

@@ -1,5 +1,7 @@
 # Documentation index
 
+[Source-attributed reading rules](READING_COMPREHENSION.md): observation/habitation, observer/reporter roles, dates and source counts; finite English classes with retained uncertainty.
+
 **[Native growth, November 10–December 28](https://github.com/mitchell-d00/B-Tests/blob/c1d5e4df736dac8085cecd1656e5fadbb0625f9e/docs/research/native-growth-20261228/README.md):** shared dated source pin, November 11 public-repository account, five owned MIT projects, author-paper crosswalk and exact stress replay limits. [Mirrored archive withdrawals](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/research/stress-revisit/HOSTING_SCOPE.json) preserve original hashes and grades.
 [Historical stress-study revisit](../evaluation/dpercent-revisit-01/REPORT.md): on native `805b7067`, the original 4,096 cases yield 767 exact matches (formerly 657), 120 supported/unscored and 375 misses, with all 2,834 expected refusals retained. The separate 1,000-case replay retains all 580 refusal controls; 275 source-supported positives are not a newly verified original-key pass count. The legacy 21-case certificate check remains failed, with a separately recorded additive-field diagnosis. Native code and old grades are unchanged.
 

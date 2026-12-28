@@ -1,0 +1,1966 @@
+{
+  "schema": "reading-comprehension-fixtures-v1",
+  "scope": "Public constructed English fixtures. Named cryptids, wildlife and a fictional person are changed subjects, not evidence of real sightings or residence. These are visible development cases, not independent participant results.",
+  "cases": [
+    {
+      "id": "rc-001",
+      "family": "observations",
+      "sources": [
+        "Bunyip was seen at Pine Marsh."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-002",
+      "family": "observations",
+      "sources": [
+        "Bunyip was seen at Pine Marsh."
+      ],
+      "question": "Which locations have reported sightings of Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-003",
+      "family": "observations",
+      "sources": [
+        "Bunyip was seen at Pine Marsh."
+      ],
+      "question": "List sightings of Bunyip by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-004",
+      "family": "observations",
+      "sources": [
+        "Iris Bell reported seeing Bunyip at Pine Marsh."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-005",
+      "family": "observations",
+      "sources": [
+        "Iris Bell reported seeing Bunyip at Pine Marsh."
+      ],
+      "question": "Which locations have reported sightings of Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-006",
+      "family": "observations",
+      "sources": [
+        "Iris Bell reported seeing Bunyip at Pine Marsh."
+      ],
+      "question": "List sightings of Bunyip by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-007",
+      "family": "observations",
+      "sources": [
+        "A sighting of Bunyip was reported at Pine Marsh."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-008",
+      "family": "observations",
+      "sources": [
+        "A sighting of Bunyip was reported at Pine Marsh."
+      ],
+      "question": "Which locations have reported sightings of Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-009",
+      "family": "observations",
+      "sources": [
+        "A sighting of Bunyip was reported at Pine Marsh."
+      ],
+      "question": "List sightings of Bunyip by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-010",
+      "family": "habitation",
+      "sources": [
+        "Bunyip lives in Pine Marsh."
+      ],
+      "question": "Where does Bunyip live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "rc-011",
+      "family": "habitation",
+      "sources": [
+        "Bunyip lives in Pine Marsh."
+      ],
+      "question": "What is the habitat of Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "rc-012",
+      "family": "habitation",
+      "sources": [
+        "Bunyip lives in Pine Marsh."
+      ],
+      "question": "Where might Bunyip reside?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "rc-013",
+      "family": "habitation",
+      "sources": [
+        "Bunyip may live in Pine Marsh."
+      ],
+      "question": "Where does Bunyip live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "rc-014",
+      "family": "habitation",
+      "sources": [
+        "Bunyip may live in Pine Marsh."
+      ],
+      "question": "What is the habitat of Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "rc-015",
+      "family": "habitation",
+      "sources": [
+        "Bunyip may live in Pine Marsh."
+      ],
+      "question": "Where might Bunyip reside?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "rc-016",
+      "family": "habitation",
+      "sources": [
+        "Bunyip is thought to live in Pine Marsh."
+      ],
+      "question": "Where does Bunyip live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "presumed"
+        ]
+      }
+    },
+    {
+      "id": "rc-017",
+      "family": "habitation",
+      "sources": [
+        "Bunyip is thought to live in Pine Marsh."
+      ],
+      "question": "What is the habitat of Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "presumed"
+        ]
+      }
+    },
+    {
+      "id": "rc-018",
+      "family": "habitation",
+      "sources": [
+        "Bunyip is thought to live in Pine Marsh."
+      ],
+      "question": "Where might Bunyip reside?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "presumed"
+        ]
+      }
+    },
+    {
+      "id": "rc-019",
+      "family": "no_presence_to_habitat",
+      "sources": [
+        "Bunyip was seen at Pine Marsh."
+      ],
+      "question": "Where does Bunyip live?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-020",
+      "family": "no_habitat_to_observation",
+      "sources": [
+        "Bunyip lives in Pine Marsh."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-021",
+      "family": "negated_observation",
+      "sources": [
+        "Bunyip was not seen at Pine Marsh."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-022",
+      "family": "conditional",
+      "sources": [
+        "If the permit is granted, Bunyip was seen at Pine Marsh."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-023",
+      "family": "quotation",
+      "sources": [
+        "<blockquote>Bunyip was seen at Pine Marsh.</blockquote>"
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-024",
+      "family": "wrong_subject",
+      "sources": [
+        "Other Visitor was seen at Pine Marsh."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-025",
+      "family": "unsupported_question_constraint",
+      "sources": [
+        "Bunyip was seen at Pine Marsh."
+      ],
+      "question": "Where has Bunyip been seen before 1800?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-026",
+      "family": "unresolved_pronoun",
+      "sources": [
+        "Bunyip and Other Visitor were discussed. It was seen at Pine Marsh."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-027",
+      "family": "alias",
+      "sources": [
+        "Bunyip is also known as Reed Walker. Reed Walker was seen at Pine Marsh."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ]
+      }
+    },
+    {
+      "id": "rc-028",
+      "family": "adjacent_reference",
+      "sources": [
+        "Bunyip was seen at Pine Marsh. It was observed near Willow Lake."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh",
+          "Willow Lake"
+        ]
+      }
+    },
+    {
+      "id": "rc-029",
+      "family": "duplicate_wording",
+      "sources": [
+        "Bunyip was seen at Pine Marsh.",
+        "Bunyip was seen at Pine Marsh."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "distinct_statements": 1,
+        "source_documents": 2
+      }
+    },
+    {
+      "id": "rc-030",
+      "family": "declared_count",
+      "sources": [
+        "Bunyip was seen at Pine Marsh twice."
+      ],
+      "question": "List sightings of Bunyip by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "declared_count": 2
+      }
+    },
+    {
+      "id": "rc-031",
+      "family": "opposed_habitation",
+      "sources": [
+        "Bunyip lives in Pine Marsh.",
+        "Bunyip does not live in Pine Marsh."
+      ],
+      "question": "Where does Bunyip live?",
+      "expected": {
+        "supported": false,
+        "kind": "conflict"
+      }
+    },
+    {
+      "id": "rc-032",
+      "family": "observations",
+      "sources": [
+        "Wampus cat was seen at Pine Marsh."
+      ],
+      "question": "Where has Wampus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-033",
+      "family": "observations",
+      "sources": [
+        "Wampus cat was seen at Pine Marsh."
+      ],
+      "question": "Which locations have reported sightings of Wampus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-034",
+      "family": "observations",
+      "sources": [
+        "Wampus cat was seen at Pine Marsh."
+      ],
+      "question": "List sightings of Wampus cat by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-035",
+      "family": "observations",
+      "sources": [
+        "Iris Bell reported seeing Wampus cat at Pine Marsh."
+      ],
+      "question": "Where has Wampus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-036",
+      "family": "observations",
+      "sources": [
+        "Iris Bell reported seeing Wampus cat at Pine Marsh."
+      ],
+      "question": "Which locations have reported sightings of Wampus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-037",
+      "family": "observations",
+      "sources": [
+        "Iris Bell reported seeing Wampus cat at Pine Marsh."
+      ],
+      "question": "List sightings of Wampus cat by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-038",
+      "family": "observations",
+      "sources": [
+        "A sighting of Wampus cat was reported at Pine Marsh."
+      ],
+      "question": "Where has Wampus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-039",
+      "family": "observations",
+      "sources": [
+        "A sighting of Wampus cat was reported at Pine Marsh."
+      ],
+      "question": "Which locations have reported sightings of Wampus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-040",
+      "family": "observations",
+      "sources": [
+        "A sighting of Wampus cat was reported at Pine Marsh."
+      ],
+      "question": "List sightings of Wampus cat by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-041",
+      "family": "habitation",
+      "sources": [
+        "Wampus cat lives in Pine Marsh."
+      ],
+      "question": "Where does Wampus cat live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "rc-042",
+      "family": "habitation",
+      "sources": [
+        "Wampus cat lives in Pine Marsh."
+      ],
+      "question": "What is the habitat of Wampus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "rc-043",
+      "family": "habitation",
+      "sources": [
+        "Wampus cat lives in Pine Marsh."
+      ],
+      "question": "Where might Wampus cat reside?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "rc-044",
+      "family": "habitation",
+      "sources": [
+        "Wampus cat may live in Pine Marsh."
+      ],
+      "question": "Where does Wampus cat live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "rc-045",
+      "family": "habitation",
+      "sources": [
+        "Wampus cat may live in Pine Marsh."
+      ],
+      "question": "What is the habitat of Wampus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "rc-046",
+      "family": "habitation",
+      "sources": [
+        "Wampus cat may live in Pine Marsh."
+      ],
+      "question": "Where might Wampus cat reside?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "rc-047",
+      "family": "habitation",
+      "sources": [
+        "Wampus cat is thought to live in Pine Marsh."
+      ],
+      "question": "Where does Wampus cat live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "presumed"
+        ]
+      }
+    },
+    {
+      "id": "rc-048",
+      "family": "habitation",
+      "sources": [
+        "Wampus cat is thought to live in Pine Marsh."
+      ],
+      "question": "What is the habitat of Wampus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "presumed"
+        ]
+      }
+    },
+    {
+      "id": "rc-049",
+      "family": "habitation",
+      "sources": [
+        "Wampus cat is thought to live in Pine Marsh."
+      ],
+      "question": "Where might Wampus cat reside?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "presumed"
+        ]
+      }
+    },
+    {
+      "id": "rc-050",
+      "family": "no_presence_to_habitat",
+      "sources": [
+        "Wampus cat was seen at Pine Marsh."
+      ],
+      "question": "Where does Wampus cat live?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-051",
+      "family": "no_habitat_to_observation",
+      "sources": [
+        "Wampus cat lives in Pine Marsh."
+      ],
+      "question": "Where has Wampus cat been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-052",
+      "family": "negated_observation",
+      "sources": [
+        "Wampus cat was not seen at Pine Marsh."
+      ],
+      "question": "Where has Wampus cat been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-053",
+      "family": "conditional",
+      "sources": [
+        "If the permit is granted, Wampus cat was seen at Pine Marsh."
+      ],
+      "question": "Where has Wampus cat been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-054",
+      "family": "quotation",
+      "sources": [
+        "<blockquote>Wampus cat was seen at Pine Marsh.</blockquote>"
+      ],
+      "question": "Where has Wampus cat been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-055",
+      "family": "wrong_subject",
+      "sources": [
+        "Other Visitor was seen at Pine Marsh."
+      ],
+      "question": "Where has Wampus cat been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-056",
+      "family": "unsupported_question_constraint",
+      "sources": [
+        "Wampus cat was seen at Pine Marsh."
+      ],
+      "question": "Where has Wampus cat been seen before 1800?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-057",
+      "family": "unresolved_pronoun",
+      "sources": [
+        "Wampus cat and Other Visitor were discussed. It was seen at Pine Marsh."
+      ],
+      "question": "Where has Wampus cat been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-058",
+      "family": "alias",
+      "sources": [
+        "Wampus cat is also known as Reed Walker. Reed Walker was seen at Pine Marsh."
+      ],
+      "question": "Where has Wampus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ]
+      }
+    },
+    {
+      "id": "rc-059",
+      "family": "adjacent_reference",
+      "sources": [
+        "Wampus cat was seen at Pine Marsh. It was observed near Willow Lake."
+      ],
+      "question": "Where has Wampus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh",
+          "Willow Lake"
+        ]
+      }
+    },
+    {
+      "id": "rc-060",
+      "family": "duplicate_wording",
+      "sources": [
+        "Wampus cat was seen at Pine Marsh.",
+        "Wampus cat was seen at Pine Marsh."
+      ],
+      "question": "Where has Wampus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "distinct_statements": 1,
+        "source_documents": 2
+      }
+    },
+    {
+      "id": "rc-061",
+      "family": "declared_count",
+      "sources": [
+        "Wampus cat was seen at Pine Marsh twice."
+      ],
+      "question": "List sightings of Wampus cat by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "declared_count": 2
+      }
+    },
+    {
+      "id": "rc-062",
+      "family": "opposed_habitation",
+      "sources": [
+        "Wampus cat lives in Pine Marsh.",
+        "Wampus cat does not live in Pine Marsh."
+      ],
+      "question": "Where does Wampus cat live?",
+      "expected": {
+        "supported": false,
+        "kind": "conflict"
+      }
+    },
+    {
+      "id": "rc-063",
+      "family": "observations",
+      "sources": [
+        "Silver heron was seen at Pine Marsh."
+      ],
+      "question": "Where has Silver heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-064",
+      "family": "observations",
+      "sources": [
+        "Silver heron was seen at Pine Marsh."
+      ],
+      "question": "Which locations have reported sightings of Silver heron?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-065",
+      "family": "observations",
+      "sources": [
+        "Silver heron was seen at Pine Marsh."
+      ],
+      "question": "List sightings of Silver heron by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-066",
+      "family": "observations",
+      "sources": [
+        "Iris Bell reported seeing Silver heron at Pine Marsh."
+      ],
+      "question": "Where has Silver heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-067",
+      "family": "observations",
+      "sources": [
+        "Iris Bell reported seeing Silver heron at Pine Marsh."
+      ],
+      "question": "Which locations have reported sightings of Silver heron?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-068",
+      "family": "observations",
+      "sources": [
+        "Iris Bell reported seeing Silver heron at Pine Marsh."
+      ],
+      "question": "List sightings of Silver heron by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-069",
+      "family": "observations",
+      "sources": [
+        "A sighting of Silver heron was reported at Pine Marsh."
+      ],
+      "question": "Where has Silver heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-070",
+      "family": "observations",
+      "sources": [
+        "A sighting of Silver heron was reported at Pine Marsh."
+      ],
+      "question": "Which locations have reported sightings of Silver heron?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-071",
+      "family": "observations",
+      "sources": [
+        "A sighting of Silver heron was reported at Pine Marsh."
+      ],
+      "question": "List sightings of Silver heron by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-072",
+      "family": "habitation",
+      "sources": [
+        "Silver heron lives in Pine Marsh."
+      ],
+      "question": "Where does Silver heron live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "rc-073",
+      "family": "habitation",
+      "sources": [
+        "Silver heron lives in Pine Marsh."
+      ],
+      "question": "What is the habitat of Silver heron?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "rc-074",
+      "family": "habitation",
+      "sources": [
+        "Silver heron lives in Pine Marsh."
+      ],
+      "question": "Where might Silver heron reside?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "rc-075",
+      "family": "habitation",
+      "sources": [
+        "Silver heron may live in Pine Marsh."
+      ],
+      "question": "Where does Silver heron live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "rc-076",
+      "family": "habitation",
+      "sources": [
+        "Silver heron may live in Pine Marsh."
+      ],
+      "question": "What is the habitat of Silver heron?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "rc-077",
+      "family": "habitation",
+      "sources": [
+        "Silver heron may live in Pine Marsh."
+      ],
+      "question": "Where might Silver heron reside?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "rc-078",
+      "family": "habitation",
+      "sources": [
+        "Silver heron is thought to live in Pine Marsh."
+      ],
+      "question": "Where does Silver heron live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "presumed"
+        ]
+      }
+    },
+    {
+      "id": "rc-079",
+      "family": "habitation",
+      "sources": [
+        "Silver heron is thought to live in Pine Marsh."
+      ],
+      "question": "What is the habitat of Silver heron?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "presumed"
+        ]
+      }
+    },
+    {
+      "id": "rc-080",
+      "family": "habitation",
+      "sources": [
+        "Silver heron is thought to live in Pine Marsh."
+      ],
+      "question": "Where might Silver heron reside?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "presumed"
+        ]
+      }
+    },
+    {
+      "id": "rc-081",
+      "family": "no_presence_to_habitat",
+      "sources": [
+        "Silver heron was seen at Pine Marsh."
+      ],
+      "question": "Where does Silver heron live?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-082",
+      "family": "no_habitat_to_observation",
+      "sources": [
+        "Silver heron lives in Pine Marsh."
+      ],
+      "question": "Where has Silver heron been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-083",
+      "family": "negated_observation",
+      "sources": [
+        "Silver heron was not seen at Pine Marsh."
+      ],
+      "question": "Where has Silver heron been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-084",
+      "family": "conditional",
+      "sources": [
+        "If the permit is granted, Silver heron was seen at Pine Marsh."
+      ],
+      "question": "Where has Silver heron been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-085",
+      "family": "quotation",
+      "sources": [
+        "<blockquote>Silver heron was seen at Pine Marsh.</blockquote>"
+      ],
+      "question": "Where has Silver heron been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-086",
+      "family": "wrong_subject",
+      "sources": [
+        "Other Visitor was seen at Pine Marsh."
+      ],
+      "question": "Where has Silver heron been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-087",
+      "family": "unsupported_question_constraint",
+      "sources": [
+        "Silver heron was seen at Pine Marsh."
+      ],
+      "question": "Where has Silver heron been seen before 1800?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-088",
+      "family": "unresolved_pronoun",
+      "sources": [
+        "Silver heron and Other Visitor were discussed. It was seen at Pine Marsh."
+      ],
+      "question": "Where has Silver heron been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-089",
+      "family": "alias",
+      "sources": [
+        "Silver heron is also known as Reed Walker. Reed Walker was seen at Pine Marsh."
+      ],
+      "question": "Where has Silver heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ]
+      }
+    },
+    {
+      "id": "rc-090",
+      "family": "adjacent_reference",
+      "sources": [
+        "Silver heron was seen at Pine Marsh. It was observed near Willow Lake."
+      ],
+      "question": "Where has Silver heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh",
+          "Willow Lake"
+        ]
+      }
+    },
+    {
+      "id": "rc-091",
+      "family": "duplicate_wording",
+      "sources": [
+        "Silver heron was seen at Pine Marsh.",
+        "Silver heron was seen at Pine Marsh."
+      ],
+      "question": "Where has Silver heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "distinct_statements": 1,
+        "source_documents": 2
+      }
+    },
+    {
+      "id": "rc-092",
+      "family": "declared_count",
+      "sources": [
+        "Silver heron was seen at Pine Marsh twice."
+      ],
+      "question": "List sightings of Silver heron by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "declared_count": 2
+      }
+    },
+    {
+      "id": "rc-093",
+      "family": "opposed_habitation",
+      "sources": [
+        "Silver heron lives in Pine Marsh.",
+        "Silver heron does not live in Pine Marsh."
+      ],
+      "question": "Where does Silver heron live?",
+      "expected": {
+        "supported": false,
+        "kind": "conflict"
+      }
+    },
+    {
+      "id": "rc-094",
+      "family": "observations",
+      "sources": [
+        "Nora Vale was seen at Pine Marsh."
+      ],
+      "question": "Where has Nora Vale been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-095",
+      "family": "observations",
+      "sources": [
+        "Nora Vale was seen at Pine Marsh."
+      ],
+      "question": "Which locations have reported sightings of Nora Vale?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-096",
+      "family": "observations",
+      "sources": [
+        "Nora Vale was seen at Pine Marsh."
+      ],
+      "question": "List sightings of Nora Vale by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-097",
+      "family": "observations",
+      "sources": [
+        "Iris Bell reported seeing Nora Vale at Pine Marsh."
+      ],
+      "question": "Where has Nora Vale been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-098",
+      "family": "observations",
+      "sources": [
+        "Iris Bell reported seeing Nora Vale at Pine Marsh."
+      ],
+      "question": "Which locations have reported sightings of Nora Vale?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-099",
+      "family": "observations",
+      "sources": [
+        "Iris Bell reported seeing Nora Vale at Pine Marsh."
+      ],
+      "question": "List sightings of Nora Vale by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-100",
+      "family": "observations",
+      "sources": [
+        "A sighting of Nora Vale was reported at Pine Marsh."
+      ],
+      "question": "Where has Nora Vale been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-101",
+      "family": "observations",
+      "sources": [
+        "A sighting of Nora Vale was reported at Pine Marsh."
+      ],
+      "question": "Which locations have reported sightings of Nora Vale?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-102",
+      "family": "observations",
+      "sources": [
+        "A sighting of Nora Vale was reported at Pine Marsh."
+      ],
+      "question": "List sightings of Nora Vale by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "rc-103",
+      "family": "habitation",
+      "sources": [
+        "Nora Vale lives in Pine Marsh."
+      ],
+      "question": "Where does Nora Vale live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "rc-104",
+      "family": "habitation",
+      "sources": [
+        "Nora Vale lives in Pine Marsh."
+      ],
+      "question": "What is the habitat of Nora Vale?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "rc-105",
+      "family": "habitation",
+      "sources": [
+        "Nora Vale lives in Pine Marsh."
+      ],
+      "question": "Where might Nora Vale reside?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "rc-106",
+      "family": "habitation",
+      "sources": [
+        "Nora Vale may live in Pine Marsh."
+      ],
+      "question": "Where does Nora Vale live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "rc-107",
+      "family": "habitation",
+      "sources": [
+        "Nora Vale may live in Pine Marsh."
+      ],
+      "question": "What is the habitat of Nora Vale?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "rc-108",
+      "family": "habitation",
+      "sources": [
+        "Nora Vale may live in Pine Marsh."
+      ],
+      "question": "Where might Nora Vale reside?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "rc-109",
+      "family": "habitation",
+      "sources": [
+        "Nora Vale is thought to live in Pine Marsh."
+      ],
+      "question": "Where does Nora Vale live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "presumed"
+        ]
+      }
+    },
+    {
+      "id": "rc-110",
+      "family": "habitation",
+      "sources": [
+        "Nora Vale is thought to live in Pine Marsh."
+      ],
+      "question": "What is the habitat of Nora Vale?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "presumed"
+        ]
+      }
+    },
+    {
+      "id": "rc-111",
+      "family": "habitation",
+      "sources": [
+        "Nora Vale is thought to live in Pine Marsh."
+      ],
+      "question": "Where might Nora Vale reside?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "presumed"
+        ]
+      }
+    },
+    {
+      "id": "rc-112",
+      "family": "no_presence_to_habitat",
+      "sources": [
+        "Nora Vale was seen at Pine Marsh."
+      ],
+      "question": "Where does Nora Vale live?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-113",
+      "family": "no_habitat_to_observation",
+      "sources": [
+        "Nora Vale lives in Pine Marsh."
+      ],
+      "question": "Where has Nora Vale been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-114",
+      "family": "negated_observation",
+      "sources": [
+        "Nora Vale was not seen at Pine Marsh."
+      ],
+      "question": "Where has Nora Vale been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-115",
+      "family": "conditional",
+      "sources": [
+        "If the permit is granted, Nora Vale was seen at Pine Marsh."
+      ],
+      "question": "Where has Nora Vale been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-116",
+      "family": "quotation",
+      "sources": [
+        "<blockquote>Nora Vale was seen at Pine Marsh.</blockquote>"
+      ],
+      "question": "Where has Nora Vale been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-117",
+      "family": "wrong_subject",
+      "sources": [
+        "Other Visitor was seen at Pine Marsh."
+      ],
+      "question": "Where has Nora Vale been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-118",
+      "family": "unsupported_question_constraint",
+      "sources": [
+        "Nora Vale was seen at Pine Marsh."
+      ],
+      "question": "Where has Nora Vale been seen before 1800?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-119",
+      "family": "unresolved_pronoun",
+      "sources": [
+        "Nora Vale and Other Visitor were discussed. It was seen at Pine Marsh."
+      ],
+      "question": "Where has Nora Vale been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "rc-120",
+      "family": "alias",
+      "sources": [
+        "Nora Vale is also known as Reed Walker. Reed Walker was seen at Pine Marsh."
+      ],
+      "question": "Where has Nora Vale been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ]
+      }
+    },
+    {
+      "id": "rc-121",
+      "family": "adjacent_reference",
+      "sources": [
+        "Nora Vale was seen at Pine Marsh. It was observed near Willow Lake."
+      ],
+      "question": "Where has Nora Vale been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh",
+          "Willow Lake"
+        ]
+      }
+    },
+    {
+      "id": "rc-122",
+      "family": "duplicate_wording",
+      "sources": [
+        "Nora Vale was seen at Pine Marsh.",
+        "Nora Vale was seen at Pine Marsh."
+      ],
+      "question": "Where has Nora Vale been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "distinct_statements": 1,
+        "source_documents": 2
+      }
+    },
+    {
+      "id": "rc-123",
+      "family": "declared_count",
+      "sources": [
+        "Nora Vale was seen at Pine Marsh twice."
+      ],
+      "question": "List sightings of Nora Vale by location with counts and details.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "declared_count": 2
+      }
+    },
+    {
+      "id": "rc-124",
+      "family": "opposed_habitation",
+      "sources": [
+        "Nora Vale lives in Pine Marsh.",
+        "Nora Vale does not live in Pine Marsh."
+      ],
+      "question": "Where does Nora Vale live?",
+      "expected": {
+        "supported": false,
+        "kind": "conflict"
+      }
+    }
+  ]
+}

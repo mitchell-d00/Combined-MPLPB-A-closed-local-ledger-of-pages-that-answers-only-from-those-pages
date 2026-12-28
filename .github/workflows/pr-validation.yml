@@ -3,6 +3,7 @@ name: Validate proposed MPLPB changes
 on:
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -22,6 +23,11 @@ jobs:
           actual_source_sha="$(git rev-parse HEAD)"
           echo "Tested candidate: $actual_source_sha"
           test "$actual_source_sha" = "$EXPECTED_SOURCE_SHA"
+      - name: Reject a candidate missing current main before qualification
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANDIDATE_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: python tools/check_candidate_ancestry.py --repo "$GITHUB_REPOSITORY" --head "$CANDIDATE_HEAD"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -61,6 +67,11 @@ jobs:
           actual_source_sha="$(git rev-parse HEAD)"
           echo "Tested candidate: $actual_source_sha"
           test "$actual_source_sha" = "$EXPECTED_SOURCE_SHA"
+      - name: Reject a candidate missing current main before qualification
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANDIDATE_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: python tools/check_candidate_ancestry.py --repo "$GITHUB_REPOSITORY" --head "$CANDIDATE_HEAD"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

@@ -1,0 +1,44 @@
+======================================================================
+FAIL: test_active_auxiliary_is_not_part_of_an_actor_name (tests.test_reading_comprehension.ReadingComprehension.test_active_auxiliary_is_not_part_of_an_actor_name)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/dpercent-revisit-publication-20261227/tests/test_reading_comprehension.py", line 229, in test_active_auxiliary_is_not_part_of_an_actor_name
+    self.assertFalse(self.answer('Who saw Shore Walker?')['answer_supported'])
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_actor_and_observed_subject_make_next_reference_ambiguous (tests.test_reading_comprehension.ReadingComprehension.test_actor_and_observed_subject_make_next_reference_ambiguous)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/dpercent-revisit-publication-20261227/tests/test_reading_comprehension.py", line 250, in test_actor_and_observed_subject_make_next_reference_ambiguous
+    self.assertFalse(a['answer_supported'])
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_count_partial_text_does_not_call_individual_counts_a_total (tests.test_reading_comprehension.ReadingComprehension.test_count_partial_text_does_not_call_individual_counts_a_total)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/dpercent-revisit-publication-20261227/tests/test_reading_comprehension.py", line 236, in test_count_partial_text_does_not_call_individual_counts_a_total
+    self.assertNotIn('count_total:', a['text'])
+AssertionError: 'count_total:' unexpectedly found in 'Source-stated count_total: 2.\nSource-stated count_total: 3.'
+
+======================================================================
+FAIL: test_reporter_of_an_event_is_not_automatically_its_observer (tests.test_reading_comprehension.ReadingComprehension.test_reporter_of_an_event_is_not_automatically_its_observer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/dpercent-revisit-publication-20261227/tests/test_reading_comprehension.py", line 221, in test_reporter_of_an_event_is_not_automatically_its_observer
+    self.assertFalse(self.answer('Who saw Shore Walker?')['answer_supported'])
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_unknown_actor_pronoun_does_not_resolve_a_who_question (tests.test_reading_comprehension.ReadingComprehension.test_unknown_actor_pronoun_does_not_resolve_a_who_question)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/dpercent-revisit-publication-20261227/tests/test_reading_comprehension.py", line 225, in test_unknown_actor_pronoun_does_not_resolve_a_who_question
+    self.assertFalse(self.answer('Who saw Shore Walker?')['answer_supported'])
+AssertionError: True is not false
+
+----------------------------------------------------------------------
+Ran 37 tests in 1.882s
+
+FAILED (failures=5)
