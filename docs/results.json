@@ -4,6 +4,27 @@
   "meaning": "Links establish retained test and reproduction coverage. Scores retain their original dates, scope and runtime pins. The clean Thoth release reuses frozen evidence for identical reader bytes.",
   "families": [
     {
+      "family": "reading-comprehension-02",
+      "artifacts": "evaluation/reading-comprehension-02",
+      "tests": [
+        "tests/test_reading_comprehension.py",
+        "tests/javascript-api.cjs"
+      ],
+      "runners": [
+        "tools/reading_comprehension_replay.py"
+      ],
+      "reports": [
+        "evaluation/reading-comprehension-02/REPORT.md"
+      ],
+      "scope": "Visible constructed English roles/dates/counts/location language classes, four repeated subject strings, zero model calls. Not independent samples or a historical stress-set rerun.",
+      "measurement_status": "Frozen baseline84/196, first and repaired196/196 retained. Five additional adverse regressions failed on first v2 source; two later alias/reference probes also failed; a further display probe found a dropped alleged qualifier in projected text; a count-approximation operator family was also repaired with original false-support outputs retained; all nine classes repaired with original logs and source overlays retained. 41 comprehension and114 focused tests overlap both matrices. Full qualification remains separate.",
+      "responsible_department": "reader",
+      "implementation_departments": [
+        "reader",
+        "testing-evaluation"
+      ]
+    },
+    {
       "family": "reading-comprehension-01",
       "artifacts": "evaluation/reading-comprehension-01",
       "tests": [

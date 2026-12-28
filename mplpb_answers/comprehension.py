@@ -6,7 +6,7 @@ import re
 from collections import defaultdict
 from .evidence_contract import pin
 
-VERSION = 'reading-comprehension-v1'
+VERSION = 'reading-comprehension-v2'
 NAME = r"[^\W\d_][\w’'\-]*(?:\s+[^\W\d_][\w’'\-]*){0,11}"
 
 
@@ -14,6 +14,20 @@ def request(question):
     q = ' '.join(question.strip().rstrip('?.').split())
     if not 1 <= len(q) <= 360:
         return None
+    projections = [
+        ('observers', rf'Who (?:saw|sighted|observed|spotted) (?P<subject>{NAME})'),
+        ('reporters', rf'Who reported (?:seeing|sighting|observing) (?P<subject>{NAME})'),
+        ('dates', rf'When (?:was|were|has) (?P<subject>{NAME}) (?:been )?(?:seen|sighted|observed|spotted)'),
+        ('count_total', rf'How many times (?:has|have) (?P<subject>{NAME}) been (?:seen|sighted|observed|spotted)'),
+        ('counts', rf'List reported counts for (?P<subject>{NAME}) by location'),
+    ]
+    for projection, pattern in projections:
+        match = re.fullmatch(pattern, q, re.I)
+        if match and not re.search(r'\b(?:and|or|if|unless|not|before|after|except|only)\b', match['subject'], re.I):
+            return {'version': VERSION, 'original_question': question,
+                    'subject': match['subject'], 'relation': 'observation',
+                    'operation': 'source_attributed_inventory', 'projection': projection,
+                    'plan_is_evidence': False}
     families = {
         'observation': [
             rf'Where (?:has|have) (?P<subject>{NAME}) been (?:seen|sighted|observed|spotted)',
@@ -39,7 +53,7 @@ def request(question):
                     return None
                 return {'version': VERSION, 'original_question': question,
                         'subject': subject, 'relation': relation,
-                        'operation': 'source_attributed_location_inventory',
+                        'operation': 'source_attributed_inventory', 'projection': 'locations',
                         'plan_is_evidence': False}
     return None
 
@@ -81,7 +95,8 @@ def verify(root, gate, intent, max_passages, max_chars, profile):
             details = [label]
             if r.get('source_qualification') and r['source_qualification'] != r['modality']: details.append(r['source_qualification'])
             if r['date']: details.append('date: '+r['date'])
-            if r['reporter']: details.append('attributed to: '+r['reporter'])
+            if r.get('observer'): details.append('observer: '+r['observer'])
+            if r['reporter']: details.append('reporter: '+r['reporter'])
             if r['declared_count'] is not None:
                 details.append('source-stated count: '+str(r['declared_count']))
             descriptions.append('; '.join(details))
@@ -100,13 +115,46 @@ def verify(root, gate, intent, max_passages, max_chars, profile):
                        and a['modality'] == b['modality'] == 'asserted'
                        for a in values for b in values) for values in groups.values())
     positive = any(r['polarity'] == 'positive' for r in rows)
-    complete = positive and not unresolved and not conflict
+    projection = intent['projection']
+    positives = [r for r in rows if r['polarity'] == 'positive']
+    field = {'observers': 'observer', 'reporters': 'reporter', 'dates': 'date',
+             'counts': 'declared_count', 'count_total': 'declared_count', 'locations': 'location'}[projection]
+    selected = [r for r in positives if r.get(field) is not None and r.get(field) != '']
+    values = list(dict.fromkeys(r[field] for r in selected))
+    # A total is supported only by one distinct explicit source statement;
+    # overlapping accounts cannot be summed even if their numbers agree.
+    projection_complete = bool(selected) and len(selected) == len(positives)
+    if projection == 'count_total':
+        projection_complete = projection_complete and len({r['wording'] for r in positives}) == 1
+    if projection != 'locations':
+        projected = []
+        for value in values:
+            witnesses = [r for r in selected if r[field] == value]
+            label = {'observers': 'observer', 'reporters': 'reporter', 'dates': 'observation date',
+                     'counts': 'count in a source statement', 'count_total': 'count in a source statement'}[projection]
+            text = f'Source-stated {label}: {value}.'
+            qualifications = sorted({r.get('source_qualification', '') for r in witnesses} - {''})
+            if qualifications:
+                text += ' Source wording: '+', '.join(qualifications)+'.'
+            if projection == 'count_total' and not projection_complete:
+                text += ' A combined total is not established.'
+            projected.append({'text': text,
+                'citations': list({(c['path'], c['hash'], c['body_start'], c['body_end']): c
+                                   for r in witnesses for c in r['citations']}.values()),
+                'proposition': {'subject': intent['subject'], 'relation': intent['relation'],
+                                'projection': projection, 'value': value,
+                                'assertions': [{k: v for k, v in r.items() if k != 'citations'} for r in witnesses]},
+                'qualifiers': ['Source attribution only; neither truth nor event independence is established.']})
+        claims = projected
+    complete = positive and not unresolved and not conflict and projection_complete
     return ('comprehension_conflict' if conflict else 'comprehension_supported' if complete
             else 'comprehension_incomplete'), {
         'answer_supported': complete, 'text': '\n'.join(c['text'] for c in claims),
         'claims': claims, 'sources': list(sources.values()),
-        'missing': ['Some relevant source wording or references remain unresolved.'] if unresolved else [],
+        'missing': (['Some relevant source wording or references remain unresolved.'] if unresolved else []) +
+                   ([] if projection_complete else ['The requested field or a non-overlapping source total is not established.']),
         'reading_comprehension': {'version': VERSION, 'plan': intent, 'relation': intent['relation'],
-            'assertions': rows, 'distinct_statements': len(rows), 'source_documents': len(sources),
+            'projection': projection, 'projection_values': values,
+            'assertions': rows, 'distinct_statements': len({r['wording'] for r in rows}), 'source_documents': len(sources),
             'independent_event_count': None, 'unresolved_units': unresolved,
             'inventory_complete': complete, 'coverage': 'recognized assertions in the current eligible bounded source scan'}}

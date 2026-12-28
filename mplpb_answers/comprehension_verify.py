@@ -1,7 +1,7 @@
 """Native clause checker: reread eligible source bytes; never trust a proposal.
 
-This first class retains reported observation versus habitation, modality,
-polarity, attribution and time. Adjacent references require an explicit witness.
+These bounded classes retain observation versus habitation, modality,
+polarity, observer/reporter roles and time. Adjacent references require an explicit witness.
 """
 import datetime
 import re
@@ -14,8 +14,8 @@ from .comprehension import NAME, request
 
 MAX_RECORDS = 64
 MAX_CHARS = 192000
-_BAD_NAME = re.compile(r'\b(?:and|or|if|unless|not|never|before|after|only|except|because|when|where|with|without|was|were|is|are|that|reported|seen|habitat|maybe|perhaps|possibly|probably|presumably|uncertain|unknown|unconfirmed|no|once|twice|times|reportedly|allegedly)\b', re.I)
-_RELATED = re.compile(r'\b(?:seen|sighted|observed|spotted|sightings?|habitats?|live[sd]?|resid(?:e[sd]?|ence)|dwell[st]?)\b', re.I)
+_BAD_NAME = re.compile(r'\b(?:and|or|if|unless|not|never|before|after|only|except|because|when|where|with|without|was|were|is|are|that|reported|seen|habitat|about|approximately|around|roughly|nearly|almost|circa|over|under|fewer|more|least|most|said|saw|see|inhabits|maybe|perhaps|possibly|probably|presumably|uncertain|unknown|unconfirmed|no|once|twice|times|reportedly|allegedly)\b', re.I)
+_RELATED = re.compile(r'\b(?:seen|saw|see|sighted|observed|spotted|inhabits|sightings?|habitats?|live[sd]?|resid(?:e[sd]?|ence)|dwell[st]?)\b', re.I)
 
 
 def _norm(value):
@@ -26,12 +26,21 @@ def _name(value):
     return bool(re.fullmatch(NAME, value)) and not _BAD_NAME.search(value)
 
 
+def _actor(value):
+    # Actor identity cannot be supplied by an unbound pronoun or an auxiliary
+    # accidentally swallowed by the literal-name grammar.
+    return _name(value) and not re.search(r'\b(?:he|she|it|they|we|you|I|this|that|did|do|does|has|had|have)\b', value, re.I)
+
+
+_NUMBERS = dict(zip('one two three four five six seven eight nine ten eleven twelve'.split(), range(1, 13)))
+
+
 def _tail(value):
-    count, day, reporter = None, '', ''
+    count, day, agent = None, '', ''
     for _ in range(3):
-        m = re.fullmatch(r'(.+?) (once|twice|[1-9][0-9]{0,5} times)', value, re.I)
+        m = re.fullmatch(r'(.+?) (once|twice|(?:[1-9][0-9]{0,5}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve) times)', value, re.I)
         if m and count is None:
-            count = {'once': 1, 'twice': 2}.get(m[2].lower()) or int(m[2].split()[0])
+            count = {'once': 1, 'twice': 2}.get(m[2].lower()) or _NUMBERS.get(m[2].split()[0].lower()) or int(m[2].split()[0])
             value = m[1]; continue
         m = re.fullmatch(r'(.+?) on (\d{4}-\d{2}-\d{2})', value, re.I)
         if m and not day:
@@ -39,26 +48,45 @@ def _tail(value):
             except ValueError: return None
             day = m[2]; value = m[1]; continue
         m = re.fullmatch(rf'(.+?) by ({NAME})', value, re.I)
-        if m and not reporter and _name(m[2]):
-            reporter = m[2]; value = m[1]; continue
+        if m and not agent and _name(m[2]):
+            agent = m[2]; value = m[1]; continue
         break
-    if not _name(value): return None
-    return value, count, day, reporter
+    parts = re.split(r' and (?=(?:at|in|near) )', value, flags=re.I)
+    if len(parts) > 1:
+        if count is not None or day or agent or not _name(parts[0]): return None
+        for part in parts[1:]:
+            m = re.fullmatch(r'(at|in|near) (.+)', part, re.I)
+            if not m or not _name(m[2]): return None
+    elif not _name(value): return None
+    return value, count, day, agent
 
 
-def clause(text):
+def clause(text, _embedded=False):
     """Fully consume one sentence; relation and qualifiers come from its bytes."""
     q = ' '.join(text.split())
     if not q.endswith('.') or any(c in q for c in ';!?"“”'):
         return None
     q = q[:-1]
+    # Exactly one positive reporting layer; the full original sentence remains
+    # the citation witness. Negated reports never become observation facts.
+    outer = re.fullmatch(rf'(?P<reporter>{NAME}) reported that (?P<content>.+)', q, re.I)
+    if outer and not _embedded and _actor(outer['reporter']):
+        result = clause(outer['content']+'.', _embedded=True)
+        if result and result['relation'] == 'observation' and not result['reporter']:
+            result['reporter'] = outer['reporter']
+            return result
+        return None
     patterns = [
+        ('observation', 'reported', rf'(?P<observer>{NAME}) (?:(?P<negative>did not )(?:see|observe|spot)|saw|observed|spotted) (?P<subject>{NAME}?) (?P<preposition>at|in|near) (?P<tail>.+)'),
+        ('observation', 'reported', rf'(?P<subject>{NAME}?) was (?:seen|sighted|observed|spotted) by (?P<observer>{NAME}) (?P<preposition>at|in|near) (?P<tail>.+)'),
+        ('observation', 'reported', rf'(?P<reporter>{NAME}) reported a sighting of (?P<subject>{NAME}?) (?P<preposition>at|in|near) (?P<tail>.+)'),
+        ('habitation', 'asserted', rf'(?P<subject>{NAME}?) inhabits (?P<preposition>)(?P<tail>.+)'),
         ('observation', 'reported', rf'(?P<subject>{NAME}?) (?:was|were|has been|had been|is) (?P<negative>not |never )?(?P<qualification>reportedly |allegedly )?(?:seen|sighted|observed|spotted) (?P<preposition>at|in|near) (?P<tail>.+)'),
-        ('observation', 'reported', rf'(?P<reporter>{NAME}) (?:reported|recorded|described) (?:seeing|sighting|observing) (?P<subject>{NAME}?) (?P<preposition>at|in|near) (?P<tail>.+)'),
+        ('observation', 'reported', rf'(?P<reporter>{NAME}) (?:reported|recorded|described) (?P<self_observation>seeing|sighting|observing) (?P<subject>{NAME}?) (?P<preposition>at|in|near) (?P<tail>.+)'),
         ('observation', 'reported', rf'A sighting of (?P<subject>{NAME}?) was reported (?P<preposition>at|in|near) (?P<tail>.+)'),
         ('habitation', 'asserted', rf'(?P<subject>{NAME}?) (?:(?P<negative>does not |did not |do not )?(?:live|reside|dwell)|lives|resides|dwells) (?P<preposition>at|in|near) (?P<tail>.+)'),
         ('habitation', 'possible', rf'(?P<subject>{NAME}?) (?:may|might|could) (?P<negative>not )?(?:live|reside|dwell) (?P<preposition>at|in|near) (?P<tail>.+)'),
-        ('habitation', 'presumed', rf'(?P<subject>{NAME}?) is (?P<qualification>thought|believed|presumed|reported) to (?P<negative>not )?(?:live|reside|dwell) (?P<preposition>at|in|near) (?P<tail>.+)'),
+        ('habitation', 'presumed', rf'(?P<subject>{NAME}?) is (?P<qualification>thought|believed|presumed|reported|said) to (?P<negative>not )?(?:live|reside|dwell) (?P<preposition>at|in|near) (?P<tail>.+)'),
     ]
     patterns.sort(key=lambda row: {'possible': 0, 'presumed': 1, 'reported': 2, 'asserted': 3}[row[1]])
     noun = re.fullmatch(rf"(?:The (?P<mod>possible |presumed |reported )?(?P<kind>habitat|residence) of (?P<subject>{NAME}?)|(?P<possessive>{NAME}?)[’']s (?P<pkind>habitat|residence)) is (?P<tail>.+)", q, re.I)
@@ -69,7 +97,7 @@ def clause(text):
             return {'subject': subject, 'relation': 'habitation',
                 'modality': (noun['mod'] or 'asserted').strip().lower(), 'polarity': 'positive',
                 'spatial_relation': noun['kind'] or noun['pkind'], 'location': location,
-                'date': day, 'reporter': reporter, 'declared_count': None}
+                'date': day, 'reporter': reporter, 'observer': '', 'declared_count': None}
     for relation, modality, pattern in patterns:
         m = re.fullmatch(pattern, q, re.I)
         if not m: continue
@@ -77,15 +105,21 @@ def clause(text):
         if not tail or not _name(fields['subject']): continue
         location, count, day, reporter = tail
         if relation != 'observation' and count is not None: return None
+        observer = fields.get('observer') or ''
+        if relation == 'observation' and reporter:
+            if observer: return None
+            observer, reporter = reporter, ''
+        if observer and not _actor(observer): return None
         if fields.get('reporter'):
-            if reporter or not _name(fields['reporter']): return None
+            if reporter or not _actor(fields['reporter']): return None
             reporter = fields['reporter']
-        if relation == 'habitation' and (fields.get('qualification') or '').casefold() == 'reported':
+            if fields.get('self_observation'): observer = reporter
+        if relation == 'habitation' and (fields.get('qualification') or '').casefold() in {'reported', 'said'}:
             modality = 'reported'
         return {'subject': fields['subject'], 'relation': relation, 'modality': modality,
             'polarity': 'negative' if fields.get('negative') else 'positive',
-            'spatial_relation': fields['preposition'].lower(), 'location': location,
-            'date': day, 'reporter': reporter, 'declared_count': count,
+            'spatial_relation': fields['preposition'].lower() or 'in', 'location': location,
+            'date': day, 'reporter': reporter, 'observer': observer, 'declared_count': count,
             'source_qualification': (fields.get('qualification') or '').strip().lower()}
     return None
 
@@ -130,7 +164,11 @@ def check(root, gate, plan, max_passages, max_chars, profile):
             if not unscoped(record, body, a, b): previous = None; continue
             item = clause(quote)
             if item is None:
-                if _norm(intent['subject']) in _norm(quote) and _RELATED.search(quote):
+                named = _norm(intent['subject']) in _norm(quote) or any(alias in _norm(quote) for alias in aliases)
+                referenced = previous is not None and (
+                    previous[0] == _norm(intent['subject']) or previous[0] in aliases) and re.match(
+                        r'^(?:It|They|This animal|This person|The creature)\b', quote, re.I)
+                if (named or referenced) and _RELATED.search(quote):
                     unresolved.append(cite)
                 previous = None
                 continue
@@ -140,7 +178,10 @@ def check(root, gate, plan, max_passages, max_chars, profile):
                     unresolved.append(cite); continue
                 name, prior = previous; bindings.append(prior); previous = None
             else:
-                previous = (name, cite)
+                # With multiple mentioned participants there is no unique adjacent
+                # antecedent. Do not import an observer/reporter as the subject.
+                actors = {_norm(item.get(role, '')) for role in ('observer', 'reporter')} - {''}
+                previous = (name, cite) if not (actors - {name}) else None
             if name != _norm(intent['subject']):
                 if name not in aliases: continue
                 if len(owners[name]) != 1:
@@ -150,7 +191,11 @@ def check(root, gate, plan, max_passages, max_chars, profile):
             item['wording'] = ' '.join(quote.split())
             item['subject'] = intent['subject']
             item['citations'] = bindings + [cite]
-            assertions.append(item)
+            parts = re.split(r' and (?=(?:at|in|near) )', item['location'], flags=re.I)
+            assertions.append(dict(item, location=parts[0]))
+            for part in parts[1:]:
+                m = re.fullmatch(r'(at|in|near) (.+)', part, re.I)
+                assertions.append(dict(item, spatial_relation=m[1].lower(), location=m[2]))
     # Budget the entire proof, including alias/reference witnesses and negatives.
     spans = {(c['path'], c['hash'], c['body_start'], c['body_end']): c
              for a in assertions for c in a['citations']}

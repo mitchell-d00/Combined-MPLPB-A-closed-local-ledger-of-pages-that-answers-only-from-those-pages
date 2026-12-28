@@ -4,10 +4,14 @@
 
 [Composed native boundary round 02](../evaluation/composed-boundaries-02/README.md) passed its 64 authored configurations on Python 3.8/3.10/3.12 on this host. It crosses file/source/task/credential changes, preserving historical execution while checking current readiness. Zero recovery adapters ran and audits stayed unchanged during 642 reads. This is native module qualification, not a fresh AI comparison or human/device study; first setup failures and workspace-continuity observations are retained.
 
-Last reviewed: 2026-12-23.
+Last reviewed: 2026-12-28.
 
 [Use MPLPB](MPLPB.md) · [Develop MPLPB](EXPERIMENTAL_LAB.md) ·
 [Inspect the evidence](TESTING_APPARATUS.md) · [Test Index](TEST_INDEX.md).
+
+## Bounded reading rules · candidate, 28 December 2026
+
+[Reading comprehension](READING_COMPREHENSION.md) in draft PR315 separates observations from habitation and projects explicitly sourced observer, reporter, date and count fields. The [second language round](../evaluation/reading-comprehension-02/REPORT.md) retains a frozen84/196 baseline, first/repaired196/196 and nine additional adverse failure classes repaired after the first matrix pass. 114 focused tests overlap the41 comprehension methods and both124/196 matrices. The public JavaScript/native bridge passed six new/earlier reading queries. Unknown actors/dates, ambiguous reference and count scope, overlapping reports and source changes do not gain support. These are constructed visible development cases, not independent participants or a rerun of historical stress sets. Full exact-head archive/browser qualification, merge and live deployment remain separate.
 
 ## Portable handoff follow-up · candidate, 21 December 2026
 

@@ -1,0 +1,12 @@
+======================================================================
+FAIL: test_projection_text_preserves_alleged_source_qualification (tests.test_reading_comprehension.ReadingComprehension.test_projection_text_preserves_alleged_source_qualification)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/dpercent-revisit-publication-20261227/tests/test_reading_comprehension.py", line 314, in test_projection_text_preserves_alleged_source_qualification
+    self.assertIn('allegedly', a['text'])
+AssertionError: 'allegedly' not found in 'Source-stated observer: Mira Cove.'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.043s
+
+FAILED (failures=1)

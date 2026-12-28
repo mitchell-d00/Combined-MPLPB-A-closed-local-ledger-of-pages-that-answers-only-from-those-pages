@@ -4,8 +4,8 @@ Last reviewed: 2026-12-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `a7bcc20e10e876ff9a0d032fc070a5420b6a0999` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `cc88853275fcd8627eb6dccfd13eb198414aef062950a6d6841430b505bb2338`.
+Base commit: `5cb8b0baa15e70c021833083b2ef1ffc86bbe4e2` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `b344d87d23818297acc4bec30a5bbbec3e70868078afedd71192808d06a07fe7`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -15,13 +15,14 @@ Run the Betty implementation step first, then the Al review step in a separate c
 
 ### Latest user update instructions
 
-Yes let’s do that can we ?
+And continue the language rules tests so we can do a single merge once we finish
 
 ### Implemented scope
 
 - Implement reusable reading-comprehension rules rather than subject/question-specific exceptions: distinguish observation reports from habitation, preserve uncertainty/attribution/negation/time, and return locations with source-bounded counts and details.
 - Continuing Al performs maintainer-authorized implementation in this chat; no fresh Betty/Outside or independent participant is claimed. Native proof, current source gates and unchanged budgets remain authoritative.
 - Preserve all earlier source fixtures, scores, failures and held studies. The old startup task handoff at f6a9946460ac1b2e4e0a2c90971614032c8b439c is prior state, not this work.
+- Continue the same PR315 with generic observer/reporter/date/count projections and explicit location coordination; preserve Mitchell/MPLPB attribution, describe outside systems by functional class in new comparisons, and do not publish unverified pasted claims.
 
 ### Validation recorded
 
@@ -31,6 +32,7 @@ Yes let’s do that can we ?
 - Existing UI-script, browser transport and crawler checks passed. First restricted JavaScript subprocess failed; permitted-process rerun passed. Sparse/full source setup issues and first driver errors retained.
 - Complete source ZIP for a7bcc20e10e876ff9a0d032fc070a5420b6a0999 passed CRC but extraction ran out of Cloud workspace space. Only the task-generated partial extraction and reproducible archive were removed; source/evidence retained. The old broad checkout test was interrupted after additional native defects were found; no full-suite pass is claimed.
 - An additional source-diagnostic probe exposed an over-budget unresolved quote. All unresolved witnesses now share the caller proof budget; the adverse output and prior unpublished build are retained.
+- Round02 inputs/baseline/grader committed before v2 edits: baseline84/196, first and repaired196/196; nine later adverse failure classes retained and repaired in staged probes. 114 focused Python tests (41 comprehension methods, overlapping124+196 matrices), JavaScript/native bridge including four new projections, UI-script, transport and crawler passed. First incorrect test-module command retained. Generator omitted from initial commit; later byte-identical regeneration and custody limitation retained.
 
 ### Limitations and blocked checks
 
@@ -41,8 +43,8 @@ Yes let’s do that can we ?
 
 ### Next steps
 
-- Freeze and verify the candidate archive; run extracted-source and repository-required checks.
-- Publish one component evidence ZIP in the draft feature PR, fetch/hash-check published bytes, and return the exact pinned review prompt. Retain any adverse result.
+- Complete exact-head repository/archive/browser qualification for the final candidate before any single merge. Preserve all adverse evidence and update the same PR315; do not merge partial or failed qualification.
+- Publish and verify the new component packet, update the PR handoff and return exact pinned next-recipient instructions.
 
 ## Use this ZIP in your repository
 

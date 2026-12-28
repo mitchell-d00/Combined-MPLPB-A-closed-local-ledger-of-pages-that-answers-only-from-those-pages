@@ -207,5 +207,121 @@ class ReadingComprehension(unittest.TestCase):
         self.assertNotIn('reading_comprehension', a)
 
 
+    def test_round_two_matrix_seals_and_projection_contract(self):
+        from tools.reading_comprehension_replay import run
+        directory = Path(__file__).resolve().parents[1]/'evaluation/reading-comprehension-02'
+        freeze = json.loads((directory/'FREEZE.json').read_text())
+        for name, expected in freeze['files'].items():
+            self.assertEqual(hashlib.sha256((directory/name).read_bytes()).hexdigest(), expected)
+        self.assertEqual(run(directory/'CASES.json')['failed'], 0)
+
+    def test_reporter_of_an_event_is_not_automatically_its_observer(self):
+        self.source('Tessa Quill reported a sighting of Shore Walker at Cedar Pool.')
+        self.assertTrue(self.answer('Who reported seeing Shore Walker?')['answer_supported'])
+        self.assertFalse(self.answer('Who saw Shore Walker?')['answer_supported'])
+
+    def test_unknown_actor_pronoun_does_not_resolve_a_who_question(self):
+        self.source('She saw Shore Walker at Cedar Pool.')
+        self.assertFalse(self.answer('Who saw Shore Walker?')['answer_supported'])
+
+    def test_active_auxiliary_is_not_part_of_an_actor_name(self):
+        self.source('Tessa Quill did saw Shore Walker at Cedar Pool.')
+        self.assertFalse(self.answer('Who saw Shore Walker?')['answer_supported'])
+
+    def test_count_partial_text_does_not_call_individual_counts_a_total(self):
+        self.source('Shore Walker was seen at Cedar Pool twice.')
+        self.source('Shore Walker was seen at Willow Field three times.', ident='B')
+        a = self.answer('How many times has Shore Walker been seen?')
+        self.assertFalse(a['answer_supported'])
+        self.assertNotIn('count_total:', a['text'])
+        self.assertIn('total is not established', a['text'])
+
+    def test_two_places_share_one_statement_and_one_proof_span(self):
+        self.source('Shore Walker was seen at Cedar Pool and near Willow Field.')
+        a = self.answer(max_passages=1)
+        self.assertTrue(a['answer_supported'])
+        self.assertEqual(a['reading_comprehension']['distinct_statements'], 1)
+        self.assertEqual(len(a['reading_comprehension']['assertions']), 2)
+        self.assertEqual({r['spatial_relation'] for r in a['reading_comprehension']['assertions']}, {'at', 'near'})
+
+    def test_actor_and_observed_subject_make_next_reference_ambiguous(self):
+        self.source('Tessa Quill saw Shore Walker at Cedar Pool. It was seen near Willow Field.')
+        a = self.answer()
+        self.assertFalse(a['answer_supported'])
+        self.assertNotIn('Willow Field', {r['location'] for r in a['reading_comprehension']['assertions']})
+
+    def test_projection_witness_budget_and_complete_policy_question(self):
+        self.source('Shore Walker is called Reed Guest. Tessa Quill saw Reed Guest at Cedar Pool.')
+        self.assertTrue(self.answer('Who saw Shore Walker?')['answer_supported'])
+        self.assertFalse(self.answer('Who saw Shore Walker?', max_passages=1)['answer_supported'])
+        self.assertFalse(self.answer('Who saw Shore Walker before 1800?')['answer_supported'])
+
+    def test_inner_and_outer_report_negation_never_supplies_a_positive_observer(self):
+        for i, body in enumerate(['Tessa Quill did not report that Mira Cove saw Shore Walker at Cedar Pool.',
+                                  'Tessa Quill reported that Mira Cove did not see Shore Walker at Cedar Pool.']):
+            self.source(body, ident='NEG'+str(i))
+        self.assertFalse(self.answer('Who saw Shore Walker?')['answer_supported'])
+        self.assertFalse(self.answer()['answer_supported'])
+
+    def test_projection_source_change_discards_roles_and_values(self):
+        self.source('Tessa Quill saw Shore Walker at Cedar Pool.')
+        original = comprehension_verify.clause
+        def change(text):
+            result = original(text)
+            withdraw(self.root, 'A')
+            return result
+        with patch.object(comprehension_verify, 'clause', side_effect=change):
+            a = self.answer('Who saw Shore Walker?')
+        self.assertEqual(a['diagnostic']['code'], 'source_changed')
+        self.assertFalse(a['claims'])
+        self.assertNotIn('reading_comprehension', a)
+
+    def test_projection_is_bound_to_the_complete_native_question(self):
+        from mplpb_combined.provenance_gate import gather
+        self.source('Tessa Quill saw Shore Walker at Cedar Pool.')
+        gate = gather(self.root, 'Who saw Shore Walker?', PROFILES['internal'], all_eligible=True)
+        plan = comprehension.request(gate.question)
+        plan['projection'] = 'reporters'
+        self.assertEqual(comprehension_verify.check(self.root, gate, plan, 12, 8000, PROFILES['internal'])[1], [])
+
+    def test_missing_projection_field_is_partial_not_a_successful_empty_answer(self):
+        self.source('Tessa Quill saw Shore Walker at Cedar Pool. Shore Walker was seen at Willow Field.')
+        a = self.answer('Who saw Shore Walker?')
+        self.assertFalse(a['answer_supported'])
+        self.assertIn('Tessa Quill', a['text'])
+        self.assertTrue(a['missing'])
+
+
+
+    def test_unparsed_alias_clause_is_not_silently_dropped(self):
+        self.source('Shore Walker is called Reed Guest. Reed Guest was seen at Cedar Pool. Reed Guest was seen somewhere before the flood.')
+        a = self.answer()
+        self.assertFalse(a['answer_supported'])
+        self.assertTrue(a['reading_comprehension']['unresolved_units'])
+
+    def test_unparsed_adjacent_reference_keeps_the_inventory_partial(self):
+        self.source('Shore Walker was seen at Cedar Pool. It was seen somewhere before the flood.')
+        a = self.answer()
+        self.assertFalse(a['answer_supported'])
+        self.assertTrue(a['reading_comprehension']['unresolved_units'])
+
+
+
+    def test_projection_text_preserves_alleged_source_qualification(self):
+        self.source('Shore Walker was allegedly seen near Reed Lake by Mira Cove.')
+        a = self.answer('Who saw Shore Walker?')
+        self.assertTrue(a['answer_supported'])
+        self.assertIn('allegedly', a['text'])
+        self.assertIn('Mira Cove', a['text'])
+
+
+
+    def test_approximate_count_operators_cannot_hide_in_location_names(self):
+        for i, qualifier in enumerate(['around', 'roughly', 'nearly', 'just under']):
+            with self.subTest(qualifier=qualifier):
+                self.source('Shore Walker was seen near Reed Lake '+qualifier+' three times.', ident='APPROX'+str(i))
+                self.assertFalse(self.answer('How many times has Shore Walker been seen?')['answer_supported'])
+
+
 if __name__ == '__main__':
     unittest.main()

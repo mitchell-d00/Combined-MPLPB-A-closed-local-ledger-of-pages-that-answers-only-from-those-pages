@@ -291,6 +291,23 @@ async function tests(){
   assert.equal(read.answer_contract.reading_comprehension.independent_event_count,null);
   assert.match(read.citation,/@sha256:/);
  }
+ // Roles, dates and counts travel through the same public native bridge.
+ const roles=success(await api.createCollection('Reading roles'));
+ success(await api.importSource({corpus:roles.corpus,title:'Attributed source',url:'https://example.org/roles',
+  text:'Tessa Quill reported that Mira Cove saw Shore Walker near Reed Lake on 2026-02-03 twice.'}));
+ for(const [question,projection,value] of [
+  ['Who saw Shore Walker?','observers','Mira Cove'],
+  ['Who reported seeing Shore Walker?','reporters','Tessa Quill'],
+  ['When was Shore Walker seen?','dates','2026-02-03'],
+  ['How many times has Shore Walker been seen?','count_total',2]]){
+  const read=success(await api.query(question,{corpus:roles.corpus,profile:'internal'})).reader;
+  assert.equal(read.answer_supported,true);
+  const detail=read.answer_contract.reading_comprehension;
+  assert.equal(detail.projection,projection);
+  assert.equal(detail.projection_values.length,1);
+  assert.equal(detail.projection_values[0],value);
+  assert.match(read.citation,/@sha256:/);
+ }
  success(await api.resetChat(session));assert.equal((await api.resumeChat(session)).ok,false);
  assert.equal(success(await api.listPages({corpus:collection.corpus})).pages.length,1);
  success(await api.query(q,{corpus:'logic'})); // queue survives errors
