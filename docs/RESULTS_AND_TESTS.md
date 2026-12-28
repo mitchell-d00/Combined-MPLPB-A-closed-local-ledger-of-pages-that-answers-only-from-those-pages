@@ -1,5 +1,8 @@
 # Results and their tests
 
+**[Native growth, November 10–December 28](https://github.com/mitchell-d00/B-Tests/blob/c1d5e4df736dac8085cecd1656e5fadbb0625f9e/docs/research/native-growth-20261228/README.md):** shared dated source pin, November 11 public-repository account, five owned MIT projects, author-paper crosswalk and exact stress replay limits. [Mirrored archive withdrawals](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/research/stress-revisit/HOSTING_SCOPE.json) preserve original hashes and grades.
+[Historical stress-study revisit](../evaluation/dpercent-revisit-01/REPORT.md): on native `805b7067`, the original 4,096 cases yield 767 exact matches (formerly 657), 120 supported/unscored and 375 misses, with all 2,834 expected refusals retained. The separate 1,000-case replay retains all 580 refusal controls; 275 source-supported positives are not a newly verified original-key pass count. The legacy 21-case certificate check remains failed, with a separately recorded additive-field diagnosis. Native code and old grades are unchanged.
+
 [Native question-framing repair](../evaluation/question-framing-01/REPORT.md): known-case Bunyip matches216/306 →274/306, positive misses80 →20; Cryptid270/280 and BB1,800values/citations plus800controls preserved. Twelve frozen literal-grader flags, first overbroad guard and20remaining wording misses are retained. Component scope; hosted source/archive qualification is separate.
 
 [Cryptid / Bunyip / BB expansion](../evaluation/cryptid-expansion-01/REPORT.md): separate pre-run and fixture-correction freezes retain both attempts. Corrected assembly270/280Cryptid per reader; Bunyip wording limits and exact-key flags retained; both readers match1800BBvalues/citations and800controls. Native code is unchanged. These are dependent same-operator synthetic cases.
@@ -23,7 +26,7 @@
 
 [Externalizing Critical Pressure](../papers/externalizing-critical-pressure-2026-12-14/README.md): a paper with an offline packet replaying retained, known fixtures. Fresh 16/20 → 20/20 expected-output matches, both revisions preserving 150 canonical / 750 paraphrase / 200 negative controls, and a separate 8,001-byte structural probe. Human external critical testing and the later Outside worked example remain distinct; no new evaluation family, private benchmark result or full-CI rerun is claimed.
 
-Last reviewed: 2026-12-27.
+Last reviewed: 2026-12-28.
 
 [Themis audit tools](THEMIS.md) shipped in #295 after the [inventory coverage correction](clio/audits/themis-inventory-coverage-01/REPORT.md). New qualification 13/13 and seven extracted regressions passed; Al checked eight additional controls. Original 33/33 remains at its original runtime; revised legacy snapshots score 30/33 with three explicit unknowns. These are typed/software-assisted checks, not independent certification.
 

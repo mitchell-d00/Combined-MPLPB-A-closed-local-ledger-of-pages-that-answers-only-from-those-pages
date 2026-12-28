@@ -1,13 +1,13 @@
 # Nabu Is a Map, Not a Courtroom — worked use case
 
-Last reviewed: 2026-12-09.
+Last reviewed: 2026-12-28.
 
 Mitchell D. McPhetridge · empirical revision 1.1 ·9 December 2026.
 
 [Revised paper (PDF)](Nabu_Is_a_Map_Not_a_Courtroom_v1.1.pdf) ·
 [Editable manuscript](Nabu_Is_a_Map_Not_a_Courtroom.md) ·
 [Original six-page paper](Nabu_Is_a_Map_Not_a_Courtroom_original.pdf) ·
-[Complete offline paper/evidence ZIP](paper-and-evidence.zip).
+[Historical bundle withdrawn; read scope](https://github.com/mitchell-d00/B-Tests/blob/main/docs/research/native-growth-20261228/HOSTING_SCOPE.md).
 
 This worked example follows the human-directed system from a separate model
 conversation's public discovery through recovery, reader use, a remaining
@@ -44,7 +44,7 @@ also covers the manifest.
 
 ## Reproduce the sandbox experiment offline
 
-Extract [t3-status-sandbox-evidence.zip](t3-status-sandbox-evidence.zip), then
+Extract [Historical bundle withdrawn; read scope](https://github.com/mitchell-d00/B-Tests/blob/main/docs/research/native-growth-20261228/HOSTING_SCOPE.md), then
 use Python 3.10 or later:
 
 ```sh
@@ -88,3 +88,5 @@ archive; the PDF is prepared for the author to submit there.
 The published cues are now known. The original six-operator budgeted protocol
 and separate human onboarding remain NOT_RUN. All existing held experiments,
 original failures and study custody boundaries remain unchanged.
+
+Current download scope, 28 December 2026: bundles containing excluded standalone external materials were withdrawn whole. The original hashes and results remain; complete original replay is blocked where a withdrawn input is required. This notice does not regrade or rewrite a frozen source bundle.
