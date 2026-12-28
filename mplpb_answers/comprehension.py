@@ -77,9 +77,9 @@ def verify(root, gate, intent, max_passages, max_chars, profile):
         positive = [r for r in values if r['polarity'] == 'positive']
         descriptions = []
         for r in values:
-            label = ('denied' if r['polarity'] == 'negative' else r['modality'])
+            label = r['modality'] + ('; negative' if r['polarity'] == 'negative' else '')
             details = [label]
-            if r.get('source_qualification'): details.append(r['source_qualification'])
+            if r.get('source_qualification') and r['source_qualification'] != r['modality']: details.append(r['source_qualification'])
             if r['date']: details.append('date: '+r['date'])
             if r['reporter']: details.append('attributed to: '+r['reporter'])
             if r['declared_count'] is not None:

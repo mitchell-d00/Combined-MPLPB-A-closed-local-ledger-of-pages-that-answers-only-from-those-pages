@@ -1,6 +1,6 @@
 # Combined MPLPB / Nabu
 
-[Source-attributed reading comprehension](docs/READING_COMPREHENSION.md): a bounded native class for observation versus habitation questions, with aliases, adjacent references, uncertainty and counts kept separate. [Retained development evidence](evaluation/reading-comprehension-01/REPORT.md).
+[Source-attributed reading comprehension](docs/READING_COMPREHENSION.md): a bounded native class for observation versus habitation questions, with aliases, adjacent references, uncertainty and counts kept separate. [Retained development evidence](evaluation/reading-comprehension-01/QUALIFICATION_02.md).
 
 Last reviewed: 2026-12-28.
 

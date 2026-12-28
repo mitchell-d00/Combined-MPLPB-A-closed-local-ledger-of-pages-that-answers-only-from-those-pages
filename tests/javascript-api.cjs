@@ -272,6 +272,25 @@ async function tests(){
  assert.match(success(await api.readPage(importedPages[0].path,{corpus:collection.corpus})).text,/supplied text/);
  // A supplied title and bytes do not become a strict supported answer.
  assert.notEqual(success(await api.query('Local fixture',{corpus:collection.corpus})).reader.kind,'return');
+ // The public client carries typed comprehension and its source citations.
+ const reading=success(await api.createCollection('Reading inventory'));
+ success(await api.importSource({corpus:reading.corpus,title:'Field inventory',url:'https://example.org/reading',
+  text:'Shore Walker was seen near Reed Lake on 2026-02-03 twice.\nShore Walker may live in Pine Marsh.'}));
+ for(const [question,relation,location] of [
+  ['Where has Shore Walker been seen?','observation','Reed Lake'],
+  ['Where does Shore Walker live?','habitation','Pine Marsh']]){
+  const read=success(await api.query(question,{corpus:reading.corpus,profile:'internal'})).reader;
+  assert.equal(read.answer_supported,true);
+  assert.equal(read.answer_contract.reading_comprehension.relation,relation);
+  assert.equal(read.answer_contract.reading_comprehension.assertions[0].location,location);
+  const assertion=read.answer_contract.reading_comprehension.assertions[0];
+  if(relation==='observation'){
+   assert.equal(assertion.declared_count,2);
+   assert.equal(assertion.spatial_relation,'near');
+  }else assert.equal(assertion.modality,'possible');
+  assert.equal(read.answer_contract.reading_comprehension.independent_event_count,null);
+  assert.match(read.citation,/@sha256:/);
+ }
  success(await api.resetChat(session));assert.equal((await api.resumeChat(session)).ok,false);
  assert.equal(success(await api.listPages({corpus:collection.corpus})).pages.length,1);
  success(await api.query(q,{corpus:'logic'})); // queue survives errors

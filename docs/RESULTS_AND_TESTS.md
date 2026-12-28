@@ -1,6 +1,6 @@
 # Results and their tests
 
-[Reading comprehension round 01](../evaluation/reading-comprehension-01/REPORT.md): frozen 124 constructed question/source combinations; original 36/124, first candidate 80/124 and repaired 124/124 retained separately. Observation versus habitation, uncertainty, attribution, aliases, adjacent references and conservative counts. This is visible native development evidence with zero new model calls, not a replacement grade for prior stress sets.
+[Reading comprehension round 01](../evaluation/reading-comprehension-01/REPORT.md): frozen 124 constructed question/source combinations; original 36/124, first candidate 80/124 and repaired 124/124 retained separately. Observation versus habitation, uncertainty, attribution, aliases, adjacent references and conservative counts. The [revision-02 addendum](../evaluation/reading-comprehension-01/QUALIFICATION_02.md) retains later modality/count/client-citation findings and 108 focused tests. This is visible native development evidence with zero new model calls, not a replacement grade for prior stress sets.
 
 [Completed workspace continuity and cleanup](https://github.com/mitchell-d00/Al-Betty-and-the-Outside/blob/bf28d1dd68e4ce85bb92f768b13ad011b1715855/docs/testing/workspace-continuity-20261221/README.md): four published duplicate worktrees removed after byte/status checks; 3,901,771,776 bytes more volume space and counts for 869 workspace paths. This is a continuing-chat operating case with context and records available together; it is separate from the native matrix and matched AI comparisons.
 
@@ -392,7 +392,7 @@ Targeted recovery update (2026-11-16): the [source-linked recovery study](PROSE_
 
 ## Documentary scope — 2026-11-16
 
-The [scope repair protocol](DOCUMENTARY_SCOPE.md) links 24 new adversarial tests and unchanged original-record comparisons. [Terminal results](../evaluation/documentary-scope/RESULTS.md) retain 1,035 passing archive tests, baseline comparisons, source-linked failures, cost measurements and blank independent review packets. Native support remains 0/14 and 0/8; candidate counts are not accuracy scores. Independent semantic review and unseen evaluation are NOT RUN. The [refusal diagnosis](../evaluation/documentary-scope/REFUSAL_ANALYSIS.md) specifies the missing verification/composition layer.
+The [scope repair protocol](DOCUMENTARY_SCOPE.md) links 25 new adversarial tests and unchanged original-record comparisons. [Terminal results](../evaluation/documentary-scope/RESULTS.md) retain 1,035 passing archive tests, baseline comparisons, source-linked failures, cost measurements and blank independent review packets. Native support remains 0/14 and 0/8; candidate counts are not accuracy scores. Independent semantic review and unseen evaluation are NOT RUN. The [refusal diagnosis](../evaluation/documentary-scope/REFUSAL_ANALYSIS.md) specifies the missing verification/composition layer.
 
 ## Checked documentary assertions — 2026-11-16
 

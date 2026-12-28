@@ -4,8 +4,8 @@ Last reviewed: 2026-12-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `5e802e974b30f9e7ed91c3d47c72cbb8c5838b83` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `e73eccfe7cdf2429d7573dd966fe3f490dee7f6721061eec4e85bbcd10b027c6`.
+Base commit: `a7bcc20e10e876ff9a0d032fc070a5420b6a0999` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `cc88853275fcd8627eb6dccfd13eb198414aef062950a6d6841430b505bb2338`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -25,16 +25,19 @@ Yes let’s do that can we ?
 
 ### Validation recorded
 
-- 124 public cases and native baseline frozen before engine edits; baseline 36/124, first candidate 80/124, repaired/final 124/124 retained separately.
-- 104 focused tests passed, including 21 new regressions and overlapping frozen-matrix replay. Two real native CLI queries returned source observations and possible habitation separately.
-- First engine failures, driver import/ID errors and sparse setup gap retained beside corrections. Entire source checkout materialized before handoff/archive generation.
+- 124 cases and baseline frozen before engine edits; original36/124, first80/124 and successive124/124 outputs retained with unchanged inputs.
+- Final108 focused Python tests passed, including25 new regressions and overlapping124-case replay. Typed observation/habitation CLI smoke and two new public JavaScript/native-bridge queries checked source count, spatial relation, possible status, unknown independent event total and citations.
+- Later probes caught possible-negation rendering, reported-versus-presumed classification and malformed count parsing; repaired without changing the old matrix. Client test caught top-level citations overwritten by the empty legacy owner; general composition adapter repair verified. Earlier outputs retained.
+- Existing UI-script, browser transport and crawler checks passed. First restricted JavaScript subprocess failed; permitted-process rerun passed. Sparse/full source setup issues and first driver errors retained.
+- Complete source ZIP for a7bcc20e10e876ff9a0d032fc070a5420b6a0999 passed CRC but extraction ran out of Cloud workspace space. Only the task-generated partial extraction and reproducible archive were removed; source/evidence retained. The old broad checkout test was interrupted after additional native defects were found; no full-suite pass is claimed.
+- An additional source-diagnostic probe exposed an over-budget unresolved quote. All unresolved witnesses now share the caller proof budget; the adverse output and prior unpublished build are retained.
 
 ### Limitations and blocked checks
 
 - Finite English clause/question families, literal Unicode subject/location names, one source-local alias or adjacent reference. Not general comprehension, translation, arbitrary coreference or independent evaluation.
 - Counts distinguish statements, source documents and source-stated counts. Independent real-world event count remains unknown; sightings do not prove habitation or identity.
 - Exact first failed intermediate source was not committed; its retained receipt/code hashes do not fully reproduce that intermediate. Baseline and final source pins remain separate.
-- Full artifact, wheel, browser/WebAssembly, hosted CI, merge and deployment checks are pending separate receipts; the current feature is not claimed live.
+- Final full archive/wheel/browser/WebAssembly, hosted exact-head full regression, merge and deployment require their own receipts. This feature is not claimed live from component checks.
 
 ### Next steps
 

@@ -176,6 +176,36 @@ class ReadingComprehension(unittest.TestCase):
         self.assertEqual(a['diagnostic']['code'], 'comprehension_scan_budget')
         self.assertFalse(a['claims'])
 
+    def test_possible_negative_preserves_uncertainty_in_text(self):
+        self.source('Shore Walker may not live in Cedar Pool.')
+        a = self.answer('Where does Shore Walker live?')
+        self.assertFalse(a['answer_supported'])
+        self.assertIn('possible', a['text'])
+        self.assertIn('negative', a['text'])
+        self.assertNotIn('denied', a['text'])
+
+    def test_reported_habitation_is_not_relabeled_presumed(self):
+        self.source('Shore Walker is reported to live in Cedar Pool.')
+        a = self.answer('Where does Shore Walker live?')
+        self.assertTrue(a['answer_supported'])
+        self.assertEqual(a['reading_comprehension']['assertions'][0]['modality'], 'reported')
+        self.assertNotIn('presumed', a['text'])
+        self.source('Shore Walker is REPORTED to live in Cedar Pool.', ident='B')
+        self.assertTrue(all(r['modality'] == 'reported' for r in self.answer('Where does Shore Walker live?')['reading_comprehension']['assertions']))
+
+    def test_repeated_counts_are_not_absorbed_into_location_names(self):
+        self.source('Shore Walker was seen at Cedar Pool twice once.')
+        a = self.answer()
+        self.assertFalse(a['answer_supported'])
+        self.assertFalse(a['claims'])
+
+    def test_unresolved_diagnostics_share_the_character_budget(self):
+        self.source('Shore Walker was seen somewhere '+('beyond the uncharted boundary '*50)+'.')
+        a = self.answer(max_chars=1000)
+        self.assertEqual(a['diagnostic']['code'], 'reader_budget_exceeded')
+        self.assertFalse(a['claims'])
+        self.assertNotIn('reading_comprehension', a)
+
 
 if __name__ == '__main__':
     unittest.main()

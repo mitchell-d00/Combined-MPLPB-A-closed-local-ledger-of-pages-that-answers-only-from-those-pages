@@ -14,7 +14,7 @@ from .comprehension import NAME, request
 
 MAX_RECORDS = 64
 MAX_CHARS = 192000
-_BAD_NAME = re.compile(r'\b(?:and|or|if|unless|not|never|before|after|only|except|because|when|where|with|without|was|were|is|are|that|reported|seen|habitat|maybe|perhaps|possibly|probably|presumably|uncertain|unknown|unconfirmed|no)\b', re.I)
+_BAD_NAME = re.compile(r'\b(?:and|or|if|unless|not|never|before|after|only|except|because|when|where|with|without|was|were|is|are|that|reported|seen|habitat|maybe|perhaps|possibly|probably|presumably|uncertain|unknown|unconfirmed|no|once|twice|times|reportedly|allegedly)\b', re.I)
 _RELATED = re.compile(r'\b(?:seen|sighted|observed|spotted|sightings?|habitats?|live[sd]?|resid(?:e[sd]?|ence)|dwell[st]?)\b', re.I)
 
 
@@ -58,7 +58,7 @@ def clause(text):
         ('observation', 'reported', rf'A sighting of (?P<subject>{NAME}?) was reported (?P<preposition>at|in|near) (?P<tail>.+)'),
         ('habitation', 'asserted', rf'(?P<subject>{NAME}?) (?:(?P<negative>does not |did not |do not )?(?:live|reside|dwell)|lives|resides|dwells) (?P<preposition>at|in|near) (?P<tail>.+)'),
         ('habitation', 'possible', rf'(?P<subject>{NAME}?) (?:may|might|could) (?P<negative>not )?(?:live|reside|dwell) (?P<preposition>at|in|near) (?P<tail>.+)'),
-        ('habitation', 'presumed', rf'(?P<subject>{NAME}?) is (?:thought|believed|presumed|reported) to (?P<negative>not )?(?:live|reside|dwell) (?P<preposition>at|in|near) (?P<tail>.+)'),
+        ('habitation', 'presumed', rf'(?P<subject>{NAME}?) is (?P<qualification>thought|believed|presumed|reported) to (?P<negative>not )?(?:live|reside|dwell) (?P<preposition>at|in|near) (?P<tail>.+)'),
     ]
     patterns.sort(key=lambda row: {'possible': 0, 'presumed': 1, 'reported': 2, 'asserted': 3}[row[1]])
     noun = re.fullmatch(rf"(?:The (?P<mod>possible |presumed |reported )?(?P<kind>habitat|residence) of (?P<subject>{NAME}?)|(?P<possessive>{NAME}?)[’']s (?P<pkind>habitat|residence)) is (?P<tail>.+)", q, re.I)
@@ -80,6 +80,8 @@ def clause(text):
         if fields.get('reporter'):
             if reporter or not _name(fields['reporter']): return None
             reporter = fields['reporter']
+        if relation == 'habitation' and (fields.get('qualification') or '').casefold() == 'reported':
+            modality = 'reported'
         return {'subject': fields['subject'], 'relation': relation, 'modality': modality,
             'polarity': 'negative' if fields.get('negative') else 'positive',
             'spatial_relation': fields['preposition'].lower(), 'location': location,
@@ -152,6 +154,9 @@ def check(root, gate, plan, max_passages, max_chars, profile):
     # Budget the entire proof, including alias/reference witnesses and negatives.
     spans = {(c['path'], c['hash'], c['body_start'], c['body_end']): c
              for a in assertions for c in a['citations']}
+    # Unresolved diagnostics also carry source text; they cannot bypass the
+    # caller's proof budget merely because they are not affirmative claims.
+    spans.update({(c['path'], c['hash'], c['body_start'], c['body_end']): c for c in unresolved})
     if len(spans) > max_passages or sum(len(c['quote']) for c in spans.values()) > max_chars:
         return 'reader_budget_exceeded', [], []
     final = G.gather(root, gate.question, profile, all_eligible=True)

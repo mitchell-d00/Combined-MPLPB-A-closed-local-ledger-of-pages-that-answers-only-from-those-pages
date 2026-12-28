@@ -87,7 +87,8 @@ exhaustive real-world census.
 
 ## Retained evidence
 
-[Round report](../evaluation/reading-comprehension-01/REPORT.md) ·
+[Latest repairs and qualification](../evaluation/reading-comprehension-01/QUALIFICATION_02.md) ·
+[Original round report](../evaluation/reading-comprehension-01/REPORT.md) ·
 [Frozen fixtures](../evaluation/reading-comprehension-01/CASES.json) ·
 [Regression tests](../tests/test_reading_comprehension.py).
 

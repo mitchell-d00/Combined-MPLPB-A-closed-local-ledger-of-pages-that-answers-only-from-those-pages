@@ -331,7 +331,12 @@ class App:
             reader = result.legacy()
         else:
             raise ValueError('Unknown query mode')
-        if reader.get('answer_contract',{}).get('question_normalization',{}).get('version') == 'declared-conversation-rewrite-v1':
+        # A checked multi-source answer need not have one legacy owner record.
+        # Keep its contract-derived citations rather than replace them with an
+        # empty legacy citation. This applies to supported composition generally.
+        contract_citation = (reader.get('answer_supported') and answer.record is None
+                             and reader.get('answer_contract', {}).get('claims'))
+        if (contract_citation or reader.get('answer_contract',{}).get('question_normalization',{}).get('version') == 'declared-conversation-rewrite-v1'):
             reader['citation'] = reader.get('citation','') if reader.get('answer_supported') else ''
         else:
             reader['citation'] = answer.citation() if reader.get('answer_supported', data.get('mode') == 'candidates') else ''
