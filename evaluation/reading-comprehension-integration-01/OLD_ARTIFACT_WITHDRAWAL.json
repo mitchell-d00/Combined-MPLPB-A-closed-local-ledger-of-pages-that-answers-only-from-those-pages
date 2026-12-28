@@ -1,0 +1,52 @@
+{
+  "observed_at_utc": "2026-12-28T18:39:53.111843+00:00",
+  "artifact_id": 18075013186,
+  "run_id": 52352876700,
+  "old_head": "4c7122dc00f88b7d93e538d54bd65b09fbce77ba",
+  "artifact_name": "mplpb-tested-repository-zip-52352876700",
+  "github_reported_artifact_digest": "sha256:e338ca0bfdef41eb76e67d8462b1c4850bd09dc9725d6efec564cc8d1be4f530",
+  "tested_inner_source_zip_sha256": "5b313f69c34c12b64f2ead5d0a54b0d1accdc3be9defcfc3e64784e0d68ea351",
+  "reason": "Old-base full source artifact reintroduced bundles already withdrawn under author-directed hosting scope. Withdraw only that downloadable artifact; preserve run logs, outcomes, receipts, Git history and local originals.",
+  "policy": "docs/research/stress-revisit/HOSTING_SCOPE.json",
+  "originals": [
+    {
+      "path": "docs/papers/papers-and-evidence-2026-12-05.zip",
+      "sha256": "ee8b587e817e6ee41af7bf1feeb4332d72b9dbced31f4e97a30803795e066b2b",
+      "bytes": 37440927,
+      "retained_local_original": true,
+      "absent_from_integrated_tree": true
+    },
+    {
+      "path": "docs/papers/reproduction-set-2026-12-05/evidence/b-tests-paper-sources.zip",
+      "sha256": "1a9f4051f8a00c6926a33e5a9bc4668402d62203f4b602248a4b575fa0557749",
+      "bytes": 14467459,
+      "retained_local_original": true,
+      "absent_from_integrated_tree": true
+    },
+    {
+      "path": "papers/externalizing-critical-pressure-2026-12-14/Externalizing_Critical_Pressure_paper_and_sources.zip",
+      "sha256": "bc897e2997a0a2bcb57509cccad1d3df8a130a579d1f746e799db925e6c06a0f",
+      "bytes": 3488291,
+      "retained_local_original": true,
+      "absent_from_integrated_tree": true
+    },
+    {
+      "path": "papers/nabu-map-first-run-2026-12-09/paper-and-evidence.zip",
+      "sha256": "871eb1f70b8cf6ad8065a8e6a5707427c2c10b7fa8aa85fd04a8a9befbe9fcf5",
+      "bytes": 14475460,
+      "retained_local_original": true,
+      "absent_from_integrated_tree": true
+    },
+    {
+      "path": "papers/nabu-map-first-run-2026-12-09/t3-status-sandbox-evidence.zip",
+      "sha256": "2d3700d8eaebfdb958da34265ee847e4202addacb40b42ed7d34b08d2b8627e9",
+      "bytes": 13724083,
+      "retained_local_original": true,
+      "absent_from_integrated_tree": true
+    }
+  ],
+  "status": "WITHDRAWN_AND_API_ABSENCE_CONFIRMED",
+  "withdrawal_confirmed_at_utc": "2026-12-28T18:42:04.788961+00:00",
+  "remaining_run_artifact_ids_after_delete": [],
+  "scope": "Only the old full-source downloadable CI artifact was withdrawn. Test logs, run outcome, exact source/receipt hashes, native artifacts, Git history and local original bundle bytes are retained. The old source ZIP is no longer a public replay input."
+}

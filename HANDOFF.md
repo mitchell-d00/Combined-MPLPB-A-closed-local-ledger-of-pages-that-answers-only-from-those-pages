@@ -4,8 +4,8 @@ Last reviewed: 2026-12-28.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `4c7122dc00f88b7d93e538d54bd65b09fbce77ba` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `04115e599e24386615c2259de047a33955b9c7afb57a2e73fbd6254cb21037b7`.
+Base commit: `9c285d29a7b3ec6ca9e018b5818b08a879cfc278` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `d6624f61d824c0d5526ff3af5cfc7052b521ce49c0a18738223dc8037286075f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -36,6 +36,7 @@ And continue the language rules tests so we can do a single merge once we finish
 - Round02 inputs/baseline/grader committed before v2 edits: baseline84/196, first and repaired196/196; nine later adverse failure classes retained and repaired in staged probes. 114 focused Python tests (41 comprehension methods, overlapping124+196 matrices), JavaScript/native bridge including four new projections, UI-script, transport and crawler passed. First incorrect test-module command retained. Generator omitted from initial commit; later byte-identical regeneration and custody limitation retained.
 - Original4c7122dc00f88b7d93e538d54bd65b09fbce77ba passed exact-head archive/native/browser qualification. Full checkout and extracted ZIP each ran2152 with1skip; minimum3.8 ran2152 with3skips. ArchiveSHA2565b313f69c34c12b64f2ead5d0a54b0d1accdc3be9defcfc3e64784e0d68ea351. These results qualify the older-base candidate, not the newly integrated tree.
 - First integrated replays196/196 and124/124 with unchanged inputs;51 focused integration tests and broader127 native/ancestry tests passed. All five main source-framing files retained byte for byte. The new API-backed ancestry preflight actually rejects old4c as15commits behind. Integrated exact-head release jobs have not yet run.
+- Hosting correction: old4c full-source CI artifact18075013186 reintroduced five already-withdrawn bundles. Their exact local originals were hash-checked, then only that downloadable artifact was withdrawn and APIabsence verified. Logs/outcomes/source hashes/native artifacts/Git history remain. New custody wrapper preserves the first integration component unchanged.
 
 ### Limitations and blocked checks
 

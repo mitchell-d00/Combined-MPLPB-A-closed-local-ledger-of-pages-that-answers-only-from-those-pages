@@ -20,7 +20,7 @@ Last reviewed: 2026-12-28.
 
 ## Language integration correction · candidate, 28 December 2026
 
-The [integration record](../evaluation/reading-comprehension-integration-01/REPORT.md) retains a coordinator ancestry error: the qualified language branch lacked current main. Current main’s framing repairs and hosting restrictions are now preserved alongside the language feature. An API-backed ancestry preflight rejects stale candidates before expensive qualification. Both unchanged matrices and127 focused checks pass; integrated exact-head archive/browser qualification is pending. Earlier green receipts remain attached to the old head.
+The [integration record](../evaluation/reading-comprehension-integration-01/REPORT.md) retains a coordinator ancestry error: the qualified language branch lacked current main. Current main’s framing repairs and hosting restrictions are now preserved alongside the language feature. An API-backed ancestry preflight rejects stale candidates before expensive qualification. Both unchanged matrices and127 focused checks pass; integrated exact-head archive/browser qualification is pending. Earlier green receipts remain attached to the old head. Its full-source CI download was withdrawn because it reintroduced already-withdrawn bundles; test logs, hashes and local originals are retained in the custody addendum.
 
 ## Bounded reading rules · candidate, 28 December 2026
 
