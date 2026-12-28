@@ -4,6 +4,33 @@
   "meaning": "Links establish retained test and reproduction coverage. Scores retain their original dates, scope and runtime pins. The clean Thoth release reuses frozen evidence for identical reader bytes.",
   "families": [
     {
+      "family": "dpercent-revisit-01",
+      "artifacts": "evaluation/dpercent-revisit-01",
+      "tests": [
+        "tests/test_dpercent.py",
+        "tests/test_dpercent_expanded.py",
+        "tests/test_dpercent_weaknesses.py"
+      ],
+      "runners": [
+        "tools/dpercent.py",
+        "tools/dpercent_weakness_batch.py",
+        "tools/dpercent_weakness_audit.py",
+        "evaluation/dpercent-revisit-01/VERIFY_EVIDENCE.py"
+      ],
+      "reports": [
+        "evaluation/dpercent-revisit-01/REPORT.md",
+        "evaluation/dpercent-revisit-01/SUMMARY.json",
+        "evaluation/dpercent-revisit-01/PACKET_RECEIPT.json"
+      ],
+      "scope": "Original exposed developer-authored packets on current native805b; same original keys where available, common-host baseline rescore, original grades and failures retained. No native edits or independent/whole-package claim.",
+      "measurement_status": "5096/5096 completed. Known-weakness:767/1262 exact matches,120supported/unscored,375misses;2834/2834refusals;657old matches retained;37old graph limits and156894spans unchanged. Expanded:275source-supported positives,580refusals; original key unavailable. V1 revalidates189old+21compound; full legacy snapshot and supplemental0/21certificate checks remain failed with posthoc diagnosis. Native/model/source boundaries and MIT license pins retained.",
+      "responsible_department": "testing-evaluation",
+      "implementation_departments": [
+        "reader",
+        "ledger"
+      ]
+    },
+    {
       "family": "question-framing-01",
       "artifacts": "evaluation/question-framing-01",
       "tests": [

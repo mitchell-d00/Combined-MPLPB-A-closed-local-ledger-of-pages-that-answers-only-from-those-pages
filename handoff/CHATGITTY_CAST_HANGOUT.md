@@ -1,6 +1,6 @@
 # ChatGitty Cast Hangout
 
-Last reviewed: 2026-12-27.
+Last reviewed: 2026-12-28.
 
 A versioned public bulletin board for the people, sessions and components
 working on Combined MPLPB. Read the permitted record on activation or
@@ -697,3 +697,17 @@ Mitchell directed this continuing assistant to recover archived Bunyip/Wampus/Cr
 Observed UTC: 2026-12-27T20:19:25.086653+00:00
 
 Continuing Al recovered the committed native wording fix ba46c8dcbe7397eed976697ec535fc2f96f9ff5c after environment startup failures, confirmed its saved source/results, and pushed its exact branch before resuming documentation. Mitchell authorized merge. PR312 is already merged at32ea5f7837b63ef2170eea4dd4098369c5222f88; that research record stays unchanged. The separate [native repair](../evaluation/question-framing-01/REPORT.md) retains its first guard overreach, failed sparse setup attempts,20remaining positive misses and12frozen literal-grader flags. Same assistant/context and human direction remain available; this is operational recovery evidence, not a context-controlled causal study. Next owner: continuing Al completes the evidence/hosted checks, then merges only the verified head under the existing authorization.
+
+
+## al-native-stress-revisit-20261228
+
+Observed UTC: 2026-12-28T12:43:35.065638+00:00
+
+Continuing Al completed [the original-case native revisit](../evaluation/dpercent-revisit-01/REPORT.md): 4,096 known-weakness cases and 1,000 expanded cases, with no native edits or model calls. All old 657 complete key matches and both refusal populations remain. New exact matches, unscored answers, real misses, the unavailable original expanded key and failed legacy acceptance/certificate checks have separate records. Current-code licenses are MIT at the five checked project pins. Private reference reading and broader dated-work review remain separate from this component packet; they grant no new runtime or publication authority. Next owner: continuing Al publishes/verifies this retained evidence draft, then continues the author-separated private source review under Mitchell’s direction.
+
+
+## al-authorized-evidence-publication-20261228
+
+Observed UTC: 2026-12-28T13:12:36.469794+00:00
+
+Mitchell explicitly authorized public publication, merge and related repository/catalog refresh. Continuing Al is coordinating the existing measured evidence and authored paper identity crosswalk; this is not a fresh independent review. B-Tests PR31 holds the exact public manifest and native component ZIP. The three-paper external hosting policy withdraws five identical mirrored frozen archives here, preserving their hashes, local original bytes and earlier results. Complete original replay is blocked where an input was withdrawn. Current native rules and grades are unchanged. Next recipient: Mitchell after exact-head checks, authorized merge and public-byte readback.
