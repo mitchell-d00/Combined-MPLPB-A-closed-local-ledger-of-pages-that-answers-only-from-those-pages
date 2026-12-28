@@ -18,7 +18,9 @@ def run(cases_path):
    if 'kind' in e and a['kind']!=e['kind']:issues.append('kind')
    if e.get('supported'):
     if detail.get('relation')!=e.get('relation'):issues.append('relation')
-    if sorted({r['location'] for r in assertions if r['polarity']=='positive'})!=sorted(e['locations']):issues.append('locations')
+    if 'locations' in e and sorted({r['location'] for r in assertions if r['polarity']=='positive'})!=sorted(e['locations']):issues.append('locations')
+    if 'projection' in e and detail.get('projection')!=e['projection']:issues.append('projection')
+    if 'values' in e and sorted(detail.get('projection_values',[]))!=sorted(e['values']):issues.append('projection_values')
     if 'modality' in e and sorted({r['modality'] for r in assertions})!=sorted(e['modality']):issues.append('modality')
     if 'declared_count' in e and e['declared_count'] not in [r['declared_count'] for r in assertions]:issues.append('declared_count')
     for k in ['distinct_statements','source_documents']:

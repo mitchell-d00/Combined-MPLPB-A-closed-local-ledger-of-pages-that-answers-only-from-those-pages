@@ -1,0 +1,3138 @@
+{
+  "schema": "reading-comprehension-language-fixtures-v1",
+  "scope": "Visible constructed language-class development cases; not real observations or new independent participants. Observers/reporters/dates/counts are separate roles, and unsupported scope remains explicit.",
+  "cases": [
+    {
+      "id": "lang-001",
+      "family": "active_observers",
+      "subject": "Bunyip",
+      "sources": [
+        "Mira Vale saw Bunyip at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who saw Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-002",
+      "family": "active_reporters",
+      "subject": "Bunyip",
+      "sources": [
+        "Mira Vale saw Bunyip at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who reported seeing Bunyip?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-003",
+      "family": "active_dates",
+      "subject": "Bunyip",
+      "sources": [
+        "Mira Vale saw Bunyip at Reed Pool on 2026-02-03."
+      ],
+      "question": "When was Bunyip seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-004",
+      "family": "active_locations",
+      "subject": "Bunyip",
+      "sources": [
+        "Mira Vale saw Bunyip at Reed Pool on 2026-02-03."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-005",
+      "family": "active_count_total",
+      "subject": "Bunyip",
+      "sources": [
+        "Mira Vale saw Bunyip at Reed Pool on 2026-02-03."
+      ],
+      "question": "How many times has Bunyip been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-006",
+      "family": "passive_observers",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "Who saw Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-007",
+      "family": "passive_reporters",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "Who reported seeing Bunyip?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-008",
+      "family": "passive_dates",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "When was Bunyip seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-009",
+      "family": "passive_locations",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-010",
+      "family": "passive_count_total",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "How many times has Bunyip been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-011",
+      "family": "reported_other_observers",
+      "subject": "Bunyip",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Bunyip at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who saw Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-012",
+      "family": "reported_other_reporters",
+      "subject": "Bunyip",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Bunyip at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who reported seeing Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "reporters",
+        "values": [
+          "Iris Bell"
+        ]
+      }
+    },
+    {
+      "id": "lang-013",
+      "family": "reported_other_dates",
+      "subject": "Bunyip",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Bunyip at Reed Pool on 2026-02-03."
+      ],
+      "question": "When was Bunyip seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-014",
+      "family": "reported_other_locations",
+      "subject": "Bunyip",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Bunyip at Reed Pool on 2026-02-03."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-015",
+      "family": "reported_other_count_total",
+      "subject": "Bunyip",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Bunyip at Reed Pool on 2026-02-03."
+      ],
+      "question": "How many times has Bunyip been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-016",
+      "family": "reported_self_observers",
+      "subject": "Bunyip",
+      "sources": [
+        "Iris Bell reported seeing Bunyip at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "Who saw Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Iris Bell"
+        ]
+      }
+    },
+    {
+      "id": "lang-017",
+      "family": "reported_self_reporters",
+      "subject": "Bunyip",
+      "sources": [
+        "Iris Bell reported seeing Bunyip at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "Who reported seeing Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "reporters",
+        "values": [
+          "Iris Bell"
+        ]
+      }
+    },
+    {
+      "id": "lang-018",
+      "family": "reported_self_dates",
+      "subject": "Bunyip",
+      "sources": [
+        "Iris Bell reported seeing Bunyip at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "When was Bunyip seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-019",
+      "family": "reported_self_locations",
+      "subject": "Bunyip",
+      "sources": [
+        "Iris Bell reported seeing Bunyip at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-020",
+      "family": "reported_self_count_total",
+      "subject": "Bunyip",
+      "sources": [
+        "Iris Bell reported seeing Bunyip at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "How many times has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "count_total",
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "lang-021",
+      "family": "count_only_observers",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool twice."
+      ],
+      "question": "Who saw Bunyip?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "observers"
+      }
+    },
+    {
+      "id": "lang-022",
+      "family": "count_only_reporters",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool twice."
+      ],
+      "question": "Who reported seeing Bunyip?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-023",
+      "family": "count_only_dates",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool twice."
+      ],
+      "question": "When was Bunyip seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "dates"
+      }
+    },
+    {
+      "id": "lang-024",
+      "family": "count_only_locations",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool twice."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-025",
+      "family": "count_only_count_total",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool twice."
+      ],
+      "question": "How many times has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "count_total",
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "lang-026",
+      "family": "coordinated_places_observers",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "Who saw Bunyip?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "observers"
+      }
+    },
+    {
+      "id": "lang-027",
+      "family": "coordinated_places_reporters",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "Who reported seeing Bunyip?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-028",
+      "family": "coordinated_places_dates",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "When was Bunyip seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "dates"
+      }
+    },
+    {
+      "id": "lang-029",
+      "family": "coordinated_places_locations",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "Where has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool",
+          "Pine Marsh"
+        ]
+      }
+    },
+    {
+      "id": "lang-030",
+      "family": "coordinated_places_count_total",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "How many times has Bunyip been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-031",
+      "family": "habitation_wording",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip inhabits Pine Marsh."
+      ],
+      "question": "Where does Bunyip live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "lang-032",
+      "family": "habitation_wording",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip inhabits Pine Marsh."
+      ],
+      "question": "What is the habitat of Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "lang-033",
+      "family": "habitation_wording",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip is said to live in Pine Marsh."
+      ],
+      "question": "Where does Bunyip live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "lang-034",
+      "family": "habitation_wording",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip is said to live in Pine Marsh."
+      ],
+      "question": "What is the habitat of Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "lang-035",
+      "family": "habitation_wording",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip may live in Pine Marsh and near Reed Pool."
+      ],
+      "question": "Where does Bunyip live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh",
+          "Reed Pool"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "lang-036",
+      "family": "habitation_wording",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip may live in Pine Marsh and near Reed Pool."
+      ],
+      "question": "What is the habitat of Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh",
+          "Reed Pool"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "lang-037",
+      "family": "outer_report_negation",
+      "subject": "Bunyip",
+      "sources": [
+        "Iris Bell did not report that Mira Vale saw Bunyip at Reed Pool."
+      ],
+      "question": "Who reported seeing Bunyip?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-038",
+      "family": "inner_observation_negation",
+      "subject": "Bunyip",
+      "sources": [
+        "Iris Bell reported that Mira Vale did not see Bunyip at Reed Pool."
+      ],
+      "question": "Who saw Bunyip?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-039",
+      "family": "publication_is_not_observation_date",
+      "subject": "Bunyip",
+      "sources": [
+        "Published on 2030-04-05. Bunyip was seen at Reed Pool."
+      ],
+      "question": "When was Bunyip seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-040",
+      "family": "authorship_is_not_observer",
+      "subject": "Bunyip",
+      "sources": [
+        "Written by Mira Vale. Bunyip was seen at Reed Pool."
+      ],
+      "question": "Who saw Bunyip?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-041",
+      "family": "approximate_not_exact_count",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool about three times."
+      ],
+      "question": "How many times has Bunyip been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-042",
+      "family": "qualified_place_coordination",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool and near Pine Marsh twice."
+      ],
+      "question": "How many times has Bunyip been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-043",
+      "family": "extra_question_condition",
+      "subject": "Bunyip",
+      "sources": [
+        "Mira Vale saw Bunyip at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who saw Bunyip before 1800?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-044",
+      "family": "unproven_independence",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool twice."
+      ],
+      "question": "How many independent sightings of Bunyip are established?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-045",
+      "family": "overlapping_counts_no_sum",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool twice.",
+        "Bunyip was seen at Pine Marsh 3 times."
+      ],
+      "question": "How many times has Bunyip been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-046",
+      "family": "count_inventory",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool twice.",
+        "Bunyip was seen at Pine Marsh 3 times."
+      ],
+      "question": "List reported counts for Bunyip by location.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "counts",
+        "values": [
+          2,
+          3
+        ],
+        "locations": [
+          "Reed Pool",
+          "Pine Marsh"
+        ]
+      }
+    },
+    {
+      "id": "lang-047",
+      "family": "spelled_count",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen at Reed Pool three times."
+      ],
+      "question": "How many times has Bunyip been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "count_total",
+        "values": [
+          3
+        ],
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-048",
+      "family": "observer_paraphrase",
+      "subject": "Bunyip",
+      "sources": [
+        "Mira Vale spotted Bunyip at Reed Pool."
+      ],
+      "question": "Who observed Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-049",
+      "family": "passive_agent_before_place",
+      "subject": "Bunyip",
+      "sources": [
+        "Bunyip was seen by Mira Vale at Reed Pool."
+      ],
+      "question": "Who saw Bunyip?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-050",
+      "family": "active_observers",
+      "subject": "Wompus cat",
+      "sources": [
+        "Mira Vale saw Wompus cat at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who saw Wompus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-051",
+      "family": "active_reporters",
+      "subject": "Wompus cat",
+      "sources": [
+        "Mira Vale saw Wompus cat at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who reported seeing Wompus cat?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-052",
+      "family": "active_dates",
+      "subject": "Wompus cat",
+      "sources": [
+        "Mira Vale saw Wompus cat at Reed Pool on 2026-02-03."
+      ],
+      "question": "When was Wompus cat seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-053",
+      "family": "active_locations",
+      "subject": "Wompus cat",
+      "sources": [
+        "Mira Vale saw Wompus cat at Reed Pool on 2026-02-03."
+      ],
+      "question": "Where has Wompus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-054",
+      "family": "active_count_total",
+      "subject": "Wompus cat",
+      "sources": [
+        "Mira Vale saw Wompus cat at Reed Pool on 2026-02-03."
+      ],
+      "question": "How many times has Wompus cat been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-055",
+      "family": "passive_observers",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "Who saw Wompus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-056",
+      "family": "passive_reporters",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "Who reported seeing Wompus cat?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-057",
+      "family": "passive_dates",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "When was Wompus cat seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-058",
+      "family": "passive_locations",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "Where has Wompus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-059",
+      "family": "passive_count_total",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "How many times has Wompus cat been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-060",
+      "family": "reported_other_observers",
+      "subject": "Wompus cat",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Wompus cat at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who saw Wompus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-061",
+      "family": "reported_other_reporters",
+      "subject": "Wompus cat",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Wompus cat at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who reported seeing Wompus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "reporters",
+        "values": [
+          "Iris Bell"
+        ]
+      }
+    },
+    {
+      "id": "lang-062",
+      "family": "reported_other_dates",
+      "subject": "Wompus cat",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Wompus cat at Reed Pool on 2026-02-03."
+      ],
+      "question": "When was Wompus cat seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-063",
+      "family": "reported_other_locations",
+      "subject": "Wompus cat",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Wompus cat at Reed Pool on 2026-02-03."
+      ],
+      "question": "Where has Wompus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-064",
+      "family": "reported_other_count_total",
+      "subject": "Wompus cat",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Wompus cat at Reed Pool on 2026-02-03."
+      ],
+      "question": "How many times has Wompus cat been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-065",
+      "family": "reported_self_observers",
+      "subject": "Wompus cat",
+      "sources": [
+        "Iris Bell reported seeing Wompus cat at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "Who saw Wompus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Iris Bell"
+        ]
+      }
+    },
+    {
+      "id": "lang-066",
+      "family": "reported_self_reporters",
+      "subject": "Wompus cat",
+      "sources": [
+        "Iris Bell reported seeing Wompus cat at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "Who reported seeing Wompus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "reporters",
+        "values": [
+          "Iris Bell"
+        ]
+      }
+    },
+    {
+      "id": "lang-067",
+      "family": "reported_self_dates",
+      "subject": "Wompus cat",
+      "sources": [
+        "Iris Bell reported seeing Wompus cat at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "When was Wompus cat seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-068",
+      "family": "reported_self_locations",
+      "subject": "Wompus cat",
+      "sources": [
+        "Iris Bell reported seeing Wompus cat at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "Where has Wompus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-069",
+      "family": "reported_self_count_total",
+      "subject": "Wompus cat",
+      "sources": [
+        "Iris Bell reported seeing Wompus cat at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "How many times has Wompus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "count_total",
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "lang-070",
+      "family": "count_only_observers",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool twice."
+      ],
+      "question": "Who saw Wompus cat?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "observers"
+      }
+    },
+    {
+      "id": "lang-071",
+      "family": "count_only_reporters",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool twice."
+      ],
+      "question": "Who reported seeing Wompus cat?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-072",
+      "family": "count_only_dates",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool twice."
+      ],
+      "question": "When was Wompus cat seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "dates"
+      }
+    },
+    {
+      "id": "lang-073",
+      "family": "count_only_locations",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool twice."
+      ],
+      "question": "Where has Wompus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-074",
+      "family": "count_only_count_total",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool twice."
+      ],
+      "question": "How many times has Wompus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "count_total",
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "lang-075",
+      "family": "coordinated_places_observers",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "Who saw Wompus cat?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "observers"
+      }
+    },
+    {
+      "id": "lang-076",
+      "family": "coordinated_places_reporters",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "Who reported seeing Wompus cat?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-077",
+      "family": "coordinated_places_dates",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "When was Wompus cat seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "dates"
+      }
+    },
+    {
+      "id": "lang-078",
+      "family": "coordinated_places_locations",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "Where has Wompus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool",
+          "Pine Marsh"
+        ]
+      }
+    },
+    {
+      "id": "lang-079",
+      "family": "coordinated_places_count_total",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "How many times has Wompus cat been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-080",
+      "family": "habitation_wording",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat inhabits Pine Marsh."
+      ],
+      "question": "Where does Wompus cat live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "lang-081",
+      "family": "habitation_wording",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat inhabits Pine Marsh."
+      ],
+      "question": "What is the habitat of Wompus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "lang-082",
+      "family": "habitation_wording",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat is said to live in Pine Marsh."
+      ],
+      "question": "Where does Wompus cat live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "lang-083",
+      "family": "habitation_wording",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat is said to live in Pine Marsh."
+      ],
+      "question": "What is the habitat of Wompus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "lang-084",
+      "family": "habitation_wording",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat may live in Pine Marsh and near Reed Pool."
+      ],
+      "question": "Where does Wompus cat live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh",
+          "Reed Pool"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "lang-085",
+      "family": "habitation_wording",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat may live in Pine Marsh and near Reed Pool."
+      ],
+      "question": "What is the habitat of Wompus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh",
+          "Reed Pool"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "lang-086",
+      "family": "outer_report_negation",
+      "subject": "Wompus cat",
+      "sources": [
+        "Iris Bell did not report that Mira Vale saw Wompus cat at Reed Pool."
+      ],
+      "question": "Who reported seeing Wompus cat?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-087",
+      "family": "inner_observation_negation",
+      "subject": "Wompus cat",
+      "sources": [
+        "Iris Bell reported that Mira Vale did not see Wompus cat at Reed Pool."
+      ],
+      "question": "Who saw Wompus cat?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-088",
+      "family": "publication_is_not_observation_date",
+      "subject": "Wompus cat",
+      "sources": [
+        "Published on 2030-04-05. Wompus cat was seen at Reed Pool."
+      ],
+      "question": "When was Wompus cat seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-089",
+      "family": "authorship_is_not_observer",
+      "subject": "Wompus cat",
+      "sources": [
+        "Written by Mira Vale. Wompus cat was seen at Reed Pool."
+      ],
+      "question": "Who saw Wompus cat?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-090",
+      "family": "approximate_not_exact_count",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool about three times."
+      ],
+      "question": "How many times has Wompus cat been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-091",
+      "family": "qualified_place_coordination",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool and near Pine Marsh twice."
+      ],
+      "question": "How many times has Wompus cat been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-092",
+      "family": "extra_question_condition",
+      "subject": "Wompus cat",
+      "sources": [
+        "Mira Vale saw Wompus cat at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who saw Wompus cat before 1800?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-093",
+      "family": "unproven_independence",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool twice."
+      ],
+      "question": "How many independent sightings of Wompus cat are established?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-094",
+      "family": "overlapping_counts_no_sum",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool twice.",
+        "Wompus cat was seen at Pine Marsh 3 times."
+      ],
+      "question": "How many times has Wompus cat been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-095",
+      "family": "count_inventory",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool twice.",
+        "Wompus cat was seen at Pine Marsh 3 times."
+      ],
+      "question": "List reported counts for Wompus cat by location.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "counts",
+        "values": [
+          2,
+          3
+        ],
+        "locations": [
+          "Reed Pool",
+          "Pine Marsh"
+        ]
+      }
+    },
+    {
+      "id": "lang-096",
+      "family": "spelled_count",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen at Reed Pool three times."
+      ],
+      "question": "How many times has Wompus cat been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "count_total",
+        "values": [
+          3
+        ],
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-097",
+      "family": "observer_paraphrase",
+      "subject": "Wompus cat",
+      "sources": [
+        "Mira Vale spotted Wompus cat at Reed Pool."
+      ],
+      "question": "Who observed Wompus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-098",
+      "family": "passive_agent_before_place",
+      "subject": "Wompus cat",
+      "sources": [
+        "Wompus cat was seen by Mira Vale at Reed Pool."
+      ],
+      "question": "Who saw Wompus cat?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-099",
+      "family": "active_observers",
+      "subject": "Copper heron",
+      "sources": [
+        "Mira Vale saw Copper heron at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who saw Copper heron?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-100",
+      "family": "active_reporters",
+      "subject": "Copper heron",
+      "sources": [
+        "Mira Vale saw Copper heron at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who reported seeing Copper heron?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-101",
+      "family": "active_dates",
+      "subject": "Copper heron",
+      "sources": [
+        "Mira Vale saw Copper heron at Reed Pool on 2026-02-03."
+      ],
+      "question": "When was Copper heron seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-102",
+      "family": "active_locations",
+      "subject": "Copper heron",
+      "sources": [
+        "Mira Vale saw Copper heron at Reed Pool on 2026-02-03."
+      ],
+      "question": "Where has Copper heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-103",
+      "family": "active_count_total",
+      "subject": "Copper heron",
+      "sources": [
+        "Mira Vale saw Copper heron at Reed Pool on 2026-02-03."
+      ],
+      "question": "How many times has Copper heron been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-104",
+      "family": "passive_observers",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "Who saw Copper heron?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-105",
+      "family": "passive_reporters",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "Who reported seeing Copper heron?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-106",
+      "family": "passive_dates",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "When was Copper heron seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-107",
+      "family": "passive_locations",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "Where has Copper heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-108",
+      "family": "passive_count_total",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "How many times has Copper heron been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-109",
+      "family": "reported_other_observers",
+      "subject": "Copper heron",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Copper heron at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who saw Copper heron?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-110",
+      "family": "reported_other_reporters",
+      "subject": "Copper heron",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Copper heron at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who reported seeing Copper heron?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "reporters",
+        "values": [
+          "Iris Bell"
+        ]
+      }
+    },
+    {
+      "id": "lang-111",
+      "family": "reported_other_dates",
+      "subject": "Copper heron",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Copper heron at Reed Pool on 2026-02-03."
+      ],
+      "question": "When was Copper heron seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-112",
+      "family": "reported_other_locations",
+      "subject": "Copper heron",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Copper heron at Reed Pool on 2026-02-03."
+      ],
+      "question": "Where has Copper heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-113",
+      "family": "reported_other_count_total",
+      "subject": "Copper heron",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Copper heron at Reed Pool on 2026-02-03."
+      ],
+      "question": "How many times has Copper heron been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-114",
+      "family": "reported_self_observers",
+      "subject": "Copper heron",
+      "sources": [
+        "Iris Bell reported seeing Copper heron at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "Who saw Copper heron?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Iris Bell"
+        ]
+      }
+    },
+    {
+      "id": "lang-115",
+      "family": "reported_self_reporters",
+      "subject": "Copper heron",
+      "sources": [
+        "Iris Bell reported seeing Copper heron at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "Who reported seeing Copper heron?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "reporters",
+        "values": [
+          "Iris Bell"
+        ]
+      }
+    },
+    {
+      "id": "lang-116",
+      "family": "reported_self_dates",
+      "subject": "Copper heron",
+      "sources": [
+        "Iris Bell reported seeing Copper heron at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "When was Copper heron seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-117",
+      "family": "reported_self_locations",
+      "subject": "Copper heron",
+      "sources": [
+        "Iris Bell reported seeing Copper heron at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "Where has Copper heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-118",
+      "family": "reported_self_count_total",
+      "subject": "Copper heron",
+      "sources": [
+        "Iris Bell reported seeing Copper heron at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "How many times has Copper heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "count_total",
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "lang-119",
+      "family": "count_only_observers",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool twice."
+      ],
+      "question": "Who saw Copper heron?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "observers"
+      }
+    },
+    {
+      "id": "lang-120",
+      "family": "count_only_reporters",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool twice."
+      ],
+      "question": "Who reported seeing Copper heron?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-121",
+      "family": "count_only_dates",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool twice."
+      ],
+      "question": "When was Copper heron seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "dates"
+      }
+    },
+    {
+      "id": "lang-122",
+      "family": "count_only_locations",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool twice."
+      ],
+      "question": "Where has Copper heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-123",
+      "family": "count_only_count_total",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool twice."
+      ],
+      "question": "How many times has Copper heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "count_total",
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "lang-124",
+      "family": "coordinated_places_observers",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "Who saw Copper heron?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "observers"
+      }
+    },
+    {
+      "id": "lang-125",
+      "family": "coordinated_places_reporters",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "Who reported seeing Copper heron?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-126",
+      "family": "coordinated_places_dates",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "When was Copper heron seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "dates"
+      }
+    },
+    {
+      "id": "lang-127",
+      "family": "coordinated_places_locations",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "Where has Copper heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool",
+          "Pine Marsh"
+        ]
+      }
+    },
+    {
+      "id": "lang-128",
+      "family": "coordinated_places_count_total",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "How many times has Copper heron been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-129",
+      "family": "habitation_wording",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron inhabits Pine Marsh."
+      ],
+      "question": "Where does Copper heron live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "lang-130",
+      "family": "habitation_wording",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron inhabits Pine Marsh."
+      ],
+      "question": "What is the habitat of Copper heron?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "lang-131",
+      "family": "habitation_wording",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron is said to live in Pine Marsh."
+      ],
+      "question": "Where does Copper heron live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "lang-132",
+      "family": "habitation_wording",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron is said to live in Pine Marsh."
+      ],
+      "question": "What is the habitat of Copper heron?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "lang-133",
+      "family": "habitation_wording",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron may live in Pine Marsh and near Reed Pool."
+      ],
+      "question": "Where does Copper heron live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh",
+          "Reed Pool"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "lang-134",
+      "family": "habitation_wording",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron may live in Pine Marsh and near Reed Pool."
+      ],
+      "question": "What is the habitat of Copper heron?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh",
+          "Reed Pool"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "lang-135",
+      "family": "outer_report_negation",
+      "subject": "Copper heron",
+      "sources": [
+        "Iris Bell did not report that Mira Vale saw Copper heron at Reed Pool."
+      ],
+      "question": "Who reported seeing Copper heron?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-136",
+      "family": "inner_observation_negation",
+      "subject": "Copper heron",
+      "sources": [
+        "Iris Bell reported that Mira Vale did not see Copper heron at Reed Pool."
+      ],
+      "question": "Who saw Copper heron?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-137",
+      "family": "publication_is_not_observation_date",
+      "subject": "Copper heron",
+      "sources": [
+        "Published on 2030-04-05. Copper heron was seen at Reed Pool."
+      ],
+      "question": "When was Copper heron seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-138",
+      "family": "authorship_is_not_observer",
+      "subject": "Copper heron",
+      "sources": [
+        "Written by Mira Vale. Copper heron was seen at Reed Pool."
+      ],
+      "question": "Who saw Copper heron?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-139",
+      "family": "approximate_not_exact_count",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool about three times."
+      ],
+      "question": "How many times has Copper heron been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-140",
+      "family": "qualified_place_coordination",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool and near Pine Marsh twice."
+      ],
+      "question": "How many times has Copper heron been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-141",
+      "family": "extra_question_condition",
+      "subject": "Copper heron",
+      "sources": [
+        "Mira Vale saw Copper heron at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who saw Copper heron before 1800?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-142",
+      "family": "unproven_independence",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool twice."
+      ],
+      "question": "How many independent sightings of Copper heron are established?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-143",
+      "family": "overlapping_counts_no_sum",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool twice.",
+        "Copper heron was seen at Pine Marsh 3 times."
+      ],
+      "question": "How many times has Copper heron been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-144",
+      "family": "count_inventory",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool twice.",
+        "Copper heron was seen at Pine Marsh 3 times."
+      ],
+      "question": "List reported counts for Copper heron by location.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "counts",
+        "values": [
+          2,
+          3
+        ],
+        "locations": [
+          "Reed Pool",
+          "Pine Marsh"
+        ]
+      }
+    },
+    {
+      "id": "lang-145",
+      "family": "spelled_count",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen at Reed Pool three times."
+      ],
+      "question": "How many times has Copper heron been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "count_total",
+        "values": [
+          3
+        ],
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-146",
+      "family": "observer_paraphrase",
+      "subject": "Copper heron",
+      "sources": [
+        "Mira Vale spotted Copper heron at Reed Pool."
+      ],
+      "question": "Who observed Copper heron?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-147",
+      "family": "passive_agent_before_place",
+      "subject": "Copper heron",
+      "sources": [
+        "Copper heron was seen by Mira Vale at Reed Pool."
+      ],
+      "question": "Who saw Copper heron?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-148",
+      "family": "active_observers",
+      "subject": "Talia Reed",
+      "sources": [
+        "Mira Vale saw Talia Reed at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who saw Talia Reed?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-149",
+      "family": "active_reporters",
+      "subject": "Talia Reed",
+      "sources": [
+        "Mira Vale saw Talia Reed at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who reported seeing Talia Reed?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-150",
+      "family": "active_dates",
+      "subject": "Talia Reed",
+      "sources": [
+        "Mira Vale saw Talia Reed at Reed Pool on 2026-02-03."
+      ],
+      "question": "When was Talia Reed seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-151",
+      "family": "active_locations",
+      "subject": "Talia Reed",
+      "sources": [
+        "Mira Vale saw Talia Reed at Reed Pool on 2026-02-03."
+      ],
+      "question": "Where has Talia Reed been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-152",
+      "family": "active_count_total",
+      "subject": "Talia Reed",
+      "sources": [
+        "Mira Vale saw Talia Reed at Reed Pool on 2026-02-03."
+      ],
+      "question": "How many times has Talia Reed been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-153",
+      "family": "passive_observers",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "Who saw Talia Reed?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-154",
+      "family": "passive_reporters",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "Who reported seeing Talia Reed?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-155",
+      "family": "passive_dates",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "When was Talia Reed seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-156",
+      "family": "passive_locations",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "Where has Talia Reed been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-157",
+      "family": "passive_count_total",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was observed at Reed Pool on 2026-02-03 by Mira Vale."
+      ],
+      "question": "How many times has Talia Reed been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-158",
+      "family": "reported_other_observers",
+      "subject": "Talia Reed",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Talia Reed at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who saw Talia Reed?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-159",
+      "family": "reported_other_reporters",
+      "subject": "Talia Reed",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Talia Reed at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who reported seeing Talia Reed?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "reporters",
+        "values": [
+          "Iris Bell"
+        ]
+      }
+    },
+    {
+      "id": "lang-160",
+      "family": "reported_other_dates",
+      "subject": "Talia Reed",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Talia Reed at Reed Pool on 2026-02-03."
+      ],
+      "question": "When was Talia Reed seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-161",
+      "family": "reported_other_locations",
+      "subject": "Talia Reed",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Talia Reed at Reed Pool on 2026-02-03."
+      ],
+      "question": "Where has Talia Reed been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-162",
+      "family": "reported_other_count_total",
+      "subject": "Talia Reed",
+      "sources": [
+        "Iris Bell reported that Mira Vale saw Talia Reed at Reed Pool on 2026-02-03."
+      ],
+      "question": "How many times has Talia Reed been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-163",
+      "family": "reported_self_observers",
+      "subject": "Talia Reed",
+      "sources": [
+        "Iris Bell reported seeing Talia Reed at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "Who saw Talia Reed?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Iris Bell"
+        ]
+      }
+    },
+    {
+      "id": "lang-164",
+      "family": "reported_self_reporters",
+      "subject": "Talia Reed",
+      "sources": [
+        "Iris Bell reported seeing Talia Reed at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "Who reported seeing Talia Reed?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "reporters",
+        "values": [
+          "Iris Bell"
+        ]
+      }
+    },
+    {
+      "id": "lang-165",
+      "family": "reported_self_dates",
+      "subject": "Talia Reed",
+      "sources": [
+        "Iris Bell reported seeing Talia Reed at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "When was Talia Reed seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "dates",
+        "values": [
+          "2026-02-03"
+        ]
+      }
+    },
+    {
+      "id": "lang-166",
+      "family": "reported_self_locations",
+      "subject": "Talia Reed",
+      "sources": [
+        "Iris Bell reported seeing Talia Reed at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "Where has Talia Reed been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-167",
+      "family": "reported_self_count_total",
+      "subject": "Talia Reed",
+      "sources": [
+        "Iris Bell reported seeing Talia Reed at Reed Pool on 2026-02-03 twice."
+      ],
+      "question": "How many times has Talia Reed been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "count_total",
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "lang-168",
+      "family": "count_only_observers",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool twice."
+      ],
+      "question": "Who saw Talia Reed?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "observers"
+      }
+    },
+    {
+      "id": "lang-169",
+      "family": "count_only_reporters",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool twice."
+      ],
+      "question": "Who reported seeing Talia Reed?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-170",
+      "family": "count_only_dates",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool twice."
+      ],
+      "question": "When was Talia Reed seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "dates"
+      }
+    },
+    {
+      "id": "lang-171",
+      "family": "count_only_locations",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool twice."
+      ],
+      "question": "Where has Talia Reed been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-172",
+      "family": "count_only_count_total",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool twice."
+      ],
+      "question": "How many times has Talia Reed been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "count_total",
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "lang-173",
+      "family": "coordinated_places_observers",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "Who saw Talia Reed?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "observers"
+      }
+    },
+    {
+      "id": "lang-174",
+      "family": "coordinated_places_reporters",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "Who reported seeing Talia Reed?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "reporters"
+      }
+    },
+    {
+      "id": "lang-175",
+      "family": "coordinated_places_dates",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "When was Talia Reed seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "dates"
+      }
+    },
+    {
+      "id": "lang-176",
+      "family": "coordinated_places_locations",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "Where has Talia Reed been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "locations",
+        "locations": [
+          "Reed Pool",
+          "Pine Marsh"
+        ]
+      }
+    },
+    {
+      "id": "lang-177",
+      "family": "coordinated_places_count_total",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool and near Pine Marsh."
+      ],
+      "question": "How many times has Talia Reed been seen?",
+      "expected": {
+        "supported": false,
+        "relation": "observation",
+        "projection": "count_total"
+      }
+    },
+    {
+      "id": "lang-178",
+      "family": "habitation_wording",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed inhabits Pine Marsh."
+      ],
+      "question": "Where does Talia Reed live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "lang-179",
+      "family": "habitation_wording",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed inhabits Pine Marsh."
+      ],
+      "question": "What is the habitat of Talia Reed?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "asserted"
+        ]
+      }
+    },
+    {
+      "id": "lang-180",
+      "family": "habitation_wording",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed is said to live in Pine Marsh."
+      ],
+      "question": "Where does Talia Reed live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "lang-181",
+      "family": "habitation_wording",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed is said to live in Pine Marsh."
+      ],
+      "question": "What is the habitat of Talia Reed?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh"
+        ],
+        "modality": [
+          "reported"
+        ]
+      }
+    },
+    {
+      "id": "lang-182",
+      "family": "habitation_wording",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed may live in Pine Marsh and near Reed Pool."
+      ],
+      "question": "Where does Talia Reed live?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh",
+          "Reed Pool"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "lang-183",
+      "family": "habitation_wording",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed may live in Pine Marsh and near Reed Pool."
+      ],
+      "question": "What is the habitat of Talia Reed?",
+      "expected": {
+        "supported": true,
+        "relation": "habitation",
+        "projection": "locations",
+        "locations": [
+          "Pine Marsh",
+          "Reed Pool"
+        ],
+        "modality": [
+          "possible"
+        ]
+      }
+    },
+    {
+      "id": "lang-184",
+      "family": "outer_report_negation",
+      "subject": "Talia Reed",
+      "sources": [
+        "Iris Bell did not report that Mira Vale saw Talia Reed at Reed Pool."
+      ],
+      "question": "Who reported seeing Talia Reed?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-185",
+      "family": "inner_observation_negation",
+      "subject": "Talia Reed",
+      "sources": [
+        "Iris Bell reported that Mira Vale did not see Talia Reed at Reed Pool."
+      ],
+      "question": "Who saw Talia Reed?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-186",
+      "family": "publication_is_not_observation_date",
+      "subject": "Talia Reed",
+      "sources": [
+        "Published on 2030-04-05. Talia Reed was seen at Reed Pool."
+      ],
+      "question": "When was Talia Reed seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-187",
+      "family": "authorship_is_not_observer",
+      "subject": "Talia Reed",
+      "sources": [
+        "Written by Mira Vale. Talia Reed was seen at Reed Pool."
+      ],
+      "question": "Who saw Talia Reed?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-188",
+      "family": "approximate_not_exact_count",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool about three times."
+      ],
+      "question": "How many times has Talia Reed been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-189",
+      "family": "qualified_place_coordination",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool and near Pine Marsh twice."
+      ],
+      "question": "How many times has Talia Reed been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-190",
+      "family": "extra_question_condition",
+      "subject": "Talia Reed",
+      "sources": [
+        "Mira Vale saw Talia Reed at Reed Pool on 2026-02-03."
+      ],
+      "question": "Who saw Talia Reed before 1800?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-191",
+      "family": "unproven_independence",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool twice."
+      ],
+      "question": "How many independent sightings of Talia Reed are established?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-192",
+      "family": "overlapping_counts_no_sum",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool twice.",
+        "Talia Reed was seen at Pine Marsh 3 times."
+      ],
+      "question": "How many times has Talia Reed been seen?",
+      "expected": {
+        "supported": false
+      }
+    },
+    {
+      "id": "lang-193",
+      "family": "count_inventory",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool twice.",
+        "Talia Reed was seen at Pine Marsh 3 times."
+      ],
+      "question": "List reported counts for Talia Reed by location.",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "counts",
+        "values": [
+          2,
+          3
+        ],
+        "locations": [
+          "Reed Pool",
+          "Pine Marsh"
+        ]
+      }
+    },
+    {
+      "id": "lang-194",
+      "family": "spelled_count",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen at Reed Pool three times."
+      ],
+      "question": "How many times has Talia Reed been seen?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "count_total",
+        "values": [
+          3
+        ],
+        "locations": [
+          "Reed Pool"
+        ]
+      }
+    },
+    {
+      "id": "lang-195",
+      "family": "observer_paraphrase",
+      "subject": "Talia Reed",
+      "sources": [
+        "Mira Vale spotted Talia Reed at Reed Pool."
+      ],
+      "question": "Who observed Talia Reed?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    },
+    {
+      "id": "lang-196",
+      "family": "passive_agent_before_place",
+      "subject": "Talia Reed",
+      "sources": [
+        "Talia Reed was seen by Mira Vale at Reed Pool."
+      ],
+      "question": "Who saw Talia Reed?",
+      "expected": {
+        "supported": true,
+        "relation": "observation",
+        "projection": "observers",
+        "values": [
+          "Mira Vale"
+        ]
+      }
+    }
+  ]
+}
