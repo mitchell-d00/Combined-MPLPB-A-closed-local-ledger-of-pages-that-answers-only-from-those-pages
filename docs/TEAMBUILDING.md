@@ -86,6 +86,26 @@ existing shared-rule criterion to test any proposed consolidation, and the
 applicable native gate for effects. This adds no actor, automatic experiment,
 held-packet release or new guarantee.
 
+## Record the applied load and first outcome
+
+[M's materials-lab clarification](../handoff/M_RECURSIVE_DECOMPOSITION.md#exploration-as-a-recorded-load-test)
+turns possible failure into an inspectable performed-probe record. Before or at
+an exploratory probe, identify the pinned formulation, scope, applied constraint
+and observable outcome rule. If the rule is post-hoc, label it. Then retain the
+first break/hold/partial/halt, its time and location, the actual conditions and
+the unchanged output or specimen/pieces. Corrections and replays get their own
+pins; they do not erase that observation.
+
+Record pass and fail symmetrically as outcomes under those conditions, without
+making them equivalent verdicts. Keep setup/delivery failure, missing evidence,
+NOT_RUN, scoped rejection, model judgment and native-checker outcome distinct.
+Where load is qualitative, define what was observed and how it was graded.
+Do not invent a numerical measurement, final truth or independent validation
+from an opinion or a saved model response. Retired pages and conflict/invariant
+halts count only under their actual implemented contracts and retained traces.
+This is logging/review guidance, not a new harness, automatic logger, study
+result or permission to run an experiment.
+
 ## Goal for language, evidence and controlled effects
 
 Continue improving how the reader interprets ordinary language, including

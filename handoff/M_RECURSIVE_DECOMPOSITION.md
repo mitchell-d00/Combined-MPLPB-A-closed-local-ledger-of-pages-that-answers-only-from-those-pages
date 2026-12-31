@@ -44,6 +44,44 @@ native gate, grant a write, change a frozen question/key or turn a useful
 metaphor into a physics claim. Changing the probes or constraints creates a new
 version whose results must remain distinguishable from the earlier one.
 
+## Exploration as a recorded load test
+
+Mitchell supplied the further clarification:
+
+> Noting the failures as they occur would turn the exploration into the measurement.
+
+The materials-lab comparison supplies a recording discipline. Treat each pinned
+formulation as a specimen and each declared probe/boundary as a load. Record the
+observed break, hold, partial result or halt at the point it occurs, with its
+conditions and retained formulation/pieces. Merely saying that an idea *can*
+fail is not a performed test. Do not replace the first observation with a later
+opinion about what was seen, or let a successful repair overwrite the first miss.
+
+A usable trace identifies:
+
+- The specimen/formulation pin, scope and question being tested.
+- The probe, boundary, budget and instrument/judging rule; distinguish predefined
+  criteria from an exploratory or post-hoc judgment.
+- Actual action and observation time, returned outcome and precise break/stop
+  location. A setup failure belongs to setup/delivery scope, not automatically
+  to the claim being investigated.
+- The unchanged first output, broken pieces or surviving version, with content
+  hashes and an independently inspectable receipt where available.
+- What remains unresolved, and the separately pinned correction or replay/rerun.
+
+Pass and fail belong to the same class of **recorded outcomes under the applied
+conditions**. Their meanings remain different; a hold under current probes is
+not final truth, and a missing/blocked test is not a fabricated pass or negative
+result. Loads can be qualitative but need observable definitions and a grading
+rule. This analogy supplies no physical units, numerical PhiUP measure or
+independent observation merely because model-generated text was saved.
+
+Retired pages, stated conflict halts and invariant stops are relevant examples
+only at their actual source pins and implemented scope. The mnemonic walls are
+not an extra physical mechanism. A retained trace makes a performed probe and
+its limit inspectable; truth about the world or general falsification still
+requires the evidence and protocol appropriate to that particular claim.
+
 ## Follow the records
 
 - [TeamBuilding procedure](../docs/TEAMBUILDING.md#provisional-names-and-recursive-decomposition)

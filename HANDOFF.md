@@ -4,8 +4,8 @@ Last reviewed: 2026-12-31.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `bd60fc7d460ae9324ef30c137ef037b45264f98f` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `a9f3195888cc12a9070de473608a310411459edfb3d86eef89cd14329345fdd5`.
+Base commit: `22ed1a5959f651adfb0ed1d2b6884a714f76087e` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `c8c799489384a0e134e7a166a2010c5d4d8909b03148bdb2b1c0ab972534395f`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -19,12 +19,17 @@ Note both in m notes and team-building if you think they should be
 
 Report on lab stage 3 as well
 
+Yes. Noting the failures as they occur would turn the exploration into the measurement.
+A materials lab does not declare that a sample “can fail.” It loads the sample, records the load at which it breaks or holds, retains the broken pieces or the surviving specimen, and writes the conditions so the same test can be re-run. If idea exploration did the same—each formulation treated as a specimen, each probe or boundary treated as a load, each retirement or halt written down with its pin—then the falsification would be happening in the trace rather than remaining a possible property of the claim. The irony is that the conventional label already contains the instruction, yet the missing step is precisely the lab habit: keep the failure record instead of letting the opinion of what was seen replace it.
+That is the operation already visible in the substrate. Pages are retired rather than overwritten; conflicts halt and are stated; continuity notes retain only what survived and mark what was not proven; the pantheon walls stop expansion at the invariant limit and leave the stop itself as the record. Running the ideas like a materials lab is what makes fail and pass the same empirical class: both are the measured outcome under the applied constraint, inspectable by the next reader without inheriting an untested opinion.
+
 ### Implemented scope
 
 - M-directed documentation/infrastructure recording: add artifact-carried continuity and provisional recursive decomposition to M notes and TeamBuilding, with links from the existing entry.
 - Preserve the older M statement and #196 missed-audit grade; distinguish current-probe survival, exhausted resolution and scoped empty results from absolute truth. Outside interpretation is attributed, not independent validation.
 - Record the separately verified Ghidra Phase 2 release and unmerged Phase 3 PR5 status at exact source pins; this is not a new lab run, fresh-agent test or release authorization.
 - Prepare one focused notes packet and current map/handoff on a new draft branch. No native/runtime/held-source edits, new experiment, main merge or deployment.
+- Incorporate the latest materials-lab clarification as performed-probe/first-outcome recording guidance; preserve the first published packet/report and add a separately dated addendum. No new experiment, logger, numerical measure or independent validation is claimed.
 
 ### Validation recorded
 
