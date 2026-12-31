@@ -1,7 +1,7 @@
 # Combined MPLPB / Nabu
 
 **[Native growth, November 10–December 28](https://github.com/mitchell-d00/B-Tests/blob/c1d5e4df736dac8085cecd1656e5fadbb0625f9e/docs/research/native-growth-20261228/README.md):** shared dated source pin, November 11 public-repository account, five owned MIT projects, author-paper crosswalk and exact stress replay limits. [Mirrored archive withdrawals](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/research/stress-revisit/HOSTING_SCOPE.json) preserve original hashes and grades.
-Last reviewed: 2026-12-28.
+Last reviewed: 2026-12-31.
 
 Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries. Each entry keeps its own literal description, retained evidence, and independent entry point. You direct which pieces to include; the original research system is one instance, not a requirement.
 
@@ -104,6 +104,8 @@ The write command reports `wrote DOC-0001` plus its file and content hash.
 
 **Central engineering idea: make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.** [Research overview and goals](docs/RESEARCH_OVERVIEW.md). [Repository parts, sizes and file counts](docs/REPOSITORY_MAP.md).
 [Public description and operating boundaries](docs/PUBLIC_DESCRIPTION.md) · [Full environment](docs/COMBINED_MPLPB.md) · [Project history (Clio)](docs/clio/README.md) · [Coordination board](handoff/CHATGITTY_CAST_HANGOUT.md)
+
+[M notes: artifact-carried continuity](handoff/M_CONTINUITY.md#artifact-carried-public-continuity) · [Provisional naming and recursive decomposition](handoff/M_RECURSIVE_DECOMPOSITION.md) · [TeamBuilding procedure](docs/TEAMBUILDING.md#artifact-carried-continuity-and-re-entry). These record method and direction; they are not new fresh-agent test results.
 
 ## Shipped modular components
 
