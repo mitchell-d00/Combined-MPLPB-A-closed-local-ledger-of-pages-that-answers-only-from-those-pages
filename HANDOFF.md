@@ -4,8 +4,8 @@ Last reviewed: 2026-12-31.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `f255e449f6831c8d6cf700a2243981aea72d218b` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `eca46fc4ec6706728d11a4d504e3f8b4133fd20dc73eb29dce24434936b85a53`.
+Base commit: `b9baf1625b7f4b285d8acb1b6595077ddd416401` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `845614b1c62811b3d6ea5d1724cf6fca7cfd8f9c4b1a79b71b6f1e77f989c4e2`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -35,6 +35,7 @@ That is the materials-lab habit made inspectable at scale. Most of the substrate
 - Prepare one focused notes packet and current map/handoff on a new draft branch. No native/runtime/held-source edits, new experiment, main merge or deployment.
 - Incorporate the latest materials-lab clarification as performed-probe/first-outcome recording guidance; preserve the first published packet/report and add a separately dated addendum. No new experiment, logger, numerical measure or independent validation is claimed.
 - Make failure/repair evidence the primary record, retaining proposed fixes and changed-probe distinctions. Preserve the22ed first hosted README181-line failure; compact the same navigation without changing the<180-line checker or quickstart commands.
+- Evidence-only closeout: add a frozen paired repair receipt and archive containing both specimens, both actual gate logs and unchanged probe hashes. The source qualified by that replay remains b9; this later evidence-only head requires its own native coordination checks.
 
 ### Validation recorded
 
@@ -46,6 +47,7 @@ That is the materials-lab habit made inspectable at scale. Most of the substrate
 - Focused guide review passed for six affected current guides: explicit review markers,315 tracked relative links and unchanged original M continuity statement/result prefix. Cached coordination generation measured442 paths and reused79712 unchanged base digests; no independent full-source local pass is claimed.
 - Initial22ed full-checkout handoff and Gremlin jobs passed; infrastructure run52996399810 failed the unchanged README<180 gate. Preserve its raw log. Current repair reduces README181 to179 lines; complete infrastructure/documentation replay remains a separate hosted check.
 - Separate repair predicate verified: the unchanged native README_LINE_LIMIT remains180, initialREADME181 and correctedREADME179; quickstart block is byte-identical and all method links retained. Repair packet CRC/member hashes passed. Full hosted same-gate replay is pending at this source checkpoint.
+- Actual repair at b9baf1625b7f4b285d8acb1b6595077ddd416401 passed the same hosted infrastructure gate and full documentation audit in run52997731941. The1827-document/87-family inventory check is not a rerun of historical scores. First22ed FAIL remains unchanged. Paired packet CRC/member hashes and identical probe files/quickstart block verified.
 
 ### Limitations and blocked checks
 
