@@ -82,6 +82,24 @@ not an extra physical mechanism. A retained trace makes a performed probe and
 its limit inspectable; truth about the world or general falsification still
 requires the evidence and protocol appropriate to that particular claim.
 
+## Keep failure and repair as a paired primary record
+
+Mitchell further specified that the retained failure and repair sit side by side
+as the primary record. A later reader inspects the failed formulation/probe,
+conditions and unchanged first trace alongside the correction pin, test/replay
+trace and remaining limits. Summaries and selective M notes are routes to those
+records, not replacements for them.
+
+A pair needs source/input/probe hashes, conditions/budgets, failure location and
+artifact hashes, repair/successor pin, retirement/supersession state and replay
+conditions/outcomes. An untested repair remains proposed. Changed conditions
+must be labeled rather than silently called an identical replay. Further failed
+fixes stay as additional observations; pairing is not permission to overwrite.
+
+Both break and hold are inspectable under the applied constraints. A statement
+that something “was fixed” is not a test, and a local pass does not transfer to
+another scope. No independent archive-volume measurement is made by this note.
+
 ## Follow the records
 
 - [TeamBuilding procedure](../docs/TEAMBUILDING.md#provisional-names-and-recursive-decomposition)

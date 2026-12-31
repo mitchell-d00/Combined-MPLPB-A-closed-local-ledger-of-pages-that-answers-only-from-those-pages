@@ -103,6 +103,14 @@ Where load is qualitative, define what was observed and how it was graded.
 Do not invent a numerical measurement, final truth or independent validation
 from an opinion or a saved model response. Retired pages and conflict/invariant
 halts count only under their actual implemented contracts and retained traces.
+The primary record is paired failure/repair evidence, not a cleaned-up summary:
+preserve the failed formulation/probe and conditions beside the repair pin,
+unchanged input/probe hashes, replay trace, retirement/supersession markers and
+remaining limits. Proposed fixes remain proposed until checked. Changed probes
+are different comparisons; further failed fixes remain visible. The
+[M pairing rule](../handoff/M_RECURSIVE_DECOMPOSITION.md#keep-failure-and-repair-as-a-paired-primary-record)
+explains why summaries navigate to that evidence rather than replace it.
+
 This is logging/review guidance, not a new harness, automatic logger, study
 result or permission to run an experiment.
 

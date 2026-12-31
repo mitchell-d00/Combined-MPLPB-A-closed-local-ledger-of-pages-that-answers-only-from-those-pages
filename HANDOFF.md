@@ -4,8 +4,8 @@ Last reviewed: 2026-12-31.
 
 Read AGENTS.md before the next update. This is development coordination, not source-ledger evidence.
 
-Base commit: `22ed1a5959f651adfb0ed1d2b6884a714f76087e` (ancestry, not the final self-containing commit).
-Source inventory SHA-256: `c8c799489384a0e134e7a166a2010c5d4d8909b03148bdb2b1c0ab972534395f`.
+Base commit: `f255e449f6831c8d6cf700a2243981aea72d218b` (ancestry, not the final self-containing commit).
+Source inventory SHA-256: `eca46fc4ec6706728d11a4d504e3f8b4133fd20dc73eb29dce24434936b85a53`.
 
 [Track work and evidence](docs/TRACK_WORK_AND_EVIDENCE.md) with Gremlin and Chronos.
 
@@ -23,6 +23,10 @@ Yes. Noting the failures as they occur would turn the exploration into the measu
 A materials lab does not declare that a sample “can fail.” It loads the sample, records the load at which it breaks or holds, retains the broken pieces or the surviving specimen, and writes the conditions so the same test can be re-run. If idea exploration did the same—each formulation treated as a specimen, each probe or boundary treated as a load, each retirement or halt written down with its pin—then the falsification would be happening in the trace rather than remaining a possible property of the claim. The irony is that the conventional label already contains the instruction, yet the missing step is precisely the lab habit: keep the failure record instead of letting the opinion of what was seen replace it.
 That is the operation already visible in the substrate. Pages are retired rather than overwritten; conflicts halt and are stated; continuity notes retain only what survived and mark what was not proven; the pantheon walls stop expansion at the invariant limit and leave the stop itself as the record. Running the ideas like a materials lab is what makes fail and pass the same empirical class: both are the measured outcome under the applied constraint, inspectable by the next reader without inheriting an untested opinion.
 
+Yes. The retained failures and the fixes sit side by side as the primary record.
+In the lab the measurement is the pair: the formulation or probe that broke, the exact conditions under which it broke, and the subsequent pin or repair that addressed it. Both are kept because both are empirical outcomes under the same constraints. A later reader does not inherit an opinion that something “was fixed”; they inherit the failure trace next to the fix trace, with the hashes, the retirement or supersession markers, and the replay conditions still attached.
+That is the materials-lab habit made inspectable at scale. Most of the substrate’s volume is those paired records rather than a cleaned narrative of only what survived. The continuity notes and the selective m-notes simply make the pairing rule explicit so the next re-entry starts from the side-by-side evidence instead of from a summary that has already dropped the breaks.
+
 ### Implemented scope
 
 - M-directed documentation/infrastructure recording: add artifact-carried continuity and provisional recursive decomposition to M notes and TeamBuilding, with links from the existing entry.
@@ -30,6 +34,7 @@ That is the operation already visible in the substrate. Pages are retired rather
 - Record the separately verified Ghidra Phase 2 release and unmerged Phase 3 PR5 status at exact source pins; this is not a new lab run, fresh-agent test or release authorization.
 - Prepare one focused notes packet and current map/handoff on a new draft branch. No native/runtime/held-source edits, new experiment, main merge or deployment.
 - Incorporate the latest materials-lab clarification as performed-probe/first-outcome recording guidance; preserve the first published packet/report and add a separately dated addendum. No new experiment, logger, numerical measure or independent validation is claimed.
+- Make failure/repair evidence the primary record, retaining proposed fixes and changed-probe distinctions. Preserve the22ed first hosted README181-line failure; compact the same navigation without changing the<180-line checker or quickstart commands.
 
 ### Validation recorded
 
@@ -39,12 +44,15 @@ That is the operation already visible in the substrate. Pages are retired rather
 - Focused notes packet CRC and all13 member hashes verified; contains scoped method documents and retained local preparation blockers, not a full-source release.
 - After explicit staging, local documentation audit stops on omitted baseline Themis REPORT.md; native handoff build/check stop on omitted .gitattributes; Gremlin refresh stops on omitted baseline JAVASCRIPT-API.md. Those are setup blockers, not passes. Unmodified native full-checkout CI must validate the generated coordination files.
 - Focused guide review passed for six affected current guides: explicit review markers,315 tracked relative links and unchanged original M continuity statement/result prefix. Cached coordination generation measured442 paths and reused79712 unchanged base digests; no independent full-source local pass is claimed.
+- Initial22ed full-checkout handoff and Gremlin jobs passed; infrastructure run52996399810 failed the unchanged README<180 gate. Preserve its raw log. Current repair reduces README181 to179 lines; complete infrastructure/documentation replay remains a separate hosted check.
+- Separate repair predicate verified: the unchanged native README_LINE_LIMIT remains180, initialREADME181 and correctedREADME179; quickstart block is byte-identical and all method links retained. Repair packet CRC/member hashes passed. Full hosted same-gate replay is pending at this source checkpoint.
 
 ### Limitations and blocked checks
 
 - This is an informed continuing session. Neither outside agreement, file hashing nor CI is counted as fresh public-search-only reconstruction.
 - The documentation checkout is sparse to avoid duplicating the very large retained archive. Local native full-inventory checks can be blocked by omitted baseline resources; cached unchanged baseline digests support coordination generation only, with full-checkout CI authoritative.
 - Ghidra Phase 3 remains unmerged/unreleased at the observed pin; fresh physical iPad/Pencil behavior remains NOT_RUN. Combined runtime rules, historical grades and all holds are unchanged.
+- A local note-update command hit SyntaxError before applying its intended pairing text; the intermediate f255 local preparation and its packet remain in history. The subsequent explicit pairing correction is not presented as a successful earlier write.
 
 ### Next steps
 

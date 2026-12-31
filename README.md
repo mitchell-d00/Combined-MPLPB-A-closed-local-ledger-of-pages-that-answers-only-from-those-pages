@@ -105,8 +105,6 @@ The write command reports `wrote DOC-0001` plus its file and content hash.
 **Central engineering idea: make a claimed outcome answerable to retained evidence, and preserve the mismatch when they disagree.** [Research overview and goals](docs/RESEARCH_OVERVIEW.md). [Repository parts, sizes and file counts](docs/REPOSITORY_MAP.md).
 [Public description and operating boundaries](docs/PUBLIC_DESCRIPTION.md) · [Full environment](docs/COMBINED_MPLPB.md) · [Project history (Clio)](docs/clio/README.md) · [Coordination board](handoff/CHATGITTY_CAST_HANGOUT.md)
 
-[M notes: artifact-carried continuity](handoff/M_CONTINUITY.md#artifact-carried-public-continuity) · [Provisional naming and recursive decomposition](handoff/M_RECURSIVE_DECOMPOSITION.md) · [TeamBuilding procedure](docs/TEAMBUILDING.md#artifact-carried-continuity-and-re-entry). These record method and direction; they are not new fresh-agent test results.
-
 ## Shipped modular components
 
 Nabu is the modular product catalog and user guide. Choose a cast role, tool, game or method and adopt as much or as little as needed, with each component’s documented prerequisites. Combined MPLPB demonstrates the full system being used to build and maintain MPLPB under human direction.
@@ -122,7 +120,7 @@ Plain explanations lead; literal functions follow, with optional names and illus
 
 Keep the first failure with its tested version. Make the fix separately, repeat the failed check, then run regression checks. Pin the tested code, inputs and receipts, and record what shipped. Describe current capability from the latest tested result; retain earlier misses beside their repairs. A pass covers its tested conditions. [Follow a fix and its regression record](docs/SYSTEM_REVIEW.md#follow-a-fix-and-its-regression-record).
 
-[Nisaba’s reader guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/) · [McPhetridge Method](docs/research/mcphetridge-method/README.md) · [Research arc, 2024–2026](docs/research/arc-2024-2026/README.md) · [B-Tests harness and papers](https://github.com/mitchell-d00/B-Tests)
+[Nisaba’s reader guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/) · [McPhetridge Method](docs/research/mcphetridge-method/README.md) · [Research arc, 2024–2026](docs/research/arc-2024-2026/README.md) · [B-Tests harness and papers](https://github.com/mitchell-d00/B-Tests) · [M continuity](handoff/M_CONTINUITY.md#artifact-carried-public-continuity) · [M decomposition](handoff/M_RECURSIVE_DECOMPOSITION.md) · [TeamBuilding](docs/TEAMBUILDING.md#artifact-carried-continuity-and-re-entry)
 
 ## What can I do today?
 
