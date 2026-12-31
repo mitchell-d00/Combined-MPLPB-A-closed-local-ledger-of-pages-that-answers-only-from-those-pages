@@ -1,7 +1,7 @@
 # Combined MPLPB / Nabu
 
 **[Native growth, November 10–December 28](https://github.com/mitchell-d00/B-Tests/blob/c1d5e4df736dac8085cecd1656e5fadbb0625f9e/docs/research/native-growth-20261228/README.md):** shared dated source pin, November 11 public-repository account, five owned MIT projects, author-paper crosswalk and exact stress replay limits. [Mirrored archive withdrawals](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages/blob/main/docs/research/stress-revisit/HOSTING_SCOPE.json) preserve original hashes and grades.
-Last reviewed: 2026-12-28.
+Last reviewed: 2026-12-31.
 
 Nabu is a pattern for turning a public collection of sources into a selectable catalog of standalone entries. Each entry keeps its own literal description, retained evidence, and independent entry point. You direct which pieces to include; the original research system is one instance, not a requirement.
 
@@ -120,7 +120,7 @@ Plain explanations lead; literal functions follow, with optional names and illus
 
 Keep the first failure with its tested version. Make the fix separately, repeat the failed check, then run regression checks. Pin the tested code, inputs and receipts, and record what shipped. Describe current capability from the latest tested result; retain earlier misses beside their repairs. A pass covers its tested conditions. [Follow a fix and its regression record](docs/SYSTEM_REVIEW.md#follow-a-fix-and-its-regression-record).
 
-[Nisaba’s reader guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/) · [McPhetridge Method](docs/research/mcphetridge-method/README.md) · [Research arc, 2024–2026](docs/research/arc-2024-2026/README.md) · [B-Tests harness and papers](https://github.com/mitchell-d00/B-Tests)
+[Nisaba’s reader guide](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/explore-the-method/) · [McPhetridge Method](docs/research/mcphetridge-method/README.md) · [Research arc, 2024–2026](docs/research/arc-2024-2026/README.md) · [B-Tests harness and papers](https://github.com/mitchell-d00/B-Tests) · [M continuity](handoff/M_CONTINUITY.md#artifact-carried-public-continuity) · [M decomposition](handoff/M_RECURSIVE_DECOMPOSITION.md) · [TeamBuilding](docs/TEAMBUILDING.md#artifact-carried-continuity-and-re-entry)
 
 ## What can I do today?
 

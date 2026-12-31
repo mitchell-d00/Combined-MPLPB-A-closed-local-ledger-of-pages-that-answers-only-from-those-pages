@@ -1,6 +1,6 @@
 # TeamBuilding
 
-Last reviewed: 2026-12-11.
+Last reviewed: 2026-12-31.
 
 Package role: [research method and reproducible evidence](PACKAGE_GUIDE.md#evidence-and-limits).
 
@@ -41,6 +41,78 @@ Keep three questions separate:
 MPLPB enforces its admission boundaries. Truth adjudication requires a separately
 defined evaluation. Connections can suggest an investigation; they do not
 automatically transfer evidence, permission or authority.
+
+## Artifact-carried continuity and re-entry
+
+The [M continuity clarification](../handoff/M_CONTINUITY.md#artifact-carried-public-continuity)
+defines the public claim: artifacts carry continuity so a fresh stateless AI or
+human can attempt to reconstruct the working structure, history and constraints
+using public search/browse, without private model memory. Complete self-describing
+artifacts, bidirectional links, timestamped revisions and explicit guardrails are
+required. This is a recoverability/revisability claim, not final truth of content.
+
+For a new work session, identify the exact artifact and working revisions,
+eligibility rules, scope, retained failures and open actions. Follow the links
+back to their constraints. Keep missing evidence absent, report conflicting pins
+rather than blend them, and distinguish recovery from attempted action, observed
+effect and verified completion. Operational rules, heuristics, metaphors and
+physics claims must keep their separate labels and proof obligations.
+
+A fresh search-only continuity test is a separate experiment: freeze entry
+queries, allowed access, identity/eligibility rules and reconstruction criteria;
+retain the first trace and its misses. An informed continuing session or a CI
+pass is not substituted for that result. No new test is authorized by this
+section, and the earlier continuation/audit miss is not regraded.
+
+## Provisional names and recursive decomposition
+
+The [M method note](../handoff/M_RECURSIVE_DECOMPOSITION.md) records the user's
+first-principles/decomposition statement and the outside interpretation. Apply
+it as a proposed work procedure within existing authority:
+
+1. Name the candidate provisionally and record the claim, scope and version.
+2. Declare the constraints and probes that could break it; retain the first miss.
+3. When it splits, name the parts and apply the same scoped process to them.
+4. State why work stops: retained under current probes, current resolution/budget
+   exhausted, or no eligible survivor in the declared scope.
+5. Preserve the old state and stopping reason. A changed constraint/probe set
+   needs a new version and its own qualification.
+
+“Not broken by these probes” does not mean absolutely unbreakable or finally
+true. An exhausted distinction is not proof of an indivisible fundamental unit;
+a scoped empty result is not a universal nonexistence proof. Naming and outside
+agreement confer neither source eligibility nor permission to write. Use the
+existing shared-rule criterion to test any proposed consolidation, and the
+applicable native gate for effects. This adds no actor, automatic experiment,
+held-packet release or new guarantee.
+
+## Record the applied load and first outcome
+
+[M's materials-lab clarification](../handoff/M_RECURSIVE_DECOMPOSITION.md#exploration-as-a-recorded-load-test)
+turns possible failure into an inspectable performed-probe record. Before or at
+an exploratory probe, identify the pinned formulation, scope, applied constraint
+and observable outcome rule. If the rule is post-hoc, label it. Then retain the
+first break/hold/partial/halt, its time and location, the actual conditions and
+the unchanged output or specimen/pieces. Corrections and replays get their own
+pins; they do not erase that observation.
+
+Record pass and fail symmetrically as outcomes under those conditions, without
+making them equivalent verdicts. Keep setup/delivery failure, missing evidence,
+NOT_RUN, scoped rejection, model judgment and native-checker outcome distinct.
+Where load is qualitative, define what was observed and how it was graded.
+Do not invent a numerical measurement, final truth or independent validation
+from an opinion or a saved model response. Retired pages and conflict/invariant
+halts count only under their actual implemented contracts and retained traces.
+The primary record is paired failure/repair evidence, not a cleaned-up summary:
+preserve the failed formulation/probe and conditions beside the repair pin,
+unchanged input/probe hashes, replay trace, retirement/supersession markers and
+remaining limits. Proposed fixes remain proposed until checked. Changed probes
+are different comparisons; further failed fixes remain visible. The
+[M pairing rule](../handoff/M_RECURSIVE_DECOMPOSITION.md#keep-failure-and-repair-as-a-paired-primary-record)
+explains why summaries navigate to that evidence rather than replace it.
+
+This is logging/review guidance, not a new harness, automatic logger, study
+result or permission to run an experiment.
 
 ## Goal for language, evidence and controlled effects
 
